@@ -1,0 +1,78 @@
+# Claude Adrien Helvétius
+
+## Biographie
+- **Naissance :** 26 janvier 1715, Paris (royaume de France)
+- **Décès :** 26 décembre 1771, Paris
+- **Contexte historique :** France des Lumières. La génération de l'*Encyclopédie*. La France de Louis XV.
+- **Formation / Parcours :** D'une famille de **financiers** (son père est médecin du roi, mais la famille compte surtout des fermiers généraux). Études au Collège Louis-le-Grand (jésuites). Maîtresse de l'**opulence** à 23 ans (épouse une riche héritière). Achète la charge de **maître d'hôtel** du roi. Vit dans l'opulence. Lecteur d'Helvétius : Rousseau, Diderot, Voltaire, Hume, Buffon. Le scandale de *De l'Esprit* (1758) déclenche la **condamnation de la Sorbonne, du Parlement de Paris, et de la papauté** (en 1759). Helvétius se rétracte publiquement, et écrit alors *De l'Homme* (posth. 1773). Voyages en Angleterre, en Prusse, en Allemagne. Mort à Paris en 1771.
+
+## Œuvres majeures
+| Titre | Année | Notes |
+|---|---|---|
+| *De l'Esprit* | 1758 | Œuvre principale — l'esprit humain est le produit de l'éducation et de l'intérêt
+| *De l'Homme, de ses facultés intellectuelles et de son éducation* | posth. 1773 | Ouvrage posthume — applications de la théorie de l'esprit
+| *Le Bonheur* (poème en vers) | posth. | Poème didactique sur le bonheur
+| *Poésies* (vers) | divers | Écrits de jeunesse
+| *Discours de la cour* (inédit) | posth. | Sur la flatterie et la cour
+
+## Idées clés
+1. **L'égalité des intelligences** — Tous les hommes naissent **égaux en intelligence**. Les différences d'intelligence sont dues à l'**éducation** et à l'**intérêt** (passions, motifs d'agir). C'est l'**égalitarisme intellectuel** d'Helvétius.
+2. **L'unique mobile est l'intérêt** — L'**intérêt** (le plaisir et la douleur) est l'unique mobile de l'action humaine. « L'univers, moralement parlant, n'a qu'un ressort, l'intérêt personnel. » C'est l'**utilitarisme** avant Bentham.
+3. **L'éducation est tout** — Si les esprits sont égaux à la naissance, c'est l'**éducation** (formelle et informelle, en famille, à l'école, par la loi) qui fait les différences. Donc on peut **réformer** la société par l'éducation.
+4. **La critique de la religion** — Helvétius critique la religion (surtout catholique) comme un instrument de l'**oppression** des peuples, par les rois. C'est l'un des **textes** de l'athéisme des Lumières.
+5. **La critique de la propriété** — La propriété privée crée des **inégalités** de fait, et donc des intérêts divergents. Le luxe, la vanité, sont liés à l'inégalité des biens.
+6. **La critique de la monarchie** — Helvétius critique l'**absolutisme** et propose un gouvernement plus démocratique (sans aller jusqu'à la République).
+7. **La physique sociale** — Helvétius propose une **science des mœurs** (Helvétius dit « physique sociale ») — c'est l'**ancêtre** de la sociologie (Comte, Condorcet) et de l'économie politique.
+8. **La sensibilité physique** — Toutes les opérations de l'esprit sont des **transformations de la sensibilité physique** (héritage de Condillac et de Locke).
+
+## Courant / École philosophique
+- **Lumières françaises**
+- **Matérialisme** (avec Diderot, d'Holbach, La Mettrie)
+- **Utilitarisme** (précurseur)
+- Courants associés : sensualisme, pédagogie, économie politique
+
+## Influences
+- **À l'influence de :** Locke, Condillac, La Rochefoucauld (maximes sur l'intérêt), La Mettrie, Diderot, Rousseau (avant leur brouille)
+- **Il a influencé :** **Bentham** (l'utilitarisme classique), **James Mill, John Stuart Mill** (utilitarisme anglais), **Destutt de Tracy** (les *Idéologues*), **Saint-Simon** (le socialisme utopique), **Comte** (la physique sociale), **Marx** (Helvétius est cité dans *L'Idéologie allemande* et *Le Capital*), **Plekhanov** (le matérialisme du XVIIIe), la **psychologie des foules** (Le Bon), **Beccaria** (la réforme du droit pénal)
+
+## Citations marquantes
+> « L'univers, moralement parlant, n'a qu'un ressort, l'intérêt personnel. » — *De l'Esprit*
+> « L'éducation peut tout. » — *De l'Homme*
+> « La différence entre les hommes ne vient que de l'éducation. » — *De l'Homme*
+> « Juger un homme, c'est juger son intérêt. » — *De l'Homme*
+> « Le peuple n'a jamais eu tort : c'est la classe des propriétaires qui a toujours abusé de lui. » — *De l'Homme*
+
+## Liens avec d'autres philosophes
+- **Locke** → l'empirisme, l'égalitarisme intellectuel
+- **Condillac** → le sensualisme
+- **Diderot** → ami et collaborateur de l'*Encyclopédie*
+- **d'Alembert** → collègue
+- **Voltaire** → collègue
+- **d'Holbach** → collègue matérialiste
+- **Rousseau** → ancien ami, brouille. Rousseau reproche à Helvétius de croire que l'éducation peut tout (Rousseau, *Émile*, met l'accent sur la nature)
+- **Hume** → ami, correspondant
+- **Bentham** → l'utilitarisme classique hérite d'Helvétius
+- **Comte** → la « physique sociale »
+- **Saint-Simon** → le socialisme utopique hérite en partie d'Helvétius
+- **Marx** → *L'Idéologie allemande* cite Helvétius (l'égalitarisme intellectuel, la critique de l'idéalisme)
+- **Plekhanov** → le matérialisme du XVIIIe siècle comme étape avant Marx
+- **Pavlov, Watson** → le conditionnement comme nouvelle pédagogie (béhaviorisme)
+
+## Notes personnelles
+Helvétius est **le scandale** des Lumières. *De l'Esprit* déclenche :
+- la **condamnation** de la Sorbonne (1758),
+- la **condamnation** du Parlement de Paris (1758),
+- la mise à l'**Index** (1759, à la demande de Clément XIII),
+- la **révocation** de son privilège royal de publication.
+
+Helvétius est contraint de se rétracter (1758) — c'est un moment important : la liberté de conscience n'est pas encore gagnée en France. Helvétius l'apprend à ses dépens. Mais le succès du livre est immense : traduit dans toutes les langues européennes, il fait autorité chez Bentham (utilitarisme), Marx (matérialisme), et dans la sociologie naissante.
+
+Helvétius est **l'égalitariste** des Lumières. Il pense que les hommes sont **égaux à la naissance** et que c'est la **société** (l'éducation, la propriété, les institutions) qui les rend inégaux. C'est l'**anticipation** des thèses de l'**Abbé Grégoire**, de **Condorcet**, et de la **Déclaration des droits de 1789** (« Les hommes naissent et demeurent libres et égaux en droits »).
+
+L'**utilitarisme** d'Helvétius (l'intérêt comme mobile unique) est **plus radical** que celui de Bentham : Helvétius ajoute que l'**intérêt bien compris** est aussi la **vertu** (un peu à la manière de Mandeville). Cette thèse de la convergence entre intérêt personnel et bien commun est l'un des **paradoxes** de la philosophie des Lumières (Mandeville l'avait formulée dans *La Fable des abeilles*).
+
+Helvétius est l'un des **maillons** entre Lumières et Révolution française : ses thèses sur l'égalité, l'éducation, la propriété, le gouvernement éclairé, sont des **ingrédients directs** de l'idéologie des Jacobins (Robespierre lit Helvétius). Mais c'est aussi un **précurseur** du socialisme et du communisme : Marx cite Helvétius comme un matérialiste conséquent.
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*

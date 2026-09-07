@@ -1,0 +1,67 @@
+# Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)
+
+## Biographie
+- **Naissance :** 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)
+- **Décès :** 11 août 1464, Todi (États pontificaux)
+- **Contexte historique :** Période du Grand Schisme d'Occident puis du conciliarisme (concile de Constance, 1414–1418) qui tente de réformer l'Église. Chute de Constantinople (1453) — arrivée en Italie de manuscrits grecs (Platon, Proclus).
+- **Formation / Parcours :** Étudie à Heidelberg, Padoue (droit et théologie). Disciple de Heimeric van den Velde, traducteur de Proclus. Cardinal en 1448, légat du pape en Allemagne. Évêque de Brixen (Bressanone). Tentative de réforme de l'Église (concile de Bâle). Disciple d'Eckhart et de la mystique rhénane (Tauler, Suso).
+
+## Œuvres majeures
+| Titre | Année | Notes |
+|---|---|---|
+| *De concordantia catholica* | 1433 | Théorie conciliariste : l'Église réformée par le concile |
+| *De docta ignorantia* (La docte ignorance) | 1440 | Œuvre maîtresse — la connaissance humaine est par essence finie |
+| *De coniecturis* (Les conjectures) | 1440 | Théorie de la connaissance approchée |
+| *Apologia doctae ignorantiae* | 1449 | Réponse aux critiques de Jean Wenck |
+| *De visione Dei* (La vision de Dieu) | 1453 | Mystique : voir Dieu partout |
+| *Idiota de mente* (L'Idiot sur l'esprit) | 1450 | Dialogue entre un philosophe et un homme simple |
+| *De pace fidei* (La paix de la foi) | 1453 | Dialogue entre les religions : toutes mènent à un même Dieu |
+| *Cribratio Alcorani* (Examen critique du Coran) | 1461 | Étude du Coran (après la chute de Constantinople) |
+
+## Idées clés
+1. **La docte ignorance (*docta ignorantia*)** — Notre savoir véritable est de savoir que nous ne savons pas. Le fini ne peut saisir l'infini ; toute connaissance humaine est *conjecture*. Plus on apprend, plus on mesure son ignorance.
+2. **La coïncidence des opposés (*coincidentia oppositorum*)** — Dieu est le lieu où tous les contraires s'unissent (infini/limite, maximum/minimum, être/non-être). On ne peut Le connaître que *négativement* (via négative, écho dionysien).
+3. **L'univers infini** — L'univers n'a pas de centre ni de circonférence (car s'il en avait, il serait fini). Le monde est donc **sans limites** — préfiguration directe de Copernic et Bruno.
+4. **La terre n'est pas le centre** — La terre n'a pas de statut cosmique privilégié. Aucun astre n'est absolument fixe. **Précurseur de l'héliocentrisme** (Copernic lui dédie son *De revolutionibus* en 1543).
+5. **Conciliarisme** — L'autorité suprême de l'Église appartient au concile œcuménique, non au pape seul. Fait d'expérience (Grand Schisme).
+6. **La tolérance religieuse** — *De pace fidei* imagine un dialogue des religions (judaïsme, islam, christianisme, philosophie grecque) où Dieu inspire chaque tradition. Très moderne.
+7. **La mathématisation** — Le savoir se déploie dans les mathématiques (*De mathematica perfectione*). La mathématique est la voie la plus proche de la coïncidence des opposés (l'infini, l'égal à soi-même).
+
+## Courant / École philosophique
+- **Mystique rhénane** (héritage d'Eckhart, Tauler, Suso)
+- **Humanisme chrétien** (avec l'érudition patristique et grecque)
+- **Pré-Renaissance / transition vers la Modernité**
+- Courants associés : néoplatonisme, philosophie négative, conciliarisme
+
+## Influences
+- **À l'influence de :** Platon, Proclus (par Heimeric), Pseudo-Denys l'Aréopagite, Maître Eckhart, Augustin, Albert le Grand, Thomas d'Aquin
+- **Il a influencé :** Copernic (dédicace de *De revolutionibus*), Giordano Bruno (univers infini), Galilée (mathématisation), Léonard de Vinci, Cusaniens (Jacques Lefèvre d'Étaples, etc.), la Renaissance allemande, Nicolas Malebranche (en partie)
+
+## Citations marquantes
+> « Savoir est ignorer. » — *De docta ignorantia*
+> « Le maximum et le minimum coïncident dans l'Absolu. » — *De docta ignorantia*
+> « Tout ce que nous savons de Dieu est que nous ne pouvons rien savoir. » — *Idiota de mente*
+
+## Liens avec d'autres philosophes
+- **Maître Eckhart** → précurseur direct de la mystique rhénane ; Nicolas hérite de l'**unio mystica** mais en la purgeant des accusations d'hérésie
+- **Pseudo-Denys l'Aréopagite** → théologie apophatique (négative) ; la coïncidence des opposés
+- **Proclus** → récupéré via Heimeric, la triade *monê / proodos / epistrophê*
+- **Augustin d'Hippone** → l'illumination, le *De Trinitate* (Dieu comme sphère dont le centre est partout)
+- **Thomas d'Aquin** → auteur critiqué dans *De docta ignorantia* (la raison thomiste trop confiante) mais aussi lecteur
+- **Copernic** → l'univers infini prépare l'héliocentrisme
+- **Giordano Bruno** → univers infini, pluralité des mondes
+- **Galilée** → la mathématisation de la nature
+
+## Notes personnelles
+Nicolas de Cues est l'une des figures les plus importantes et **les moins connues** de la philosophie. C'est un **penseur-frontière** :
+
+- Il est **mystique** (Dionysien, Eckhartien) — il pratique le *De visione Dei*, méditation sur un tableau vivant (« icône parlante ») qui suggère le regard de Dieu sur l'homme.
+- Il est **scientifique** avant l'heure — la mathématisation de la nature sera le programme de Galilée.
+- Il est **théologien politique** — le conciliarisme annonce Luther et les Réformes protestantes (l'Église comme assemblée).
+- Il est **philosophe du dialogue** — *De pace fidei* annonce une théologie des religions, qui sera féconde au XXe siècle.
+
+Sa devise personnelle : « *In omni re simili ratione utor* » — « J'use en toute chose d'une raison similaire » (à l'origine du rasoir d'Ockham). On peut voir en lui le **premier penseur véritablement moderne** du Nord européen.
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*

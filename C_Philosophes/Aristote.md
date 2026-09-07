@@ -1,0 +1,57 @@
+# Aristote
+
+## Biographie
+- **Naissance :** 384 av. J.-C., Stage (Macédoine)
+- **Décès :** 322 av. J.-C., Chalcis (Eubée)
+- **Contexte historique :** Apogée de la puissance macédonienne, montée de Philippe II et Alexandre
+- **Formation / Parcours :** Orphelin dès 14 ans, éduqué par son père Nicomaque (médecin du roi Amyntas). Entre à l'Académie de Platon à 17 ans, y reste 20 ans. Devient le précepteur d'Alexandre le Grand (343-340). Retour à Athènes en 335, fonde le Lycée (ou « Collège »). Mort exilé après la mort d'Alexandre.
+
+## Œuvres majeures
+| Titre | Année (estimée) | Notes |
+|---|---|---|
+| Métaphysique | ~340-320 av. J.-C. | Philosophie première : être, substance, cause, Dieu |
+| Éthique à Nicomaque | ~340 av. J.-C. | Vertu, bonheur (eudaimonia), juste milieu |
+| Politique | ~340 av. J.-C. | L'homme est un animal politique (zoon politikon) |
+| Poétique | ~335 av. J.-C. | Tragédie, catharsis, mimesis |
+| Organon (6 traités) | ~340 av. J.-C. | Logique formelle : Catégories, Analytiques, etc. |
+| Métaphysique (livre Lambda) | ~340 av. J.-C. | Moteur immobile, Dieu penseur |
+
+## Idées clés
+1. **La substance (ousia)** — Ce qui existe fondamentalement, ce n'est pas les Formes séparées (contre Platon) mais les individus concrets. Chaque être est un composé de **matière** (hylé) et de **forme** (morphé).
+2. **Les quatre causes** — Pour expliquer un être, il faut quatre réponses : cause matérielle (de quoi ?), formelle (quelle forme ?), motrice (qui/quoi l'a fait ?), finale (à quoi sert-il ?). La téléologie : la nature agit en vue d'une fin.
+3. **La vertu comme juste milieu** — L'éthique nicomachiennes : la vertu est un « juste milieu » entre deux excès (courage = entre lâcheté et témérité). Le but de la vie est l'**eudaimonia** (bonheur/floraison), atteint par l'exercice de la raison.
+4. **L'homme, animal politique (zoon politikon)** — L'homme est fait pour vivre en cité. La vie politique n'est pas un mal nécessaire mais l'accomplissement de la nature humaine.
+5. **Le moteur immobile** — Dans Métaphysique Lambda : il doit exister un premier principe qui meut sans être mû, pur acte (energeia), pensée de pensée. Identifié à Dieu par la tradition médiévale.
+
+## Courant / École philosophique
+- **Aristotélisme** (fondé par Aristote)
+- École péripatéticienne (Lycée)
+- Influence majeure sur la scolastique médiévale (Thomas d'Aquin), la philosophie islamique (Averroès, Avicenne)
+
+## Influences
+- **A l'influence de :** Platon (qu'il critique violemment : « Ami de Platon, mais plus ami la vérité »), Pythagore (mathématiques), les médecins
+- **Il a influencé :** Thomas d'Aquin, Averroès, Avicenne, la scolastique médiévale, la philosophie moderne (qui se définit souvent contre lui), les sciences naturelles
+
+## Citations marquantes
+> « L'homme est par nature un animal politique. » — Politique, I, 1
+> « La philosophie commence dans l'étonnement. » — Métaphysique, I, 2
+> « C'est l'ami de Platon, mais c'est plus ami la vérité. » — (attribué)
+> « L'éducation est amère, mais ses fruits sont doux. » — (attribué)
+> « Le bonheur dépend de nous-mêmes. » — Éthique à Nicomaque
+
+## Liens avec d'autres philosophes
+- **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
+- **Platon** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
+- **Thomas d'Aquin** → « L'Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
+- **Kant** → La notion de vertu comme juste milieu est reprise (mais transformée) dans l'éthique kantienne.
+- **Marx** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
+
+## Notes personnelles
+- Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).
+- Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent au XIXe-XXe siècle.
+- La **téléologie** (finalisme) d'Aristote — l'idée que la nature agit en vue d'une fin — a été rejetée par la science moderne (Galilée, Newton), mais est revenue en philosophie de l'écologie et de la biologie.
+- Le **juste milieu** n'est pas une moyenne arithmétique mais un « juste relatif à nous » — il varie selon les situations et les personnes.
+
+---
+*Créée le : 2026-07-25*
+*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*

@@ -1,0 +1,43 @@
+# Thomas Hobbes
+
+## Biographie
+- **Naissance :** 1588, Westport (Angleterre)
+- **Décès :** 1679, Hardwick Hall (Angleterre)
+- **Contexte historique :** Guerres de Religion, guerre civile anglaise (1642-1651), Restauration
+- **Formation / Parcours :** Formé à Oxford. Maître de chambre du prince de Galles. Exilé en France pendant la guerre civile (1640-1651). Conseiller de Charles II à la Restauration.
+
+## Œuvres majeures
+| Titre | Année | Notes |
+|---|---|---|
+| *Éléments du droit naturel et politique* | 1640-1641 | Préliminaire au Léviathan |
+| *Léviathan* | 1651 | Œuvre majeure, philosophie politique et métaphysique |
+| *De Corpore* | 1655 | Philosophie naturelle, matérialisme |
+
+## Idées clés
+1. **État de nature** — « L'homme est un loup pour l'homme » ; guerre de tous contre tous, vie « solitaire, pauvre, désagréable, brutale et courte ».
+2. **Le contrat social** — Les individus cèdent leurs droits à un souverain absolu en échange de sécurité.
+3. **Matérialisme** — Tout est mouvement corporel ; la pensée est un calcul.
+
+## Courant / École philosophique
+- **Matérialisme mécaniste** (fondation)
+- Courants associés : contratualisme, absolutisme
+
+## Influences
+- **A l'influence de :** Thucydide, Euclide (méthode géométrique)
+- **Il a influencé :** Locke, Spinoza, les penseurs libéraux (en réaction)
+
+## Citations marquantes
+> « L'homme est un loup pour l'homme. » — *Léviathan*
+> « La vie de l'homme est solitaire, pauvre, désagréable, brutale et courte. » — *Léviathan*
+
+## Liens avec d'autres philosophes
+- **Locke** → réponse (droits naturels vs absolutisme)
+- **Spinoza** → continuité (matérialisme, contrat social)
+- **Hobbes** ↔ **Aristote** → opposition (homme naturellement social vs homme naturellement politique)
+
+## Notes personnelles
+[à compléter : rapport entre Hobbes et les théories de la sécurité internationale, influence sur le réalisme politique]
+
+---
+*Créée le : 2025-07-25*
+*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*

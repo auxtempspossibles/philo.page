@@ -1,0 +1,44 @@
+# Søren Kierkegaard
+
+## Biographie
+- **Naissance :** 1813, Copenhague (Danemark)
+- **Décès :** 1855, Copenhague (Danemark)
+- **Contexte historique :** Romantisme danois, critique de l'Église luthérienne
+- **Formation / Parcours :** Étudie la théologie à Copenhague. Rompt publiquement avec sa fiancée Regine Olsen. Vit reclus à Copenhague, critique l'Église établie.
+
+## Œuvres majeures
+| Titre | Année | Notes |
+|---|---|---|
+| *Ou bien... ou bien* | 1843 | Esthétique vs éthique, Johannes de Silentio |
+| *Peur et tremblement* | 1843 | Foi comme paradoxe, sacrifice d'Isaac |
+| *Concept d'anxiété* | 1844 | Angoisse comme « vertige de la liberté » |
+| *Maladie mortelle* | 1849 | Désespoir comme maladie du moi |
+
+## Idées clés
+1. **Les trois stades de l'existence** — Esthétique (plaisir), éthique (devoir), religieux (foie)
+2. **Le saut de la foi** — La foi est un paradoxe irrationnel ; Abraham sacrifie Isaac par foi absolue.
+3. **L'angoisse (Angst)** — L'angoisse est la conscience de la liberté et des possibilités infinies.
+
+## Courant / École philosophique
+- **Existentialisme** (précurseur)
+- Courants associés : christianisme existentiel, subjectivisme
+
+## Influences
+- **A l'influence de :** Platon (dialectique), le christianisme luthérien
+- **Il a influencé :** Sartre, Camus, Buber, les existentialistes chrétiens (Marcel)
+
+## Citations marquantes
+> « La vie n'est pas un problème à résoudre, mais une réalité à vivre. » — *journal*
+> « L'angoisse est le vertige de la liberté. » — *Concept d'anxiété*
+
+## Liens avec d'autres philosophes
+- **Hegel** → critique (système vs subjectivité)
+- **Sartre** → héritier (existentialisme, liberté)
+- **Kierkegaard** ↔ **Nietzsche** → contemporains (mort de Dieu vs foi)
+
+## Notes personnelles
+[à compléter : rapport entre Kierkegaard et les thérapies existentielles, influence sur la psychiatrie]
+
+---
+*Créée le : 2025-07-25*
+*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
