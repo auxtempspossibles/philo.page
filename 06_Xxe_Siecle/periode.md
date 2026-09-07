@@ -1,0 +1,132 @@
+# XXe siècle
+
+> **Fiche de période** — contexte historique et point d'entrée vers les fiches penseurs.
+> Les fiches détaillées vivent dans [`../C_Philosophes/`](../C_Philosophes/) : pas de duplication,
+> seulement des liens (convention du projet).
+
+## Contexte historique
+
+- **Période :** 1900–2000 — de la Belle Époque à l'aube du XXIe siècle.
+- **Deux guerres mondiales** : traumatisme profond, remise en cause des valeurs européennes (progression, raison, humanité).
+- **Totalitarismes** : nazisme, stalinisme. La philosophie doit penser le mal radical et la banalité de l'obéissance.
+- **Décolonisation** : fin de l'empire colonial européen ; émergence des philosophies africaines, indiennes, latino-américaines.
+- **Guerre froide** : confrontation Est/Ouest ; philosophie analytique (Anglo-Saxonne) vs philosophie continentale (Européenne).
+- **Révolution scientifique** : relativité d'Einstein, mécanique quantique, informatique. La science remet en cause les certitudes classiques.
+- **Mouvements sociaux** : féminisme, droits civiques, Mai 68, écologie. La philosophie s'engage dans la société.
+
+## Les grandes ruptures du XXe siècle
+
+| Avant (XIXe) | Après (XXe) |
+|---|---|
+| Foi dans le progrès et la raison | **Crise de la modernité** : totalitarismes, guerres, crise du sujet |
+| Sujet rationnel universel | **Sujet situé**, incarné, historique, linguistique |
+| Philosophie comme système (Hegel) | **Philosophie critique** des limites de la pensée et du langage |
+| Métaphysique spéculative | **Phénoménologie**, **analytique**, **structuralisme** : description des structures concrètes |
+| Philosophie politique libérale | **Critique du pouvoir** : Foucault, Arendt, Habermas |
+
+## I — La phénoménologie (1900–1960)
+
+> *« À la chose même ! »* (*Zu den Sachen selbst*)
+
+La phénoménologie est le mouvement fondamental du XXe siècle : elle refuse de spéculer sur l'être en général et se concentre sur **l'expérience vécue** — comment les choses nous apparaissent avant toute théorie.
+
+| Philosophe | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Edmund Husserl** | 1859–1938 | [C_Philosophes/Husserl.md](../C_Philosophes/Husserl.md) | Fondateur ; intentionnalité, réduction phénoménologique, monde vécu |
+| **Martin Heidegger** | 1889–1976 | [C_Philosophes/Heidegger.md](../C_Philosophes/Heidegger.md) | Être et Temps ; Dasein, temporalité, question de l'Être |
+| **Maurice Merleau-Ponty** | 1908–1961 | [C_Philosophes/Merleau-Ponty.md](../C_Philosophes/Merleau-Ponty.md) | Phénoménologie de la perception ; corps vécu, chair du monde |
+
+### Le débat central : conscience vs Être
+
+| Penseur | Question centrale | Méthode |
+|---|---|---|
+| **Husserl** | Comment la conscience vise-t-elle les objets ? | Réduction phénoménologique (epoché) |
+| **Heidegger** | Qu'est-ce que l'Être ? | Herméneutique de l'être-là (Dasein) |
+| **Merleau-Ponty** | Comment le corps habite-t-il le monde ? | Phénoménologie corporelle, chair |
+
+## II — L'existentialisme français (1930–1970)
+
+> *« L'existence précède l'essence. »* (Sartre)
+
+L'existentialisme est la philosophie de la **liberté** et de la **responsabilité**. Il naît dans le contexte des deux guerres mondiales : face à l'absurde du monde, l'homme doit se créer par ses choix.
+
+| Philosophe | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Jean-Paul Sartre** | 1905–1980 | [C_Philosophes/Sartre.md](../C_Philosophes/Sartre.md) | L'Être et le Néant ; liberté, mauvaise foi, pour-soi/en-soi |
+| **Simone de Beauvoir** | 1908–1986 | [C_Philosophes/Simone_de_Beauvoir.md](../C_Philosophes/Simone_de_Beauvoir.md) | Le Deuxième Sexe ; altérité, situation, éthique de l'ambiguïté |
+| **Albert Camus** | 1913–1960 | [C_Philosophes/Camus.md](../C_Philosophes/Camus.md) | L'Étranger ; absurde, révolte, solidarité |
+
+### Le débat central : liberté vs situation
+
+| Penseur | Position |
+|---|---|
+| **Sartre** | Liberté absolue : l'homme est « condamné à être libre ». La situation n'est pas une excuse. |
+| **Beauvoir** | Liberté située : la liberté s'exerce toujours dans des situations concrètes (femme, vieillesse). |
+
+## III — La philosophie analytique (1900–2000)
+
+> *« Ce dont on ne peut parler, il faut en taire. »* (Wittgenstein)
+
+La philosophie analytique est dominante dans le monde anglo-saxon. Elle se concentre sur la **logique**, le **langage** et les **sciences naturelles**. Contre la métaphysique spéculative, elle propose une description rigoureuse des structures du langage.
+
+| Philosophe | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Ludwig Wittgenstein** | 1889–1951 | [C_Philosophes/Wittgenstein.md](../C_Philosophes/Wittgenstein.md) | Tractatus ; jeux de langage, limites du langage |
+| **Bertrand Russell** | 1872–1970 | [C_Philosophes/Russell.md](../C_Philosophes/Russell.md) | Théorie des descriptions, logique, pacifisme |
+| **John Rawls** | 1921–2002 | [C_Philosophes/Rawls.md](../C_Philosophes/Rawls.md) | Théorie de la justice ; voile d'ignorance, justice comme équité |
+
+### Le débat central : langage vs expérience
+
+| Penseur | Question centrale |
+|---|---|
+| **Wittgenstein** | Comment le langage structure-t-il notre pensée ? |
+| **Rawls** | Quelles institutions sont justes dans une société pluraliste ? |
+
+## IV — La philosophie politique et morale (1950–2000)
+
+> *« La liberté est la plus noble des biens terrestres. »* (Arendt)
+
+Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confrontée aux totalitarismes, à la guerre froide et aux mouvements de libération.
+
+| Philosophe | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Hannah Arendt** | 1906–1975 | [C_Philosophes/Hannah_Arendt.md](../C_Philosophes/Hannah_Arendt.md) | Banalité du mal, espace public, pluralité |
+| **Michel Foucault** | 1926–1984 | [C_Philosophes/Foucault.md](../C_Philosophes/Foucault.md) | Pouvoir/savoir, biopolitique, dispositifs |
+
+### Le débat central : pouvoir vs liberté
+
+| Penseur | Question centrale |
+|---|---|
+| **Arendt** | Comment préserver l'espace public face au totalitarisme ? |
+| **Foucault** | Comment le pouvoir produit-il des sujets et du savoir ? |
+
+## Avant / Après
+
+- **Avant :** XIXe siècle ([`../05_XIXe_Siecle/periode.md`](../05_XIXe_Siecle/periode.md)). Le XXe hérite de Marx (critique), Nietzsche (décadence), Kierkegaard (angoisse), Brentano (intentionnalité).
+- **Après :** XXIe siècle — Postmodernisme, bioéthique, philosophie de l'information ([`../07_Contemporain/`](../07_Contemporain/)). Le XXe fournit le matériau critique (phénoménologie, existentialisme, analytique) et les questions ouvertes (pouvoir, liberté, langage).
+
+## Les grandes ruptures
+
+| Avant (XIXe) | Après (XXe) |
+|---|---|
+| Foi dans la raison universelle | **Crise de la modernité** : totalitarismes, guerres, crise du sujet |
+| Sujet rationnel abstrait | Sujet **incarné**, situé, linguistique, historique |
+| Philosophie comme système (Hegel) | **Philosophie critique** des limites de la pensée et du langage |
+| Métaphysique spéculative | **Phénoménologie**, **analytique**, **structuralisme** : description des structures concrètes |
+| Philosophie politique libérale | **Critique du pouvoir** : Foucault, Arendt, Habermas |
+
+## À compléter (Prochaines étapes)
+
+- [ ] Fiche Jacques Derrida dans `C_Philosophes/` (déconstruction)
+- [ ] Fische Gilles Deleuze dans `C_Philosophes/` (poststructuralisme)
+- [ ] Fiche Jürgen Habermas dans `C_Philosophes/` (théorie de l'agir communicatif)
+- [ ] Fiche Jacques Lacan dans `C_Philosophes/` (psychanalyse, langage)
+- [ ] Lien vers `B_Disciplines/Phenomenologie/` — Husserl, Heidegger, Merleau-Ponty
+- [ ] Lien vers `B_Disciplines/Existentialisme/` — Sartre, Beauvoir, Camus
+- [ ] Lien vers `E_Concepts/Liberte/` — concept central du XXe
+- [ ] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt
+- [ ] Lien vers `E_Concepts/Langage/` — Wittgenstein, Derrida
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauphase : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
