@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Le Monde comme volonté et comme représentation* | 1818 | Œuvre majeure, metaphysique de la volonté |
+| *Le Monde comme volonté et comme représentation* | 1819 (1re éd., parue fin 1818) | Œuvre majeure, metaphysique de la volonté |
 | *Parerga et Paralipomena* | 1851 | Aphorismes, essai sur le pessimisme |
 | *Sur la liberté de la volonté* | 1839 | Complément au Monde comme volonté et représentation |
 
@@ -27,8 +27,8 @@
 - **Il a influencé :** Nietzsche, Wagner, Freud, Tolstoï
 
 ## Citations marquantes
-> « La vie n'est pas une affaire qui ne vaut pas la peine d'être faite. » — *Parerga et Paralipomena*
-> « L'art est la rédemption de la souffrance. » — *Le Monde comme volonté et représentation*
+> « La vie de l'homme oscille, comme un pendule, entre la douleur et l'ennui. » — *Le Monde comme volonté et comme représentation*
+> [Paraphrase, non citation littérale] La contemplation esthétique (surtout musicale) suspend temporairement la servitude de la volonté — doctrine du livre III du *Monde*.
 
 ## Liens avec d'autres philosophes
 - **Kant** → héritier (chose en soi = volonté)

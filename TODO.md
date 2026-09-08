@@ -1,7 +1,7 @@
 # TODO — Projet Philo
 
 > File de travail du projet. À mettre à jour au fur et à mesure de l'avancement.
-> Dernière mise à jour : 2026-09-06 (XIXe siècle complété : 10 fiches + periode.md)
+> Dernière mise à jour : 2026-09-07 (05 bouclé : 4 notes de courants, 12 fiches créées incl. T.H. Green et Bakunine, 6 notes B/E, vérifications SEP + corrections)
 
 ## 🎯 Objectif du projet
 
@@ -18,12 +18,12 @@ ordre alphabétique).
 | Zone | Statut |
 |---|---|
 | `README.md` (index / structure) | ✅ Complet |
-| `C_Philosophes/` (par penseur) | ✅ ~58 fiches remplies (Antiquité → XIXe : Platon, Socrate, Aristote, Plotin, Augustin, Thomas d'Aquin, Anselme, Ockham, Pétrarque, Cues, Ficin, Pic, Érasme, More, Machiavel, Montaigne, Bruno, Galilée, Descartes, Pascal, Leibniz, Malebranche, Spinoza, Hobbes, Locke, Berkeley, Hume, Kant, Montesquieu, Voltaire, Diderot, d'Alembert, Condillac, Helvétius, Vico, Rousseau, Hegel, Fichte, Schelling, Comte, J.S. Mill, Tocqueville, Feuerbach, Proudhon, Taine, Brentano, Marx, Nietzsche, Kierkegaard, Schopenhauer, Heidegger, Beauvoir, Arendt, Foucault…) |
+| `C_Philosophes/` (par penseur) | ✅ ~75 fiches remplies (Antiquité → XIXe : Platon, Socrate, Aristote, Plotin, Augustin, Thomas d'Aquin, Anselme, Ockham, Pétrarque, Cues, Ficin, Pic, Érasme, More, Machiavel, Montaigne, Bruno, Galilée, Descartes, Pascal, Leibniz, Malebranche, Spinoza, Hobbes, Locke, Berkeley, Hume, Kant, Montesquieu, Voltaire, Diderot, d'Alembert, Condillac, Helvétius, Vico, Rousseau, Hegel, Fichte, Schelling, Comte, J.S. Mill, Tocqueville, Feuerbach, Proudhon, Taine, Brentano, Marx, Nietzsche, Kierkegaard, Schopenhauer, Heidegger, Beauvoir, Arendt, Foucault, Engels, Saint-Simon, Fourier, Owen, Spencer, Renan, James, Peirce, Renouvier, Soloviev…) |
 | `A_Grege_Traditions/` (traditions) | 🟡 Partiel — seulement Chinoise (Confucius, Laozi) et Indienne (Siddhartha_Gautama) |
 | Dossiers chronologiques `01`→`07` | 🟡 Partiel — Antiquité ✅, Moyen Âge ✅, Renaissance ✅, Modernité ✅, XIXe ✅ ; reste XXe, Contemporain |
-| `B_Disciplines/` (matières) | ⬔ Vides |
+| `B_Disciplines/` (matières) | 🟡 Partiel — Philosophie_Politique, Existentialisme (angle XIXe) |
 | `D_Oeuvres/` (par livre) | ⬔ Vides |
-| `E_Concepts/` (par concept) | ⬔ Vides |
+| `E_Concepts/` (par concept) | 🟡 Partiel — Histoire, Dialectique, Alienation, Progres (angle XIXe) |
 | `F_Auteurs_Contemporains/` | ⬔ Vides |
 
 ---
@@ -42,8 +42,8 @@ sur les dossiers `notes/`, `textes/`, `commentaires/`.
 - [x] **`03_Renaissance/`** ✅ — fiche de période + 10 fiches philosophes créées le 2026-09-06 : Pétrarque, Nicolas de Cues, Marsile Ficin, Pic de la Mirandole, Érasme, Thomas More, Machiavel, Montaigne, Giordano Bruno, Galilée. Structure : `Humanisme/`, `Philosophie_Politique/`, `Science/`.
   - Reste à compléter (cf. `03_Renaissance/periode.md`) : Jean Bodin, Francis Bacon, Pietro Pomponazzi, Petrus Ramus, Guillaume Budé, Leonardo Bruni, Lorenzo Valla.
 - [x] **`04_Modernite/`** ✅ — fiche de période + 10 fiches philosophes créées le 2026-09-06 : Pascal, Leibniz, Malebranche, Montesquieu, Voltaire, Diderot, D'Alembert, Condillac, Helvétius, Vico. Fiches existantes complétées (référencées dans periode.md) : Descartes, Spinoza, Hobbes, Locke, Berkeley, Hume, Kant, Rousseau. Sous-dossiers : `Rationalisme/`, `Empirisme/`, `Lumieres/`.
-- [x] **`05_XIXe_Siecle/`** ✅ — fiche de période + 10 fiches philosophes créées le 2026-09-06 : Hegel, Fichte, Schelling, Comte, John Stuart Mill, Tocqueville, Feuerbach, Proudhon, Taine, Brentano. Fiches préexistantes référencées : Marx ✅, Nietzsche ✅, Kierkegaard ✅, Schopenhauer ✅. Sous-dossiers : `Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`.
-  - Reste à compléter (cf. `05_XIXe_Siecle/periode.md`) : Engels, Saint-Simon, Fourier, Owen, Spencer, Renan, Renouvier, Soloviev, T.H. Green, William James, Peirce.
+- [x] **`05_XIXe_Siecle/`** ✅ — bouclé le 2026-09-07 : fiche de période, 4 notes de courants (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`), 12 fiches créées (Engels, Saint-Simon, Fourier, Owen, Spencer, Renan, James, Peirce, Renouvier, Soloviev, **T.H. Green**, **Mikhail Bakunine**), 6 notes transversales (`B_Disciplines/Philosophie_Politique/`, `B_Disciplines/Existentialisme/`, `E_Concepts/Histoire/`, `Dialectique/`, `Alienation/`, `Progres/`), corrections (citation Kierkegaard apocryphe retirée, Silentio réattribué, titres uniformisés, typos).
+  - Reste : lier les fiches vers `D_Oeuvres/` (priorité 4) — dossier encore vide.
 - [ ] **`06_Xxe_Siecle/`** — Phénoménologie (Heidegger, Husserl), Existentialisme (Beauvoir, Sartre), Analytique
 - [ ] **`07_Contemporain/`** — Philosophie du XXIe siècle
 
@@ -65,9 +65,9 @@ Créer `B_Disciplines/` avec un sous-dossier par matière :
 - [ ] `Ethique/` — Morale, bien, vertu
 - [ ] `Logique/` — Raisonnement, validité
 - [ ] `Esthetique/` — Beauté, art, jugement
-- [ ] `Philosophie_Political/` — Justice, pouvoir, État
+- [x] `Philosophie_Politique/` — Justice, pouvoir, État (note créée, angle XIXe : Marx, Tocqueville)
 - [ ] `Philosophie_de_lEsprit/` — Conscience, mental, corps
-- [ ] `Existentialisme/` — Existence, liberté, sens
+- [x] `Existentialisme/` — Existence, liberté, sens (note créée, angle XIXe : Kierkegaard)
 - [ ] `Phenomenologie/` — Conscience, perception, intentionnalité
 
 ## 🟢 Priorité 4 — Œuvres (par livre / texte)
@@ -84,6 +84,7 @@ Créer `D_Oeuvres/` avec un sous-dossier par texte célèbre :
 Créer `E_Concepts/` avec un sous-dossier par concept :
 
 - [ ] `Liberte/`, `Connaissance/`, `Justice/`, `Être/`, `Vérité/`, `Bien/`, `Raison/`…
+- [x] `Histoire/`, `Dialectique/`, `Alienation/`, `Progres/` (notes créées, angle XIXe)
 
 ## 🟣 Priorité 6 — Auteurs contemporains
 

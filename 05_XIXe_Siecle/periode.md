@@ -38,25 +38,29 @@ Le XIXe siècle est l'âge de la **philosophie de l'histoire** : Hegel, Marx, To
 
 > *Réaction à Kant et au criticisme : la subjectivité ne suffit pas, il faut penser l'absolu.*
 
-L'idéalisme allemand est l'**apogée de la philosophie classique allemande**. Il naît avec Kant (qui le prépare) et se déploie avec Fichte, Schelling, Hegel. Le **savoir absolu** (Hegel) est le programme : la philosophie doit penser le **Tout** comme un système.
+L'idéalisme allemand est l'**apogée de la philosophie classique allemande**. Il naît avec Kant (qui en pose les bases critiques) et se déploie par une tentative de résolution des contradictions du criticisme : si le sujet est limité par les catégories, comment peut-il atteindre l'Absolu ou la Vérité totale ? La réponse sera de faire de la pensée (ou de l'Esprit) le principe même de la réalité.
+
+### Les trois étapes du mouvement
+
+Le passage de l'un à l'autre marque l'évolution de la pensée vers une totalité systémique.
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Johann Gottlieb Fichte** | 1762–1814 | [C_Philosophes/Fichte.md](../C_Philosophes/Fichte.md) | Idéalisme subjectif ; *Tathandlung* (acte originaire) ; science de la liberté |
-| **Friedrich Wilhelm Joseph Schelling** | 1775–1854 | [C_Philosophes/Schelling.md](../C_Philosophes/Schelling.md) | Philosophie de la nature ; identité absolue ; philosophie de l'art |
-| **Georg Wilhelm Friedrich Hegel** | 1770–1831 | [C_Philosophes/Hegel.md](../C_Philosophes/Hegel.md) | Idéalisme absolu ; dialectique ; *Phénoménologie de l'esprit* ; esprit objectif |
+| **Johann Gottlieb Fichte** | 1762–1814 | [C_Philosophes/Fichte.md](../C_Philosophes/Fichte.md) | **Idéalisme subjectif** : Le "Moi" est l'acte originaire qui pose le monde. La liberté est la base de toute réalité. |
+| **Friedrich Wilhelm Joseph Schelling** | 1775–1854 | [C_Philosophes/Schelling.md](../C_Philosophes/Schelling.md) | **Idéalisme de l'Identité** : La Nature et l'Esprit sont une seule et même force. La philosophie de la Nature est le miroir de l'Esprit. |
+| **Georg Wilhelm Friedrich Hegel** | 1770–1831 | [C_Philosophes/Hegel.md](../C_Philosophes/Hegel.md) | **Idéalisme absolu** : L'Esprit se déploie dans l'histoire. La réalité est le processus de la Raison qui se reconnaît elle-même. |
 
-### Le débat central : la dialectique
+### Le moteur : La Dialectique
 
-L'idéalisme allemand invente la **dialectique** comme méthode. La pensée procède par **thèse, antithèse, synthèse** (le « triade » hégélien) :
+L'idéalisme allemand invente la **dialectique** comme méthode de mouvement. La pensée ne procède pas par des vérités statiques, mais par une tension entre des contraires qui se résout dans un mouvement ascendant.
 
-| Étape | Description | Exemple |
+| Étape | Description | Exemple (Logique de l'Esprit) |
 |---|---|---|
-| **Thèse** | Position affirmative | L'**être pur** (Hegel, *Logique*) |
-| **Antithèse** | Négation de la thèse | Le **néant** (l'être pur et le néant sont la même chose) |
-| **Synthèse** | Médiation des deux | Le **devenir** (l'unité de l'être et du néant) |
+| **Thèse** | Position affirmative, l'être en soi. | L'**Être** (l'idée pure) |
+| **Antithèse** | La négation, le conflit, l'altérité. | Le **Néant** (la rencontre avec l'autre/le fini) |
+| **Synthèse** | La médiation, le dépassement (*Aufhebung*). | Le **Devenir** (l'unité de l'être et du néant) |
 
-La dialectique hégélienne inspire Marx (qui la « renverse » et la met sur ses pieds matérialistes) et, à travers lui, la philosophie du XXe siècle (Lukács, Gramsci, Althusser, l'école de Francfort).
+Ce mouvement n'est pas un simple jeu logique ; il est le moteur de l'Histoire. Pour les idéalistes, l'histoire humaine est le déploiement de cet Esprit qui cherche à atteindre la conscience de soi totale.
 
 ## II — Le Positivisme (1830–1900)
 
@@ -83,7 +87,7 @@ Le positivisme est la doctrine selon laquelle la science **positive** (empirique
 
 > *« Le plus grand bonheur du plus grand nombre »* (Bentham).
 
-L'utilitarisme fait du **plaisir** (ou de l'absence de douleur) le critère moral et politique. Bentham en est le fondateur (XVIIIe), John Stuart Mill (XIXe) en est l'héritier critique.
+L'utilitarisme fait du **plaisir** (ou de l'absence de douleur) le critère moral et politique. Bentham en est le fondateur (XVIIIe), John Stuart Mill en est l'héritier critique.
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
@@ -107,7 +111,7 @@ Le XIXe siècle voit l'émergence du **socialisme** comme philosophie politique 
 | **Pierre-Joseph Proudhon** | 1809–1865 | [C_Philosophes/Proudhon.md](../C_Philosophes/Proudhon.md) | *Qu'est-ce que la propriété ?* ; mutuellisme ; « la propriété, c'est le vol » |
 | **Karl Marx** | 1818–1883 | [C_Philosophes/Karl_Marx.md](../C_Philosophes/Karl_Marx.md) | *Le Capital* ; matérialisme historique ; critique de l'économie politique |
 | **Friedrich Engels** | 1820–1895 | — | *Anti-Dühring* ; *Socialisme utopique et socialisme scientifique* |
-| **Mikhail Bakounine** | 1814–1876 | — | Anarchisme ; opposition à Marx dans l'AIT |
+| **Mikhail Bakounine** | 1814–1876 | [C_Philosophes/Mikhail_Bakunin.md](../C_Philosophes/Mikhail_Bakunin.md) | Anarchisme ; opposition à Marx dans l'AIT |
 
 ## V — Le pessimisme (Schopenhauer)
 
@@ -123,7 +127,7 @@ Schopenhauer est **à part** : c'est un **anti-hégélien**, un lecteur de Boudd
 
 > *« La subjectivité est la vérité »* (Kierkegaard).
 
-Kierkegaard est l'**inventeur** de l'existentialisme (avant Sartre, Heidegger). Il s'oppose à Hegel en insistant sur la **subjectivité**, l'**angoisse**, le **saut** (parallèle au pari pascalien), l'**unicité** de l'individu.
+Kierkegaard est l'**inventeur** de l'existentialisme (avant Sartre, Heidegger). Il s'oppose à Hegel en insistant sur la **subjectivité**, l'**angoisse**, le **saut** (parallèle au pari pascalien).
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
@@ -143,7 +147,7 @@ Le XIXe siècle voit la **philosophie politique** confrontée à la **démocrati
 
 > *« Tout phénomène psychique contient en lui quelque chose qui est objet, une intention »* (Brentano).
 
-À la fin du XIXe, la **phénoménologie** prépare le XXe siècle. Brentano, en critiquant le psychologisme et en introduisant l'**intentionnalité**, ouvre la voie à Husserl, Meinong, Twardowski, puis à Heidegger et Sartre.
+À la fin du XIX, la **phénoménologie** prépare le XXe siècle. Brentano, en critiquant le psychologisme et en introduisant l'**intentionnalité**, ouvre la voie à Husserl, Meinong, Twardowski, puis à Heidegger et Sartre.
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
@@ -166,24 +170,26 @@ Le XIXe siècle voit la **philosophie politique** confrontée à la **démocrati
 
 ## À compléter
 
-- [ ] Fiche Friedrich Engels dans `C_Philosophes/`
-- [ ] Fiche Saint-Simon dans `C_Philosophes/`
-- [ ] Fiche Charles Fourier dans `C_Philosophes/`
-- [ ] Fiche John Stuart Mill (fiche manquante — à créer)
-- [ ] Fiche Robert Owen dans `C_Philosophes/`
+- [x] Fiche Friedrich Engels dans `C_Philosophes/`
+- [x] Fiche Saint-Simon dans `C_Philosophes/`
+- [x] Fiche Charles Fourier dans `C_Philosophes/`
+- [x] Fiche John Stuart Mill (fiche manquante — à créer)
+- [x] Fiche Robert Owen dans `C_Philosophes/`
 - [ ] Fiche Auguste Rodin (n'est pas philosophe) — à éviter
-- [ ] Fiche William James (1842-1910) dans `C_Philosophes/` (transition XIXe-XXe, pragmatisme)
-- [ ] Fiche Charles Sanders Peirce (1839-1914) dans `C_Philosophes/` (pragmatisme)
-- [ ] Fiche Herbert Spencer (1820-1903) dans `C_Philosophes/`
-- [ ] Fiche Ernest Renan (1823-1892) dans `C_Philosophes/`
-- [ ] Fiche Charles Renouvier (1815-1903) dans `C_Philosophes/` (philosophie française)
-- [ ] Fiche Vladimir Soloviev (1853-1900) dans `C_Philosophes/` (philosophie russe)
-- [ ] Lien vers `B_Disciplines/Philosophie_Politique/` — Marx, Tocqueville
-- [ ] Lien vers `B_Disciplines/Existentialisme/` — Kierkegaard
-- [ ] Lien vers `E_Concepts/Histoire/` — concept central du XIXe
-- [ ] Lien vers `E_Concepts/Dialectique/` — Hegel, Marx
-- [ ] Lien vers `E_Concepts/Alienation/` — Marx, Hegel
-- [ ] Lien vers `E_Concepts/Progres/` — Comte, Mill, Spencer
+- [x] Fiche William James (1842-1910) dans `C_Philosophes/` (transition XIXe-XXe, pragmatisme)
+- [x] Fiche Charles Sanders Peirce (1839-1914) dans `C_Philosophes/` (pragmatisme)
+- [x] Fiche Herbert Spencer (1820-1903) dans `C_Philosophes/`
+- [x] Fiche Ernest Renan (1823-1892) dans `C_Philosophes/`
+- [x] Fiche Charles Renouvier (1815-1903) dans `C_Philosophes/` (philosophie française)
+- [x] Fiche Vladimir Soloviev (1853-1900) dans `C_Philosophes/` (philosophie russe)
+- [x] Lien vers [`B_Disciplines/Philosophie_Politique/`](../B_Disciplines/Philosophie_Politique/) — Marx, Tocqueville
+- [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/) — Kierkegaard
+- [x] Lien vers [`E_Concepts/Histoire/`](../E_Concepts/Histoire/) — concept central du XIXe
+- [x] Lien vers [`E_Concepts/Dialectique/`](../E_Concepts/Dialectique/) — Hegel, Marx
+- [x] Lien vers [`E_Concepts/Alienation/`](../E_Concepts/Alienation/) — Marx, Hegel
+- [x] Lien vers [`E_Concepts/Progres/`](../E_Concepts/Progres/) — Comte, Mill, Spencer
+- [x] Fiche Thomas Hill Green (néo-hégélien) dans `C_Philosophes/` (+ lien [[05_XIXe_Siecle/Idealisme/Idealisme|idéalisme britannique]])
+- [x] Fiche Mikhail Bakounine dans `C_Philosophes/` + lien §IV + checklist
 
 ---
 *Créée le : 2026-09-06*

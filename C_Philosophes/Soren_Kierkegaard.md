@@ -9,13 +9,13 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Ou bien... ou bien* | 1843 | Esthétique vs éthique, Johannes de Silentio |
-| *Peur et tremblement* | 1843 | Foi comme paradoxe, sacrifice d'Isaac |
-| *Concept d'anxiété* | 1844 | Angoisse comme « vertige de la liberté » |
+| *Ou bien… ou bien* | 1843 | Esthétique vs éthique |
+| *Crainte et tremblement* | 1843 | Foi comme paradoxe, sacrifice d'Isaac (signé Johannes de Silentio) |
+| *Le concept de l'angoisse* | 1844 | Angoisse comme « vertige de la liberté » |
 | *Maladie mortelle* | 1849 | Désespoir comme maladie du moi |
 
 ## Idées clés
-1. **Les trois stades de l'existence** — Esthétique (plaisir), éthique (devoir), religieux (foie)
+1. **Les trois stades de l'existence** — Esthétique (plaisir), éthique (devoir), religieux (foi)
 2. **Le saut de la foi** — La foi est un paradoxe irrationnel ; Abraham sacrifie Isaac par foi absolue.
 3. **L'angoisse (Angst)** — L'angoisse est la conscience de la liberté et des possibilités infinies.
 
@@ -28,8 +28,7 @@
 - **Il a influencé :** Sartre, Camus, Buber, les existentialistes chrétiens (Marcel)
 
 ## Citations marquantes
-> « La vie n'est pas un problème à résoudre, mais une réalité à vivre. » — *journal*
-> « L'angoisse est le vertige de la liberté. » — *Concept d'anxiété*
+> « L'angoisse est le vertige de la liberté. » — *Le concept de l'angoisse*
 
 ## Liens avec d'autres philosophes
 - **Hegel** → critique (système vs subjectivité)
