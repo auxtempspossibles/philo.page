@@ -8,7 +8,7 @@
   - Étudie la philosophie à Alexandrie chez **Ammonios Saccas** pendant 11 ans.
   - À 38 ans, suit l'armée de l'empereur Gordien III en Perse pour découvrir la philosophie orientale (expédition ratée).
   - S'installe à **Rome** en 245 et enseigne la philosophie pendant 26 ans.
-  - Ses enseignement sont consignés et organisés par son disciple **Porphyre**, qui les publie sous le titre *Ennéades* (six groupes de neuf traités).
+  - Ses enseignements sont consignés et organisés par son disciple **Porphyre**, qui les publie sous le titre *Ennéades* (six groupes de neuf traités).
 
 ## Œuvres majeures
 | Titre | Date (approx.) | Notes |
@@ -43,12 +43,12 @@
 - **Aristote** → intégré dans le système plotinien (notamment la *Métaphysique*) mais subordonné à Platon.
 - **Ammonios Saccas** → son maître qui lui ouvrit la voie du néoplatonisme.
 - **Porphyre** → disciple direct, éditeur des *Ennéades*, transmetteur de la doctrine.
-- **Augustin d'Hippone** → le plus grand lecteur latin de Plotin ;的大量 concepts plotiniens se retrouvent chez Augustin (lumière, descente/retour de l'âme, péché comme privation).
+- **Augustin d'Hippone** → le plus grand lecteur latin de Plotin ; de nombreux concepts plotiniens se retrouvent chez Augustin (lumière, descente/retour de l'âme, péché comme privation).
 - **Proclus** → le développe en système (« le Diadoque », celui qui reçoit la succession).
 
 ## Notes personnelles
 
-- Plotin est souvent considéré comme **le philosophe antique le plus influential** sur la philosophie médiévale et moderne, précisément parce qu'il constitue le pont entre la pensée antique et les trois monothéismes.
+- Plotin est souvent considéré comme **le philosophe antique le plus influent** sur la philosophie médiévale et moderne, précisément parce qu'il constitue le pont entre la pensée antique et les trois monothéismes.
 - La fiche de période ([`01_Antiquite/Neoplatonisme/periode.md`](../01_Antiquite/Neoplatonisme/periode.md)) place Plotin dans l'enchaînement chronologique des écoles hellénistiques au Moyen Âge.
 - Lire aussi : Augustin ([`Augustin_d_Hippone.md`](./Augustin_d_Hippone.md)) pour la transmission au christianisme latin.
 

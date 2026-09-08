@@ -4,7 +4,7 @@
 - **Naissance :** vers 470 av. J.-C., Athènes (dème d'Alopeke)
 - **Décès :** 399 av. J.-C., Athènes (exécuté par la ciguë)
 - **Contexte historique :** Guerre du Péloponnèse (431-404), défaite d'Athènes contre Sparte, régime des Trente (oligarchie pro-spartiate), restauration de la démocratie
-- **Formation / Parcours :** Fils d'un sculpteur (Sophronisque) et d'une sage-femme (Phénarète). Sert comme hoplite (cavalier) dans plusieurs campagnes. Ne laisse aucun écrit. Enseigne sur l'Agora, attirant une jeunesse nombreuse (dont Alcibiade, Critias). Jugé pour « corrompre la jeunesse » et « ne pas reconnaître les dieux de l'État », condamné à mort.
+- **Formation / Parcours :** Fils d'un sculpteur (Sophronisque) et d'une sage-femme (Phénarète). Sert comme hoplite (fantassin lourdement armé) dans plusieurs campagnes (Potidée, Délion, Amphipolis). Ne laisse aucun écrit. Enseigne sur l'Agora, attirant une jeunesse nombreuse (dont Alcibiade, Critias). Jugé pour « corrompre la jeunesse » et « ne pas reconnaître les dieux de l'État », condamné à mort.
 
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
@@ -12,7 +12,7 @@
 | (Aucun écrit de sa main) | — | Connu uniquement par ses disciples et contemporains |
 | Dialogues de Platon | ~399-347 av. J.-C. | Source principale (Apologie, Criton, Phédon, La République…) |
 | Les Nuées d'Aristophane | 423 av. J.-C. | Satire de Socrate (comédie) |
-| Mémorables de Xénophon | ~390 av. J.-C. | Autre source importante, portrait plus « conventionnel » |
+| Mémorables de Xénophon | ~370–355 av. J.-C. (datation incertaine) | Autre source importante, portrait plus « conventionnel » |
 
 ## Idées clés
 1. **La méthode socratique (maïeutique)** — Socrate se présente comme « accoucheur d'âmes » (maïeutique) : il ne donne pas de réponses mais fait accoucher ses interlocuteurs de leurs propres contradictions. La **elenchos** (examen) par questions-réponses vise à faire émerger la vérité.
@@ -22,7 +22,7 @@
 5. **L'obéissance à la conscience** — Même condamné à mort, Socrate refuse de s'évader (Criton) : il obéit à sa conscience et aux lois de la cité, même si elles l'injustement. « Il vaut mieux subir l'injustice que la commettre. »
 
 ## Courant / École philosophique
-- **Socratisme** (courant des « petits socratiques » : Antisthène, Aristippe de Cyrène, Élidien)
+- **Socratisme** (courant des « petits socratiques » : Antisthène, Aristippe de Cyrène, les Élidiens)
 - Influence centrale sur le platonisme et toute la philosophie occidentale
 
 ## Influences

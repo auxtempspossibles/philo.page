@@ -46,7 +46,7 @@ En dessous de l'Âme : la **matière**, privation de forme, « bout de la chaîn
 Le néoplatonisme est le **pont** entre la philosophie antique et les trois grandes religions monothéistes :
 
 - **Christianisme** : Augustin d'Hippone (cf. [`../../C_Philosophes/Augustin_d_Hippone.md`](../../C_Philosophes/Augustin_d_Hippone.md)) lit Plotin et le convertit en théologie trinitaire. Augustin est le pont direct vers le Moyen Âge (cf. [`../../02_Moyen_Age/periode.md`](../../02_Moyen_Age/periode.md)).
-- **Islam** : Al-Farabi, Avicenne, Algazel dialoguent avec le néoplatonisme (le « Plotin arabe » du *Kitâb al-Shifâ'*).
+- **Islam** : Al-Farabi, Avicenne, Algazel dialoguent avec le néoplatonisme (le « Plotin arabe » — la *Théologie d'Aristote*, œuvre pseudo-aristotélicienne composée de paraphrases des *Ennéades* de Plotin).
 - **Judaïsme** : Philon d'Alexandrie avait déjà amorcé la synthèse ; Maïmonide la poursuit.
 
 ## Avant / Après

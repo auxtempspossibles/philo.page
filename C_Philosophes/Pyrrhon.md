@@ -4,13 +4,14 @@
 - **Naissance :** ~360 av. J.-C., Élis (Grèce)
 - **Décès :** ~270 av. J.-C., Athènes (Grèce)
 - **Contexte historique :** Période hellénistique, pluralisme intellectuel
-- **Formation / Parcours :** Peu de choses sur sa vie. Socrate le cite comme un philosophe remarquable. Son œuvre est connue principalement par Sextus Empiricus.
+- **Formation / Parcours :** Peu de choses sur sa vie. Il accompagna Alexandre le Grand dans son expédition en Inde, où il aurait rencontré les « gymnosophistes ». D'après Diogène Laërce, il n'a **rien écrit** ; sa pensée est connue principalement par les témoignages de son disciple Timon de Phlionte et de Sextus Empiricus (bien postérieur, IIIe s. apr. J.-C.).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Sur les perceptions* | ~300 av. J.-C. | Traité sceptique (seuls des fragments subsistent) |
-| *Sur les critères* | ~300 av. J.-C. | Épistémologie sceptique (fragments) |
+| (Aucun écrit de sa main) | — | Diogène Laërce (IX, 102) rapporte que Pyrrhon n'a rien écrit |
+| *Sur les opinions* (attribué à Timon) | ~300 av. J.-C. | Silloi (satires en vers) de son disciple Timon de Phlionte |
+| Œuvres de Sextus Empiricus | IIIe s. apr. J.-C. | *Esquisses pyrrhoniennes*, *Contre les dogmatiques* — principale source |
 
 ## Idées clés
 1. **L'épochè (suspension du jugement)** — Face à l'égalité de force des arguments opposés (isosthénie), le sceptique suspend son jugement.
@@ -22,8 +23,8 @@
 - Courants associés : empirisme, scepticisme académique
 
 ## Influences
-- **A l'influence de :** Timon de Phlionte, Sextus Empiricus (transmission)
-- **Il a influencé :** Montaigne, Pascal, les philosophes des Lumières
+- **A l'influence de :** Démocrite (dont les doutes sur la connaissance sensible l'auraient marqué), les gymnosophistes indiens (rencontrés lors de l'expédition d'Alexandre)
+- **Il a influencé :** Timon de Phlionte (son disciple, qui transmit son enseignement), Sextus Empiricus, Montaigne, Pascal, les philosophes des Lumières
 
 ## Citations marquantes
 > « Je ne détermine rien. » — *fragments*

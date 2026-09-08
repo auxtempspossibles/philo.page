@@ -4,7 +4,7 @@
 - **Naissance :** 354, Tagaste (Numidie, actuelle Algérie)
 - **Décès :** 430, Hippone (Afrique du Nord)
 - **Contexte historique :** Déclin de l'Empire romain, invasions barbares, christianisation de l'Empire
-- **Formation / Parcours :** Étudie la rhétorique à Carthage. Vit dans le péché et l'agnosticisme. Converti par l'influence de sa mère Monique, de Ambroise de Milan et de l'expérience du jardin de Milan (386). Évêque d'Hippone en 395.
+- **Formation / Parcours :** Étudie la rhétorique à Carthage. Vit dans le péché et l'agnosticisme. Converti par l'influence de sa mère Monique, d'Ambroise de Milan et de l'expérience du jardin de Milan (386). Évêque d'Hippone en 395.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -20,7 +20,7 @@
 3. **La grâce et le libre arbitre** — L'homme est incapable de se sauver sans la grâce divine, mais conserve sa liberté.
 
 ## Courant / École philosophique
-- **Paternistique** (Pères de l'Église)
+- **Patristique** (Pères de l'Église)
 - Courants associés : néoplatonisme chrétien, augustinisme
 
 ## Influences

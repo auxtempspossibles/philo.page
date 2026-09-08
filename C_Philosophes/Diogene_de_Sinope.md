@@ -1,7 +1,7 @@
 # Diogène de Sinope
 
 ## Biographie
-- **Naissance :** ~412 av. J.-C., Sinope (Bosphore, actuelle Turquie)
+- **Naissance :** ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
 - **Décès :** ~323 av. J.-C., Corinthe (Grèce)
 - **Contexte historique :** Transition entre l'Antiquité classique et la période hellénistique ; Athènes en plein essor intellectuel
 - **Formation / Parcours :** Fils d'un banquier, il aurait été banni de Sinope pour avoir falsifié la monnaie. À Athènes, il étudie avec Antisthène (disciple de Socrate), puis adopte une vie errante et ascétique. Il meurt à Corinthe, où le roi Alexandre le Grand vint le voir.

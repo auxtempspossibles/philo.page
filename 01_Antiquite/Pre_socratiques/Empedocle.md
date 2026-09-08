@@ -2,7 +2,7 @@
 
 ## Biographie
 - **Naissance :** vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce)
-- **Décès :** vers 434 av. J.-C. — mort légendaire : se serait jeté au cratère du Vésuve pour se faire passer pour un dieu.
+- **Décès :** vers 434 av. J.-C. — mort légendaire : se serait jeté au cratère de l'Etna pour se faire passer pour un dieu.
 - **Contexte historique :** Apogée de la Grande-Grèce ; Agrigente cité florissante. Empédocle fut aussi politique (il aurait fait cesser une épidémie de peste en rétablissant les eaux) et médecin.
 - **Formation / Parcours :** Médecin, physicien, rhéteur et politique. Célèbre par ses miracles populaires (une statue qui marchait, maîtriser les vents, ramener un mort). Relié aux Pythagoriciens par certains aspects de sa pensée.
 
@@ -13,7 +13,7 @@
 | Purifications | ~445 av. J.-C. | Traité religieux/éthique (perdu, transmis par citations) |
 
 ## Idées clés
-1. **Les quatre racines (racines)** — Il n'y a pas un mais **quatre principes éternels** : la terre, l'eau, l'air, le feu. Chaque chose composée est un mélange de ces quatre « racines » (racines = éléments éternels et indestructibles).
+1. **Les quatre racines** — Il n'y a pas un mais **quatre principes éternels** : la terre, l'eau, l'air, le feu. Chaque chose composée est un mélange de ces quatre « racines » (racines = éléments éternels et indestructibles).
 2. **L'Amour (Philia) et la Haine/Discorde (Neikos)** — Deux forces animent les éléments : **l'Amour** rassemble et unit, **la Haine/Discorde** sépare et disperse. Le cosmos oscille entre ces deux tendances (cycles d'union et de séparation).
 3. **La théorie de la connaissance (« le similaire par le similaire »)** — Nous connaissons la terre par la terre, l'eau par l'eau, etc. Chaque faculté sensorielle est faite des éléments correspondants.
 4. **Une proto-évolution** — Avant les formes vivantes stables, il y aurait eu des combinaisons accidentelles de membres (« têtes flottantes », « bras sans épaules »), éliminés par une forme primitive de sélection. Apparition des yeux « de la terre réunis dans l'eau et l'air ».

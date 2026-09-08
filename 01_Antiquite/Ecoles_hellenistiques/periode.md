@@ -6,8 +6,8 @@
 
 ## Contexte historique
 
-- **Fin de l'Antiquité classique** : la mort d'Aristote (322) et la conquête de la Grèce par Rome marquent la fin de la cité-État comme cadre politique. La philosophie sort des gymnases pour entrer dans les rues, les ports, les jardins.
-- **Période hellénistique** : après Alexandre le Grand (mort 323), l'Empire se scinde en royaumes (Égypte ptolémaïque, Syrie séleucide, Grèce lagide). Athènes reste un centre intellectuel mais perd son hégémonie politique.
+- **Fin de l'Antiquité classique** : la mort d'Aristote (322) et l'éclatement de l'empire d'Alexandre marquent la fin de la cité-État comme cadre politique. La philosophie sort des gymnases pour entrer dans les rues, les ports, les jardins.
+- **Période hellénistique** : après Alexandre le Grand (mort 323), l'Empire se scinde en royaumes (Égypte lagide, Syrie séleucide, Macédoine antigonide). Athènes reste un centre intellectuel mais perd son hégémonie politique ; Rome conquiert la Grèce en 146 av. J.-C.
 - **Besoin de philosophie** : dans un monde instable et cosmopolite, la question n'est plus « qu'est-ce que l'être ? » (pré-socratiques) ni « comment vivre en cité ? » (Platon/Aristote), mais **« comment être heureux malgré tout ? »** — la philosophie devient une thérapie de l'âme.
 - **Quatre écoles majeures** émergent : stoïcisme, épicurisme, cynisme, scepticisme. Chacune propose un remède différent au mal-être humain.
 

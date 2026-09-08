@@ -1,7 +1,7 @@
 # Aristote
 
 ## Biographie
-- **Naissance :** 384 av. J.-C., Stage (Macédoine)
+- **Naissance :** 384 av. J.-C., Stagire (Macédoine)
 - **Décès :** 322 av. J.-C., Chalcis (Eubée)
 - **Contexte historique :** Apogée de la puissance macédonienne, montée de Philippe II et Alexandre
 - **Formation / Parcours :** Orphelin dès 14 ans, éduqué par son père Nicomaque (médecin du roi Amyntas). Entre à l'Académie de Platon à 17 ans, y reste 20 ans. Devient le précepteur d'Alexandre le Grand (343-340). Retour à Athènes en 335, fonde le Lycée (ou « Collège »). Mort exilé après la mort d'Alexandre.
@@ -19,7 +19,7 @@
 ## Idées clés
 1. **La substance (ousia)** — Ce qui existe fondamentalement, ce n'est pas les Formes séparées (contre Platon) mais les individus concrets. Chaque être est un composé de **matière** (hylé) et de **forme** (morphé).
 2. **Les quatre causes** — Pour expliquer un être, il faut quatre réponses : cause matérielle (de quoi ?), formelle (quelle forme ?), motrice (qui/quoi l'a fait ?), finale (à quoi sert-il ?). La téléologie : la nature agit en vue d'une fin.
-3. **La vertu comme juste milieu** — L'éthique nicomachiennes : la vertu est un « juste milieu » entre deux excès (courage = entre lâcheté et témérité). Le but de la vie est l'**eudaimonia** (bonheur/floraison), atteint par l'exercice de la raison.
+3. **La vertu comme juste milieu** — L'éthique nicomachéenne : la vertu est un « juste milieu » entre deux excès (courage = entre lâcheté et témérité). Le but de la vie est l'**eudaimonia** (bonheur/floraison), atteint par l'exercice de la raison.
 4. **L'homme, animal politique (zoon politikon)** — L'homme est fait pour vivre en cité. La vie politique n'est pas un mal nécessaire mais l'accomplissement de la nature humaine.
 5. **Le moteur immobile** — Dans Métaphysique Lambda : il doit exister un premier principe qui meut sans être mû, pur acte (energeia), pensée de pensée. Identifié à Dieu par la tradition médiévale.
 
@@ -42,8 +42,8 @@
 ## Liens avec d'autres philosophes
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
 - **Platon** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
-- **Thomas d'Aquin** → « L'Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
-- **Kant** → La notion de vertu comme juste milieu est reprise (mais transformée) dans l'éthique kantienne.
+- **Thomas d'Aquin** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
+- **Kant** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
 - **Marx** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
 
 ## Notes personnelles

@@ -4,7 +4,7 @@
 - **Naissance :** vers 535 av. J.-C., Éphèse (Ionie)
 - **Décès :** vers 475 av. J.-C., Éphèse
 - **Contexte historique :** Grèce archaïque ; apogée d'Éphèse, ville cultuelle du temple d'Artémis.
-- **Formation / Parcours :** Riche aristocrate, il se retira du monde sur un temple d'Artémis pour vivre dans l'introspection (surnommé « l'Oscure » ou « le Caché »). Peu d'informations biographiques fiables ; ses écrits survivent surtout par citations et polémiques.
+- **Formation / Parcours :** Riche aristocrate, il se retira du monde sur un temple d'Artémis pour vivre dans l'introspection (surnommé « l'Obscur » ou « le Caché »). Peu d'informations biographiques fiables ; ses écrits survivent surtout par citations et polémiques.
 
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
@@ -27,7 +27,7 @@
 
 ## Citations marquantes
 > « On ne se baigne pas deux fois dans les mêmes eaux. » — (attribué)
-> « Le Logos est commun. » — Fr. 2 (DK 22B2)
+> « Le logos étant commun, la plupart vivent comme s'ils avaient une pensée privée. » — Fr. 2 (DK 22B2)
 > « La guerre est mère de toutes choses. » — Fr. 53 (DK 22B53)
 
 ## Liens avec d'autres philosophes

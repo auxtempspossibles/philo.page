@@ -4,7 +4,7 @@
 - **Naissance :** ~334 av. J.-C., Kition (Chypre)
 - **Décès :** ~262 av. J.-C., Athènes (Grèce)
 - **Contexte historique :** Début de la période hellénistique, Athènes comme centre intellectuel
-- **Formation / Parcours :** Vient à Athène en tant que commerçant. Après un naufrage, lit Xénophon dans une librairie et se tourne vers la philosophie. Étudie avec le cynique Cratès, puis fonde le stoïcisme vers 300 av. J.-C.
+- **Formation / Parcours :** Vient à Athènes en tant que commerçant. Après un naufrage, lit Xénophon dans une librairie et se tourne vers la philosophie. Étudie avec le cynique Cratès, puis fonde le stoïcisme vers 300 av. J.-C.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -23,7 +23,7 @@
 - Courants associés : cynisme (via Cratès), déterminisme cosmique
 
 ## Influences
-- **A l'influence de :** Cratès de Thèbe (cynisme), les cyniques
+- **A l'influence de :** Cratès de Thèbes (cynisme), les cyniques
 - **Il a influencé :** Cléanthe, Chrysippe (développement du stoïcisme), Marc Aurèle, Épictète
 
 ## Citations marquantes
@@ -33,7 +33,7 @@
 ## Liens avec d'autres philosophes
 - **Cratès** → influence (cynisme pratique)
 - **Chrysippe** → continuité (système stoïcien achevé)
-- **Zénon de Citium** ↔ **Épicure** → contemporains et rivaux (stoïcisme vs épicurisme)
+- **Zénon de Kition** ↔ **Épicure** → contemporains et rivaux (stoïcisme vs épicurisme)
 - **Marc Aurèle** → héritier spirituel (stoïcisme impérial)
 
 ## Notes personnelles

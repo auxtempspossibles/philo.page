@@ -14,8 +14,8 @@
 
 ## Idées clés
 1. **L'eau comme arché (principe premier)** — Thalès fait de l'eau le principe constitutif de toute réalité. « Toutes choses sont pleines de dieux. » Ce qui est humide/moiste est source de vie et de nourrissement ; la terre flotterait sur l'eau.
-2. **La prédiction de l'éclipse** — Il aurait prévu une éclipse solaire (celle du 28 mai 585 av. J.-C.), qui arrêta la bataille de la Méandre entre Lydiens et Mésiens. Démontre l'application concrète de la raison à la nature.
-3. **Une nature vivante et animée** — Les aimants (magnétite) et les ossements bougent « par l'air » ; donc la nature est remplie de forces vitales. Première tentative d'une explication naturelle (non mythologique) du monde.
+2. **La prédiction de l'éclipse** — Il aurait prévu une éclipse solaire (celle du 28 mai 585 av. J.-C.), qui arrêta la bataille de l'Halys entre Lydiens et Mèdes (roi Alyatte II vs Cyaxare). Démontre l'application concrète de la raison à la nature (Hérodote, I, 74).
+3. **Une nature vivante et animée** — Les aimants (magnétite) bougent parce qu'ils possèdent une âme ; la nature est remplie de forces vitales. Première tentative d'une explication naturelle (non mythologique) du monde.
 
 ## Courant / École philosophique
 - **École de Milet** (première école ionienne de philosophie naturelle) — il en est le fondateur.

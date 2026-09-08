@@ -28,7 +28,7 @@
 
 ## Influences
 - **A l'influence de :** Socrate (son maître, bien que Platon ait développé ses propres idées), Parménide (être/un), Héraclite (devenu critique)
-- **Il a influencé :** Aristote (son élève, bien qu'il ait critiqué la théorie des Formes), Plotin et le néoplatonisme, Augustin d'Hippone, les philosophes de la Renaissance (Ficin), Nietzsche (qu'il critique violemment)
+- **Il a influencé :** Aristote (son élève, bien qu'il ait critiqué la théorie des Formes), Plotin et le néoplatonisme, Augustin d'Hippone, les philosophes de la Renaissance (Ficin), Nietzsche (qui le critique violemment)
 
 ## Citations marquantes
 > « Je sais que je ne sais rien. » — Apologie de Socrate (interprétation platonicienne)
