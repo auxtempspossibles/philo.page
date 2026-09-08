@@ -1,7 +1,7 @@
 # TODO — Projet Philo
 
 > File de travail du projet. À mettre à jour au fur et à mesure de l'avancement.
-> Dernière mise à jour : 2026-09-07 (05 bouclé : 4 notes de courants, 12 fiches créées incl. T.H. Green et Bakunine, 6 notes B/E, vérifications SEP + corrections)
+> Dernière mise à jour : 2026-09-08 (XXe complété : fiche Habermas créée + plan & periode liés ; XXIe — fiche de période `07_Contemporain/periode.md` créée)
 
 ## 🎯 Objectif du projet
 
@@ -44,8 +44,8 @@ sur les dossiers `notes/`, `textes/`, `commentaires/`.
 - [x] **`04_Modernite/`** ✅ — fiche de période + 10 fiches philosophes créées le 2026-09-06 : Pascal, Leibniz, Malebranche, Montesquieu, Voltaire, Diderot, D'Alembert, Condillac, Helvétius, Vico. Fiches existantes complétées (référencées dans periode.md) : Descartes, Spinoza, Hobbes, Locke, Berkeley, Hume, Kant, Rousseau. Sous-dossiers : `Rationalisme/`, `Empirisme/`, `Lumieres/`.
 - [x] **`05_XIXe_Siecle/`** ✅ — bouclé le 2026-09-07 : fiche de période, 4 notes de courants (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`), 12 fiches créées (Engels, Saint-Simon, Fourier, Owen, Spencer, Renan, James, Peirce, Renouvier, Soloviev, **T.H. Green**, **Mikhail Bakunine**), 6 notes transversales (`B_Disciplines/Philosophie_Politique/`, `B_Disciplines/Existentialisme/`, `E_Concepts/Histoire/`, `Dialectique/`, `Alienation/`, `Progres/`), corrections (citation Kierkegaard apocryphe retirée, Silentio réattribué, titres uniformisés, typos).
   - Reste : lier les fiches vers `D_Oeuvres/` (priorité 4) — dossier encore vide.
-- [ ] **`06_Xxe_Siecle/`** — Phénoménologie (Heidegger, Husserl), Existentialisme (Beauvoir, Sartre), Analytique
-- [ ] **`07_Contemporain/`** — Philosophie du XXIe siècle
+- [ ] **`06_Xxe_Siecle/`** — Phénoménologie (Heidegger, Husserl), Existentialisme (Beauvoir, Sartre), Analytique — **complet** : toutes les fiches penseurs présentes (Husserl, Heidegger, Merleau-Ponty, Sartre, Beauvoir, Camus, Wittgenstein, Russell, Rawls, Arendt, Foucault) + **Habermas** créé. Sous-dossiers courants (Axe 1/2/3).
+- [ ] **`07_Contemporain/`** — Philosophie du XXIe siècle — **fiche de période créée** (`07_Contemporain/periode.md`) ; fiches penseurs à créer (Bauman, Lyotard, Hard & Negri, Butler, Latour…)
 
 ## 🟠 Priorité 2 — Traditions non-occidentales
 

@@ -1,0 +1,92 @@
+# XXIe siècle — Philosophie contemporaine
+
+> **Fiche de période** — contexte historique et point d'entrée vers les fiches penseurs.
+> Les fiches détaillées vivent dans [`../C_Philosophes/`](../C_Philosophes/) : pas de duplication,
+> seulement des liens (convention du projet).
+
+## Contexte historique
+
+- **Période :** 2001–présent (ou, pour certains, à partir de la fin du XXe siècle) — « l'âge des extrêmes » numérique.
+- **Chocs géopolitiques :** attentats du 11 septembre 2001, guerres d'Iraq et d'Afghanistan, printemps arabes, retour des totalitarismes et du populisme, guerre en Ukraine.
+- **Crise de la modernité / des grands récits** : fin « de l'histoire » (Fukuyama), puis déception : crises financières (2008), inégalités.
+- **Révolution numérique** : internet, réseaux sociaux, intelligence artificielle, big data. Nouvelle condition du langage et de la pensée.
+- **Crise écologique** — l'anthropocène : réchauffement climatique, sixième extinction massive. La philosophie doit penser la nature et l'avenir de l'humanité.
+- **Mouvements** : féminisme / intersectionnalité, droits des minorités, écologie politique, mouvements pour la transparence (open source, communs numériques).
+- **Globalisation** : circulation des capitaux, des biens, des hommes — et critique des « communs » (communautes, commons).
+
+## Les grandes ruptures
+
+| XXe siècle | XXIe siècle |
+|---|---|
+| Grands systèmes, grandes idéologies | **Fragmentation** : récits locaux, identités, « post-vérité » |
+| Industrie, masse | **Information, données, algorithmes** comme nouveau terrain philosophique |
+| Pouvoir d'État (Foucault) | **Pouvoir sans état** : réseaux, plateformes, capital-network (Hard & Negri) |
+| Nature comme objet | **Anthropocène** : l'humanité responsable de la planète |
+| Sujet libre (Sartre) / sujet structuré (Lacan/Derrida) | **Sujet décentré par la machine** : post-humain, transhumanisme, cyborg |
+
+## I — Le sort des grands récits : postmodernisme et « post »
+
+> *« J'ai tout compris : le post, je ne le comprends pas »* (parodie self-critique)
+
+La fin des « grands récits » (Lyotard, 1979) — progrès, émipation, esprit — laisse place à des **mini-récits**, des langues locales. Le XXIe hérite de cette méfiance mais y ajoute la **post-vérité** (« faits » contestés,Fake news) et le retour du politique identitaire.
+
+| Penseur | Apport | Fiche |
+|---|---|---|
+| **Jean-François Lyotard** | La condition postmodern : fin des grands récits | [C_Philosophes](../C_Philosophes/) — *à créer* |
+| **Zygmunt Bauman** | La « modernité liquide » : relations, identités, institutions qui se délient | [C_Philosophes/Bauman.md](../C_Philosophes/Bauman.md) — *à créer* |
+| **Michael Hard & Antonio Negri** | Le « peuple-en-réseau » et les « communs » ; le politique sans État | [C_Philosophes](../C_Philosophes/) — *à créer* |
+
+## II — Philosophie de l'IA, des données et des techniques
+
+> « Comment une intelligence sans conscience nous parle-t-elle ? »
+
+Nouveau champ du XXIe : l'intelligence artificielle, les algorithmes, le big data et le transhumanisme posent des questions métaphysiques, éthiques et épistémologiques inédites.
+
+| Penseur / thème | Apport | Fiche |
+|---|---|---|
+| **Philosophie de l'IA** | Conscience artificielle, intentionnalité, test de Turing repensé | *à créer* |
+| **Transhumanisme / post-humanisme** | Dépassement du corps, augmentation, cyborg, éthique de l'avenir humain | *à créer* |
+| **Judith Butler** | Identité de genre comme performance ; théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) — *à créer* |
+| **Nick Bostrom** | Risque existentiel de l'IA, prudence épistémologique | *à créer* |
+
+## III — Bioéthique et philosophie de la vie
+
+- Questions sur le commencement et la fin de la vie, l'édition génétique (CRISPR), le statut des animaux, la santé.
+- Lien avec les sciences de la vie et le droit : **le pouvoir sur la vie** hérité de Foucault (biopolitique) devient **pouvoir sur le vivant lui-même**.
+
+## IV — Écologie politique et anthropocène
+
+> « La Terre n'a pas de remplaçant. »
+
+Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (l'humaine comme force géologique) exige de repenser la relation homme/monde, le statut des non-humains (animaux, écosystèmes, objets), et la justice intergénérationnelle.
+
+| Penseur / thème | Apport | Fiche |
+|---|---|---|
+| **Bruno Latour** | Ecologie politique, « nature-politique », les non-humains en scène | [C_Philosophes/Bruno_Latour.md](../C_Philosophes/Bruno_Latour.md) — *à créer* |
+| **Timothy Morton** | « Écologie profonde », l'esthétique du monstrueux et de l'interdépendance | *à créer* |
+
+## V — Philosophie politique contemporaine
+
+- **Démocrité délibérative et post-démocratie** : crise des institutions, montée du populisme.
+- **Justice globale** : frontières, migration, justice pour les non-citoyens (héritiers de Rawls critiqués).
+- **Le pouvoir sans état** : réseaux, plateformes, capital-network (Hard & Negri).
+
+## Avant / Après
+
+- **Avant :** XXe siècle — [`../06_Xxe_Siecle/periode.md`](../06_Xxe_Siecle/periode.md). Le XXIe hérite de la phénoménologie, de l'existentialisme, de l'analytique, du structuralisme et de la critique du pouvoir — mais les met à l'épreuve des données, de l'IA et de la crise écologique.
+- **Après :** le XXIe se prolonge — questions non résolues de l'IA, de l'écologie et de la gouvernance mondiale. La philosophie contemporaine reste à écrire.
+
+## À compléter (Prochaines étapes)
+
+- [ ] Fiche **Zygmunt Bauman** dans `C_Philosophes/` (modernité liquide)
+- [ ] Fiches **Hard & Negri** dans `C_Philosophes/` (communs, peuple-en-réseau)
+- [ ] Fiche **Judith Butler** dans `C_Philosophes/` (genre, performance)
+- [ ] Fiche **Bruno Latour** dans `C_Philosophes/` (écologie politique, non-humains)
+- [ ] Fiche **Jean-François Lyotard** dans `C_Philosophes/` (postmodernisme, fin des grands récits)
+- [ ] Fiches penseurs de l'IA / transhumanisme (à créer)
+- [ ] Lien vers `E_Concepts/` — Liberté, Pouvoir, Nature, Vérité (post-vérité)
+- [ ] Lien vers `B_Disciplines/` — Éthique (bioéthique), Philosophie_politique, Esthétique
+
+---
+*Créée le : 2026-09-08 (fiche de période du XXIe, Priorité 1 — dossier chronologique)*
+*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
