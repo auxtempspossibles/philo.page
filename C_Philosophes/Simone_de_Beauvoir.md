@@ -44,7 +44,7 @@
 - **Simone Weil** → Influence sur l'éthique de l'engagement et la notion d'« attention ».
 - **Judith Butler** → Critique Beauvoir pour son essentialisme implicite (elle parle d'une « expérience féminine » universelle). Butler développe l'idée que le genre est performatif, pas seulement construit.
 
-- **Existentialisme** -> [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] (retour bidirectionnel, Phase 1).
+- **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 ## Notes personnelles
 - **Le Deuxième Sexe** a été censuré aux États-Unis à sa publication (1953). C'est l'un des livres les plus importants du XXe siècle pour la pensée féministe.
 - La relation avec Sartre était **ouverte** (relations sexuelles multiples, mais engagement moral partagé). Beauvoir théorise cette ouverture dans ses romans.

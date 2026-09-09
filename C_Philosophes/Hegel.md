@@ -65,9 +65,9 @@
 - **Kojève** → la lecture française de Hegel
 - **Sartre** → l'existentialisme hérite de la critique kierkegaardienne de Hegel
 
-- **Dialectique** -> [[E_Concepts/Dialectique/Dialectique|Dialectique]] (retour bidirectionnel, Phase 1).
-- **Histoire** -> [[E_Concepts/Histoire/Histoire|Histoire]] (retour bidirectionnel, Phase 1).
-- **Alienation** -> [[E_Concepts/Alienation/Alienation|Alienation]] (retour bidirectionnel, Phase 1).
+- **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
+- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
+- **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 ## Notes personnelles
 Hegel est **le plus grand philosophe systématique** de la modernité. Il a tenté de penser **tout** : la logique, la nature, l'histoire, le droit, l'art, la religion. Son système a une **cohérence** interne qui force l'admiration, même si l'on est en désaccord.
 

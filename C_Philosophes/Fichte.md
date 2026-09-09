@@ -61,7 +61,7 @@
 - **Nietzsche** → la volonté de puissance (par réaction à la liberté abstraite fichtéenne)
 - **Romantiques** (Novalis, Schlegel) → la philosophie de la nation
 
-- **Dialectique** -> [[E_Concepts/Dialectique/Dialectique|Dialectique]] (retour bidirectionnel, Phase 1).
+- **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 ## Notes personnelles
 Fichte est **l'un des trois grands idéalistes allemands** (avec Schelling et Hegel), mais il est souvent le moins lu. C'est pourtant **le plus radical** dans l'idéalisme : le Moi est l'**origine absolue** de toute réalité. C'est l'un des ancêtres de l'**idéalisme absolu** que Hegel portera à son apogée.
 

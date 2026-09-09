@@ -36,7 +36,7 @@
 - **Heidegger** : Son maître, dont elle a radicalisé la question de l'existence vers le politique.
 - **Foucault** : Dialogue sur les structures de pouvoir et la gestion des corps/sujets.
 
-- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 ## Notes personnelles
 - Arendt distingue l'**action** (politique) du **travail** (survie) et de l'**œuvre** (création d'objables). Pour elle, la politique est le sommet de l'activité humaine.
 - Elle refuse d'être qualifiée de "phénoménologue" ou d' "existentialiste", préférant se définir par son intérêt pour la condition humaine.

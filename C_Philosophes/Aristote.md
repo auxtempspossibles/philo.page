@@ -46,7 +46,7 @@
 - **Kant** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
 - **Marx** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
 
-- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 ## Notes personnelles
 - Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).
 - Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent au XIXe-XXe siècle.

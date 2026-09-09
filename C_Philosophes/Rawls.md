@@ -35,7 +35,7 @@
 - **Kant** — La structure de sa théorie est profondément kantienne (déontologie, contrat social).
 - **Utilitarisme** — Il s'oppose radicalement à l'idée que le bonheur du plus grand nombre justifie le sacrifice de la liberté d'une minorité.
 
-- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 ## Notes personnelles
 - Rawls a redonné vie à la philosophie politique en la rendant rigoureuse et "normative" (elle ne se contente pas de décrire, elle propose des modèles de justice).
 - Sa théorie est un pont entre le libéralisme classique et la recherche d'une justice sociale distributive.

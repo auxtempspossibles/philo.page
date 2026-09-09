@@ -35,8 +35,8 @@
 - **Nietzsche** → influence (volonté de puissance vs volonté de vivre)
 - **Schopenhauer** ↔ **Buddhisme** → convergence (souffrance, détachement)
 
-- **Progres** -> [[E_Concepts/Progres/Progres|Progres]] (retour bidirectionnel, Phase 1).
-- **Existentialisme** -> [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] (retour bidirectionnel, Phase 1).
+- **Progres** → [[E_Concepts/Progres/Progres|Progres]].
+- **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 ## Notes personnelles
 [à compléter : rapport entre Schopenhauer et les philosophies orientales, influence sur la musique romantique]
 

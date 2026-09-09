@@ -43,8 +43,8 @@
 - **Plotin** → Néoplatonisme : réinterprète Platon dans une perspective mystique (l'Un, le Nous, l'Âme).
 - **Nietzsche** → Le voit comme le grand ennemi de la vie, responsable de 2000 ans de « décadence » par sa dévalorisation du monde sensible.
 
-- **Dialectique** -> [[E_Concepts/Dialectique/Dialectique|Dialectique]] (retour bidirectionnel, Phase 1).
-- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
+- **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 ## Notes personnelles
 - Le fait que Platon ait écrit sous forme de **dialogues** (et non de traités) est en soi un choix philosophique : la vérité se construit par l'échange, pas par dogme.
 - La théorie des Formes pose le problème de la « participation » : comment les choses sensibles participent-elles aux Formes ? Aristote critique cela dans sa théorie de la matière/forme.

@@ -37,7 +37,7 @@
 - **Kant** → héritier (morale, éducation)
 - **Rousseau** ↔ **Voltaire** → opposition (civilisation vs nature)
 
-- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 ## Notes personnelles
 [à compléter : rapport entre Rousseau et les mouvements écologistes, influence sur la Révolution française]
 

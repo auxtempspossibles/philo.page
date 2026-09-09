@@ -36,7 +36,7 @@
 - **Montesquieu** → héritier (libéralisme politique)
 - **Locke** ↔ **Hobbes** → contrat social (consentement vs autorité absolue)
 
-- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 ## Notes personnelles
 [à compléter : rapport entre Locke et les droits de l'homme, influence sur la Déclaration d'Indépendance des États-Unis]
 
