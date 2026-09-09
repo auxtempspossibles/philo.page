@@ -26,7 +26,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `04_Modernite` | 🟡 `periode.md` seul. Sous-dossiers courants `Rationalisme/`, `Empirisme/`, `Lumieres/` **CRÉÉS MAIPS VIDES** (penseurs déjà dans `C_Philosophes/`) |
 | `05_XIXe_Siecle` | ✅ 4 notes de courants (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`) + `periode.md` |
 | `06_Xxe_Siecle` | ✅ Deleuze, Derrida, Lacan + `plan.md` + `Axe2_Intro.md` + `periode.md` ⚠️ (l'ancien plan « Axe 1/2/3 » du TODO est périmé) |
-| `07_Contemporain` | 🟡 `periode.md` seul. **5 penseurs créés mais non committés** : Lyotard, Bauman, Hardt & Negri, Butler, Latour |
+| `07_Contemporain` | 🟡 `periode.md` seul dans le reste. **5 penseurs (Lyotard, Bauman, Hardt & Negri, Butler, Latour) créés et déjà committés** (Phase 0) + `periode.md` à lier vers eux |
 | `A_Grege_Traditions/Chinoise` | ✅ 2 fiches (Confucius, Laozi) |
 | `A_Grege_Traditions/Indienne` | 🟡 1 fiche (Siddhartha_Gautama) |
 | `A_Grege_Traditions/Africaine` | ⬔ **Vide** |
@@ -37,7 +37,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `F_Auteurs_Contemporains/` | ⬔ **Vide** |
 
 ### Points de vigilance
-- **Git** : travail réel non protégé — 5 fiches XXIe + `07_Contemporain/periode.md` + ce `TODO.md` sont **non committés**. Risque d'écrasement.
+- **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
 - **`wiki/`** (format Karpathy-wiki) : contient du contenu philo réel (Socrate, Platon, Kant, Fichte + ~10 concepts) mais est **hors-arborescence et non lié**. À réintégrer ou archiver.
 - **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
 
@@ -45,19 +45,24 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 ## 🔜 Priorités (ordre d'exécution)
 
-### Phase 0 — Sécuriser (immédiat)
-- [ ] Commit des fiches XXIe non committées : Lyotard, Bauman, Hardt & Negri, Butler, Latour
-      + `07_Contemporain/periode.md` + ce `TODO.md`
-- Pourquoi en premier : travail réel non protégé.
+> ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
+> **Continuer la Phase 1** : appliquer aux **~58 fiches restantes** de `C_Philosophes/` le procédé déjà validé de la « Vague A » (`26dc713`).
+> Pour chaque penseur non encore relié : **liarer vers les disciplines/concepts existants**, mais seulement après avoir **vérifié que le hub cite bien ce penseur** (un lien = bidirectionnel), puis typer les relations et contrôler le retour dans `periode.md`.
+> Détails & règles exactes : voir la section **Phase 1** ci-dessous.
 
-### Phase 1 — Réseau de liens transversaux (cœur de la valeur)
+### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
+Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
+
+### Phase 1 — Réseau de liens transversaux (cœur de la valeur) ⏳ EN COURSE
 L'objectif du projet est une base **« liée entre elle »**. 83 fiches existent ; le maillage est
 le travail à plus haut rendu, sur du contenu déjà écrit.
-- [ ] Parcourir les 83 fiches `C_Philosophes/` ; compléter la section « Liens avec d'autres philosophes »
-      avec relations typées : influence / opposition / continuité / filiation
-- [ ] Liens vers disciplines `B_Disciplines/` et concepts `E_Concepts/` existants (Histoire, Dialectique, Alienation, Progres, Philosophie_Politique, Existentialisme)
-- [ ] Vérifier les liens réciproques avec les fiches de période `periode.md`
-- [ ] Fiches période : lien retour vers chaque fiche penseur de la période
+
+**✅ Vague A FAITE (`26dc713`, vérifié)** : backlinks penseurs → hubs existants (concepts + disciplines) ajoutés sur **25/83 fiches** (38 liens). Chaque lien validé bidirectionnel avant ajout ; balises de provenance supprimées.
+
+**⏳ À CONTINUER :**
+- [ ] Étendre le même procédé aux **~58 fiches restantes** : lier chaque penseur vers les disciplines `B_Disciplines/` et concepts `E_Concepts/` déjà existants (Histoire, Dialectique, Alienation, Progres, Philosophie_Politique, Existentialisme), **après avoir vérifié que le hub cite bien ce penseur**.
+- [ ] Compléter la section « Liens avec d'autres philosophes » avec relations typées : influence / opposition / continuité / filiation (pas encore fait).
+- [ ] Vérifier les liens réciproques avec les fiches de période `periode.md` ; ajouter le lien retour dans chaque fiche de période.
 - **Règle** : un lien = bidirectionnel. Ajouté dans A → ajouter le retour B → A.
 - **Vérification** : aucune fiche sans au moins 2 liens sortants (sauf isolé réel).
 
