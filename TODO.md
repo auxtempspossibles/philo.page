@@ -1,110 +1,123 @@
 # TODO — Projet Philo
 
-> File de travail du projet. À mettre à jour au fur et à mesure de l'avancement.
-> Dernière mise à jour : 2026-09-08 (XXe complété : fiche Habermas créée + plan & periode liés ; XXIe — fiche de période `07_Contemporain/periode.md` créée)
+> **Source de vérité unique** du projet (registre d'avancement + feuille de route).
+> Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
+> Dernière mise à jour : **2026-09-09**
 
 ## 🎯 Objectif du projet
 
 Constituer une base de connaissances philosophique structurée et **liée entre elle**,
-organisée selon l'arborescence décrite dans [`README.md`](./README.md) :
-chronologie, traditions non-occidentales, disciplines, par penseur, par œuvre, par concept.
+organisée selon l'arborescence du [`README.md`](./README.md) : chronologie (`01`→`07`),
+traditions non-occidentales, disciplines, par penseur, par œuvre, par concept.
 
-Chaque fiche suit le modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md)
-et respecte les conventions de nommage du README (pas d'accents dans les noms de dossiers,
-ordre alphabétique).
+Chaque fiche suit le modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) et respecte
+les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alphabétique).
 
-## 📊 État d'avancement (synthèse)
+---
 
-| Zone | Statut |
+## 📍 État des lieux (2026-09-09)
+
+| Zone | Statut réel |
 |---|---|
-| `README.md` (index / structure) | ✅ Complet |
-| `C_Philosophes/` (par penseur) | ✅ ~75 fiches remplies (Antiquité → XIXe : Platon, Socrate, Aristote, Plotin, Augustin, Thomas d'Aquin, Anselme, Ockham, Pétrarque, Cues, Ficin, Pic, Érasme, More, Machiavel, Montaigne, Bruno, Galilée, Descartes, Pascal, Leibniz, Malebranche, Spinoza, Hobbes, Locke, Berkeley, Hume, Kant, Montesquieu, Voltaire, Diderot, d'Alembert, Condillac, Helvétius, Vico, Rousseau, Hegel, Fichte, Schelling, Comte, J.S. Mill, Tocqueville, Feuerbach, Proudhon, Taine, Brentano, Marx, Nietzsche, Kierkegaard, Schopenhauer, Heidegger, Beauvoir, Arendt, Foucault, Engels, Saint-Simon, Fourier, Owen, Spencer, Renan, James, Peirce, Renouvier, Soloviev…) |
-| `A_Grege_Traditions/` (traditions) | 🟡 Partiel — seulement Chinoise (Confucius, Laozi) et Indienne (Siddhartha_Gautama) |
-| Dossiers chronologiques `01`→`07` | 🟡 Partiel — Antiquité ✅, Moyen Âge ✅, Renaissance ✅, Modernité ✅, XIXe ✅ ; reste XXe, Contemporain |
-| `B_Disciplines/` (matières) | 🟡 Partiel — Philosophie_Politique, Existentialisme (angle XIXe) |
-| `D_Oeuvres/` (par livre) | ⬔ Vides |
-| `E_Concepts/` (par concept) | 🟡 Partiel — Histoire, Dialectique, Alienation, Progres (angle XIXe) |
-| `F_Auteurs_Contemporains/` | ⬔ Vides |
+| `C_Philosophes/` (par penseur) | ✅ **83 fiches** remplies, qualité homogène — de Thalès à Latour |
+| `01_Antiquite` | ✅ Pré-socratiques (4 fiches) + 3 fiches de période (`Socrate_Platon_Aristote`, `Ecoles_hellenistiques`, `Neoplatonisme`) |
+| `02_Moyen_Age` | 🟡 `periode.md` seul. Anselme, Ockham dans `C_Philosophes/` |
+| `03_Renaissance` | 🟡 `periode.md` seul. Sous-dossiers courants `Humanisme/`, `Philosophie_Politique/`, `Science/` **CRÉÉS MAIPS VIDES** (10 penseurs déjà dans `C_Philosophes/`) |
+| `04_Modernite` | 🟡 `periode.md` seul. Sous-dossiers courants `Rationalisme/`, `Empirisme/`, `Lumieres/` **CRÉÉS MAIPS VIDES** (penseurs déjà dans `C_Philosophes/`) |
+| `05_XIXe_Siecle` | ✅ 4 notes de courants (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`) + `periode.md` |
+| `06_Xxe_Siecle` | ✅ Deleuze, Derrida, Lacan + `plan.md` + `Axe2_Intro.md` + `periode.md` ⚠️ (l'ancien plan « Axe 1/2/3 » du TODO est périmé) |
+| `07_Contemporain` | 🟡 `periode.md` seul. **5 penseurs créés mais non committés** : Lyotard, Bauman, Hardt & Negri, Butler, Latour |
+| `A_Grege_Traditions/Chinoise` | ✅ 2 fiches (Confucius, Laozi) |
+| `A_Grege_Traditions/Indienne` | 🟡 1 fiche (Siddhartha_Gautama) |
+| `A_Grege_Traditions/Africaine` | ⬔ **Vide** |
+| `A_Grege_Traditions/Moyen_Orientale` | ⬔ **Vide** |
+| `B_Disciplines/` (9 dossiers) | 🟡 2/9 remplies (`Philosophie_Politique`, `Existentialisme`) ; 7 vides |
+| `D_Oeuvres/` (par livre) | ⬔ **Vide** |
+| `E_Concepts/` | ✅ 4 concepts (`Histoire`, `Dialectique`, `Alienation`, `Progres` — angle XIXe) |
+| `F_Auteurs_Contemporains/` | ⬔ **Vide** |
+
+### Points de vigilance
+- **Git** : travail réel non protégé — 5 fiches XXIe + `07_Contemporain/periode.md` + ce `TODO.md` sont **non committés**. Risque d'écrasement.
+- **`wiki/`** (format Karpathy-wiki) : contient du contenu philo réel (Socrate, Platon, Kant, Fichte + ~10 concepts) mais est **hors-arborescence et non lié**. À réintégrer ou archiver.
+- **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
 
 ---
 
-## 🔴 Priorité 1 — Dossier chronologique (axe historique)
+## 🔜 Priorités (ordre d'exécution)
 
-Créer les sous-dossiers et leurs fiches selon le plan du README. Chaque fiche peut reposer
-sur les dossiers `notes/`, `textes/`, `commentaires/`.
+### Phase 0 — Sécuriser (immédiat)
+- [ ] Commit des fiches XXIe non committées : Lyotard, Bauman, Hardt & Negri, Butler, Latour
+      + `07_Contemporain/periode.md` + ce `TODO.md`
+- Pourquoi en premier : travail réel non protégé.
 
-- [ ] **`01_Antiquite/`**
-  - [x] Pré-socratiques (Thalès, Héraclite, Parménide, Empédocle) ✅
-  - [x] Socrate / Platon / Aristote ✅ — fiches existantes dans `C_Philosophes/` ; fiche de période [`01_Antiquite/Socrate_Platon_Aristote/periode.md`](./01_Antiquite/Socrate_Platon_Aristote/periode.md) créée le 2026-08-29 (lien retour ajouté dans les 3 fiches)
-  - [x] Écoles hellénistiques ✅ — fiche de période créée le 2026-09-05 ; Diogène de Sinope ajouté à `C_Philosophes/`
-  - [x] Néoplatonisme (Plotin, Porphyre…) ✅ — fiche de période + fiche Plotin créées le 2026-09-06
-- [x] **`02_Moyen_Age/`** ✅ — fiche de période créée + Anselme de Cantorbéry + Guillaume d'Ockham (2026-09-06)
-- [x] **`03_Renaissance/`** ✅ — fiche de période + 10 fiches philosophes créées le 2026-09-06 : Pétrarque, Nicolas de Cues, Marsile Ficin, Pic de la Mirandole, Érasme, Thomas More, Machiavel, Montaigne, Giordano Bruno, Galilée. Structure : `Humanisme/`, `Philosophie_Politique/`, `Science/`.
-  - Reste à compléter (cf. `03_Renaissance/periode.md`) : Jean Bodin, Francis Bacon, Pietro Pomponazzi, Petrus Ramus, Guillaume Budé, Leonardo Bruni, Lorenzo Valla.
-- [x] **`04_Modernite/`** ✅ — fiche de période + 10 fiches philosophes créées le 2026-09-06 : Pascal, Leibniz, Malebranche, Montesquieu, Voltaire, Diderot, D'Alembert, Condillac, Helvétius, Vico. Fiches existantes complétées (référencées dans periode.md) : Descartes, Spinoza, Hobbes, Locke, Berkeley, Hume, Kant, Rousseau. Sous-dossiers : `Rationalisme/`, `Empirisme/`, `Lumieres/`.
-- [x] **`05_XIXe_Siecle/`** ✅ — bouclé le 2026-09-07 : fiche de période, 4 notes de courants (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`), 12 fiches créées (Engels, Saint-Simon, Fourier, Owen, Spencer, Renan, James, Peirce, Renouvier, Soloviev, **T.H. Green**, **Mikhail Bakunine**), 6 notes transversales (`B_Disciplines/Philosophie_Politique/`, `B_Disciplines/Existentialisme/`, `E_Concepts/Histoire/`, `Dialectique/`, `Alienation/`, `Progres/`), corrections (citation Kierkegaard apocryphe retirée, Silentio réattribué, titres uniformisés, typos).
-  - Reste : lier les fiches vers `D_Oeuvres/` (priorité 4) — dossier encore vide.
-- [ ] **`06_Xxe_Siecle/`** — Phénoménologie (Heidegger, Husserl), Existentialisme (Beauvoir, Sartre), Analytique — **complet** : toutes les fiches penseurs présentes (Husserl, Heidegger, Merleau-Ponty, Sartre, Beauvoir, Camus, Wittgenstein, Russell, Rawls, Arendt, Foucault) + **Habermas** créé. Sous-dossiers courants (Axe 1/2/3).
-- [ ] **`07_Contemporain/`** — Philosophie du XXIe siècle — **fiche de période créée** (`07_Contemporain/periode.md`) ; fiches penseurs à créer (Bauman, Lyotard, Hard & Negri, Butler, Latour…)
+### Phase 1 — Réseau de liens transversaux (cœur de la valeur)
+L'objectif du projet est une base **« liée entre elle »**. 83 fiches existent ; le maillage est
+le travail à plus haut rendu, sur du contenu déjà écrit.
+- [ ] Parcourir les 83 fiches `C_Philosophes/` ; compléter la section « Liens avec d'autres philosophes »
+      avec relations typées : influence / opposition / continuité / filiation
+- [ ] Liens vers disciplines `B_Disciplines/` et concepts `E_Concepts/` existants (Histoire, Dialectique, Alienation, Progres, Philosophie_Politique, Existentialisme)
+- [ ] Vérifier les liens réciproques avec les fiches de période `periode.md`
+- [ ] Fiches période : lien retour vers chaque fiche penseur de la période
+- **Règle** : un lien = bidirectionnel. Ajouté dans A → ajouter le retour B → A.
+- **Vérification** : aucune fiche sans au moins 2 liens sortants (sauf isolé réel).
 
-## 🟠 Priorité 2 — Traditions non-occidentales
+### Phase 2 — Disciplines (7 fiches-matières)
+Fiches de synthèse dans `B_Disciplines/`, chacune ancrée sur les penseurs déjà fichés (pas de
+création de nouveaux penseurs) :
+- [ ] `Metaphysique/` — Être, réalité, causalité (Platon → Leibniz → Heidegger)
+- [ ] `Epistemologie/` — Connaissance, vérité, croyance (Descartes, Locke, Kant, Popper)
+- [ ] `Ethique/` — Morale, bien, vertu (Aristote, Kant, Mill, Nietzsche, Levinas)
+- [ ] `Logique/` — Raisonnement, validité (Aristote, Leibniz, Frege/Russell/Wittgenstein)
+- [ ] `Esthetique/` — Beauté, art, jugement (Platon, Kant, Hegel, Nietzsche)
+- [ ] `Philosophie_de_lEsprit/` — Conscience, mental, corps (Descartes, Brentano, Husserl, Ryle)
+- [ ] `Phenomenologie/` — Conscience, perception, intentionnalité (Husserl, Heidegger, Merleau-Ponty, Sartre)
+- Format : fiche-matière (définition, questions centrales, courants, penseurs liés → `C_Philosophes/`, concepts liés → `E_Concepts/`).
+- Ces fiches sont le **hub** du maillage penseurs↔matières.
 
-Compléter `A_Grege_Traditions/` (seulement Chinoise et Indienne existent pour l'instant) :
+### Phase 3 — Œuvres fondatrices (lancer `D_Oeuvres/`)
+Un sous-dossier par œuvre ; la fiche œuvre relie auteur (→ `C_Philosophes/`), période (→ `0X_`),
+concepts (→ `E_Concepts/`). Nommer sans accents.
 
-- [ ] **`Chinoise/`** — Confucius ✅, Laozi ✅ ; à ajouter : Legalisme, etc.
-- [ ] **`Indienne/`** — Siddhartha_Gautama (Buddhisme) ✅ ; à ajouter : Hinduisme, Jainisme…
-- [ ] **`Africaine/`** — Philosophie africaine (à créer)
-- [ ] **`Moyen_Orientale/`** — Philosophie du Moyen-Orient (à créer)
+Lancement avec 6 œuvres fondatrices :
+- [ ] `Republique_Platon/` — justice, cité, allégorie de la caverne
+- [ ] `Organon_Aristote/` (Logique) — syllogistique
+- [ ] `Meditations_Descartes/` — cogito, doute méthodique
+- [ ] `Ethique_Spinoza/` — substance, modes, éthique géométrique
+- [ ] `Genealogie_Morale_Nietzsche/` — ressentiment, morale des faibles
+- [ ] `Critique_Raison_Pure_Kant/` — conditions de la connaissance
 
-## 🟡 Priorité 3 — Disciplines (par matière)
+Ensuite (2e vague) : Éthique_Nicoleomachie (Aristote), Confessions_Augustin, Summa_Theologiae (Thomas),
+Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_Marx, Etre_et_Temps (Heidegger), Structure_Révolutions_Scientifiques (Kuhn).
 
-Créer `B_Disciplines/` avec un sous-dossier par matière :
+### Phase 4 — Dossiers vides → fiches pilotes
+- [ ] `A_Grege_Traditions/Africaine/` — fiche pilote : sagesse orale / ethnophilosophie (Kagame, Tempels) ou fiche de période d'abord
+- [ ] `A_Grege_Traditions/Moyen_Orientale/` — fiche pilote : Avicenne ou Al-Farabi (→ liens avec Aristote, Maimonide)
+- [ ] `F_Auteurs_Contemporains/` — fiche pilote : Bernard Stiegler ou Barbara Cassin (critères : vivant/mort <30 ans, œuvre active)
+- [ ] Compléter `Chinoise/` (Legalisme) et `Indienne/` (Hinduisme, Jainisme)
+- Chaque pilote respecte `_TEMPLATE.md` et crée ses liens vers l'existant (pas de fiche isolée).
 
-- [ ] `Metaphysique/` — Être, réalité, causalité
-- [ ] `Epistemologie/` — Connaissance, vérité, croyance
-- [ ] `Ethique/` — Morale, bien, vertu
-- [ ] `Logique/` — Raisonnement, validité
-- [ ] `Esthetique/` — Beauté, art, jugement
-- [x] `Philosophie_Politique/` — Justice, pouvoir, État (note créée, angle XIXe : Marx, Tocqueville)
-- [ ] `Philosophie_de_lEsprit/` — Conscience, mental, corps
-- [x] `Existentialisme/` — Existence, liberté, sens (note créée, angle XIXe : Kierkegaard)
-- [ ] `Phenomenologie/` — Conscience, perception, intentionnalité
+### Phase 5 — Réintégrer `wiki/`
+Le wiki Karpathy n'est pas un intrus : contenu philo réel (Socrate, Platon, Kant, Fichte ;
+concepts : maïeutique, ignorance socratique, socratisme, examen de vie, Tathandlung…).
+- [ ] Décider du sort : convertir en fiches `E_Concepts/` + enrichissements `C_Philosophes/`, **ou** archiver tel quel
+- [ ] Les concepts wiki repris deviennent des sous-dossiers `E_Concepts/`
 
-## 🟢 Priorité 4 — Œuvres (par livre / texte)
-
-Créer `D_Oeuvres/` avec un sous-dossier par texte célèbre :
-
-- [ ] `Republique_Platon/`
-- [ ] `Ethique_Nietzsche/`, `Généalogie_Morale/`
-- [ ] `Méditations_Descartes/`, `Logique/` (Aristote)
-- [ ] … toute autre œuvre majeure à documenter
-
-## 🔵 Priorité 5 — Concepts (par concept abstrait)
-
-Créer `E_Concepts/` avec un sous-dossier par concept :
-
-- [ ] `Liberte/`, `Connaissance/`, `Justice/`, `Être/`, `Vérité/`, `Bien/`, `Raison/`…
-- [x] `Histoire/`, `Dialectique/`, `Alienation/`, `Progres/` (notes créées, angle XIXe)
-
-## 🟣 Priorité 6 — Auteurs contemporains
-
-Créer `F_Auteurs_Contemporains/` pour les philosophes récents ou vivants (à définir).
+### Phase 6 — Restes optionnels (backlog, non bloquant)
+- Renaissance : Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla (cf. `03_Renaissance/periode.md`)
+- XXIe : Timothy Morton, Nick Bostrom, fiches IA/transhumanisme
+- Concepts 2e vague : `Liberte/`, `Connaissance/`, `Justice/`, `Être/`, `Vérité/`, `Bien/`, `Raison/`
+- Homogénéisation de la profondeur des fiches (40 lignes vs 200+) — au fil des retouches.
 
 ---
 
-## 🔗 Travail transversal : relier les fiches
+## 📏 Métrique de fin de projet
+- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`)
+- Toute fiche ≥ 2 liens bidirectionnels
+- `D_Oeuvres/` ≥ 6 œuvre fondatrices
+- `wiki/` réintégré ou archivé avec décision tracée
 
-Une fois les fiches créées, exploiter la section **« Liens avec d'autres philosophes »** de
-chaque fiche pour créer un réseau de connexions (influence, opposition, continuité) entre :
-
-- les penseurs de `C_Philosophes/` et leur placement chronologique dans `01`→`07`,
-- les penseurs et les disciplines/concepts qui les éclairent,
-- les œuvres et les auteurs.
-
-## 📏 Conventions à respecter (rappel)
-
-- Dossiers en **camelCase** ou `_` pour les espaces.
-- **Pas d'accents** dans les noms de dossiers (sauf README).
-- **Ordre alphabétique** pour les sous-dossiers.
-- Une fiche suit le `_TEMPLATE.md` : biographie, œuvres majeures, idées clés, courant/école,
-  influences, citations marquantes, liens avec d'autres philosophes, notes personnelles.
+## 🧭 Conventions (rappel)
+- **Fiches** : modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
+- **Dossiers** : camelCase / `_`, **pas d'accents**, ordre alphabétique (sauf README).
+- **Chaque fiche créée** : liens bidirectionnels dès la création (pas de fiches isolées).
+- Ce `TODO.md` est mis à jour à chaque coche + ligne « Dernière mise à jour » en tête.

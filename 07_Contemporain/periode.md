@@ -32,9 +32,9 @@ La fin des « grands récits » (Lyotard, 1979) — progrès, émipation, esprit
 
 | Penseur | Apport | Fiche |
 |---|---|---|
-| **Jean-François Lyotard** | La condition postmodern : fin des grands récits | [C_Philosophes](../C_Philosophes/) — *à créer* |
-| **Zygmunt Bauman** | La « modernité liquide » : relations, identités, institutions qui se délient | [C_Philosophes/Bauman.md](../C_Philosophes/Bauman.md) — *à créer* |
-| **Michael Hard & Antonio Negri** | Le « peuple-en-réseau » et les « communs » ; le politique sans État | [C_Philosophes](../C_Philosophes/) — *à créer* |
+| **Jean-François Lyotard** | La condition postmoderne : fin des grands récits | [C_Philosophes/Jean-Francois_Lyotard.md](../C_Philosophes/Jean-Francois_Lyotard.md) ✅ |
+| **Zygmunt Bauman** | La « modernité liquide » : relations, identités, institutions qui se délient | [C_Philosophes/Zygmunt_Bauman.md](../C_Philosophes/Zygmunt_Bauman.md) ✅ |
+| **Michael Hardt & Antonio Negri** | Le « peuple-en-réseau » et les « communs » ; le politique sans État | [C_Philosophes/Hardt_et_Negri.md](../C_Philosophes/Hardt_et_Negri.md) ✅ |
 
 ## II — Philosophie de l'IA, des données et des techniques
 
@@ -46,7 +46,7 @@ Nouveau champ du XXIe : l'intelligence artificielle, les algorithmes, le big dat
 |---|---|---|
 | **Philosophie de l'IA** | Conscience artificielle, intentionnalité, test de Turing repensé | *à créer* |
 | **Transhumanisme / post-humanisme** | Dépassement du corps, augmentation, cyborg, éthique de l'avenir humain | *à créer* |
-| **Judith Butler** | Identité de genre comme performance ; théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) — *à créer* |
+| **Judith Butler** | Identité de genre comme performance ; théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) ✅ |
 | **Nick Bostrom** | Risque existentiel de l'IA, prudence épistémologique | *à créer* |
 
 ## III — Bioéthique et philosophie de la vie
@@ -62,7 +62,7 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 
 | Penseur / thème | Apport | Fiche |
 |---|---|---|
-| **Bruno Latour** | Ecologie politique, « nature-politique », les non-humains en scène | [C_Philosophes/Bruno_Latour.md](../C_Philosophes/Bruno_Latour.md) — *à créer* |
+| **Bruno Latour** | Écologie politique, « nature-politique », les non-humains en scène | [C_Philosophes/Bruno_Latour.md](../C_Philosophes/Bruno_Latour.md) ✅ |
 | **Timothy Morton** | « Écologie profonde », l'esthétique du monstrueux et de l'interdépendance | *à créer* |
 
 ## V — Philosophie politique contemporaine
@@ -78,12 +78,13 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 
 ## À compléter (Prochaines étapes)
 
-- [ ] Fiche **Zygmunt Bauman** dans `C_Philosophes/` (modernité liquide)
-- [ ] Fiches **Hard & Negri** dans `C_Philosophes/` (communs, peuple-en-réseau)
-- [ ] Fiche **Judith Butler** dans `C_Philosophes/` (genre, performance)
-- [ ] Fiche **Bruno Latour** dans `C_Philosophes/` (écologie politique, non-humains)
-- [ ] Fiche **Jean-François Lyotard** dans `C_Philosophes/` (postmodernisme, fin des grands récits)
-- [ ] Fiches penseurs de l'IA / transhumanisme (à créer)
+- [x] Fiche **Zygmunt Bauman** dans `C_Philosophes/` (modernité liquide) ✅
+- [x] Fiches **Hard & Negri** dans `C_Philosophes/` (communs, peuple-en-réseau) ✅
+- [x] Fiche **Judith Butler** dans `C_Philosophes/` (genre, performance) ✅
+- [x] Fiche **Bruno Latour** dans `C_Philosophes/` (écologie politique, non-humains) ✅
+- [x] Fiche **Jean-François Lyotard** dans `C_Philosophes/` (postmodernisme, fin des grands récits) ✅
+- [ ] Fiches penseurs de l'IA / transhumanisme (à créer) — ex. Nick Bostrom
+- [ ] Fiche **Timothy Morton** (écologie profonde) — mentionné en section IV
 - [ ] Lien vers `E_Concepts/` — Liberté, Pouvoir, Nature, Vérité (post-vérité)
 - [ ] Lien vers `B_Disciplines/` — Éthique (bioéthique), Philosophie_politique, Esthétique
 

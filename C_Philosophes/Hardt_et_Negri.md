@@ -1,0 +1,67 @@
+# Michael Hardt & Antonio Negri
+
+> Fiche double : les deux auteurs travaillent indissociablement depuis *Empire* (2000).
+
+## Biographie
+
+**Michael Hardt**
+- **Naissance :** 1960, Washington D.C. (États-Unis)
+- **Décès :** —
+- **Parcours :** Littérature comparée puis philosophie politique ; professeur à Duke University. Traducteur de Gramsci et Derrida.
+
+**Antonio Negri**
+- **Naissance :** 1er août 1933, Padoue (Italie)
+- **Décès :** 16 décembre 2023, Paris (France)
+- **Parcours :** Militant de l'« autonomia » italienne (années 1970) ; professeur de science politique à Padoue. Emprisonné puis exilé en France (1983-1997). Figure de l'opérisme italien (marxisme autonome).
+
+- **Contexte historique :** Fin des grandes idéologies, mondialisation néolibérale, guerres du Golfe, altermondialisme (Seattle 1999), mouvements des places (2011).
+
+## Œuvres majeures
+| Titre | Année | Notes |
+|---|---|---|
+| Empire | 2000 | Ouvrage fondateur : l'empire comme nouveau régime de pouvoir mondial sans centre |
+| Multitude: War and Democracy in the Age of Empire | 2004 | Le contre-pouvoir : la multitude comme sujet politique de la mondialisation |
+| Commonwealth | 2009 | Proposition positive : les « communs » comme alternative au privé et au public |
+| Assembly | 2017 | Penser les nouveaux mouvements sociaux (occupations, assemblées) après le déclin des partis |
+
+*(Negri seul : La constitution du temps, 1979 ; Le pouvoir constituant, 1992 — écrits depuis la prison.)*
+
+## Idées clés
+1. **Empire** — Le pouvoir mondial n'est plus l'impérialisme d'un État (modèle du XIXe-XXe) mais un ordre *décentré et déterritorialisé* : marchés, réseaux, organisations supranationales, droit et guerre permanente. Il n'y a plus de « dehors » : Empire est le système mondial tout entier.
+2. **La multitude** — Face à Empire, le sujet révolutionnaire n'est plus le prolétariat industriel ni le peuple-nation, mais la **multitude** : l'ensemble hétérogène des travailleurs, migrants, précaires, connectés — un « peuple-en-réseau » qui ne peut jamais être ramené à l'un.
+3. **Le travail immatériel** — La production dominante aujourd'hui n'est plus matérielle mais **immatérielle** : knowledge, affects, communication, code. Ce travail produit non pas des objets mais des *relations et des formes de vie* — d'où le contrôle direct du pouvoir sur la coopération sociale elle-même.
+4. **Les communs** — Contre la propriété privée et le tout-État, les « communs » : ressources partagées (langage, savoirs, nature, villes) gérées collectivement. La sortie d'Empire passe par l'expropriation des expropriateurs, c'est-à-dire la réappropriation des communs.
+5. **Pouvoir constituant** — (Negri, héritage Spinoza) La puissance d'invention des collectifs qui ne cesse de précéder et de subvertir le pouvoir constitué (États, constitutions). Les mouvements sociaux sont des actes de pouvoir constituant permanent.
+
+## Courant / École philosophique
+- Marxisme autonome / opérisme italien (Negri)
+- Théorie politique critique de la mondialisation
+- Néomarxisme contemporain (avec Zizek, Badiou, Rancière)
+
+## Influences
+- **A l'influence de :** Marx (*Grundrisse*, le « general intellect »), Spinoza (multitudo, puissance, immanence), Gramsci (hégémonie, guerre de position), Deleuze & Guattari (rhizome, déterritorialisation), Foucault (biopouvoir).
+- **Ils ont influencé :** Les mouvements altermondialistes, Occupy et les Indignés, les théories des communs numériques (open source, creative commons), la critique des plateformes.
+
+## Citations marquantes
+> « Empire se présente sans frontières : c'est une machine de pouvoirs qui ne connaît plus de dehors. » — *Empire*
+> « La multitude ne peut pas devenir peuple : c'est là sa force, pas sa faiblesse. » — *Multitude*
+> « Le general intellect devient aujourd'hui la force productive principale : la connaissance est le grand levier de la transformation du monde. » — d'après *Commonwealth*
+
+## Liens avec d'autres philosophes
+- **Marx** → Héritiers directs, mais actualisés : le « general intellect » des *Grundrisse* devient le travail immatériel ; la lutte des classes devient la multitude contre Empire.
+- **Spinoza** → Negri se réclame explicitement de Spinoza : la multitudo, la puissance (potentia) contre le pouvoir (potestas), l'immanence radicale.
+- **Deleuze** → Concepts repris (rhizome, immanence, déterritorialisation) pour décrire les réseaux du pouvoir et de la résistance.
+- **Foucault** → La biopolitique est prolongée : Empire gouverne la vie sociale elle-même (attention, affects, données).
+- **Habermas** → Opposition : pas de débat démocratique universel possible dans Empire selon Hardt & Negri ; la démocratie doit naître de la multitude en acte, pas de la discussion idéal.
+- **Bauman** → Convergence sur le diagnostic (mondialisation, précarité, liquéfaction du politique), divergence sur la solution (communs révolutionnaires vs réformes sociales).
+
+## Notes personnelles
+- *Empire* (2000) a été lu comme un « manifeste du mouvement altermondialiste » : il donne un cadre théorique à la mondialisation vue d'en bas.
+- La notion de **communs** est sans doute leur apport le plus durable : elle irrigue aujourd'hui les débats sur les données, les logiciels libres, l'eau, les semences et les villes.
+- Question critique : la multitude peut-elle vraiment être un sujet politique, ou est-ce une abstraction ? Le déclin des mouvements des places après 2011 en pose la limite.
+- À relier à `E_Concepts/Liberte/`, `B_Disciplines/Philosophie_Politique/` et à `C_Philosophes/Karl_Marx.md`.
+- Placés dans le dossier chronologique : [`../07_Contemporain/periode.md`](../07_Contemporain/periode.md).
+
+---
+*Créée le : 2026-09-08 (Priorité 1 — dossier chronologique XXIe)*
+*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
