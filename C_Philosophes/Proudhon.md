@@ -66,6 +66,8 @@
 - **Pierre Rosanvallon** → la critique du capitalisme et de l'État
 - **André Gorz** (Michael Löwy) → l'**autogestion**, l'**autonomie**
 
+- **Dialectique** -> [[E_Concepts/Dialectique/Dialectique|Dialectique]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 Proudhon est **l'un des pères** de l'**anarchisme** et du **socialisme libertaire**. Sa formule « **la propriété, c'est le vol** » est l'un des **slogans** les plus célèbres de l'histoire de la pensée. Elle a été reprise, commentée, détournée par tout le XXe siècle (de Bakounine à Karl Marx, de Lénine à Keynes, de Macron à Trump).
 

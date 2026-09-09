@@ -35,6 +35,7 @@
 - **Spinoza** → continuité (matérialisme, contrat social)
 - **Hobbes** ↔ **Aristote** → opposition (homme naturellement social vs homme naturellement politique)
 
+- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 [à compléter : rapport entre Hobbes et les théories de la sécurité internationale, influence sur le réalisme politique]
 

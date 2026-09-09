@@ -55,6 +55,7 @@
 - **Tocqueville** → héritier direct (la liberté politique, le danger de la tyrannie de la majorité)
 - **Constant** → l'opposition au despotisme
 
+- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 Montesquieu est **le fondateur de la science politique** moderne. Avant lui, la politique était théologique (Thomas d'Aquin, Bossuet) ou machiavélique (Machiavel) ou juridique (Bodin). Montesquieu en fait une **science empirique** : on observe les peuples, on compare, on dégage des lois générales. C'est l'**esprit scientifique** appliqué à l'humain.
 

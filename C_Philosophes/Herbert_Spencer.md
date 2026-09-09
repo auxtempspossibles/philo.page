@@ -43,6 +43,7 @@
 - **Durkheim** → interlocuteur et adversaire
 - **Nietzsche** → mépris réciproque (Nietzsche raille l'« anglomanie »)
 
+- **Progres** -> [[E_Concepts/Progres/Progres|Progres]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 [à compléter]
 

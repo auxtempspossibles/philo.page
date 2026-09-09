@@ -44,6 +44,8 @@
 - **Dühring** → l'adversaire réfuté
 - **Lénine** → l'héritier qui systématise à son tour
 
+- **Dialectique** -> [[E_Concepts/Dialectique/Dialectique|Dialectique]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 [à compléter]
 

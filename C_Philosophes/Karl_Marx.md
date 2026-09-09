@@ -37,6 +37,10 @@
 - **Marx** ↔ **Engels** → collaboration (co-auteur du Manifeste)
 - **Marx** ↔ **Kropotkine** → divergence (État vs anarchisme)
 
+- **Dialectique** -> [[E_Concepts/Dialectique/Dialectique|Dialectique]] (retour bidirectionnel, Phase 1).
+- **Histoire** -> [[E_Concepts/Histoire/Histoire|Histoire]] (retour bidirectionnel, Phase 1).
+- **Alienation** -> [[E_Concepts/Alienation/Alienation|Alienation]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 [à compléter : rapport entre Marx et les études postcoloniales, influence sur la sociologie critique]
 

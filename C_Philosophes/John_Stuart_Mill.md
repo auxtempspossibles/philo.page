@@ -70,6 +70,8 @@
 - **Dewey** → le pragmatisme
 - **Sartre** → Mill est l'un des modèles du libéralisme
 
+- **Progres** -> [[E_Concepts/Progres/Progres|Progres]] (retour bidirectionnel, Phase 1).
+- **Philosophie_Politique** -> [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 Mill est **le plus grand libéral** du XIXe siècle. Son *De la liberté* (1859) est l'un des **textes fondateurs** du libéralisme moderne (avec Locke, Tocqueville, Constant). C'est aussi l'un des **manifestes** de la liberté de pensée et d'expression.
 

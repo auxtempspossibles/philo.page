@@ -66,6 +66,8 @@
 - **Heidegger** → la critique de la « métaphysique » (Comte est une étape)
 - **Hannah Arendt** → la critique de la société de masse (Comte est l'un des précurseurs de la société administrée)
 
+- **Progres** -> [[E_Concepts/Progres/Progres|Progres]] (retour bidirectionnel, Phase 1).
+- **Histoire** -> [[E_Concepts/Histoire/Histoire|Histoire]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 Comte est **le fondateur** de la **sociologie** comme science. Le mot « sociologie » est de lui (1838). Il faut noter que la sociologie a été inventée en **même temps** (et indépendamment) par **Herbert Spencer** en Angleterre, et par **Gustav Ratzenhofer** en Allemagne, mais Comte en est le **fondateur déclaré**.
 

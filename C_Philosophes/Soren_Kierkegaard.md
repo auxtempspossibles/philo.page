@@ -35,6 +35,7 @@
 - **Sartre** → héritier (existentialisme, liberté)
 - **Kierkegaard** ↔ **Nietzsche** → contemporains (mort de Dieu vs foi)
 
+- **Existentialisme** -> [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 [à compléter : rapport entre Kierkegaard et les thérapies existentielles, influence sur la psychiatrie]
 

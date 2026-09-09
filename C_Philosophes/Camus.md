@@ -41,6 +41,7 @@
 - **Nietzsche** → Dialogue avec le concept de dépassement et la nécessité de créer ses propres valeurs face au vide.
 - **L'Absurde vs l'Existentialisme** → Contrairement à Sartre qui cherche à construire une essence par la liberté, Camus insiste sur le maintien de la tension face à l'absurde.
 
+- **Existentialisme** -> [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] (retour bidirectionnel, Phase 1).
 ## Notes personnelles
 - **L'Absurde n'est pas le nihilisme :** Pour Camus, reconnaître l'absurde est le point de départ d'une vie plus authentique et lucide, pas une raison pour tout détruire.
 - **La tension éthique :** Sa pensée est un équilibre entre la reconnaissance de l'absurde et le refus du suicide, entre la liberté individuelle et la responsabilité collective.
