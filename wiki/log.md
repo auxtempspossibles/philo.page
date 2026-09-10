@@ -22,3 +22,19 @@ Every ingest, lint run, and maintenance operation is recorded here automatically
 
 **Updated pages**：
 
+
+
+## [2026-09-09 18:26] ingest | Anselme de Cantorbéry · 1175s · glm-5.3-flash:cloud · 4.1KB
+
+**Pages créées**：[[sources/anselme_de_cantorbery_b2e5c5.md]], [[entities/augustin-dhippone.md]], [[entities/anselme-de-cantorbéry.md]], [[entities/thomas-daquin.md]], [[entities/abélard.md]], [[entities/ockham.md]], [[entities/descartes.md]], [[concepts/réalisme-des-universaux.md]], [[concepts/fides-quaerens-intellectum.md]], [[concepts/argument-ontologique.md]], [[concepts/satisfaction-vicaire.md]], [[concepts/scolastique.md]], [[concepts/augustinisme.md]], [[concepts/nominalisme.md]]
+
+**Pages mises à jour**：[[wiki/entities/kant.md]], [[wiki/entities/anselme-de-cantorbéry.md]], [[kant]]
+
+
+
+## [2026-09-09 18:47] ingest | Aristote · 1151s · glm-5.3-flash:cloud · 4.8KB
+
+**Pages créées**：[[sources/aristote_79951d.md]], [[entities/aristote.md]], [[concepts/eudaimonia.md]], [[concepts/les-quatre-causes.md]], [[concepts/moteur-immobile.md]], [[concepts/juste-milieu.md]], [[concepts/théorie-des-formes.md]], [[concepts/substance-ousia.md]], [[concepts/zoon-politikon.md]], [[concepts/téléologie.md]]
+
+**Pages mises à jour**：[[wiki/entities/kant.md]], [[wiki/entities/thomas-daquin.md]], [[wiki/entities/platon.md]], [[platon]], [[thomas-daquin]], [[kant]]
+

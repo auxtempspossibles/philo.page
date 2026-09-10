@@ -5,6 +5,7 @@ updated: 2026-09-07
 sources:
   - "[[sources/fichte_16d7f6]]"
 tags:
+  - "person"
 aliases:
   - "Fichte"
   - "Johann Gottlieb Fichte"

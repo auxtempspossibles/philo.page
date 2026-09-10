@@ -5,6 +5,7 @@ updated: 2026-09-07
 sources:
   - "[[sources/socrate_0a6038]]"
 tags:
+  - "person"
 aliases:
   - "Socrate d'Athènes"
   - "Socrates"
@@ -16,7 +17,7 @@ generation_complete: true
 
 ## Description
 
-Socrate (vers 470 – 399 av. J.-C.) est un philosophe athénien né dans le dème d'Alopeke, fils du sculpteur Sophronisque et de la sage-femme Phénarète. N'ayant laissé aucun écrit, il n'est connu qu'à travers ses disciples et contemporains : [[Platon]] (l'*Apologie*, le *Criton*, le *Phédon*), [[Xénophon]] (les *Mémorables*) et la satire d'Aristophane (*Les Nuées*). Il enseignait sur l'Agora, attirant une jeunesse nombreuse — dont Alcibiade et Critias — et servit comme hoplite durant la Guerre du Péloponnèse. Jugé pour « corrompre la jeunesse » et « ne pas reconnaître les dieux de l'État », il est condamné à mort et meurt par la ciguë en 399 av. J.-C., refusant de s'évader malgré les sollicitations de ses amis (voir [[Mort de Socrate]]). Ses idées clés — la [[Maïeutique]], l'aveu d'ignorance ([[Ignorance socratique]]) et l'[[Intellectualisme moral]] — fondent le [[Socratisme]] et rayonnent sur le platonisme, le cynisme (via [[Antisthène]]), le stoïcisme et toute la philosophie occidentale. Sa mort, acte de cohérence absolue entre pensée et vie, incarne l'[[Examen de vie]] et l'[[Obéissance à la conscience]] qu'il prônait, et le distingue radicalement des [[Sophistes]] qu'il combattait.
+Socrate (vers 470 – 399 av. J.-C.) est un philosophe athénien né dans le dème d'Alopeke, fils du sculpteur Sophronisque et de la sage-femme Phénarète. N'ayant laissé aucun écrit, il n'est connu qu'à travers ses disciples et contemporains : [[entities/platon|Platon]] (l'*Apologie*, le *Criton*, le *Phédon*), [[entities/xénophon|Xénophon]] (les *Mémorables*) et la satire d'Aristophane (*Les Nuées*). Il enseignait sur l'Agora, attirant une jeunesse nombreuse — dont Alcibiade et Critias — et servit comme hoplite durant la Guerre du Péloponnèse. Jugé pour « corrompre la jeunesse » et « ne pas reconnaître les dieux de l'État », il est condamné à mort et meurt par la ciguë en 399 av. J.-C., refusant de s'évader malgré les sollicitations de ses amis (voir [[entities/mort-de-socrate|Mort de Socrate]]). Ses idées clés — la [[concepts/maïeutique|Maïeutique]], l'aveu d'ignorance ([[concepts/ignorance-socratique|Ignorance socratique]]) et l'[[concepts/intellectualisme-moral|Intellectualisme moral]] — fondent le [[concepts/socratisme|Socratisme]] et rayonnent sur le platonisme, le cynisme (via [[entities/antisthène|Antisthène]]), le stoïcisme et toute la philosophie occidentale. Sa mort, acte de cohérence absolue entre pensée et vie, incarne l'[[concepts/examen-de-vie|Examen de vie]] et l'[[concepts/obéissance-à-la-conscience|Obéissance à la conscience]] qu'il prônait, et le distingue radicalement des [[entities/sophistes|Sophistes]] qu'il combattait.
 
 ## Entités associées
 

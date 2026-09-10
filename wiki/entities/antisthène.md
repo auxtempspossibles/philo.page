@@ -5,6 +5,7 @@ updated: 2026-09-07
 sources:
   - "[[sources/socrate_0a6038]]"
 tags:
+  - "person"
 aliases:
   - "Antisthenes"
   - "Ἀντισθένης"
@@ -15,7 +16,7 @@ generation_complete: true
 
 ## Description
 
-Antisthène (en grec ancien Ἀντισθένης, v. 446 – v. 366 av. J.-C.) est un philosophe athénien, fils d'un Athénien et d'une esclave thrace, disciple de [[Socrate]] et fondateur de l'école des Cyniques. Selon la tradition, il aurait d'abord fréquenté les [[Sophistes]] — Gorgias passe pour son premier maître — avant de devenir l'un des compagnons les plus fidèles de Socrate, qu'il rejoint à pied chaque jour depuis le Pirée et dont il assiste à la [[Mort de Socrate]] en 399 av. J.-C. Il appartient aux « petits socratiques », aux côtés d'[[Aristippe de Cyrène]] et de [[Phédon d'Élis|l'Élidien]], qui forment avec lui le courant du [[Socratisme
+Antisthène (en grec ancien Ἀντισθένης, v. 446 – v. 366 av. J.-C.) est un philosophe athénien, fils d'un Athénien et d'une esclave thrace, disciple de [[entities/socrate|Socrate]] et fondateur de l'école des Cyniques. Selon la tradition, il aurait d'abord fréquenté les [[entities/sophistes|Sophistes]] — Gorgias passe pour son premier maître — avant de devenir l'un des compagnons les plus fidèles de Socrate, qu'il rejoint à pied chaque jour depuis le Pirée et dont il assiste à la [[entities/mort-de-socrate|Mort de Socrate]] en 399 av. J.-C. Il appartient aux « petits socratiques », aux côtés d'Aristippe de Cyrène et de l'Élidien, qui forment avec lui le courant du [[Socratisme
 
 ## Entités associées
 

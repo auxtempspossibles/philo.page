@@ -16,7 +16,7 @@ generation_complete: true
 
 ## Définition
 
-La maïeutique est la méthode que [[Socrate]] applique à sa propre pratique : se présentant comme « accoucheur d'âmes », il ne transmet aucun savoir tout fait et ne donne pas de réponses ; il conduit ses interlocuteurs à accoucher de leurs propres idées — et de leurs propres contradictions. La méthode s'appuie sur l'elenchos, l'examen par questions-réponses visant à faire émerger la vérité. La source y voit une métaphore puissante : la philosophie n'est pas un enseignement de doctrines, mais un accompagnement de chacun vers sa propre vérité.
+La maïeutique est la méthode que [[entities/socrate|Socrate]] applique à sa propre pratique : se présentant comme « accoucheur d'âmes », il ne transmet aucun savoir tout fait et ne donne pas de réponses ; il conduit ses interlocuteurs à accoucher de leurs propres idées — et de leurs propres contradictions. La méthode s'appuie sur l'elenchos, l'examen par questions-réponses visant à faire émerger la vérité. La source y voit une métaphore puissante : la philosophie n'est pas un enseignement de doctrines, mais un accompagnement de chacun vers sa propre vérité.
 
 ## Caractéristiques principales
 
@@ -24,12 +24,12 @@ La maïeutique est la méthode que [[Socrate]] applique à sa propre pratique : 
 - **Fondée sur l'elenchos** : l'examen procède par questions-réponses successives, dans le but de faire émerger la vérité, non d'imposer une thèse.
 - **Métaphore à résonance biographique** : l'image de l'accouchement renvoie au métier de sage-femme de la mère de Socrate, Phénarète ; le fils « accouche » les âmes comme la mère mettait au jour les enfants.
 - **Conception de la philosophie comme accompagnement** : il ne s'agit pas d'enseigner des doctrines, mais d'accompagner chacun vers sa propre vérité.
-- **Gratuité et recherche de la vérité** : la maïeutique oppose Socrate aux [[Sophistes]] — lui pratique gratuitement et cherche la vérité ; eux enseignent pour de l'argent et cherchent à convaincre.
+- **Gratuité et recherche de la vérité** : la maïeutique oppose Socrate aux [[entities/sophistes|Sophistes]] — lui pratique gratuitement et cherche la vérité ; eux enseignent pour de l'argent et cherchent à convaincre.
 
 ## Applications
 
-- **Dans les dialogues socratiques** rapportés par [[Platon]] et [[Xénophon]] : Socrate interroge ses interlocuteurs sur des notions morales et les conduit, par questions successives, à réviser leurs réponses initiales jusqu'à la reconnaissance de leurs contradictions. C'est notamment dans le *Théétète* de Platon que Socrate développe la comparaison avec la sage-femme.
-- **Face aux [[Sophistes]]** : la maïeutique définit un modèle d'éducation gratuit, tourné vers la vérité, par opposition à un enseignement payant visant la persuasion.
+- **Dans les dialogues socratiques** rapportés par [[entities/platon|Platon]] et [[entities/xénophon|Xénophon]] : Socrate interroge ses interlocuteurs sur des notions morales et les conduit, par questions successives, à réviser leurs réponses initiales jusqu'à la reconnaissance de leurs contradictions. C'est notamment dans le *Théétète* de Platon que Socrate développe la comparaison avec la sage-femme.
+- **Face aux [[entities/sophistes|Sophistes]]** : la maïeutique définit un modèle d'éducation gratuit, tourné vers la vérité, par opposition à un enseignement payant visant la persuasion.
 - **Postérité pédagogique** : la maïeutique inspire les démarches dites « socratiques » — enseignement par le questionnement, entretiens philosophiques — où l'accompagnateur n'impose pas de contenu mais fait produire la réponse par l'interrogé lui-même.
 
 ## Concepts associés

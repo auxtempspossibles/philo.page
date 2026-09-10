@@ -23,14 +23,14 @@ L'ignorance socratique est le principe selon lequel la véritable sagesse consis
 - **Lucidité plutôt que savoir** : la sagesse ne réside pas dans la possession d'un savoir, mais dans la conscience de ce que l'on ignore.
 - **Contraste avec le faux savoir** : la plupart des hommes croient savoir sans rien savoir ; Socrate se distingue uniquement par le fait qu'il sait qu'il ignore.
 - **Fondement de la philosophie** : la reconnaissance de sa propre ignorance constitue, selon la source, le point de départ de toute démarche philosophique véritable.
-- **Attribution** : la formule est rattachée à l'Apologie de Socrate de [[Platon]], source principale de la pensée socratique.
-- **Articulation avec la méthode** : reconnaître son ignorance permet à l'interlocuteur d'être « accouché » de ses propres contradictions par l'examen, en lien avec la [[Maïeutique]].
+- **Attribution** : la formule est rattachée à l'Apologie de Socrate de [[entities/platon|Platon]], source principale de la pensée socratique.
+- **Articulation avec la méthode** : reconnaître son ignorance permet à l'interlocuteur d'être « accouché » de ses propres contradictions par l'examen, en lien avec la [[concepts/maïeutique|Maïeutique]].
 
 ## Applications
 
-- **Posture épistémologique** : fondement de la modestie intellectuelle et de la remise en question des prétentions au savoir, notamment face aux [[Sophistes]], qui prétendent détenir un savoir enseignable.
-- **Pédagogie du dialogue** : en admettant son ignorance, le questionneur guide l'interlocuteur vers la découverte par lui-même, conformément à la [[Maïeutique]] et à la [[Question socratique]].
-- **Éthique de la connaissance** : incitation à examiner ses croyances avant d'affirmer, en cohérence avec l'[[Examen de vie]] et l'[[Intellectualisme moral]].
+- **Posture épistémologique** : fondement de la modestie intellectuelle et de la remise en question des prétentions au savoir, notamment face aux [[entities/sophistes|Sophistes]], qui prétendent détenir un savoir enseignable.
+- **Pédagogie du dialogue** : en admettant son ignorance, le questionneur guide l'interlocuteur vers la découverte par lui-même, conformément à la [[concepts/maïeutique|Maïeutique]] et à la [[concepts/question-socratique|Question socratique]].
+- **Éthique de la connaissance** : incitation à examiner ses croyances avant d'affirmer, en cohérence avec l'[[concepts/examen-de-vie|Examen de vie]] et l'[[concepts/intellectualisme-moral|Intellectualisme moral]].
 
 ## Concepts associés
 

@@ -24,16 +24,16 @@ L'examen de vie est le principe socratique formulé dans l'Apologie : « une vie
 - Quatrième idée clé de la pensée de Socrate selon la source
 - Conçoit la philosophie non comme un loisir, mais comme une exigence de vie
 - Examen constant et permanent : porte sur ses croyances, ses valeurs et sa cité (dimension à la fois personnelle et civique)
-- Constitue une discipline existentielle permanente qui prolonge la [[Maïeutique]]
+- Constitue une discipline existentielle permanente qui prolonge la [[concepts/maïeutique|Maïeutique]]
 - Rejoint l'injonction delphique « Connais-toi toi-même », que Socrate reprend selon la source
-- Suppose l'[[Ignorance socratique]] : l'examen implique de reconnaître ce que l'on ne sait pas
+- Suppose l'[[concepts/ignorance-socratique|Ignorance socratique]] : l'examen implique de reconnaître ce que l'on ne sait pas
 
 ## Applications
 
 - **Discipline existentielle individuelle** : réévaluation régulière de ses propres croyances et valeurs, la philosophie devenant une pratique de vie plutôt qu'un simple discours théorique
 - **Examen civique** : interroger les valeurs et les conduites de la cité, ce qui fait du citoyen philosophe un agent critique au sein de la vie publique
-- **Pédagogie socratique** : la [[Question socratique]] sert d'instrument pour conduire autrui à examiner ses propres convictions
-- **Modèle de vie philosophique** : l'examen de vie fonde l'idée d'une cohérence entre la pensée et l'existence, illustrée jusqu'à la [[Mort de Socrate]]
+- **Pédagogie socratique** : la [[concepts/question-socratique|Question socratique]] sert d'instrument pour conduire autrui à examiner ses propres convictions
+- **Modèle de vie philosophique** : l'examen de vie fonde l'idée d'une cohérence entre la pensée et l'existence, illustrée jusqu'à la [[entities/mort-de-socrate|Mort de Socrate]]
 
 ## Concepts associés
 

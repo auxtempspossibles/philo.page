@@ -24,8 +24,8 @@ L'intellectualisme moral est la thèse socratique selon laquelle la vertu est co
 - **Thèse « nul ne fait le mal volontairement »** : le mal procède de l'ignorance, non d'une volonté perverse.
 - **Conséquence radicale** : si l'on connaît le bien, on ne peut pas faire le mal — la connaissance suffit à garantir la conduite droite.
 - **Cohérence avec la maxime « Il vaut mieux subir l'injustice que la commettre »** : commettre l'injustice est le pire, car elle corrompt l'âme de son auteur.
-- **Fidélité vécue jusqu'au bout** : illustrée par l'obéissance de [[Socrate]] aux lois de la cité jusqu'à la mort.
-- **Postérité directe** : [[Antisthène]] la reprend en ajoutant que la vertu est suffisante au bonheur, la transmettant au cynisme puis au stoïcisme.
+- **Fidélité vécue jusqu'au bout** : illustrée par l'obéissance de [[entities/socrate|Socrate]] aux lois de la cité jusqu'à la mort.
+- **Postérité directe** : [[entities/antisthène|Antisthène]] la reprend en ajoutant que la vertu est suffisante au bonheur, la transmettant au cynisme puis au stoïcisme.
 
 ## Applications
 
