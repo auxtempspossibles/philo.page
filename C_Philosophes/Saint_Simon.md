@@ -38,6 +38,7 @@
 - **Condorcet** → le progrès indéfini
 - **Marx, Engels** → dette reconnue, dépassement matérialiste
 - **Fourier, Owen** → les autres « utopistes »
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (industrialisme : pouvoir aux producteurs, contre les oisifs)
 
 ## Notes personnelles
 [à compléter]

@@ -9,6 +9,10 @@
 L'existence précède-t-elle l'essence ? Que faire de la liberté, de l'angoisse, de l'absurde —
 avec ou sans Dieu ? Le sens se découvre-t-il ou se choisit-il ?
 
+### Précurseurs (XVIIe)
+
+- [[C_Philosophes/Pascal\|Pascal]] : la misère de l'homme, le désespoir et le **divertissement** comme fuite devant soi (*Pensées*) ; le pari comme choix raisonnable face à l'absurde. Précurseur de la question existentielle bien avant son « invention » kierkegaardienne (XIXe).
+
 ## Le XIXe siècle : l'inventeur
 
 - [[C_Philosophes/Soren_Kierkegaard\|Kierkegaard]] : « la subjectivité est la vérité » ; trois stades (esthétique, éthique, religieux) ; **angoisse** (vertige de la liberté) ; **saut** de la foi (paradoxe, Abraham) ; contre le système hégélien.

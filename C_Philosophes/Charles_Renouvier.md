@@ -41,6 +41,7 @@
 - **Lequier** → la liberté qui se fait
 - **James** → le disciple américain inattendu
 - **Bergson** → voisin et rival sur la liberté et le temps
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (républicanisme, morale indépendante, école laïque)
 
 ## Notes personnelles
 [à compléter : rapport Renouvier–Bois–Pillon, école néo-criticiste]

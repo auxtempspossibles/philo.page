@@ -34,6 +34,7 @@
 
 ## Liens avec d'autres philosophes
 - **Saint-Simon, Owen** → les autres « utopistes »
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (phalanstère : association, communautés passionnées)
 - **Proudhon** → lecteur du milieu fouriériste
 - **Marx, Engels** → critique et dette
 - **Breton** → la redécouverte surréaliste

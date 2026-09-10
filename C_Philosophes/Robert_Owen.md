@@ -33,6 +33,7 @@
 
 ## Liens avec d'autres philosophes
 - **Saint-Simon, Fourier** → les autres « utopistes »
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (coopération, trade-unions, coopératisme)
 - **Marx, Engels** → dette critique
 
 ## Notes personnelles

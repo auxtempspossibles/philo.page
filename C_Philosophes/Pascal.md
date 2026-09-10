@@ -56,6 +56,7 @@
 - **Nietzsche** → Pascal est « le seul logicien chrétien » (avant-propos d'*Aurore*).
 - **Joseph de Maistre** → janséniste politique.
 - **Hume** → le pari pascalien est une anticipation du **problème de l'induction** (comment justifier un raisonnement sans preuve ?).
+- **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 
 ## Notes personnelles
 Pascal est **l'unique génie universel** français : mathématicien de génie (calcul des probabilités, calcul infinitésimal en concurrence avec Newton, machines à calculer), physicien (vidée, pression atmosphérique, équilibre des liqueurs), polémiste (les *Provinciales* sont le modèle du pamphlet français), théologien, moraliste, écrivain.
