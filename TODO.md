@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-09**
+> Dernière mise à jour : **2026-09-10**
 
 ## 🎯 Objectif du projet
 
@@ -38,7 +38,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 ### Points de vigilance
 - **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
-- **`wiki/`** (format Karpathy-wiki) : contient du contenu philo réel (Socrate, Platon, Kant, Fichte + ~10 concepts) mais est **hors-arborescence et non lié**. À réintégrer ou archiver.
+- **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** : décision de réintégration (Phase 5) en attente, cf. [`wiki/liaison_plan.md`](./wiki/liaison_plan.md).
 - **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
 
 ---
@@ -46,9 +46,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Continuer la Phase 1** : appliquer aux **~58 fiches restantes** de `C_Philosophes/` le procédé déjà validé de la « Vague A » (`26dc713`).
-> Pour chaque penseur non encore relié : **liarer vers les disciplines/concepts existants**, mais seulement après avoir **vérifié que le hub cite bien ce penseur** (un lien = bidirectionnel), puis typer les relations et contrôler le retour dans `periode.md`.
-> Détails & règles exactes : voir la section **Phase 1** ci-dessous.
+> **Trancher la Phase 5** : décider du sort du wiki Karpathy — **convertir** les ~25 concepts en fiches `E_Concepts/` (recommandation du brouillon [`wiki/liaison_plan.md`](./wiki/liaison_plan.md) : famille aristoticienne d'abord, règle « un lien = bidirectionnel ») **ou** archiver le wiki tel quel. La décision ouvre le chantier ; la Phase 1 (ci-dessous) reprend ensuite.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
@@ -59,8 +57,10 @@ le travail à plus haut rendu, sur du contenu déjà écrit.
 
 **✅ Vague A FAITE (`26dc713`, vérifié)** : backlinks penseurs → hubs existants (concepts + disciplines) ajoutés sur **25/83 fiches** (38 liens). Chaque lien validé bidirectionnel avant ajout ; balises de provenance supprimées.
 
+**✅ Suite Vague A FAITE (`31b9b0d`)** : Pascal → Existentialisme (nouvelle section « Précurseurs (XVIIe) » du hub) ; Saint-Simon, Fourier, Owen, Renouvier → Philosophie_Politique (hub enrichi : + Thomas More, + les 4). **~30/83 fiches reliées.**
+
 **⏳ À CONTINUER :**
-- [ ] Étendre le même procédé aux **~58 fiches restantes** : lier chaque penseur vers les disciplines `B_Disciplines/` et concepts `E_Concepts/` déjà existants (Histoire, Dialectique, Alienation, Progres, Philosophie_Politique, Existentialisme), **après avoir vérifié que le hub cite bien ce penseur**.
+- [ ] Étendre le même procédé aux **~53 fiches restantes** : lier chaque penseur vers les disciplines `B_Disciplines/` et concepts `E_Concepts/` déjà existants (Histoire, Dialectique, Alienation, Progres, Philosophie_Politique, Existentialisme), **après avoir vérifié que le hub cite bien ce penseur**.
 - [ ] Compléter la section « Liens avec d'autres philosophes » avec relations typées : influence / opposition / continuité / filiation (pas encore fait).
 - [ ] Vérifier les liens réciproques avec les fiches de période `periode.md` ; ajouter le lien retour dans chaque fiche de période.
 - **Règle** : un lien = bidirectionnel. Ajouté dans A → ajouter le retour B → A.
@@ -102,10 +102,10 @@ Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_M
 - Chaque pilote respecte `_TEMPLATE.md` et crée ses liens vers l'existant (pas de fiche isolée).
 
 ### Phase 5 — Réintégrer `wiki/`
-Le wiki Karpathy n'est pas un intrus : contenu philo réel (Socrate, Platon, Kant, Fichte ;
-concepts : maïeutique, ignorance socratique, socratisme, examen de vie, Tathandlung…).
-- [ ] Décider du sort : convertir en fiches `E_Concepts/` + enrichissements `C_Philosophes/`, **ou** archiver tel quel
-- [ ] Les concepts wiki repris deviennent des sous-dossiers `E_Concepts/`
+Le wiki Karpathy n'est pas un intrus : contenu philo réel (Socrate, Platon, Kant, Fichte, Anselme,
+Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, eudaimonia, Tathandlung…).
+- [ ] Décider du sort : **convertir** en fiches `E_Concepts/` + enrichissements `C_Philosophes/` (**recommandation du brouillon** [`wiki/liaison_plan.md`](./wiki/liaison_plan.md) — mapping en 4 familles : aristoticienne, socratique, médiévale, allemande), **ou** archiver tel quel
+- [ ] Si conversion : les ~25 concepts wiki deviennent des fiches `E_Concepts/` (nommage sans accents), avec lien bidirectionnel vers les fiches penseurs ; 5 entités wiki sans fiche penseur (Xénophon, Abélard, Antisthène, Sophistes, Mort de Socrate) à traiter au cas par cas
 
 ### Phase 6 — Restes optionnels (backlog, non bloquant)
 - Renaissance : Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla (cf. `03_Renaissance/periode.md`)
