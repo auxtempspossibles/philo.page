@@ -46,7 +46,9 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Trancher la Phase 5** : décider du sort du wiki Karpathy — **convertir** les ~25 concepts en fiches `E_Concepts/` (recommandation du brouillon [`wiki/liaison_plan.md`](./wiki/liaison_plan.md) : famille aristoticienne d'abord, règle « un lien = bidirectionnel ») **ou** archiver le wiki tel quel. La décision ouvre le chantier ; la Phase 1 (ci-dessous) reprend ensuite.
+> **Exécuter le plan [`PLAN_Phase5_Conversion_Wiki.md`](./PLAN_Phase5_Conversion_Wiki.md)** :
+> d'abord faire trancher le choix **(a) convertir / (b) archiver** par l'utilisateur (ÉTAPE 0 du plan — ne pas trancher soi-même), puis suivre le plan pas à pas : 25 fiches `E_Concepts/` + 35 liens bidirectionnels, 1 commit par famille (B → A → C → D).
+> Plan écrit pour être suivi mécaniquement par un exécutant sans improvisation ; arrêt immédiat sur toute situation non prévue.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
