@@ -46,15 +46,20 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Reprendre la Phase 1** : appliquer le procédé « Vague A » aux **~53 fiches restantes** de
-> `C_Philosophes/` (règles : un lien = bidirectionnel, vérifier que le hub cite le penseur
-> avant de lier). La Phase 5 est terminée : les ~25 concepts wiki ont été convertis en fiches
-> `E_Concepts/` avec liens bidirectionnels.
+> **Phase 2 — Disciplines** : créer les **7 fiches-matières** encore vides de `B_Disciplines/`
+> (`Metaphysique`, `Epistemologie`, `Ethique`, `Logique`, `Esthetique`, `Philosophie_de_lEsprit`,
+> `Phenomenologie`), chacune ancrée sur les penseurs **déjà fichés** (pas de nouveau penseur) et
+> reliée **bidirectionnellement** (fiche-matière → penseurs, penseur → fiche-matière, format
+> `[[B_Disciplines/<Dossier>/<Dossier>|<Dossier>]]` + ligne retour `- **<Dossier>** → …`).
+> C'est le hub qui débloque la suite : un lien concept/discipline n'est légitime que si le hub
+> cite le penseur (39/83 fiches seulement en ont un aujourd'hui).
+> La **Phase 1 est terminée** (`071415b`, `6b6cb06`, `c8b151a`, `a45cf1c`, `f342281`, `f37805d`) :
+> 83/83 fiches reliées à au moins un hub, 648 relations typées, aucune fiche sous 2 liens sortants.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
 
-### Phase 1 — Réseau de liens transversaux (cœur de la valeur) ⏳ EN COURSE
+### Phase 1 — Réseau de liens transversaux (cœur de la valeur) ✅ FAIT
 L'objectif du projet est une base **« liée entre elle »**. 83 fiches existent ; le maillage est
 le travail à plus haut rendu, sur du contenu déjà écrit.
 
@@ -62,12 +67,13 @@ le travail à plus haut rendu, sur du contenu déjà écrit.
 
 **✅ Suite Vague A FAITE (`31b9b0d`)** : Pascal → Existentialisme (nouvelle section « Précurseurs (XVIIe) » du hub) ; Saint-Simon, Fourier, Owen, Renouvier → Philosophie_Politique (hub enrichi : + Thomas More, + les 4). **~30/83 fiches reliées.**
 
-**⏳ À CONTINUER :**
-- [ ] Étendre le même procédé aux **~53 fiches restantes** : lier chaque penseur vers les disciplines `B_Disciplines/` et concepts `E_Concepts/` déjà existants (Histoire, Dialectique, Alienation, Progres, Philosophie_Politique, Existentialisme), **après avoir vérifié que le hub cite bien ce penseur**.
-- [ ] Compléter la section « Liens avec d'autres philosophes » avec relations typées : influence / opposition / continuité / filiation (pas encore fait).
-- [ ] Vérifier les liens réciproques avec les fiches de période `periode.md` ; ajouter le lien retour dans chaque fiche de période.
-- **Règle** : un lien = bidirectionnel. Ajouté dans A → ajouter le retour B → A.
-- **Vérification** : aucune fiche sans au moins 2 liens sortants (sauf isolé réel).
+**✅ Terminaison FAITE (2026-09-11)** — trois vagues, dans cet ordre :
+- [x] **Axe chronologique** (`071415b`) : **74 fiches** reliées à leur note de période/courant, avec les retours manquants côté notes (Anselme, Ockham, Engels, Nietzsche, Thomas_More) ; 10 mentions nues converties en liens dans `05_XIXe_Siecle/periode.md`, 2 lignes de tableau complétées dans `02_Moyen_Age/periode.md`, 3 liens cassés réparés dans `06_Xxe_Siecle/periode.md` (Derrida, Deleuze, Lacan). **83/83 fiches** ont désormais au moins un lien hub.
+- [x] **Graphe fiche↔fiche** (`6b6cb06`, `f37805d`) : **399 liens** créés — les noms en gras des sections « Liens avec d'autres philosophes » étaient du texte mort (le graphe penseur↔penseur passe de 0 arête à ~390), y compris les noms placés après un séparateur `↔`.
+- [x] **Relations typées** (`c8b151a` pilote 10 fiches, `a45cf1c` + `f342281` généralisation) : **648 lignes** typées sur **83/83 fiches** — Continuité 260 · Influence 167 · Opposition 123 · Filiation 98. Taxonomie et format documentés dans [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
+- [x] **Métrique** : **561 liens sortants** (concepts 54 · disciplines 25 · périodes/courants 96 · fiches 386) ; **aucune fiche sous 2 liens sortants** ; bidirectionnalité des hubs vérifiée à 100 % (0 cible cassée, 0 auto-lien, 0 fuite LLM, 0 lien `[[wiki/`).
+- **Limite assumée, à lever en Phase 2** : un lien concept/discipline n'est posé que si le hub cite le penseur — **39/83 fiches** en ont un. Le reste (46 fiches) n'a qu'un lien de période/courant : c'est le vivier des 7 fiches-matières à créer.
+- **Règle** : un lien = bidirectionnel pour les hubs (concepts, disciplines, périodes). **Entre penseurs, l'asymétrie est assumée** (décision utilisateur du 2026-09-11) : une relation d'influence ou de réception n'a pas toujours de contrepartie chez l'autre, et l'inventer serait écrire de l'histoire fausse.
 
 ### Phase 2 — Disciplines (7 fiches-matières)
 Fiches de synthèse dans `B_Disciplines/`, chacune ancrée sur les penseurs déjà fichés (pas de
@@ -121,12 +127,13 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 ## 📏 Métrique de fin de projet
 - Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`)
-- Toute fiche ≥ 2 liens bidirectionnels
+- Toute fiche ≥ 2 liens sortants — ✅ **atteint** (83/83 au 2026-09-11, Phase 1)
+- Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
 - `D_Oeuvres/` ≥ 6 œuvre fondatrices
-- `wiki/` réintégré ou archivé avec décision tracée
+- `wiki/` réintégré ou archivé avec décision tracée — ✅ réintégré (Phase 5)
 
 ## 🧭 Conventions (rappel)
-- **Fiches** : modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
+- **Fiches** : modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) — les quatre types de relations entre penseurs (Filiation · Influence · Opposition · Continuité) y sont documentés.
 - **Dossiers** : camelCase / `_`, **pas d'accents**, ordre alphabétique (sauf README).
 - **Chaque fiche créée** : liens bidirectionnels dès la création (pas de fiches isolées).
 - Ce `TODO.md` est mis à jour à chaque coche + ligne « Dernière mise à jour » en tête.
