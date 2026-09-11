@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-10**
+> Dernière mise à jour : **2026-09-11**
 
 ## 🎯 Objectif du projet
 
@@ -33,12 +33,12 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `A_Grege_Traditions/Moyen_Orientale` | ⬔ **Vide** |
 | `B_Disciplines/` (9 dossiers) | 🟡 2/9 remplies (`Philosophie_Politique`, `Existentialisme`) ; 7 vides |
 | `D_Oeuvres/` (par livre) | ⬔ **Vide** |
-| `E_Concepts/` | ✅ **19 concepts** : 4 d'origine (`Histoire`, `Dialectique`, `Alienation`, `Progres`) + 15 issus du wiki (Phase 5 : famille B ✅ `cc933cf`, famille A ✅ `1ef2806` ; C et D en attente) |
+| `E_Concepts/` | ✅ **29 concepts** (4 + 25 issus du wiki Karpathy, Phase 5) |
 | `F_Auteurs_Contemporains/` | ⬔ **Vide** |
 
 ### Points de vigilance
 - **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
-- **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 en cours : décision = **convertir**, familles B et A committées (`cc933cf`, `1ef2806`), C et D restantes — cf. [`PLAN_Phase5_Conversion_Wiki.md`](./PLAN_Phase5_Conversion_Wiki.md).
+- **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 **terminée** : décision = **convertir**, 4 familles committées (`cc933cf`, `1ef2806`, `c6f672d`, `680dac5`) — cf. [`PLAN_Phase5_Conversion_Wiki.md`](./PLAN_Phase5_Conversion_Wiki.md).
 - **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
 
 ---
@@ -46,12 +46,10 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Terminer la Phase 5** (plan [`PLAN_Phase5_Conversion_Wiki.md`](./PLAN_Phase5_Conversion_Wiki.md), ÉTAPE 5). Décision déjà prise : **convertir** (option a).
-> ✅ Déjà committées : famille **B** aristotélicienne — 8 fiches + 12 retours (`cc933cf`) ; famille **A** socratique — 7 fiches + 8 retours (`1ef2806`). Compte : 19/29 concepts, 20/35 retours.
-> **Reste à faire : famille C médiévale** — 7 fiches + 9 retours (Anselme 5, Ockham 2, Thomas_d_Aquin 1, Augustin 1) — **puis famille D allemande** — 3 fiches + 6 retours (Fichte 3, Kant 3) — 1 commit par famille, messages EXACTS dans l'ÉTAPE 5 du plan.
-> Puis **ÉTAPE 7 (clôture)** : `TODO.md` + `wiki/liaison_plan.md` + commit final + rapport.
-> Méthode éprouvée (familles B/A) : noms de dossiers extraits du tableau du plan, jamais retapés à la main ; auto-test avant chaque commit (liens `C_Philosophes/` valides, bidirectionnalité, confrères = famille − 1).
-> ⚠️ `Obedissance_a_la_conscience` porte le `d` du tableau du plan (typo assumée, règle 2) : ne pas renommer sans décision de l'utilisateur.
+> **Reprendre la Phase 1** : appliquer le procédé « Vague A » aux **~53 fiches restantes** de
+> `C_Philosophes/` (règles : un lien = bidirectionnel, vérifier que le hub cite le penseur
+> avant de lier). La Phase 5 est terminée : les ~25 concepts wiki ont été convertis en fiches
+> `E_Concepts/` avec liens bidirectionnels.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
@@ -106,16 +104,12 @@ Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_M
 - [ ] Compléter `Chinoise/` (Legalisme) et `Indienne/` (Hinduisme, Jainisme)
 - Chaque pilote respecte `_TEMPLATE.md` et crée ses liens vers l'existant (pas de fiche isolée).
 
-### Phase 5 — Réintégrer `wiki/` ⏳ EN COURS (B et A committées ; C et D restantes)
+### Phase 5 — Réintégrer `wiki/` ✅ FAIT
 Le wiki Karpathy n'est pas un intrus : contenu philo réel (Socrate, Platon, Kant, Fichte, Anselme,
 Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, eudaimonia, Tathandlung…).
-- [x] Décision tracée : **convertir** (option a) — cf. [`wiki/liaison_plan.md`](./wiki/liaison_plan.md) ; plan d'exécution : [`PLAN_Phase5_Conversion_Wiki.md`](./PLAN_Phase5_Conversion_Wiki.md)
-- [x] Famille B aristotélicienne : 8 fiches + 12 retours (`cc933cf`)
-- [x] Famille A socratique : 7 fiches + 8 retours (`1ef2806`)
-- [ ] Famille C médiévale : 7 fiches + 9 retours (Anselme 5, Ockham 2, Thomas_d_Aquin 1, Augustin 1)
-- [ ] Famille D allemande : 3 fiches + 6 retours (Fichte 3, Kant 3)
-- [ ] Clôture (ÉTAPE 7 du plan) : TODO + `wiki/liaison_plan.md` + commit final + rapport
-- Entités wiki sans fiche penseur (Xénophon, Abélard, Antisthène, Sophistes, Mort de Socrate) NON traitées (tâche séparée)
+- [x] Décision tracée : conversion (option a) — cf. [`wiki/liaison_plan.md`](./wiki/liaison_plan.md)
+- [x] ~25 concepts wiki convertis en fiches `E_Concepts/` (nommage sans accents), liens bidirectionnels vers les fiches penseurs ; entités wiki sans fiche penseur (Xénophon, Abélard, Antisthène, Sophistes, Mort de Socrate) NON traitées (création de fiches penseurs = tâche séparée)
+- Commits : familles **B** aristotélicienne (`cc933cf`), **A** socratique (`1ef2806`), **C** médiévale (`c6f672d`), **D** allemande (`680dac5`) — 25 fiches, 35 lignes de retour, plus la clôture (`TODO` + `liaison_plan`).
 
 ### Phase 6 — Restes optionnels (backlog, non bloquant)
 - Renaissance : Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla (cf. `03_Renaissance/periode.md`)

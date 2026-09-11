@@ -5,7 +5,7 @@
 > artefact *dérivé* des fiches `C_Philosophes/` (voir `wiki/log.md`) : il contient
 > déjà le graphe de liens entités↔concepts. Ce plan l'utilise comme **plan de liaisons**.
 >
-> **Stat** : 2026-09-09 — brouillon de liaison, à valider avant écriture.
+> **Stat** : 2026-09-11 — conversion exécutée (famille B, A, C, D ; 25 fiches E_Concepts + 35 retours).
 
 ---
 
