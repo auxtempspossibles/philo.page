@@ -32,10 +32,10 @@
 > « Histoire de la lutte des classes. » — *Manifeste du Parti communiste*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Hegel|Hegel]]** → critique (matérialisme vs idéalisme)
-- **[[C_Philosophes/Feuerbach|Feuerbach]]** → héritier (matérialisme)
-- **Marx** ↔ **Engels** → collaboration (co-auteur du Manifeste)
-- **Marx** ↔ **Kropotkine** → divergence (État vs anarchisme)
+- **Opposition · [[C_Philosophes/Hegel|Hegel]]** → critique (matérialisme vs idéalisme)
+- **Filiation · [[C_Philosophes/Feuerbach|Feuerbach]]** → héritier (matérialisme)
+- **Continuité · Marx** ↔ **[[C_Philosophes/Friedrich_Engels|Engels]]** → collaboration (co-auteur du Manifeste)
+- **Opposition · Marx** ↔ **Kropotkine** → divergence (État vs anarchisme)
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].

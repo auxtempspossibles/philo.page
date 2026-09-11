@@ -36,11 +36,11 @@
 > « Il faut chercher une médecine dans la nature, autant qu'on peut, par les moyens que Dieu nous a donnés. » — Lettre à Pralin (1647)
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Spinoza|Spinoza]]** → Rationaliste comme Descartes, mais moniste (une seule substance : Dieu/Nature). Critique le dualisme.
-- **[[C_Philosophes/Leibniz|Leibniz]]** → Répond au dualisme par les monades (substances simples, immatérielles). « L'âme ne peut naturellement agir sur le corps. »
-- **[[C_Philosophes/Hume|Hume]]** → Le scepticisme empiriste pousse à l'extrême le doute cartésien, mais rejette les preuves de Dieu et du cogito.
-- **[[C_Philosophes/Kant|Kant]]** → « L'ego pensant » n'est pas une substance mais une unité transcendante de la conscience.
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
+- **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** → Rationaliste comme Descartes, mais moniste (une seule substance : Dieu/Nature). Critique le dualisme.
+- **Opposition · [[C_Philosophes/Leibniz|Leibniz]]** → Répond au dualisme par les monades (substances simples, immatérielles). « L'âme ne peut naturellement agir sur le corps. »
+- **Opposition · [[C_Philosophes/Hume|Hume]]** → Le scepticisme empiriste pousse à l'extrême le doute cartésien, mais rejette les preuves de Dieu et du cogito.
+- **Opposition · [[C_Philosophes/Kant|Kant]]** → « L'ego pensant » n'est pas une substance mais une unité transcendante de la conscience.
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

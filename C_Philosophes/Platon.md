@@ -38,10 +38,10 @@
 
 ## Liens avec d'autres philosophes
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
-- **[[C_Philosophes/Socrate|Socrate]]** → Maître de Platon. Dans les dialogues jeunes, c'est Socrate le protagoniste ; dans les dialogues matures, Platon développe ses propres idées sous le masque de Socrate.
-- **[[C_Philosophes/Aristote|Aristote]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes (problème de la séparation). « Platon m'est cher, mais la vérité l'est plus. »
-- **[[C_Philosophes/Plotin|Plotin]]** → Néoplatonisme : réinterprète Platon dans une perspective mystique (l'Un, le Nous, l'Âme).
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → Le voit comme le grand ennemi de la vie, responsable de 2000 ans de « décadence » par sa dévalorisation du monde sensible.
+- **Filiation · [[C_Philosophes/Socrate|Socrate]]** → Maître de Platon. Dans les dialogues jeunes, c'est Socrate le protagoniste ; dans les dialogues matures, Platon développe ses propres idées sous le masque de Socrate.
+- **Filiation · [[C_Philosophes/Aristote|Aristote]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes (problème de la séparation). « Platon m'est cher, mais la vérité l'est plus. »
+- **Continuité · [[C_Philosophes/Plotin|Plotin]]** → Néoplatonisme : réinterprète Platon dans une perspective mystique (l'Un, le Nous, l'Âme).
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Le voit comme le grand ennemi de la vie, responsable de 2000 ans de « décadence » par sa dévalorisation du monde sensible.
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

@@ -47,23 +47,23 @@
 > « Le négatif est la racine du vivant. » — *Phénoménologie*, préface
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Platon|Platon]]** → l'Idée, la dialectique, la République
-- **[[C_Philosophes/Aristote|Aristote]]** → la *Métaphysique*, le *Concept*, la *Physis*
-- **[[C_Philosophes/Spinoza|Spinoza]]** → la *Substantia*, le monisme
-- **[[C_Philosophes/Leibniz|Leibniz]]** → la monade, le meilleur des mondes
-- **[[C_Philosophes/Kant|Kant]]** → le criticisme (Hegel le prolonge et le dépasse)
-- **[[C_Philosophes/Fichte|Fichte]]** → l'idéalisme subjectif (Hegel le conteste)
-- **[[C_Philosophes/Schelling|Schelling]]** → la philosophie de la nature, l'absolu (Hegel s'en sépare)
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale, l'État
-- **Hölderlin** → ami, l'idéal esthétique
-- **[[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → critique de Hegel (la subjectivité)
-- **[[C_Philosophes/Feuerbach|Feuerbach]]** → critique matérialiste de Hegel
-- **[[C_Philosophes/Karl_Marx|Marx]]** → le « renversement » matérialiste de la dialectique
-- **[[C_Philosophes/Schopenhauer|Schopenhauer]]** → critique de Hegel (la volonté contre l'Esprit)
-- **[[C_Philosophes/Husserl|Husserl]]** → la phénoménologie hérite de la *Phénoménologie* hégélienne
-- **[[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » hégélienne
-- **Kojève** → la lecture française de Hegel
-- **[[C_Philosophes/Sartre|Sartre]]** → l'existentialisme hérite de la critique kierkegaardienne de Hegel
+- **Continuité · [[C_Philosophes/Platon|Platon]]** → l'Idée, la dialectique, la République
+- **Continuité · [[C_Philosophes/Aristote|Aristote]]** → la *Métaphysique*, le *Concept*, la *Physis*
+- **Influence · [[C_Philosophes/Spinoza|Spinoza]]** → la *Substantia*, le monisme
+- **Influence · [[C_Philosophes/Leibniz|Leibniz]]** → la monade, le meilleur des mondes
+- **Filiation · [[C_Philosophes/Kant|Kant]]** → le criticisme (Hegel le prolonge et le dépasse)
+- **Filiation · [[C_Philosophes/Fichte|Fichte]]** → l'idéalisme subjectif (Hegel le conteste)
+- **Filiation · [[C_Philosophes/Schelling|Schelling]]** → la philosophie de la nature, l'absolu (Hegel s'en sépare)
+- **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale, l'État
+- **Continuité · Hölderlin** → ami, l'idéal esthétique
+- **Opposition · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → critique de Hegel (la subjectivité)
+- **Opposition · [[C_Philosophes/Feuerbach|Feuerbach]]** → critique matérialiste de Hegel
+- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → le « renversement » matérialiste de la dialectique
+- **Opposition · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → critique de Hegel (la volonté contre l'Esprit)
+- **Continuité · [[C_Philosophes/Husserl|Husserl]]** → la phénoménologie hérite de la *Phénoménologie* hégélienne
+- **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » hégélienne
+- **Continuité · Kojève** → la lecture française de Hegel
+- **Opposition · [[C_Philosophes/Sartre|Sartre]]** → l'existentialisme hérite de la critique kierkegaardienne de Hegel
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].

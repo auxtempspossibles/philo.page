@@ -38,11 +38,11 @@
 > « Sage, fais-toi connaître ! » — (devise personnelle)
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Hume|Hume]]** — Kant dit avoir été « réveillé de son sommeil dogmatique » par la lecture de Hume. Répond au scepticisme empiriste en montrant que certaines connaissances sont a priori.
-- **[[C_Philosophes/Platon|Platon]]** — Kant reprend l'idée de formes a priori, mais les localise dans la structure cognitive humaine (transcendantal) plutôt que dans un monde intelligible séparé.
-- **[[C_Philosophes/Hegel|Hegel]]** — Critique Kant pour sa distinction phénomènes/noumènes : si les choses en soi sont inconnaissables, comment pouvons-nous même parler d'elles ? Hegel veut une raison absolue.
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** — Critique l'impératif catégorique comme « morale d'esclave » déguisée, abstraite et inhumaine.
-- **[[C_Philosophes/Rawls|Rawls]]** — Réactive la notion d'impératif catégorique dans sa théorie de la justice : les principes doivent être universalisables.
+- **Influence · [[C_Philosophes/Hume|Hume]]** — Kant dit avoir été « réveillé de son sommeil dogmatique » par la lecture de Hume. Répond au scepticisme empiriste en montrant que certaines connaissances sont a priori.
+- **Continuité · [[C_Philosophes/Platon|Platon]]** — Kant reprend l'idée de formes a priori, mais les localise dans la structure cognitive humaine (transcendantal) plutôt que dans un monde intelligible séparé.
+- **Opposition · [[C_Philosophes/Hegel|Hegel]]** — Critique Kant pour sa distinction phénomènes/noumènes : si les choses en soi sont inconnaissables, comment pouvons-nous même parler d'elles ? Hegel veut une raison absolue.
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Critique l'impératif catégorique comme « morale d'esclave » déguisée, abstraite et inhumaine.
+- **Continuité · [[C_Philosophes/Rawls|Rawls]]** — Réactive la notion d'impératif catégorique dans sa théorie de la justice : les principes doivent être universalisables.
 
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
 - **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].

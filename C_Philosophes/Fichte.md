@@ -47,19 +47,19 @@
 > « Que l'Allemagne se lève, et qu'elle se présente comme un peuple nouveau et renouvelé. » — *Discours à la nation allemande*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Kant|Kant]]** → Fichte commence comme un disciple (le kantisme « théorisé »), puis s'en écarte
-- **[[C_Philosophes/Descartes|Descartes]]** → le *cogito* devient la *Tathandlung* (l'action, pas la pensée)
-- **[[C_Philosophes/Spinoza|Spinoza]]** → la *Substance* devient le **Moi**
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la liberté comme principe du droit
-- **Hölderlin, [[C_Philosophes/Schelling|Schelling]], [[C_Philosophes/Hegel|Hegel]]** → condisciples de Tübingen (mais Fichte est plus âgé), amis et rivaux
-- **[[C_Philosophes/Schelling|Schelling]]** → la philosophie de la nature contre l'idéalisme subjectif
-- **[[C_Philosophes/Hegel|Hegel]]** → la dialectique (le Moi, le Non-Moi, la synthèse) inspire Hegel, qui s'en sépare ensuite
-- **[[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → la subjectivité (Fichte inspire la « subjectivité kierkegaardienne »)
-- **[[C_Philosophes/Karl_Marx|Marx]]** → la praxis (l'action transforme le monde)
-- **[[C_Philosophes/Sartre|Sartre]]** → l'existentialisme (Fichte est l'un des ancêtres)
-- **[[C_Philosophes/Heidegger|Heidegger]]** → la critique de la métaphysique (Fichte est, avec Hegel, une étape)
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → la volonté de puissance (par réaction à la liberté abstraite fichtéenne)
-- **Romantiques** (Novalis, Schlegel) → la philosophie de la nation
+- **Filiation · [[C_Philosophes/Kant|Kant]]** → Fichte commence comme un disciple (le kantisme « théorisé »), puis s'en écarte
+- **Influence · [[C_Philosophes/Descartes|Descartes]]** → le *cogito* devient la *Tathandlung* (l'action, pas la pensée)
+- **Influence · [[C_Philosophes/Spinoza|Spinoza]]** → la *Substance* devient le **Moi**
+- **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la liberté comme principe du droit
+- **Continuité · Hölderlin, [[C_Philosophes/Schelling|Schelling]], [[C_Philosophes/Hegel|Hegel]]** → condisciples de Tübingen (mais Fichte est plus âgé), amis et rivaux
+- **Opposition · [[C_Philosophes/Schelling|Schelling]]** → la philosophie de la nature contre l'idéalisme subjectif
+- **Influence · [[C_Philosophes/Hegel|Hegel]]** → la dialectique (le Moi, le Non-Moi, la synthèse) inspire Hegel, qui s'en sépare ensuite
+- **Influence · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → la subjectivité (Fichte inspire la « subjectivité kierkegaardienne »)
+- **Influence · [[C_Philosophes/Karl_Marx|Marx]]** → la praxis (l'action transforme le monde)
+- **Filiation · [[C_Philosophes/Sartre|Sartre]]** → l'existentialisme (Fichte est l'un des ancêtres)
+- **Continuité · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la métaphysique (Fichte est, avec Hegel, une étape)
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → la volonté de puissance (par réaction à la liberté abstraite fichtéenne)
+- **Influence · Romantiques** (Novalis, Schlegel) → la philosophie de la nation
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Das_absolute_Ich** → [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das_absolute_Ich]].

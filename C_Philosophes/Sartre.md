@@ -40,10 +40,10 @@
 > « L'homme n'est rien d'autre que ce qu'il se fait. » — L'Être et le Néant
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → Précurseur de l'existentialisme : angoisse, saut, subjectivité. Sartre le lit comme un pré-existentialiste.
-- **[[C_Philosophes/Heidegger|Heidegger]]** → Sartre s'approprie la phénoménologie heideggérienne (Dasein, être-pour-la-mort) mais la radicalise en insistant sur la liberté absolue de l'homme.
-- **[[C_Philosophes/Karl_Marx|Marx]]** → Sartre tente d'intégrer le marxisme dans sa philosophie (*Critique de la raison dialectique*). Il critique le marxisme dogmatique pour son oubli de la liberté individuelle.
-- **[[C_Philosophes/Simone_de_Beauvoir|Beauvoir]]** → Compagne et interlocutrice. Beauvoir développe l'éthique de l'ambiguïté que Sartre esquisse ; elle théorise les situations concrètes (femme, vieillesse) que Sartre traite plus abstraitement.
+- **Filiation · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → Précurseur de l'existentialisme : angoisse, saut, subjectivité. Sartre le lit comme un pré-existentialiste.
+- **Filiation · [[C_Philosophes/Heidegger|Heidegger]]** → Sartre s'approprie la phénoménologie heideggérienne (Dasein, être-pour-la-mort) mais la radicalise en insistant sur la liberté absolue de l'homme.
+- **Influence · [[C_Philosophes/Karl_Marx|Marx]]** → Sartre tente d'intégrer le marxisme dans sa philosophie (*Critique de la raison dialectique*). Il critique le marxisme dogmatique pour son oubli de la liberté individuelle.
+- **Continuité · [[C_Philosophes/Simone_de_Beauvoir|Beauvoir]]** → Compagne et interlocutrice. Beauvoir développe l'éthique de l'ambiguïté que Sartre esquisse ; elle théorise les situations concrètes (femme, vieillesse) que Sartre traite plus abstraitement.
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
