@@ -42,6 +42,13 @@
 - **Antisthène** — Disciple socratique, fondateur des Cyniques. Reprend l'idée que la vertu est connaissance et suffisante au bonheur.
 - **Xénophon** — Autre disciple, auteur des Mémorables. Portrait plus « conventionnel » et moralisateur que celui de Platon.
 
+- **Maieutique** → [[E_Concepts/Maieutique/Maieutique|Maieutique]].
+- **Ignorance_socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance_socratique]].
+- **Intellectualisme_moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme_moral]].
+- **Examen_de_vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen_de_vie]].
+- **Question_socratique** → [[E_Concepts/Question_socratique/Question_socratique|Question_socratique]].
+- **Obedissance_a_la_conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience]].
+- **Socratisme** → [[E_Concepts/Socratisme/Socratisme|Socratisme]].
 ## Notes personnelles
 - **Le problème socratique** — Nous ne connaissons Socrate que par les récits de ses disciples (Platon, Xénophon, Aristophane). Il est impossible de savoir ce que pensait le vrai Socrate. C'est un cas unique dans l'histoire de la philosophie : le fondateur n'a rien écrit.
 - **La mort de Socrate** est l'un des moments fondateurs : il choisit la mort plutôt que de transgresser les lois de sa cité. C'est un acte de cohérence absolue entre pensée et vie.
