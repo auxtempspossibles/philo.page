@@ -44,16 +44,16 @@
 > « On ne peut pas fonder une science politique sur l'intérêt bien entendu. » — *De la démocratie en Amérique*, II, IV, 7
 
 ## Liens avec d'autres philosophes
-- **Montesquieu** → le maître ; la typologie des gouvernements ; l'esprit des lois
-- **Rousseau** → la volonté générale, l'égalité
-- **Pascal** → le *moi*, la vanité
+- **[[C_Philosophes/Montesquieu|Montesquieu]]** → le maître ; la typologie des gouvernements ; l'esprit des lois
+- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale, l'égalité
+- **[[C_Philosophes/Pascal|Pascal]]** → le *moi*, la vanité
 - **Benjamin Constant** → la liberté des Modernes vs. des Anciens
 - **John Stuart Mill** → l'ami, l'allié ; la tyrannie de la majorité
 - **Guizot** → le libéralisme doctrinaire
 - **Alexis de Tocqueville** → la liberté locale
-- **Comte** → la sociologie (Tocqueville est l'un des précurseurs)
-- **Spencer** → l'évolution, mais Tocqueville ne le lit pas
-- **Marx** → contemporain ; Tocqueville est un anti-Marx (l'égalité, mais par la liberté, pas par la révolution communiste)
+- **[[C_Philosophes/Comte|Comte]]** → la sociologie (Tocqueville est l'un des précurseurs)
+- **[[C_Philosophes/Herbert_Spencer|Spencer]]** → l'évolution, mais Tocqueville ne le lit pas
+- **[[C_Philosophes/Karl_Marx|Marx]]** → contemporain ; Tocqueville est un anti-Marx (l'égalité, mais par la liberté, pas par la révolution communiste)
 - **Burke** → la tradition (mais Tocqueville est plus libéral que Burke)
 - **Lord Acton** → le libéralisme
 - **John Stuart Mill** → l'utilitarisme

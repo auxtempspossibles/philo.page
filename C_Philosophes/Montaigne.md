@@ -44,16 +44,16 @@
 
 ## Liens avec d'autres philosophes
 - **Sextus Empiricus** → redécouvert par Henri Estienne (1562) et lu par Montaigne (le passage de l'*Hypotyposes* est un *locus* de l'*Apologie*)
-- **Pyrrhon** → modèle antique, dont l'aphorisme « les choses sont indifférentes » est repris
+- **[[C_Philosophes/Pyrrhon|Pyrrhon]]** → modèle antique, dont l'aphorisme « les choses sont indifférentes » est repris
 - **Sextus / Plutarque** → Montaigne traduit Plutarque (*De la contradiction des Stoïciens* notamment)
 - **La Boétie** → ami intime, modèle d'amitié idéale (*De l'amitié*)
 - **Érasme** → même horizon humaniste et tolérant
-- **Pétrarque** → modèle d'introspection
-- **Descartes** → héritier (méthode du doute), mais critique (le doute est « outré »)
-- **Pascal** → l'**anti-Montaigne** : Montaigne est le « dangereux » auteur qu'il faut lire et contredire
+- **[[C_Philosophes/Petrarque|Pétrarque]]** → modèle d'introspection
+- **[[C_Philosophes/Descartes|Descartes]]** → héritier (méthode du doute), mais critique (le doute est « outré »)
+- **[[C_Philosophes/Pascal|Pascal]]** → l'**anti-Montaigne** : Montaigne est le « dangereux » auteur qu'il faut lire et contredire
 - **Charron** → disciple (*De la sagesse*, 1601), systématise la pensée de Montaigne
-- **Nietzsche** → reprise moderne du perspectivisme
-- **Husserl** → l'**épochê** phénoménologique
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → reprise moderne du perspectivisme
+- **[[C_Philosophes/Husserl|Husserl]]** → l'**épochê** phénoménologique
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

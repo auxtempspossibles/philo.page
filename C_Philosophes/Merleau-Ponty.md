@@ -32,8 +32,8 @@
 > « Nous sommes notre corps. »
 
 ## Liens avec d'autres philosophes
-- **Husserl** : Il radicalise la phénoménologie en y intégrant le corps et l'incarnation.
-- **Sartre** : Ami et interlocuteur ; il s'oppose à l'abstraction de la liberté sartrienne en insistant sur la finitude corporelle.
+- **[[C_Philosophes/Husserl|Husserl]]** : Il radicalise la phénoménologie en y intégrant le corps et l'incarnation.
+- **[[C_Philosophes/Sartre|Sartre]]** : Ami et interlocuteur ; il s'oppose à l'abstraction de la liberté sartrienne en insistant sur la finitude corporelle.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles

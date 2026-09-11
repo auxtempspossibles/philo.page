@@ -32,9 +32,9 @@
 > « Huit heures de travail, huit heures de loisir, huit heures de repos. » — mot d'ordre attribué (1817)
 
 ## Liens avec d'autres philosophes
-- **Saint-Simon, Fourier** → les autres « utopistes »
+- **[[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Charles_Fourier|Fourier]]** → les autres « utopistes »
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (coopération, trade-unions, coopératisme)
-- **Marx, Engels** → dette critique
+- **[[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → dette critique
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

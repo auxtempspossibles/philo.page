@@ -49,12 +49,12 @@
 > « J'ai voulu, en écrivant ce livre, brûler et semer. » — *Confessions d'un révolutionnaire*
 
 ## Liens avec d'autres philosophes
-- **Hegel** → la dialectique, mais Proudhon refuse l'idéalisme
-- **Fourier** → l'utopie socialiste
-- **Saint-Simon** → le socialisme industriel
-- **Marx** → l'adversaire (la *Misère de la philosophie*, 1847)
-- **Bakounine** → l'allié (l'anarchisme)
-- **Kant** → la justice
+- **[[C_Philosophes/Hegel|Hegel]]** → la dialectique, mais Proudhon refuse l'idéalisme
+- **[[C_Philosophes/Charles_Fourier|Fourier]]** → l'utopie socialiste
+- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel
+- **[[C_Philosophes/Karl_Marx|Marx]]** → l'adversaire (la *Misère de la philosophie*, 1847)
+- **[[C_Philosophes/Mikhail_Bakunin|Bakounine]]** → l'allié (l'anarchisme)
+- **[[C_Philosophes/Kant|Kant]]** → la justice
 - **Lénine** → *L'État et la Révolution* (1917) critique Proudhon
 - **Sorel** → l'action directe
 - **Tolstoï** → traducteur et lecteur

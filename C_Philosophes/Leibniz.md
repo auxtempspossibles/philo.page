@@ -46,19 +46,19 @@
 > « Pourquoi plutôt ce monde-ci que tout autre monde possible ? » — *De l'origine radicale des choses*
 
 ## Liens avec d'autres philosophes
-- **Platon** → les monades rappellent les Idées, mais en chaque monade (pluralité)
-- **Aristote** → la substance, l'entéléchie (la monade a une *vis*, un élan)
-- **Descartes** → les « substances » cartésiennes sont reprises mais critiquées (la monade n'a pas d'étendue)
-- **Spinoza** → la Substance spinoziste est **une** ; Leibniz préfère la **pluralité** des monades
-- **Malebranche** → l'occasionnalisme devient l'harmonie préétablie
+- **[[C_Philosophes/Platon|Platon]]** → les monades rappellent les Idées, mais en chaque monade (pluralité)
+- **[[C_Philosophes/Aristote|Aristote]]** → la substance, l'entéléchie (la monade a une *vis*, un élan)
+- **[[C_Philosophes/Descartes|Descartes]]** → les « substances » cartésiennes sont reprises mais critiquées (la monade n'a pas d'étendue)
+- **[[C_Philosophes/Spinoza|Spinoza]]** → la Substance spinoziste est **une** ; Leibniz préfère la **pluralité** des monades
+- **[[C_Philosophes/Malebranche|Malebranche]]** → l'occasionnalisme devient l'harmonie préétablie
 - **Locke** → *Nouveaux Essais* répondent livre par livre à l'*Essai sur l'entendement humain*
-- **Hobbes** → critiqué (matérialisme)
+- **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → critiqué (matérialisme)
 - **Newton** → concurrent (calcul infinitésimal, mécanique) — *Leibniz–Newton controversy*
-- **Voltaire** → *Candide* (1759) se moque de Leibniz (« tout est pour le mieux dans le meilleur des mondes possibles »)
-- **Berkeley** → monadologie simplifiée = immatérialisme
-- **Kant** → les monades sont les objets de la *Critique du jugement* (les *fins* de la nature)
-- **Goethe, Schelling, Novalis** → les monades sont des âmes, et le monde est vivant
-- **Husserl, Frege, Russell** → la *Caractéristique universelle* est une anticipation de la logique mathématique
+- **[[C_Philosophes/Voltaire|Voltaire]]** → *Candide* (1759) se moque de Leibniz (« tout est pour le mieux dans le meilleur des mondes possibles »)
+- **[[C_Philosophes/George_Berkeley|Berkeley]]** → monadologie simplifiée = immatérialisme
+- **[[C_Philosophes/Kant|Kant]]** → les monades sont les objets de la *Critique du jugement* (les *fins* de la nature)
+- **Goethe, [[C_Philosophes/Schelling|Schelling]], Novalis** → les monades sont des âmes, et le monde est vivant
+- **[[C_Philosophes/Husserl|Husserl]], Frege, [[C_Philosophes/Russell|Russell]]** → la *Caractéristique universelle* est une anticipation de la logique mathématique
 - **Bergson** → les petites perceptions inspirent l'**inconscient** bergsonien
 - **Whitehead** → la *process philosophy* est une forme de néo-leibnizianisme
 

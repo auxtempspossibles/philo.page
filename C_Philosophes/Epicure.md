@@ -33,7 +33,7 @@
 
 ## Liens avec d'autres philosophes
 - **Démocrite** → influence directe (atomisme)
-- **Platon** → opposition fondamentale (le Jardin rejette la théorie des Formes)
+- **[[C_Philosophes/Platon|Platon]]** → opposition fondamentale (le Jardin rejette la théorie des Formes)
 - **Lucrèce** → continuité (transmission de l'épicurisme à Rome)
 - **Épicure** ↔ **Aristote** → opposition sur la physique et l'éthique
 

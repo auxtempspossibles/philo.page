@@ -32,7 +32,7 @@
 
 ## Liens avec d'autres philosophes
 - **Locke** → réponse (droits naturels vs absolutisme)
-- **Spinoza** → continuité (matérialisme, contrat social)
+- **[[C_Philosophes/Spinoza|Spinoza]]** → continuité (matérialisme, contrat social)
 - **Hobbes** ↔ **Aristote** → opposition (homme naturellement social vs homme naturellement politique)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

@@ -47,7 +47,7 @@
 > « La religion est le rêve de l'esprit humain. » — *L'Essence du christianisme*
 
 ## Liens avec d'autres philosophes
-- **Hegel** → le maître, puis l'adversaire
+- **[[C_Philosophes/Hegel|Hegel]]** → le maître, puis l'adversaire
 - **Bruno Bauer** → la critique biblique
 - **D.F. Strauss** → la *Vie de Jésus*
 - **Ludwig Andreas Feuerbach** → le maître de Marx
@@ -55,15 +55,15 @@
 - **Bruno Bauer** → la critique de la religion
 - **Karl Marx** → l'héritier qui dépasse Feuerbach (les *Manuscrits de 1844*, les 11 thèses)
 - **Friedrich Engels** → *Ludwig Feuerbach et la fin de la philosophie classique allemande* (1886)
-- **Nietzsche** → la « mort de Dieu »
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → la « mort de Dieu »
 - **Freud** → *Totem et tabou* (1913), la projection
 - **Auguste Comte** → le matérialisme
-- **Diderot, Helvétius, d'Holbach** → le matérialisme français
+- **[[C_Philosophes/Diderot|Diderot]], [[C_Philosophes/Helvetius|Helvétius]], d'Holbach** → le matérialisme français
 - **Adorno, Horkheimer** → l'École de Francfort
 - **Herbert Marcuse** → *Raison et révolution* (1941)
-- **Sartre** → *Saint Genet*
+- **[[C_Philosophes/Sartre|Sartre]]** → *Saint Genet*
 - **Pierre Bayle** → la critique de la religion
-- **Hume** → la critique de la religion
+- **[[C_Philosophes/Hume|Hume]]** → la critique de la religion
 - **David Strauss** → la critique biblique
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].

@@ -53,22 +53,22 @@
 
 ## Liens avec d'autres philosophes
 - **Bentham** → le maître, l'utilitarisme quantitatif ; Mill le complète
-- **Hume** → l'empirisme, la logique inductive
+- **[[C_Philosophes/Hume|Hume]]** → l'empirisme, la logique inductive
 - **James Mill** → le père, l'éducation utilitariste
-- **Comte** → le positivisme ; Mill le critique (au profit de l'utilitarisme)
-- **Tocqueville** → la tyrannie de la majorité, l'égalité
-- **Saint-Simon** → la réorganisation industrielle de la société
+- **[[C_Philosophes/Comte|Comte]]** → le positivisme ; Mill le critique (au profit de l'utilitarisme)
+- **[[C_Philosophes/Tocqueville|Tocqueville]]** → la tyrannie de la majorité, l'égalité
+- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → la réorganisation industrielle de la société
 - **Herbert Spencer** → l'évolutionnisme
-- **Spencer, Sidgwick, Moore** → les successeurs utilitaristes
+- **[[C_Philosophes/Herbert_Spencer|Spencer]], Sidgwick, Moore** → les successeurs utilitaristes
 - **Keynes, Hayek** → l'économie politique
-- **Hayek, Berlin, Rawls** → le libéralisme politique du XXe
-- **Simone de Beauvoir** → la deuxième vague du féminisme
-- **Nietzsche** → critique de Mill (la morale utilitariste est « l'idéologie du dernier homme »)
+- **Hayek, Berlin, [[C_Philosophes/Rawls|Rawls]]** → le libéralisme politique du XXe
+- **[[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → la deuxième vague du féminisme
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → critique de Mill (la morale utilitariste est « l'idéologie du dernier homme »)
 - **Isaiah Berlin** → la distinction liberté positive / négative
 - **Peter Singer, Derek Parfit** → l'utilitarisme contemporain
 - **Cercle de Vienne** → le néopositivisme hérite de la logique de Mill
 - **Dewey** → le pragmatisme
-- **Sartre** → Mill est l'un des modèles du libéralisme
+- **[[C_Philosophes/Sartre|Sartre]]** → Mill est l'un des modèles du libéralisme
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

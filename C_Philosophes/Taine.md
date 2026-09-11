@@ -52,14 +52,14 @@
 > « La Révolution est un bloc. » — déclaration souvent citée (mais inexacte — Taine dit plutôt le contraire, dans *Les Origines*)
 
 ## Liens avec d'autres philosophes
-- **Comte** → le positivisme
-- **Spencer** → l'évolutionnisme
-- **Mill** → la logique inductive
+- **[[C_Philosophes/Comte|Comte]]** → le positivisme
+- **[[C_Philosophes/Herbert_Spencer|Spencer]]** → l'évolutionnisme
+- **[[C_Philosophes/John_Stuart_Mill|Mill]]** → la logique inductive
 - **Cousin** → l'adversaire (l'éclectisme)
 - **Cuvier** → l'anatomie comparée
 - **Buffon** → l'histoire naturelle
-- **Hegel** → l'histoire
-- **Montesquieu** → le climat, l'esprit des lois
+- **[[C_Philosophes/Hegel|Hegel]]** → l'histoire
+- **[[C_Philosophes/Montesquieu|Montesquieu]]** → le climat, l'esprit des lois
 - **Flaubert** → l'amitié, la correspondance
 - **Zola** → le naturalisme
 - **Brunetière** → la critique scientifique
@@ -69,7 +69,7 @@
 - **Pierre Bourdieu** → l'**habitus**
 - **Michel Foucault** → les formations discursives
 - **Lévi-Strauss** → l'anthropologie structurale
-- **Nietzsche** → la critique de l'histoire positiviste (la « momification » de l'histoire)
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → la critique de l'histoire positiviste (la « momification » de l'histoire)
 - **Dilthey** → l'**erleben**, la *Geisteswissenschaften*
 - **Bachelard** → la critique de l'expérience première
 - **Raymond Williams** → la sociologie de la culture

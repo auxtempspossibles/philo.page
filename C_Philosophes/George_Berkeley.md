@@ -34,9 +34,9 @@
 
 ## Liens avec d'autres philosophes
 - **Locke** → critique (idée de matière substra.
-- **Descartes** → critique (substance étendue)
-- **Hume** → influence sur l'empirisme radical
-- **Kant** → influence sur la critique de la connaissance
+- **[[C_Philosophes/Descartes|Descartes]]** → critique (substance étendue)
+- **[[C_Philosophes/Hume|Hume]]** → influence sur l'empirisme radical
+- **[[C_Philosophes/Kant|Kant]]** → influence sur la critique de la connaissance
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

@@ -41,18 +41,18 @@
 > « Si je savais quelque chose qui me fût utile à mon pays et qui fût préjudiciable à l'Europe, je le proposerais à mon pays. » — *Mes pensées*
 
 ## Liens avec d'autres philosophes
-- **Aristote** → la typologie des gouvernements (repris et modifié)
-- **Machiavel** → l'observation, l'analyse du pouvoir
+- **[[C_Philosophes/Aristote|Aristote]]** → la typologie des gouvernements (repris et modifié)
+- **[[C_Philosophes/Machiavel|Machiavel]]** → l'observation, l'analyse du pouvoir
 - **Bodin** → la théorie de la souveraineté (Montesquieu lui oppose le pouvoir partagé)
 - **Locke** → la séparation des pouvoirs (Locke propose déjà législatif/exécutif, Montesquieu ajoute le judiciaire)
-- **Hobbes** → critique de Hobbes (l'absolutisme)
-- **Voltaire** → contemporain ; Montesquieu est plus modéré, Voltaire plus radical
-- **Rousseau** → contemporain ; Montesquieu répond au premier *Discours* de Rousseau
-- **Diderot** → encyclopédiste collègue
-- **D'Alembert** → collègue
-- **Hume** → l'ami ; Montesquieu correspond avec Hume
+- **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → critique de Hobbes (l'absolutisme)
+- **[[C_Philosophes/Voltaire|Voltaire]]** → contemporain ; Montesquieu est plus modéré, Voltaire plus radical
+- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → contemporain ; Montesquieu répond au premier *Discours* de Rousseau
+- **[[C_Philosophes/Diderot|Diderot]]** → encyclopédiste collègue
+- **[[C_Philosophes/D_Alembert|D'Alembert]]** → collègue
+- **[[C_Philosophes/Hume|Hume]]** → l'ami ; Montesquieu correspond avec Hume
 - **Madison, Hamilton, Jay** → *Federalist Papers* (1787–88) citent Montesquieu sur la séparation des pouvoirs
-- **Tocqueville** → héritier direct (la liberté politique, le danger de la tyrannie de la majorité)
+- **[[C_Philosophes/Tocqueville|Tocqueville]]** → héritier direct (la liberté politique, le danger de la tyrannie de la majorité)
 - **Constant** → l'opposition au despotisme
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

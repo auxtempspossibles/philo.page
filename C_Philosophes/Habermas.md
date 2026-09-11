@@ -34,10 +34,10 @@
 > « Parler, c'est se comprendre ; se comprendre, c'est s'accorder. »
 
 ## Liens avec d'autres philosophes
-- **Foucault** : Opposition — pour Foucault le langage est traversé par le pouvoir ; pour Habermas, l'agir communicationnel vise l'accord sans domination (débattre ≠ dominer).
-- **Arendt** : Dialogue sur l'espace public et la parole comme condition politique.
-- **Hegel / Marx** : Héritier de la critique du capitalisme, mais reconstruit une légitimité démocratique là où eux voyaient la domination économique.
-- **Kant** : Réinterprète l'imperatif catégorique comme règle interne au débat rationnel (éthique de discourse).
+- **[[C_Philosophes/Foucault|Foucault]]** : Opposition — pour Foucault le langage est traversé par le pouvoir ; pour Habermas, l'agir communicationnel vise l'accord sans domination (débattre ≠ dominer).
+- **[[C_Philosophes/Hannah_Arendt|Arendt]]** : Dialogue sur l'espace public et la parole comme condition politique.
+- **[[C_Philosophes/Hegel|Hegel]] / [[C_Philosophes/Karl_Marx|Marx]]** : Héritier de la critique du capitalisme, mais reconstruit une légitimité démocratique là où eux voyaient la domination économique.
+- **[[C_Philosophes/Kant|Kant]]** : Réinterprète l'imperatif catégorique comme règle interne au débat rationnel (éthique de discourse).
 - **Derrida / Deleuze** : Figure du « rationalisme des Lumières » que les post-structuralistes critiquent.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

@@ -38,10 +38,10 @@
 > « Les non-humains ne sont pas des objets : ils sont des partenaires dans l'assemblée politique. » — *Où s'en aller?*
 
 ## Liens avec d'autres philosophes
-- **Foucault** → Héritier de la critique du pouvoir/savoir, mais Latour pousse plus loin en montrant que le « savoir objectif » est déjà un effet de réseaux humains et non-humains.
+- **[[C_Philosophes/Foucault|Foucault]]** → Héritier de la critique du pouvoir/savoir, mais Latour pousse plus loin en montrant que le « savoir objectif » est déjà un effet de réseaux humains et non-humains.
 - **Derrida** → La déconstruction des binaires (nature/culture, humain/non-humain) est partagée ; Latour ajoute une dimension *matérielle* (les objets agissent).
-- **Marx / Engels** → L'idée que la nature est déjà travaillée par le social (dialectique de la nature) est reprise et radicalisée.
-- **Spinoza** → La notion d'actant-network a des résonances avec l'immanence spinoziste : tout est en relation, il n'y a pas de substance séparée.
+- **[[C_Philosophes/Karl_Marx|Marx]] / [[C_Philosophes/Friedrich_Engels|Engels]]** → L'idée que la nature est déjà travaillée par le social (dialectique de la nature) est reprise et radicalisée.
+- **[[C_Philosophes/Spinoza|Spinoza]]** → La notion d'actant-network a des résonances avec l'immanence spinoziste : tout est en relation, il n'y a pas de substance séparée.
 
 ## Notes personnelles
 - Latour est un penseur *pragmatique* : il ne cherche pas la vérité absolue mais comment les faits sont *faits* (produits) dans des réseaux concrets. Sa méthode ethnographique (suivre les scientifiques dans leurs laboratoires) est unique en philosophie.

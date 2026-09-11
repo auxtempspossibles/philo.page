@@ -44,20 +44,20 @@
 
 ## Liens avec d'autres philosophes
 - **Locke** → l'empirisme ; Condillac le radicalise
-- **Descartes** → critiqué (les bêtes-machines, les idées innées)
-- **Diderot** → la Lettre sur les aveugles, la statue de Condillac
-- **d'Alembert** → l'article « Système » de l'*Encyclopédie*
-- **Voltaire** → collègue
-- **Hume** → l'empirisme anglo-écossais
-- **Helvétius** → l'égalitarisme des esprits (les esprits sont égaux à la naissance)
-- **Rousseau** → Condillac influence la pédagogie d'Emile
+- **[[C_Philosophes/Descartes|Descartes]]** → critiqué (les bêtes-machines, les idées innées)
+- **[[C_Philosophes/Diderot|Diderot]]** → la Lettre sur les aveugles, la statue de Condillac
+- **[[C_Philosophes/D_Alembert|d'Alembert]]** → l'article « Système » de l'*Encyclopédie*
+- **[[C_Philosophes/Voltaire|Voltaire]]** → collègue
+- **[[C_Philosophes/Hume|Hume]]** → l'empirisme anglo-écossais
+- **[[C_Philosophes/Helvetius|Helvétius]]** → l'égalitarisme des esprits (les esprits sont égaux à la naissance)
+- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → Condillac influence la pédagogie d'Emile
 - **Turgot** → économie politique
 - **Adam Smith** → économie politique (Condillac est l'un des médiateurs français de l'économie smithienne)
 - **Cabanis** → la psychophysiologie du XIXe
-- **Comte** → la psychologie positive
+- **[[C_Philosophes/Comte|Comte]]** → la psychologie positive
 - **Stahl** → l'animisme
 - **Pavlov, Watson** → le béhaviorisme est un néo-condillacisme
-- **Wittgenstein** → la philosophie du langage ordinaire (langage d'action)
+- **[[C_Philosophes/Wittgenstein|Wittgenstein]]** → la philosophie du langage ordinaire (langage d'action)
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

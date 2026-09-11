@@ -41,13 +41,13 @@
 > « Que suis-je donc ? Un homme. » — *De remediis*
 
 ## Liens avec d'autres philosophes
-- **Augustin d'Hippone** → dialogue direct (Pétrarque converse avec saint Augustin dans le *Secretum* comme avec un père spirituel)
+- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → dialogue direct (Pétrarque converse avec saint Augustin dans le *Secretum* comme avec un père spirituel)
 - **Cicéron** → modèle absolu ; Pétrarque « découvre » les *Lettres à Atticus* en 1345 à Vérone
 - **Sénèque** → stoïcisme moral adapté au christianisme
-- **Thomas d'Aquin** → réaction contre la scolastique (la science d'école, Aristote via les Arabes)
+- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → réaction contre la scolastique (la science d'école, Aristote via les Arabes)
 - **Boccace** → ami intime, complice littéraire
 - **Érasme** → hérite du Pétrarque le programme philologique et l'humanisme chrétien
-- **Montaigne** → l'introspection des Essais prolonge le *Secretum*
+- **[[C_Philosophes/Montaigne|Montaigne]]** → l'introspection des Essais prolonge le *Secretum*
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

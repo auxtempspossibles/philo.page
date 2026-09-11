@@ -38,9 +38,9 @@
 
 ## Liens avec d'autres philosophes
 - **Derrida** → Continuité sur la déconstruction des binaires et l'instabilité du sens ; Lyotard insiste plus sur la pluralité irréductible des régimes de discours.
-- **Foucault** → Héritier de l'archéologie : les « épistémès » foucaldiennes deviennent chez Lyotard des « régimes de discours » distincts et incommensurables.
-- **Kant** → Réinterprète la Critique de la faculté de juger pour penser le sublime moderne ; mais radicalise en montrant que ce qui est indicible n'est pas un manque mais une force créatrice.
-- **Habermas** → Opposition frontale : Habermas défend l'idéal du débat rationnel universel ; Lyotard montre que cet idéal est déjà un grand récit dépassé.
+- **[[C_Philosophes/Foucault|Foucault]]** → Héritier de l'archéologie : les « épistémès » foucaldiennes deviennent chez Lyotard des « régimes de discours » distincts et incommensurables.
+- **[[C_Philosophes/Kant|Kant]]** → Réinterprète la Critique de la faculté de juger pour penser le sublime moderne ; mais radicalise en montrant que ce qui est indicible n'est pas un manque mais une force créatrice.
+- **[[C_Philosophes/Habermas|Habermas]]** → Opposition frontale : Habermas défend l'idéal du débat rationnel universel ; Lyotard montre que cet idéal est déjà un grand récit dépassé.
 
 ## Notes personnelles
 - Lyotard est le penseur de la *fragmentation* : après les catastrophes du XXe siècle (Holocauste, guerre froide), il refuse toute promesse de rédemption historique. La philosophie doit accepter l'indicible et le multiple.

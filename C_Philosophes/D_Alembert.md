@@ -45,15 +45,15 @@
 
 ## Liens avec d'autres philosophes
 - **Newton** → la mécanique newtonienne, que d'Alembert prolonge
-- **Leibniz** → la mécanique leibnizienne (vis viva), concurrente
-- **Diderot** → co-rédacteur de l'*Encyclopédie* (1751–1758)
-- **Voltaire** → collègue, déiste newtonien
-- **Montesquieu** → collègue
-- **Condillac** → l'empirisme, le sensualisme
-- **Hume** → modèle de scepticisme
-- **Kant** → la mécanique newtonienne est le modèle que Kant essaie de fonder
+- **[[C_Philosophes/Leibniz|Leibniz]]** → la mécanique leibnizienne (vis viva), concurrente
+- **[[C_Philosophes/Diderot|Diderot]]** → co-rédacteur de l'*Encyclopédie* (1751–1758)
+- **[[C_Philosophes/Voltaire|Voltaire]]** → collègue, déiste newtonien
+- **[[C_Philosophes/Montesquieu|Montesquieu]]** → collègue
+- **[[C_Philosophes/Condillac|Condillac]]** → l'empirisme, le sensualisme
+- **[[C_Philosophes/Hume|Hume]]** → modèle de scepticisme
+- **[[C_Philosophes/Kant|Kant]]** → la mécanique newtonienne est le modèle que Kant essaie de fonder
 - **Condorcet** → héritier du *Discours préliminaire*
-- **Comte** → le positivisme hérite de l'encyclopédisme
+- **[[C_Philosophes/Comte|Comte]]** → le positivisme hérite de l'encyclopédisme
 - **Lagrange, Laplace** → la mécanique post-newtonienne
 - **Encyclopédistes** (Turgot, d'Holbach, Helvétius, Grimm, Mme d'Épinay…) → l'équipe
 

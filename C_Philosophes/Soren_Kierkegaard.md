@@ -31,8 +31,8 @@
 > « L'angoisse est le vertige de la liberté. » — *Le concept de l'angoisse*
 
 ## Liens avec d'autres philosophes
-- **Hegel** → critique (système vs subjectivité)
-- **Sartre** → héritier (existentialisme, liberté)
+- **[[C_Philosophes/Hegel|Hegel]]** → critique (système vs subjectivité)
+- **[[C_Philosophes/Sartre|Sartre]]** → héritier (existentialisme, liberté)
 - **Kierkegaard** ↔ **Nietzsche** → contemporains (mort de Dieu vs foi)
 
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].

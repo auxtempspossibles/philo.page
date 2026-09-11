@@ -31,12 +31,12 @@
 > « Les effets de Dieu ne peuvent être limités par les causes secondes. » — *Somme contre les Gentils*
 
 ## Liens avec d'autres philosophes
-- **Aristote** → influence majeure (redécouverte via Averroès)
-- **Augustin d'Hippone** → héritier (théologie chrétienne), tension avec l'augustinisme
-- **Anselme de Cantorbéry** → précurseur (foi/raison), mais Thomas rejette l'argument ontologique
+- **[[C_Philosophes/Aristote|Aristote]]** → influence majeure (redécouverte via Averroès)
+- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → héritier (théologie chrétienne), tension avec l'augustinisme
+- **[[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]]** → précurseur (foi/raison), mais Thomas rejette l'argument ontologique
 - **Averroès** → dialogue critique (aristotélisme arabe)
 - **Jean Duns Scot** → successor (dispute sur volonté vs intellect)
-- **Guillaume d'Ockham** → opposition (nominalisme vs réalisme thomiste)
+- **[[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]]** → opposition (nominalisme vs réalisme thomiste)
 - **Thomas d'Aquin** ↔ **Guillaume d'Ockham** → la grande fracture du Moyen Âge tardif : foi/raison harmony vs séparation
 - **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]].
 

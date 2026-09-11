@@ -35,8 +35,8 @@
 > « Uchronie : l'utopie dans l'histoire. » — sous-titre d'*Uchronie* (1876, histoire contrefactuelle)
 
 ## Liens avec d'autres philosophes
-- **Kant** → le maître dont on garde la critique sans le noumène
-- **Comte** → l'adversaire positiviste
+- **[[C_Philosophes/Kant|Kant]]** → le maître dont on garde la critique sans le noumène
+- **[[C_Philosophes/Comte|Comte]]** → l'adversaire positiviste
 - **Cousin** → l'éclectisme combattu
 - **Lequier** → la liberté qui se fait
 - **James** → le disciple américain inattendu

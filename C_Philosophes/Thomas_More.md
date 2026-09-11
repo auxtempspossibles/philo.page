@@ -39,12 +39,12 @@
 > « Je meurs en fidèle serviteur du roi, mais premier serviteur de Dieu. » — au moment de l'exécution
 
 ## Liens avec d'autres philosophes
-- **Platon** → modèle de l'État idéal
+- **[[C_Philosophes/Platon|Platon]]** → modèle de l'État idéal
 - **Cicéron** → idéal du *vir bonus* (homme bon), l'humanisme civique
 - **Érasme** → ami intime ; More est le « sage » que Raphaël Hythlodée serait en Angleterre
 - **John Colet** → l'aumônier de More, son directeur spirituel
 - **Luther** → More écrit *Responsio ad Lutherum* (1523) avant de se retourner vers la Réforme
-- **Machiavel** → More connaît *Le Prince* (1513) et ses analyses de la tyrannie
+- **[[C_Philosophes/Machiavel|Machiavel]]** → More connaît *Le Prince* (1513) et ses analyses de la tyrannie
 - **Tommaso Campanella** (*Cité du Soleil*, 1602) → héritier direct de More
 - **Francis Bacon** (*La Nouvelle Atlantide*, 1627) → héritier
 - **Swift** (*Voyage à Laputa*), **Orwell** (*1984*), **Huxley** (*Le Meilleur des mondes*) → l'anti-utopie est fille de l'utopie

@@ -37,13 +37,13 @@
 > « Il ne faut pas faire avec plusieurs ce que l'on peut faire avec un petit nombre. » — Adage scolastique qu'Ockham popularise
 
 ## Liens avec d'autres philosophes
-- **Thomas d'Aquin** → opposition radicale (réalisme vs nominalisme, existence de Dieu démontrable vs non)
+- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → opposition radicale (réalisme vs nominalisme, existence de Dieu démontrable vs non)
 - **Jean Duns Scot** → influence (volontarisme divin, distinction formelle) mais Ockham pousse plus loin
-- **Anselme de Cantorbéry** → opposition (réalisme vs nominalisme)
+- **[[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]]** → opposition (réalisme vs nominalisme)
 - **Abélard** → ancêtre du nominalisme logique ; continuité avec le conceptualisme
 - **Francis Bacon** → précurseur de l'empirisme (bien que postérieur, même esprit)
-- **John Locke** → empirisme anglais ; sensibilité aux particuliers
-- **Wittgenstein** → la philosophie comme analyse du langage ; les limites du langage sont les limites du monde
+- **[[C_Philosophes/John_Locke|John Locke]]** → empirisme anglais ; sensibilité aux particuliers
+- **[[C_Philosophes/Wittgenstein|Wittgenstein]]** → la philosophie comme analyse du langage ; les limites du langage sont les limites du monde
 - **Argument_ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument_ontologique]].
 - **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]].
 

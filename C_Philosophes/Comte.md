@@ -45,12 +45,12 @@
 > « Vivre pour autrui. » — devise positiviste
 
 ## Liens avec d'autres philosophes
-- **Saint-Simon** → le maître, le précurseur du socialisme industriel
-- **d'Alembert** → la classification des connaissances
+- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le maître, le précurseur du socialisme industriel
+- **[[C_Philosophes/D_Alembert|d'Alembert]]** → la classification des connaissances
 - **Condorcet** → le progrès indéfini de l'esprit humain
-- **Hume** → l'empirisme
-- **Taine** → le disciple, l'histoire positiviste (race-milieu-moment)
-- **Renan** → le positivisme spiritualiste
+- **[[C_Philosophes/Hume|Hume]]** → l'empirisme
+- **[[C_Philosophes/Taine|Taine]]** → le disciple, l'histoire positiviste (race-milieu-moment)
+- **[[C_Philosophes/Ernest_Renan|Renan]]** → le positivisme spiritualiste
 - **John Stuart Mill** → la logique inductive
 - **Durkheim** → la sociologie française (fille de Comte)
 - **Lévy-Bruhl** → la mentalité primitive
@@ -63,7 +63,7 @@
 - **Léon XIII** (encyclique *Aeterni Patris*, 1879) → réponse catholique au positivisme
 - **Pape Pie X** → opposition au modernisme (positivisme catholique condamné)
 - **Emmanuel Levinas** → critique de la science positiviste
-- **Heidegger** → la critique de la « métaphysique » (Comte est une étape)
+- **[[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » (Comte est une étape)
 - **Hannah Arendt** → la critique de la société de masse (Comte est l'un des précurseurs de la société administrée)
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].

@@ -32,8 +32,8 @@
 
 ## Liens avec d'autres philosophes
 - **Sextus Empiricus** → transmission (son œuvre est notre principale source)
-- **Platon** → opposition (le scepticisme rejette la connaissance des Formes)
-- **Montaigne** → héritier spirituel (« Que sais-je ? »)
+- **[[C_Philosophes/Platon|Platon]]** → opposition (le scepticisme rejette la connaissance des Formes)
+- **[[C_Philosophes/Montaigne|Montaigne]]** → héritier spirituel (« Que sais-je ? »)
 - **Pyrrhon** ↔ **Épicure** → scepticisme contre dogmatisme
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].

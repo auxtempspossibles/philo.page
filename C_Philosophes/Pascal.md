@@ -47,15 +47,15 @@
 > « L'homme est un néant à l'égard de l'infini, un tout à l'égard du néant, un milieu entre rien et tout. » — *Pensées* (II, 199)
 
 ## Liens avec d'autres philosophes
-- **Descartes** → contemporain, parisien. Pascal critique l'idée d'une raison toute-puissante ; il n'a pas lu les *Méditations* mais les *Objections* aux *Méditations* ont circulé.
-- **Montaigne** → modèle pour Pascal : « Montaigne, c'est moi » (?) — le *Moi* pascalien dialogue avec le *Moi* montaignien.
+- **[[C_Philosophes/Descartes|Descartes]]** → contemporain, parisien. Pascal critique l'idée d'une raison toute-puissante ; il n'a pas lu les *Méditations* mais les *Objections* aux *Méditations* ont circulé.
+- **[[C_Philosophes/Montaigne|Montaigne]]** → modèle pour Pascal : « Montaigne, c'est moi » (?) — le *Moi* pascalien dialogue avec le *Moi* montaignien.
 - **Épictète** → Pascal l'a lu en détail, voir *De l'art de penser* : le stoïcisme est une **moitié** de la vérité (l'homme-grand), l'épicurisme l'autre (l'homme-petit). La vérité complète est chrétienne.
-- **Augustin d'Hippone** → influence majeure (jansénisme = augustinisme radical).
-- **Malebranche** → continuateur de la critique pascalienne de la raison.
-- **Kierkegaard** → le « saut » (pascalien) est central dans la philosophie kierkegaardienne.
-- **Nietzsche** → Pascal est « le seul logicien chrétien » (avant-propos d'*Aurore*).
+- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → influence majeure (jansénisme = augustinisme radical).
+- **[[C_Philosophes/Malebranche|Malebranche]]** → continuateur de la critique pascalienne de la raison.
+- **[[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → le « saut » (pascalien) est central dans la philosophie kierkegaardienne.
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → Pascal est « le seul logicien chrétien » (avant-propos d'*Aurore*).
 - **Joseph de Maistre** → janséniste politique.
-- **Hume** → le pari pascalien est une anticipation du **problème de l'induction** (comment justifier un raisonnement sans preuve ?).
+- **[[C_Philosophes/Hume|Hume]]** → le pari pascalien est une anticipation du **problème de l'induction** (comment justifier un raisonnement sans preuve ?).
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 
 - **Période** → [[04_Modernite/periode|Modernité]].

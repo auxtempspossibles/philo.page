@@ -37,9 +37,9 @@
 ## Liens avec d'autres philosophes
 - **Antisthène** → maître direct ; Diogène radicalise son enseignement
 - **Zénon de Kition** → héritier : le stoïcisme domestique le cynisme (même éthique, moins de provocation)
-- **Socrate** → ancêtre spirituel (l'examen de soi, la vérité nue)
-- **Épicure** → contemporain et rival : même souci du bonheur, mais Diogène rejette toute communauté ; Épicure fonde le Jardin
-- **Nietzsche** → résonance moderne (« Dionysiaque », l'homme libre des conventions)
+- **[[C_Philosophes/Socrate|Socrate]]** → ancêtre spirituel (l'examen de soi, la vérité nue)
+- **[[C_Philosophes/Epicure|Épicure]]** → contemporain et rival : même souci du bonheur, mais Diogène rejette toute communauté ; Épicure fonde le Jardin
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → résonance moderne (« Dionysiaque », l'homme libre des conventions)
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles

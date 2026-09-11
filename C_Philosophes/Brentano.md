@@ -45,14 +45,14 @@
 > « Le beau est la valeur qui est perçue dans l'intuition. » — *Éléments d'esthétique*
 
 ## Liens avec d'autres philosophes
-- **Aristote** → le maître ; l'hylémorphisme, l'intellect agent
-- **Thomas d'Aquin** → la tradition catholique
-- **Bacon, Locke, Hume** → l'empirisme
-- **Comte, Spencer** → le positivisme
+- **[[C_Philosophes/Aristote|Aristote]]** → le maître ; l'hylémorphisme, l'intellect agent
+- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → la tradition catholique
+- **Bacon, Locke, [[C_Philosophes/Hume|Hume]]** → l'empirisme
+- **[[C_Philosophes/Comte|Comte]], [[C_Philosophes/Herbert_Spencer|Spencer]]** → le positivisme
 - **Lotze** → l'idéalisme réaliste
 - **Trendelenburg** → la logique aristotélicienne
-- **Husserl** → l'élève ; l'intentionnalité devient le **mot d'ordre** de la phénoménologie
-- **Heidegger** → l'élève de Husserl
+- **[[C_Philosophes/Husserl|Husserl]]** → l'élève ; l'intentionnalité devient le **mot d'ordre** de la phénoménologie
+- **[[C_Philosophes/Heidegger|Heidegger]]** → l'élève de Husserl
 - **Twardowski** → l'élève polonais
 - **Meinong** → l'élève (l'école de Graz)
 - **Stumpf** → l'élève (l'école de Munich)

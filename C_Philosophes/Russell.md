@@ -32,7 +32,7 @@
 > « Le but de la philosophie est d'élargir notre conception de nous-mêmes et du monde. »
 
 ## Liens avec d'autres philosophes
-- **Wittgenstein** : Il a découvert le génie de Wittgenstein et l'a soutenu, bien que leurs approches divergent.
+- **[[C_Philosophes/Wittgenstein|Wittgenstein]]** : Il a découvert le génie de Wittgenstein et l'a soutenu, bien que leurs approches divergent.
 - **Frege** : La base logique sur laquelle Russell a construit ses travaux.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

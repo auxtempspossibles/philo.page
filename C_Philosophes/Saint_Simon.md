@@ -34,10 +34,10 @@
 > « À chacun selon sa capacité, à chaque capacité selon ses œuvres. » — devise de l'école saint-simonienne
 
 ## Liens avec d'autres philosophes
-- **Comte** → le secrétaire devenu rival et fondateur du positivisme
+- **[[C_Philosophes/Comte|Comte]]** → le secrétaire devenu rival et fondateur du positivisme
 - **Condorcet** → le progrès indéfini
-- **Marx, Engels** → dette reconnue, dépassement matérialiste
-- **Fourier, Owen** → les autres « utopistes »
+- **[[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → dette reconnue, dépassement matérialiste
+- **[[C_Philosophes/Charles_Fourier|Fourier]], [[C_Philosophes/Robert_Owen|Owen]]** → les autres « utopistes »
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (industrialisme : pouvoir aux producteurs, contre les oisifs)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

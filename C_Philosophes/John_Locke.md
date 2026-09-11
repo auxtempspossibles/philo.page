@@ -31,9 +31,9 @@
 > « Le but de la loi n'est pas de supprimer ou restreindre la liberté, mais de la préserver et de l'étendre. » — *Deux Traités du gouvernement*
 
 ## Liens avec d'autres philosophes
-- **Descartes** → critique (épistémologie)
-- **Hobbes** → réponse (droit de propriété vs absolutisme)
-- **Montesquieu** → héritier (libéralisme politique)
+- **[[C_Philosophes/Descartes|Descartes]]** → critique (épistémologie)
+- **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → réponse (droit de propriété vs absolutisme)
+- **[[C_Philosophes/Montesquieu|Montesquieu]]** → héritier (libéralisme politique)
 - **Locke** ↔ **Hobbes** → contrat social (consentement vs autorité absolue)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

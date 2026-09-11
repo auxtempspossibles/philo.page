@@ -48,19 +48,19 @@
 > « Le mal est la condition de la liberté. » — *Recherches sur l'essence de la liberté humaine*
 
 ## Liens avec d'autres philosophes
-- **Platon** → l'idée, l'art comme imitation
-- **Aristote** → la *physis*, la forme
-- **Spinoza** → la *Substantia*, la nature naturante
-- **Fichte** → le Moi, la *Tathandlung*
-- **Kant** → la chose en soi, le jugement esthétique
-- **Hegel** → l'absolu, la dialectique (mais l'art est « dépassé » chez Hegel, alors qu'il est « organon » chez Schelling)
+- **[[C_Philosophes/Platon|Platon]]** → l'idée, l'art comme imitation
+- **[[C_Philosophes/Aristote|Aristote]]** → la *physis*, la forme
+- **[[C_Philosophes/Spinoza|Spinoza]]** → la *Substantia*, la nature naturante
+- **[[C_Philosophes/Fichte|Fichte]]** → le Moi, la *Tathandlung*
+- **[[C_Philosophes/Kant|Kant]]** → la chose en soi, le jugement esthétique
+- **[[C_Philosophes/Hegel|Hegel]]** → l'absolu, la dialectique (mais l'art est « dépassé » chez Hegel, alors qu'il est « organon » chez Schelling)
 - **Hölderlin** → l'ami, la poésie
 - **Goethe** → la métamorphose des plantes, la philosophie de la nature
 - **Novalis** → la philosophie romantique
-- **Kierkegaard** → la subjectivité (Schelling est l'un de ses interlocuteurs majeurs)
-- **Schopenhauer** → la volonté, contre la raison
-- **Nietzsche** → la critique de la métaphysique
-- **Heidegger** → la critique de la métaphysique, l'art comme « vérité »
+- **[[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → la subjectivité (Schelling est l'un de ses interlocuteurs majeurs)
+- **[[C_Philosophes/Schopenhauer|Schopenhauer]]** → la volonté, contre la raison
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → la critique de la métaphysique
+- **[[C_Philosophes/Heidegger|Heidegger]]** → la critique de la métaphysique, l'art comme « vérité »
 - **Steiner** → l'anthroposophie
 - **Bergson** → l'intuition, l'évolution
 - **Whitehead** → la philosophie du procès

@@ -39,10 +39,10 @@
 ## Liens avec d'autres philosophes
 - **Karl Marx** → l'adversaire : rupture dans l'Ancienne Internationale, expulsion de Bakunine à La Haye (1872)
 - **Pierre-Joseph Proudhon** → le précurseur (mutuellisme, anti-étatisme)
-- **Hegel, Feuerbach** → les maîtres jeunes-hégéliens
+- **[[C_Philosophes/Hegel|Hegel]], [[C_Philosophes/Feuerbach|Feuerbach]]** → les maîtres jeunes-hégéliens
 - **Kropotkin** → l'héritier (anarcho-communisme, aide mutuelle)
 - **Tolstoï** → traducteur et lecteur passionné (*Statisme et anarchisme*)
-- **Saint-Simon** → le socialisme industriel traversé puis critiqué
+- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel traversé puis critiqué
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

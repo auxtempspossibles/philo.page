@@ -52,16 +52,16 @@
 ## Liens avec d'autres philosophes
 - **Locke** → Voltaire traduit et adapte Locke (*Lettres philosophiques*)
 - **Newton** → Voltaire vulgarise la physique newtonienne (*Éléments de la philosophie de Newton*)
-- **Leibniz** → cible satirique (*Candide* satirise l'optimisme métaphysique)
+- **[[C_Philosophes/Leibniz|Leibniz]]** → cible satirique (*Candide* satirise l'optimisme métaphysique)
 - **Bayle** → modèle d'érudition et de tolérance
-- **Montesquieu** → contemporain, collègue, mais plus modéré sur la monarchie
-- **Diderot** → collègue encyclopédiste
-- **D'Alembert** → collègue
-- **Rousseau** → adversaire : Rousseau, *Lettre à Voltaire* (1756) sur Lisbonne
-- **Hume** → ami, correspondant
+- **[[C_Philosophes/Montesquieu|Montesquieu]]** → contemporain, collègue, mais plus modéré sur la monarchie
+- **[[C_Philosophes/Diderot|Diderot]]** → collègue encyclopédiste
+- **[[C_Philosophes/D_Alembert|D'Alembert]]** → collègue
+- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → adversaire : Rousseau, *Lettre à Voltaire* (1756) sur Lisbonne
+- **[[C_Philosophes/Hume|Hume]]** → ami, correspondant
 - **Frédéric II de Prusse** → ami et « monarque éclairé » (mais relations houleuses)
-- **Diderot** → successeur de Voltaire comme porte-parole des Lumières
-- **Kant** → *Qu'est-ce que les Lumières ?* (1784) cite l'esprit voltairien
+- **[[C_Philosophes/Diderot|Diderot]]** → successeur de Voltaire comme porte-parole des Lumières
+- **[[C_Philosophes/Kant|Kant]]** → *Qu'est-ce que les Lumières ?* (1784) cite l'esprit voltairien
 - **Révolution française** → la déclaration des droits (1789) s'inspire de Voltaire
 
 - **Période** → [[04_Modernite/periode|Modernité]].

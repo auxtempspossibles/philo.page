@@ -32,7 +32,7 @@
 > « Le sens d'un mot est son usage dans le langage. » — Recherches philosophiques
 
 ## Liens avec d'autres philosophes
-- **Russell** : Son mentor et ami, qui a été dérouté par la radicalité de sa logique.
+- **[[C_Philosophes/Russell|Russell]]** : Son mentor et ami, qui a été dérouté par la radicalité de sa logique.
 - **Le passage du "Premier" au "Second" Wittgenstein** : Le défi de concililier la logique pure du *Tractatus* avec l'usage quotidien des mots.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

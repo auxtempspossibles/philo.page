@@ -41,10 +41,10 @@
 
 ## Liens avec d'autres philosophes
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
-- **Platon** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
-- **Thomas d'Aquin** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
-- **Kant** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
-- **Marx** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
+- **[[C_Philosophes/Platon|Platon]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
+- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
+- **[[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
+- **[[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].

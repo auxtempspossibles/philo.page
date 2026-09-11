@@ -44,25 +44,25 @@
 > « Le cours que suivent les nations est grossièrement circulaire, mais il y a un progrès dans la conscience que les hommes en prennent. » — *Scienza Nuova*
 
 ## Liens avec d'autres philosophes
-- **Platon** → le modèle de la *république* idéale (critiqué par Vico, qui préfère l'histoire réelle)
-- **Aristote** → la poétique, l'observation
+- **[[C_Philosophes/Platon|Platon]]** → le modèle de la *république* idéale (critiqué par Vico, qui préfère l'histoire réelle)
+- **[[C_Philosophes/Aristote|Aristote]]** → la poétique, l'observation
 - **Bacon** → le projet d'une science nouvelle (Vico s'en inspire)
-- **Descartes** → critiqué (la mathématique n'est pas la science par excellence)
-- **Hobbes** → la science politique, le calcul des passions
-- **Leibniz** → correspondance directe (Leibniz admire Vico)
+- **[[C_Philosophes/Descartes|Descartes]]** → critiqué (la mathématique n'est pas la science par excellence)
+- **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → la science politique, le calcul des passions
+- **[[C_Philosophes/Leibniz|Leibniz]]** → correspondance directe (Leibniz admire Vico)
 - **Newton** → Vico propose une autre voie, non-mathématique
-- **Spinoza** → l'histoire comme nature (Vico et Spinoza se ressemblent sur le rôle de l'histoire)
-- **Hume** → l'empirisme historique
-- **Montesquieu** → l'esprit des lois (Vico, *Des Principes de la Nature Civile* → Montesquieu)
-- **Voltaire** → le *Siècle de Louis XIV*, l'histoire culturelle
+- **[[C_Philosophes/Spinoza|Spinoza]]** → l'histoire comme nature (Vico et Spinoza se ressemblent sur le rôle de l'histoire)
+- **[[C_Philosophes/Hume|Hume]]** → l'empirisme historique
+- **[[C_Philosophes/Montesquieu|Montesquieu]]** → l'esprit des lois (Vico, *Des Principes de la Nature Civile* → Montesquieu)
+- **[[C_Philosophes/Voltaire|Voltaire]]** → le *Siècle de Louis XIV*, l'histoire culturelle
 - **Herder** → *Idée d'une philosophie de l'histoire de l'humanité* (1784–91), très vichien
-- **Hegel** → la philosophie de l'histoire, le ruse de la raison
-- **Marx** → la philosophie matérialiste de l'histoire
+- **[[C_Philosophes/Hegel|Hegel]]** → la philosophie de l'histoire, le ruse de la raison
+- **[[C_Philosophes/Karl_Marx|Marx]]** → la philosophie matérialiste de l'histoire
 - **Michelet** → la traduction française de la *Scienza Nuova* (1827) — événement
 - **Croce** → la philosophie de l'histoire italienne
 - **Gadamer** → l'herméneutique, le *cercle herméneutique*
 - **Lévi-Strauss** → la *Pensée sauvage* (1962), très vichienne
-- **Habermas** → l'espace public, la communication
+- **[[C_Philosophes/Habermas|Habermas]]** → l'espace public, la communication
 - **Ricœur** → la mémoire, l'histoire, l'oubli
 
 - **Période** → [[04_Modernite/periode|Modernité]].

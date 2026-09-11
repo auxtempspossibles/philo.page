@@ -40,11 +40,11 @@
 > « L'homme est une corde tendue entre le animal et le Surhomme. » — Ainsi parlait Zarathoustra
 
 ## Liens avec d'autres philosophes
-- **Schopenhauer** → Nietzsche admire la « volonté » mais rejette le pessimisme et le renoncement. Il veut affirmer la vie, pas la nier.
-- **Kant** → Critique la morale kantienne (impératif catégorique) comme « morale d'esclave » déguisée.
-- **Heidegger** → Interprète Nietzsche comme le dernier métaphysicien, achèvement de la métaphysique occidentale.
-- **Camus** → L'éternel retour est proche de l'absurde : dire oui à la vie sans espoir transcendant.
-- **Foucault** → La généalogie nietzschéenne inspire sa propre méthode de généalogie du pouvoir.
+- **[[C_Philosophes/Schopenhauer|Schopenhauer]]** → Nietzsche admire la « volonté » mais rejette le pessimisme et le renoncement. Il veut affirmer la vie, pas la nier.
+- **[[C_Philosophes/Kant|Kant]]** → Critique la morale kantienne (impératif catégorique) comme « morale d'esclave » déguisée.
+- **[[C_Philosophes/Heidegger|Heidegger]]** → Interprète Nietzsche comme le dernier métaphysicien, achèvement de la métaphysique occidentale.
+- **[[C_Philosophes/Camus|Camus]]** → L'éternel retour est proche de l'absurde : dire oui à la vie sans espoir transcendant.
+- **[[C_Philosophes/Foucault|Foucault]]** → La généalogie nietzschéenne inspire sa propre méthode de généalogie du pouvoir.
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

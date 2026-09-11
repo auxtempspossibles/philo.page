@@ -36,8 +36,8 @@
 
 ## Liens avec d'autres philosophes
 - **James** → l'ami qui popularise (et déforme, selon Peirce)
-- **Kant** → les catégories reprises et triplées
-- **Descartes** → l'adversaire de 1868 (pas de fondement intuitif)
+- **[[C_Philosophes/Kant|Kant]]** → les catégories reprises et triplées
+- **[[C_Philosophes/Descartes|Descartes]]** → l'adversaire de 1868 (pas de fondement intuitif)
 - **Dewey, Royce** → les héritiers américains
 - **Saussure** → l'autre fondateur de la sémiologie (voie européenne)
 

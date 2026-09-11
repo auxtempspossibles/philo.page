@@ -32,7 +32,7 @@
 > « Nous ne devons pas chercher à faire de la justice une question d'utilité, mais de droit. »
 
 ## Liens avec d'autres philosophes
-- **Kant** — La structure de sa théorie est profondément kantienne (déontologie, contrat social).
+- **[[C_Philosophes/Kant|Kant]]** — La structure de sa théorie est profondément kantienne (déontologie, contrat social).
 - **Utilitarisme** — Il s'oppose radicalement à l'idée que le bonheur du plus grand nombre justifie le sacrifice de la liberté d'une minorité.
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

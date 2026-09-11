@@ -38,10 +38,10 @@
 > « La raison et les sentiments sont incompatibles dans leurs opérations. » — Enquête sur l'entendement
 
 ## Liens avec d'autres philosophes
-- **Kant** — « Hume m'a réveillé de mon sommeil dogmatique. » La critique kantienne est en grande partie une réponse à Hume : comment justifier la causalité si ce n'est pas par l'expérience ?
-- **Descartes** — Hume rejette le cogito et l'idée de substance. Le « moi » est un faisceau, pas une substance pensante.
-- **Wittgenstein** — La philosophie analytique reprend l'empirisme de Hume : les limites du langage sont les limites du monde.
-- **Nietzsche** — Partage le scepticisme face à la raison et l'importance des affects, mais Nietzsche va plus loin dans sa critique.
+- **[[C_Philosophes/Kant|Kant]]** — « Hume m'a réveillé de mon sommeil dogmatique. » La critique kantienne est en grande partie une réponse à Hume : comment justifier la causalité si ce n'est pas par l'expérience ?
+- **[[C_Philosophes/Descartes|Descartes]]** — Hume rejette le cogito et l'idée de substance. Le « moi » est un faisceau, pas une substance pensante.
+- **[[C_Philosophes/Wittgenstein|Wittgenstein]]** — La philosophie analytique reprend l'empirisme de Hume : les limites du langage sont les limites du monde.
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** — Partage le scepticisme face à la raison et l'importance des affects, mais Nietzsche va plus loin dans sa critique.
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

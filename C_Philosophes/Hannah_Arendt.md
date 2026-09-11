@@ -33,8 +33,8 @@
 > « L'obscurité n'est pas le mal, elle est l'absence de pensée. »
 
 ## Liens avec d'autres philosophes
-- **Heidegger** : Son maître, dont elle a radicalisé la question de l'existence vers le politique.
-- **Foucault** : Dialogue sur les structures de pouvoir et la gestion des corps/sujets.
+- **[[C_Philosophes/Heidegger|Heidegger]]** : Son maître, dont elle a radicalisé la question de l'existence vers le politique.
+- **[[C_Philosophes/Foucault|Foucault]]** : Dialogue sur les structures de pouvoir et la gestion des corps/sujets.
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

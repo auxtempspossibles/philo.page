@@ -37,10 +37,10 @@
 > « Les mots peuvent blesser, tuer, exclure : ils ont un pouvoir performatif sur les corps et les vies. » — *Excitable Speech*
 
 ## Liens avec d'autres philosophes
-- **Foucault** → Héritier direct : Butler reprend l'idée que le pouvoir produit des sujets (sexuels) plutôt qu'il ne réprime. Mais elle radicalise en montrant que ces catégories sont instables et subversibles.
-- **Beauvoir** → Prolongation de « on ne naît pas femme » : Butler montre que même la « naissance » est déjà une construction discursive.
+- **[[C_Philosophes/Foucault|Foucault]]** → Héritier direct : Butler reprend l'idée que le pouvoir produit des sujets (sexuels) plutôt qu'il ne réprime. Mais elle radicalise en montrant que ces catégories sont instables et subversibles.
+- **[[C_Philosophes/Simone_de_Beauvoir|Beauvoir]]** → Prolongation de « on ne naît pas femme » : Butler montre que même la « naissance » est déjà une construction discursive.
 - **Derrida** → La déconstruction des binaires (nature/culture, masculin/féminin) est partagée ; Butler applique cette méthode au genre.
-- **Hegel / Marx** → L'identité comme reconnaissance sociale et la lutte pour l'inclusion politique sont des thèmes hégéliens que Butler réactive dans un cadre queer.
+- **[[C_Philosophes/Hegel|Hegel]] / [[C_Philosophes/Karl_Marx|Marx]]** → L'identité comme reconnaissance sociale et la lutte pour l'inclusion politique sont des thèmes hégéliens que Butler réactive dans un cadre queer.
 
 ## Notes personnelles
 - Butler est une philosophe *politique* : sa théorie du genre n'est pas descriptive mais prescriptive — elle vise à ouvrir des espaces de vie pour ceux qui sont exclus par les normes dominantes.

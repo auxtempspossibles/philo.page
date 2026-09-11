@@ -36,11 +36,11 @@
 > « La trace du serpent humain recouvre tout. » — *Pragmatisme* (1907)
 
 ## Liens avec d'autres philosophes
-- **Peirce** → le fondateur dont James popularise la maxime
-- **Renouvier** → la sortie de la dépression, la liberté
+- **[[C_Philosophes/Charles_Sanders_Peirce|Peirce]]** → le fondateur dont James popularise la maxime
+- **[[C_Philosophes/Charles_Renouvier|Renouvier]]** → la sortie de la dépression, la liberté
 - **Dewey** → l'héritier instrumentaliste
 - **Bergson** → alliés contre l'intellectualisme
-- **Hegel, Bradley** → l'Absolu combattu
+- **[[C_Philosophes/Hegel|Hegel]], Bradley** → l'Absolu combattu
 - **Rorty** → la renaissance pragmatiste au XXe siècle
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

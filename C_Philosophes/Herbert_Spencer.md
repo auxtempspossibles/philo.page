@@ -36,12 +36,12 @@
 > « La liberté de chacun finit où commence celle d'autrui. » — *Social Statics* (1851)
 
 ## Liens avec d'autres philosophes
-- **Mill** → l'utilitarisme prolongé puis dépassé
-- **Comte** → admiré (la sociologie) puis critiqué (l'étatisme)
+- **[[C_Philosophes/John_Stuart_Mill|Mill]]** → l'utilitarisme prolongé puis dépassé
+- **[[C_Philosophes/Comte|Comte]]** → admiré (la sociologie) puis critiqué (l'étatisme)
 - **Darwin** → dette croisée (l'expression adoptée)
-- **Taine** → l'évolutionnisme en histoire et critique
+- **[[C_Philosophes/Taine|Taine]]** → l'évolutionnisme en histoire et critique
 - **Durkheim** → interlocuteur et adversaire
-- **Nietzsche** → mépris réciproque (Nietzsche raille l'« anglomanie »)
+- **[[C_Philosophes/Nietzsche|Nietzsche]]** → mépris réciproque (Nietzsche raille l'« anglomanie »)
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

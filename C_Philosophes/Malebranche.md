@@ -44,17 +44,17 @@
 > « L'homme n'est qu'un néant en comparaison de l'Être infini. » — *Recherche*, IV, 11
 
 ## Liens avec d'autres philosophes
-- **Augustin d'Hippone** → la **vision en Dieu** est augustinienne (le lieu intelligible des Idées)
-- **Descartes** → Malebranche est cartésien, mais corrige Descartes sur la causalité créée
-- **Spinoza** → concurrent majeur (le panthéisme contre l'occasionalisme théiste)
-- **Leibniz** → critique de Malebranche (l'harmonie préétablie est une alternative)
+- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → la **vision en Dieu** est augustinienne (le lieu intelligible des Idées)
+- **[[C_Philosophes/Descartes|Descartes]]** → Malebranche est cartésien, mais corrige Descartes sur la causalité créée
+- **[[C_Philosophes/Spinoza|Spinoza]]** → concurrent majeur (le panthéisme contre l'occasionalisme théiste)
+- **[[C_Philosophes/Leibniz|Leibniz]]** → critique de Malebranche (l'harmonie préétablie est une alternative)
 - **Arnauld** → opposant (polémiques sur la grâce)
 - **Fénelon** → allié (le quiétisme de Fénelon, mais aussi ruptures)
-- **Pascal** → l'occasionalisme est une métaphysique de la grâce
-- **Berkeley** → *esse est percipi* est très proche de la vision en Dieu (Dieu voit tout)
-- **Hume** → la critique de la causalité est présente chez Malebranche
-- **Leibniz** → répond à Malebranche avec l'harmonie préétablie
-- **Vico** → reprend l'occasionalisme dans la *Scienza Nuova*
+- **[[C_Philosophes/Pascal|Pascal]]** → l'occasionalisme est une métaphysique de la grâce
+- **[[C_Philosophes/George_Berkeley|Berkeley]]** → *esse est percipi* est très proche de la vision en Dieu (Dieu voit tout)
+- **[[C_Philosophes/Hume|Hume]]** → la critique de la causalité est présente chez Malebranche
+- **[[C_Philosophes/Leibniz|Leibniz]]** → répond à Malebranche avec l'harmonie préétablie
+- **[[C_Philosophes/Vico|Vico]]** → reprend l'occasionalisme dans la *Scienza Nuova*
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

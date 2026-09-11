@@ -44,17 +44,17 @@
 
 ## Liens avec d'autres philosophes
 - **Locke** → l'empirisme, l'égalitarisme intellectuel
-- **Condillac** → le sensualisme
-- **Diderot** → ami et collaborateur de l'*Encyclopédie*
-- **d'Alembert** → collègue
-- **Voltaire** → collègue
+- **[[C_Philosophes/Condillac|Condillac]]** → le sensualisme
+- **[[C_Philosophes/Diderot|Diderot]]** → ami et collaborateur de l'*Encyclopédie*
+- **[[C_Philosophes/D_Alembert|d'Alembert]]** → collègue
+- **[[C_Philosophes/Voltaire|Voltaire]]** → collègue
 - **d'Holbach** → collègue matérialiste
-- **Rousseau** → ancien ami, brouille. Rousseau reproche à Helvétius de croire que l'éducation peut tout (Rousseau, *Émile*, met l'accent sur la nature)
-- **Hume** → ami, correspondant
+- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → ancien ami, brouille. Rousseau reproche à Helvétius de croire que l'éducation peut tout (Rousseau, *Émile*, met l'accent sur la nature)
+- **[[C_Philosophes/Hume|Hume]]** → ami, correspondant
 - **Bentham** → l'utilitarisme classique hérite d'Helvétius
-- **Comte** → la « physique sociale »
-- **Saint-Simon** → le socialisme utopique hérite en partie d'Helvétius
-- **Marx** → *L'Idéologie allemande* cite Helvétius (l'égalitarisme intellectuel, la critique de l'idéalisme)
+- **[[C_Philosophes/Comte|Comte]]** → la « physique sociale »
+- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme utopique hérite en partie d'Helvétius
+- **[[C_Philosophes/Karl_Marx|Marx]]** → *L'Idéologie allemande* cite Helvétius (l'égalitarisme intellectuel, la critique de l'idéalisme)
 - **Plekhanov** → le matérialisme du XVIIIe siècle comme étape avant Marx
 - **Pavlov, Watson** → le conditionnement comme nouvelle pédagogie (béhaviorisme)
 

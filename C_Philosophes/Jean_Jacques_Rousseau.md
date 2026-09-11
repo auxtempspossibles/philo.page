@@ -32,9 +32,9 @@
 > « Tout est bien sortant des mains de l'Auteur de la nature ; tout dégénère entre les mains de l'homme. » — *Émile*
 
 ## Liens avec d'autres philosophes
-- **Platon** → influence (idéal républicain)
+- **[[C_Philosophes/Platon|Platon]]** → influence (idéal républicain)
 - **Locke** → réponse (éducation, contrat social)
-- **Kant** → héritier (morale, éducation)
+- **[[C_Philosophes/Kant|Kant]]** → héritier (morale, éducation)
 - **Rousseau** ↔ **Voltaire** → opposition (civilisation vs nature)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

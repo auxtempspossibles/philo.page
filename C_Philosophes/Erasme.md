@@ -45,16 +45,16 @@
 > « Là où l'on discute, j'interviens ; là où l'on dispute, je me tais. » — à propos des controverses religieuses
 
 ## Liens avec d'autres philosophes
-- **Pétrarque** → modèle de l'humaniste chrétien
+- **[[C_Philosophes/Petrarque|Pétrarque]]** → modèle de l'humaniste chrétien
 - **Lorenzo Valla** → philologie (Érasme réédite Valla en 1505)
 - **Luther** → Érasme prépare la Réforme (NT en grec, *Enchiridion*), puis s'oppose à lui sur le libre arbitre
-- **Thomas More** → ami intime, interlocuteur (More inspire l'**Utopie** pendant le même voyage)
+- **[[C_Philosophes/Thomas_More|Thomas More]]** → ami intime, interlocuteur (More inspire l'**Utopie** pendant le même voyage)
 - **John Colet** → ami anglais, exégète paulinien
-- **Augustin d'Hippone** → maître ; Érasme édite ses œuvres
+- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → maître ; Érasme édite ses œuvres
 - **Origène** → père de l'exégèse spirituelle
 - **Cicéron** → le style (controverse de 1528)
-- **Machiavel** → Érasme lui répond par l'*Institutio principis christiani* (anti-Machiavel)
-- **Montaigne** → l'humaniste sceptique hérite d'Érasme
+- **[[C_Philosophes/Machiavel|Machiavel]]** → Érasme lui répond par l'*Institutio principis christiani* (anti-Machiavel)
+- **[[C_Philosophes/Montaigne|Montaigne]]** → l'humaniste sceptique hérite d'Érasme
 - **Rabelais** → disciple direct
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
