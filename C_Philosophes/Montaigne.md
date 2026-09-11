@@ -43,17 +43,17 @@
 > « Je veux qu'on m'écoute, c'est-à-dire qu'on me laisse parler, et non qu'on se taise pour moi. » — *Essais*
 
 ## Liens avec d'autres philosophes
-- **Sextus Empiricus** → redécouvert par Henri Estienne (1562) et lu par Montaigne (le passage de l'*Hypotyposes* est un *locus* de l'*Apologie*)
-- **[[C_Philosophes/Pyrrhon|Pyrrhon]]** → modèle antique, dont l'aphorisme « les choses sont indifférentes » est repris
-- **Sextus / Plutarque** → Montaigne traduit Plutarque (*De la contradiction des Stoïciens* notamment)
-- **La Boétie** → ami intime, modèle d'amitié idéale (*De l'amitié*)
-- **Érasme** → même horizon humaniste et tolérant
-- **[[C_Philosophes/Petrarque|Pétrarque]]** → modèle d'introspection
-- **[[C_Philosophes/Descartes|Descartes]]** → héritier (méthode du doute), mais critique (le doute est « outré »)
-- **[[C_Philosophes/Pascal|Pascal]]** → l'**anti-Montaigne** : Montaigne est le « dangereux » auteur qu'il faut lire et contredire
-- **Charron** → disciple (*De la sagesse*, 1601), systématise la pensée de Montaigne
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → reprise moderne du perspectivisme
-- **[[C_Philosophes/Husserl|Husserl]]** → l'**épochê** phénoménologique
+- **Influence · Sextus Empiricus** → redécouvert par Henri Estienne (1562) et lu par Montaigne (le passage de l'*Hypotyposes* est un *locus* de l'*Apologie*)
+- **Influence · [[C_Philosophes/Pyrrhon|Pyrrhon]]** → modèle antique, dont l'aphorisme « les choses sont indifférentes » est repris
+- **Influence · Sextus / Plutarque** → Montaigne traduit Plutarque (*De la contradiction des Stoïciens* notamment)
+- **Continuité · La Boétie** → ami intime, modèle d'amitié idéale (*De l'amitié*)
+- **Continuité · Érasme** → même horizon humaniste et tolérant
+- **Influence · [[C_Philosophes/Petrarque|Pétrarque]]** → modèle d'introspection
+- **Continuité · [[C_Philosophes/Descartes|Descartes]]** → héritier (méthode du doute), mais critique (le doute est « outré »)
+- **Opposition · [[C_Philosophes/Pascal|Pascal]]** → l'**anti-Montaigne** : Montaigne est le « dangereux » auteur qu'il faut lire et contredire
+- **Filiation · Charron** → disciple (*De la sagesse*, 1601), systématise la pensée de Montaigne
+- **Influence · [[C_Philosophes/Nietzsche|Nietzsche]]** → reprise moderne du perspectivisme
+- **Continuité · [[C_Philosophes/Husserl|Husserl]]** → l'**épochê** phénoménologique
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

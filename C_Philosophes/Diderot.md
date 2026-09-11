@@ -47,21 +47,21 @@
 > « Il est impossible d'estimer un homme, on ne peut que le sentir. » — *Neveu de Rameau*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Condillac|Condillac]]** → l'empirisme sensualiste
-- **[[C_Philosophes/Helvetius|Helvétius]]** → le matérialisme (les deux s'allient dans l'*Encyclopédie*)
-- **[[C_Philosophes/D_Alembert|d'Alembert]]** → co-rédacteur de l'*Encyclopédie* (quitte en 1758)
-- **[[C_Philosophes/Voltaire|Voltaire]]** → collègue encyclopédiste, mais plus déiste que matérialiste
-- **[[C_Philosophes/Montesquieu|Montesquieu]]** → collègue, ami
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → *Rousseau* (l'article de l'*Encyclopédie* sur Genève, 1754) déclenche la brouille avec Rousseau
-- **[[C_Philosophes/Hume|Hume]]** → modèle, ami, éditeur
-- **La Mettrie** → le matérialisme de *L'Homme machine* (1747)
-- **Buffon** → la transformation des espèces (Diderot la prolonge)
-- **Maillet** → *Telliamed* (1748), l'évolution
-- **Lamarck** → la transformation des espèces (Diderot est un précurseur)
-- **Darwin** → l'*Origine des espèces* (1859) cite Diderot
-- **[[C_Philosophes/Hegel|Hegel]]** → l'*Encyclopédie des sciences philosophiques* (1817) cite Diderot
-- **[[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → la préface de 1888 du *Manifeste communiste* cite l'*Encyclopédie* de Diderot
-- **Lévi-Strauss** → la structure encyclopédique inspire *Mythologiques*
+- **Continuité · [[C_Philosophes/Condillac|Condillac]]** → l'empirisme sensualiste
+- **Continuité · [[C_Philosophes/Helvetius|Helvétius]]** → le matérialisme (les deux s'allient dans l'*Encyclopédie*)
+- **Continuité · [[C_Philosophes/D_Alembert|d'Alembert]]** → co-rédacteur de l'*Encyclopédie* (quitte en 1758)
+- **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → collègue encyclopédiste, mais plus déiste que matérialiste
+- **Continuité · [[C_Philosophes/Montesquieu|Montesquieu]]** → collègue, ami
+- **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → *Rousseau* (l'article de l'*Encyclopédie* sur Genève, 1754) déclenche la brouille avec Rousseau
+- **Influence · [[C_Philosophes/Hume|Hume]]** → modèle, ami, éditeur
+- **Continuité · La Mettrie** → le matérialisme de *L'Homme machine* (1747)
+- **Continuité · Buffon** → la transformation des espèces (Diderot la prolonge)
+- **Continuité · Maillet** → *Telliamed* (1748), l'évolution
+- **Continuité · Lamarck** → la transformation des espèces (Diderot est un précurseur)
+- **Continuité · Darwin** → l'*Origine des espèces* (1859) cite Diderot
+- **Continuité · [[C_Philosophes/Hegel|Hegel]]** → l'*Encyclopédie des sciences philosophiques* (1817) cite Diderot
+- **Continuité · [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → la préface de 1888 du *Manifeste communiste* cite l'*Encyclopédie* de Diderot
+- **Influence · Lévi-Strauss** → la structure encyclopédique inspire *Mythologiques*
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

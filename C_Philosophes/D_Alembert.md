@@ -44,18 +44,18 @@
 > « L'univers, s'il est muet, parle au moins par les calculs. » — *Recherches sur la précession*
 
 ## Liens avec d'autres philosophes
-- **Newton** → la mécanique newtonienne, que d'Alembert prolonge
-- **[[C_Philosophes/Leibniz|Leibniz]]** → la mécanique leibnizienne (vis viva), concurrente
-- **[[C_Philosophes/Diderot|Diderot]]** → co-rédacteur de l'*Encyclopédie* (1751–1758)
-- **[[C_Philosophes/Voltaire|Voltaire]]** → collègue, déiste newtonien
-- **[[C_Philosophes/Montesquieu|Montesquieu]]** → collègue
-- **[[C_Philosophes/Condillac|Condillac]]** → l'empirisme, le sensualisme
-- **[[C_Philosophes/Hume|Hume]]** → modèle de scepticisme
-- **[[C_Philosophes/Kant|Kant]]** → la mécanique newtonienne est le modèle que Kant essaie de fonder
-- **Condorcet** → héritier du *Discours préliminaire*
-- **[[C_Philosophes/Comte|Comte]]** → le positivisme hérite de l'encyclopédisme
-- **Lagrange, Laplace** → la mécanique post-newtonienne
-- **Encyclopédistes** (Turgot, d'Holbach, Helvétius, Grimm, Mme d'Épinay…) → l'équipe
+- **Continuité · Newton** → la mécanique newtonienne, que d'Alembert prolonge
+- **Opposition · [[C_Philosophes/Leibniz|Leibniz]]** → la mécanique leibnizienne (vis viva), concurrente
+- **Continuité · [[C_Philosophes/Diderot|Diderot]]** → co-rédacteur de l'*Encyclopédie* (1751–1758)
+- **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → collègue, déiste newtonien
+- **Continuité · [[C_Philosophes/Montesquieu|Montesquieu]]** → collègue
+- **Continuité · [[C_Philosophes/Condillac|Condillac]]** → l'empirisme, le sensualisme
+- **Influence · [[C_Philosophes/Hume|Hume]]** → modèle de scepticisme
+- **Continuité · [[C_Philosophes/Kant|Kant]]** → la mécanique newtonienne est le modèle que Kant essaie de fonder
+- **Filiation · Condorcet** → héritier du *Discours préliminaire*
+- **Filiation · [[C_Philosophes/Comte|Comte]]** → le positivisme hérite de l'encyclopédisme
+- **Continuité · Lagrange, Laplace** → la mécanique post-newtonienne
+- **Continuité · Encyclopédistes** (Turgot, d'Holbach, Helvétius, Grimm, Mme d'Épinay…) → l'équipe
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

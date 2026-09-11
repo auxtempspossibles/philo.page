@@ -32,13 +32,13 @@
 > « Croire, c'est entendre avec assentiment. » — *Du Libre Arbitre*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Platon|Platon]]** → influence (néoplatonisme adapté au christianisme)
-- **[[C_Philosophes/Plotin|Plotin]]** → source directe de la théologie trinitaire et de la doctrine de l'émanation
-- **Cicéron** → influence (rhétorique, scepticisme académique)
-- **[[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]]** → héritier de la méthode *fides quaerens intellectum*
-- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → héritier (synthèse aristotélicienne vs augustinisme)
-- **Augustin** ↔ **Aristote** → tension (grâce vs raison naturelle)
-- **[[C_Philosophes/Anselme_de_Cantorbery|Anselme]]** ↔ **Thomas d'Aquin** → le Moyen Âge médité par ces deux pôles : augustinisme et aristotélisme
+- **Influence · [[C_Philosophes/Platon|Platon]]** → influence (néoplatonisme adapté au christianisme)
+- **Influence · [[C_Philosophes/Plotin|Plotin]]** → source directe de la théologie trinitaire et de la doctrine de l'émanation
+- **Influence · Cicéron** → influence (rhétorique, scepticisme académique)
+- **Continuité · [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]]** → héritier de la méthode *fides quaerens intellectum*
+- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → héritier (synthèse aristotélicienne vs augustinisme)
+- **Opposition · Augustin** ↔ **Aristote** → tension (grâce vs raison naturelle)
+- **Continuité · [[C_Philosophes/Anselme_de_Cantorbery|Anselme]]** ↔ **Thomas d'Aquin** → le Moyen Âge médité par ces deux pôles : augustinisme et aristotélisme
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]].
 
 - **Courant** → [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]].

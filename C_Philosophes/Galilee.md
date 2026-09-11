@@ -46,18 +46,18 @@
 > « Eppur si muove. » — légende, attribuée à 1633
 
 ## Liens avec d'autres philosophes
-- **Archimède** → modèle mathématique (la flottaison, la mécanique)
-- **Pythagore / [[C_Philosophes/Platon|Platon]]** → la mathématisation de la nature
-- **[[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues]]** → l'univers infini, la docte ignorance
-- **Copernic** → l'héliocentrisme que Galilée défend
-- **Tycho Brahé** → observations précises, mais pas héliocentriste
-- **Kepler** → contemporain ; les orbites elliptiques confirment le copernicianisme
-- **Francis Bacon** (*Novum Organum*, 1620) → la méthode inductive ; Bacon et Galilée sont les **deux fondateurs** de la science moderne
-- **[[C_Philosophes/Descartes|Descartes]]** → l'héritier, avec un programme plus mathématique
-- **Newton** → la mécanique newtonienne incorpore Galilée
-- **Locke** → la distinction qualités primaires/secondaires
-- **[[C_Philosophes/Kant|Kant]]** → la « révolution copernicienne » de Kant est nommée d'après Galilée
-- **Einstein** → la relativité du mouvement galiléenne
+- **Influence · Archimède** → modèle mathématique (la flottaison, la mécanique)
+- **Influence · Pythagore / [[C_Philosophes/Platon|Platon]]** → la mathématisation de la nature
+- **Influence · [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues]]** → l'univers infini, la docte ignorance
+- **Influence · Copernic** → l'héliocentrisme que Galilée défend
+- **Influence · Tycho Brahé** → observations précises, mais pas héliocentriste
+- **Continuité · Kepler** → contemporain ; les orbites elliptiques confirment le copernicianisme
+- **Continuité · Francis Bacon** (*Novum Organum*, 1620) → la méthode inductive ; Bacon et Galilée sont les **deux fondateurs** de la science moderne
+- **Continuité · [[C_Philosophes/Descartes|Descartes]]** → l'héritier, avec un programme plus mathématique
+- **Influence · Newton** → la mécanique newtonienne incorpore Galilée
+- **Continuité · Locke** → la distinction qualités primaires/secondaires
+- **Continuité · [[C_Philosophes/Kant|Kant]]** → la « révolution copernicienne » de Kant est nommée d'après Galilée
+- **Continuité · Einstein** → la relativité du mouvement galiléenne
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

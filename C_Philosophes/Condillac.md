@@ -43,21 +43,21 @@
 > « Toutes les facultés de l'âme sont des sensations transformées. » — *Essai sur l'origine des connaissances*
 
 ## Liens avec d'autres philosophes
-- **Locke** → l'empirisme ; Condillac le radicalise
-- **[[C_Philosophes/Descartes|Descartes]]** → critiqué (les bêtes-machines, les idées innées)
-- **[[C_Philosophes/Diderot|Diderot]]** → la Lettre sur les aveugles, la statue de Condillac
-- **[[C_Philosophes/D_Alembert|d'Alembert]]** → l'article « Système » de l'*Encyclopédie*
-- **[[C_Philosophes/Voltaire|Voltaire]]** → collègue
-- **[[C_Philosophes/Hume|Hume]]** → l'empirisme anglo-écossais
-- **[[C_Philosophes/Helvetius|Helvétius]]** → l'égalitarisme des esprits (les esprits sont égaux à la naissance)
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → Condillac influence la pédagogie d'Emile
-- **Turgot** → économie politique
-- **Adam Smith** → économie politique (Condillac est l'un des médiateurs français de l'économie smithienne)
-- **Cabanis** → la psychophysiologie du XIXe
-- **[[C_Philosophes/Comte|Comte]]** → la psychologie positive
-- **Stahl** → l'animisme
-- **Pavlov, Watson** → le béhaviorisme est un néo-condillacisme
-- **[[C_Philosophes/Wittgenstein|Wittgenstein]]** → la philosophie du langage ordinaire (langage d'action)
+- **Continuité · Locke** → l'empirisme ; Condillac le radicalise
+- **Opposition · [[C_Philosophes/Descartes|Descartes]]** → critiqué (les bêtes-machines, les idées innées)
+- **Continuité · [[C_Philosophes/Diderot|Diderot]]** → la Lettre sur les aveugles, la statue de Condillac
+- **Continuité · [[C_Philosophes/D_Alembert|d'Alembert]]** → l'article « Système » de l'*Encyclopédie*
+- **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → collègue
+- **Continuité · [[C_Philosophes/Hume|Hume]]** → l'empirisme anglo-écossais
+- **Continuité · [[C_Philosophes/Helvetius|Helvétius]]** → l'égalitarisme des esprits (les esprits sont égaux à la naissance)
+- **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → Condillac influence la pédagogie d'Emile
+- **Continuité · Turgot** → économie politique
+- **Continuité · Adam Smith** → économie politique (Condillac est l'un des médiateurs français de l'économie smithienne)
+- **Continuité · Cabanis** → la psychophysiologie du XIXe
+- **Continuité · [[C_Philosophes/Comte|Comte]]** → la psychologie positive
+- **Continuité · Stahl** → l'animisme
+- **Filiation · Pavlov, Watson** → le béhaviorisme est un néo-condillacisme
+- **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → la philosophie du langage ordinaire (langage d'action)
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

@@ -45,17 +45,17 @@
 > « Là où l'on discute, j'interviens ; là où l'on dispute, je me tais. » — à propos des controverses religieuses
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Petrarque|Pétrarque]]** → modèle de l'humaniste chrétien
-- **Lorenzo Valla** → philologie (Érasme réédite Valla en 1505)
-- **Luther** → Érasme prépare la Réforme (NT en grec, *Enchiridion*), puis s'oppose à lui sur le libre arbitre
-- **[[C_Philosophes/Thomas_More|Thomas More]]** → ami intime, interlocuteur (More inspire l'**Utopie** pendant le même voyage)
-- **John Colet** → ami anglais, exégète paulinien
-- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → maître ; Érasme édite ses œuvres
-- **Origène** → père de l'exégèse spirituelle
-- **Cicéron** → le style (controverse de 1528)
-- **[[C_Philosophes/Machiavel|Machiavel]]** → Érasme lui répond par l'*Institutio principis christiani* (anti-Machiavel)
-- **[[C_Philosophes/Montaigne|Montaigne]]** → l'humaniste sceptique hérite d'Érasme
-- **Rabelais** → disciple direct
+- **Influence · [[C_Philosophes/Petrarque|Pétrarque]]** → modèle de l'humaniste chrétien
+- **Influence · Lorenzo Valla** → philologie (Érasme réédite Valla en 1505)
+- **Opposition · Luther** → Érasme prépare la Réforme (NT en grec, *Enchiridion*), puis s'oppose à lui sur le libre arbitre
+- **Continuité · [[C_Philosophes/Thomas_More|Thomas More]]** → ami intime, interlocuteur (More inspire l'**Utopie** pendant le même voyage)
+- **Continuité · John Colet** → ami anglais, exégète paulinien
+- **Filiation · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → maître ; Érasme édite ses œuvres
+- **Filiation · Origène** → père de l'exégèse spirituelle
+- **Influence · Cicéron** → le style (controverse de 1528)
+- **Opposition · [[C_Philosophes/Machiavel|Machiavel]]** → Érasme lui répond par l'*Institutio principis christiani* (anti-Machiavel)
+- **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → l'humaniste sceptique hérite d'Érasme
+- **Filiation · Rabelais** → disciple direct
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

@@ -43,14 +43,14 @@
 > « Tout ce que nous savons de Dieu est que nous ne pouvons rien savoir. » — *Idiota de mente*
 
 ## Liens avec d'autres philosophes
-- **Maître Eckhart** → précurseur direct de la mystique rhénane ; Nicolas hérite de l'**unio mystica** mais en la purgeant des accusations d'hérésie
-- **Pseudo-Denys l'Aréopagite** → théologie apophatique (négative) ; la coïncidence des opposés
-- **Proclus** → récupéré via Heimeric, la triade *monê / proodos / epistrophê*
-- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → l'illumination, le *De Trinitate* (Dieu comme sphère dont le centre est partout)
-- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → auteur critiqué dans *De docta ignorantia* (la raison thomiste trop confiante) mais aussi lecteur
-- **Copernic** → l'univers infini prépare l'héliocentrisme
-- **[[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → univers infini, pluralité des mondes
-- **[[C_Philosophes/Galilee|Galilée]]** → la mathématisation de la nature
+- **Continuité · Maître Eckhart** → précurseur direct de la mystique rhénane ; Nicolas hérite de l'**unio mystica** mais en la purgeant des accusations d'hérésie
+- **Influence · Pseudo-Denys l'Aréopagite** → théologie apophatique (négative) ; la coïncidence des opposés
+- **Influence · Proclus** → récupéré via Heimeric, la triade *monê / proodos / epistrophê*
+- **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → l'illumination, le *De Trinitate* (Dieu comme sphère dont le centre est partout)
+- **Opposition · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → auteur critiqué dans *De docta ignorantia* (la raison thomiste trop confiante) mais aussi lecteur
+- **Continuité · Copernic** → l'univers infini prépare l'héliocentrisme
+- **Continuité · [[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → univers infini, pluralité des mondes
+- **Continuité · [[C_Philosophes/Galilee|Galilée]]** → la mathématisation de la nature
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

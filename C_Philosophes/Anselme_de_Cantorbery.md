@@ -34,12 +34,12 @@
 > « L'insensé a dit en son cœur : "Dieu n'existe pas." » — Anselme démontre que cette pensée est en elle-même contradictoire.
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → influence directe (foi/raison, augustinisme, lumière intelligible)
-- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → héritier mais aussi critique (Thomas reprend la méthode de foi/raison mais rejette l'argument ontologique au profit des cinq voies)
-- **Abélard** → continuateur de la méthode dialectique ; « je ne puis comprendre pour croire » (contre Anselme)
-- **[[C_Philosophes/Descartes|Descartes]]** → reprend la structure de l'argument ontologique dans la *Cinquième Méditation*
-- **[[C_Philosophes/Kant|Kant]]** → critique radicale de l'argument ontologique (*Critique de la raison pure*) : l'existence n'est pas un prédicat réel
-- **[[C_Philosophes/Guillaume_d_Ockham|Ockham]]** → oppose le nominalisme au réalisme d'Anselme
+- **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → influence directe (foi/raison, augustinisme, lumière intelligible)
+- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → héritier mais aussi critique (Thomas reprend la méthode de foi/raison mais rejette l'argument ontologique au profit des cinq voies)
+- **Filiation · Abélard** → continuateur de la méthode dialectique ; « je ne puis comprendre pour croire » (contre Anselme)
+- **Influence · [[C_Philosophes/Descartes|Descartes]]** → reprend la structure de l'argument ontologique dans la *Cinquième Méditation*
+- **Opposition · [[C_Philosophes/Kant|Kant]]** → critique radicale de l'argument ontologique (*Critique de la raison pure*) : l'existence n'est pas un prédicat réel
+- **Opposition · [[C_Philosophes/Guillaume_d_Ockham|Ockham]]** → oppose le nominalisme au réalisme d'Anselme
 - **Argument_ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument_ontologique]].
 - **Fides_quaerens_intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides_quaerens_intellectum]].
 - **Satisfaction_vicaire** → [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction_vicaire]].

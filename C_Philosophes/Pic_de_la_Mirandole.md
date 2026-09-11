@@ -41,15 +41,15 @@
 > « Je ne suis pas l'esclave des astres. » — *Contre l'astrologie divinatoire*
 
 ## Liens avec d'autres philosophes
-- **Marsile Ficin** → ami proche, Pic lui doit l'élan néoplatonicien ; mais Pic va plus loin (Kabbale, astrologie critique)
-- **[[C_Philosophes/Platon|Platon]]** → l'homme comme *microcosmos* (Timée)
-- **[[C_Philosophes/Aristote|Aristote]]** → réconcilié avec Platon (Pic refuse la séparation tranchée)
-- **Maïmonide** → introduction de la Kabbale et de la pensée juive
-- **Averroès** → l'unicité de l'intellect, l'exégèse aristotélicienne
-- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → Pic se présente comme un « Thomas d'Aquin en mieux » (sa Cabale prouve ce que Thomas ignorait)
-- **Érasme** → Pic incarne l'**ad fontes** (*aux sources*) que reprend Érasme
-- **Luther** → Pic a précédé l'insistance sur la liberté de conscience (Pic est mort avant Luther)
-- **[[C_Philosophes/Galilee|Galilée]], [[C_Philosophes/Giordano_Bruno|Bruno]]** → la critique de l'astrologie prépare la science moderne
+- **Influence · Marsile Ficin** → ami proche, Pic lui doit l'élan néoplatonicien ; mais Pic va plus loin (Kabbale, astrologie critique)
+- **Influence · [[C_Philosophes/Platon|Platon]]** → l'homme comme *microcosmos* (Timée)
+- **Continuité · [[C_Philosophes/Aristote|Aristote]]** → réconcilié avec Platon (Pic refuse la séparation tranchée)
+- **Influence · Maïmonide** → introduction de la Kabbale et de la pensée juive
+- **Influence · Averroès** → l'unicité de l'intellect, l'exégèse aristotélicienne
+- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → Pic se présente comme un « Thomas d'Aquin en mieux » (sa Cabale prouve ce que Thomas ignorait)
+- **Influence · Érasme** → Pic incarne l'**ad fontes** (*aux sources*) que reprend Érasme
+- **Continuité · Luther** → Pic a précédé l'insistance sur la liberté de conscience (Pic est mort avant Luther)
+- **Continuité · [[C_Philosophes/Galilee|Galilée]], [[C_Philosophes/Giordano_Bruno|Bruno]]** → la critique de l'astrologie prépare la science moderne
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

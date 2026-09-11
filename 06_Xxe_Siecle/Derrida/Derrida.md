@@ -15,3 +15,7 @@ Derrida critique l'idée que le sens puisse être "présent" de manière immédi
 
 ## Conclusion
 La déconstruction nous apprend que la vérité n'est pas un point fixe, mais un mouvement de signes. Elle invite à une lecture attentive qui cherche les "failles" et les marges des textes pour en révéler la complexité.
+
+## Voir aussi
+
+- Période : [[../periode|XXe siècle]]

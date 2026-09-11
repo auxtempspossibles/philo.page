@@ -41,15 +41,15 @@
 > « Platon est le Moïse de la Grèce. » — *Theologia Platonica*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Plotin|Plotin]]** → inspiration directe, le moteur de sa philosophie
-- **[[C_Philosophes/Platon|Platon]]** → le maître antique à redécouvrir et traduire
-- **Pseudo-Denys l'Aréopagite** → la théologie négative
-- **[[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole]]** → ami ; Pic rédige les *Conclusions* (1486) avec un enthousiasme prisca-theologica
-- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → l'âme comme image de Dieu, l'illumination
-- **[[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → hérite de l'âme du monde et de l'infini
-- **Léonard de Vinci** → la magie naturelle et l'union des arts et des sciences
-- **[[C_Philosophes/Thomas_More|Thomas More]]** → influencé par le néoplatonisme florentin
-- **Marsile Ficin / Érasme** → tous deux humanistes chrétiens, mais Érasme sera plus critique
+- **Influence · [[C_Philosophes/Plotin|Plotin]]** → inspiration directe, le moteur de sa philosophie
+- **Filiation · [[C_Philosophes/Platon|Platon]]** → le maître antique à redécouvrir et traduire
+- **Influence · Pseudo-Denys l'Aréopagite** → la théologie négative
+- **Continuité · [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole]]** → ami ; Pic rédige les *Conclusions* (1486) avec un enthousiasme prisca-theologica
+- **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → l'âme comme image de Dieu, l'illumination
+- **Continuité · [[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → hérite de l'âme du monde et de l'infini
+- **Continuité · Léonard de Vinci** → la magie naturelle et l'union des arts et des sciences
+- **Influence · [[C_Philosophes/Thomas_More|Thomas More]]** → influencé par le néoplatonisme florentin
+- **Continuité · Marsile Ficin / Érasme** → tous deux humanistes chrétiens, mais Érasme sera plus critique
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

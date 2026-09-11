@@ -38,10 +38,10 @@
 > « La béatitude n'est pas le prix de la vertu, mais la vertu elle-même. » — Éthique
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Descartes|Descartes]]** → Spinoza reprend le dualisme corps/âme de Descartes mais le radicalise : ce ne sont pas deux substances mais un seul mode sous deux attributs (pensée et étendue).
-- **[[C_Philosophes/Hegel|Hegel]]** — « Spinoza est le point de départ de la philosophie moderne. » Pour Hegel, il faut « passer par Spinoza » pour faire de la philosophie.
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** — Admire Spinoza comme « l'homme le plus admirable » mais critique son « manque de colère », sa vie passive.
-- **Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
+- **Continuité · [[C_Philosophes/Descartes|Descartes]]** → Spinoza reprend le dualisme corps/âme de Descartes mais le radicalise : ce ne sont pas deux substances mais un seul mode sous deux attributs (pensée et étendue).
+- **Filiation · [[C_Philosophes/Hegel|Hegel]]** — « Spinoza est le point de départ de la philosophie moderne. » Pour Hegel, il faut « passer par Spinoza » pour faire de la philosophie.
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Admire Spinoza comme « l'homme le plus admirable » mais critique son « manque de colère », sa vie passive.
+- **Continuité · Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

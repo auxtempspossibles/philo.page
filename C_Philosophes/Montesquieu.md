@@ -41,19 +41,19 @@
 > « Si je savais quelque chose qui me fût utile à mon pays et qui fût préjudiciable à l'Europe, je le proposerais à mon pays. » — *Mes pensées*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Aristote|Aristote]]** → la typologie des gouvernements (repris et modifié)
-- **[[C_Philosophes/Machiavel|Machiavel]]** → l'observation, l'analyse du pouvoir
-- **Bodin** → la théorie de la souveraineté (Montesquieu lui oppose le pouvoir partagé)
-- **Locke** → la séparation des pouvoirs (Locke propose déjà législatif/exécutif, Montesquieu ajoute le judiciaire)
-- **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → critique de Hobbes (l'absolutisme)
-- **[[C_Philosophes/Voltaire|Voltaire]]** → contemporain ; Montesquieu est plus modéré, Voltaire plus radical
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → contemporain ; Montesquieu répond au premier *Discours* de Rousseau
-- **[[C_Philosophes/Diderot|Diderot]]** → encyclopédiste collègue
-- **[[C_Philosophes/D_Alembert|D'Alembert]]** → collègue
-- **[[C_Philosophes/Hume|Hume]]** → l'ami ; Montesquieu correspond avec Hume
-- **Madison, Hamilton, Jay** → *Federalist Papers* (1787–88) citent Montesquieu sur la séparation des pouvoirs
-- **[[C_Philosophes/Tocqueville|Tocqueville]]** → héritier direct (la liberté politique, le danger de la tyrannie de la majorité)
-- **Constant** → l'opposition au despotisme
+- **Continuité · [[C_Philosophes/Aristote|Aristote]]** → la typologie des gouvernements (repris et modifié)
+- **Continuité · [[C_Philosophes/Machiavel|Machiavel]]** → l'observation, l'analyse du pouvoir
+- **Opposition · Bodin** → la théorie de la souveraineté (Montesquieu lui oppose le pouvoir partagé)
+- **Continuité · Locke** → la séparation des pouvoirs (Locke propose déjà législatif/exécutif, Montesquieu ajoute le judiciaire)
+- **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → critique de Hobbes (l'absolutisme)
+- **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → contemporain ; Montesquieu est plus modéré, Voltaire plus radical
+- **Continuité · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → contemporain ; Montesquieu répond au premier *Discours* de Rousseau
+- **Continuité · [[C_Philosophes/Diderot|Diderot]]** → encyclopédiste collègue
+- **Continuité · [[C_Philosophes/D_Alembert|D'Alembert]]** → collègue
+- **Continuité · [[C_Philosophes/Hume|Hume]]** → l'ami ; Montesquieu correspond avec Hume
+- **Continuité · Madison, Hamilton, Jay** → *Federalist Papers* (1787–88) citent Montesquieu sur la séparation des pouvoirs
+- **Filiation · [[C_Philosophes/Tocqueville|Tocqueville]]** → héritier direct (la liberté politique, le danger de la tyrannie de la majorité)
+- **Continuité · Constant** → l'opposition au despotisme
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[04_Modernite/periode|Modernité]].

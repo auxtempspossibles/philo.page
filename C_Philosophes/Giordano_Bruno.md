@@ -47,17 +47,17 @@
 > « Plus le monde est grand, plus l'homme qui s'y connaît est grand. » — *De l'infini*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues]]** → l'univers infini, la coïncidence des opposés, le maximum/minimum
-- **Copernic** → l'héliocentrisme que Bruno radicalise
-- **Marsile Ficin** → l'âme du monde, la *prisca theologia*
-- **[[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole]]** → la dignité humaine comme horizon
-- **Lucrèce / [[C_Philosophes/Epicure|Épicure]]** → l'atomisme, la pluralité des mondes
-- **Érasme** → la critique de la religion, mais Érasme ne va pas aussi loin
-- **[[C_Philosophes/Thomas_More|Thomas More]]** → l'*Utopia* de More est pour Bruno un *modèle* possible, mais la vraie utopie est l'infini
-- **[[C_Philosophes/Spinoza|Spinoza]]** → l'immanence divine, le *Deus sive Natura* est très proche de Bruno
-- **[[C_Philosophes/Leibniz|Leibniz]]** → la monade, l'harmonie préétablie (mais plus optimiste)
-- **[[C_Philosophes/Hegel|Hegel]]** → l'infini subjectif
-- **[[C_Philosophes/Diderot|Diderot]]** → la philosophie matérialiste de Bruno est reprise dans *Le Rêve de d'Alembert*
+- **Influence · [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues]]** → l'univers infini, la coïncidence des opposés, le maximum/minimum
+- **Influence · Copernic** → l'héliocentrisme que Bruno radicalise
+- **Influence · Marsile Ficin** → l'âme du monde, la *prisca theologia*
+- **Influence · [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole]]** → la dignité humaine comme horizon
+- **Influence · Lucrèce / [[C_Philosophes/Epicure|Épicure]]** → l'atomisme, la pluralité des mondes
+- **Continuité · Érasme** → la critique de la religion, mais Érasme ne va pas aussi loin
+- **Influence · [[C_Philosophes/Thomas_More|Thomas More]]** → l'*Utopia* de More est pour Bruno un *modèle* possible, mais la vraie utopie est l'infini
+- **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → l'immanence divine, le *Deus sive Natura* est très proche de Bruno
+- **Continuité · [[C_Philosophes/Leibniz|Leibniz]]** → la monade, l'harmonie préétablie (mais plus optimiste)
+- **Continuité · [[C_Philosophes/Hegel|Hegel]]** → l'infini subjectif
+- **Influence · [[C_Philosophes/Diderot|Diderot]]** → la philosophie matérialiste de Bruno est reprise dans *Le Rêve de d'Alembert*
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

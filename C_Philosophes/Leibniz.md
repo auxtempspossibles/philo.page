@@ -46,21 +46,21 @@
 > « Pourquoi plutôt ce monde-ci que tout autre monde possible ? » — *De l'origine radicale des choses*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Platon|Platon]]** → les monades rappellent les Idées, mais en chaque monade (pluralité)
-- **[[C_Philosophes/Aristote|Aristote]]** → la substance, l'entéléchie (la monade a une *vis*, un élan)
-- **[[C_Philosophes/Descartes|Descartes]]** → les « substances » cartésiennes sont reprises mais critiquées (la monade n'a pas d'étendue)
-- **[[C_Philosophes/Spinoza|Spinoza]]** → la Substance spinoziste est **une** ; Leibniz préfère la **pluralité** des monades
-- **[[C_Philosophes/Malebranche|Malebranche]]** → l'occasionnalisme devient l'harmonie préétablie
-- **Locke** → *Nouveaux Essais* répondent livre par livre à l'*Essai sur l'entendement humain*
-- **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → critiqué (matérialisme)
-- **Newton** → concurrent (calcul infinitésimal, mécanique) — *Leibniz–Newton controversy*
-- **[[C_Philosophes/Voltaire|Voltaire]]** → *Candide* (1759) se moque de Leibniz (« tout est pour le mieux dans le meilleur des mondes possibles »)
-- **[[C_Philosophes/George_Berkeley|Berkeley]]** → monadologie simplifiée = immatérialisme
-- **[[C_Philosophes/Kant|Kant]]** → les monades sont les objets de la *Critique du jugement* (les *fins* de la nature)
-- **Goethe, [[C_Philosophes/Schelling|Schelling]], Novalis** → les monades sont des âmes, et le monde est vivant
-- **[[C_Philosophes/Husserl|Husserl]], Frege, [[C_Philosophes/Russell|Russell]]** → la *Caractéristique universelle* est une anticipation de la logique mathématique
-- **Bergson** → les petites perceptions inspirent l'**inconscient** bergsonien
-- **Whitehead** → la *process philosophy* est une forme de néo-leibnizianisme
+- **Continuité · [[C_Philosophes/Platon|Platon]]** → les monades rappellent les Idées, mais en chaque monade (pluralité)
+- **Continuité · [[C_Philosophes/Aristote|Aristote]]** → la substance, l'entéléchie (la monade a une *vis*, un élan)
+- **Opposition · [[C_Philosophes/Descartes|Descartes]]** → les « substances » cartésiennes sont reprises mais critiquées (la monade n'a pas d'étendue)
+- **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** → la Substance spinoziste est **une** ; Leibniz préfère la **pluralité** des monades
+- **Influence · [[C_Philosophes/Malebranche|Malebranche]]** → l'occasionnalisme devient l'harmonie préétablie
+- **Opposition · Locke** → *Nouveaux Essais* répondent livre par livre à l'*Essai sur l'entendement humain*
+- **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → critiqué (matérialisme)
+- **Opposition · Newton** → concurrent (calcul infinitésimal, mécanique) — *Leibniz–Newton controversy*
+- **Opposition · [[C_Philosophes/Voltaire|Voltaire]]** → *Candide* (1759) se moque de Leibniz (« tout est pour le mieux dans le meilleur des mondes possibles »)
+- **Continuité · [[C_Philosophes/George_Berkeley|Berkeley]]** → monadologie simplifiée = immatérialisme
+- **Continuité · [[C_Philosophes/Kant|Kant]]** → les monades sont les objets de la *Critique du jugement* (les *fins* de la nature)
+- **Continuité · Goethe, [[C_Philosophes/Schelling|Schelling]], Novalis** → les monades sont des âmes, et le monde est vivant
+- **Continuité · [[C_Philosophes/Husserl|Husserl]], Frege, [[C_Philosophes/Russell|Russell]]** → la *Caractéristique universelle* est une anticipation de la logique mathématique
+- **Influence · Bergson** → les petites perceptions inspirent l'**inconscient** bergsonien
+- **Filiation · Whitehead** → la *process philosophy* est une forme de néo-leibnizianisme
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

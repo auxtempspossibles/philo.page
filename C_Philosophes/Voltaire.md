@@ -50,19 +50,19 @@
 > « L'homme est le roi des animaux ; mais il les mange tous. » — *Dictionnaire*
 
 ## Liens avec d'autres philosophes
-- **Locke** → Voltaire traduit et adapte Locke (*Lettres philosophiques*)
-- **Newton** → Voltaire vulgarise la physique newtonienne (*Éléments de la philosophie de Newton*)
-- **[[C_Philosophes/Leibniz|Leibniz]]** → cible satirique (*Candide* satirise l'optimisme métaphysique)
-- **Bayle** → modèle d'érudition et de tolérance
-- **[[C_Philosophes/Montesquieu|Montesquieu]]** → contemporain, collègue, mais plus modéré sur la monarchie
-- **[[C_Philosophes/Diderot|Diderot]]** → collègue encyclopédiste
-- **[[C_Philosophes/D_Alembert|D'Alembert]]** → collègue
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → adversaire : Rousseau, *Lettre à Voltaire* (1756) sur Lisbonne
-- **[[C_Philosophes/Hume|Hume]]** → ami, correspondant
-- **Frédéric II de Prusse** → ami et « monarque éclairé » (mais relations houleuses)
-- **[[C_Philosophes/Diderot|Diderot]]** → successeur de Voltaire comme porte-parole des Lumières
-- **[[C_Philosophes/Kant|Kant]]** → *Qu'est-ce que les Lumières ?* (1784) cite l'esprit voltairien
-- **Révolution française** → la déclaration des droits (1789) s'inspire de Voltaire
+- **Influence · Locke** → Voltaire traduit et adapte Locke (*Lettres philosophiques*)
+- **Influence · Newton** → Voltaire vulgarise la physique newtonienne (*Éléments de la philosophie de Newton*)
+- **Opposition · [[C_Philosophes/Leibniz|Leibniz]]** → cible satirique (*Candide* satirise l'optimisme métaphysique)
+- **Influence · Bayle** → modèle d'érudition et de tolérance
+- **Continuité · [[C_Philosophes/Montesquieu|Montesquieu]]** → contemporain, collègue, mais plus modéré sur la monarchie
+- **Continuité · [[C_Philosophes/Diderot|Diderot]]** → collègue encyclopédiste
+- **Continuité · [[C_Philosophes/D_Alembert|D'Alembert]]** → collègue
+- **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → adversaire : Rousseau, *Lettre à Voltaire* (1756) sur Lisbonne
+- **Continuité · [[C_Philosophes/Hume|Hume]]** → ami, correspondant
+- **Continuité · Frédéric II de Prusse** → ami et « monarque éclairé » (mais relations houleuses)
+- **Filiation · [[C_Philosophes/Diderot|Diderot]]** → successeur de Voltaire comme porte-parole des Lumières
+- **Continuité · [[C_Philosophes/Kant|Kant]]** → *Qu'est-ce que les Lumières ?* (1784) cite l'esprit voltairien
+- **Influence · Révolution française** → la déclaration des droits (1789) s'inspire de Voltaire
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

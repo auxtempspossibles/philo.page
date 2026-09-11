@@ -31,9 +31,9 @@
 > « La vie de l'homme est solitaire, pauvre, désagréable, brutale et courte. » — *Léviathan*
 
 ## Liens avec d'autres philosophes
-- **Locke** → réponse (droits naturels vs absolutisme)
-- **[[C_Philosophes/Spinoza|Spinoza]]** → continuité (matérialisme, contrat social)
-- **Hobbes** ↔ **Aristote** → opposition (homme naturellement social vs homme naturellement politique)
+- **Opposition · Locke** → réponse (droits naturels vs absolutisme)
+- **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → continuité (matérialisme, contrat social)
+- **Opposition · Hobbes** ↔ **Aristote** → opposition (homme naturellement social vs homme naturellement politique)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[04_Modernite/periode|Modernité]].

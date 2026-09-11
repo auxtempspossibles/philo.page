@@ -41,13 +41,13 @@
 > « Que suis-je donc ? Un homme. » — *De remediis*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → dialogue direct (Pétrarque converse avec saint Augustin dans le *Secretum* comme avec un père spirituel)
-- **Cicéron** → modèle absolu ; Pétrarque « découvre » les *Lettres à Atticus* en 1345 à Vérone
-- **Sénèque** → stoïcisme moral adapté au christianisme
-- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → réaction contre la scolastique (la science d'école, Aristote via les Arabes)
-- **Boccace** → ami intime, complice littéraire
-- **Érasme** → hérite du Pétrarque le programme philologique et l'humanisme chrétien
-- **[[C_Philosophes/Montaigne|Montaigne]]** → l'introspection des Essais prolonge le *Secretum*
+- **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → dialogue direct (Pétrarque converse avec saint Augustin dans le *Secretum* comme avec un père spirituel)
+- **Influence · Cicéron** → modèle absolu ; Pétrarque « découvre » les *Lettres à Atticus* en 1345 à Vérone
+- **Influence · Sénèque** → stoïcisme moral adapté au christianisme
+- **Opposition · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → réaction contre la scolastique (la science d'école, Aristote via les Arabes)
+- **Continuité · Boccace** → ami intime, complice littéraire
+- **Continuité · Érasme** → hérite du Pétrarque le programme philologique et l'humanisme chrétien
+- **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → l'introspection des Essais prolonge le *Secretum*
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles

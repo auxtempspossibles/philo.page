@@ -43,20 +43,20 @@
 > « Le peuple n'a jamais eu tort : c'est la classe des propriétaires qui a toujours abusé de lui. » — *De l'Homme*
 
 ## Liens avec d'autres philosophes
-- **Locke** → l'empirisme, l'égalitarisme intellectuel
-- **[[C_Philosophes/Condillac|Condillac]]** → le sensualisme
-- **[[C_Philosophes/Diderot|Diderot]]** → ami et collaborateur de l'*Encyclopédie*
-- **[[C_Philosophes/D_Alembert|d'Alembert]]** → collègue
-- **[[C_Philosophes/Voltaire|Voltaire]]** → collègue
-- **d'Holbach** → collègue matérialiste
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → ancien ami, brouille. Rousseau reproche à Helvétius de croire que l'éducation peut tout (Rousseau, *Émile*, met l'accent sur la nature)
-- **[[C_Philosophes/Hume|Hume]]** → ami, correspondant
-- **Bentham** → l'utilitarisme classique hérite d'Helvétius
-- **[[C_Philosophes/Comte|Comte]]** → la « physique sociale »
-- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme utopique hérite en partie d'Helvétius
-- **[[C_Philosophes/Karl_Marx|Marx]]** → *L'Idéologie allemande* cite Helvétius (l'égalitarisme intellectuel, la critique de l'idéalisme)
-- **Plekhanov** → le matérialisme du XVIIIe siècle comme étape avant Marx
-- **Pavlov, Watson** → le conditionnement comme nouvelle pédagogie (béhaviorisme)
+- **Continuité · Locke** → l'empirisme, l'égalitarisme intellectuel
+- **Continuité · [[C_Philosophes/Condillac|Condillac]]** → le sensualisme
+- **Continuité · [[C_Philosophes/Diderot|Diderot]]** → ami et collaborateur de l'*Encyclopédie*
+- **Continuité · [[C_Philosophes/D_Alembert|d'Alembert]]** → collègue
+- **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → collègue
+- **Continuité · d'Holbach** → collègue matérialiste
+- **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → ancien ami, brouille. Rousseau reproche à Helvétius de croire que l'éducation peut tout (Rousseau, *Émile*, met l'accent sur la nature)
+- **Continuité · [[C_Philosophes/Hume|Hume]]** → ami, correspondant
+- **Filiation · Bentham** → l'utilitarisme classique hérite d'Helvétius
+- **Continuité · [[C_Philosophes/Comte|Comte]]** → la « physique sociale »
+- **Filiation · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme utopique hérite en partie d'Helvétius
+- **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → *L'Idéologie allemande* cite Helvétius (l'égalitarisme intellectuel, la critique de l'idéalisme)
+- **Continuité · Plekhanov** → le matérialisme du XVIIIe siècle comme étape avant Marx
+- **Continuité · Pavlov, Watson** → le conditionnement comme nouvelle pédagogie (béhaviorisme)
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

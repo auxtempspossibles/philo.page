@@ -13,3 +13,7 @@ Deleuze refuse de placer la vérité ou le sens dans un monde "au-delà" (Dieu, 
 
 ## Conclusion
 La philosophie de Deleuze est une invitation à penser le devenir plutôt que l'être. Il nous pousse à sortir des cadres préétablis pour explorer les nouvelles possibilités de la vie.
+
+## Voir aussi
+
+- Période : [[../periode|XXe siècle]]

@@ -33,10 +33,10 @@
 > « La matière est un non-être. » — *Trois Dialogues entre Hylas et Philonous*
 
 ## Liens avec d'autres philosophes
-- **Locke** → critique (idée de matière substra.
-- **[[C_Philosophes/Descartes|Descartes]]** → critique (substance étendue)
-- **[[C_Philosophes/Hume|Hume]]** → influence sur l'empirisme radical
-- **[[C_Philosophes/Kant|Kant]]** → influence sur la critique de la connaissance
+- **Opposition · Locke** → critique (idée de matière substra.
+- **Opposition · [[C_Philosophes/Descartes|Descartes]]** → critique (substance étendue)
+- **Influence · [[C_Philosophes/Hume|Hume]]** → influence sur l'empirisme radical
+- **Influence · [[C_Philosophes/Kant|Kant]]** → influence sur la critique de la connaissance
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

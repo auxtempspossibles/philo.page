@@ -17,3 +17,7 @@ La réalité humaine est traversée par trois ordres qui s'entremêlent :
 
 ## Conclusion
 Pour Lacan, le sujet n'est pas la cause du langage, il est l'effet du langage. La quête de soi est une rencontre avec le manque que la structure symbolique tente de combler.
+
+## Voir aussi
+
+- Période : [[../periode|XXe siècle]]

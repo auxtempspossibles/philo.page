@@ -45,18 +45,18 @@
 > « Tout ce qui est dans la nature des choses a son origine, et peut être **expliqué par l'observation des choses présentes** (*verità effettuale della cosa*). » — préface du *Prince*
 
 ## Liens avec d'autres philosophes
-- **Polybe** → la théorie des trois formes de gouvernement et de leur cycle
-- **Tite-Live** → l'histoire romaine comme **modèle**
-- **César Borgia** → l'archétype du Prince, mais qui a échoué (l'imprévisibilité, la fortune)
-- **[[C_Philosophes/Thomas_More|Thomas More]]** → contemporain exact (1478–1535 / 1469–1527) ; More et Machiavel s'écrivent, More critique le *Prince*
-- **Érasme** → l'anti-Machiavel (*Institutio principis christiani*)
-- **Guichardin** (1483–1540) → collègue florentin, plus sombre (cynisme)
-- **Jean Bodin** → théoricien de la souveraineté (Machiavel est plus concret, Bodin plus juridique)
-- **Bacon** → héritier en Angleterre (méthode inductive, observation)
-- **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → héritier de la raison d'État
-- **[[C_Philosophes/Hume|Hume]]** → héritier de la séparation entre « être » et « devoir » (*is/ought*)
-- **Max Weber** → la classification des légitimités
-- **Gramsci** → « *Il Principe* moderne » du parti communiste
+- **Influence · Polybe** → la théorie des trois formes de gouvernement et de leur cycle
+- **Influence · Tite-Live** → l'histoire romaine comme **modèle**
+- **Influence · César Borgia** → l'archétype du Prince, mais qui a échoué (l'imprévisibilité, la fortune)
+- **Opposition · [[C_Philosophes/Thomas_More|Thomas More]]** → contemporain exact (1478–1535 / 1469–1527) ; More et Machiavel s'écrivent, More critique le *Prince*
+- **Opposition · Érasme** → l'anti-Machiavel (*Institutio principis christiani*)
+- **Continuité · Guichardin** (1483–1540) → collègue florentin, plus sombre (cynisme)
+- **Continuité · Jean Bodin** → théoricien de la souveraineté (Machiavel est plus concret, Bodin plus juridique)
+- **Continuité · Bacon** → héritier en Angleterre (méthode inductive, observation)
+- **Continuité · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → héritier de la raison d'État
+- **Continuité · [[C_Philosophes/Hume|Hume]]** → héritier de la séparation entre « être » et « devoir » (*is/ought*)
+- **Continuité · Max Weber** → la classification des légitimités
+- **Continuité · Gramsci** → « *Il Principe* moderne » du parti communiste
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[03_Renaissance/periode|Renaissance]].
