@@ -36,6 +36,8 @@
 - **Kierkegaard** ↔ **Nietzsche** → contemporains (mort de Dieu vs foi)
 
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Pessimisme et existentialisme naissant]].
 ## Notes personnelles
 [à compléter : rapport entre Kierkegaard et les thérapies existentielles, influence sur la psychiatrie]
 

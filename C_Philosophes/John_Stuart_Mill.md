@@ -72,6 +72,8 @@
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 ## Notes personnelles
 Mill est **le plus grand libéral** du XIXe siècle. Son *De la liberté* (1859) est l'un des **textes fondateurs** du libéralisme moderne (avec Locke, Tocqueville, Constant). C'est aussi l'un des **manifestes** de la liberté de pensée et d'expression.
 

@@ -65,6 +65,7 @@
 - **Habermas** → l'espace public, la communication
 - **Ricœur** → la mémoire, l'histoire, l'oubli
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Vico est **le plus grand philosophe italien** entre Galilée et Croce, et l'un des plus originaux du XVIIIe siècle. La *Scienza Nuova* est l'**un des livres les plus difficiles** de la philosophie moderne : plein de poésie, d'érudition baroque, d'images vives, mais aussi d'**anticipations** extraordinaires (la poésie primitive, le *ricorso*, le *verum factum*).
 

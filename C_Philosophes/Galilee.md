@@ -59,6 +59,7 @@
 - **Kant** → la « révolution copernicienne » de Kant est nommée d'après Galilée
 - **Einstein** → la relativité du mouvement galiléenne
 
+- **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles
 Galilée est **l'inventeur de la science moderne** au sens strict : observation, expérience, mathématisation. Il est aussi **le penseur du procès** : son cas est l'un des **mythes fondateurs** de la **liberté de recherche**. La légende de l'Église hostile à la science est en partie un mythe (l'Église catholique, luthérienne et calviniste est divisée), mais le **procès de Galilée** est un fait historique.
 

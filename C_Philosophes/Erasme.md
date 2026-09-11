@@ -57,6 +57,7 @@
 - **Montaigne** → l'humaniste sceptique hérite d'Érasme
 - **Rabelais** → disciple direct
 
+- **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles
 Érasme est **le plus grand lettré de son siècle** (le « prince des humanistes » selon ses contemporains). Voltaire le plaçait à côté de Voltaire lui-même. Pourtant, Érasme a souvent été **critiqué** :
 

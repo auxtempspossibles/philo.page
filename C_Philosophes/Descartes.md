@@ -42,6 +42,7 @@
 - **Kant** → « L'ego pensant » n'est pas une substance mais une unité transcendante de la conscience.
 - **Nietzsche** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - Le **Discours de la Méthode** est écrit en français (et non en latin) — choix délibéré pour rendre la philosophie accessible.
 - La **glande pinéale** comme point d'interaction corps/âme est aujourd'hui réfutée, mais l'idée d'une interaction reste centrale en philosophie de l'esprit.

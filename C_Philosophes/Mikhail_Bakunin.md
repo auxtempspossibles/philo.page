@@ -44,6 +44,7 @@
 - **Tolstoï** → traducteur et lecteur passionné (*Statisme et anarchisme*)
 - **Saint-Simon** → le socialisme industriel traversé puis critiqué
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 Bakunine est la grande figure de l'**anarchisme** du XIXe siècle, rival juré de Marx. Leur conflit dans l'Ancienne Internationale (1864–1872) oppose l'anarchisme (abolition immédiate de l'État) au marxisme (dictature du prolétariat, État transitoire). Bakunine prévoit que le « socialisme d'État » ne ferait que remplacer les maîtres par une nouvelle caste — prophétie souvent citée pour léguer au léninisme et à l'URSS. À relier avec [[E_Concepts/Alienation|aliénation]] (l'État comme aliénation du pouvoir humain) et avec la fiche Proudhon : mutuellisme vs. communisme d'État, fédéralisme vs. centralisme.
 

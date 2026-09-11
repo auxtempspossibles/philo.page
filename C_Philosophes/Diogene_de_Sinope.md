@@ -41,6 +41,7 @@
 - **Épicure** → contemporain et rival : même souci du bonheur, mais Diogène rejette toute communauté ; Épicure fonde le Jardin
 - **Nietzsche** → résonance moderne (« Dionysiaque », l'homme libre des conventions)
 
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles
 [à compléter : rapport entre cynisme et bouddhisme (renoncement), comparaison avec les vagabonds philosophes modernes, influence sur la contre-culture]
 

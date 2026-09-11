@@ -64,6 +64,7 @@
 - **Kant** → *Qu'est-ce que les Lumières ?* (1784) cite l'esprit voltairien
 - **Révolution française** → la déclaration des droits (1789) s'inspire de Voltaire
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Voltaire est **la figure centrale des Lumières françaises**. Il est tout à la fois :
 - **philosophe** (la critique de la religion et de la superstition),

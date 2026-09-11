@@ -35,6 +35,7 @@
 - **Russell** : Son mentor et ami, qui a été dérouté par la radicalité de sa logique.
 - **Le passage du "Premier" au "Second" Wittgenstein** : Le défi de concililier la logique pure du *Tractatus* avec l'usage quotidien des mots.
 
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Wittgenstein est le philosophe de la "clarté". Il ne cherche pas à construire un système, mais à nettoyer les malentendus du langage.
 - Sa vie est aussi importante que sa pensée : une quête de pureté et d'authenticité presque monacale.

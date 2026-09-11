@@ -42,6 +42,7 @@
 - **Mill** → le libéralisme (Renan lit Mill)
 - **Nietzsche** → lecteur admiratif puis critique (le « dilettantisme » parisien)
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter]
 

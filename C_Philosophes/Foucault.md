@@ -36,6 +36,7 @@
 - **Arendt** : Dialogue sur la nature du pouvoir (politique vs domination).
 - **Nietzsche** : Héritier de la méthode généalogique pour déconstruire les valeurs.
 
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Foucault ne cherche pas la "vérité" absolue, mais à comprendre comment les systèmes de savoir produisent des vérités.
 - Sa pensée est une critique radicale des institutions (prison, hôpital, école) qui façonnent nos identités.

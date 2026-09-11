@@ -36,6 +36,7 @@
 - **Zénon de Kition** ↔ **Épicure** → contemporains et rivaux (stoïcisme vs épicurisme)
 - **Marc Aurèle** → héritier spirituel (stoïcisme impérial)
 
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles
 [à compléter : rapport entre stoïcisme et bouddhisme, comparaison des ascèses cynique et stoïcienne]
 

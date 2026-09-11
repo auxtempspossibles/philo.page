@@ -47,6 +47,7 @@
 - **Argument_ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument_ontologique]].
 - **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]].
 
+- **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
 ## Notes personnelles
 [Ockham est le « destructeur » de la synthèse scolastique mais aussi le « père » de la philosophie moderne. Son nominalisme prépare la science expérimentale en éliminant les entités métaphysiques inutiles. Le rasoir d'Ockham est l'un des principes méthodologiques les plus cités de l'histoire de la pensée — il dépasse largement le Moyen Âge.]
 

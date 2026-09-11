@@ -49,7 +49,7 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Scot Érigène** (Johannes Scotus Eriugena) | ~815–877 | — | Premier grand philosophe scolastique ; néoplatonisme irlandais ; *De Praedestinatione* |
-| **Anselme de Cantorbéry** | 1033–1109 | — | Preuve ontologique de l'existence de Dieu ; *Proslogion* |
+| **Anselme de Cantorbéry** | 1033–1109 | [`C_Philosophes/Anselme_de_Cantorbery.md`](../C_Philosophes/Anselme_de_Cantorbery.md) | Preuve ontologique de l'existence de Dieu ; *Proslogion* |
 | **Abélard** | 1079–1142 | — | Logique, universaux, *Dialectique* ; « je ne puis comprendre pour croire » |
 | **Pierre Lombard** | ~1100–1160 | — | *Sententiarum libri IV*, manuel de théologie du Moyen Âge |
 
@@ -78,7 +78,7 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Guillaume d'Ockham** | ~1287–1347 | — | Nominalisme ; rasoir d'Ockham ; séparation foi/raison ; influence sur la pensée moderne |
+| **Guillaume d'Ockham** | ~1287–1347 | [`C_Philosophes/Guillaume_d_Ockham.md`](../C_Philosophes/Guillaume_d_Ockham.md) | Nominalisme ; rasoir d'Ockham ; séparation foi/raison ; influence sur la pensée moderne |
 | **Jean Buridan** | ~1300–1358 | — | Buridan est fier — liberté de la volonté, logique modale |
 | **Nicolas d'Oresme** | ~1320–1382 | — | Mathématiques, économie, traductions d'Aristote en français |
 
@@ -100,11 +100,11 @@ Le débat sur les **universaux** (le problème de savoir si les concepts génér
 ## À compléter
 
 - [ ] Fiche Scot Érigène dans `C_Philosophes/`
-- [ ] Fiche Anselme de Cantorbéry dans `C_Philosophes/`
+- [x] Fiche Anselme de Cantorbéry — [`C_Philosophes/Anselme_de_Cantorbery.md`](../C_Philosophes/Anselme_de_Cantorbery.md)
 - [ ] Fiche Abélard dans `C_Philosophes/`
 - [ ] Fiche Albert le Grand dans `C_Philosophes/`
 - [ ] Fiche Jean Duns Scot dans `C_Philosophes/`
-- [ ] Fiche Guillaume d'Ockham dans `C_Philosophes/`
+- [x] Fiche Guillaume d'Ockham — [`C_Philosophes/Guillaume_d_Ockham.md`](../C_Philosophes/Guillaume_d_Ockham.md)
 - [ ] Fiche Averroès dans `C_Philosophes/` (lien Averroès → Thomas d'Aquin à créer)
 - [ ] Lien vers `B_Disciplines/Metaphysique/` — scolastique = métaphysique de l'être
 - [ ] Lien vers `B_Disciplines/Logique/` — la scolastique développe la logique aristotélicienne

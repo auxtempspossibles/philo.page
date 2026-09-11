@@ -43,6 +43,7 @@
 - **Wittgenstein** — La philosophie analytique reprend l'empirisme de Hume : les limites du langage sont les limites du monde.
 - **Nietzsche** — Partage le scepticisme face à la raison et l'importance des affects, mais Nietzsche va plus loin dans sa critique.
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - Le **problème de l'induction** est l'un des problèmes non résolus les plus importants en épistémologie : comment justifier la science si l'induction n'est pas rationnellement fondée ?
 - La **distinction fait/valeur** (is/ought) est fondamentale en éthique : on ne peut pas déduire des valeurs de simples faits.

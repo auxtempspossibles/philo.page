@@ -68,6 +68,8 @@
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 ## Notes personnelles
 Comte est **le fondateur** de la **sociologie** comme science. Le mot « sociologie » est de lui (1838). Il faut noter que la sociologie a été inventée en **même temps** (et indépendamment) par **Herbert Spencer** en Angleterre, et par **Gustav Ratzenhofer** en Allemagne, mais Comte en est le **fondateur déclaré**.
 

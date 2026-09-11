@@ -42,6 +42,7 @@
 - **L'Absurde vs l'Existentialisme** → Contrairement à Sartre qui cherche à construire une essence par la liberté, Camus insiste sur le maintien de la tension face à l'absurde.
 
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - **L'Absurde n'est pas le nihilisme :** Pour Camus, reconnaître l'absurde est le point de départ d'une vie plus authentique et lucide, pas une raison pour tout détruire.
 - **La tension éthique :** Sa pensée est un équilibre entre la reconnaissance de l'absurde et le refus du suicide, entre la liberté individuelle et la responsabilité collective.

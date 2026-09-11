@@ -58,6 +58,7 @@
 - **Plekhanov** → le matérialisme du XVIIIe siècle comme étape avant Marx
 - **Pavlov, Watson** → le conditionnement comme nouvelle pédagogie (béhaviorisme)
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Helvétius est **le scandale** des Lumières. *De l'Esprit* déclenche :
 - la **condamnation** de la Sorbonne (1758),

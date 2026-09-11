@@ -41,6 +41,7 @@
 - **Dewey, Royce** → les héritiers américains
 - **Saussure** → l'autre fondateur de la sémiologie (voie européenne)
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter : logique des relatifs, diagrammes existentiels]
 

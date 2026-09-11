@@ -37,6 +37,7 @@
 - **Foucault** : Dialogue sur les structures de pouvoir et la gestion des corps/sujets.
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Arendt distingue l'**action** (politique) du **travail** (survie) et de l'**œuvre** (création d'objables). Pour elle, la politique est le sommet de l'activité humaine.
 - Elle refuse d'être qualifiée de "phénoménologue" ou d' "existentialiste", préférant se définir par son intérêt pour la condition humaine.

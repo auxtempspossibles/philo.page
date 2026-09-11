@@ -65,6 +65,8 @@
 - **Das_absolute_Ich** → [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das_absolute_Ich]].
 - **Idealisme_subjectif** → [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idealisme_subjectif]].
 - **Tathandlung** → [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
 ## Notes personnelles
 Fichte est **l'un des trois grands idéalistes allemands** (avec Schelling et Hegel), mais il est souvent le moins lu. C'est pourtant **le plus radical** dans l'idéalisme : le Moi est l'**origine absolue** de toute réalité. C'est l'un des ancêtres de l'**idéalisme absolu** que Hegel portera à son apogée.
 

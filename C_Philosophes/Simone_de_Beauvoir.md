@@ -45,6 +45,7 @@
 - **Judith Butler** → Critique Beauvoir pour son essentialisme implicite (elle parle d'une « expérience féminine » universelle). Butler développe l'idée que le genre est performatif, pas seulement construit.
 
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - **Le Deuxième Sexe** a été censuré aux États-Unis à sa publication (1953). C'est l'un des livres les plus importants du XXe siècle pour la pensée féministe.
 - La relation avec Sartre était **ouverte** (relations sexuelles multiples, mais engagement moral partagé). Beauvoir théorise cette ouverture dans ses romans.

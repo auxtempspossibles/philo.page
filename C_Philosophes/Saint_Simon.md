@@ -40,6 +40,7 @@
 - **Fourier, Owen** → les autres « utopistes »
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (industrialisme : pouvoir aux producteurs, contre les oisifs)
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter]
 

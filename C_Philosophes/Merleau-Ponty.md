@@ -35,6 +35,7 @@
 - **Husserl** : Il radicalise la phénoménologie en y intégrant le corps et l'incarnation.
 - **Sartre** : Ami et interlocuteur ; il s'oppose à l'abstraction de la liberté sartrienne en insistant sur la finitude corporelle.
 
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Merleau-Ponty réconcilie le sujet et l'objet par la notion de "corps". Il refuse de voir la conscience comme une entité désincarnée.
 - Sa pensée est une critique de l'intellectualisme pur : on ne pense pas avec un esprit abstrait, mais avec un corps vivant.

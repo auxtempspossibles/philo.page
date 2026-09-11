@@ -68,6 +68,8 @@
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
 ## Notes personnelles
 Proudhon est **l'un des pères** de l'**anarchisme** et du **socialisme libertaire**. Sa formule « **la propriété, c'est le vol** » est l'un des **slogans** les plus célèbres de l'histoire de la pensée. Elle a été reprise, commentée, détournée par tout le XXe siècle (de Bakounine à Karl Marx, de Lénine à Keynes, de Macron à Trump).
 

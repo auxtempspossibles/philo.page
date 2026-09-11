@@ -62,6 +62,7 @@
 - **Bergson** → les petites perceptions inspirent l'**inconscient** bergsonien
 - **Whitehead** → la *process philosophy* est une forme de néo-leibnizianisme
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Leibniz est **le plus grand intellectuel** de son siècle (avec Newton). Il a fondé (ou co-fondé) :
 - le **calcul infinitésimal** (avec Newton, indépendamment, 1676),

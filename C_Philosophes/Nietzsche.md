@@ -46,6 +46,7 @@
 - **Camus** → L'éternel retour est proche de l'absurde : dire oui à la vie sans espoir transcendant.
 - **Foucault** → La généalogie nietzschéenne inspire sa propre méthode de généalogie du pouvoir.
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 - La sœur d'Nietzsche, **Elisabeth**, antisémite, a manipulé les manuscrits posthumes (La Volonté de Puissance) pour les adapter à son idéologie. Nietzsche était violemment anti-antisémite.
 - Le **Surhomme** n'est pas un projet racial ou biologique — c'est un idéal spirituel et culturel.

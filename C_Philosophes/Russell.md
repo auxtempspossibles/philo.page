@@ -35,6 +35,7 @@
 - **Wittgenstein** : Il a découvert le génie de Wittgenstein et l'a soutenu, bien que leurs approches divergent.
 - **Frege** : La base logique sur laquelle Russell a construit ses travaux.
 
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Russell est le pilètre de la rigueur logique appliquée à la philosophie. Il veut que la pensée soit aussi précise qu'une équation.
 - Sa vie est un exemple de l'intellectuel engagé, passant de la logique pure à la défense des droits humains.

@@ -37,6 +37,8 @@
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Pessimisme et existentialisme naissant]].
 ## Notes personnelles
 [à compléter : rapport entre Schopenhauer et les philosophies orientales, influence sur la musique romantique]
 

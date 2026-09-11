@@ -43,6 +43,7 @@
 - **Hegel, Bradley** → l'Absolu combattu
 - **Rorty** → la renaissance pragmatiste au XXe siècle
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter : transition XIXe–XXe, pont avec Bergson et la phénoménologie]
 

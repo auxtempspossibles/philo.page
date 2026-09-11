@@ -43,6 +43,7 @@
 - **Comte** → le positivisme combattu (l'Occident abstrait)
 - **Berdiaev, Boulgakov** → les héritiers sophiologues
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter : Soloviev et l'islam/le judaïsme, lectures œcuméniques]
 

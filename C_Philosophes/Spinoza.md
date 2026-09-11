@@ -43,6 +43,7 @@
 - **Nietzsche** — Admire Spinoza comme « l'homme le plus admirable » mais critique son « manque de colère », sa vie passive.
 - **Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - L'**Éthique** est écrite « ordine geometrico » (à la manière des géomètres) : définitions, axiomes, propositions, démonstrations. C'est un choix radical : la philosophie doit être aussi rigoureuse que les mathématiques.
 - Spinoza a été **excommunié** (herem) à 23 ans par la communauté juive d'Amsterdam. Le texte de l'excommunication est toujours lu dans les synagogues : il l'accuse d'« opinions abominables » et de « comportements horribles ».

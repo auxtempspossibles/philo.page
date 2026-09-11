@@ -37,6 +37,7 @@
 - **Lucrèce** → continuité (transmission de l'épicurisme à Rome)
 - **Épicure** ↔ **Aristote** → opposition sur la physique et l'éthique
 
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles
 [à compléter : réflexion sur le rapport entre hédonisme et stoïcisme, comparaison avec les philosophies orientales du plaisir]
 

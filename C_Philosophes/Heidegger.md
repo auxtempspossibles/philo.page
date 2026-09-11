@@ -37,6 +37,7 @@
 - **Sartre** : Dialogue (souvent conflictuel) sur la liberté et l'engagement politique.
 - **Arendt** : Influence mutuelle sur les questions de la condition humaine et du politique.
 
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - La pensée de Heidegger est une rupture : il ne veut pas décrire des objets, mais comprendre le "mystère" de l'être.
 - Sa relation au nazisme reste un sujet de débat historique et éthique majeur.

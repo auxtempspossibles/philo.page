@@ -41,6 +41,8 @@
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
 ## Notes personnelles
 [à compléter : rapport entre Marx et les études postcoloniales, influence sur la sociologie critique]
 

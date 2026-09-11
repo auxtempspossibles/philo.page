@@ -37,6 +37,7 @@
 - **Sartre** : Utilise la phénoménologie pour fonder l'existentialisme.
 - **Brentano** : Le précurseur qui a introduit le concept d'intentionnalité dans son cursus.
 
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Husserl cherche à sauver la philosophie de la psychologisation : il ne veut pas étudier "comment l'esprit fonctionne", mais "comment les essences apparaissent".
 - Sa méthode est radicale : il veut revenir à l'évidence pure de la conscience.

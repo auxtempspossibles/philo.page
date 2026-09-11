@@ -37,6 +37,7 @@
 - **Locke** ↔ **Hobbes** → contrat social (consentement vs autorité absolue)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 [à compléter : rapport entre Locke et les droits de l'homme, influence sur la Déclaration d'Indépendance des États-Unis]
 

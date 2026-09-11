@@ -67,6 +67,8 @@
 - **David Strauss** → la critique biblique
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
 ## Notes personnelles
 Feuerbach est **l'un des pères** du matérialisme du XIXe siècle. C'est l'**intermédiaire** décisif entre l'idéalisme hégélien et le matérialisme marxiste. Sans Feuerbach, **Marx** n'aurait pas pu passer de l'idéalisme au matérialisme. L'expression « **retour à Feuerbach** » est l'une des devises de Marx dans les *Manuscrits de 1844*.
 

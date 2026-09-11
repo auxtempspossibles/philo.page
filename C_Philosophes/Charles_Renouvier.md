@@ -43,6 +43,7 @@
 - **Bergson** → voisin et rival sur la liberté et le temps
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (républicanisme, morale indépendante, école laïque)
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter : rapport Renouvier–Bois–Pillon, école néo-criticiste]
 

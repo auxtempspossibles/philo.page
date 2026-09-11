@@ -75,6 +75,8 @@
 - **Raymond Williams** → la sociologie de la culture
 
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 ## Notes personnelles
 Taine est **l'un des pères** de la **critique littéraire moderne**. Sa méthode (race-milieu-moment) a été enseignée dans tous les lycées français jusqu'aux années 1960. C'est **Lanson** qui en a fait la **méthode canonique** de l'histoire littéraire. C'est **Brunetière** qui en a fait l'**orthodoxie positiviste**.
 

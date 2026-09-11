@@ -51,6 +51,7 @@
 - **Luther** → Pic a précédé l'insistance sur la liberté de conscience (Pic est mort avant Luther)
 - **Galilée, Bruno** → la critique de l'astrologie prépare la science moderne
 
+- **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles
 Le *Discours sur la dignité de l'homme* est l'un des **textes fondateurs** de la Renaissance, considéré comme son « manifeste ». Il a été ajouté à l'*Oratio* en 1496 (publication posthume) en guise d'introduction aux *Conclusiones* de 1486. L'image de l'homme comme **chameleon** (*camelion*) — qui prend la couleur de ce qu'il regarde — est devenue emblématique.
 

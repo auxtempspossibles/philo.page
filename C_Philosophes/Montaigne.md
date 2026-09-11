@@ -55,6 +55,7 @@
 - **Nietzsche** → reprise moderne du perspectivisme
 - **Husserl** → l'**épochê** phénoménologique
 
+- **Période** → [[03_Renaissance/periode|Renaissance]].
 ## Notes personnelles
 Montaigne est **le père de l'essai moderne** (le mot est de lui, du latin *exagium*, « peser »). L'*Essai* est **le genre littéraire inventé** pour penser l'incertitude. Loin de l'austère traité scolastique, l'essai est un **livre de bord** d'un sujet qui doute.
 

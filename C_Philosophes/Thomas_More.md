@@ -50,6 +50,8 @@
 - **Swift** (*Voyage à Laputa*), **Orwell** (*1984*), **Huxley** (*Le Meilleur des mondes*) → l'anti-utopie est fille de l'utopie
 - **Ursula Le Guin** (*Les Dépossédés*) → l'anarchie utopique moderne
 
+- **Période** → [[03_Renaissance/periode|Renaissance]].
+- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (utopie, cité idéale, miroir du prince).
 ## Notes personnelles
 L'*Utopia* est **le grand livre oublié** de la philosophie politique moderne : c'est l'invention du **genre** utopique, qui structurera toute la pensée politique européenne jusqu'à Orwell et au-delà. More y est **plus radical** que dans sa vie réelle : il imagine une société sans propriété privée (l'**abolition de la propriété** est le thème central) — un thème qui reviendra avec les socialistes du XIXe siècle (More est cité par Marx dans *Le Capital*).
 

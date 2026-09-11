@@ -67,6 +67,8 @@
 - **Klee, Kandinsky** → l'art abstrait
 - **Hannah Arendt** → la critique de la philosophie politique moderne (Schelling est l'une de ses références)
 
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
 ## Notes personnelles
 Schelling est **le plus romantique** des idéalistes allemands. C'est lui qui développe la **philosophie de la nature**, l'**esthétique romantique**, la **philosophie de la mythologie** et de la **révélation**. Son influence sur la culture allemande (Goethe, Hölderlin, les frères Schlegel, les frères Grimm, Novalis) est **immense**.
 

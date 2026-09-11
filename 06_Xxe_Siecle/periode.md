@@ -117,10 +117,10 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 
 ## À compléter (Prochaines étapes)
 
-- [x] Jacques Derrida — [`../C_Philosophes/Derrida.md`](../C_Philosophes/Derrida.md) (déconstruction)
-- [x] Gilles Deleuze — [`../C_Philosophes/Deleuze.md`](../C_Philosophes/Deleuze.md) (poststructuralisme)
+- [x] Jacques Derrida — [`Derrida/Derrida.md`](Derrida/Derrida.md) (déconstruction)
+- [x] Gilles Deleuze — [`Deleuze/Deleuze.md`](Deleuze/Deleuze.md) (poststructuralisme)
 - [x] Jürgen Habermas — [`../C_Philosophes/Habermas.md`](../C_Philosophes/Habermas.md) (théorie de l'agir communicatif)
-- [x] Jacques Lacan — [`../C_Philosophes/Lacan.md`](../C_Philosophes/Lacan.md) (psychanalyse, langage)
+- [x] Jacques Lacan — [`Lacan/Lacan.md`](Lacan/Lacan.md) (psychanalyse, langage)
 - [ ] Lien vers `B_Disciplines/Phenomenologie/` — Husserl, Heidegger, Merleau-Ponty
 - [ ] Lien vers `B_Disciplines/Existentialisme/` — Sartre, Beauvoir, Camus
 - [ ] Lien vers `E_Concepts/Liberte/` — concept central du XXe

@@ -38,6 +38,7 @@
 - **Hume** → influence sur l'empirisme radical
 - **Kant** → influence sur la critique de la connaissance
 
+- **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 [à compléter : rapport entre Berkeley et les sciences cognitives contemporaines, lien avec le solipsisme]
 

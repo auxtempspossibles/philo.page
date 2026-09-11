@@ -68,6 +68,7 @@
 
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 Tocqueville est **le penseur politique** le plus important du XIXe siècle français, et l'un des plus importants de tous les temps. Son *De la démocratie en Amérique* (1835–1840) est l'un des **grands livres** de la philosophie politique moderne. C'est l'un des **textes fondateurs** de la sociologie politique.
 
