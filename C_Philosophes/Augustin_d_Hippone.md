@@ -39,6 +39,7 @@
 - **Thomas d'Aquin** → héritier (synthèse aristotélicienne vs augustinisme)
 - **Augustin** ↔ **Aristote** → tension (grâce vs raison naturelle)
 - **Anselme** ↔ **Thomas d'Aquin** → le Moyen Âge médité par ces deux pôles : augustinisme et aristotélisme
+- **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]].
 
 ## Notes personnelles
 [à compléter : rapport entre augustinisme et existentialisme chrétien, influence sur la philosophie de l'histoire]

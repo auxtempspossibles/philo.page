@@ -38,6 +38,7 @@
 - **Jean Duns Scot** → successor (dispute sur volonté vs intellect)
 - **Guillaume d'Ockham** → opposition (nominalisme vs réalisme thomiste)
 - **Thomas d'Aquin** ↔ **Guillaume d'Ockham** → la grande fracture du Moyen Âge tardif : foi/raison harmony vs séparation
+- **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]].
 
 ## Notes personnelles
 [à compléter : rapport entre loi naturelle et droits humains, influence sur la pensée politique catholique sociale]

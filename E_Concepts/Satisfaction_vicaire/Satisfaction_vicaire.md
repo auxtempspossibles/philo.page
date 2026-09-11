@@ -1,0 +1,26 @@
+# Satisfaction vicaire (concept)
+
+> **Note de concept** — doctrine de la rédemption d'Anselme : le péché est une dette infinie que seul le Christ, Dieu-homme, peut acquitter à notre place.
+> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+> les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
+
+## Le concept
+
+La *satisfaction vicaire* est la doctrine de la rédemption formulée par Anselme de Cantorbéry dans le
+*Cur Deus Homo* (~1098), rédigé pour répondre à la question « pourquoi Dieu s'est fait homme ». Le
+péché constitue une dette honneur envers Dieu que l'homme seul ne peut acquitter ; seul un être à la
+fois divin et humain, le Christ, offre par son incarnation et sa mort une réparation infinie « à la
+place » (de façon vicaire) des pécheurs. La satisfaction ne s'adresse pas au diable, contrairement
+aux conceptions antérieures du « rachat ». Elle fonde la théologie occidentale de la rédemption et
+est l'une des quatre idées clés d'Anselme.
+
+## Figures
+
+- [[C_Philosophes/Anselme_de_Cantorbery\|Anselme_de_Cantorbery]] : son auteur (*Cur Deus Homo*, ~1098). Développée sous forme de dialogue avec Boso, la doctrine démontre par la seule raison la nécessité de l'incarnation : la créature finie ne peut offrir une réparation proportionnée à l'offense faite à un être infini.
+
+## Voir aussi
+
+- Concepts : [[../Argument_ontologique/Argument_ontologique\|Argument ontologique]] · [[../Fides_quaerens_intellectum/Fides_quaerens_intellectum\|Fides quaerens intellectum]] · [[../Nominalisme/Nominalisme\|Nominalisme]] · [[../Realisme_des_universaux/Realisme_des_universaux\|Réalisme des universaux]] · [[../Scolastique/Scolastique\|Scolastique]] · [[../Augustinisme/Augustinisme\|Augustinisme]]
+
+---
+*Créée le : 2026-09-11*
