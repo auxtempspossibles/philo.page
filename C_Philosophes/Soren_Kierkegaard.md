@@ -33,7 +33,7 @@
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** → critique (système vs subjectivité)
 - **Filiation · [[C_Philosophes/Sartre|Sartre]]** → héritier (existentialisme, liberté)
-- **Continuité · Kierkegaard** ↔ **Nietzsche** → contemporains (mort de Dieu vs foi)
+- **Continuité · Kierkegaard** ↔ **[[C_Philosophes/Nietzsche|Nietzsche]]** → contemporains (mort de Dieu vs foi)
 
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

@@ -35,7 +35,7 @@
 - **Influence · Démocrite** → influence directe (atomisme)
 - **Opposition · [[C_Philosophes/Platon|Platon]]** → opposition fondamentale (le Jardin rejette la théorie des Formes)
 - **Continuité · Lucrèce** → continuité (transmission de l'épicurisme à Rome)
-- **Opposition · Épicure** ↔ **Aristote** → opposition sur la physique et l'éthique
+- **Opposition · Épicure** ↔ **[[C_Philosophes/Aristote|Aristote]]** → opposition sur la physique et l'éthique
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles

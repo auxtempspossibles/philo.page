@@ -34,7 +34,7 @@
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → critique (épistémologie)
 - **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → réponse (droit de propriété vs absolutisme)
 - **Filiation · [[C_Philosophes/Montesquieu|Montesquieu]]** → héritier (libéralisme politique)
-- **Opposition · Locke** ↔ **Hobbes** → contrat social (consentement vs autorité absolue)
+- **Opposition · Locke** ↔ **[[C_Philosophes/Thomas_Hobbes|Hobbes]]** → contrat social (consentement vs autorité absolue)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[04_Modernite/periode|Modernité]].

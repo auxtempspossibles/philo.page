@@ -33,7 +33,7 @@
 ## Liens avec d'autres philosophes
 - **Opposition · Locke** → réponse (droits naturels vs absolutisme)
 - **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → continuité (matérialisme, contrat social)
-- **Opposition · Hobbes** ↔ **Aristote** → opposition (homme naturellement social vs homme naturellement politique)
+- **Opposition · Hobbes** ↔ **[[C_Philosophes/Aristote|Aristote]]** → opposition (homme naturellement social vs homme naturellement politique)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[04_Modernite/periode|Modernité]].

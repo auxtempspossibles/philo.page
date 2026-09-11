@@ -33,7 +33,7 @@
 ## Liens avec d'autres philosophes
 - **Influence · Cratès** → influence (cynisme pratique)
 - **Continuité · Chrysippe** → continuité (système stoïcien achevé)
-- **Opposition · Zénon de Kition** ↔ **Épicure** → contemporains et rivaux (stoïcisme vs épicurisme)
+- **Opposition · Zénon de Kition** ↔ **[[C_Philosophes/Epicure|Épicure]]** → contemporains et rivaux (stoïcisme vs épicurisme)
 - **Continuité · Marc Aurèle** → héritier spirituel (stoïcisme impérial)
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].

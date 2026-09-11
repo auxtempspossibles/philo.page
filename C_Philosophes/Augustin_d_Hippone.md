@@ -37,8 +37,8 @@
 - **Influence · Cicéron** → influence (rhétorique, scepticisme académique)
 - **Continuité · [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]]** → héritier de la méthode *fides quaerens intellectum*
 - **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → héritier (synthèse aristotélicienne vs augustinisme)
-- **Opposition · Augustin** ↔ **Aristote** → tension (grâce vs raison naturelle)
-- **Continuité · [[C_Philosophes/Anselme_de_Cantorbery|Anselme]]** ↔ **Thomas d'Aquin** → le Moyen Âge médité par ces deux pôles : augustinisme et aristotélisme
+- **Opposition · Augustin** ↔ **[[C_Philosophes/Aristote|Aristote]]** → tension (grâce vs raison naturelle)
+- **Continuité · [[C_Philosophes/Anselme_de_Cantorbery|Anselme]]** ↔ **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → le Moyen Âge médité par ces deux pôles : augustinisme et aristotélisme
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]].
 
 - **Courant** → [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]].

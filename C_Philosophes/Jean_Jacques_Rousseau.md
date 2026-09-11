@@ -35,7 +35,7 @@
 - **Influence · [[C_Philosophes/Platon|Platon]]** → influence (idéal républicain)
 - **Opposition · Locke** → réponse (éducation, contrat social)
 - **Filiation · [[C_Philosophes/Kant|Kant]]** → héritier (morale, éducation)
-- **Opposition · Rousseau** ↔ **Voltaire** → opposition (civilisation vs nature)
+- **Opposition · Rousseau** ↔ **[[C_Philosophes/Voltaire|Voltaire]]** → opposition (civilisation vs nature)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
