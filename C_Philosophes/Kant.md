@@ -44,6 +44,8 @@
 - **Nietzsche** — Critique l'impératif catégorique comme « morale d'esclave » déguisée, abstraite et inhumaine.
 - **Rawls** — Réactive la notion d'impératif catégorique dans sa théorie de la justice : les principes doivent être universalisables.
 
+- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
+- **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].
 ## Notes personnelles
 - La **Critique de la Raison pure** est l'un des livres les plus difficiles jamais écrits en philosophie. Kant utilise un langage technique (transcendantal, a priori, synthétique) qu'il faut apprendre.
 - Le **dualisme phénomènes/noumènes** est la clé de toute la philosophie kantienne : il permet de sauver à la fois la science (phénomènes déterminés) et la liberté/morale (noumènes libres).

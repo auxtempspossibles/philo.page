@@ -47,6 +47,14 @@
 - **Marx** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
+- **Juste_milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste_milieu]].
+- **Les_quatre_causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les_quatre_causes]].
+- **Moteur_immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur_immobile]].
+- **Substance_ousia** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance_ousia]].
+- **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].
+- **Teleologie** → [[E_Concepts/Teleologie/Teleologie|Teleologie]].
+- **Zoon_politikon** → [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon_politikon]].
 ## Notes personnelles
 - Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).
 - Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent au XIXe-XXe siècle.
