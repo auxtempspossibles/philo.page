@@ -31,9 +31,9 @@
 > [Paraphrase, non citation littérale] La contemplation esthétique (surtout musicale) suspend temporairement la servitude de la volonté — doctrine du livre III du *Monde*.
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Kant|Kant]]** → héritier (chose en soi = volonté)
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → influence (volonté de puissance vs volonté de vivre)
-- **Schopenhauer** ↔ **Buddhisme** → convergence (souffrance, détachement)
+- **Filiation · [[C_Philosophes/Kant|Kant]]** → héritier (chose en soi = volonté)
+- **Influence · [[C_Philosophes/Nietzsche|Nietzsche]]** → influence (volonté de puissance vs volonté de vivre)
+- **Continuité · Schopenhauer** ↔ **Buddhisme** → convergence (souffrance, détachement)
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].

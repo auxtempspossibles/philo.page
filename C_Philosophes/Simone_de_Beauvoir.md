@@ -39,10 +39,10 @@
 > « Ta liberté dépend de la mienne. » — L'Existentialisme est un humanisme (Sartre, mais Beauvoir l'applique)
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Sartre|Sartre]]** → Compagne et interlocutrice philosophique. Partage l'existentialisme mais développe une éthique de l'ambiguïté plus riche. Différence : Sartre se concentre sur la liberté abstraite, Beauvoir sur les situations concrètes.
-- **[[C_Philosophes/Hegel|Hegel]]** → La dialectique maître/esclave est réinterprétée par Beauvoir pour l'analyse de la relation hommes/femmes.
-- **Simone Weil** → Influence sur l'éthique de l'engagement et la notion d'« attention ».
-- **Judith Butler** → Critique Beauvoir pour son essentialisme implicite (elle parle d'une « expérience féminine » universelle). Butler développe l'idée que le genre est performatif, pas seulement construit.
+- **Continuité · [[C_Philosophes/Sartre|Sartre]]** → Compagne et interlocutrice philosophique. Partage l'existentialisme mais développe une éthique de l'ambiguïté plus riche. Différence : Sartre se concentre sur la liberté abstraite, Beauvoir sur les situations concrètes.
+- **Influence · [[C_Philosophes/Hegel|Hegel]]** → La dialectique maître/esclave est réinterprétée par Beauvoir pour l'analyse de la relation hommes/femmes.
+- **Influence · Simone Weil** → Influence sur l'éthique de l'engagement et la notion d'« attention ».
+- **Opposition · Judith Butler** → Critique Beauvoir pour son essentialisme implicite (elle parle d'une « expérience féminine » universelle). Butler développe l'idée que le genre est performatif, pas seulement construit.
 
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

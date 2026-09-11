@@ -35,12 +35,12 @@
 > « Le vrai bien de l'homme, en tant qu'être moral, est l'épanouissement complet de ses facultés les plus humaines. » — *Prolegomena to Ethical Theory*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Hegel|Hegel]]** → le maître : l'idéalisme, la volonté, le tout rationnel
-- **[[C_Philosophes/Kant|Kant]]** → la raison pratique, mais dépassée vers un idéalisme absolu
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale comme fondement de la liberté collective
-- **F.H. Bradley, Bosanquet** → les héritiers directs (idéalisme britannique)
-- **L.T. Hobhouse** → le libéralisme nouveau, l'État qui favorise la liberté
-- **Isaiah Berlin** → *Deux conceptions de la liberté* (1958) fait de Green un des pères de la « liberté positive »
+- **Filiation · [[C_Philosophes/Hegel|Hegel]]** → le maître : l'idéalisme, la volonté, le tout rationnel
+- **Influence · [[C_Philosophes/Kant|Kant]]** → la raison pratique, mais dépassée vers un idéalisme absolu
+- **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale comme fondement de la liberté collective
+- **Filiation · F.H. Bradley, Bosanquet** → les héritiers directs (idéalisme britannique)
+- **Continuité · L.T. Hobhouse** → le libéralisme nouveau, l'État qui favorise la liberté
+- **Continuité · Isaiah Berlin** → *Deux conceptions de la liberté* (1958) fait de Green un des pères de la « liberté positive »
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].

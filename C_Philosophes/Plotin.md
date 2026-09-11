@@ -39,12 +39,12 @@
 > « L'Un est parfait parce qu'il ne cherche rien, n'a besoin de rien. » (*Ennéades*, VI, 9, 6)
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Platon|Platon]]** → source centrale — Plotin se veut le lecteur authentique de Platon, notamment du *Parménide* et du livre VII de la *République*.
-- **[[C_Philosophes/Aristote|Aristote]]** → intégré dans le système plotinien (notamment la *Métaphysique*) mais subordonné à Platon.
-- **Ammonios Saccas** → son maître qui lui ouvrit la voie du néoplatonisme.
-- **Porphyre** → disciple direct, éditeur des *Ennéades*, transmetteur de la doctrine.
-- **[[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → le plus grand lecteur latin de Plotin ; de nombreux concepts plotiniens se retrouvent chez Augustin (lumière, descente/retour de l'âme, péché comme privation).
-- **Proclus** → le développe en système (« le Diadoque », celui qui reçoit la succession).
+- **Filiation · [[C_Philosophes/Platon|Platon]]** → source centrale — Plotin se veut le lecteur authentique de Platon, notamment du *Parménide* et du livre VII de la *République*.
+- **Influence · [[C_Philosophes/Aristote|Aristote]]** → intégré dans le système plotinien (notamment la *Métaphysique*) mais subordonné à Platon.
+- **Filiation · Ammonios Saccas** → son maître qui lui ouvrit la voie du néoplatonisme.
+- **Filiation · Porphyre** → disciple direct, éditeur des *Ennéades*, transmetteur de la doctrine.
+- **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → le plus grand lecteur latin de Plotin ; de nombreux concepts plotiniens se retrouvent chez Augustin (lumière, descente/retour de l'âme, péché comme privation).
+- **Filiation · Proclus** → le développe en système (« le Diadoque », celui qui reçoit la succession).
 
 ## Notes personnelles
 

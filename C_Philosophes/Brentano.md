@@ -45,28 +45,28 @@
 > « Le beau est la valeur qui est perçue dans l'intuition. » — *Éléments d'esthétique*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Aristote|Aristote]]** → le maître ; l'hylémorphisme, l'intellect agent
-- **[[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → la tradition catholique
-- **Bacon, Locke, [[C_Philosophes/Hume|Hume]]** → l'empirisme
-- **[[C_Philosophes/Comte|Comte]], [[C_Philosophes/Herbert_Spencer|Spencer]]** → le positivisme
-- **Lotze** → l'idéalisme réaliste
-- **Trendelenburg** → la logique aristotélicienne
-- **[[C_Philosophes/Husserl|Husserl]]** → l'élève ; l'intentionnalité devient le **mot d'ordre** de la phénoménologie
-- **[[C_Philosophes/Heidegger|Heidegger]]** → l'élève de Husserl
-- **Twardowski** → l'élève polonais
-- **Meinong** → l'élève (l'école de Graz)
-- **Stumpf** → l'élève (l'école de Munich)
-- **Freud** → l'élève (à Vienne)
-- **Steiner** → l'élève (l'anthroposophie)
-- **Scheler** → l'éthique des valeurs
-- **Hartmann, von Hildebrand** → l'**éthique des valeurs** (Brentano est l'un des pères)
-- **Ingarden, Dufrenne** → l'**esthétique** phénoménologique
-- **G.E.M. Anscombe, Philippa Foot** → l'**aristotélisme** du XXe
-- **Dennett, Searle** → la philosophie de l'esprit (l'intentionality)
-- **Maritain, Gilson** → le néo-thomisme
-- **Jean-Paul Sartre** → l'intentionnalité
-- **Maurice Merleau-Ponty** → la perception
-- **Bréhier, Noël** → le réalisme français
+- **Filiation · [[C_Philosophes/Aristote|Aristote]]** → le maître ; l'hylémorphisme, l'intellect agent
+- **Filiation · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → la tradition catholique
+- **Influence · Bacon, Locke, [[C_Philosophes/Hume|Hume]]** → l'empirisme
+- **Influence · [[C_Philosophes/Comte|Comte]], [[C_Philosophes/Herbert_Spencer|Spencer]]** → le positivisme
+- **Influence · Lotze** → l'idéalisme réaliste
+- **Influence · Trendelenburg** → la logique aristotélicienne
+- **Filiation · [[C_Philosophes/Husserl|Husserl]]** → l'élève ; l'intentionnalité devient le **mot d'ordre** de la phénoménologie
+- **Filiation · [[C_Philosophes/Heidegger|Heidegger]]** → l'élève de Husserl
+- **Filiation · Twardowski** → l'élève polonais
+- **Filiation · Meinong** → l'élève (l'école de Graz)
+- **Filiation · Stumpf** → l'élève (l'école de Munich)
+- **Filiation · Freud** → l'élève (à Vienne)
+- **Filiation · Steiner** → l'élève (l'anthroposophie)
+- **Influence · Scheler** → l'éthique des valeurs
+- **Filiation · Hartmann, von Hildebrand** → l'**éthique des valeurs** (Brentano est l'un des pères)
+- **Continuité · Ingarden, Dufrenne** → l'**esthétique** phénoménologique
+- **Continuité · G.E.M. Anscombe, Philippa Foot** → l'**aristotélisme** du XXe
+- **Continuité · Dennett, Searle** → la philosophie de l'esprit (l'intentionality)
+- **Continuité · Maritain, Gilson** → le néo-thomisme
+- **Influence · Jean-Paul Sartre** → l'intentionnalité
+- **Influence · Maurice Merleau-Ponty** → la perception
+- **Continuité · Bréhier, Noël** → le réalisme français
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

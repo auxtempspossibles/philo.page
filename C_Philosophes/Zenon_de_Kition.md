@@ -31,10 +31,10 @@
 > « L'homme heureux est celui qui agit conformément à la nature. » — *fragments*
 
 ## Liens avec d'autres philosophes
-- **Cratès** → influence (cynisme pratique)
-- **Chrysippe** → continuité (système stoïcien achevé)
-- **Zénon de Kition** ↔ **Épicure** → contemporains et rivaux (stoïcisme vs épicurisme)
-- **Marc Aurèle** → héritier spirituel (stoïcisme impérial)
+- **Influence · Cratès** → influence (cynisme pratique)
+- **Continuité · Chrysippe** → continuité (système stoïcien achevé)
+- **Opposition · Zénon de Kition** ↔ **Épicure** → contemporains et rivaux (stoïcisme vs épicurisme)
+- **Continuité · Marc Aurèle** → héritier spirituel (stoïcisme impérial)
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles

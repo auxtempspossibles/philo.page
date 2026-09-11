@@ -48,24 +48,24 @@
 > « Le mal est la condition de la liberté. » — *Recherches sur l'essence de la liberté humaine*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Platon|Platon]]** → l'idée, l'art comme imitation
-- **[[C_Philosophes/Aristote|Aristote]]** → la *physis*, la forme
-- **[[C_Philosophes/Spinoza|Spinoza]]** → la *Substantia*, la nature naturante
-- **[[C_Philosophes/Fichte|Fichte]]** → le Moi, la *Tathandlung*
-- **[[C_Philosophes/Kant|Kant]]** → la chose en soi, le jugement esthétique
-- **[[C_Philosophes/Hegel|Hegel]]** → l'absolu, la dialectique (mais l'art est « dépassé » chez Hegel, alors qu'il est « organon » chez Schelling)
-- **Hölderlin** → l'ami, la poésie
-- **Goethe** → la métamorphose des plantes, la philosophie de la nature
-- **Novalis** → la philosophie romantique
-- **[[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → la subjectivité (Schelling est l'un de ses interlocuteurs majeurs)
-- **[[C_Philosophes/Schopenhauer|Schopenhauer]]** → la volonté, contre la raison
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → la critique de la métaphysique
-- **[[C_Philosophes/Heidegger|Heidegger]]** → la critique de la métaphysique, l'art comme « vérité »
-- **Steiner** → l'anthroposophie
-- **Bergson** → l'intuition, l'évolution
-- **Whitehead** → la philosophie du procès
-- **Klee, Kandinsky** → l'art abstrait
-- **Hannah Arendt** → la critique de la philosophie politique moderne (Schelling est l'une de ses références)
+- **Influence · [[C_Philosophes/Platon|Platon]]** → l'idée, l'art comme imitation
+- **Influence · [[C_Philosophes/Aristote|Aristote]]** → la *physis*, la forme
+- **Influence · [[C_Philosophes/Spinoza|Spinoza]]** → la *Substantia*, la nature naturante
+- **Filiation · [[C_Philosophes/Fichte|Fichte]]** → le Moi, la *Tathandlung*
+- **Filiation · [[C_Philosophes/Kant|Kant]]** → la chose en soi, le jugement esthétique
+- **Opposition · [[C_Philosophes/Hegel|Hegel]]** → l'absolu, la dialectique (mais l'art est « dépassé » chez Hegel, alors qu'il est « organon » chez Schelling)
+- **Continuité · Hölderlin** → l'ami, la poésie
+- **Continuité · Goethe** → la métamorphose des plantes, la philosophie de la nature
+- **Continuité · Novalis** → la philosophie romantique
+- **Influence · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → la subjectivité (Schelling est l'un de ses interlocuteurs majeurs)
+- **Opposition · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → la volonté, contre la raison
+- **Influence · [[C_Philosophes/Nietzsche|Nietzsche]]** → la critique de la métaphysique
+- **Influence · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la métaphysique, l'art comme « vérité »
+- **Influence · Steiner** → l'anthroposophie
+- **Influence · Bergson** → l'intuition, l'évolution
+- **Influence · Whitehead** → la philosophie du procès
+- **Continuité · Klee, Kandinsky** → l'art abstrait
+- **Influence · Hannah Arendt** → la critique de la philosophie politique moderne (Schelling est l'une de ses références)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].

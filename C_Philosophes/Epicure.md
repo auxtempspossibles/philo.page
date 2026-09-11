@@ -32,10 +32,10 @@
 > « Nul ne doit, étant jeune, philosopher ; nul non plus, étant vieux, se lasser de philosopher. » — *Lettre à Ménécée*
 
 ## Liens avec d'autres philosophes
-- **Démocrite** → influence directe (atomisme)
-- **[[C_Philosophes/Platon|Platon]]** → opposition fondamentale (le Jardin rejette la théorie des Formes)
-- **Lucrèce** → continuité (transmission de l'épicurisme à Rome)
-- **Épicure** ↔ **Aristote** → opposition sur la physique et l'éthique
+- **Influence · Démocrite** → influence directe (atomisme)
+- **Opposition · [[C_Philosophes/Platon|Platon]]** → opposition fondamentale (le Jardin rejette la théorie des Formes)
+- **Continuité · Lucrèce** → continuité (transmission de l'épicurisme à Rome)
+- **Opposition · Épicure** ↔ **Aristote** → opposition sur la physique et l'éthique
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles

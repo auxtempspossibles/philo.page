@@ -37,9 +37,9 @@
 > « Il faut imaginer Sisyphe heureux. » — Le Mythe de Sisyphe
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Sartre|Sartre]]** → Relation complexe : amitié puis rupture majeure sur la question de l'engagement politique et de la violence.
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → Dialogue avec le concept de dépassement et la nécessité de créer ses propres valeurs face au vide.
-- **L'Absurde vs l'Existentialisme** → Contrairement à Sartre qui cherche à construire une essence par la liberté, Camus insiste sur le maintien de la tension face à l'absurde.
+- **Opposition · [[C_Philosophes/Sartre|Sartre]]** → Relation complexe : amitié puis rupture majeure sur la question de l'engagement politique et de la violence.
+- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → Dialogue avec le concept de dépassement et la nécessité de créer ses propres valeurs face au vide.
+- **Opposition · L'Absurde vs l'Existentialisme** → Contrairement à Sartre qui cherche à construire une essence par la liberté, Camus insiste sur le maintien de la tension face à l'absurde.
 
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

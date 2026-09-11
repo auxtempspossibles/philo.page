@@ -36,10 +36,10 @@
 > « L'individu est devenu le seul responsable de sa propre vie, dans un monde où il n'a plus le contrôle sur les conditions qui la rendent possible ou impossible. » — *The Individualized Society*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Foucault|Foucault]]** → Héritier de l'analyse du pouvoir : Bauman montre comment le néolibéralisme produit des sujets « auto-gérés » (gouvernementalité) sans les protéger.
-- **[[C_Philosophes/Karl_Marx|Marx]]** → Critique du capitalisme, mais Bauman insiste sur la *forme* liquide plutôt que sur la lutte des classes classique.
-- **[[C_Philosophes/Habermas|Habermas]]** → Opposition : pour Habermas l'espace public peut être sauvé par le débat rationnel ; pour Bauman, les conditions même du débat sont dissoutes (médias, marché de l'attention).
-- **[[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]** → Continuité sur la fin des grands récits et la fragmentation sociale.
+- **Influence · [[C_Philosophes/Foucault|Foucault]]** → Héritier de l'analyse du pouvoir : Bauman montre comment le néolibéralisme produit des sujets « auto-gérés » (gouvernementalité) sans les protéger.
+- **Influence · [[C_Philosophes/Karl_Marx|Marx]]** → Critique du capitalisme, mais Bauman insiste sur la *forme* liquide plutôt que sur la lutte des classes classique.
+- **Opposition · [[C_Philosophes/Habermas|Habermas]]** → Opposition : pour Habermas l'espace public peut être sauvé par le débat rationnel ; pour Bauman, les conditions même du débat sont dissoutes (médias, marché de l'attention).
+- **Continuité · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]** → Continuité sur la fin des grands récits et la fragmentation sociale.
 
 ## Notes personnelles
 - Bauman est un penseur de la *condition* : il ne propose pas de solutions mais décrit avec une précision chirurgicale comment le capitalisme tardif transforme les liens humains en transactions réversibles.

@@ -48,12 +48,12 @@
 > « Le general intellect devient aujourd'hui la force productive principale : la connaissance est le grand levier de la transformation du monde. » — d'après *Commonwealth*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Karl_Marx|Marx]]** → Héritiers directs, mais actualisés : le « general intellect » des *Grundrisse* devient le travail immatériel ; la lutte des classes devient la multitude contre Empire.
-- **[[C_Philosophes/Spinoza|Spinoza]]** → Negri se réclame explicitement de Spinoza : la multitudo, la puissance (potentia) contre le pouvoir (potestas), l'immanence radicale.
-- **Deleuze** → Concepts repris (rhizome, immanence, déterritorialisation) pour décrire les réseaux du pouvoir et de la résistance.
-- **[[C_Philosophes/Foucault|Foucault]]** → La biopolitique est prolongée : Empire gouverne la vie sociale elle-même (attention, affects, données).
-- **[[C_Philosophes/Habermas|Habermas]]** → Opposition : pas de débat démocratique universel possible dans Empire selon Hardt & Negri ; la démocratie doit naître de la multitude en acte, pas de la discussion idéal.
-- **[[C_Philosophes/Zygmunt_Bauman|Bauman]]** → Convergence sur le diagnostic (mondialisation, précarité, liquéfaction du politique), divergence sur la solution (communs révolutionnaires vs réformes sociales).
+- **Filiation · [[C_Philosophes/Karl_Marx|Marx]]** → Héritiers directs, mais actualisés : le « general intellect » des *Grundrisse* devient le travail immatériel ; la lutte des classes devient la multitude contre Empire.
+- **Filiation · [[C_Philosophes/Spinoza|Spinoza]]** → Negri se réclame explicitement de Spinoza : la multitudo, la puissance (potentia) contre le pouvoir (potestas), l'immanence radicale.
+- **Influence · Deleuze** → Concepts repris (rhizome, immanence, déterritorialisation) pour décrire les réseaux du pouvoir et de la résistance.
+- **Continuité · [[C_Philosophes/Foucault|Foucault]]** → La biopolitique est prolongée : Empire gouverne la vie sociale elle-même (attention, affects, données).
+- **Opposition · [[C_Philosophes/Habermas|Habermas]]** → Opposition : pas de débat démocratique universel possible dans Empire selon Hardt & Negri ; la démocratie doit naître de la multitude en acte, pas de la discussion idéal.
+- **Continuité · [[C_Philosophes/Zygmunt_Bauman|Bauman]]** → Convergence sur le diagnostic (mondialisation, précarité, liquéfaction du politique), divergence sur la solution (communs révolutionnaires vs réformes sociales).
 
 ## Notes personnelles
 - *Empire* (2000) a été lu comme un « manifeste du mouvement altermondialiste » : il donne un cadre théorique à la mondialisation vue d'en bas.

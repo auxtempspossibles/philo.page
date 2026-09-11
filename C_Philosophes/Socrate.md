@@ -37,10 +37,10 @@
 
 ## Liens avec d'autres philosophes
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
-- **[[C_Philosophes/Platon|Platon]]** — Dans les dialogues jeunes (Apologie, Criton, Euthyphron), Socrate est le protagoniste. Dans les dialogues matures (La République, Le Banquet), Platon développe ses propres idées sous le masque de Socrate. La « question socratique » : dans quelle mesure Platon trahit-il le vrai Socrate ?
-- **Les Sophistes** — Socrate s'oppose aux sophistes : eux enseignent pour de l'argent, cherchent à convaincre (non pas à trouver la vérité) ; Socrate est gratuit et cherche la vérité.
-- **Antisthène** — Disciple socratique, fondateur des Cyniques. Reprend l'idée que la vertu est connaissance et suffisante au bonheur.
-- **Xénophon** — Autre disciple, auteur des Mémorables. Portrait plus « conventionnel » et moralisateur que celui de Platon.
+- **Filiation · [[C_Philosophes/Platon|Platon]]** — Dans les dialogues jeunes (Apologie, Criton, Euthyphron), Socrate est le protagoniste. Dans les dialogues matures (La République, Le Banquet), Platon développe ses propres idées sous le masque de Socrate. La « question socratique » : dans quelle mesure Platon trahit-il le vrai Socrate ?
+- **Opposition · Les Sophistes** — Socrate s'oppose aux sophistes : eux enseignent pour de l'argent, cherchent à convaincre (non pas à trouver la vérité) ; Socrate est gratuit et cherche la vérité.
+- **Filiation · Antisthène** — Disciple socratique, fondateur des Cyniques. Reprend l'idée que la vertu est connaissance et suffisante au bonheur.
+- **Filiation · Xénophon** — Autre disciple, auteur des Mémorables. Portrait plus « conventionnel » et moralisateur que celui de Platon.
 
 - **Maieutique** → [[E_Concepts/Maieutique/Maieutique|Maieutique]].
 - **Ignorance_socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance_socratique]].

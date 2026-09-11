@@ -37,12 +37,12 @@
 > « Je rends grâce à Dieu qu'il soit resté en moi quelque chose de barbare pour ne pas tout nier. » — *Dieu et l'État*
 
 ## Liens avec d'autres philosophes
-- **Karl Marx** → l'adversaire : rupture dans l'Ancienne Internationale, expulsion de Bakunine à La Haye (1872)
-- **Pierre-Joseph Proudhon** → le précurseur (mutuellisme, anti-étatisme)
-- **[[C_Philosophes/Hegel|Hegel]], [[C_Philosophes/Feuerbach|Feuerbach]]** → les maîtres jeunes-hégéliens
-- **Kropotkin** → l'héritier (anarcho-communisme, aide mutuelle)
-- **Tolstoï** → traducteur et lecteur passionné (*Statisme et anarchisme*)
-- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel traversé puis critiqué
+- **Opposition · Karl Marx** → l'adversaire : rupture dans l'Ancienne Internationale, expulsion de Bakunine à La Haye (1872)
+- **Filiation · Pierre-Joseph Proudhon** → le précurseur (mutuellisme, anti-étatisme)
+- **Filiation · [[C_Philosophes/Hegel|Hegel]], [[C_Philosophes/Feuerbach|Feuerbach]]** → les maîtres jeunes-hégéliens
+- **Filiation · Kropotkin** → l'héritier (anarcho-communisme, aide mutuelle)
+- **Continuité · Tolstoï** → traducteur et lecteur passionné (*Statisme et anarchisme*)
+- **Opposition · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel traversé puis critiqué
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

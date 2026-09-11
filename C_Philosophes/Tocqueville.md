@@ -44,27 +44,27 @@
 > « On ne peut pas fonder une science politique sur l'intérêt bien entendu. » — *De la démocratie en Amérique*, II, IV, 7
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Montesquieu|Montesquieu]]** → le maître ; la typologie des gouvernements ; l'esprit des lois
-- **[[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale, l'égalité
-- **[[C_Philosophes/Pascal|Pascal]]** → le *moi*, la vanité
-- **Benjamin Constant** → la liberté des Modernes vs. des Anciens
-- **John Stuart Mill** → l'ami, l'allié ; la tyrannie de la majorité
-- **Guizot** → le libéralisme doctrinaire
-- **Alexis de Tocqueville** → la liberté locale
-- **[[C_Philosophes/Comte|Comte]]** → la sociologie (Tocqueville est l'un des précurseurs)
-- **[[C_Philosophes/Herbert_Spencer|Spencer]]** → l'évolution, mais Tocqueville ne le lit pas
-- **[[C_Philosophes/Karl_Marx|Marx]]** → contemporain ; Tocqueville est un anti-Marx (l'égalité, mais par la liberté, pas par la révolution communiste)
-- **Burke** → la tradition (mais Tocqueville est plus libéral que Burke)
-- **Lord Acton** → le libéralisme
-- **John Stuart Mill** → l'utilitarisme
-- **Max Weber** → la bureaucratie, la rationalisation
-- **Hannah Arendt** → le despotisme, la société de masse
-- **Raymond Aron** → la démocratie industrielle
-- **Norberto Bobbio** → le libéralisme
-- **Isaiah Berlin** → la liberté négative
-- **John Rawls** → la justice comme équité
-- **Marcel Gauchet** → la démocratie contre elle-même
-- **Pierre Rosanvallon** → le libéralisme politique français
+- **Filiation · [[C_Philosophes/Montesquieu|Montesquieu]]** → le maître ; la typologie des gouvernements ; l'esprit des lois
+- **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale, l'égalité
+- **Influence · [[C_Philosophes/Pascal|Pascal]]** → le *moi*, la vanité
+- **Influence · Benjamin Constant** → la liberté des Modernes vs. des Anciens
+- **Continuité · John Stuart Mill** → l'ami, l'allié ; la tyrannie de la majorité
+- **Continuité · Guizot** → le libéralisme doctrinaire
+- **Continuité · Alexis de Tocqueville** → la liberté locale
+- **Continuité · [[C_Philosophes/Comte|Comte]]** → la sociologie (Tocqueville est l'un des précurseurs)
+- **Continuité · [[C_Philosophes/Herbert_Spencer|Spencer]]** → l'évolution, mais Tocqueville ne le lit pas
+- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → contemporain ; Tocqueville est un anti-Marx (l'égalité, mais par la liberté, pas par la révolution communiste)
+- **Continuité · Burke** → la tradition (mais Tocqueville est plus libéral que Burke)
+- **Continuité · Lord Acton** → le libéralisme
+- **Influence · John Stuart Mill** → l'utilitarisme
+- **Influence · Max Weber** → la bureaucratie, la rationalisation
+- **Influence · Hannah Arendt** → le despotisme, la société de masse
+- **Influence · Raymond Aron** → la démocratie industrielle
+- **Continuité · Norberto Bobbio** → le libéralisme
+- **Influence · Isaiah Berlin** → la liberté négative
+- **Continuité · John Rawls** → la justice comme équité
+- **Continuité · Marcel Gauchet** → la démocratie contre elle-même
+- **Continuité · Pierre Rosanvallon** → le libéralisme politique français
 
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

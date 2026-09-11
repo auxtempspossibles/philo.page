@@ -35,11 +35,11 @@
 > « Je suis un cosmopolite. » — *fragments* (première occurrence du terme)
 
 ## Liens avec d'autres philosophes
-- **Antisthène** → maître direct ; Diogène radicalise son enseignement
-- **Zénon de Kition** → héritier : le stoïcisme domestique le cynisme (même éthique, moins de provocation)
-- **[[C_Philosophes/Socrate|Socrate]]** → ancêtre spirituel (l'examen de soi, la vérité nue)
-- **[[C_Philosophes/Epicure|Épicure]]** → contemporain et rival : même souci du bonheur, mais Diogène rejette toute communauté ; Épicure fonde le Jardin
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → résonance moderne (« Dionysiaque », l'homme libre des conventions)
+- **Filiation · Antisthène** → maître direct ; Diogène radicalise son enseignement
+- **Continuité · Zénon de Kition** → héritier : le stoïcisme domestique le cynisme (même éthique, moins de provocation)
+- **Filiation · [[C_Philosophes/Socrate|Socrate]]** → ancêtre spirituel (l'examen de soi, la vérité nue)
+- **Opposition · [[C_Philosophes/Epicure|Épicure]]** → contemporain et rival : même souci du bonheur, mais Diogène rejette toute communauté ; Épicure fonde le Jardin
+- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → résonance moderne (« Dionysiaque », l'homme libre des conventions)
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles

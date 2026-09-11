@@ -45,26 +45,26 @@
 > « Vivre pour autrui. » — devise positiviste
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le maître, le précurseur du socialisme industriel
-- **[[C_Philosophes/D_Alembert|d'Alembert]]** → la classification des connaissances
-- **Condorcet** → le progrès indéfini de l'esprit humain
-- **[[C_Philosophes/Hume|Hume]]** → l'empirisme
-- **[[C_Philosophes/Taine|Taine]]** → le disciple, l'histoire positiviste (race-milieu-moment)
-- **[[C_Philosophes/Ernest_Renan|Renan]]** → le positivisme spiritualiste
-- **John Stuart Mill** → la logique inductive
-- **Durkheim** → la sociologie française (fille de Comte)
-- **Lévy-Bruhl** → la mentalité primitive
-- **Mauss** → l'échange et le don
-- **Léon Bourgeois** → le solidarisme
-- **Émile Littré** → le positivisme modéré
-- **Ernst Mach** → l'empiriocriticisme
-- **Cercle de Vienne** (Carnap, Neurath) → le néopositivisme
-- **Auguste Lumière, Émile Zola** → le naturalisme
-- **Léon XIII** (encyclique *Aeterni Patris*, 1879) → réponse catholique au positivisme
-- **Pape Pie X** → opposition au modernisme (positivisme catholique condamné)
-- **Emmanuel Levinas** → critique de la science positiviste
-- **[[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » (Comte est une étape)
-- **Hannah Arendt** → la critique de la société de masse (Comte est l'un des précurseurs de la société administrée)
+- **Filiation · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le maître, le précurseur du socialisme industriel
+- **Influence · [[C_Philosophes/D_Alembert|d'Alembert]]** → la classification des connaissances
+- **Influence · Condorcet** → le progrès indéfini de l'esprit humain
+- **Influence · [[C_Philosophes/Hume|Hume]]** → l'empirisme
+- **Filiation · [[C_Philosophes/Taine|Taine]]** → le disciple, l'histoire positiviste (race-milieu-moment)
+- **Influence · [[C_Philosophes/Ernest_Renan|Renan]]** → le positivisme spiritualiste
+- **Influence · John Stuart Mill** → la logique inductive
+- **Filiation · Durkheim** → la sociologie française (fille de Comte)
+- **Continuité · Lévy-Bruhl** → la mentalité primitive
+- **Continuité · Mauss** → l'échange et le don
+- **Continuité · Léon Bourgeois** → le solidarisme
+- **Filiation · Émile Littré** → le positivisme modéré
+- **Continuité · Ernst Mach** → l'empiriocriticisme
+- **Filiation · Cercle de Vienne** (Carnap, Neurath) → le néopositivisme
+- **Continuité · Auguste Lumière, Émile Zola** → le naturalisme
+- **Opposition · Léon XIII** (encyclique *Aeterni Patris*, 1879) → réponse catholique au positivisme
+- **Opposition · Pape Pie X** → opposition au modernisme (positivisme catholique condamné)
+- **Opposition · Emmanuel Levinas** → critique de la science positiviste
+- **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » (Comte est une étape)
+- **Opposition · Hannah Arendt** → la critique de la société de masse (Comte est l'un des précurseurs de la société administrée)
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].

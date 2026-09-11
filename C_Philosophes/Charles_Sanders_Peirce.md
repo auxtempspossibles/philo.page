@@ -35,11 +35,11 @@
 > « Considérer quels effets pratiques… : la conception de tous ces effets est la conception complète de l'objet. » — *Comment rendre nos idées claires* (1878)
 
 ## Liens avec d'autres philosophes
-- **James** → l'ami qui popularise (et déforme, selon Peirce)
-- **[[C_Philosophes/Kant|Kant]]** → les catégories reprises et triplées
-- **[[C_Philosophes/Descartes|Descartes]]** → l'adversaire de 1868 (pas de fondement intuitif)
-- **Dewey, Royce** → les héritiers américains
-- **Saussure** → l'autre fondateur de la sémiologie (voie européenne)
+- **Continuité · James** → l'ami qui popularise (et déforme, selon Peirce)
+- **Influence · [[C_Philosophes/Kant|Kant]]** → les catégories reprises et triplées
+- **Opposition · [[C_Philosophes/Descartes|Descartes]]** → l'adversaire de 1868 (pas de fondement intuitif)
+- **Filiation · Dewey, Royce** → les héritiers américains
+- **Continuité · Saussure** → l'autre fondateur de la sémiologie (voie européenne)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

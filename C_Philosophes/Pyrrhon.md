@@ -31,10 +31,10 @@
 > « Les choses sont également pour moi de telle et telle nature. » — *fragments*
 
 ## Liens avec d'autres philosophes
-- **Sextus Empiricus** → transmission (son œuvre est notre principale source)
-- **[[C_Philosophes/Platon|Platon]]** → opposition (le scepticisme rejette la connaissance des Formes)
-- **[[C_Philosophes/Montaigne|Montaigne]]** → héritier spirituel (« Que sais-je ? »)
-- **Pyrrhon** ↔ **Épicure** → scepticisme contre dogmatisme
+- **Continuité · Sextus Empiricus** → transmission (son œuvre est notre principale source)
+- **Opposition · [[C_Philosophes/Platon|Platon]]** → opposition (le scepticisme rejette la connaissance des Formes)
+- **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → héritier spirituel (« Que sais-je ? »)
+- **Opposition · Pyrrhon** ↔ **Épicure** → scepticisme contre dogmatisme
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles

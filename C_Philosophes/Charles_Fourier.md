@@ -33,11 +33,11 @@
 > « Les attractions sont proportionnelles aux destinées. » — *Théorie des quatre mouvements*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Robert_Owen|Owen]]** → les autres « utopistes »
+- **Continuité · [[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Robert_Owen|Owen]]** → les autres « utopistes »
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (phalanstère : association, communautés passionnées)
-- **[[C_Philosophes/Proudhon|Proudhon]]** → lecteur du milieu fouriériste
-- **[[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → critique et dette
-- **Breton** → la redécouverte surréaliste
+- **Continuité · [[C_Philosophes/Proudhon|Proudhon]]** → lecteur du milieu fouriériste
+- **Opposition · [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → critique et dette
+- **Continuité · Breton** → la redécouverte surréaliste
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

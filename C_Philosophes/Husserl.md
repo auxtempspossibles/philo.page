@@ -33,9 +33,9 @@
 > « La conscience est toujours conscience de quelque chose. » — Concept d'intentionnalité
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Heidegger|Heidegger]]** : Son élève, qui transformera la phénoménologie en ontologie (l'être).
-- **[[C_Philosophes/Sartre|Sartre]]** : Utilise la phénoménologie pour fonder l'existentialisme.
-- **[[C_Philosophes/Brentano|Brentano]]** : Le précurseur qui a introduit le concept d'intentionnalité dans son cursus.
+- **Filiation · [[C_Philosophes/Heidegger|Heidegger]]** : Son élève, qui transformera la phénoménologie en ontologie (l'être).
+- **Filiation · [[C_Philosophes/Sartre|Sartre]]** : Utilise la phénoménologie pour fonder l'existentialisme.
+- **Filiation · [[C_Philosophes/Brentano|Brentano]]** : Le précurseur qui a introduit le concept d'intentionnalité dans son cursus.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles

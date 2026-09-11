@@ -36,12 +36,12 @@
 > « L'idée russe. » — conférence à Paris (1888) : la Russie doit réconcilier l'Orient et l'Occident
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Schelling|Schelling]]** → le maître de la philosophie positive et de la Révélation
-- **[[C_Philosophes/Hegel|Hegel]]** → le système admiré puis dépassé par la Sophia
-- **[[C_Philosophes/Schopenhauer|Schopenhauer]]** → le pessimisme traversé puis converti
-- **Dostoïevski** → l'ami, le frère en Dieu-humanité
-- **[[C_Philosophes/Comte|Comte]]** → le positivisme combattu (l'Occident abstrait)
-- **Berdiaev, Boulgakov** → les héritiers sophiologues
+- **Filiation · [[C_Philosophes/Schelling|Schelling]]** → le maître de la philosophie positive et de la Révélation
+- **Influence · [[C_Philosophes/Hegel|Hegel]]** → le système admiré puis dépassé par la Sophia
+- **Influence · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → le pessimisme traversé puis converti
+- **Continuité · Dostoïevski** → l'ami, le frère en Dieu-humanité
+- **Opposition · [[C_Philosophes/Comte|Comte]]** → le positivisme combattu (l'Occident abstrait)
+- **Filiation · Berdiaev, Boulgakov** → les héritiers sophiologues
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

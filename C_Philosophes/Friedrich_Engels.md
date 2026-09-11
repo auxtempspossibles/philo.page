@@ -37,12 +37,12 @@
 > « L'État n'est pas aboli, il s'éteint. » — *Anti-Dühring*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Karl_Marx|Marx]]** → collaboration, co-auteur, financeur, éditeur posthume
-- **[[C_Philosophes/Hegel|Hegel]]** → la dialectique reprise et matérialisée
-- **[[C_Philosophes/Feuerbach|Feuerbach]]** → le bilan de 1886
-- **[[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Charles_Fourier|Fourier]], [[C_Philosophes/Robert_Owen|Owen]]** → les « utopistes » dépassés mais honorés
-- **Dühring** → l'adversaire réfuté
-- **Lénine** → l'héritier qui systématise à son tour
+- **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → collaboration, co-auteur, financeur, éditeur posthume
+- **Influence · [[C_Philosophes/Hegel|Hegel]]** → la dialectique reprise et matérialisée
+- **Continuité · [[C_Philosophes/Feuerbach|Feuerbach]]** → le bilan de 1886
+- **Opposition · [[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Charles_Fourier|Fourier]], [[C_Philosophes/Robert_Owen|Owen]]** → les « utopistes » dépassés mais honorés
+- **Opposition · Dühring** → l'adversaire réfuté
+- **Filiation · Lénine** → l'héritier qui systématise à son tour
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

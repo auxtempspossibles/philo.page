@@ -33,9 +33,9 @@
 > « L'homme est un être-pour-la-mort. »
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Husserl|Husserl]]** : Son maître, dont il radicalise la méthode pour passer de l'étude de la conscience à l'étude de l'Être.
-- **[[C_Philosophes/Sartre|Sartre]]** : Dialogue (souvent conflictuel) sur la liberté et l'engagement politique.
-- **[[C_Philosophes/Hannah_Arendt|Arendt]]** : Influence mutuelle sur les questions de la condition humaine et du politique.
+- **Filiation · [[C_Philosophes/Husserl|Husserl]]** : Son maître, dont il radicalise la méthode pour passer de l'étude de la conscience à l'étude de l'Être.
+- **Continuité · [[C_Philosophes/Sartre|Sartre]]** : Dialogue (souvent conflictuel) sur la liberté et l'engagement politique.
+- **Influence · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Influence mutuelle sur les questions de la condition humaine et du politique.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles

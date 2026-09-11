@@ -49,22 +49,22 @@
 > « J'ai voulu, en écrivant ce livre, brûler et semer. » — *Confessions d'un révolutionnaire*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Hegel|Hegel]]** → la dialectique, mais Proudhon refuse l'idéalisme
-- **[[C_Philosophes/Charles_Fourier|Fourier]]** → l'utopie socialiste
-- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel
-- **[[C_Philosophes/Karl_Marx|Marx]]** → l'adversaire (la *Misère de la philosophie*, 1847)
-- **[[C_Philosophes/Mikhail_Bakunin|Bakounine]]** → l'allié (l'anarchisme)
-- **[[C_Philosophes/Kant|Kant]]** → la justice
-- **Lénine** → *L'État et la Révolution* (1917) critique Proudhon
-- **Sorel** → l'action directe
-- **Tolstoï** → traducteur et lecteur
-- **Ernesto Guevara** → lecteur
-- **Pierre-Joseph Proudhon** → inspire la **gauche chrétienne**
-- **Léon XIII** → *Rerum Novarum* (1891) répond indirectement à Proudhon
-- **Spinelli, Rosselli** → le fédéralisme européen
-- **Hannah Arendt** → la critique de la domination
-- **Pierre Rosanvallon** → la critique du capitalisme et de l'État
-- **André Gorz** (Michael Löwy) → l'**autogestion**, l'**autonomie**
+- **Opposition · [[C_Philosophes/Hegel|Hegel]]** → la dialectique, mais Proudhon refuse l'idéalisme
+- **Continuité · [[C_Philosophes/Charles_Fourier|Fourier]]** → l'utopie socialiste
+- **Continuité · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel
+- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → l'adversaire (la *Misère de la philosophie*, 1847)
+- **Continuité · [[C_Philosophes/Mikhail_Bakunin|Bakounine]]** → l'allié (l'anarchisme)
+- **Influence · [[C_Philosophes/Kant|Kant]]** → la justice
+- **Opposition · Lénine** → *L'État et la Révolution* (1917) critique Proudhon
+- **Influence · Sorel** → l'action directe
+- **Continuité · Tolstoï** → traducteur et lecteur
+- **Continuité · Ernesto Guevara** → lecteur
+- **Influence · Pierre-Joseph Proudhon** → inspire la **gauche chrétienne**
+- **Opposition · Léon XIII** → *Rerum Novarum* (1891) répond indirectement à Proudhon
+- **Influence · Spinelli, Rosselli** → le fédéralisme européen
+- **Continuité · Hannah Arendt** → la critique de la domination
+- **Continuité · Pierre Rosanvallon** → la critique du capitalisme et de l'État
+- **Influence · André Gorz** (Michael Löwy) → l'**autogestion**, l'**autonomie**
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

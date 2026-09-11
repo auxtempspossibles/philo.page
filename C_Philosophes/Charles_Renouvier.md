@@ -35,12 +35,12 @@
 > « Uchronie : l'utopie dans l'histoire. » — sous-titre d'*Uchronie* (1876, histoire contrefactuelle)
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Kant|Kant]]** → le maître dont on garde la critique sans le noumène
-- **[[C_Philosophes/Comte|Comte]]** → l'adversaire positiviste
-- **Cousin** → l'éclectisme combattu
-- **Lequier** → la liberté qui se fait
-- **James** → le disciple américain inattendu
-- **Bergson** → voisin et rival sur la liberté et le temps
+- **Filiation · [[C_Philosophes/Kant|Kant]]** → le maître dont on garde la critique sans le noumène
+- **Opposition · [[C_Philosophes/Comte|Comte]]** → l'adversaire positiviste
+- **Opposition · Cousin** → l'éclectisme combattu
+- **Influence · Lequier** → la liberté qui se fait
+- **Filiation · James** → le disciple américain inattendu
+- **Opposition · Bergson** → voisin et rival sur la liberté et le temps
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (républicanisme, morale indépendante, école laïque)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

@@ -47,24 +47,24 @@
 > « La religion est le rêve de l'esprit humain. » — *L'Essence du christianisme*
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Hegel|Hegel]]** → le maître, puis l'adversaire
-- **Bruno Bauer** → la critique biblique
-- **D.F. Strauss** → la *Vie de Jésus*
-- **Ludwig Andreas Feuerbach** → le maître de Marx
-- **Max Stirner** → *L'Unique et sa propriété* (1844), critique de Feuerbach
-- **Bruno Bauer** → la critique de la religion
-- **Karl Marx** → l'héritier qui dépasse Feuerbach (les *Manuscrits de 1844*, les 11 thèses)
-- **Friedrich Engels** → *Ludwig Feuerbach et la fin de la philosophie classique allemande* (1886)
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → la « mort de Dieu »
-- **Freud** → *Totem et tabou* (1913), la projection
-- **Auguste Comte** → le matérialisme
-- **[[C_Philosophes/Diderot|Diderot]], [[C_Philosophes/Helvetius|Helvétius]], d'Holbach** → le matérialisme français
-- **Adorno, Horkheimer** → l'École de Francfort
-- **Herbert Marcuse** → *Raison et révolution* (1941)
-- **[[C_Philosophes/Sartre|Sartre]]** → *Saint Genet*
-- **Pierre Bayle** → la critique de la religion
-- **[[C_Philosophes/Hume|Hume]]** → la critique de la religion
-- **David Strauss** → la critique biblique
+- **Opposition · [[C_Philosophes/Hegel|Hegel]]** → le maître, puis l'adversaire
+- **Continuité · Bruno Bauer** → la critique biblique
+- **Continuité · D.F. Strauss** → la *Vie de Jésus*
+- **Filiation · Ludwig Andreas Feuerbach** → le maître de Marx
+- **Opposition · Max Stirner** → *L'Unique et sa propriété* (1844), critique de Feuerbach
+- **Continuité · Bruno Bauer** → la critique de la religion
+- **Filiation · Karl Marx** → l'héritier qui dépasse Feuerbach (les *Manuscrits de 1844*, les 11 thèses)
+- **Continuité · Friedrich Engels** → *Ludwig Feuerbach et la fin de la philosophie classique allemande* (1886)
+- **Influence · [[C_Philosophes/Nietzsche|Nietzsche]]** → la « mort de Dieu »
+- **Influence · Freud** → *Totem et tabou* (1913), la projection
+- **Continuité · Auguste Comte** → le matérialisme
+- **Filiation · [[C_Philosophes/Diderot|Diderot]], [[C_Philosophes/Helvetius|Helvétius]], d'Holbach** → le matérialisme français
+- **Continuité · Adorno, Horkheimer** → l'École de Francfort
+- **Continuité · Herbert Marcuse** → *Raison et révolution* (1941)
+- **Continuité · [[C_Philosophes/Sartre|Sartre]]** → *Saint Genet*
+- **Continuité · Pierre Bayle** → la critique de la religion
+- **Continuité · [[C_Philosophes/Hume|Hume]]** → la critique de la religion
+- **Continuité · David Strauss** → la critique biblique
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

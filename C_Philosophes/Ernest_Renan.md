@@ -36,11 +36,11 @@
 > « L'existence d'une nation est un plébiscite de tous les jours. » — *Qu'est-ce qu'une nation ?* (1882)
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Comte|Comte]]** → le positivisme, sans la religion de l'Humanité
-- **Strauss, [[C_Philosophes/Feuerbach|Feuerbach]]** → la critique allemande de la religion
-- **[[C_Philosophes/Taine|Taine]]** → l'autre pilier du positivisme français
-- **[[C_Philosophes/John_Stuart_Mill|Mill]]** → le libéralisme (Renan lit Mill)
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → lecteur admiratif puis critique (le « dilettantisme » parisien)
+- **Influence · [[C_Philosophes/Comte|Comte]]** → le positivisme, sans la religion de l'Humanité
+- **Influence · Strauss, [[C_Philosophes/Feuerbach|Feuerbach]]** → la critique allemande de la religion
+- **Continuité · [[C_Philosophes/Taine|Taine]]** → l'autre pilier du positivisme français
+- **Influence · [[C_Philosophes/John_Stuart_Mill|Mill]]** → le libéralisme (Renan lit Mill)
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → lecteur admiratif puis critique (le « dilettantisme » parisien)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles

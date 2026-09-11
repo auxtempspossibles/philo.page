@@ -33,8 +33,8 @@
 > « Le savoir est le pouvoir qui se déguise en vérité. »
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Hannah_Arendt|Arendt]]** : Dialogue sur la nature du pouvoir (politique vs domination).
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** : Héritier de la méthode généalogique pour déconstruire les valeurs.
+- **Continuité · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Dialogue sur la nature du pouvoir (politique vs domination).
+- **Filiation · [[C_Philosophes/Nietzsche|Nietzsche]]** : Héritier de la méthode généalogique pour déconstruire les valeurs.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles

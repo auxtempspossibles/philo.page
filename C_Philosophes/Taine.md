@@ -52,27 +52,27 @@
 > « La Révolution est un bloc. » — déclaration souvent citée (mais inexacte — Taine dit plutôt le contraire, dans *Les Origines*)
 
 ## Liens avec d'autres philosophes
-- **[[C_Philosophes/Comte|Comte]]** → le positivisme
-- **[[C_Philosophes/Herbert_Spencer|Spencer]]** → l'évolutionnisme
-- **[[C_Philosophes/John_Stuart_Mill|Mill]]** → la logique inductive
-- **Cousin** → l'adversaire (l'éclectisme)
-- **Cuvier** → l'anatomie comparée
-- **Buffon** → l'histoire naturelle
-- **[[C_Philosophes/Hegel|Hegel]]** → l'histoire
-- **[[C_Philosophes/Montesquieu|Montesquieu]]** → le climat, l'esprit des lois
-- **Flaubert** → l'amitié, la correspondance
-- **Zola** → le naturalisme
-- **Brunetière** → la critique scientifique
-- **Lanson** → la méthode d'histoire littéraire
-- **Durkheim** → la sociologie
-- **Lucien Febvre, Marc Bloch** → l'École des Annales
-- **Pierre Bourdieu** → l'**habitus**
-- **Michel Foucault** → les formations discursives
-- **Lévi-Strauss** → l'anthropologie structurale
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → la critique de l'histoire positiviste (la « momification » de l'histoire)
-- **Dilthey** → l'**erleben**, la *Geisteswissenschaften*
-- **Bachelard** → la critique de l'expérience première
-- **Raymond Williams** → la sociologie de la culture
+- **Influence · [[C_Philosophes/Comte|Comte]]** → le positivisme
+- **Influence · [[C_Philosophes/Herbert_Spencer|Spencer]]** → l'évolutionnisme
+- **Influence · [[C_Philosophes/John_Stuart_Mill|Mill]]** → la logique inductive
+- **Opposition · Cousin** → l'adversaire (l'éclectisme)
+- **Influence · Cuvier** → l'anatomie comparée
+- **Influence · Buffon** → l'histoire naturelle
+- **Influence · [[C_Philosophes/Hegel|Hegel]]** → l'histoire
+- **Influence · [[C_Philosophes/Montesquieu|Montesquieu]]** → le climat, l'esprit des lois
+- **Continuité · Flaubert** → l'amitié, la correspondance
+- **Continuité · Zola** → le naturalisme
+- **Continuité · Brunetière** → la critique scientifique
+- **Continuité · Lanson** → la méthode d'histoire littéraire
+- **Continuité · Durkheim** → la sociologie
+- **Continuité · Lucien Febvre, Marc Bloch** → l'École des Annales
+- **Influence · Pierre Bourdieu** → l'**habitus**
+- **Influence · Michel Foucault** → les formations discursives
+- **Continuité · Lévi-Strauss** → l'anthropologie structurale
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → la critique de l'histoire positiviste (la « momification » de l'histoire)
+- **Continuité · Dilthey** → l'**erleben**, la *Geisteswissenschaften*
+- **Continuité · Bachelard** → la critique de l'expérience première
+- **Continuité · Raymond Williams** → la sociologie de la culture
 
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

@@ -52,23 +52,23 @@
 > « Les femmes ne sont pas seulement des épouses, mais des êtres humains. » — *De l'assujettissement des femmes*
 
 ## Liens avec d'autres philosophes
-- **Bentham** → le maître, l'utilitarisme quantitatif ; Mill le complète
-- **[[C_Philosophes/Hume|Hume]]** → l'empirisme, la logique inductive
-- **James Mill** → le père, l'éducation utilitariste
-- **[[C_Philosophes/Comte|Comte]]** → le positivisme ; Mill le critique (au profit de l'utilitarisme)
-- **[[C_Philosophes/Tocqueville|Tocqueville]]** → la tyrannie de la majorité, l'égalité
-- **[[C_Philosophes/Saint_Simon|Saint-Simon]]** → la réorganisation industrielle de la société
-- **Herbert Spencer** → l'évolutionnisme
-- **[[C_Philosophes/Herbert_Spencer|Spencer]], Sidgwick, Moore** → les successeurs utilitaristes
-- **Keynes, Hayek** → l'économie politique
-- **Hayek, Berlin, [[C_Philosophes/Rawls|Rawls]]** → le libéralisme politique du XXe
-- **[[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → la deuxième vague du féminisme
-- **[[C_Philosophes/Nietzsche|Nietzsche]]** → critique de Mill (la morale utilitariste est « l'idéologie du dernier homme »)
-- **Isaiah Berlin** → la distinction liberté positive / négative
-- **Peter Singer, Derek Parfit** → l'utilitarisme contemporain
-- **Cercle de Vienne** → le néopositivisme hérite de la logique de Mill
-- **Dewey** → le pragmatisme
-- **[[C_Philosophes/Sartre|Sartre]]** → Mill est l'un des modèles du libéralisme
+- **Filiation · Bentham** → le maître, l'utilitarisme quantitatif ; Mill le complète
+- **Influence · [[C_Philosophes/Hume|Hume]]** → l'empirisme, la logique inductive
+- **Filiation · James Mill** → le père, l'éducation utilitariste
+- **Opposition · [[C_Philosophes/Comte|Comte]]** → le positivisme ; Mill le critique (au profit de l'utilitarisme)
+- **Influence · [[C_Philosophes/Tocqueville|Tocqueville]]** → la tyrannie de la majorité, l'égalité
+- **Influence · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → la réorganisation industrielle de la société
+- **Influence · Herbert Spencer** → l'évolutionnisme
+- **Filiation · [[C_Philosophes/Herbert_Spencer|Spencer]], Sidgwick, Moore** → les successeurs utilitaristes
+- **Continuité · Keynes, Hayek** → l'économie politique
+- **Continuité · Hayek, Berlin, [[C_Philosophes/Rawls|Rawls]]** → le libéralisme politique du XXe
+- **Continuité · [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → la deuxième vague du féminisme
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → critique de Mill (la morale utilitariste est « l'idéologie du dernier homme »)
+- **Influence · Isaiah Berlin** → la distinction liberté positive / négative
+- **Filiation · Peter Singer, Derek Parfit** → l'utilitarisme contemporain
+- **Filiation · Cercle de Vienne** → le néopositivisme hérite de la logique de Mill
+- **Continuité · Dewey** → le pragmatisme
+- **Continuité · [[C_Philosophes/Sartre|Sartre]]** → Mill est l'un des modèles du libéralisme
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
