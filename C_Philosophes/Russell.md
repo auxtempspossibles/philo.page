@@ -35,6 +35,7 @@
 - **Filiation · [[C_Philosophes/Wittgenstein|Wittgenstein]]** : Il a découvert le génie de Wittgenstein et l'a soutenu, bien que leurs approches divergent.
 - **Influence · Frege** : La base logique sur laquelle Russell a construit ses travaux.
 
+- **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Russell est le pilètre de la rigueur logique appliquée à la philosophie. Il veut que la pensée soit aussi précise qu'une équation.

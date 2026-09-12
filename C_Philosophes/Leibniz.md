@@ -63,6 +63,7 @@
 - **Filiation · Whitehead** → la *process philosophy* est une forme de néo-leibnizianisme
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Leibniz est **le plus grand intellectuel** de son siècle (avec Newton). Il a fondé (ou co-fondé) :
