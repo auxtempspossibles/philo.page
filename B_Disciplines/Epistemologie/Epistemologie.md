@@ -1,0 +1,39 @@
+# L'épistémologie (discipline)
+
+> **Note de discipline** — carrefour transversal : connaissance, vérité, croyance, justification…
+> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+> les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
+
+## La question
+
+Qu'est-ce que la connaissance — et comment la distinguer de la croyance ? Ce que je peux légitimement
+affirmer doit-il reposer sur la raison, sur l'expérience, ou sur les deux ? Et surtout : jusqu'où
+ma connaissance atteint-elle le réel, s'arrêtant parfois à l'apparence ?
+
+## L'Antiquité : la connaissance comme retour de soi
+
+- [[C_Philosophes/Socrate|Socrate]] : le point de départ de toute épistémologie — « je sais que je ne rien » n'est pas une modestie, mais une méthode : reconnaître son ignorance comme condition de savoir. La **maïutique** (faire naître le savoir dans l'âme), l'**examen de vie**, l'**intellectualisme moral** (la vertu est connaissance). Sa dialectique, reprise par Platon, monte du savoir vers le vrai (cf. *dialectique*).
+
+## La Modernité : le tournant épistémologique
+
+- [[C_Philosophes/Descartes|Descartes]] : fondateur de l'épistémologie moderne — le **doute méthodique** jusqu'au cogito, les quatre règles du *Discours de la Méthode*, un idéal de rationnel de science certaine.
+- [[C_Philosophes/John_Locke|Locke]] : contrepole empiriste — l'esprit comme **tabula rasa**, toute connaissance venue des sens ; distinction première/seconde des qualités.
+- [[C_Philosophes/George_Berkeley|Berkeley]] : radicalise l'empirisme — être, c'est être perçu (`esse est percipi`) ; refus d'une matière invisible derrière les idées.
+- [[C_Philosophes/Condillac|Condillac]] : empirisme sensiste jusqu'au bout — toute pensée réduite à la transformation des sensations (la statue).
+- [[C_Philosophes/Hume|Hume]] : l'empirisme dans ses limites — l'habitude, non la raison, pour l'induction et la causalité ; ce que le savoir peut réellement promettre.
+- **Synthèse critique** — [[C_Philosophes/Kant|Kant]] : dépassement de la dispute rationalisme/empirisme ; la connaissance vient de l'expérience mais n'y reste pas (formes a priori de sensibilité, catégories de l'entendement) ; bornes entre phénomène connaissable et noumène pensable (*Critique de la Raison pure*).
+
+## Les âges des sciences : une connaissance qui progresse
+
+- [[C_Philosophes/D_Alembert|D'Alembert]] : diffuser le savoir comme entreprise collective — préface de l'*Encyclopédie*, foi dans l'esprit scientifique et son usage social.
+- [[C_Philosophes/Comte|Comte]] : le **positivisme** — loi des trois états (théologique, métaphysique, positif) ; la connaissance véritable n'interroge plus les causes mais les lois.
+- [[C_Philosophes/Charles_Sanders_Peirce|Peirce]] : le **pragmatisme** et l'abduction comme logique de la recherche ; le savoir comme enquête d'une communauté qui se corrige.
+- Voisin — [[C_Philosophes/Pascal|Pascal]] : l'autre voie épistémologique — distinguer les « esprits de géométrie » et « de finesse », et savoir croire sans prouver (le pari) où la raison ne suffit pas.
+
+## Voir aussi
+
+- Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]]
+- Concepts : [[../../E_Concepts/Maieutique/Maieutique|Maïutique]] · [[../../E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[../../E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[../../E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[../../E_Concepts/Dialectique/Dialectique|Dialectique]] · [[../../E_Concepts/Progres/Progres|Progrès]]
+
+---
+*Créée le : 2026-09-12*

@@ -41,6 +41,7 @@
 - **Filiation · Dewey, Royce** → les héritiers américains
 - **Continuité · Saussure** → l'autre fondateur de la sémiologie (voie européenne)
 
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter : logique des relatifs, diagrammes existentiels]

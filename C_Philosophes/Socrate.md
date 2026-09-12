@@ -36,6 +36,7 @@
 > « Connais-toi toi-même. » — (inscription au temple de Delphes, reprise par Socrate)
 
 ## Liens avec d'autres philosophes
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
 - **Filiation · [[C_Philosophes/Platon|Platon]]** — Dans les dialogues jeunes (Apologie, Criton, Euthyphron), Socrate est le protagoniste. Dans les dialogues matures (La République, Le Banquet), Platon développe ses propres idées sous le masque de Socrate. La « question socratique » : dans quelle mesure Platon trahit-il le vrai Socrate ?
 - **Opposition · Les Sophistes** — Socrate s'oppose aux sophistes : eux enseignent pour de l'argent, cherchent à convaincre (non pas à trouver la vérité) ; Socrate est gratuit et cherche la vérité.

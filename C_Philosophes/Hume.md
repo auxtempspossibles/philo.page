@@ -43,6 +43,7 @@
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** — La philosophie analytique reprend l'empirisme de Hume : les limites du langage sont les limites du monde.
 - **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** — Partage le scepticisme face à la raison et l'importance des affects, mais Nietzsche va plus loin dans sa critique.
 
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - Le **problème de l'induction** est l'un des problèmes non résolus les plus importants en épistémologie : comment justifier la science si l'induction n'est pas rationnellement fondée ?

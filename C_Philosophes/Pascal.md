@@ -57,6 +57,7 @@
 - **Filiation · Joseph de Maistre** → janséniste politique.
 - **Continuité · [[C_Philosophes/Hume|Hume]]** → le pari pascalien est une anticipation du **problème de l'induction** (comment justifier un raisonnement sans preuve ?).
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles

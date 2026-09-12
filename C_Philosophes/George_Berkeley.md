@@ -38,6 +38,7 @@
 - **Influence · [[C_Philosophes/Hume|Hume]]** → influence sur l'empirisme radical
 - **Influence · [[C_Philosophes/Kant|Kant]]** → influence sur la critique de la connaissance
 
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 [à compléter : rapport entre Berkeley et les sciences cognitives contemporaines, lien avec le solipsisme]

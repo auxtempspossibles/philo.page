@@ -59,6 +59,7 @@
 - **Filiation · Pavlov, Watson** → le béhaviorisme est un néo-condillacisme
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → la philosophie du langage ordinaire (langage d'action)
 
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Condillac est **le grand pédagogue** des Lumières : son *Cours d'études pour l'instruction du Prince de Parme* (24 volumes) est l'une des **sommes pédagogiques** les plus importantes du XVIIIe siècle. Il y montre comment on doit procéder pour instruire un jeune prince : aller du simple au complexe, de l'observation à l'abstraction, du concret à l'abstrait. C'est la méthode condillacienne.

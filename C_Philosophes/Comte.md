@@ -68,6 +68,7 @@
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 ## Notes personnelles

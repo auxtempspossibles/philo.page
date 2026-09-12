@@ -42,6 +42,7 @@
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → « L'ego pensant » n'est pas une substance mais une unité transcendante de la conscience.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
 
+- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - Le **Discours de la Méthode** est écrit en français (et non en latin) — choix délibéré pour rendre la philosophie accessible.
