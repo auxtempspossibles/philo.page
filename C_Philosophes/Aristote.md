@@ -46,6 +46,7 @@
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
 
+- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
 - **Juste_milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste_milieu]].

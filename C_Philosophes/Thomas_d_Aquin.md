@@ -40,6 +40,7 @@
 - **Opposition · Thomas d'Aquin** ↔ **[[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]]** → la grande fracture du Moyen Âge tardif : foi/raison harmony vs séparation
 - **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]].
 
+- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
 ## Notes personnelles
 [à compléter : rapport entre loi naturelle et droits humains, influence sur la pensée politique catholique sociale]

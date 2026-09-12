@@ -37,6 +37,7 @@
 - **Continuité · [[C_Philosophes/Sartre|Sartre]]** : Dialogue (souvent conflictuel) sur la liberté et l'engagement politique.
 - **Influence · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Influence mutuelle sur les questions de la condition humaine et du politique.
 
+- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - La pensée de Heidegger est une rupture : il ne veut pas décrire des objets, mais comprendre le "mystère" de l'être.

@@ -42,6 +42,7 @@
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → source centrale — Plotin se veut le lecteur authentique de Platon, notamment du *Parménide* et du livre VII de la *République*.
 - **Influence · [[C_Philosophes/Aristote|Aristote]]** → intégré dans le système plotinien (notamment la *Métaphysique*) mais subordonné à Platon.
 - **Filiation · Ammonios Saccas** → son maître qui lui ouvrit la voie du néoplatonisme.
+- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Filiation · Porphyre** → disciple direct, éditeur des *Ennéades*, transmetteur de la doctrine.
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → le plus grand lecteur latin de Plotin ; de nombreux concepts plotiniens se retrouvent chez Augustin (lumière, descente/retour de l'âme, péché comme privation).
 - **Filiation · Proclus** → le développe en système (« le Diadoque », celui qui reçoit la succession).

@@ -42,6 +42,7 @@
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]].
 
 - **Courant** → [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]].
+- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
 ## Notes personnelles
 [à compléter : rapport entre augustinisme et existentialisme chrétien, influence sur la philosophie de l'histoire]

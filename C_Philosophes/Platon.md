@@ -44,6 +44,7 @@
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Le voit comme le grand ennemi de la vie, responsable de 2000 ans de « décadence » par sa dévalorisation du monde sensible.
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
+- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
 - **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].

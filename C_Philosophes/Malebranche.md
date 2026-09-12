@@ -56,6 +56,7 @@
 - **Opposition · [[C_Philosophes/Leibniz|Leibniz]]** → répond à Malebranche avec l'harmonie préétablie
 - **Continuité · [[C_Philosophes/Vico|Vico]]** → reprend l'occasionalisme dans la *Scienza Nuova*
 
+- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Malebranche est **le plus grand métaphysicien** du Grand Siècle (après Descartes). Sa *Recherche de la vérité* est l'un des grands livres de la philosophie française, et a eu une influence énorme au XVIIe et au XVIIIe siècle. Il a été **très lu** par Berkeley et Hume — c'est-à-dire par les **deux plus grands empiristes**. La thèse de la vision en Dieu est à la racine de l'**idéalisme britannique** et du **matérialisme français** à la fois.
