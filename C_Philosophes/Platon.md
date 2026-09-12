@@ -37,6 +37,7 @@
 > « Ne souille pas ton corps par la luxure, car c'est le vase de ta vie. » — (attribué)
 
 ## Liens avec d'autres philosophes
+- **Esthetique** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
 - **Filiation · [[C_Philosophes/Socrate|Socrate]]** → Maître de Platon. Dans les dialogues jeunes, c'est Socrate le protagoniste ; dans les dialogues matures, Platon développe ses propres idées sous le masque de Socrate.
 - **Filiation · [[C_Philosophes/Aristote|Aristote]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes (problème de la séparation). « Platon m'est cher, mais la vérité l'est plus. »

@@ -51,6 +51,7 @@
 - **Tathandlung** → [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]].
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Esthetique** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - La **Critique de la Raison pure** est l'un des livres les plus difficiles jamais écrits en philosophie. Kant utilise un langage technique (transcendantal, a priori, synthétique) qu'il faut apprendre.
