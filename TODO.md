@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-11**
+> Dernière mise à jour : **2026-09-12**
 
 ## 🎯 Objectif du projet
 
@@ -31,7 +31,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `A_Grege_Traditions/Indienne` | 🟡 1 fiche (Siddhartha_Gautama) |
 | `A_Grege_Traditions/Africaine` | ⬔ **Vide** |
 | `A_Grege_Traditions/Moyen_Orientale` | ⬔ **Vide** |
-| `B_Disciplines/` (9 dossiers) | 🟡 2/9 remplies (`Philosophie_Politique`, `Existentialisme`) ; 7 vides |
+| `B_Disciplines/` (9 dossiers) | ✅ **9/9 remplies** : 2 historiques + **7 fiches-matières créées** (Phase 2) |
 | `D_Oeuvres/` (par livre) | ⬔ **Vide** |
 | `E_Concepts/` | ✅ **29 concepts** (4 + 25 issus du wiki Karpathy, Phase 5) |
 | `F_Auteurs_Contemporains/` | ⬔ **Vide** |
@@ -46,15 +46,13 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Phase 2 — Disciplines** : créer les **7 fiches-matières** encore vides de `B_Disciplines/`
-> (`Metaphysique`, `Epistemologie`, `Ethique`, `Logique`, `Esthetique`, `Philosophie_de_lEsprit`,
-> `Phenomenologie`), chacune ancrée sur les penseurs **déjà fichés** (pas de nouveau penseur) et
-> reliée **bidirectionnellement** (fiche-matière → penseurs, penseur → fiche-matière, format
-> `[[B_Disciplines/<Dossier>/<Dossier>|<Dossier>]]` + ligne retour `- **<Dossier>** → …`).
-> C'est le hub qui débloque la suite : un lien concept/discipline n'est légitime que si le hub
-> cite le penseur (39/83 fiches seulement en ont un aujourd'hui).
-> La **Phase 1 est terminée** (`071415b`, `6b6cb06`, `c8b151a`, `a45cf1c`, `f342281`, `f37805d`) :
-> 83/83 fiches reliées à au moins un hub, 648 relations typées, aucune fiche sous 2 liens sortants.
+> **Phase 3 — Œuvres fondatrices** : lancer `D_Oeuvres/` (actuellement **vide**) avec les
+> **6 œuvres fondatrices** listées ci-dessous. Un sous-dossier par œuvre, nommé sans accents ;
+> la fiche relie auteur (→ `C_Philosophes/`), période (→ `0X_`), concepts (→ `E_Concepts/`),
+> et **réciproquement** (retour dans la fiche penseur, comme pour les hubs).
+> La **Phase 2 est terminée** (`7caa683`, `4a80175`, `c414bc2`, `35515d4`, `574ec61`, `3c5de15`,
+> `6de7978`, `878ca72`) : 7 fiches-matières, **50 retours bidirectionnels**, 22 liens concepts,
+> 0 lien cassé.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
@@ -75,18 +73,19 @@ le travail à plus haut rendu, sur du contenu déjà écrit.
 - **Limite assumée, à lever en Phase 2** : un lien concept/discipline n'est posé que si le hub cite le penseur — **39/83 fiches** en ont un. Le reste (46 fiches) n'a qu'un lien de période/courant : c'est le vivier des 7 fiches-matières à créer.
 - **Règle** : un lien = bidirectionnel pour les hubs (concepts, disciplines, périodes). **Entre penseurs, l'asymétrie est assumée** (décision utilisateur du 2026-09-11) : une relation d'influence ou de réception n'a pas toujours de contrepartie chez l'autre, et l'inventer serait écrire de l'histoire fausse.
 
-### Phase 2 — Disciplines (7 fiches-matières)
-Fiches de synthèse dans `B_Disciplines/`, chacune ancrée sur les penseurs déjà fichés (pas de
-création de nouveaux penseurs) :
-- [ ] `Metaphysique/` — Être, réalité, causalité (Platon → Leibniz → Heidegger)
-- [ ] `Epistemologie/` — Connaissance, vérité, croyance (Descartes, Locke, Kant, Popper)
-- [ ] `Ethique/` — Morale, bien, vertu (Aristote, Kant, Mill, Nietzsche, Levinas)
-- [ ] `Logique/` — Raisonnement, validité (Aristote, Leibniz, Frege/Russell/Wittgenstein)
-- [ ] `Esthetique/` — Beauté, art, jugement (Platon, Kant, Hegel, Nietzsche)
-- [ ] `Philosophie_de_lEsprit/` — Conscience, mental, corps (Descartes, Brentano, Husserl, Ryle)
-- [ ] `Phenomenologie/` — Conscience, perception, intentionnalité (Husserl, Heidegger, Merleau-Ponty, Sartre)
-- Format : fiche-matière (définition, questions centrales, courants, penseurs liés → `C_Philosophes/`, concepts liés → `E_Concepts/`).
-- Ces fiches sont le **hub** du maillage penseurs↔matières.
+### Phase 2 — Disciplines (7 fiches-matières) ✅ FAIT
+Fiches de synthèse dans `B_Disciplines/`, chacune ancrée sur les penseurs déjà fichés (aucun
+nouveau penseur créé) :
+- [x] `Metaphysique/` — Être, substance, causalité (Platon, Aristote, Plotin, Augustin, Anselme, Thomas d'Aquin, Spinoza, Leibniz, Malebranche, Heidegger) — 10 penseurs
+- [x] `Epistemologie/` — Connaissance, vérité, croyance (Socrate, Descartes, Locke, Berkeley, Condillac, Hume, Kant, d'Alembert, Comte, Peirce, Pascal) — 11 penseurs (Popper non fiché → exclu)
+- [x] `Ethique/` — Morale, bien, vertu (Aristote, Kant, Mill, Nietzsche, Spinoza, Hobbes, Rousseau, Pascal, Kierkegaard, Thomas d'Aquin, Augustin) — 11 penseurs (Levinas non fiché → exclu)
+- [x] `Logique/` — Raisonnement, validité (Aristote, Leibniz, Hegel, Russell, Wittgenstein) — 5 penseurs (Frege non fiché → exclu)
+- [x] `Esthetique/` — Beauté, art, jugement (Platon, Kant, Schopenhauer, Hegel, Nietzsche) — 5 penseurs
+- [x] `Philosophie_de_lEsprit/` — Conscience, mental, corps (Descartes, Spinoza, Brentano, Husserl, William James) — 5 penseurs (Ryle non fiché → exclu)
+- [x] `Phenomenologie/` — Phénomène, perception, intentionnalité (Husserl, Heidegger, Merleau-Ponty, Sartre) — 4 penseurs
+- Format : fiche-matière (question centrale, courants, penseurs liés → `C_Philosophes/`, concepts liés → `E_Concepts/`).
+- **Métrique** : 50 liens sortants vers `C_Philosophes/` (tous avec retour bidirectionnel dans la fiche penseur), 22 liens concepts ; vérification automatisée : **0 lien cassé, 0 fuite `wiki/`**.
+- **Note** : les retours bidirectionnels ne sont posés que sur les fiches **penseurs** (hub = discipline↔penseur). Les liens vers `E_Concepts/` depuis « Voir aussi » sont des références unidirectionnelles vers des fiches existantes (comme `Substance_ousia`, qui ne renvoie pas vers `Metaphysique`).
 
 ### Phase 3 — Œuvres fondatrices (lancer `D_Oeuvres/`)
 Un sous-dossier par œuvre ; la fiche œuvre relie auteur (→ `C_Philosophes/`), période (→ `0X_`),
