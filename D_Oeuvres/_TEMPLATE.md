@@ -32,10 +32,10 @@ Supprimer la section si l'œuvre est un article/essai sans plan notable.]
 
 ## Voir aussi
 
-- Auteur : [[../../C_Philosophes/<Auteur>|<Auteur>]]
-- Période : [[../../0X_<Periode>/periode|<Période>]]
-- Concepts : [[../../E_Concepts/<Concept>/<Concept>|<Concept>]] · [[../../E_Concepts/<Concept2>/<Concept2>|<Concept2>]]
-- Disciplines : [[../../B_Disciplines/<Dossier>/<Dossier>|<Dossier>]] (si pertinent)
+- Auteur : [[C_Philosophes/<Auteur>|<Auteur>]]
+- Période : [[0X_<Periode>/periode|<Période>]]
+- Concepts : [[E_Concepts/<Concept>/<Concept>|<Concept>]] · [[E_Concepts/<Concept2>/<Concept2>|<Concept2>]]
+- Disciplines : [[B_Disciplines/<Dossier>/<Dossier>|<Dossier>]] (si pertinent)
 
 ---
 *Créée le : [date]*

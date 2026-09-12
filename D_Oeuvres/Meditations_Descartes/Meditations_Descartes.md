@@ -34,10 +34,10 @@ L'œuvre fonde l'épistémologie moderne et le problème corps-âme ; elle ouvre
 
 ## Voir aussi
 
-- Auteur : [[../../C_Philosophes/Descartes|Descartes]]
-- Période : [[../../04_Modernite/periode|Modernité]]
-- Concepts : [[../../E_Concepts/Dialectique/Dialectique|Dialectique]]
-- Disciplines : [[../../B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[../../B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]]
+- Auteur : [[C_Philosophes/Descartes|Descartes]]
+- Période : [[04_Modernite/periode|Modernité]]
+- Concepts : [[E_Concepts/Dialectique/Dialectique|Dialectique]]
+- Disciplines : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]]
 
 ---
 *Créée le : 2026-09-12*
