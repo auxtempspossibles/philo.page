@@ -12,3 +12,7 @@
 .obsidian/
 .opencode/
 copilot/copilot-conversations/
+
+# Python
+__pycache__/
+*.pyc

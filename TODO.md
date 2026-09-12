@@ -111,10 +111,13 @@ la fiche penseur, à côté des autres hubs :
 
 **Vérification avant de committer** :
 ```bash
-python3 scripts/verify_links.py          # tout le dépôt : doit afficher « LIENS CASSÉS : AUCUN »
-python3 scripts/verify_links.py D_Oeuvres   # ciblé sur la phase en cours
+python3 scripts/verify_links.py                    # liens : doit afficher « LIENS CASSÉS : AUCUN »
+python3 scripts/verify_links.py --bidirectional D_Oeuvres   # + retours penseurs sur la phase en cours
 ```
-Le script gère les deux conventions de liens (racine + relatifs) ; le lancer **avant chaque commit**.
+Le script gère les deux conventions de liens (racine + relatifs). Avec `--bidirectional`, il exige
+que **toute fiche non-penseur (œuvre, discipline, période) qui cite un penseur ait son retour dans
+la fiche penseur** ; il ne signale pas l'asymétrie penseur↔penseur (voulue) ni les liens « Voir aussi »
+vers concepts/disciplines (unidirectionnels). Cibler un dossier restreint le rapport à ce périmètre.
 
 > ⚠️ **Piège période/antiquité** : il n'existe **pas** de `01_Antiquite/periode.md`. Pour les œuvres
 > de l'Antiquité (Platon, Aristote), la fiche réelle est

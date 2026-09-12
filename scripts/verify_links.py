@@ -1,11 +1,20 @@
 #!/usr/bin/env python3
 """
 Vérificateur de liens pour la base Philo.
+
 Gère les DEUX conventions de liens utilisées dans le dépôt :
-  1) wiki-racine  : [[C_Philosophes/Platon|Platon]]        -> résolu depuis la racine du dépôt
-  2) chemin relatif : [[../../E_Concepts/X/X|X]]          -> résolu depuis le fichier source
-Usage: python3 scripts/verify_links.py [chemins ou dossiers...]
-Sans argument : vérifie tout le dépôt (dossiers 0X_, A_-F_ et C_Philosophes).
+  1) wiki-racine   : [[C_Philosophes/Platon|Platon]]   -> résolu depuis la racine du dépôt
+  2) chemin relatif : [[../../E_Concepts/X/X|X]]       -> résolu depuis le fichier source
+
+Contrôles :
+  - liens cassés ([...] dont la cible n'existe pas)
+  - fuites `wiki/` (hors arborescence)
+  - bidirectionnalité des HUBS (option --bidirectional) :
+    tout lien vers un hub (C_Philosophes, B_Disciplines, E_Concepts, D_Oeuvres, 0X_/periode)
+    doit avoir sa réciproque. L'asymétrie entre penseurs n'est PAS signalée (règle du projet).
+
+Usage:
+  python3 scripts/verify_links.py [--bidirectional] [chemins ou dossiers...]
 """
 import os, re, sys
 
@@ -14,30 +23,46 @@ ROOTS = ["01_Antiquite","02_Moyen_Age","03_Renaissance","04_Modernite","05_XIXe_
          "06_Xxe_Siecle","07_Contemporain","A_Grege_Traditions","B_Disciplines",
          "C_Philosophes","D_Oeuvres","E_Concepts","F_Auteurs_Contemporains"]
 
+# Dossiers considérés comme des HUBS : leurs liens doivent être réciproques.
+HUB_DIRS = ("C_Philosophes", "B_Disciplines", "E_Concepts", "D_Oeuvres")
+# Fiches de période (ex. 04_Modernite/periode.md) : hubs au même titre.
+PERIOD_RE = re.compile(r'^0\d_[^/]+/periode$')
+
+
 def link_targets(text):
     """Extrait les cibles [[...]] (ignore le libellé après |, tolère \\| et chemins relatifs)."""
     out = []
     for m in re.finditer(r'\[\[(.*?)\]\]', text):
         inner = m.group(1)
         path = inner.split('|')[0].strip().rstrip('\\').strip()
-        # ignore les liens externes / fichiers non-md de note
-        if path.startswith(("http://","https://")) or not path:
+        if path.startswith(("http://", "https://")) or not path:
             continue
         out.append(path)
     return out
 
+
 def resolves(path, from_dir):
-    """Teste résolution wiki-racine PUIS chemin relatif. Renvoie le chemin trouvé ou None."""
+    """Teste résolution wiki-racine PUIS chemin relatif. Renvoie le chemin réel (.md) ou None."""
     candidates = []
-    # 1) wiki-racine (chemin donné tel quel depuis la racine)
-    if not path.startswith((".","/")):
+    if not path.startswith((".", "/")):
         candidates.append(os.path.join(ROOT, path))
-    # 2) chemin relatif au fichier source
     candidates.append(os.path.normpath(os.path.join(from_dir, path)))
     for c in candidates:
-        if os.path.isfile(c) or os.path.isfile(c + ".md"):
-            return c
+        if os.path.isfile(c):
+            return os.path.relpath(c, ROOT)
+        if os.path.isfile(c + ".md"):
+            return os.path.relpath(c + ".md", ROOT)
     return None
+
+
+def is_hub(rel):
+    """rel = chemin relatif d'un fichier .md. Renvoie True si c'est une fiche-hub."""
+    parts = rel.replace(os.sep, "/").split("/")
+    if parts[0] in HUB_DIRS:
+        return True
+    stem = rel[:-3] if rel.endswith(".md") else rel
+    return bool(PERIOD_RE.match(stem.replace(os.sep, "/")))
+
 
 def collect_md(paths):
     files = []
@@ -45,33 +70,91 @@ def collect_md(paths):
         p = p if os.path.isabs(p) else os.path.join(ROOT, p)
         if os.path.isdir(p):
             for r, _, fs in os.walk(p):
+                if ".git" in r:
+                    continue
                 files += [os.path.join(r, f) for f in fs
                           if f.endswith(".md") and f != "_TEMPLATE.md"]
         elif os.path.isfile(p):
             files.append(p)
     return sorted(set(files))
 
-def main(args):
-    targets = args if args else ROOTS
-    files = collect_md(targets)
-    broken, leaks, total = [], [], 0
+
+def build_graph(files):
+    """Renvoie (arêtes, cassés, fuites, total). arêtes = {(source, cible): [chemins bruts]}"""
+    edges, broken, leaks, total = {}, [], [], 0
     for f in files:
+        rel_src = os.path.relpath(f, ROOT)
         text = open(f, encoding="utf-8").read()
         for path in link_targets(text):
             total += 1
             if "wiki/" in path:
-                leaks.append((f, path))
-            if resolves(path, os.path.dirname(f)) is None:
-                broken.append((os.path.relpath(f, ROOT), path))
+                leaks.append((rel_src, path))
+            rel_dst = resolves(path, os.path.dirname(f))
+            if rel_dst is None:
+                broken.append((rel_src, path))
+                continue
+            edges.setdefault((rel_src, rel_dst), []).append(path)
+    return edges, broken, leaks, total
+
+
+def check_bidirectional(edges, scope):
+    """
+    Retour réciproque OBLIGATOIRE uniquement quand la CIBLE est une FICHE PENSEUR
+    (C_Philosophes/...) et que la SOURCE n'en est pas une :
+      - discipline  -> penseur   [Phase 2 : retour exigé]
+      - oeuvre      -> penseur   [Phase 3 : retour exigé]
+      - periode     -> penseur   [Phase 1]
+    Non exigé (règles du projet) :
+      - penseur <-> penseur      : asymétrie assumée (décision 2026-09-11)
+      - ... -> E_Concepts / B_Disciplines depuis « Voir aussi » : références unidirectionnelles
+    On ne rapporte que les manques dont la SOURCE est dans `scope`.
+    """
+    missing = []
+    for (src, dst) in edges:
+        if src not in scope or src.startswith("C_Philosophes" + os.sep):
+            continue
+        if not dst.startswith("C_Philosophes" + os.sep):
+            continue
+        if (dst, src) not in edges:
+            missing.append((src, dst))
+    return missing
+
+
+def main(args):
+    do_bidi = "--bidirectional" in args
+    targets = [a for a in args if not a.startswith("--")] or ROOTS
+    files = collect_md(targets)
+    edges, broken, leaks, total = build_graph(files)
+
     print(f"Fichiers analysés : {len(files)}")
     print(f"Liens [[...]]     : {total}")
+
     print(f"\nLIENS CASSÉS : {'AUCUN ✓' if not broken else ''}")
     for f, p in broken:
         print(f"  {f} -> {p}")
+
     print(f"\nFUITES wiki/ : {'AUCUNE ✓' if not leaks else ''}")
     for f, p in leaks:
         print(f"  {f} -> {p}")
-    return 1 if (broken or leaks) else 0
+
+    ok = not (broken or leaks)
+    if do_bidi:
+        # Le GRAPHE doit couvrir tout le dépôt (sinon les réciproques hors périmètre
+        # passeraient pour absentes) ; seul le RAPPORT est restreint au périmètre analysé.
+        all_files = collect_md(ROOTS)
+        full_edges, _, _, _ = build_graph(all_files)
+        scope = {os.path.relpath(f, ROOT) for f in files}
+        missing = check_bidirectional(full_edges, scope)
+        print(f"\nBIDIRECTIONNALITÉ (hubs, périmètre analysé) : "
+              f"{'OK ✓' if not missing else f'{len(missing)} manquante(s)'}")
+        for src, dst in missing[:60]:
+            print(f"  {src}  ->  {dst}")
+        if len(missing) > 60:
+            print(f"  … et {len(missing) - 60} autre(s)")
+        ok = ok and not missing
+
+    return 0 if ok else 1
+
 
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1:]))
