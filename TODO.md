@@ -116,6 +116,12 @@ python3 scripts/verify_links.py D_Oeuvres   # ciblé sur la phase en cours
 ```
 Le script gère les deux conventions de liens (racine + relatifs) ; le lancer **avant chaque commit**.
 
+> ⚠️ **Piège période/antiquité** : il n'existe **pas** de `01_Antiquite/periode.md`. Pour les œuvres
+> de l'Antiquité (Platon, Aristote), la fiche réelle est
+> `[[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité]]`
+> (comme le font déjà `C_Philosophes/Platon.md` et `Aristote.md`). Les périodes `02`→`07` ont bien
+> un `periode.md` racine. Toujours vérifier l'existence avant d'écrire un lien de période.
+
 Lancement avec 6 œuvres fondatrices :
 - [x] `Meditations_Descartes/` — cogito, doute méthodique ✅ (exemple de référence)
 - [ ] `Republique_Platon/` — justice, cité, allégorie de la caverne
