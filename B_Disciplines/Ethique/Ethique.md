@@ -1,0 +1,42 @@
+# L'éthique (discipline)
+
+> **Note de discipline** — carrefour transversal : bien, mal, vertu, devoir, justice…
+> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+> les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
+
+## La question
+
+Qu'est-ce qui est bon — et qu'est-ce qu'une action juste ? Sur quoi fonder la morale — la raison,
+Dieu, le bonheur, ou les sentiments ? Et surtout : comment vivre « bien », au-delà de la simple
+règle suivie par habitude ?
+
+## L'Antiquité : la vertu comme floraison
+
+- [[C_Philosophes/Aristote|Aristote]] : l'éthique de la **vertu** et du bonheur (*eudaimonia*) — la vertu comme **juste milieu** entre deux excès, acquis par l'habitude ; ce qu'il faut faire dépend du contexte, pas d'une règle universelle (*Éthique à Nicomaque*).
+
+## La Modernité : raison, devoir, bonheur
+
+- [[C_Philosophes/Spinoza|Spinoza]] : une **éthique géométrique** — le bien est ce qui augmente notre puissance d'agir (*conatus*) ; du passage de la passion à l'action libre par la compréhension rationnelle.
+- [[C_Philosophes/Kant|Kant]] : l'**impératif catégorique** — agis seulement suivant la maxime dont tu veux en même temps faire une loi générale ; l'être humain comme fin, jamais simplement moyen ; une morale du devoir, indépendante du bonheur.
+- [[C_Philosophes/Thomas_Hobbes|Hobbes]] : la morale née de la raison d'autoconservation — dans l'état de nature « l'homme est le loup de l'homme » ; les règles viennent des contrats passés pour sortir de la crainte.
+- [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]] : une morale dans la **conscience** et la **pitié** — avant la raison, l'homme sent naturellement le mal d'autrui ; la justice vient après, comme accord.
+
+## Le XIXe : cristallisations
+
+- [[C_Philosophes/John_Stuart_Mill|Mill]] : l'**utilitarisme** — la bonne action celle qui produit le plus de bonheur pour le plus grand nombre ; distinction qualitative des plaisirs (supérieur vs inférieur).
+- [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] : le **stage éthique** de l'existence — se choisir soi-même, assumer sa liberté dans le devoir et le pardon ; avant la foi, l'éthique comme mode de vie.
+- [[C_Philosophes/Nietzsche|Nietzsche]] : critique de la morale — **morale de maîtres** (affirmation) vs **morale de faibles** (ressentiment, culpabilité) ; appel à la « transvaluation des valeurs ».
+
+## Fondements théologiques et sensibles
+
+- [[C_Philosophes/Augustin_d_Hippone|Augustin]] : la morale dans l'**amour** — « aime et fais ce que tu veux » ; l'ordre de l'amour : aimer Dieu, son prochain et soi-même dans le bon ordre.
+- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] : la **loi naturelle** — l'homme connaît par la raison les premiers principes du bien ; la morale vertueuse unit raison et grâce (*Summa Theologiae*).
+- Voisin — [[C_Philosophes/Pascal|Pascal]] : une éthique du cœur et du pari où la raison ne suffit pas — le cœur a ses raisons, et choisir de « se faire » croyant transforme aussi la vie morale.
+
+## Voir aussi
+
+- Périodes : [[../../02_Moyen_Age/periode|Moyen Âge]] · [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]]
+- Concepts : [[../../E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[../../E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] · [[../../E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[../../E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]]
+
+---
+*Créée le : 2026-09-12*

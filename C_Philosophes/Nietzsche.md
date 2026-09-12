@@ -46,6 +46,7 @@
 - **Continuité · [[C_Philosophes/Camus|Camus]]** → L'éternel retour est proche de l'absurde : dire oui à la vie sans espoir transcendant.
 - **Influence · [[C_Philosophes/Foucault|Foucault]]** → La généalogie nietzschéenne inspire sa propre méthode de généalogie du pouvoir.
 
+- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 - La sœur d'Nietzsche, **Elisabeth**, antisémite, a manipulé les manuscrits posthumes (La Volonté de Puissance) pour les adapter à son idéologie. Nietzsche était violemment anti-antisémite.

@@ -36,6 +36,7 @@
 - **Opposition · Hobbes** ↔ **[[C_Philosophes/Aristote|Aristote]]** → opposition (homme naturellement social vs homme naturellement politique)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 [à compléter : rapport entre Hobbes et les théories de la sécurité internationale, influence sur le réalisme politique]

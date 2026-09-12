@@ -44,6 +44,7 @@
 - **Continuité · Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - L'**Éthique** est écrite « ordine geometrico » (à la manière des géomètres) : définitions, axiomes, propositions, démonstrations. C'est un choix radical : la philosophie doit être aussi rigoureuse que les mathématiques.

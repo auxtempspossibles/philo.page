@@ -40,6 +40,7 @@
 > « Le bonheur dépend de nous-mêmes. » — Éthique à Nicomaque
 
 ## Liens avec d'autres philosophes
+- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
 - **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.

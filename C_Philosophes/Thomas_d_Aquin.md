@@ -41,6 +41,7 @@
 - **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]].
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
 ## Notes personnelles
 [à compléter : rapport entre loi naturelle et droits humains, influence sur la pensée politique catholique sociale]

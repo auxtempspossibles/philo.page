@@ -59,6 +59,7 @@
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 
+- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 Pascal est **l'unique génie universel** français : mathématicien de génie (calcul des probabilités, calcul infinitésimal en concurrence avec Newton, machines à calculer), physicien (vidée, pression atmosphérique, équilibre des liqueurs), polémiste (les *Provinciales* sont le modèle du pamphlet français), théologien, moraliste, écrivain.

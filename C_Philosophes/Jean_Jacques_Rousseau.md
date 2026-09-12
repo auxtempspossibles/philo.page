@@ -38,6 +38,7 @@
 - **Opposition · Rousseau** ↔ **[[C_Philosophes/Voltaire|Voltaire]]** → opposition (civilisation vs nature)
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 [à compléter : rapport entre Rousseau et les mouvements écologistes, influence sur la Révolution française]
