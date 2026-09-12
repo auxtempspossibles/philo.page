@@ -39,6 +39,7 @@
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+- **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]].
 ## Notes personnelles
 - La pensée de Heidegger est une rupture : il ne veut pas décrire des objets, mais comprendre le "mystère" de l'être.
 - Sa relation au nazisme reste un sujet de débat historique et éthique majeur.

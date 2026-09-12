@@ -47,6 +47,7 @@
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
+- **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - **L'Être et le Néant** est un livre difficile : Sartre invente une terminologie technique (pour-soi, en-soi, néantisation) qui peut rebuter. Mais c'est l'un des livres les plus influents du XXe siècle.

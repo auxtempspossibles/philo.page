@@ -35,6 +35,7 @@
 - **Filiation · [[C_Philosophes/Husserl|Husserl]]** : Il radicalise la phénoménologie en y intégrant le corps et l'incarnation.
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** : Ami et interlocuteur ; il s'oppose à l'abstraction de la liberté sartrienne en insistant sur la finitude corporelle.
 
+- **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Merleau-Ponty réconcilie le sujet et l'objet par la notion de "corps". Il refuse de voir la conscience comme une entité désincarnée.
