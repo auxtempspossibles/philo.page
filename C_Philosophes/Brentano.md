@@ -68,6 +68,7 @@
 - **Influence · Maurice Merleau-Ponty** → la perception
 - **Continuité · Bréhier, Noël** → le réalisme français
 
+- **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 Brentano est **le chaînon manquant** entre la **philosophie classique** (Aristote, Thomas) et la **phénoménologie** (Husserl, Heidegger, Sartre). C'est l'un des **pères** de la philosophie du XXe siècle. Sans Brentano, pas de Husserl ; sans Husserl, pas de Heidegger ; sans Heidegger, pas de Sartre, Merleau-Ponty, Levinas, Derrida.

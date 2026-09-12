@@ -43,6 +43,7 @@
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
 
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
+- **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - Le **Discours de la Méthode** est écrit en français (et non en latin) — choix délibéré pour rendre la philosophie accessible.

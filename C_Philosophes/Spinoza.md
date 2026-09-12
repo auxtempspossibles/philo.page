@@ -45,6 +45,7 @@
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - L'**Éthique** est écrite « ordine geometrico » (à la manière des géomètres) : définitions, axiomes, propositions, démonstrations. C'est un choix radical : la philosophie doit être aussi rigoureuse que les mathématiques.

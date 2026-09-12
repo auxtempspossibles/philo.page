@@ -1,0 +1,30 @@
+# La philosophie de l'esprit (discipline)
+
+> **Note de discipline** — carrefour transversal : conscience, mental, corps, intentionnalité…
+> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+> les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
+
+## La question
+
+Qu'est-ce que la conscience — et en quoi diffère-t-elle du corps et des choses du monde ? Qu'est-ce
+qu'une représentation, et pourquoi est-elle toujours « conscience de quelque chose » ? L'esprit est-il
+distinct du corps, ou ne font-ils qu'un seul réel ?
+
+## La Modernité : le dualisme et ses problèmes
+
+- [[C_Philosophes/Descartes|Descartes]] : le **cogito** — je pense, donc je suis ; le penseur comme substance pensée, distincte du corps étendu. Deux substances, deux manières d'être. Mais comment une âme non étendue agit-elle sur un corps ? (la glande pinéale).
+- [[C_Philosophes/Spinoza|Spinoza]] : solution moniste — **une seule substance** (Dieu/Nature) à deux attributs que je suis : la pensée et l'étendue ne sont pas deux choses mais les deux faces d'un même réel ; les « passions de l'âme » sont les affections de ce corps-âme unifié.
+
+## Le XIXe–XXe : la conscience comme intentionnalité
+
+- [[C_Philosophes/Brentano|Brentano]] : l'**intentionnalité** — tout acte mental est orienté vers un objet (« conscience de… ») ; c'est le critère qui distingue le mental du physique. Renouveau de la psychologie descriptive.
+- [[C_Philosophes/Husserl|Husserl]] : la **phénoménologie** — revenir « aux choses mêmes », examiner les actes de conscience dans leur pureté, sans les réduire à la psychologie ni à la science naturelle.
+- [[C_Philosophes/William_James|James]] : la conscience comme **« flux »**, un courant continu (et non une série d'éléments isolés) ; l'esprit vu comme usage, en évolution — un précurseur de la philosophie contemporaine de l'esprit.
+
+## Voir aussi
+
+- Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]] · [[../../06_Xxe_Siecle/periode|XXe siècle]]
+- Concepts : [[../../E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idéalisme subjectif]] · [[../../E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Moi absolu]]
+
+---
+*Créée le : 2026-09-12*

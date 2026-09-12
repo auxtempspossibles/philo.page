@@ -37,6 +37,7 @@
 - **Filiation · [[C_Philosophes/Sartre|Sartre]]** : Utilise la phénoménologie pour fonder l'existentialisme.
 - **Filiation · [[C_Philosophes/Brentano|Brentano]]** : Le précurseur qui a introduit le concept d'intentionnalité dans son cursus.
 
+- **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles
 - Husserl cherche à sauver la philosophie de la psychologisation : il ne veut pas étudier "comment l'esprit fonctionne", mais "comment les essences apparaissent".

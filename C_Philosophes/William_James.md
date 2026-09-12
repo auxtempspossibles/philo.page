@@ -43,6 +43,7 @@
 - **Opposition · [[C_Philosophes/Hegel|Hegel]], Bradley** → l'Absolu combattu
 - **Filiation · Rorty** → la renaissance pragmatiste au XXe siècle
 
+- **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 ## Notes personnelles
 [à compléter : transition XIXe–XXe, pont avec Bergson et la phénoménologie]
