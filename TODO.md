@@ -88,19 +88,45 @@ nouveau penseur créé) :
 - **Note** : les retours bidirectionnels ne sont posés que sur les fiches **penseurs** (hub = discipline↔penseur). Les liens vers `E_Concepts/` depuis « Voir aussi » sont des références unidirectionnelles vers des fiches existantes (comme `Substance_ousia`, qui ne renvoie pas vers `Metaphysique`).
 
 ### Phase 3 — Œuvres fondatrices (lancer `D_Oeuvres/`)
-Un sous-dossier par œuvre ; la fiche œuvre relie auteur (→ `C_Philosophes/`), période (→ `0X_`),
-concepts (→ `E_Concepts/`). Nommer sans accents.
+
+**Le moule est prêt : [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md)**, et un exemple
+complet existe : [`D_Oeuvres/Meditations_Descartes/`](./D_Oeuvres/Meditations_Descartes/) — **le
+suivre à la lettre**, pas d'invention de structure.
+
+**Nommage** : un sous-dossier par œuvre, nommé sans accents en camelCase/`_`
+(ex. `Republique_Platon/`), contenant **un seul fichier `<Dossier>/<Dossier>.md`**
+(ex. `D_Oeuvres/Republique_Platon/Republique_Platon.md`) — même convention que
+`B_Disciplines/<D>/<D>.md` et `E_Concepts/<C>/<C>.md`.
+
+**Liens (les DEUX conventions du dépôt — ne pas se tromper)** :
+- **Auteur** : `[[C_Philosophes/<Auteur>|<Auteur>]]` (chemin depuis la racine du dépôt, sans `../`).
+- **Période** : `[[0X_<Periode>/periode|<Periode>]]` (racine).
+- **Concepts** : `[[E_Concepts/<C>/<C>|<C>]]` (racine ; dossier ET fichier homonymes).
+- **Discipline** (si pertinent) : `[[B_Disciplines/<D>/<D>|<D>]]` (racine).
+
+**Retour bidirectionnel obligatoire** : la fiche-œuvre cite l'auteur ⇒ ajouter un retour dans
+la fiche penseur, à côté des autres hubs :
+`- **Œuvre** → [[D_Oeuvres/<Dossier>/<Dossier>|<Titre>]] (<mots-clés>).`
+(idem un retour dans la fiche `periode.md` si l'œuvre y est citée).
+
+**Vérification avant de committer** :
+```bash
+python3 scripts/verify_links.py          # tout le dépôt : doit afficher « LIENS CASSÉS : AUCUN »
+python3 scripts/verify_links.py D_Oeuvres   # ciblé sur la phase en cours
+```
+Le script gère les deux conventions de liens (racine + relatifs) ; le lancer **avant chaque commit**.
 
 Lancement avec 6 œuvres fondatrices :
+- [x] `Meditations_Descartes/` — cogito, doute méthodique ✅ (exemple de référence)
 - [ ] `Republique_Platon/` — justice, cité, allégorie de la caverne
 - [ ] `Organon_Aristote/` (Logique) — syllogistique
-- [ ] `Meditations_Descartes/` — cogito, doute méthodique
 - [ ] `Ethique_Spinoza/` — substance, modes, éthique géométrique
 - [ ] `Genealogie_Morale_Nietzsche/` — ressentiment, morale des faibles
 - [ ] `Critique_Raison_Pure_Kant/` — conditions de la connaissance
 
-Ensuite (2e vague) : Éthique_Nicoleomachie (Aristote), Confessions_Augustin, Summa_Theologiae (Thomas),
-Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_Marx, Etre_et_Temps (Heidegger), Structure_Révolutions_Scientifiques (Kuhn).
+Ensuite (2e vague) : Éthique_Nicomeacienne (Aristote), Confessions_Augustin, Summa_Theologiae (Thomas),
+Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_Marx,
+Etre_et_Temps (Heidegger), Structure_Revolutions_Scientifiques (Kuhn).
 
 ### Phase 4 — Dossiers vides → fiches pilotes
 - [ ] `A_Grege_Traditions/Africaine/` — fiche pilote : sagesse orale / ethnophilosophie (Kagame, Tempels) ou fiche de période d'abord

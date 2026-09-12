@@ -44,6 +44,7 @@
 
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
+- **Œuvre** → [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] (cogito, doute méthodique).
 - **Période** → [[04_Modernite/periode|Modernité]].
 ## Notes personnelles
 - Le **Discours de la Méthode** est écrit en français (et non en latin) — choix délibéré pour rendre la philosophie accessible.

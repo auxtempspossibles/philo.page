@@ -45,7 +45,7 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
 ## Notes personnelles
-Green est la clé de voûte du passage du libéralisme classique (liberté-négative, État gendarme) au libéralisme moderne (« New Liberalism », État providence). Sa notion de **liberté positive** — être *doté* des moyens de se réaliser, pas seulement libre de toute contrainte — traverse tout le XXe siècle et nourrit les justifications modernes de l'État social. À relier avec [[E_Concepts/Progres|progrès]] (le progrès par la liberté collective) et avec le libéralisme politique du XIXe (Tocqueville, J.S. Mill).
+Green est la clé de voûte du passage du libéralisme classique (liberté-négative, État gendarme) au libéralisme moderne (« New Liberalism », État providence). Sa notion de **liberté positive** — être *doté* des moyens de se réaliser, pas seulement libre de toute contrainte — traverse tout le XXe siècle et nourrit les justifications modernes de l'État social. À relier avec [[E_Concepts/Progres/Progres|progrès]] (le progrès par la liberté collective) et avec le libéralisme politique du XIXe (Tocqueville, J.S. Mill).
 
 ---
 *Créée le : 2026-09-07*
