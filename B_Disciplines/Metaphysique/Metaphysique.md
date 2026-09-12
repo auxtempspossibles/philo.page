@@ -34,8 +34,8 @@ sont-ils reliés par la cause et la fin ?
 
 ## Voir aussi
 
-- Périodes : [[../../01_Antiquite/Socrate_Platon_Aristote/periode|Antiquity]] · [[../../02_Moyen_Age/periode|Moyen Âge]] · [[../../04_Modernite/periode|Modernité]] · [[../../06_Xxe_Siecle/periode|XXe siècle]]
-- Concepts : [[../../E_Concepts/Substance_ousia/Substance_ousia|Substance ousia]] · [[../../E_Concepts/Les_quatre_causes/Les_quatre_causes|Quatre causes]] · [[../../E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] · [[../../E_Concepts/Theorie_des_Formes/Théorie des_Formes|Théorie des Formes]] · [[../../E_Concepts/Teleologie/Teleologie|Téléologie]]
+- Périodes : [[../../01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité]] · [[../../02_Moyen_Age/periode|Moyen Âge]] · [[../../04_Modernite/periode|Modernité]] · [[../../06_Xxe_Siecle/periode|XXe siècle]]
+- Concepts : [[../../E_Concepts/Substance_ousia/Substance_ousia|Substance ousia]] · [[../../E_Concepts/Les_quatre_causes/Les_quatre_causes|Quatre causes]] · [[../../E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] · [[../../E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] · [[../../E_Concepts/Teleologie/Teleologie|Téléologie]]
 
 ---
 *Créée le : 2026-09-12*

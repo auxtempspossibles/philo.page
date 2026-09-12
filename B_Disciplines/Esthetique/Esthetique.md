@@ -27,7 +27,7 @@ plaisir ?
 ## Voir aussi
 
 - Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]]
-- Concepts : [[../../E_Concepts/Theorie_des_Formes/Théorie des_Formes|Théorie des Formes]]
+- Concepts : [[../../E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]]
 
 ---
 *Créée le : 2026-09-12*
