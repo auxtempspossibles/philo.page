@@ -1,14 +1,16 @@
 # Gottfried Wilhelm Leibniz
 
 ## Biographie
+
 - **Naissance :** 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique)
 - **Décés :** 14 novembre 1716, Hanovre (Électorat de Hanovre)
 - **Contexte historique :** Europe baroque des cours princières (Hanovre, Berlin, Vienne). L'âge d'or des principautés allemandes. Concurrence avec Newton (calcul infinitésimal, mécanique).
 - **Formation / Parcours :** Enfant prodige (latin à 8 ans, grec à 12). Docteur en droit à 20 ans (Altdorf). Conseiller diplomate à Mayence, puis à Hanovre (bibliothécaire, conseiller aulique). **Calcule** le zéro (numération binaire) ; perfectionne le calcul infinitésimal (1676, en concurrence avec Newton qui polémiquera). Fondateur de l'**Académie de Berlin** (1700, sur demande de Frédéric de Prusse). L'Europe entière lui rend hommage ; mais il finit sa vie seul, méconnu à la cour de Hanovre. Enterré discrètement.
 
 ## Œuvres majeures
+
 | Titre | Année | Notes |
-|---|---|---|
+| --- | --- | --- |
 | *De arte combinatoria* | 1666 | Jeunesse — une logique universelle, anticipation du *Calcul ratiocinator* |
 | *Discours de métaphysique* | 1686 (publié 1846) | Thèses sur la substance, la finalité, la justification de Dieu |
 | *Nouveaux essais sur l'entendement humain* | 1704 (publié 1765) | Réponse à Locke, livre contre livre |
@@ -20,6 +22,7 @@
 | *Essai sur l'origine des connaissances humaines* (réponse à Locke) | 1704 | N'a jamais été publié de son vivant |
 
 ## Idées clés
+
 1. **La monade** — La substance est l'unité simple (*monas*, du grec) sans parties. Les monades sont des **atomes de substance**, des **forces** douées de **perception** et d'**appétit**. Elles n'ont pas de fenêtre : elles ne s'influencent pas les unes les autres, mais chacune suit son propre programme interne.
 2. **La raison suffisante** — « Jamais rien n'arrive sans qu'il y ait une raison pourquoi cela est ainsi plutôt qu'autrement » (Théodicée, §44). Tout fait a une raison (principe des raisons suffisantes). Complément du principe de contradiction.
 3. **L'harmonie préétablie** — Les monades, sans communiquer, s'accordent entre elles comme deux horloges synchronisées dès l'origine. C'est l'**harmonie préétablie** par Dieu, qui est le « grand horloger ». Le corps et l'âme ne s'influencent pas (pas comme Descartes, l'occasionnalisme de Malebranche), mais sont **synchronisés** dès la création.
@@ -30,15 +33,18 @@
 8. **Les petites perceptions** — « On ne s'aperçoit jamais de la perception présente qu'on a de certains mouvements, quoiqu'on les ait. » (*Nouveaux Essais*). Le marin qui n'entend plus le bruit de la mer : il y a des perceptions inconscientes. Préfiguration de la **psychologie des profondeurs** (Leibniz est le grand-père de l'inconscient).
 
 ## Courant / École philosophique
+
 - **Rationalisme** (XVIIe siècle)
 - **Optimisme** métaphysique
 - Courants associés : monadologie, logique mathématique, philosophie baroque, pré-Romantisme
 
 ## Influences
+
 - **À l'influence de :** Platon, Aristote, Augustin, Descartes (mais critiqué), Malebranche (occasionalisme transformé en harmonie), Hobbes, Locke, Spinoza, la Kabbale chrétienne, la scolastique baroque (Suárez, Francisco de Toledo)
 - **Il a influencé :** Christian Wolff (rationalisme allemand), **Kant** (la Monadologie est une référence pour Kant, qui en tire la *Critique du jugement* et les *Anticipations de la perception*), **Berkeley** (la monade comme esprit), le **Romantisme** (les petites perceptions → Novalis, Schelling, Goethe), Husserl (la caractéristique universelle), **Russell et la logique** (Boole, Frege, Russell disent tous leur dette), la philosophie analytique, **Spinoza** est plutôt l'autre chemin rationaliste
 
 ## Citations marquantes
+>
 > « Il n'y a pas deux feuilles identiques dans un jardin. » — *Nouveaux Essais* (chacun a son individualité)
 > « Il y a dans le monde une harmonie préétablie par Dieu. » — *Monadologie* §78
 > « Notre monde est le meilleur des mondes possibles. » — *Théodicée* §201
@@ -46,6 +52,7 @@
 > « Pourquoi plutôt ce monde-ci que tout autre monde possible ? » — *De l'origine radicale des choses*
 
 ## Liens avec d'autres philosophes
+
 - **Continuité · [[C_Philosophes/Platon|Platon]]** → les monades rappellent les Idées, mais en chaque monade (pluralité)
 - **Continuité · [[C_Philosophes/Aristote|Aristote]]** → la substance, l'entéléchie (la monade a une *vis*, un élan)
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → les « substances » cartésiennes sont reprises mais critiquées (la monade n'a pas d'étendue)
@@ -66,8 +73,11 @@
 - **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (monades, harmonie préétablie, raison suffisante).
+
 ## Notes personnelles
+
 Leibniz est **le plus grand intellectuel** de son siècle (avec Newton). Il a fondé (ou co-fondé) :
+
 - le **calcul infinitésimal** (avec Newton, indépendamment, 1676),
 - la **logique moderne** (en 200 pages, il pose les bases du calcul propositionnel et de la combinatoire que Frege, Boole et Russell mettront 200 ans à redécouvrir),
 - la **dynamique** (vis viva),
