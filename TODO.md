@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-12** (Phase 4 — dossiers vides → fiches pilotes terminée)
+> Dernière mise à jour : **2026-09-13** (Phase 6 lancée — fiches de courant : Patristique + Rationalisme)
 
 ## 🎯 Objectif du projet
 
@@ -45,14 +45,12 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 ## 🔜 Priorités (ordre d'exécution)
 
-> ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Phase 6 — Restes optionnels (backlog)** : le projet a atteint sa **métrique de fin**
-> (zéro dossier vide, fiches ≥ 2 liens, bidirectionnalité, 6 œuvres, wiki réintégré).
-> Restent les vagues optionnelles (Bodin, Bostrom, concepts 2e vague, homogénéisation).
-> La **Phase 4 est terminée** : 6 fiches pilotes (Africaine `periode.md`, Avicenne, Stiegler,
-> Han_Feizi, Mahavira, Shankara) + retours dans 9 fiches existantes (hubs et penseurs) —
-> `verify_links.py` : 0 lien cassé, bidirectionnalité OK sur tous les périmètres.
-> Commits : `27d8094` (6 fiches + retours) puis ce TODO.
+> ### 🎯 En cours — Phase 6 (backlog) : fiches de courant des sous-dossiers vides
+> **2/11 faites** : `02/Patristique/Patristique` et `04/Rationalisme/Rationalisme`
+> (retours bidirectionnels posés ; `verify_links.py` : 0 lien cassé, bidirectionnalité OK).
+> Prochaine fiche conseillée : `04/Empirisme` (Locke, Berkeley, Hume, Condillac déjà fichés).
+> Restent ensuite : 02/Scolastique, 03/Humanisme, 03/Philosophie_Politique, 03/Science,
+> 04/Lumieres, 06/Existentialisme, 06/Phenomenologie, 06/Philosophie_Analytique.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
@@ -154,6 +152,10 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - Commits : familles **B** aristotélicienne (`cc933cf`), **A** socratique (`1ef2806`), **C** médiévale (`c6f672d`), **D** allemande (`680dac5`) — 25 fiches, 35 lignes de retour, plus la clôture (`TODO` + `liaison_plan`).
 
 ### Phase 6 — Restes optionnels (backlog, non bloquant)
+- **Fiches de courants (11 prévues)** — sur le modèle de `05_XIXe_Siecle/` (Idealisme, Positivisme…) : chaque fiche de courant relie les penseurs déjà fichés, avec retours.
+  - [x] `02/Patristique` — Augustin (pivot), débats Trinité / mal / Cité de Dieu ; retour dans `Augustin_d_Hippone.md`
+  - [x] `04/Rationalisme` — Descartes, Spinoza, Malebranche, Leibniz (quatre voies de la substance) ; retours dans les 4 fiches
+  - [ ] `04/Empirisme` · `04/Lumieres` · `02/Scolastique` · `03/Humanisme` · `03/Philosophie_Politique` · `03/Science` · `06/Existentialisme` · `06/Phenomenologie` · `06/Philosophie_Analytique` (9 restants)
 - Renaissance : Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla (cf. `03_Renaissance/periode.md`)
 - XXIe : Timothy Morton, Nick Bostrom, fiches IA/transhumanisme
 - Concepts 2e vague : `Liberte/`, `Connaissance/`, `Justice/`, `Être/`, `Vérité/`, `Bien/`, `Raison/`
@@ -162,7 +164,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 ---
 
 ## 📏 Métrique de fin de projet
-- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — ✅ **atteint** (2026-09-12, Phase 4)
+- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — 🟡 **presque** : les zones principales sont toutes remplies, mais **9 sous-dossiers « courants »** restent vides ou à créer (`02/Scolastique`, `03/Humanisme`, `03/Philosophie_Politique`, `03/Science`, `04/Empirisme`, `04/Lumieres`, `06/Existentialisme`, `06/Phenomenologie`, `06/Philosophie_Analytique`) → à traiter en Phase 6 (**2/11 faits** : Patristique, Rationalisme)
 - Toute fiche ≥ 2 liens sortants — ✅ **atteint** (83/83 au 2026-09-11, Phase 1)
 - Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
 - `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (les 6 fondatrices, 2026-09-12)

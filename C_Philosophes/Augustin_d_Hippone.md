@@ -42,6 +42,7 @@
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]].
 
 - **Courant** → [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]].
+- **Courant** → [[02_Moyen_Age/Patristique/Patristique|Patristique]].
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
