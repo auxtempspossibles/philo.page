@@ -49,6 +49,7 @@
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Esthetique** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Œuvre** → [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la Morale]] (ressentiment, morale des faibles).
 ## Notes personnelles
 - La sœur d'Nietzsche, **Elisabeth**, antisémite, a manipulé les manuscrits posthumes (La Volonté de Puissance) pour les adapter à son idéologie. Nietzsche était violemment anti-antisémite.
 - Le **Surhomme** n'est pas un projet racial ou biologique — c'est un idéal spirituel et culturel.

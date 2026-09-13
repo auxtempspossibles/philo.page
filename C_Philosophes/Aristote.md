@@ -43,6 +43,7 @@
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
+- **Œuvre** → [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (logique, syllogisme).
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
 - **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».

@@ -47,6 +47,7 @@
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Œuvre** → [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]] (ordre géométrique, Dieu/Nature).
 ## Notes personnelles
 - L'**Éthique** est écrite « ordine geometrico » (à la manière des géomètres) : définitions, axiomes, propositions, démonstrations. C'est un choix radical : la philosophie doit être aussi rigoureuse que les mathématiques.
 - Spinoza a été **excommunié** (herem) à 23 ans par la communauté juive d'Amsterdam. Le texte de l'excommunication est toujours lu dans les synagogues : il l'accuse d'« opinions abominables » et de « comportements horribles ».
