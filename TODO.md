@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-12** (Phase 3 — œuvres fondatrices terminée)
+> Dernière mise à jour : **2026-09-12** (Phase 4 — dossiers vides → fiches pilotes terminée)
 
 ## 🎯 Objectif du projet
 
@@ -27,14 +27,14 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `05_XIXe_Siecle` | ✅ 4 notes de courants (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`) + `periode.md` |
 | `06_Xxe_Siecle` | ✅ Deleuze, Derrida, Lacan + `plan.md` + `Axe2_Intro.md` + `periode.md` ⚠️ (l'ancien plan « Axe 1/2/3 » du TODO est périmé) |
 | `07_Contemporain` | 🟡 `periode.md` seul dans le reste. **5 penseurs (Lyotard, Bauman, Hardt & Negri, Butler, Latour) créés et déjà committés** (Phase 0) + `periode.md` à lier vers eux |
-| `A_Grege_Traditions/Chinoise` | ✅ 2 fiches (Confucius, Laozi) |
-| `A_Grege_Traditions/Indienne` | 🟡 1 fiche (Siddhartha_Gautama) |
-| `A_Grege_Traditions/Africaine` | ⬔ **Vide** |
-| `A_Grege_Traditions/Moyen_Orientale` | ⬔ **Vide** |
+| `A_Grege_Traditions/Chinoise` | ✅ 3 fiches (Confucius, Laozi, **Han_Feizi** — légalisme) |
+| `A_Grege_Traditions/Indienne` | ✅ 3 fiches (Siddhartha_Gautama, **Mahavira** — jaïnisme, **Shankara** — Advaita) |
+| `A_Grege_Traditions/Africaine` | ✅ Fiche de tradition (`periode.md`) : sagesse orale, ethnophilosophie (Tempels, Kagame), ubuntu, critique hountondjienne |
+| `A_Grege_Traditions/Moyen_Orientale` | ✅ Fiche pilote : Avicenne (essence/existence, Être nécessaire, homme volant) |
 | `B_Disciplines/` (9 dossiers) | ✅ **9/9 remplies** : 2 historiques + **7 fiches-matières créées** (Phase 2) |
 | `D_Oeuvres/` (par livre) | ✅ **6 œuvres fondatrices** (Phase 3) : Méditations (Descartes), République (Platon), Organon (Aristote), Éthique (Spinoza), Généalogie de la Morale (Nietzsche), Critique de la Raison pure (Kant) |
 | `E_Concepts/` | ✅ **29 concepts** (4 + 25 issus du wiki Karpathy, Phase 5) |
-| `F_Auteurs_Contemporains/` | ⬔ **Vide** |
+| `F_Auteurs_Contemporains/` | ✅ Fiche pilote : **Bernard Stiegler** (technique, pharmakon, psychopouvoir) |
 
 ### Points de vigilance
 - **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
@@ -46,13 +46,13 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Phase 4 — Dossiers vides → fiches pilotes** : `A_Grege_Traditions/Africaine/`,
-> `A_Grege_Traditions/Moyen_Orientale/`, `F_Auteurs_Contemporains/` + compléter Chinoise/Indienne.
-> La **Phase 3 est terminée** : les **6 œuvres fondatrices** sont créées (Meditations_Descartes,
-> Republique_Platon, Organon_Aristote, Ethique_Spinoza, Genealogie_Morale_Nietzsche,
-> Critique_Raison_Pure_Kant), avec retours bidirectionnels dans les fiches penseurs
-> (Platon, Aristote, Spinoza, Nietzsche, Kant) — vérification `verify_links.py` : 0 lien cassé,
-> bidirectionnalité OK. Commits : `5232db7` (4 œuvres + retours) puis ce TODO.
+> **Phase 6 — Restes optionnels (backlog)** : le projet a atteint sa **métrique de fin**
+> (zéro dossier vide, fiches ≥ 2 liens, bidirectionnalité, 6 œuvres, wiki réintégré).
+> Restent les vagues optionnelles (Bodin, Bostrom, concepts 2e vague, homogénéisation).
+> La **Phase 4 est terminée** : 6 fiches pilotes (Africaine `periode.md`, Avicenne, Stiegler,
+> Han_Feizi, Mahavira, Shankara) + retours dans 9 fiches existantes (hubs et penseurs) —
+> `verify_links.py` : 0 lien cassé, bidirectionnalité OK sur tous les périmètres.
+> Commits : `27d8094` (6 fiches + retours) puis ce TODO.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
@@ -138,12 +138,13 @@ Ensuite (2e vague) : Éthique_Nicomeacienne (Aristote), Confessions_Augustin, Su
 Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_Marx,
 Etre_et_Temps (Heidegger), Structure_Revolutions_Scientifiques (Kuhn).
 
-### Phase 4 — Dossiers vides → fiches pilotes
-- [ ] `A_Grege_Traditions/Africaine/` — fiche pilote : sagesse orale / ethnophilosophie (Kagame, Tempels) ou fiche de période d'abord
-- [ ] `A_Grege_Traditions/Moyen_Orientale/` — fiche pilote : Avicenne ou Al-Farabi (→ liens avec Aristote, Maimonide)
-- [ ] `F_Auteurs_Contemporains/` — fiche pilote : Bernard Stiegler ou Barbara Cassin (critères : vivant/mort <30 ans, œuvre active)
-- [ ] Compléter `Chinoise/` (Legalisme) et `Indienne/` (Hinduisme, Jainisme)
+### Phase 4 — Dossiers vides → fiches pilotes ✅ FAIT
+- [x] `A_Grege_Traditions/Africaine/` — fiche de tradition (`periode.md`) : sagesse orale, ethnophilosophie (Tempels, Kagame), ubuntu, critique (Hountondji, Oruka)
+- [x] `A_Grege_Traditions/Moyen_Orientale/` — fiche pilote : Avicenne (→ Aristote, Thomas d'Aquin, Scolastique, Moyen Âge)
+- [x] `F_Auteurs_Contemporains/` — fiche pilote : Bernard Stiegler (→ Derrida, Heidegger, Foucault, Marx, 07_Contemporain)
+- [x] Compléter `Chinoise/` (Han_Feizi — légalisme) et `Indienne/` (Mahavira — jaïnisme, Shankara — Advaita)
 - Chaque pilote respecte `_TEMPLATE.md` et crée ses liens vers l'existant (pas de fiche isolée).
+- **Retours posés** : hubs (Metaphysique ×3, Ethique ×2, Philosophie_Politique, Scolastique, periode 02, periode 07) + penseurs (Aristote, Thomas d'Aquin, Descartes, Heidegger, Foucault, Marx, Plotin) ; `verify_links.py` : **0 lien cassé, 0 fuite wiki/**, bidirectionnalité OK.
 
 ### Phase 5 — Réintégrer `wiki/` ✅ FAIT
 Le wiki Karpathy n'est pas un intrus : contenu philo réel (Socrate, Platon, Kant, Fichte, Anselme,
@@ -161,7 +162,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 ---
 
 ## 📏 Métrique de fin de projet
-- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`)
+- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — ✅ **atteint** (2026-09-12, Phase 4)
 - Toute fiche ≥ 2 liens sortants — ✅ **atteint** (83/83 au 2026-09-11, Phase 1)
 - Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
 - `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (les 6 fondatrices, 2026-09-12)
