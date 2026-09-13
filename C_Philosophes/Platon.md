@@ -48,6 +48,7 @@
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
+- **Œuvre** → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] (justice, cité idéale, allégorie de la caverne).
 - **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].
 - **Maieutique** → [[E_Concepts/Maieutique/Maieutique|Maieutique]].
 ## Notes personnelles
