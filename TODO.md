@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-12**
+> Dernière mise à jour : **2026-09-12** (Phase 3 — œuvres fondatrices terminée)
 
 ## 🎯 Objectif du projet
 
@@ -32,7 +32,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `A_Grege_Traditions/Africaine` | ⬔ **Vide** |
 | `A_Grege_Traditions/Moyen_Orientale` | ⬔ **Vide** |
 | `B_Disciplines/` (9 dossiers) | ✅ **9/9 remplies** : 2 historiques + **7 fiches-matières créées** (Phase 2) |
-| `D_Oeuvres/` (par livre) | ⬔ **Vide** |
+| `D_Oeuvres/` (par livre) | ✅ **6 œuvres fondatrices** (Phase 3) : Méditations (Descartes), République (Platon), Organon (Aristote), Éthique (Spinoza), Généalogie de la Morale (Nietzsche), Critique de la Raison pure (Kant) |
 | `E_Concepts/` | ✅ **29 concepts** (4 + 25 issus du wiki Karpathy, Phase 5) |
 | `F_Auteurs_Contemporains/` | ⬔ **Vide** |
 
@@ -46,13 +46,13 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 À COMMENCER MAINTENANT — unique tâche suivante
-> **Phase 3 — Œuvres fondatrices** : lancer `D_Oeuvres/` (actuellement **vide**) avec les
-> **6 œuvres fondatrices** listées ci-dessous. Un sous-dossier par œuvre, nommé sans accents ;
-> la fiche relie auteur (→ `C_Philosophes/`), période (→ `0X_`), concepts (→ `E_Concepts/`),
-> et **réciproquement** (retour dans la fiche penseur, comme pour les hubs).
-> La **Phase 2 est terminée** (`7caa683`, `4a80175`, `c414bc2`, `35515d4`, `574ec61`, `3c5de15`,
-> `6de7978`, `878ca72`) : 7 fiches-matières, **50 retours bidirectionnels**, 22 liens concepts,
-> 0 lien cassé.
+> **Phase 4 — Dossiers vides → fiches pilotes** : `A_Grege_Traditions/Africaine/`,
+> `A_Grege_Traditions/Moyen_Orientale/`, `F_Auteurs_Contemporains/` + compléter Chinoise/Indienne.
+> La **Phase 3 est terminée** : les **6 œuvres fondatrices** sont créées (Meditations_Descartes,
+> Republique_Platon, Organon_Aristote, Ethique_Spinoza, Genealogie_Morale_Nietzsche,
+> Critique_Raison_Pure_Kant), avec retours bidirectionnels dans les fiches penseurs
+> (Platon, Aristote, Spinoza, Nietzsche, Kant) — vérification `verify_links.py` : 0 lien cassé,
+> bidirectionnalité OK. Commits : `5232db7` (4 œuvres + retours) puis ce TODO.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
@@ -87,7 +87,7 @@ nouveau penseur créé) :
 - **Métrique** : 50 liens sortants vers `C_Philosophes/` (tous avec retour bidirectionnel dans la fiche penseur), 22 liens concepts ; vérification automatisée : **0 lien cassé, 0 fuite `wiki/`**.
 - **Note** : les retours bidirectionnels ne sont posés que sur les fiches **penseurs** (hub = discipline↔penseur). Les liens vers `E_Concepts/` depuis « Voir aussi » sont des références unidirectionnelles vers des fiches existantes (comme `Substance_ousia`, qui ne renvoie pas vers `Metaphysique`).
 
-### Phase 3 — Œuvres fondatrices (lancer `D_Oeuvres/`)
+### Phase 3 — Œuvres fondatrices (lancer `D_Oeuvres/`) ✅ FAIT
 
 **Le moule est prêt : [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md)**, et un exemple
 complet existe : [`D_Oeuvres/Meditations_Descartes/`](./D_Oeuvres/Meditations_Descartes/) — **le
@@ -127,11 +127,12 @@ vers concepts/disciplines (unidirectionnels). Cibler un dossier restreint le rap
 
 Lancement avec 6 œuvres fondatrices :
 - [x] `Meditations_Descartes/` — cogito, doute méthodique ✅ (exemple de référence)
-- [ ] `Republique_Platon/` — justice, cité, allégorie de la caverne
-- [ ] `Organon_Aristote/` (Logique) — syllogistique
-- [ ] `Ethique_Spinoza/` — substance, modes, éthique géométrique
-- [ ] `Genealogie_Morale_Nietzsche/` — ressentiment, morale des faibles
-- [ ] `Critique_Raison_Pure_Kant/` — conditions de la connaissance
+- [x] `Republique_Platon/` — justice, cité, allégorie de la caverne
+- [x] `Organon_Aristote/` (Logique) — syllogistique
+- [x] `Ethique_Spinoza/` — substance, modes, éthique géométrique
+- [x] `Genealogie_Morale_Nietzsche/` — ressentiment, morale des faibles
+- [x] `Critique_Raison_Pure_Kant/` — conditions de la connaissance
+- **Métrique** : 31 liens dans `D_Oeuvres/`, retours « **Œuvre** → » ajoutés dans les 5 fiches penseurs concernées (Platon avait déjà le sien) ; `verify_links.py` : **0 lien cassé, 0 fuite wiki/**, bidirectionnalité `--bidirectional D_Oeuvres` : OK.
 
 Ensuite (2e vague) : Éthique_Nicomeacienne (Aristote), Confessions_Augustin, Summa_Theologiae (Thomas),
 Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_Marx,
@@ -163,7 +164,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`)
 - Toute fiche ≥ 2 liens sortants — ✅ **atteint** (83/83 au 2026-09-11, Phase 1)
 - Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
-- `D_Oeuvres/` ≥ 6 œuvre fondatrices
+- `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (les 6 fondatrices, 2026-09-12)
 - `wiki/` réintégré ou archivé avec décision tracée — ✅ réintégré (Phase 5)
 
 ## 🧭 Conventions (rappel)
