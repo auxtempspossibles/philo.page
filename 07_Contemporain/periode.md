@@ -47,6 +47,7 @@ Nouveau champ du XXIe : l'intelligence artificielle, les algorithmes, le big dat
 | **Philosophie de l'IA** | Conscience artificielle, intentionnalité, test de Turing repensé | *à créer* |
 | **Transhumanisme / post-humanisme** | Dépassement du corps, augmentation, cyborg, éthique de l'avenir humain | *à créer* |
 | **Judith Butler** | Identité de genre comme performance ; théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) ✅ |
+| **Bernard Stiegler** | La technique comme mémoire tertiaire ; pharmakon, économie de l'attention, prolétarisation | [F_Auteurs_Contemporains/Bernard_Stiegler.md](../F_Auteurs_Contemporains/Bernard_Stiegler.md) ✅ |
 | **Nick Bostrom** | Risque existentiel de l'IA, prudence épistémologique | *à créer* |
 
 ## III — Bioéthique et philosophie de la vie

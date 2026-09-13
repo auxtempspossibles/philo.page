@@ -35,6 +35,7 @@
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Dialogue sur la nature du pouvoir (politique vs domination).
 - **Filiation · [[C_Philosophes/Nietzsche|Nietzsche]]** : Héritier de la méthode généalogique pour déconstruire les valeurs.
+- **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** : du biopouvoir au **psychopouvoir** — le gouvernement des désirs et de l'attention.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 ## Notes personnelles

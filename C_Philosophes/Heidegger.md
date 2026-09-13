@@ -36,6 +36,7 @@
 - **Filiation · [[C_Philosophes/Husserl|Husserl]]** : Son maître, dont il radicalise la méthode pour passer de l'étude de la conscience à l'étude de l'Être.
 - **Continuité · [[C_Philosophes/Sartre|Sartre]]** : Dialogue (souvent conflictuel) sur la liberté et l'engagement politique.
 - **Influence · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Influence mutuelle sur les questions de la condition humaine et du politique.
+- **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** : la facticité et le souci deviennent un être-avec-la-technique ; l'existence humaine comme prostéité.
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

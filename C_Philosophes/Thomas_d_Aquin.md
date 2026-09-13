@@ -34,6 +34,7 @@
 - **Influence · [[C_Philosophes/Aristote|Aristote]]** → influence majeure (redécouverte via Averroès)
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → héritier (théologie chrétienne), tension avec l'augustinisme
 - **Continuité · [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]]** → précurseur (foi/raison), mais Thomas rejette l'argument ontologique
+- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → source arabe majeure : distinction essence/existence, Être nécessaire, reprises dans les cinq voies
 - **Opposition · Averroès** → dialogue critique (aristotélisme arabe)
 - **Continuité · Jean Duns Scot** → successor (dispute sur volonté vs intellect)
 - **Opposition · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]]** → opposition (nominalisme vs réalisme thomiste)

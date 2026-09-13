@@ -20,6 +20,7 @@ sont-ils reliés par la cause et la fin ?
 
 - [[C_Philosophes/Augustin_d_Hippone|Augustin]] : la vérité habite au-dedans de l'homme ; la substance divine, immuable, comme terme de la recherche de soi (*Confessions*, éclairages néoplatoniciens).
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme]] : l'argument ontologique — ce que rien ne peut être plus grand doit exister dans la réalité, pas seulement dans l'esprit ; fondation de la scolastique.
+- [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]] : distinction **essence/existence** ; l'**Être nécessaire** (*wajib al-wujud*) comme fondement de tout le possible — source arabe majeure de la scolastique latine.
 - [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] : distinction être/essence ; les **cinq voies** démontrant Dieu comme acte pur d'être (*Summa Theologiae*).
 
 ## La Modernité : substance et raison
@@ -31,6 +32,11 @@ sont-ils reliés par la cause et la fin ?
 ## Le XXe siècle : la question de l'être
 
 - [[C_Philosophes/Heidegger|Heidegger]] : réouvre la **question de l'être**, oubliée depuis l'antiquité ; distinction être/étants (`Sein`/`Seiende`) ; le Dasein comme chemin d'accès à l'être.
+
+## Traditions non-occidentales
+
+- [[A_Grege_Traditions/Indienne/Shankara|Shankara]] : l'**Advaita** — le Brahman seul est réel ; l'atman est Brahman ; le monde comme *maya*, ignorance superposée à l'Un.
+- **Traditions africaines** — l'être comme **force vitale** en interaction, contre l'ontologie de la substance (Tempels, Kagame) : cf. [[A_Grege_Traditions/Africaine/periode|Philosophie africaine]].
 
 ## Voir aussi
 

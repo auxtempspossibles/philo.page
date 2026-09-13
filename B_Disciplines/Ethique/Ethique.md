@@ -33,6 +33,11 @@ règle suivie par habitude ?
 - [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] : la **loi naturelle** — l'homme connaît par la raison les premiers principes du bien ; la morale vertueuse unit raison et grâce (*Summa Theologiae*).
 - Voisin — [[C_Philosophes/Pascal|Pascal]] : une éthique du cœur et du pari où la raison ne suffit pas — le cœur a ses raisons, et choisir de « se faire » croyant transforme aussi la vie morale.
 
+## Traditions non-occidentales
+
+- [[A_Grege_Traditions/Indienne/Mahavira|Mahavira]] : l'**ahimsa** — non-violence radicale envers tout vivant, jusqu'au moindre insecte ; le karma comme matière à purifier par l'ascèse et la non-possession (*aparigraha*).
+- **Traditions africaines (ubuntu)** — « une personne est une personne par les autres personnes » : l'humanité se conquiert dans la relation communautaire, non dans le contrat — cf. [[A_Grege_Traditions/Africaine/periode|Philosophie africaine]].
+
 ## Voir aussi
 
 - Périodes : [[../../02_Moyen_Age/periode|Moyen Âge]] · [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]]

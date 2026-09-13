@@ -64,6 +64,7 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 | **Roger Bacon** | ~1214–1292 | — | Empirisme, science expérimentale |
 | **Jean Duns Scot** | 1266–1308 | — | Subtilité métaphysique ; distinction formelle ; volonté vs intellect |
 | **Raymond Lulle** | ~1232–1315 | — | *Ars Magna* ; tentative d'une science universelle |
+| **Avicenne** (Ibn Sina) | 980–1037 | [`../A_Grege_Traditions/Moyen_Orientale/Avicenne.md`](../A_Grege_Traditions/Moyen_Orientale/Avicenne.md) | Distinction essence/existence ; Être nécessaire ; *Canon de la médecine* |
 | **Averroès** (Ibn Rushd) | 1126–1198 | — | Aristotélisme arabe ; Grand Commentaire d'Aristote ; « vérité unique » |
 
 #### Le débat décisif : foi et raison

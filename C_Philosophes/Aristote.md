@@ -46,6 +46,7 @@
 - **Œuvre** → [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (logique, syllogisme).
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
 - **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
+- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → le « Deuxième maître » reprend et refonde la logique de l'Organon ; sa métaphysique de l'Être nécessaire prolonge le moteur immobile.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
 

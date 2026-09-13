@@ -35,6 +35,7 @@
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** → critique (matérialisme vs idéalisme)
 - **Filiation · [[C_Philosophes/Feuerbach|Feuerbach]]** → héritier (matérialisme)
 - **Continuité · Marx** ↔ **[[C_Philosophes/Friedrich_Engels|Engels]]** → collaboration (co-auteur du Manifeste)
+- **Continuité · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** → la **prolétarisation** prolonge la critique du capital : perte du savoir-faire puis du savoir-vivre.
 - **Opposition · Marx** ↔ **Kropotkine** → divergence (État vs anarchisme)
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].

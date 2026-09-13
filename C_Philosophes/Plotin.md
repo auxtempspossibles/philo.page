@@ -45,6 +45,7 @@
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Filiation · Porphyre** → disciple direct, éditeur des *Ennéades*, transmetteur de la doctrine.
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → le plus grand lecteur latin de Plotin ; de nombreux concepts plotiniens se retrouvent chez Augustin (lumière, descente/retour de l'âme, péché comme privation).
+- **Continuité · [[A_Grege_Traditions/Indienne/Shankara|Shankara]]** → non-dualité : l'Un plotinien et le Brahman advaita s'éclairent mutuellement (comparaison moderne, asymétrie assumée).
 - **Filiation · Proclus** → le développe en système (« le Diadoque », celui qui reçoit la succession).
 
 ## Notes personnelles

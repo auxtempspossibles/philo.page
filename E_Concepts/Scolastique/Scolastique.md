@@ -16,6 +16,7 @@ des universaux (réalisme vs nominalisme) l'un de ses débats centraux.
 ## Figures
 
 - [[C_Philosophes/Anselme_de_Cantorbery\|Anselme_de_Cantorbery]] : le « père » du courant et fondateur de la théologie rationnelle ; il en est la « scolastique naissante » aux côtés des Pères de l'Église.
+- [[A_Grege_Traditions/Moyen_Orientale/Avicenne\|Avicenne]] : source arabe majeure du courant — distinction essence/existence, Être nécessaire ; transmise à la scolastique latine par Maimonide et Thomas d'Aquin.
 - [[C_Philosophes/Thomas_d_Aquin\|Thomas_d_Aquin]] : son apogée (XIIIᵉ siècle). Les cinq voies thomistes prolongent par la raison le programme anselmien, dont l'argument ontologique.
 
 ## Voir aussi

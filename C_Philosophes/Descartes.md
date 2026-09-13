@@ -41,6 +41,7 @@
 - **Opposition · [[C_Philosophes/Hume|Hume]]** → Le scepticisme empiriste pousse à l'extrême le doute cartésien, mais rejette les preuves de Dieu et du cogito.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → « L'ego pensant » n'est pas une substance mais une unité transcendante de la conscience.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
+- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → l'« homme volant » (conscience de soi sans perception) annonce le cogito, cinq siècles avant.
 
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
