@@ -65,6 +65,7 @@
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (monades, harmonie préétablie, raison suffisante).
 ## Notes personnelles
 Leibniz est **le plus grand intellectuel** de son siècle (avec Newton). Il a fondé (ou co-fondé) :
 - le **calcul infinitésimal** (avec Newton, indépendamment, 1676),

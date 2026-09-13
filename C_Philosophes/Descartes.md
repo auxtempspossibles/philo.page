@@ -47,6 +47,7 @@
 - **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Œuvre** → [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] (cogito, doute méthodique).
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (cogito, doute méthodique, idées innées).
 ## Notes personnelles
 - Le **Discours de la Méthode** est écrit en français (et non en latin) — choix délibéré pour rendre la philosophie accessible.
 - La **glande pinéale** comme point d'interaction corps/âme est aujourd'hui réfutée, mais l'idée d'une interaction reste centrale en philosophie de l'esprit.
