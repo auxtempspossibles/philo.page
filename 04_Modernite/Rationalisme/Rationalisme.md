@@ -56,10 +56,10 @@ la nature de la Substance — c'est le cœur vivant du courant :
 
 | Philosophe | Dates | Thèse centrale | Métaphysique de la substance |
 | --- | --- | --- | --- |
-| **[[C_Philosophes/Descartes|Descartes]]** | 1596–1650 | *Cogito*, doute méthodique, preuves de Dieu | **Dualisme** : deux substances (pensée / étendue) + Dieu substance infinie |
-| **[[C_Philosophes/Spinoza|Spinoza]]** | 1632–1677 | *Éthique* ; Dieu *sive Natura* | **Monisme** : une seule Substance (Dieu/Nature), pensée et étendue ses attributs |
-| **[[C_Philosophes/Malebranche|Malebranche]]** | 1638–1715 | « Voir en Dieu » ; occasionnalisme | **Théisme platonicien** : les idées sont en Dieu ; c'est Dieu qui est seule cause |
-| **[[C_Philosophes/Leibniz|Leibniz]]** | 1646–1716 | Monades ; harmonie préétablie | **Pluralisme** : une infinité de monades (substances simples, sans étendue) |
+| **Descartes** | 1596–1650 | *Cogito*, doute méthodique, preuves de Dieu | **Dualisme** : deux substances (pensée / étendue) + Dieu substance infinie |
+| **Spinoza** | 1632–1677 | *Éthique* ; Dieu *sive Natura* | **Monisme** : une seule Substance (Dieu/Nature), pensée et étendue ses attributs |
+| **Malebranche** | 1638–1715 | « Voir en Dieu » ; occasionnalisme | **Théisme platonicien** : les idées sont en Dieu ; c'est Dieu qui est seule cause |
+| **Leibniz** | 1646–1716 | Monades ; harmonie préétablie | **Pluralisme** : une infinité de monades (substances simples, sans étendue) |
 
 Descartes pose le dualisme (corps et âme deux substances). Spinoza le radicalise en **un seul** principe
 : ce ne sont pas deux substances mais une seule Substance sous deux attributs. Leibniz refuse cette
@@ -121,6 +121,8 @@ et kantienne, il se prolonge dans l'idéalisme allemand et la logique moderne.
 ## Voir aussi
 
 - **Période** : [[04_Modernite/periode|Modernité]].
+- **Fiches penseurs** : [[C_Philosophes/Descartes|Descartes]] · [[C_Philosophes/Spinoza|Spinoza]] ·
+  [[C_Philosophes/Malebranche|Malebranche]] · [[C_Philosophes/Leibniz|Leibniz]].
 - **Courants voisins** : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (source des idées) ·
   [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (substance).
 - **Opposants** (empirisme) : [Locke](../../C_Philosophes/John_Locke.md) · [Berkeley](../../C_Philosophes/George_Berkeley.md) · [Hume](../../C_Philosophes/Hume.md).
