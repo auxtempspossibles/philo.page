@@ -16,3 +16,4 @@ copilot/copilot-conversations/
 # Python
 __pycache__/
 *.pyc
+.zcode/
