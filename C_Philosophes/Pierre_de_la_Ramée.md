@@ -33,7 +33,7 @@
 > « Introduire l'éloquence dans la philosophie et la philosophie dans tout discours »
 
 ## Liens avec d'autres philosophes
-- **Continuité · [[C_Philosophes/Michel_de_Montaigne|Michel de Montaigne]]** → contexte humaniste français
+- **Continuité · [[C_Philosophes/Montaigne|Michel de Montaigne]]** → contexte humaniste français
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]]
 

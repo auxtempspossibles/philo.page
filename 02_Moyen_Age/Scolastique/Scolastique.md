@@ -42,7 +42,7 @@ La Scolastique pose les outils conceptuels — substance, cause, universaux, ess
 * **Période** : [[02_Moyen_Age/periode|Moyen Âge]].
 * **Courant précédent** : [[02_Moyen_Age/Patristique/Patristique|Patristique]].
 * **Disciplines** : [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Logique/Logique|Logique]].
-* **Concepts** : [[E_Concepts/Universaux/Universaux|Universaux]] · [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]].
+* **Concepts** : [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]] · [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]].
 
 ---
 *Créée le : 2026-09-14*

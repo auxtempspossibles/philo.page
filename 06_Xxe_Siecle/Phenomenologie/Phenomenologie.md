@@ -37,7 +37,7 @@ La phénoménologie influence la philosophie analytique, la psychologie, la soci
 
 * **Période** : [[06_Xxe_Siecle/periode|XXe siècle]].
 * **Discipline** : [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].
-* **Concepts** : [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] · [[E_Concepts/Epoché/Epoché|Épochè]].
+* **Concepts** : [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] · [[E_Concepts/Epoche/Epoche|Épochè]].
 
 ---
 *Créée le : 2026-09-14*

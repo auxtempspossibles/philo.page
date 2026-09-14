@@ -46,7 +46,7 @@ L'humanisme ouvre la Modernité : autonomie de l'homme, liberté de conscience, 
 * **Période** : [[03_Renaissance/periode|Renaissance]].
 * **Courants voisins** : [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[03_Renaissance/Science/Science|Science]].
 * **Disciplines** : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
-* **Concepts** : [[E_Concepts/Humanisme/Humanisme|Humanisme]] · [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] · [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
+* **Concepts** : [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] · [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] · [[E_Concepts/Utopie/Utopie|Utopie]].
 
 ---
 *Créée le : 2026-09-14*
