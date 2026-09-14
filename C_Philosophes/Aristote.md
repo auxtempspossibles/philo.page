@@ -67,6 +67,8 @@
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
 - **Être** → [[E_Concepts/Etre/Etre|Être]].
 
+- **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque]].
+
 ## Notes personnelles
 - Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).
 - Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent au XIXe-XXe siècle.

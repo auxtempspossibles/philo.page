@@ -47,6 +47,8 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]].
 
+- **Œuvre** → [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]].
+
 ## Notes personnelles
 [à compléter : rapport entre Marx et les études postcoloniales, influence sur la sociologie critique]
 

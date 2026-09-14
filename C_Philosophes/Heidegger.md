@@ -48,6 +48,8 @@
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]].
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]].
 
+- **Œuvre** → [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps]].
+
 ## Notes personnelles
 - La pensée de Heidegger est une rupture : il ne veut pas décrire des objets, mais comprendre le "mystère" de l'être.
 - Sa relation au nazisme reste un sujet de débat historique et éthique majeur.

@@ -52,6 +52,8 @@
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]].
 
+- **Œuvre** → [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|L'Essai sur l'entendement humain]].
+
 ## Notes personnelles
 - Le **problème de l'induction** est l'un des problèmes non résolus les plus importants en épistémologie : comment justifier la science si l'induction n'est pas rationnellement fondée ?
 - La **distinction fait/valeur** (is/ought) est fondamentale en éthique : on ne peut pas déduire des valeurs de simples faits.

@@ -39,6 +39,8 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Épistémologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 
+- **Œuvre** → [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|La Structure des révolutions scientifiques]].
+
 ## Notes personnelles
 - Kuhn est l'un des philosophes les plus influents du XXe siècle, mais aussi l'un des plus mal compris. Sa théorie des paradigmes est souvent réduite à un slogan ("changement de paradigme") alors qu'elle est beaucoup plus nuancée.
 - La question de l'incommensurabilité est cruciale : si deux paradigmes sont incommensurables, comment pouvons-nous dire qu'un paradigme est "meilleur" qu'un autre ?

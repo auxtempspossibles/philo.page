@@ -47,6 +47,8 @@
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Œuvre** → [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]] (co-éditeur des livres II et III).
+
 ## Notes personnelles
 [à compléter]
 
