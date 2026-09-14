@@ -43,6 +43,8 @@
 - **Influence · [[C_Philosophes/Karl_Marx|Marx]] / [[C_Philosophes/Friedrich_Engels|Engels]]** → L'idée que la nature est déjà travaillée par le social (dialectique de la nature) est reprise et radicalisée.
 - **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → La notion d'actant-network a des résonances avec l'immanence spinoziste : tout est en relation, il n'y a pas de substance séparée.
 
+- **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+
 ## Notes personnelles
 - Latour est un penseur *pragmatique* : il ne cherche pas la vérité absolue mais comment les faits sont *faits* (produits) dans des réseaux concrets. Sa méthode ethnographique (suivre les scientifiques dans leurs laboratoires) est unique en philosophie.
 - La crise écologique est le terrain d'application de sa pensée : si la nature n'est plus un arrière-plan passif, alors la politique doit inclure les non-humains (animaux, écosystèmes, technologies).

@@ -50,6 +50,8 @@
 
 - **Œuvre** → [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps]].
 
+- **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+
 ## Notes personnelles
 - La pensée de Heidegger est une rupture : il ne veut pas décrire des objets, mais comprendre le "mystère" de l'être.
 - Sa relation au nazisme reste un sujet de débat historique et éthique majeur.

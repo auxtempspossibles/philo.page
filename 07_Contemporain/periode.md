@@ -44,11 +44,11 @@ Nouveau champ du XXIe : l'intelligence artificielle, les algorithmes, le big dat
 
 | Penseur / thème | Apport | Fiche |
 |---|---|---|
-| **Philosophie de l'IA** | Conscience artificielle, intentionnalité, test de Turing repensé | *à créer* |
-| **Transhumanisme / post-humanisme** | Dépassement du corps, augmentation, cyborg, éthique de l'avenir humain | *à créer* |
+| **Philosophie de l'IA** | Conscience artificielle, intentionnalité, test de Turing repensé | [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme (courant)]] ✅ |
+| **Transhumanisme / post-humanisme** | Dépassement du corps, augmentation, cyborg, éthique de l'avenir humain | [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme (courant)]] ✅ |
 | **Judith Butler** | Identité de genre comme performance ; théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) ✅ |
 | **Bernard Stiegler** | La technique comme mémoire tertiaire ; pharmakon, économie de l'attention, prolétarisation | [F_Auteurs_Contemporains/Bernard_Stiegler.md](../F_Auteurs_Contemporains/Bernard_Stiegler.md) ✅ |
-| **Nick Bostrom** | Risque existentiel de l'IA, prudence épistémologique | *à créer* |
+| **Nick Bostrom** | Risque existentiel de l'IA, prudence épistémologique | [[C_Philosophes/Nick_Bostrom\|Nick Bostrom]] ✅ |
 
 ## III — Bioéthique et philosophie de la vie
 
@@ -64,7 +64,7 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 | Penseur / thème | Apport | Fiche |
 |---|---|---|
 | **Bruno Latour** | Écologie politique, « nature-politique », les non-humains en scène | [C_Philosophes/Bruno_Latour.md](../C_Philosophes/Bruno_Latour.md) ✅ |
-| **Timothy Morton** | « Écologie profonde », l'esthétique du monstrueux et de l'interdépendance | *à créer* |
+| **Timothy Morton** | « Écologie profonde », l'esthétique du monstrueux et de l'interdépendance ; hyperobjets | [[C_Philosophes/Timothy_Morton\|Timothy Morton]] ✅ |
 
 ## V — Philosophie politique contemporaine
 
@@ -84,8 +84,8 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 - [x] Fiche **Judith Butler** dans `C_Philosophes/` (genre, performance) ✅
 - [x] Fiche **Bruno Latour** dans `C_Philosophes/` (écologie politique, non-humains) ✅
 - [x] Fiche **Jean-François Lyotard** dans `C_Philosophes/` (postmodernisme, fin des grands récits) ✅
-- [ ] Fiches penseurs de l'IA / transhumanisme (à créer) — ex. Nick Bostrom
-- [ ] Fiche **Timothy Morton** (écologie profonde) — mentionné en section IV
+- [x] Fiches penseurs de l'IA / transhumanisme ✅ — [[C_Philosophes/Nick_Bostrom\|Nick Bostrom]] + courant [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme]]
+- [x] Fiche **Timothy Morton** (écologie profonde, hyperobjets) ✅
 - [ ] Lien vers `E_Concepts/` — Liberté, Pouvoir, Nature, Vérité (post-vérité)
 - [ ] Lien vers `B_Disciplines/` — Éthique (bioéthique), Philosophie_politique, Esthétique
 

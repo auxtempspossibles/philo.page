@@ -42,6 +42,8 @@
 - **Continuité · Derrida** → La déconstruction des binaires (nature/culture, masculin/féminin) est partagée ; Butler applique cette méthode au genre.
 - **Continuité · [[C_Philosophes/Hegel|Hegel]] / [[C_Philosophes/Karl_Marx|Marx]]** → L'identité comme reconnaissance sociale et la lutte pour l'inclusion politique sont des thèmes hégéliens que Butler réactive dans un cadre queer.
 
+- **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+
 ## Notes personnelles
 - Butler est une philosophe *politique* : sa théorie du genre n'est pas descriptive mais prescriptive — elle vise à ouvrir des espaces de vie pour ceux qui sont exclus par les normes dominantes.
 - La notion de « performativité » est souvent mal comprise : ce n'est pas que le genre est un « choix » ou une « illusion », mais qu'il est *répété* dans des conditions de pouvoir inégales (on ne peut pas performer librement son genre si on risque la violence).

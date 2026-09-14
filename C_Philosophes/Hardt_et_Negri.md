@@ -55,6 +55,8 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → Opposition : pas de débat démocratique universel possible dans Empire selon Hardt & Negri ; la démocratie doit naître de la multitude en acte, pas de la discussion idéal.
 - **Continuité · [[C_Philosophes/Zygmunt_Bauman|Bauman]]** → Convergence sur le diagnostic (mondialisation, précarité, liquéfaction du politique), divergence sur la solution (communs révolutionnaires vs réformes sociales).
 
+- **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+
 ## Notes personnelles
 - *Empire* (2000) a été lu comme un « manifeste du mouvement altermondialiste » : il donne un cadre théorique à la mondialisation vue d'en bas.
 - La notion de **communs** est sans doute leur apport le plus durable : elle irrigue aujourd'hui les débats sur les données, les logiciels libres, l'eau, les semences et les villes.
