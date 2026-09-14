@@ -26,7 +26,7 @@
 - **Éthique conséquentialiste** (utilitarisme en population-éthique)
 
 ## Influences
-- **A l'influence de :** [[C_Philosophes/John_Stuart_Mill|Mill]] (utilitarisme, éthique des populations), [[C_Philosophes/Hobbes|Hobbes]] (le pire des scénarios comme point de départ de la rationalité politique)
+- **A l'influence de :** [[C_Philosophes/John_Stuart_Mill|Mill]] (utilitarisme, éthique des populations), [[C_Philosophes/Thomas_Hobbes|Hobbes]] (le pire des scénarios comme point de départ de la rationalité politique)
 - **Il a influencé :** le débat public sur l'IA et les risques globaux ; les chercheurs en sûreté de l'IA (alignment) ; la philosophie morale de l'avenir (MacAskill, le « longtermism »)
 
 ## Citations marquantes
@@ -37,8 +37,8 @@
 
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]]** → héritage utilitariste : l'éthique des populations et le bien-être agrégé comme critère de choix pour les politiques publiques de l'IA.
-- **Continuité · [[C_Philosophes/Hobbes|Thomas Hobbes]]** → même structure de pensée : penser le pire pour organiser la prudence — le risque existentiel est un « Léviathan inversé », qu'aucune souveraineté ne contient encore.
-- **Opposition · [[C_Philosophes/Bernard_Stiegler|Bernard Stiegler]]** → critique de la « pensée du risque » : la technicité n'est pas seulement menace (pharmakon), elle est condition de l'esprit ; le transhumanisme risque d'abandonner le soin aux systèmes.
+- **Continuité · [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]]** → même structure de pensée : penser le pire pour organiser la prudence — le risque existentiel est un « Léviathan inversé », qu'aucune souveraineté ne contient encore.
+- **Opposition · [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]]** → critique de la « pensée du risque » : la technicité n'est pas seulement menace (pharmakon), elle est condition de l'esprit ; le transhumanisme risque d'abandonner le soin aux systèmes.
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
