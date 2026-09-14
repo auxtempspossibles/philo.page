@@ -37,6 +37,7 @@
 
 - **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+- **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
 ## Notes personnelles
 - Russell est le pilètre de la rigueur logique appliquée à la philosophie. Il veut que la pensée soit aussi précise qu'une équation.
 - Sa vie est un exemple de l'intellectuel engagé, passant de la logique pure à la défense des droits humains.
