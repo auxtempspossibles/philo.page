@@ -68,7 +68,8 @@ La Renaissance prépare la **révolution scientifique** du XVIIe siècle par :
 ### Humanisme
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Pétrarque** (Francesco Petrarca) | 1304–1374 | [C_Philosophes/Petrarque.md](../C_Philosophes/Petrarque.md) | Père de l'humanisme ; *Secretum*, *De remediis* ; *Canzoniere* |
+| **Pétrarque** (Francesco Petrarca) | 1304–1374 | [[C_Philosophes/Petrarque\|Pétrarque]] | Père de l'humanisme ; *Secretum*, *De remediis* ; *Canzoniere* |
+| **Lorenzo Valla** | 1407–1457 | [[C_Philosophes/Valla\|Valla]] | Philologie critique ; démonte la Donation de Constantin ; *Elegantiae* |
 | **Nicolas de Cues** (Nikolaus von Kues) | 1401–1464 | [C_Philosophes/Nicolas_de_Cues.md](../C_Philosophes/Nicolas_de_Cues.md) | « Docte ignorance » ; Dieu comme *coincidentia oppositorum* ; univers infini |
 | **Marsile Ficin** (Marsilio Ficino) | 1433–1499 | [C_Philosophes/Marsile_Ficin.md](../C_Philosophes/Marsile_Ficin.md) | Traduction de Platon ; néoplatonisme florentin ; *Theologia Platonica* |
 | **Pic de la Mirandole** (Giovanni Pico) | 1463–1494 | [C_Philosophes/Pic_de_la_Mirandole.md](../C_Philosophes/Pic_de_la_Mirandole.md) | *Discours sur la dignité de l'homme* ;conciliation de toutes les traditions |
