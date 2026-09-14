@@ -19,7 +19,8 @@
 1. **La philologie critique** — Valla fonde l'histoire philologique : le texte doit être daté, situé, comparé. La *Donation de Constantin* (le faux document le plus influent de l'Occident médiéval) est démontée par l'anachronisme linguistique : le « latin médiéval » n'est pas celui du IVe siècle. C'est l'ancêtre de la critique historique.
 2. **Critique de la scolastique** — contre les dialecticiens, Valla remet la rhétorique au cœur de la pensée : le latin correct (les *Elegantiae*) n'est pas un luxe, il est le lieu du vrai raisonnement. La logique formelle se dissout dans l'usage de la langue.
 3. **L'épicurisme chrétien** — dans *De voluptate*, Lorenzo Valla défend que le plaisir est le souverain bien, tout en le réinterprétant chrétiennement : la béatitude est un plaisir, et le plaisir n'est pas honteux. Réhabilitation inattendue d'Épicure dans l'Italie humaniste.
-4. **La liberté (De libero arbitrio)** — contre les positions calvinistes, Valla soutient la liberté humaine, mais en dialogue avec la théologie : la grâce ne détruit pas la volonté.
+4. **La liberté (De libero arbitrio)** — contre les positions fatalistes, Valla soutient la liberté humaine, mais en dialogue avec la théologie : la grâce ne détruit pas la volonté. Son dialogue préfigure les débats de la Réforme.
+5. **Le plaisir réhabilité** — dans *De voluptate*, le plaisir n'est pas la débauche mais la béatitude : Valla réconcilie Épicure et l'Évangile, là où la scolastique méprisait l'un et sacralisait l'autre.
 
 ## Courant / École philosophique
 - **Humanisme** (XVe siècle, Renaissance italienne)
@@ -49,6 +50,7 @@
 ## Notes personnelles
 - Valla est l'un des « ancêtres oubliés » de la critique moderne : sa démonstration de la fausseté de la Donation de Constantin (1440) est le modèle de toute critique textuelle — la langue, datée et comparée, devient un tribunal de la vérité historique.
 - Sa critique de la logique scolastique annonce une tension toujours actuelle : la logique formelle peut-elle remplacer le bon usage de la langue ?
+- Valla est un maillon clé entre l'humanisme (Pétrarque) et la philologie moderne : sa méthode (dater, situer, comparer) est encore celle des critiques textuels d'aujourd'hui.
 
 ---
 *Créée le : 2026-09-14*

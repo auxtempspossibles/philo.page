@@ -20,6 +20,7 @@
 2. **L'écologie sans nature** — la « Nature » est un concept esthétique (le paysage romantique, l'arrière-plan) qui masque l'interdépendance ; l'écologie véritable commence quand la nature cesse d'être un décor opposé à l'humain.
 3. **L'inter-être (interbeing)** — emprunt au bouddhisme (Thich Nhat Hanh) : aucun être n'est autonome, tout est nœud d'interdépendance ; la solidarité s'étend aux non-humains (animaux, écosystèmes, objets techniques).
 4. **Mélancolie écologique** — le deuil des formes de vie en disparition n'est pas à dépasser mais à assumer : la tristesse écologique est une lucidité, non une pathologie.
+5. **L'esthétique des objets** — l'objet n'est jamais « simple » : il excède toujours nos schémas d'accès, il se retire. Une esthétique de la profondeur des choses — contre le « flat ontology » simplifié — fait place au monstrueux, au bizarre, à l'intrus.
 
 ## Courant / École philosophique
 - **Philosophie orientée objet (OOO)** — Graham Harman, Ian Bogost
@@ -47,6 +48,7 @@
 ## Notes personnelles
 - Les hyperobjets sont le geste le plus original de Morton : penser une entité dont la grandeur échappe à la perception sensible et au cadre philosophique du « sujet qui se représente le monde ».
 - L'« écologie sans nature » est un renversement éclairant : défendre la nature, c'est souvent figer un paysage esthétique ; penser l'interdépendance, c'est engager tout ce qui est.
+- Le vocabulaire de Morton (hyperobjet, inter-être, mélanconie écologique) est passé dans la culture écologique contemporaine : il fournit à l'anthropocène ses concepts — et ses affects.
 
 ---
 *Créée le : 2026-09-14*

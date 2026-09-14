@@ -17,6 +17,8 @@
 1. **Paradigme** — Un paradigme est l'ensemble des théories, méthodes et standards d'une communauté scientifique à un moment donné. La science normale résout les problèmes posés par le paradigme.
 2. **Révolution scientifique** — Quand les anomalies s'accumulent et que le paradigme ne peut plus les résoudre, une révolution scientifique survient : un nouveau paradigme remplace l'ancien. Le changement n'est pas cumulatif mais discontinu.
 3. **Incommensurabilité** — Deux paradigmes sont incommensurables : ils ne partagent pas les mêmes standards, les mêmes concepts, les mêmes problèmes. On ne peut pas les comparer objectivement.
+4. **La conversion** — le passage d'un paradigme à l'autre n'est pas une démonstration mais une conversion : le scientifique « voit » le monde autrement, comme dans un renversement de figure (le canard-lapin de Gestalt). La persuasion et la communauté, non la preuve, opèrent le changement.
+5. **Les rôles de l'exemplarité** — la science s'apprend par des « exemples » paradigmatiques (les problèmes modèles des manuels), non par des règles abstraites : c'est par la pratique de résoudre des exercices que le scientifique intériorise le paradigme.
 
 ## Courant / École philosophique
 - **Philosophie des sciences** (XXe siècle)
@@ -45,6 +47,7 @@
 - Kuhn est l'un des philosophes les plus influents du XXe siècle, mais aussi l'un des plus mal compris. Sa théorie des paradigmes est souvent réduite à un slogan ("changement de paradigme") alors qu'elle est beaucoup plus nuancée.
 - La question de l'incommensurabilité est cruciale : si deux paradigmes sont incommensurables, comment pouvons-nous dire qu'un paradigme est "meilleur" qu'un autre ?
 - L'impact de Kuhn sur les sciences sociales est immense : ses idées ont été reprises par la sociologie des sciences, l'anthropologie, et les études culturelles.
+- Kuhn est souvent cité pour « il n'y a pas de progrès vers la vérité » — une lecture radicalisée qu'il a lui-même tempérée dans le Post-scriptum de 1969 et ses derniers textes : la science progresse, mais de manière incommensurable et non téléologique.
 
 ---
 *Créée le : 2026-09-14*

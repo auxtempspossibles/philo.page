@@ -47,7 +47,8 @@
 ## Notes personnelles
 - Antisthène est le penseur le plus sous-estimé de l'Antiquité. C'est pourtant lui qui a fondé le cynisme, courant qui a directement influencé Diogène, puis le stoïcisme, puis, par-delà, toute la tradition de la critique radicale des conventions sociales.
 - La figure de Diogène dans le tonneau est l'héritière directe d'Antisthène : vivre selon la nature, contre les conventions, dans l'autosuffisance.
-- L'idée que la vertu est suffisante au bonheur est un principe socratique que Antisthène radicalise en un mode de vie : le cynisme n'est pas une théorie, c'est une pratique.
+- L'idée que la vertu est suffisante au bonheur est un principe socratique qu'Antisthène radicalise en un mode de vie : le cynisme n'est pas une théorie, c'est une pratique.
+- Le lien cynisme → stoïcisme (Antisthène → Diogène → Cratès → Zénon) est l'une des filiations les plus directes de l'histoire de la philosophie : le stoïcisme est en partie un cynisme « urbanisé ».
 
 ---
 *Créée le : 2026-09-14*

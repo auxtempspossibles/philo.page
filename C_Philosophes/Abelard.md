@@ -19,6 +19,8 @@
 1. **Dialectique théologique** — Dans le *Sic et Non*, Abélard applique la méthode dialectique aux textes sacrés : on expose les arguments pour et contre chaque proposition théologique, puis on les résout par l'exégèse raisonnée. C'est l'invention de la méthode scolastique.
 2. **« Je ne puis comprendre pour croire »** — Inversion de la formule anselmienne « je crois afin de comprendre ». Chez Abélard, la compréhension rationnelle est le *préalable* de la foi, pas sa conséquence. C'est une révolution épistémologique.
 3. **Moralisme de l'intention** — Dans l'*Ethica*, le péché n'est pas dans l'action mais dans le consentement de la volonté. Sans consentement volontaire, il n'y a pas de péché, même si l'action semble extérieurement mauvaise. C'est une morale de l'intention, pas de l'acte.
+4. **Le conceptualisme sur les universaux** — Contre le réalisme de Guillaume de Champeaux (les universaux comme choses) et le nominalisme radical (les universaux comme simples souffles de la voix), Abélard propose que les universaux sont des *sermones* (mots signifiants) : ils signifient des choses réelles mais n'ont pas d'existence propre. Position médiane qui annonce les solutions modernes.
+5. **L'éthique de la conscience** — Le péché véritable est le « mépris de Dieu » dans l'intention, pas l'acte extérieur. Un acte bon fait avec une intention mauvaise est un péché ; un désir subi sans consentement ne l'est pas. La morale se déplace de l'acte vers le sujet.
 
 ## Courant / École philosophique
 - **Scolastique naissante** (XIIe siècle, écoles cathédrales)
@@ -53,6 +55,7 @@
 - Abélard est le penseur le plus « moderne » du Moyen Âge : son inversion de la formule anselmienne (« je ne puis comprendre pour croire ») est un tournant majeur dans l'histoire de la pensée.
 - Son histoire avec Héloïse est aussi un drame philosophique : deux esprits égaux, brisés par les conventions sociales de l'époque. Les lettres d'Héloïse sont des textes philosophiques à part entière.
 - Le *Sic et Non* est l'invention de la méthode scolastique : exposer les arguments pour et contre, puis résoudre par l'exégèse raisonnée. C'est le germe de toute la philosophie médiévale.
+- La condamnation de ses thèses théologiques au concile de Sens (1121, puis 1141 sous Bernard de Clairvaux) montre la tension de la scolastique naissante : la rationalisation du dogme dérange les autorités ecclésiales.
 
 ---
 *Créée le : 2026-09-14*

@@ -20,6 +20,8 @@
 1. **Socrate historien** — Xénophon défend un Socrate moralisateur, pieux et utile, contrairement au Socrate énigmatique et dialectique de Platon. Son portrait est plus « conventionnel » : un philosophe qui ne réclamait jamais de salaire et ne corrompait pas la jeunesse.
 2. **L'éducation du chef (Cyropédie)** — L'éducation politique idéale repose sur la discipline, la patience, l'endurance et la justice. Cyrus apprend à commander en apprenant d'abord à obéir. C'est un traité de philosophie politique déguisé en biographie.
 3. **L'autosuffisance (autarkeia)** — Reprenant l'enseignement socratique, Xénophon valorise l'indépendance du sage face aux contingences. Dans l'Économique, l'art de bien gérer son ménage est une forme de sagesse pratique.
+4. **L'éducation du corps** — Dans la Cyropédie et le traité De la chasse, la discipline physique (chasse, endurance, frugalité) est le chemin de la vertu : le corps entraîné soutient l'âme forte. Xénophon est l'un des premiers à faire de l'entraînement physique une philosophie.
+5. **La réhabilitation de Socrate** — Les Mémorables sont une apologie : Socrate n'exigeait pas de salaire (contrairement aux Sophistes), il ne corrompait pas la jeunesse, il rendait service à ses amis. Xénophon défend son maître mort, comme Platon dans son Apologie, mais avec un ton plus simple et plus moral.
 
 ## Courant / École philosophique
 - **Socratisme** (courant des « petits socratiques »)
@@ -50,7 +52,8 @@
 ## Notes personnelles
 - Xénophon est le penseur le moins étudié du « triumvirat socratique » (Socrate, Platon, Xénophon), mais son importance comme source historique est inestimable. Sans lui, notre connaissance de Socrate serait beaucoup plus fragile.
 - L'Anabase est un chef-d'œuvre de littérature de voyage et de stratégie militaire — c'est aussi, indirectement, un texte philosophique sur l'autosuffisance et la résilience.
-- La question de savoir quel portrait de Socrone est le plus fidèle (Platon ou Xénophon) est au cœur de la « question socratique » : est-il possible de reconstruire le « vrai » Socrate à partir de ses disciples ?
+- La question de savoir quel portrait de Socrate est le plus fidèle (Platon ou Xénophon) est au cœur de la « question socratique » : est-il possible de reconstruire le « vrai » Socrate à partir de ses disciples ?
+- Xénophon est aussi un penseur de l'éducation politique : la Cyropédie a inspiré Machiavel (Le Prince y renvoie implicitement) et les « miroirs des princes » de la Renaissance.
 
 ---
 *Créée le : 2026-09-14*

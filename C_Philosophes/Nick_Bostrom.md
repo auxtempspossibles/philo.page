@@ -19,6 +19,7 @@
 2. **L'argument de la simulation** — si des civilisations avancées pouvaient simuler des consciences, et le font, alors la probabilité que nous vivions dans une simulation est élevée ; l'argument ne conclut pas au pessimisme, il force à prendre la question métaphysique au sérieux.
 3. **La superintelligence et le problème du contrôle** — une intelligence artificielle surpassant la nôtre poserait un problème d'alignement de ses buts avec les nôtres : la difficulté n'est pas de la créer, mais de la faire s'occuper de ce que nous voulons réellement.
 4. **Le transhumanisme** — l'augmentation des capacités humaines (longévité, cognition, bien-être) n'est pas une trahison de l'humanité mais la poursuite de son projet : être l'auteur de son propre devenir (dignité, autonomie, responsabilité).
+5. **Le raisonnement anthropique** — nos observations du monde sont conditionnées par le fait que nous existons pour les faire : le « paradoxe du Jugement dernier » et les théorèmes anthropiques restructurent l'inférence probabiliste en cosmologie et en théorie des risques.
 
 ## Courant / École philosophique
 - **Transhumanisme** (courant académique)
@@ -48,6 +49,7 @@
 ## Notes personnelles
 - Bostrom rend « populaire » la philosophie des risques globaux : son argument de la simulation a traversé la culture populaire, mais son vrai sujet est la prudence épistémologique face à des enjeux que l'expérience ne peut pas encore tester.
 - Le débat Bostrom/Stiegler résume une question clé du XXIe : la technique est-elle un risque à gouverner ou une pharmacologie à soigner ?
+- Bostrom a marqué le débat public : son argument de la simulation a inspiré films et séries, mais son vrai sujet reste la rationalité sous incertitude radicale — comment décider quand l'expérience est impossible ?
 
 ---
 *Créée le : 2026-09-14*
