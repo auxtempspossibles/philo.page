@@ -59,6 +59,9 @@
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
+- **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]].
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+
 ## Notes personnelles
 Érasme est **le plus grand lettré de son siècle** (le « prince des humanistes » selon ses contemporains). Voltaire le plaçait à côté de Voltaire lui-même. Pourtant, Érasme a souvent été **critiqué** :
 

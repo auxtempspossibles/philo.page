@@ -37,6 +37,9 @@
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
+- **Justice** → [[E_Concepts/Justice/Justice|Justice]].
+
 ## Notes personnelles
 - Rawls a redonné vie à la philosophie politique en la rendant rigoureuse et "normative" (elle ne se contente pas de décrire, elle propose des modèles de justice).
 - Sa théorie est un pont entre le libéralisme classique et la recherche d'une justice sociale distributive.

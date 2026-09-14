@@ -37,6 +37,8 @@
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]]
 
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]].
+
 ## Notes personnelles
 
 ---

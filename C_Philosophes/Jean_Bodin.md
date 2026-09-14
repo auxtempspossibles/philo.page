@@ -39,6 +39,10 @@
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 
+- **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]].
+
+- **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]].
+
 ## Notes personnelles
 
 ---

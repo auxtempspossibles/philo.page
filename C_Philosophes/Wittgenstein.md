@@ -38,6 +38,11 @@
 - **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]].
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+
 ## Notes personnelles
 - Wittgenstein est le philosophe de la "clarté". Il ne cherche pas à construire un système, mais à nettoyer les malentendus du langage.
 - Sa vie est aussi importante que sa pensée : une quête de pureté et d'authenticité presque monacale.

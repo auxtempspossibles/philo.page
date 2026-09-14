@@ -72,6 +72,8 @@
 - **Esthetique** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]].
+
 ## Notes personnelles
 Hegel est **le plus grand philosophe systématique** de la modernité. Il a tenté de penser **tout** : la logique, la nature, l'histoire, le droit, l'art, la religion. Son système a une **cohérence** interne qui force l'admiration, même si l'on est en désaccord.
 

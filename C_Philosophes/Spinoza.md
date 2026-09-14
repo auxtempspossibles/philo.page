@@ -57,6 +57,8 @@
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (substance une, panthéisme, ordre géométrique).
 - **Œuvre** → [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]] (ordre géométrique, Dieu/Nature).
 
+- **Être** → [[E_Concepts/Etre/Etre|Être]].
+
 ## Notes personnelles
 
 - L'**Éthique** est écrite « ordine geometrico » (à la manière des géomètres) : définitions, axiomes, propositions, démonstrations. C'est un choix radical : la philosophie doit être aussi rigoureuse que les mathématiques.

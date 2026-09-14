@@ -44,6 +44,9 @@
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
+- **Justice** → [[E_Concepts/Justice/Justice|Justice]].
+
 ## Notes personnelles
 [à compléter : rapport entre Marx et les études postcoloniales, influence sur la sociologie critique]
 

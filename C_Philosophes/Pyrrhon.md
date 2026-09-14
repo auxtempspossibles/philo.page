@@ -37,6 +37,8 @@
 - **Opposition · Pyrrhon** ↔ **[[C_Philosophes/Epicure|Épicure]]** → scepticisme contre dogmatisme
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
+- **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
+
 ## Notes personnelles
 [à compléter : rapport entre scepticisme pyrrhonien et bouddhisme Madhyamaka, influence sur les sciences modernes]
 

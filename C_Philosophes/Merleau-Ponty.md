@@ -38,6 +38,9 @@
 - **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]].
+- **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]].
+- **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]].
+
 ## Notes personnelles
 - Merleau-Ponty réconcilie le sujet et l'objet par la notion de "corps". Il refuse de voir la conscience comme une entité désincarnée.
 - Sa pensée est une critique de l'intellectualisme pur : on ne pense pas avec un esprit abstrait, mais avec un corps vivant.

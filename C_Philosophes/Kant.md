@@ -54,6 +54,13 @@
 - **Esthetique** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Œuvre** → [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] (conditions de la connaissance).
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
+- **Bien** → [[E_Concepts/Bien/Bien|Bien]].
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]].
+- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]].
+
 ## Notes personnelles
 - La **Critique de la Raison pure** est l'un des livres les plus difficiles jamais écrits en philosophie. Kant utilise un langage technique (transcendantal, a priori, synthétique) qu'il faut apprendre.
 - Le **dualisme phénomènes/noumènes** est la clé de toute la philosophie kantienne : il permet de sauver à la fois la science (phénomènes déterminés) et la liberté/morale (noumènes libres).

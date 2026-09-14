@@ -40,6 +40,10 @@
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]].
+- **Tabula rasa** → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]].
+- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]].
+- **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]].
+
 ## Notes personnelles
 [à compléter : rapport entre Locke et les droits de l'homme, influence sur la Déclaration d'Indépendance des États-Unis]
 

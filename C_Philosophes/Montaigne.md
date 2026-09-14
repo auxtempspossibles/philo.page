@@ -57,6 +57,11 @@
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
+- **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
+- **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]].
+
+- **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]].
+
 ## Notes personnelles
 Montaigne est **le père de l'essai moderne** (le mot est de lui, du latin *exagium*, « peser »). L'*Essai* est **le genre littéraire inventé** pour penser l'incertitude. Loin de l'austère traité scolastique, l'essai est un **livre de bord** d'un sujet qui doute.
 

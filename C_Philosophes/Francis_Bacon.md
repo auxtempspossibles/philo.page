@@ -38,6 +38,9 @@
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]]
 
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]].
+- **Observation** → [[E_Concepts/Observation/Observation|Observation]].
+
 ## Notes personnelles
 
 ---

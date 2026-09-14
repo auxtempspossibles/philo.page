@@ -40,6 +40,9 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Pessimisme et existentialisme naissant]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
+- **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]].
+- **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]].
+
 ## Notes personnelles
 [à compléter : rapport entre Kierkegaard et les thérapies existentielles, influence sur la psychiatrie]
 

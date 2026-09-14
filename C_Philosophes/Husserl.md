@@ -41,6 +41,9 @@
 - **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]].
+- **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]].
+- **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]].
+
 ## Notes personnelles
 - Husserl cherche à sauver la philosophie de la psychologisation : il ne veut pas étudier "comment l'esprit fonctionne", mais "comment les essences apparaissent".
 - Sa méthode est radicale : il veut revenir à l'évidence pure de la conscience.

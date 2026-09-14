@@ -51,6 +51,13 @@
 - **Œuvre** → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] (justice, cité idéale, allégorie de la caverne).
 - **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].
 - **Maieutique** → [[E_Concepts/Maieutique/Maieutique|Maieutique]].
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
+- **Justice** → [[E_Concepts/Justice/Justice|Justice]].
+- **Bien** → [[E_Concepts/Bien/Bien|Bien]].
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
+- **Être** → [[E_Concepts/Etre/Etre|Être]].
+
 ## Notes personnelles
 - Le fait que Platon ait écrit sous forme de **dialogues** (et non de traités) est en soi un choix philosophique : la vérité se construit par l'échange, pas par dogme.
 - La théorie des Formes pose le problème de la « participation » : comment les choses sensibles participent-elles aux Formes ? Aristote critique cela dans sa théorie de la matière/forme.

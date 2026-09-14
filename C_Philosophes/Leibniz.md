@@ -74,6 +74,9 @@
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (monades, harmonie préétablie, raison suffisante).
 
+- **Tabula rasa** → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]].
+- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]].
+
 ## Notes personnelles
 
 Leibniz est **le plus grand intellectuel** de son siècle (avec Newton). Il a fondé (ou co-fondé) :
