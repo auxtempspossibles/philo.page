@@ -50,6 +50,7 @@
 - **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → l'introspection des Essais prolonge le *Secretum*
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
+- **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 ## Notes personnelles
 Pétrarque est à la fois **le dernier homme médiéval** (il est chrétien sincère, parle d'Augustin, dialogue avec les Pères) et **le premier moderne** (il invente la subjectivité, le rapport vivant aux classiques, l'érudition laïque). Sa *montée du Mont Ventoux* (1336) — où il médite en lisant les *Confessions* d'Augustin — est un moment fondateur de la Renaissance : le paysage devient lieu d'expérience intérieure.
 

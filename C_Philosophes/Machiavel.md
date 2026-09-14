@@ -60,6 +60,7 @@
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[03_Renaissance/periode|Renaissance]].
+- **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 ## Notes personnelles
 Machiavel est **le penseur le plus mal lu** de l'histoire de la philosophie. Le « machiavélisme » (en mauvaise part) est une **invention** de ses ennemis — surtout des **anti-italiens** français et anglais au XVIe siècle. L'auteur du *Prince* est en réalité :
 

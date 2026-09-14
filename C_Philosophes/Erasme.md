@@ -58,6 +58,7 @@
 - **Filiation · Rabelais** → disciple direct
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
+- **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 ## Notes personnelles
 Érasme est **le plus grand lettré de son siècle** (le « prince des humanistes » selon ses contemporains). Voltaire le plaçait à côté de Voltaire lui-même. Pourtant, Érasme a souvent été **critiqué** :
 

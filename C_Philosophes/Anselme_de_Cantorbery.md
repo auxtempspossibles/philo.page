@@ -48,6 +48,7 @@
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
+- **Courant** → [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]].
 ## Notes personnelles
 [Anselme est le « père de la scolastique » : il fonde la tradition de la théologie rationnelle qui atteindra son apogée avec Thomas d'Aquin. L'argument ontologique reste l'un des arguments les plus discutés de l'histoire de la philosophie — il est toujours vivant en logique modale et en philosophie de la religion.]
 

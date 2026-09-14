@@ -59,6 +59,7 @@
 - **Continuité · Pavlov, Watson** → le conditionnement comme nouvelle pédagogie (béhaviorisme)
 
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 ## Notes personnelles
 Helvétius est **le scandale** des Lumières. *De l'Esprit* déclenche :
 - la **condamnation** de la Sorbonne (1758),

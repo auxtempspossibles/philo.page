@@ -40,6 +40,7 @@
 
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]].
 ## Notes personnelles
 [à compléter : rapport entre Berkeley et les sciences cognitives contemporaines, lien avec le solipsisme]
 

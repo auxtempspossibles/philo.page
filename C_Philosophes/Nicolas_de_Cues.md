@@ -53,6 +53,7 @@
 - **Continuité · [[C_Philosophes/Galilee|Galilée]]** → la mathématisation de la nature
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
+- **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 ## Notes personnelles
 Nicolas de Cues est l'une des figures les plus importantes et **les moins connues** de la philosophie. C'est un **penseur-frontière** :
 

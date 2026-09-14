@@ -52,6 +52,7 @@
 - **Continuité · Marsile Ficin / Érasme** → tous deux humanistes chrétiens, mais Érasme sera plus critique
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
+- **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 ## Notes personnelles
 Ficin est le **grand passeur** : sans lui, Platon serait resté un auteur mal lu à travers le *Timée* latin de Chalcidius, et Plotin aurait continué à être inconnu en Occident. Sa traduction des *Ennéades* (1492) est un événement de la même ampleur que la *Patristica* d'Érasme (1516).
 

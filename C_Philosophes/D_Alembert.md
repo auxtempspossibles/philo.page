@@ -59,6 +59,7 @@
 
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 ## Notes personnelles
 D'Alembert est **le Newton français**. Ses travaux en mécanique, hydrodynamique, astronomie sont des sommets de la science du XVIIIe siècle. Il est l'un des plus grands mathématiciens de tous les temps (avec Euler, Lagrange, Gauss) — et l'un des plus **discrets**. C'est le mathématicien de l'**équation aux dérivées partielles** (équation de d'Alembert), du **théorème de d'Alembert** (en algèbre : tout polynôme de degré *n* a *n* racines complexes).
 

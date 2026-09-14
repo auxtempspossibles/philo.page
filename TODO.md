@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-13** (Phase 6 lancée — fiches de courant : Patristique + Rationalisme)
+> Dernière mise à jour : **2026-09-14** (Phase 6 en cours — fiches de courant : Patristique + Rationalisme + Scolastique + Humanisme + Philosophie_Politique + Empirisme + Lumieres)
 
 ## 🎯 Objectif du projet
 
@@ -18,7 +18,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 📍 État des lieux (2026-09-10)
 
 | Zone | Statut réel |
-|---|---|
+| --- | --- |
 | `C_Philosophes/` (par penseur) | ✅ **83 fiches** remplies, qualité homogène — de Thalès à Latour |
 | `01_Antiquite` | ✅ Pré-socratiques (4 fiches) + 3 fiches de période (`Socrate_Platon_Aristote`, `Ecoles_hellenistiques`, `Neoplatonisme`) |
 | `02_Moyen_Age` | 🟡 `periode.md` seul. Anselme, Ockham dans `C_Philosophes/` |
@@ -37,6 +37,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `F_Auteurs_Contemporains/` | ✅ Fiche pilote : **Bernard Stiegler** (technique, pharmakon, psychopouvoir) |
 
 ### Points de vigilance
+
 - **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
 - **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 **terminée** : décision = **convertir**, 4 familles committées (`cc933cf`, `1ef2806`, `c6f672d`, `680dac5`) — cf. [`PLAN_Phase5_Conversion_Wiki.md`](./PLAN_Phase5_Conversion_Wiki.md).
 - **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
@@ -46,16 +47,17 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ## 🔜 Priorités (ordre d'exécution)
 
 > ### 🎯 En cours — Phase 6 (backlog) : fiches de courant des sous-dossiers vides
-> **2/11 faites** : `02/Patristique/Patristique` et `04/Rationalisme/Rationalisme`
+>
+> **7/11 faites** : `02/Patristique/Patristique`, `04/Rationalisme/Rationalisme`, `02/Scolastique/Scolastique`, `03/Humanisme/Humanisme`, `03/Philosophie_Politique/Philosophie_Politique`, `04/Empirisme/Empirisme`, `04/Lumieres/Lumieres`
 > (retours bidirectionnels posés ; `verify_links.py` : 0 lien cassé, bidirectionnalité OK).
-> Prochaine fiche conseillée : `04/Empirisme` (Locke, Berkeley, Hume, Condillac déjà fichés).
-> Restent ensuite : 02/Scolastique, 03/Humanisme, 03/Philosophie_Politique, 03/Science,
-> 04/Lumieres, 06/Existentialisme, 06/Phenomenologie, 06/Philosophie_Analytique.
+> Restent ensuite : 03/Science, 06/Existentialisme, 06/Phenomenologie, 06/Philosophie_Analytique.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
+
 Commit des fiches XXIe : Lyotard, Bauman, Hardt & Negri, Butler, Latour + `07_Contemporain/periode.md` + ce `TODO.md`. Travail réel désormais protégé (plus de risque d'écrasement).
 
 ### Phase 1 — Réseau de liens transversaux (cœur de la valeur) ✅ FAIT
+
 L'objectif du projet est une base **« liée entre elle »**. 83 fiches existent ; le maillage est
 le travail à plus haut rendu, sur du contenu déjà écrit.
 
@@ -64,6 +66,7 @@ le travail à plus haut rendu, sur du contenu déjà écrit.
 **✅ Suite Vague A FAITE (`31b9b0d`)** : Pascal → Existentialisme (nouvelle section « Précurseurs (XVIIe) » du hub) ; Saint-Simon, Fourier, Owen, Renouvier → Philosophie_Politique (hub enrichi : + Thomas More, + les 4). **~30/83 fiches reliées.**
 
 **✅ Terminaison FAITE (2026-09-11)** — trois vagues, dans cet ordre :
+
 - [x] **Axe chronologique** (`071415b`) : **74 fiches** reliées à leur note de période/courant, avec les retours manquants côté notes (Anselme, Ockham, Engels, Nietzsche, Thomas_More) ; 10 mentions nues converties en liens dans `05_XIXe_Siecle/periode.md`, 2 lignes de tableau complétées dans `02_Moyen_Age/periode.md`, 3 liens cassés réparés dans `06_Xxe_Siecle/periode.md` (Derrida, Deleuze, Lacan). **83/83 fiches** ont désormais au moins un lien hub.
 - [x] **Graphe fiche↔fiche** (`6b6cb06`, `f37805d`) : **399 liens** créés — les noms en gras des sections « Liens avec d'autres philosophes » étaient du texte mort (le graphe penseur↔penseur passe de 0 arête à ~390), y compris les noms placés après un séparateur `↔`.
 - [x] **Relations typées** (`c8b151a` pilote 10 fiches, `a45cf1c` + `f342281` généralisation) : **648 lignes** typées sur **83/83 fiches** — Continuité 260 · Influence 167 · Opposition 123 · Filiation 98. Taxonomie et format documentés dans [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
@@ -72,8 +75,10 @@ le travail à plus haut rendu, sur du contenu déjà écrit.
 - **Règle** : un lien = bidirectionnel pour les hubs (concepts, disciplines, périodes). **Entre penseurs, l'asymétrie est assumée** (décision utilisateur du 2026-09-11) : une relation d'influence ou de réception n'a pas toujours de contrepartie chez l'autre, et l'inventer serait écrire de l'histoire fausse.
 
 ### Phase 2 — Disciplines (7 fiches-matières) ✅ FAIT
+
 Fiches de synthèse dans `B_Disciplines/`, chacune ancrée sur les penseurs déjà fichés (aucun
 nouveau penseur créé) :
+
 - [x] `Metaphysique/` — Être, substance, causalité (Platon, Aristote, Plotin, Augustin, Anselme, Thomas d'Aquin, Spinoza, Leibniz, Malebranche, Heidegger) — 10 penseurs
 - [x] `Epistemologie/` — Connaissance, vérité, croyance (Socrate, Descartes, Locke, Berkeley, Condillac, Hume, Kant, d'Alembert, Comte, Peirce, Pascal) — 11 penseurs (Popper non fiché → exclu)
 - [x] `Ethique/` — Morale, bien, vertu (Aristote, Kant, Mill, Nietzsche, Spinoza, Hobbes, Rousseau, Pascal, Kierkegaard, Thomas d'Aquin, Augustin) — 11 penseurs (Levinas non fiché → exclu)
@@ -97,6 +102,7 @@ suivre à la lettre**, pas d'invention de structure.
 `B_Disciplines/<D>/<D>.md` et `E_Concepts/<C>/<C>.md`.
 
 **Liens (les DEUX conventions du dépôt — ne pas se tromper)** :
+
 - **Auteur** : `[[C_Philosophes/<Auteur>|<Auteur>]]` (chemin depuis la racine du dépôt, sans `../`).
 - **Période** : `[[0X_<Periode>/periode|<Periode>]]` (racine).
 - **Concepts** : `[[E_Concepts/<C>/<C>|<C>]]` (racine ; dossier ET fichier homonymes).
@@ -108,10 +114,12 @@ la fiche penseur, à côté des autres hubs :
 (idem un retour dans la fiche `periode.md` si l'œuvre y est citée).
 
 **Vérification avant de committer** :
+
 ```bash
 python3 scripts/verify_links.py                    # liens : doit afficher « LIENS CASSÉS : AUCUN »
 python3 scripts/verify_links.py --bidirectional D_Oeuvres   # + retours penseurs sur la phase en cours
 ```
+
 Le script gère les deux conventions de liens (racine + relatifs). Avec `--bidirectional`, il exige
 que **toute fiche non-penseur (œuvre, discipline, période) qui cite un penseur ait son retour dans
 la fiche penseur** ; il ne signale pas l'asymétrie penseur↔penseur (voulue) ni les liens « Voir aussi »
@@ -124,6 +132,7 @@ vers concepts/disciplines (unidirectionnels). Cibler un dossier restreint le rap
 > un `periode.md` racine. Toujours vérifier l'existence avant d'écrire un lien de période.
 
 Lancement avec 6 œuvres fondatrices :
+
 - [x] `Meditations_Descartes/` — cogito, doute méthodique ✅ (exemple de référence)
 - [x] `Republique_Platon/` — justice, cité, allégorie de la caverne
 - [x] `Organon_Aristote/` (Logique) — syllogistique
@@ -137,6 +146,7 @@ Essai_sur_la_connaissance_Hume/Empirisme, Critique_du_Jugement (Kant), Capital_M
 Etre_et_Temps (Heidegger), Structure_Revolutions_Scientifiques (Kuhn).
 
 ### Phase 4 — Dossiers vides → fiches pilotes ✅ FAIT
+
 - [x] `A_Grege_Traditions/Africaine/` — fiche de tradition (`periode.md`) : sagesse orale, ethnophilosophie (Tempels, Kagame), ubuntu, critique (Hountondji, Oruka)
 - [x] `A_Grege_Traditions/Moyen_Orientale/` — fiche pilote : Avicenne (→ Aristote, Thomas d'Aquin, Scolastique, Moyen Âge)
 - [x] `F_Auteurs_Contemporains/` — fiche pilote : Bernard Stiegler (→ Derrida, Heidegger, Foucault, Marx, 07_Contemporain)
@@ -145,17 +155,25 @@ Etre_et_Temps (Heidegger), Structure_Revolutions_Scientifiques (Kuhn).
 - **Retours posés** : hubs (Metaphysique ×3, Ethique ×2, Philosophie_Politique, Scolastique, periode 02, periode 07) + penseurs (Aristote, Thomas d'Aquin, Descartes, Heidegger, Foucault, Marx, Plotin) ; `verify_links.py` : **0 lien cassé, 0 fuite wiki/**, bidirectionnalité OK.
 
 ### Phase 5 — Réintégrer `wiki/` ✅ FAIT
+
 Le wiki Karpathy n'est pas un intrus : contenu philo réel (Socrate, Platon, Kant, Fichte, Anselme,
 Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, eudaimonia, Tathandlung…).
+
 - [x] Décision tracée : conversion (option a) — cf. [`wiki/liaison_plan.md`](./wiki/liaison_plan.md)
 - [x] ~25 concepts wiki convertis en fiches `E_Concepts/` (nommage sans accents), liens bidirectionnels vers les fiches penseurs ; entités wiki sans fiche penseur (Xénophon, Abélard, Antisthène, Sophistes, Mort de Socrate) NON traitées (création de fiches penseurs = tâche séparée)
 - Commits : familles **B** aristotélicienne (`cc933cf`), **A** socratique (`1ef2806`), **C** médiévale (`c6f672d`), **D** allemande (`680dac5`) — 25 fiches, 35 lignes de retour, plus la clôture (`TODO` + `liaison_plan`).
 
 ### Phase 6 — Restes optionnels (backlog, non bloquant)
+
 - **Fiches de courants (11 prévues)** — sur le modèle de `05_XIXe_Siecle/` (Idealisme, Positivisme…) : chaque fiche de courant relie les penseurs déjà fichés, avec retours.
   - [x] `02/Patristique` — Augustin (pivot), débats Trinité / mal / Cité de Dieu ; retour dans `Augustin_d_Hippone.md`
   - [x] `04/Rationalisme` — Descartes, Spinoza, Malebranche, Leibniz (quatre voies de la substance) ; retours dans les 4 fiches
-  - [ ] `04/Empirisme` · `04/Lumieres` · `02/Scolastique` · `03/Humanisme` · `03/Philosophie_Politique` · `03/Science` · `06/Existentialisme` · `06/Phenomenologie` · `06/Philosophie_Analytique` (9 restants)
+  - [x] `02/Scolastique` — Anselme, Thomas d'Aquin, Ockham, Augustin ; retours posés
+  - [x] `03/Humanisme` — Pétrarque, Cues, Ficin, Pic, Érasme, More, Montaigne, Bruno, Galilée ; retours posés
+  - [x] `03/Philosophie_Politique` — Machiavel, More ; retours posés
+  - [x] `04/Empirisme` — Locke, Berkeley, Hume, Condillac ; retours posés
+  - [x] `04/Lumieres` — Voltaire, Montesquieu, Diderot, d'Alembert, Rousseau, Helvétius ; retours posés
+  - [ ] `03/Science` · `06/Existentialisme` · `06/Phenomenologie` · `06/Philosophie_Analytique` (4 restants)
 - Renaissance : Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla (cf. `03_Renaissance/periode.md`)
 - XXIe : Timothy Morton, Nick Bostrom, fiches IA/transhumanisme
 - Concepts 2e vague : `Liberte/`, `Connaissance/`, `Justice/`, `Être/`, `Vérité/`, `Bien/`, `Raison/`
@@ -164,13 +182,15 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 ---
 
 ## 📏 Métrique de fin de projet
-- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — 🟡 **presque** : les zones principales sont toutes remplies, mais **9 sous-dossiers « courants »** restent vides ou à créer (`02/Scolastique`, `03/Humanisme`, `03/Philosophie_Politique`, `03/Science`, `04/Empirisme`, `04/Lumieres`, `06/Existentialisme`, `06/Phenomenologie`, `06/Philosophie_Analytique`) → à traiter en Phase 6 (**2/11 faits** : Patristique, Rationalisme)
+
+- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — 🟡 **presque** : les zones principales sont toutes remplies, mais **4 sous-dossiers « courants »** restent vides ou à créer (`03/Science`, `06/Existentialisme`, `06/Phenomenologie`, `06/Philosophie_Analytique`) → à traiter en Phase 6 (**7/11 faits** : Patristique, Rationalisme, Scolastique, Humanisme, Philosophie_Politique, Empirisme, Lumieres)
 - Toute fiche ≥ 2 liens sortants — ✅ **atteint** (83/83 au 2026-09-11, Phase 1)
 - Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
 - `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (les 6 fondatrices, 2026-09-12)
 - `wiki/` réintégré ou archivé avec décision tracée — ✅ réintégré (Phase 5)
 
 ## 🧭 Conventions (rappel)
+
 - **Fiches** : modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) — les quatre types de relations entre penseurs (Filiation · Influence · Opposition · Continuité) y sont documentés.
 - **Dossiers** : camelCase / `_`, **pas d'accents**, ordre alphabétique (sauf README).
 - **Chaque fiche créée** : liens bidirectionnels dès la création (pas de fiches isolées).

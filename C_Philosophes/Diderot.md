@@ -64,6 +64,7 @@
 - **Influence · Lévi-Strauss** → la structure encyclopédique inspire *Mythologiques*
 
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 ## Notes personnelles
 Diderot est **le penseur central** de l'Encyclopédie et l'un des philosophes les plus **complets** du XVIIIe siècle. Il a écrit dans tous les genres : philosophie, théâtre, roman, critique d'art, sciences, mathématiques, économie. Il est l'**incarnation** du **philosophe des Lumières** au sens le plus ambitieux.
 

@@ -65,6 +65,7 @@
 - **Influence · Révolution française** → la déclaration des droits (1789) s'inspire de Voltaire
 
 - **Période** → [[04_Modernite/periode|Modernité]].
+- **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 ## Notes personnelles
 Voltaire est **la figure centrale des Lumières françaises**. Il est tout à la fois :
 - **philosophe** (la critique de la religion et de la superstition),
