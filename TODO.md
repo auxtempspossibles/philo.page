@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-14** (Phase 6 en cours — fiches de courant : Patristique + Rationalisme + Scolastique + Humanisme + Philosophie_Politique + Empirisme + Lumieres)
+> Dernière mise à jour : **2026-09-14** (Phase 6 terminée + fiches Renaissance Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni créées)
 
 ## 🎯 Objectif du projet
 
@@ -19,7 +19,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 | Zone | Statut réel |
 | --- | --- |
-| `C_Philosophes/` (par penseur) | ✅ **83 fiches** remplies, qualité homogène — de Thalès à Latour |
+| `C_Philosophes/` (par penseur) | ✅ **89 fiches** remplies, qualité homogène — de Thalès à Latour (+ Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni) |
 | `01_Antiquite` | ✅ Pré-socratiques (4 fiches) + 3 fiches de période (`Socrate_Platon_Aristote`, `Ecoles_hellenistiques`, `Neoplatonisme`) |
 | `02_Moyen_Age` | 🟡 `periode.md` seul. Anselme, Ockham dans `C_Philosophes/` |
 | `03_Renaissance` | 🟡 `periode.md` seul. Sous-dossiers courants `Humanisme/`, `Philosophie_Politique/`, `Science/` **CRÉÉS MAIPS VIDES** (10 penseurs déjà dans `C_Philosophes/`) |

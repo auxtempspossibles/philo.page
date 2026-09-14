@@ -40,7 +40,7 @@ Avec l'effritement de l'autorité pontificale (Grand Schisme, Réforme) et l'ém
 | Penseur | Œuvre | Thèse centrale |
 |---|---|---|
 | **Nicolas Machiavel** | *Le Prince* (1513) | La politique obéit à ses propres lois (la « verità effettuale della cosa »), distinctes de la morale chrétienne. |
-| **Jean Bodin** | *Les Six Livres de la République* (1576) | Théorie de la souveraineté ; absolutisme monarchique tempéré. |
+| [[C_Philosophes/Jean_Bodin|Jean Bodin]] | *Les Six Livres de la République* (1576) | Théorie de la souveraineté ; absolutisme monarchique tempéré. |
 | **Thomas More** | *Utopie* (1516) | Fiction d'une île idéale — critique indirecte de l'Europe. |
 | **Althusius** | *Politica methodice digesta* (1603) | Contre-pouvoir, fédéralisme. |
 
@@ -60,7 +60,7 @@ La Renaissance prépare la **révolution scientifique** du XVIIe siècle par :
 | **Copernic** | Héliocentrisme (1543). |
 | **Galilée** | Méthode expérimentale, mathématisation de la nature. |
 | **Giordano Bruno** | Univers infini, pluralité des mondes — brûlé pour cela en 1600. |
-| **Francis Bacon** | *Novum Organum* (1620) — la méthode inductive. |
+| [[C_Philosophes/Francis_Bacon|Francis Bacon]] | *Novum Organum* (1620) — la méthode inductive. |
 | **William Harvey** | Circulation sanguine (1628) — modèle mécaniste du vivant. |
 
 ## Les grands penseurs — fiches détaillées
@@ -100,12 +100,12 @@ La Renaissance prépare la **révolution scientifique** du XVIIe siècle par :
 
 ## À compléter
 
-- [ ] Fiche Jean Bodin dans `C_Philosophes/`
-- [ ] Fiche Francis Bacon dans `C_Philosophes/` (Renaissance tardive / début Modernité)
-- [ ] Fiche Pietro Pomponazzi dans `C_Philosophes/` (averroïsme Renaissance)
-- [ ] Fiche Pierre de la Ramée (Petrus Ramus) dans `C_Philosophes/`
-- [ ] Fiche Guillaume Budé dans `C_Philosophes/`
-- [ ] Fiche Leonardo Bruni dans `C_Philosophes/`
+- [x] Fiche Jean Bodin dans `C_Philosophes/`
+- [x] Fiche Francis Bacon dans `C_Philosophes/` (Renaissance tardive / début Modernité)
+- [x] Fiche Pietro Pomponazzi dans `C_Philosophes/` (averroïsme Renaissance)
+- [x] Fiche Pierre de la Ramée (Petrus Ramus) dans `C_Philosophes/`
+- [x] Fiche Guillaume Budé dans `C_Philosophes/`
+- [x] Fiche Leonardo Bruni dans `C_Philosophes/`
 - [ ] Lien vers `B_Disciplines/Philosophie_Politique/` — Machiavel fondateur
 - [ ] Lien vers `B_Disciplines/Epistemologie/` — méthode scientifique (Galilée, Bacon)
 - [ ] Lien vers `E_Concepts/Humanisme/` — concept central

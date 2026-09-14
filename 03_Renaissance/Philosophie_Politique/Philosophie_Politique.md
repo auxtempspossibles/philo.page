@@ -29,6 +29,7 @@ Trois ruptures :
 
 * [[C_Philosophes/Machiavel|Machiavel]] : *Le Prince*, *Discours sur Tite-Live*, raison d’État, républicanisme.
 * [[C_Philosophes/Thomas_More|Thomas More]] : *Utopie*, critique de la propriété privée, humanisme politique.
+* [[C_Philosophes/Jean_Bodin|Jean Bodin]] : *Les Six Livres de la République*, souveraineté absolue et perpétuelle, théorie du climat.
 
 ## Héritage
 
