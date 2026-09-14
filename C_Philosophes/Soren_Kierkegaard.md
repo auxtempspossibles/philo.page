@@ -39,6 +39,7 @@
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Pessimisme et existentialisme naissant]].
+- **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
 ## Notes personnelles
 [à compléter : rapport entre Kierkegaard et les thérapies existentielles, influence sur la psychiatrie]
 
