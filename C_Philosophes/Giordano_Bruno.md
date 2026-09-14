@@ -61,6 +61,7 @@
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
+- **Courant** → [[03_Renaissance/Science/Science|Science]].
 ## Notes personnelles
 Bruno est **le martyr de la liberté de pensée**. Brûlé vif, il incarne l'**indépendance philosophique** absolue. Il a **toutes les raisons** de se rétracter (la souffrance, l'humiliation, l'absolution possible), mais il **refuse** pendant 7 ans. C'est un **Christ** de la liberté intellectuelle.
 

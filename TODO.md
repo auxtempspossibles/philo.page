@@ -48,9 +48,9 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 > ### 🎯 En cours — Phase 6 (backlog) : fiches de courant des sous-dossiers vides
 >
-> **10/11 faites** : `02/Patristique/Patristique`, `04/Rationalisme/Rationalisme`, `02/Scolastique/Scolastique`, `03/Humanisme/Humanisme`, `03/Philosophie_Politique/Philosophie_Politique`, `04/Empirisme/Empirisme`, `04/Lumieres/Lumieres`, `06/Existentialisme/Existentialisme`, `06/Phenomenologie/Phenomenologie`, `06/Philosophie_Analytique/Philosophie_Analytique`
+> **11/11 faites** : `02/Patristique/Patristique`, `04/Rationalisme/Rationalisme`, `02/Scolastique/Scolastique`, `03/Humanisme/Humanisme`, `03/Philosophie_Politique/Philosophie_Politique`, `04/Empirisme/Empirisme`, `04/Lumieres/Lumieres`, `06/Existentialisme/Existentialisme`, `06/Phenomenologie/Phenomenologie`, `06/Philosophie_Analytique/Philosophie_Analytique`, `03/Science/Science`
 > (retours bidirectionnels posés ; `verify_links.py` : 0 lien cassé, bidirectionnalité OK).
-> Reste ensuite : 03/Science.
+> Phase 6 terminée.
 
 ### Phase 0 — Sécuriser ✅ FAIT (`7bceeb9`)
 
@@ -176,7 +176,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
   - [x] `06/Existentialisme` — Kierkegaard, Beauvoir, Sartre, Heidegger ; retours posés
   - [x] `06/Phenomenologie` — Husserl, Heidegger, Merleau-Ponty, Sartre ; retours posés
   - [x] `06/Philosophie_Analytique` — Russell, Wittgenstein ; retours posés
-  - [ ] `03/Science` (1 restant)
+  - [x] `03/Science` — Cues, Bruno, Galilée ; retours posés
 - Renaissance : Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla (cf. `03_Renaissance/periode.md`)
 - XXIe : Timothy Morton, Nick Bostrom, fiches IA/transhumanisme
 - Concepts 2e vague : `Liberte/`, `Connaissance/`, `Justice/`, `Être/`, `Vérité/`, `Bien/`, `Raison/`
@@ -186,7 +186,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 ## 📏 Métrique de fin de projet
 
-- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — 🟡 **presque** : les zones principales sont toutes remplies, mais **1 sous-dossier « courant »** reste vide ou à créer (`03/Science`) → à traiter en Phase 6 (**10/11 faits** : Patristique, Rationalisme, Scolastique, Humanisme, Philosophie_Politique, Empirisme, Lumieres, Existentialisme, Phenomenologie, Philosophie_Analytique)
+- Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — ✅ **atteint** : tous les sous-dossiers « courants » sont remplis → Phase 6 terminée (**11/11 faits** : Patristique, Rationalisme, Scolastique, Humanisme, Philosophie_Politique, Empirisme, Lumieres, Existentialisme, Phenomenologie, Philosophie_Analytique, Science)
 - Toute fiche ≥ 2 liens sortants — ✅ **atteint** (83/83 au 2026-09-11, Phase 1)
 - Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
 - `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (les 6 fondatrices, 2026-09-12)
