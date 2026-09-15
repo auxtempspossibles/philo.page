@@ -14,17 +14,19 @@
 | Œuvres de Sextus Empiricus | IIIe s. apr. J.-C. | *Esquisses pyrrhoniennes*, *Contre les dogmatiques* — principale source |
 
 ## Idées clés
-1. **L'épochè (suspension du jugement)** — Face à l'égalité de force des arguments opposés (isosthénie), le sceptique suspend son jugement.
-2. **L'ataraxie par le doute** — La suspension du jugement entraîne naturellement l'absence de trouble (ataraxie).
-3. **Le mode pyrrhonien (les 10 tropes)** — 10 façons de suspendre le jugement : différences animales, humaines, sensorielles, etc.
+1. **L'épochè (suspension du jugement)** — Face à l'égalité de force des arguments opposés (isosthénie), le sceptique suspend son jugement. Ce n'est pas un refus de penser, mais une pratique : ne pas affirmer ni nier, attendre.
+2. **L'ataraxie par le doute** — La suspension du jugement entraîne naturellement l'absence de trouble (ataraxie). Le sceptique atteint la tranquillité en cessant de prétendre savoir ce qu'il ne sait pas.
+3. **Le mode pyrrhonien (les 10 tropes)** — 10 façons de suspendre le jugement : différences animales, humaines, sensorielles, etc. Ces modes montrent que toute affirmation est relative à un point de vue.
+4. **L'isosthénie** — L'égalité de force des arguments opposés. Pour chaque thèse, il existe une antithèse tout aussi forte ; le sceptique ne tranche pas.
+5. **La vie pratique (kata tèn zōēn)** — Le sceptique vit selon les coutumes, les sensations et les lois sans y adhérer dogmatiquement. La suspension du jugement n'empêche pas l'action : on agit « comme si ».
 
 ## Courant / École philosophique
 - **Scepticisme pyrrhonien** (fondation)
-- Courants associés : empirisme, scepticisme académique
+- Courants associés : empirisme, scepticisme académique (Arcésilau, Carneade — qui radicalisent le doute en thèse positive)
 
 ## Influences
-- **A l'influence de :** Démocrite (dont les doutes sur la connaissance sensible l'auraient marqué), les gymnosophistes indiens (rencontrés lors de l'expédition d'Alexandre)
-- **Il a influencé :** Timon de Phlionte (son disciple, qui transmit son enseignement), Sextus Empiricus, Montaigne, Pascal, les philosophes des Lumières
+- **A l'influence de :** Démocrite (dont les doutes sur la connaissance sensible l'auraient marqué), les gymnosophistes indiens (rencontrés lors de l'expédition d'Alexandre), les Sophistes (relativité du savoir)
+- **Il a influencé :** Timon de Phlionte (son disciple, qui transmit son enseignement), Sextus Empiricus, Montaigne (« Que sais-je ? »), Pascal (le doute méthodique), les philosophes des Lumières, Descartes (doute hyperbolique)
 
 ## Citations marquantes
 > « Je ne détermine rien. » — *fragments*
@@ -40,8 +42,9 @@
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
 
 ## Notes personnelles
-[à compléter : rapport entre scepticisme pyrrhonien et bouddhisme Madhyamaka, influence sur les sciences modernes]
-
+- Le scepticisme pyrrhonien n'est pas un nihilisme : c'est une pratique de libération. En cessant d'affirmer des choses qu'on ne peut pas savoir, on atteint la tranquillité (ataraxie).
+- La relation entre le scepticisme et le bouddhisme Madhyamaka est fascinante : les deux rejettent l'existence intrinsèque des phénomènes, mais par des voies différentes. Le sceptique suspend le jugement ; Nāgārjuna montre que toute affirmation est vide.
+- L'influence sur les sciences modernes est indirecte mais réelle : Descartes reprend la méthode du doute (doute hyperbolique), mais pour fonder une certitude absolue, à l'opposé de Pyrrhon qui refuse toute fondation.
 ---
 *Créée le : 2025-07-25*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*

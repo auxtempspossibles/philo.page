@@ -15,17 +15,19 @@
 | *Lettre à Pythoclès* | ~300 av. J.-C. | Traité de cosmologie (météorologie) |
 
 ## Idées clés
-1. **Le plaisir comme souverain bien** — Le plaisir n'est pas la jouissance charnelle, mais l'ataraxie (absence de trouble) et l'aponie (absence de douleur corporelle).
-2. **L'atomisme démocritéen** — Tout est composé d'atomes et de vide ; l'univers n'a ni but ni dessein divin.
-3. **La mort n'est rien pour nous** — « Là où est la mort, nous ne sommes pas ; là où nous sommes, la mort n'est pas. » La peur de la mort est irrationnelle.
+1. **Le plaisir comme souverain bien** — Le plaisir n'est pas la jouissance charnelle, mais l'ataraxie (absence de trouble) et l'aponie (absence de douleur corporelle). C'est un hédonisme rationnel : le calcul du plaisir à long terme.
+2. **L'atomisme démocritéen** — Tout est composé d'atomes et de vide ; l'univers n'a ni but ni dessein divin. Les dieux existent mais sont indifférents aux affaires humaines (athéisme pratique).
+3. **La mort n'est rien pour nous** — « Là où est la mort, nous ne sommes pas ; là où nous sommes, la mort n'est pas. » La peur de la mort est irrationnelle : elle suppose une existence après la mort que l'atomisme nie.
+4. **Les trois cercles d'amis** — Les amis proches (famille), les amis du Jardin (communauté épicurienne), et les amis éloignés (correspondants). L'amitié est le rempart contre la peur de la mort.
+5. **La classification des désirs** — Naturels-nécessaires (se nourrir, se vêtir), naturels-non nécessaires (plaisirs raffinés), vains (pouvoir, gloire). Le sage choisit les premiers et évite les derniers.
 
 ## Courant / École philosophique
 - **Épicurisme** (fondation du « Jardin »)
-- Courants associés : atomisme, hédonisme rationnel
+- Courants associés : atomisme, hédonisme rationnel, philosophie de la vie bonne
 
 ## Influences
-- **A l'influence de :** Démocrite, Anaxagore
-- **Il a influencé :** Lucrèce (De rerum natura), les Lumières françaises (Épicure est redécouvert au XVIIe siècle)
+- **A l'influence de :** Démocrite (atomisme), Anaxagore (causalité naturelle), les Sophistes (relativité des valeurs morales)
+- **Il a influencé :** Lucrèce (*De rerum natura*), les Lumières françaises (Épicure est redécouvert au XVIIe siècle), le marxisme (matérialisme, critique de la religion), les philosophes contemporains du bien-être
 
 ## Citations marquantes
 > « Ce qui ne trouble pas, quand il est présent, ne peut enlever le plaisir, quand il est retiré. » — *Lettre à Ménécée*
@@ -39,8 +41,9 @@
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 ## Notes personnelles
-[à compléter : réflexion sur le rapport entre hédonisme et stoïcisme, comparaison avec les philosophies orientales du plaisir]
-
+- L'épicurisme est souvent mal compris : ce n'est pas le plaisir immédiat, mais la tranquillité durable. Le calcul épicurien du plaisir est une forme de rationalité pratique.
+- La comparaison avec le stoïcisme est instructive : les deux visent l'ataraxie, mais par des voies opposées. L'épicurien cherche à éviter la douleur ; le stoïcien accepte tout ce qui arrive comme nécessaire.
+- Le rapport aux philosophies orientales (bouddhisme, taoïsme) est fascinant : les trois poisons du bouddhisme (avidité, aversion, ignorance) correspondent aux désirs vains de l'épicurisme.
 ---
 *Créée le : 2025-07-25*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*

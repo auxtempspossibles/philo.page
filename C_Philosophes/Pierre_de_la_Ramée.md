@@ -15,10 +15,11 @@
 | *Scholae logicae* | 1555 | Système logique ramiste |
 
 ## Idées clés
-1. **Anti-aristotélisme** — « Tout ce qu'Aristote a dit est faux » ; réforme de la logique
-2. **Méthode** — unification des arts, logique comme art de raisonner, dialectique claire et ordonnée
-3. **Pédagogie humaniste** — introduction de l'éloquence dans la philosophie
-4. **Mathématiques comme base** — les mathématiques préparent les arts du discours
+1. **Anti-aristotélisme radical** — « Tout ce qu'Aristote a dit est faux » ; réforme de la logique en rejetant le syllogisme aristotélicien au profit d'une méthode plus simple et universelle.
+2. **La Méthode comme art du raisonnement** — Unification des arts : la logique n'est pas une science séparée mais l'art de raisonner correctement dans tous les domaines. La dialectique doit être claire, ordonnée, accessible.
+3. **Pédagogie humaniste** — Introduction de l'éloquence dans la philosophie ; le discours doit être à la fois rigoureux et persuasif. L'enseignement doit former des citoyens capables de débattre.
+4. **Mathématiques comme fondement** — Les mathématiques préparent les arts du discours : elles enseignent l'ordre, la clarté, la déduction. La méthode ramiste est une « géométrie » du raisonnement.
+5. **Système des sept arts libéraux** — Ramus réorganise les arts libéraux en un système cohérent, influençant profondément la pédagogie européenne jusqu'au XVIIe siècle.
 
 ## Courant / École philosophique
 - Humanisme
@@ -39,8 +40,8 @@
 
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]].
 
-## Notes personnelles
-
 ---
-*Créée le : 2026-09-14*
-*Source de première ébauche : Wikipédia*
+## Notes personnelles
+- La méthode ramiste est souvent sous-estimée : elle a pourtant influencé Descartes, Bacon et la pédagogie moderne. L'idée d'une logique accessible à tous, sans jargon scolastique, est révolutionnaire pour son époque.
+- Le rapport entre Ramus et Montaigne est fascinant : les deux partagent le même contexte humaniste français, mais Montaigne radicalise le doute là où Ramus cherche la certitude par la méthode.
+- L'anti-aristotélisme de Ramus n'est pas un rejet gratuit : c'est une critique de la complexité scolastique. Il veut rendre la philosophie utile à la vie politique et sociale.
