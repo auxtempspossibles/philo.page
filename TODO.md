@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-15** (P3 batch 1 — 8 fiches enrichies ; P1 traditions non-occidentales validé)
+> Dernière mise à jour : **2026-09-15** (P3 batch 2 — 10 fiches enrichies ; P3 batch 1 ; P1 traditions non-occidentales validé)
 
 ## 🎯 Objectif du projet
 
@@ -178,7 +178,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 - **[P1] Traditions non-occidentales** ✅ FAIT (`198bbb5`) — Mogobe Ramose (Africaine), Averroès + Al-Ghazali (Moyen_Orientale). Chinoise (3) et Indienne (3) déjà correctes.
 - **[P2] Liens bidirectionnels restants** ✅ FAIT (`db03088`) — `06_Xxe_Siecle/Phenomenologie/Phenomenologie.md` cite Heidegger & Sartre, retours ajoutés dans leurs fiches.
-- **[P3] Profondeur hétérogène** ✅ **Batch 1 fait** (`41e5b71`) — 8 fiches enrichies (Bruni 43→57, Budé 44→89, Pomponazzi 44→73, Owen 45→70, Zénon 45→74, Ramée 47→78, Bacon 48→80, Schopenhauer 48→77). Restent ~20 fiches entre 54-79 lignes à traiter en batches suivants.
+- **[P3] Profondeur hétérogène** ✅ **Batch 2 fait** (`8d75dd4`) — 10 fiches enrichies (Anselme 57→85, Antisthene 54→86, Camus 54→95, Rousseau 54→123, Morton 54→84, Butler 55→96, Bostrom 55→94, Thomas_Aquin 55→88, Latour 56→102, Valla 56→83) ; liens cassés nettoyés, `verify_links.py` → 0. Restent ~29 fiches entre 54-79 lignes à traiter en batches suivants.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
 
