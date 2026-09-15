@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-15** (Phase 7 vérifiée + documentation consolidée)
+> Dernière mise à jour : **2026-09-14** (nettoyage des plans obsolètes + backlog réécrit ; phases 0→7 inchangées)
 
 ## 🎯 Objectif du projet
 
@@ -39,7 +39,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ### Points de vigilance
 
 - **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
-- **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 **terminée** : décision = **convertir**, 4 familles committées (`cc933cf`, `1ef2806`, `c6f672d`, `680dac5`) — cf. [`PLAN_Phase5_Conversion_Wiki.md`](./PLAN_Phase5_Conversion_Wiki.md).
+- **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 **terminée** : décision = **convertir**, 4 familles committées (`cc933cf`, `1ef2806`, `c6f672d`, `680dac5`) — cf. [`wiki/liaison_plan.md`](./wiki/liaison_plan.md).
 - **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
 
 ---
@@ -172,24 +172,18 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - [x] **Étape 6** — Homogénéisation au fil de l'eau : enrichissement des 7 nouvelles fiches penseurs, corrections
 - [x] **Vérification finale** — 0 lien cassé, 0 fuite wiki/, 0 fuite LLM, 0 accent dans noms
 
-### Phase 6 — Restes optionnels (backlog, non bloquant)
+### Prochaines priorités (backlog ouvert)
 
-- **Fiches de courants (11 prévues)** — sur le modèle de `05_XIXe_Siecle/` (Idealisme, Positivisme…) : chaque fiche de courant relie les penseurs déjà fichés, avec retours.
-  - [x] `02/Patristique` — Augustin (pivot), débats Trinité / mal / Cité de Dieu ; retour dans `Augustin_d_Hippone.md`
-  - [x] `04/Rationalisme` — Descartes, Spinoza, Malebranche, Leibniz (quatre voies de la substance) ; retours dans les 4 fiches
-  - [x] `02/Scolastique` — Anselme, Thomas d'Aquin, Ockham, Augustin ; retours posés
-  - [x] `03/Humanisme` — Pétrarque, Cues, Ficin, Pic, Érasme, More, Montaigne, Bruno, Galilée ; retours posés
-  - [x] `03/Philosophie_Politique` — Machiavel, More ; retours posés
-  - [x] `04/Empirisme` — Locke, Berkeley, Hume, Condillac ; retours posés
-  - [x] `04/Lumieres` — Voltaire, Montesquieu, Diderot, d'Alembert, Rousseau, Helvétius ; retours posés
-  - [x] `06/Existentialisme` — Kierkegaard, Beauvoir, Sartre, Heidegger ; retours posés
-  - [x] `06/Phenomenologie` — Husserl, Heidegger, Merleau-Ponty, Sartre ; retours posés
-  - [x] `06/Philosophie_Analytique` — Russell, Wittgenstein ; retours posés
-  - [x] `03/Science` — Cues, Bruno, Galilée ; retours posés
-- Renaissance : Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla (cf. `03_Renaissance/periode.md`)
-- XXIe : Timothy Morton, Nick Bostrom, fiches IA/transhumanisme
-- Concepts 2e vague : `Liberte/`, `Connaissance/`, `Justice/`, `Être/`, `Vérité/`, `Bien/`, `Raison/`
-- Homogénéisation de la profondeur des fiches (40 lignes vs 200+) — au fil des retouches.
+> Le backlog complet des phases 5, 6 et 7 est clos : 11 courants, penseurs Renaissance (Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla), penseurs XXIe (Morton, Bostrom, IA/transhumanisme) et concepts 2ᵉ vague sont créés et commités. Restent les vrais creux :
+
+- **[P1] Traditions non-occidentales** — zone la plus fine du projet, cohérente avec l'ambition du README (`A_Grege_Traditions/`). À combler selon `_TEMPLATE.md`, avec retours bidirectionnels :
+  - `Africaine/` : une fiche penseur (ex. **Mogobe Ramose** — ubuntu comme philosophie systématique ; sagesse orale, ethnophilosophie). Actuellement `periode.md` seul.
+  - `Moyen_Orientale/` : **Averroès** (rationalisme, Aristote) et/ou **Al-Ghazali** (théologie, critique de la raison). Actuellement Avicenne seul.
+  - Chinoise (3) et Indienne (3) déjà correctes.
+- **[P2] Liens bidirectionnels restants** — `verify_links.py --bidirectional` pointe 2 retours manquants : `06_Xxe_Siecle/Phenomenologie/Phenomenologie.md` cite Heidegger & Sartre, mais leur fiche ne renvoie qu'à la discipline, pas au courant. ~2 lignes.
+- **[P3] Profondeur hétérogène** — certaines fiches ≈ 40 lignes vs ~200+. À homogénéiser au fil des retouches, pas d'atelier dédié.
+
+> Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
 
 ---
 
