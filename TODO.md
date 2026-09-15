@@ -180,7 +180,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
   - `Africaine/` : une fiche penseur (ex. **Mogobe Ramose** — ubuntu comme philosophie systématique ; sagesse orale, ethnophilosophie). Actuellement `periode.md` seul.
   - `Moyen_Orientale/` : **Averroès** (rationalisme, Aristote) et/ou **Al-Ghazali** (théologie, critique de la raison). Actuellement Avicenne seul.
   - Chinoise (3) et Indienne (3) déjà correctes.
-- **[P2] Liens bidirectionnels restants** — `verify_links.py --bidirectional` pointe 2 retours manquants : `06_Xxe_Siecle/Phenomenologie/Phenomenologie.md` cite Heidegger & Sartre, mais leur fiche ne renvoie qu'à la discipline, pas au courant. ~2 lignes.
+- **[P2] Liens bidirectionnels restants** ✅ FAIT (`db03088`) — `06_Xxe_Siecle/Phenomenologie/Phenomenologie.md` cite Heidegger & Sartre, retours ajoutés dans leurs fiches.
 - **[P3] Profondeur hétérogène** — certaines fiches ≈ 40 lignes vs ~200+. À homogénéiser au fil des retouches, pas d'atelier dédié.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
