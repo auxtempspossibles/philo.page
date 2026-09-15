@@ -41,6 +41,7 @@
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
+- **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (courant)]].
 - **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]].
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
