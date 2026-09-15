@@ -4,30 +4,34 @@
 - **Naissance :** 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays-Bas)
 - **Décès :** 12 juillet 1536, Bâle (Confédération suisse)
 - **Contexte historique :** Renaissance du Nord ; imprimerie (à Bâle chez Froben) ; Réforme protestante (Luther, 1517) ; Érasme refuse de prendre parti.
-- **Formation / Parcours :** Fils illégitime. Élève des Frères de la vie commune (Deventer). Moine augustinien à Steyn, prêtre à 25 ans. Étudie à Paris (Collège de Montaigu). Premier séjour en Angleterre (1499–1500) où il devient l'ami de John Colet, Thomas More, puis la **plume de l'Europe**. Voyage en Italie (1506–1509). Retourne à Bâle. Mort à Bâle (refuse de rentrer dans les Pays-Bas espagnols).
+- **Formation / Parcours :** Fils illégitime. Élève des Frères de la vie commune (Deventer). Moine augustinien à Steyn, prêtre à 25 ans. Étudie à Paris (Collège de Montaigu). Premier séjour en Angleterre (1499–1500) où il devient l'ami de John Colet, Thomas More, puis la **plume de l'Europe**. Voyage en Italie (1506–1509), où il obtient le doctorat en théologie à Turin. Retourne à Bâle. Mort à Bâle (refuse de rentrer dans les Pays-Bas espagnols).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Adagia* (Adages) | 1500 (1re éd.) / 1508 (éd. augmentée) | Recueil de proverbes et sentences antiques (3 000+) — manifeste humaniste |
-| *Enchiridion militis christiani* (Manuel du chevalier chrétien) | 1503 | Guide de piété évangélique : l'**imitation** du Christ, pas la scolastique |
-| *Éloge de la Folie* (*Moriae Encomium*) | 1511 | Satire du monde chrétien (théologiens, moines, princes) |
+| *Adagia* (Adages) | 1500 (1re éd.) / 1508 (éd. augmentée) | Recueil de proverbes et sentences antiques (3 000+) — manifeste humaniste ; la *copia* des exempla |
+| *Enchiridion militis christiani* (Manuel du chevalier chrétien) | 1503 | Guide de piété évangélique : l'**imitation** du Christ, pas la scolastique ; la philosophie du Christ en poche |
+| *Éloge de la Folie* (*Moriae Encomium*) | 1511 | Satire du monde chrétien (théologiens, moines, princes), écrite à l'occasion d'un séjour chez Thomas More |
 | *Novum Instrumentum* (Nouveau Testament grec) | 1516 | Édition critique du NT grec avec traduction latine — l'**humanisme au service** de la Bible |
-| *Institutio principis christiani* (L'éducation du prince chrétien) | 1516 | Miroir du prince chrétien, contre Machiavel |
-| *Colloquia familiaria* (Colloques familiers) | 1518 | Dialogues vivants sur la vie quotidienne et la piété |
-| *De pueris instituendis* (De l'éducation des enfants) | 1529 | Pédagogie humaniste |
-| *Liber ciceronianus* | 1528 | Défense de la pureté cicéronienne (controverse avec Bude) |
-| *Querela pacis* (Plainte de la Paix) | 1517 | Éloge de la paix contre la guerre |
+| *Institutio principis christiani* (L'éducation du prince chrétien) | 1516 | Miroir du prince chrétien, contre Machiavel ; éthique du pouvoir |
+| *Colloquia familiaria* (Colloques familiers) | 1518 | Dialogues vivants sur la vie quotidienne, la piété, l'éducation et les mœurs |
+| *De pueris instituendis* (De l'éducation des enfants) | 1529 | Pédagogie humaniste ; l'enfant, les mœurs et la douceur |
+| *De copia verborum ac rerum* (De la copie des mots et des choses) | 1512 | Manuel de rhétorique et d'abondance stylistique ; fondement de l'enseignement humaniste |
+| *Liber ciceronianus* (*Le Ciceronianus*) | 1528 | Défense d'un latin vivant contre la pureté cicéronienne rigide (controverse avec Bude) |
+| *Querela pacis* (Plainte de la Paix) | 1517 | Éloge de la paix contre la guerre ; la paix comme vertu chrétienne suprême |
+| *De libero arbitrio* (Du libre arbitre) | 1524 | Désaccord théologique avec Luther ; défense d'une tolérance dans la controverse |
 
 ## Idées clés
-1. **La philologie biblique** — Le NT doit être rétabli dans son **texte grec original** (rejet de la Vulgate comme seul texte sacré). Érasme est l'**inventeur** de la critique textuelle moderne.
-2. **Le Christ intérieur** — Le vrai christianisme est une **imitation du Christ** vécue, pas une orthodoxie scolastique. Critique des moines (les « mariolâtres »), des théologiens, des indulgences. Préparation de Luther, contre qui Érasme se retournera.
-3. **La Folie** — L'***Éloge de la Folie*** (écrit en quelques jours) est le **grand livre satirique** de la Renaissance. La Folie se vante, et son éloge fait tomber les masques des pédants, des prélats, des rois. Tous sont fous, mais la Folie du monde est la condition de la vie.
-4. **L'humanisme chrétien** — Érasme opère la **synthèse** entre le retour aux classiques (paganisme éclairé) et l'Evangile. Il cite **autant** les Pères (Jérôme, Augustin) que Cicéron et Sénèque.
-5. **La tolérance** — Contre les persécutions religieuses ; *De libero arbitrio* (1524) s'oppose à Luther sur le libre arbitre. La paix religieuse prime sur la rigueur dogmatique.
-6. **La paix** — *Querela pacis* : la guerre est la pire des folies, la paix est le bien suprême.
-7. **La pédagogie** — L'éducation chrétienne doit former des chrétiens éclairés ; les collèges humanistes (Collège de France) sont en partie son œuvre.
-8. **Le *vir trilinguis*** — L'humaniste doit maîtriser le **latin, le grec, l'hébreu** (Érasme : grec, latin, et parfois hébreu). Programme « trilingue ».
+1. **La philosophie du Christ** — Le cœur du christianisme n'est pas la scolastique, mais l'**imitation du Christ** (*philosophia Christi*). La vraie piété est une transformation intérieure, pas une accumulation de rituels ou de doctrines abstraites.
+2. **Le retour aux sources** — Érasme veut revenir aux textes originaux : le grec pour le Nouveau Testament, l'hébreu et le latin pour l'Ancien. Cette quête philologique est aussi une quête spirituelle : mieux comprendre, c'est mieux croire.
+3. **La critique des superstitions et de la scolastique** — Dans l'*Éloge de la Folie* et l'*Enchiridion*, il raille les moines orgueilleux, les théologiens byzantins, les indulgences et les pratiques magiques. La scolastique a, selon lui, obscurci l'Évangile par ses disputes inutiles.
+4. **La tolérance** — Contre les persécutions religieuses, Érasme plaide pour le dialogue, la douceur (*suavitas*) et la paix. *De libero arbitrio* s'oppose à Luther non seulement sur le libre arbitre, mais sur la violence des controverses.
+5. **La pédagogie** — L'éducation chrétienne doit former des êtres libres, éclairés et moraux. Érasme conçoit l'école comme un espace de formation du jugement, où l'on apprend par l'exemple antique et par la douceur plutôt que par la crainte.
+6. **La copie et la rhétorique** — *De copia* enseigne l'abondance et la variété du langage. La rhétorique n'est pas un art de parade : elle sert à penser avec clarté, persuader avec vérité et transmettre la sagesse.
+7. **L'ironie** — L'*Éloge de la Folie* est un chef-d'œuvre d'ironie rhétorique : la Folie elle-même parle pour dénoncer la folie du monde. L'ironie érasmienne permet de critiquer sans brûler, de réformer sans schisme.
+8. **La philologie biblique** — Érasme est un pionnier de la critique textuelle. Son édition du NT grec, quoique contestée, ouvre la voie à une lecture historique et linguistique des textes sacrés.
+9. **La paix** — *Querela pacis* fait de la paix le bien suprême des sociétés humaines et des chrétiens. La guerre est la pire des folies, surtout entre disciples du même Christ.
+10. **Le *vir trilinguis*** — L'humaniste idéal maîtrise le latin, le grec et l'hébreu. Le programme trilingue de Bâle et de Louvain porte l'empreinte d'Érasme.
 
 ## Courant / École philosophique
 - **Humanisme chrétien (Érasmisme)**
@@ -35,32 +39,48 @@
 - Courants associés : philologie biblique, pacifisme chrétien, pédagogie humaniste
 
 ## Influences
-- **À l'influence de :** Pétrarque (modèle), Lorenzo Valla (philologie), John Colet (réforme ecclésiastique), Thomas More (amitié), Origène, Jérôme, Augustin
-- **Il a influencé :** Luther (qui s'en est éloigné), Melanchthon, Montaigne, Rabelais, l'**humanisme protestant** malgré Érasme, la philologie moderne, la Réforme catholique (Érasme préfigure Vatican II)
+- **À l'influence de :** [[C_Philosophes/Petrarque|Pétrarque]] (modèle de l'humaniste chrétien), Lorenzo [[C_Philosophes/Valla|Valla]] (philologie critique), John Colet (réforme ecclésiastique), [[C_Philosophes/Thomas_More|Thomas More]] (amitié), [[C_Philosophes/Socrate|Socrate]] (piété socratique, ironie et maïeutique), Origène, Jérôme, Augustin, Cicéron
+- **Il a influencé :** Luther (qui s'en est éloigné), Melanchthon, [[C_Philosophes/Montaigne|Montaigne]], Rabelais, l'**humanisme protestant** malgré Érasme, la philologie moderne, la Réforme catholique (Érasme préfigure Vatican II), Bayle, Voltaire, Lessing
 
 ## Citations marquantes
 > « La Folie, disons-le, est la seule chose qui soutienne l'univers. » — *Éloge de la Folie*
 > « Le Christ a tout dit en peu de mots ; la théologie a tout obscurci en beaucoup. » — *Enchiridion*
 > « Je suis un citoyen du monde. » — attribuée (le mot « cosmopolite » au sens moderne)
 > « Là où l'on discute, j'interviens ; là où l'on dispute, je me tais. » — à propos des controverses religieuses
+> « Il n'y a personne qui ne soit un peu fou. » — *Éloge de la Folie*
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Petrarque|Pétrarque]]** → modèle de l'humaniste chrétien
-- **Influence · Lorenzo Valla** → philologie (Érasme réédite Valla en 1505)
-- **Opposition · Luther** → Érasme prépare la Réforme (NT en grec, *Enchiridion*), puis s'oppose à lui sur le libre arbitre
+- **Influence · [[C_Philosophes/Valla|Lorenzo Valla]]** → philologie critique (Érasme réédite Valla en 1505)
+- **Opposition · Luther** → Érasme prépare la Réforme (NT en grec, *Enchiridion*), puis s'oppose à lui sur le libre arbitre et la violence des disputes
 - **Continuité · [[C_Philosophes/Thomas_More|Thomas More]]** → ami intime, interlocuteur (More inspire l'**Utopie** pendant le même voyage)
 - **Continuité · John Colet** → ami anglais, exégète paulinien
 - **Filiation · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → maître ; Érasme édite ses œuvres
 - **Filiation · Origène** → père de l'exégèse spirituelle
-- **Influence · Cicéron** → le style (controverse de 1528)
+- **Influence · [[C_Philosophes/Socrate|Socrate]]** → piété socratique, ironie et maïeutique : la critique érasmienne s'apparente à celle du gadfly athénien
+- **Influence · Cicéron** → le style et l'éthique (controverse de 1528)
 - **Opposition · [[C_Philosophes/Machiavel|Machiavel]]** → Érasme lui répond par l'*Institutio principis christiani* (anti-Machiavel)
 - **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → l'humaniste sceptique hérite d'Érasme
 - **Filiation · Rabelais** → disciple direct
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Concept** → [[E_Concepts/Methode/Methode|Méthode]].
+- **Concept** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+
+## Hubs
+- **Période** → [[03_Renaissance/periode|Renaissance]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+
+## Concepts associés
+- **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
+- **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]]
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]]
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
 
 ## Notes personnelles
 Érasme est **le plus grand lettré de son siècle** (le « prince des humanistes » selon ses contemporains). Voltaire le plaçait à côté de Voltaire lui-même. Pourtant, Érasme a souvent été **critiqué** :
@@ -71,8 +91,9 @@
 
 Il incarne la **figure tragique** de l'humaniste entre deux Réformes : il **ne** peut se résoudre à choisir. Il meurt en 1536, entre les deux camps.
 
-L'**Érasmisme** survit au XVIIe–XVIIIe siècle : il inspire Bayle (Dictionnaire), Voltaire, Lessing. Au XXe siècle, c'est un **modèle** : Stefan Zweig en fait une biographie fameuse (1934).
+L'**Érasmisme** survit au XVIIe–XVIIIe siècle : il inspire Bayle (*Dictionnaire*), Voltaire, Lessing. Au XXe siècle, c'est un **modèle** : Stefan Zweig en fait une biographie fameuse (1934).
 
 ---
-*Créée le : 2026-09-06*
+*Créée le : 2026-09-06*  
+*Modifiée le : 2026-09-15*  
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*

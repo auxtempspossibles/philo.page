@@ -11,18 +11,22 @@
 
 | Titre | Année | Notes |
 | --- | --- | --- |
-| Traité sur la réforme de l'entendement | ~1657 (inachevé, posthume) | Méthode pour atteindre la vérité |
-| Traité théologico-politique | 1677 | Bible, prophétie, liberté de penser |
-| Éthique (Ordre géométrique) | 1677 (posthume) | Système philosophique complet, Dieu/Nature |
-| Traité politique | 1677 (posthume) | Démocratie, État, droits naturels |
+| *De l'amendement de l'entendement* (*Tractatus de intellectus emendatione*) | ~1662 (inachevé, posthume) | Méthode pour atteindre la vérité ; distinction des quatre genres de connaissance. |
+| *Traité théologico-politique* (*Tractatus theologico-politicus*) | 1670 | Bible, prophétie, liberté de penser, tolérance, fondements de l'État libre. |
+| *Éthique* (*Ethica, ordine geometrico demonstrata*) | 1677 (posthume) | Système philosophique complet en cinq parties : Dieu, l'âme, les affects, la servitude humaine, la liberté et la béatitude. |
+| *Traité politique* (*Tractatus politicus*) | 1677 (posthume) | État, droits naturels, démocratie, souveraineté populaire et stabilité civile. |
+| *Correspondance* | 1677 (posthume) | Lettres à Oldenburg, Boyle, Leibniz, Tschirnhaus, Blyenbergh, De Vries, etc. ; éclaire points techniques de la métaphysique et de la morale. |
 
 ## Idées clés
 
 1. **Deus sive Natura (Dieu ou la Nature)** — Dieu n'est pas un être transcendant mais l'unique substance : tout ce qui existe est en Dieu. Monisme : il n'y a qu'une seule substance (substantia), avec une infinité d'attributs. L'homme, les objets, les idées sont des « modes » de cette substance.
 2. **Déterminisme absolu** — Tout est déterminé par la nature de Dieu/Nature. Il n'y a ni liberté arbitraire, ni providence, ni finalité dans la nature. Les « fins » sont des illusions humaines.
-3. **Les affects** — Les émotions (affects) ne sont pas des fautes mais des états de notre corps/âme. La liberté consiste à comprendre nos affects, pas à les réprimer. Les trois affects primitifs : désir, joie, tristesse.
-4. **La béatitude** — Le plus haut degré de liberté est la « béatitude » : comprendre l'ordre nécessaire de la nature, c'est aimer Dieu (intellectus amor Dei). Ce n'est pas un sentiment mais une connaissance rationnelle.
-5. **La liberté comme compréhension de la nécessité** — « La liberté est la conscience de la nécessité. » Plus on comprend les causes qui nous déterminent, plus on est libre.
+3. **Conatus** — Chaque chose s'efforce de persévérer dans son être. Chez l'homme, le conatus devient le fondement du désir, de l'action et de l'éthique. Ce n'est pas une faute morale, mais la tendance naturelle d'un mode à conserver son existence.
+4. **Les affects** — Les émotions (affects) ne sont pas des fautes mais des états de notre corps/âme. La liberté consiste à comprendre nos affects, pas à les réprimer. Les trois affects primitifs : désir, joie, tristesse.
+5. **Imagination et raison** — L'imagination produit des idées confuses liées au corps ; elle est source de passions et de superstition. La raison produit des idées adéquates : elle connaît les choses sous l'aspect de l'éternité (sub specie aeternitatis) et libère des affects passifs.
+6. **La liberté comme compréhension de la nécessité** — « La liberté est la conscience de la nécessité. » Plus on comprend les causes qui nous déterminent, plus on est libre. La liberté n'est pas l'indifférence du libre arbitre, mais l'action guidée par une idée adéquate.
+7. **Tolérance et démocratie** — Dans le *Traité théologico-politique*, Spinoza défend la liberté de penser comme droit naturel inaliénable. L'État le plus stable est celui où les citoyens peuvent penser librement, sous réserve de ne pas troubler la paix civile. Le *Traité politique* privilégie la démocratie comme régime proche de la liberté naturelle.
+8. **La béatitude intellectuelle** — Le plus haut degré de liberté est la « béatitude » : comprendre l'ordre nécessaire de la nature, c'est aimer Dieu (intellectus amor Dei). Ce n'est pas un sentiment mais une connaissance rationnelle, sagesse et jouissance de l'éternité ici et maintenant.
 
 ## Courant / École philosophique
 
@@ -32,7 +36,7 @@
 
 ## Influences
 
-- **A l'influence de :** Descartes (qu'il radicalise), les mathématiciens, la tradition juive mystique (kabbale)
+- **À l'influence de :** Descartes (qu'il radicalise), les mathématiciens, la tradition juive mystique (kabbale)
 - **Il a influencé :** Les Lumières allemandes (Lessing, Herder), Hegel (« Spinoza est le point de départ de la philosophie moderne »), Nietzsche, Deleuze, Einstein
 
 ## Citations marquantes
@@ -40,31 +44,56 @@
 > « Deus sive Natura. » — Éthique, I
 > « La liberté est la conscience de la nécessité. » — (attribué)
 > « Je n'ai pas pleuré, je n'ai pas ri, je n'ai pas maudit, mais j'ai compris. » — (attribué)
-> « Si les hommes savaient combien de pouvoir la reine a sur eux, ils ne penseraient pas qu'elle est si grande. » — Traité théologico-politique
-> « La béatitude n'est pas le prix de la vertu, mais la vertu elle-même. » — Éthique
+> « La béatitude n'est pas le prix de la vertu, mais la vertu elle-même. » — Éthique, V
+> « L'État le plus naturel, et celui qui convient le plus à la liberté humaine, c'est la démocratie. » — Traité politique
 
 ## Liens avec d'autres philosophes
 
-- **Continuité · [[C_Philosophes/Descartes|Descartes]]** → Spinoza reprend le dualisme corps/âme de Descartes mais le radicalise : ce ne sont pas deux substances mais un seul mode sous deux attributs (pensée et étendue).
+- **Continuité · [[C_Philosophes/Descartes|Descartes]]** → Spinoza reprend le dualisme corps/âme de Descartes mais le radicalise : ce ne sont pas deux substances mais un seul mode sous deux attributs (pensée et étendue). Il conserve l'idée de science claire et distincte, mais refuse la liberté d'indifférence.
+- **Continuité / critique · [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]]** → Spinoza partage avec Hobbes le point de départ du droit naturel et du contrat politique. Mais il refuse l'absolutisme hobbesien : le droit naturel reste vivant dans la cité, et la souveraineté populaire est plus stable.
+- **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]]** → La volonté générale et l'idée d'un État fondé sur le consentement des citoyens portent l'empreinte de la lecture spinoziste de la démocratie et de la liberté civile.
 - **Filiation · [[C_Philosophes/Hegel|Hegel]]** — « Spinoza est le point de départ de la philosophie moderne. » Pour Hegel, il faut « passer par Spinoza » pour faire de la philosophie.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Admire Spinoza comme « l'homme le plus admirable » mais critique son « manque de colère », sa vie passive.
+- **Continuité · [[C_Philosophes/Bruno_Latour|Bruno Latour]]** — L'immanence spinoziste, la substance unique et l'idée que tout est en relation alimentent la théorie de l'acteur-réseau : les actants humains et non-humains partagent un même plan d'existence.
 - **Continuité · Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
 
-- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
-- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
-- **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
+- **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Éthique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Philosophie politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
+- **Philosophie de l'Esprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (substance une, panthéisme, ordre géométrique).
 - **Œuvre** → [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]] (ordre géométrique, Dieu/Nature).
 
-- **Être** → [[E_Concepts/Etre/Etre|Être]].
+- **Concepts** →
+  - [[E_Concepts/Liberte/Liberte|Liberté]] — liberté comme compréhension de la nécessité ; démocratie et liberté de penser.
+  - [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — souveraineté populaire, droit naturel inaliénable, État stable.
+  - [[E_Concepts/Connaissance/Connaissance|Connaissance]] — quatre genres de connaissance ; idées adéquates et inadéquates ; sub specie aeternitatis.
+  - [[E_Concepts/Verite/Verite|Vérité]] — vérité comme adéquation de l'idée avec son objet ; rigueur géométrique.
+  - [[E_Concepts/Etre/Etre|Être]].
+
+## Hubs
+- **Période** → [[04_Modernite/periode|Modernité]]
+- **Œuvre centrale** → [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]]
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+
+## Concepts associés
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
+- **Être** → [[E_Concepts/Etre/Etre|Être]]
+- **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]]
 
 ## Notes personnelles
 
 - L'**Éthique** est écrite « ordine geometrico » (à la manière des géomètres) : définitions, axiomes, propositions, démonstrations. C'est un choix radical : la philosophie doit être aussi rigoureuse que les mathématiques.
 - Spinoza a été **excommunié** (herem) à 23 ans par la communauté juive d'Amsterdam. Le texte de l'excommunication est toujours lu dans les synagogues : il l'accuse d'« opinions abominables » et de « comportements horribles ».
 - La notion de **conatus** (effort pour persévérer dans son être) est centrale : chaque chose s'efforce de persister. C'est le fondement de l'éthique spinoziste.
+- La **correspondance** Spinoza est précieuse : elle montre sa prudence face à la censure, sa réponse aux objections de Blyenbergh sur la nécessité et la morale, et ses échanges avec Leibniz sur la substance.
+- Le **Traité théologico-politique** est un livre de combat pour la liberté philosophique : il sépare la foi de la philosophie, réduit la Bible à un discours moral adapté au peuple, et défend la tolérance comme condition de paix.
+- La **béatitude** spinoziste est souvent mal comprise : ce n'est ni une récompense divine ni une émotion exaltée, mais la paix de l'entendement qui voit toutes choses dans l'ordre nécessaire de la Nature.
 
 ---
-*Créée le : 2026-07-25*
-*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Créée le : 2026-07-25 ; enrichie le : 2026-09-15.*
+*Sources de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu).*

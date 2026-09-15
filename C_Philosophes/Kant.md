@@ -3,70 +3,80 @@
 ## Biographie
 - **Naissance :** 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
 - **Décès :** 12 février 1804, Königsberg
-- **Contexte historique :** Siècle des Lumières, révolution scientifique (Newton), montée de l'empirisme britannique
-- **Formation / Parcours :** Étudie la théologie et les sciences à l'université de Königsberg. Devient professeur privé (Hauslehrer) pendant 8 ans. Habilité à Königsberg en 1755. Professeur ordinaire de logique et métaphysique à partir de 1770. Vie solitaire et régulière, célèbre pour ses promenades horaires (les citoyens de Königsberg règlent leur montre sur sa sortie).
+- **Contexte historique :** Siècle des Lumières, révolution scientifique (Newton), montée de l'empirisme britannique, émergence des États-nations en Europe
+- **Formation / Parcours :** Étudie la théologie, la physique et les mathématiques à l'université de Königsberg. Devient professeur privé (Hauslehrer) pendant 8 ans. Habilité à Königsberg en 1755. Professeur ordinaire de logique et métaphysique à partir de 1770. Vie solitaire et régulière, célèbre pour ses promenades horaires (les citoyens de Königsberg règlent leur montre sur sa sortie).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| Critique de la Raison pure | 1781 (éd. 2 : 1787) | Connaissance, phénomènes/noumènes, catégories |
-| Fondement de la Métaphysique des Mœurs | 1785 | Impératif catégorique, bonne volonté |
-| Critique de la Raison pratique | 1788 | Morale, liberté, postulat de Dieu et immortalité |
-| Critique du Jugement | 1790 | Esthétique, finalité, goût |
-| La Paix perpétuelle | 1795 | Projet politique : fédération d'États républicains |
+| [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] | 1781 (éd. 2 : 1787) | Tournant copernicien, connaissance, phénomènes/noumènes, catégories |
+| Fondements de la Métaphysique des Mœurs | 1785 | Impératif catégorique, autonomie, dignité, bonne volonté |
+| Critique de la Raison pratique | 1788 | Morale, liberté, postulats de Dieu et d'immortalité |
+| Critique de la faculté de juger | 1790 | Jugement réfléchissant, finalité, esthétique, goût |
+| Religion dans les limites de la simple raison | 1793 | Morale religieuse, mal radical, communauté éthique |
+| Vers la paix perpétuelle | 1795 | Projet politique : fédération d'États républicains, droit cosmopolitique |
 
 ## Idées clés
-1. **La révolution copernicienne** — Ce ne sont pas les objets qui déterminent la connaissance, mais notre esprit qui structure l'expérience. « Les objets doivent se conformer à notre connaissance. »
-2. **Phénomènes / Noumènes** — Nous ne connaissons que les **phénomènes** (les choses telles qu'elles nous apparaissent, structurées par nos formes a priori : espace, temps, catégories). Les **noumènes** (choses en soi) sont inconnaissables.
-3. **L'impératif catégorique** — « Agé seulement selon la maxime pouvant faire ta règle universelle. » Formulation : « Traite l'humanité toujours comme une fin, jamais seulement comme un moyen. »
-4. **Les formes a priori** — L'espace et le temps ne sont pas des propriétés du monde mais nos formes de sensibilité. Les catégories (causalité, substance…) sont des structures de l'entendement.
-5. **Les postulats de la raison pratique** — Liberté, immortalité de l'âme, existence de Dieu : ce ne sont pas des connaissances théoriques mais des « postulats pratiques » nécessaires pour agir moralement.
+1. **Le tournant copernicien** — Ce ne sont pas les objets qui déterminent la connaissance, mais notre esprit qui structure l'expérience. « Les objets doivent se conformer à notre connaissance. » Cette révolution place le sujet connaissant au centre de l'épistémologie.
+2. **Catégories de l'entendement** — L'entendement produit la connaissance en organisant l'expérience au moyen de concepts a priori : unité, pluralité, totalité, réalité, négation, limitation, substance, causalité, communauté, possibilité, existence, nécessité.
+3. **Phénomènes / Noumènes** — Nous ne connaissons que les **phénomènes** (les choses telles qu'elles nous apparaissent, structurées par nos formes a priori : espace, temps, catégories). Les **noumènes** (choses en soi) sont inconnaissables par la raison théorique.
+4. **L'impératif catégorique** — « Agis seulement selon la maxime grâce à laquelle tu peux vouloir en même temps qu'elle devienne loi universelle. » Formulation de l'humanité : « Traite l'humanité, aussi bien dans ta personne que dans la personne d'autrui, toujours comme une fin, jamais seulement comme un moyen. »
+5. **Autonomie de la volonté** — La moralité repose sur la capacité de la raison à se donner elle-même sa loi. Être autonome, c'est obéir à une loi que l'on s'est prescrite, sans dépendre d'une autorité extérieure.
+6. **Dignité humaine** — L'être humain possède une valeur absolue du fait de sa capacité morale. Il ne saurait être réduit à un instrument, si utile soit-il, car il est une fin en soi.
+7. **Les formes a priori** — L'espace et le temps ne sont pas des propriétés du monde mais nos formes de sensibilité. Les catégories (causalité, substance…) sont des structures de l'entendement.
+8. **Les postulats de la raison pratique** — Liberté, immortalité de l'âme, existence de Dieu : ce ne sont pas des connaissances théoriques mais des « postulats pratiques » nécessaires pour agir moralement.
+9. **Jugement réfléchissant et finalité** — Dans la [[B_Disciplines/Esthetique/Esthetique|Critique de la faculté de juger]], Kant distingue le jugement déterminant (subsomption sous une loi) et le jugement réfléchissant (recherche d'une loi pour le particulier). La finalité sans but caractérise le jugement esthétique et biologique.
+10. **Projet de paix perpétuelle** — La paix durable suppose une fédération d'États républicains soumis au droit, le respect des droits de l'homme et l'hospitalité cosmopolitique entre les peuples.
 
 ## Courant / École philosophique
-- **Idealisme allemand** (avec Fichte, Schelling, Hegel)
+- **Idéalisme critique** ou **philosophie critique**
+- **Idéalisme allemand** (avec Fichte, Schelling, Hegel)
 - **Déontologie** (éthique du devoir)
-- Philosophie critique
+- Philosophe central de la [[04_Modernite/periode|Modernité]] philosophique
 
 ## Influences
-- **A l'influence de :** Leibniz (monades, principe de raison suffisante), Newton (physique), Hume (qui le « réveille du sommeil dogmatique »)
-- **Il a influencé :** Fichte, Schelling, Hegel (idéalisme allemand), Husserl (phénoménologie), Rawls (philosophie politique), la philosophie analytique
+- **À l'influence de :** Leibniz (monades, principe de raison suffisante), Newton (physique), [[C_Philosophes/Hume|Hume]] (qui le « réveille du sommeil dogmatique »), [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]] (conscience morale et dignité du citoyen)
+- **Il a influencé :** Fichte, Schelling, Hegel (idéalisme allemand), Husserl (phénoménologie), [[C_Philosophes/Heidegger|Heidegger]] (herméneutique de la facticité), Rawls (philosophie politique), la philosophie analytique
 
 ## Citations marquantes
 > « Deux choses remplissent l'âme d'un respect toujours nouveau : le ciel étoilé au-dessus de moi, et la loi morale en moi. » — Critique de la Raison pratique
-> « Agé seulement selon la maxime pouvant faire ta règle universelle. » — Fondement de la Métaphysique des Mœurs
+> « Agis seulement selon la maxime grâce à laquelle tu peux vouloir en même temps qu'elle devienne loi universelle. » — Fondements de la Métaphysique des Mœurs
+> « Traite l'humanité, aussi bien dans ta personne que dans celle d'autrui, toujours comme une fin, jamais seulement comme un moyen. » — Fondements de la Métaphysique des Mœurs
 > « La raison a une manière singulière de se perdre elle-même : dès qu'elle a construit un système, elle se laisse séduire par des illusions. » — Critique de la Raison pure
-> « Sage, fais-toi connaître ! » — (devise personnelle)
+> « Sage, fais-toi connaître ! » — devise personnelle
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Hume|Hume]]** — Kant dit avoir été « réveillé de son sommeil dogmatique » par la lecture de Hume. Répond au scepticisme empiriste en montrant que certaines connaissances sont a priori.
+- **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** — La pensée morale et politique de Rousseau nourrit l'idée kantienne d'autonomie, de loi universelle et de dignité de la personne.
+- **Continuité / opposition · [[C_Philosophes/Descartes|Descartes]]** — Kant reprend la primauté du sujet et la méthode critique, mais refuse le dualisme substance-pensée et l'argument ontologique. La certitude cartésienne cède devant les conditions transcendantales de l'expérience.
+- **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** — Kant rejette le monisme spinoziste et le déterminisme radical des modes de la substance unique. La distinction phénomènes/noumènes vise à sauver la liberté humaine.
 - **Continuité · [[C_Philosophes/Platon|Platon]]** — Kant reprend l'idée de formes a priori, mais les localise dans la structure cognitive humaine (transcendantal) plutôt que dans un monde intelligible séparé.
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** — Critique Kant pour sa distinction phénomènes/noumènes : si les choses en soi sont inconnaissables, comment pouvons-nous même parler d'elles ? Hegel veut une raison absolue.
-- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Critique l'impératif catégorique comme « morale d'esclave » déguisée, abstraite et inhumaine.
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Critique l'impératif catégorique comme morale abstraite et inhumaine, détachée des forces vitales et des valuations singulières.
 - **Continuité · [[C_Philosophes/Rawls|Rawls]]** — Réactive la notion d'impératif catégorique dans sa théorie de la justice : les principes doivent être universalisables.
+- **Reprise · [[C_Philosophes/Heidegger|Heidegger]]** — Interprète et dépasse la Critique de la Raison pure dans une herméneutique de la facticité et une analytique de l'existence (Dasein).
 
-- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
-- **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].
-- **Das_absolute_Ich** → [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das_absolute_Ich]].
-- **Idealisme_subjectif** → [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idealisme_subjectif]].
-- **Tathandlung** → [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]].
-- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
-- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
-- **Esthetique** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
-- **Période** → [[04_Modernite/periode|Modernité]].
-- **Œuvre** → [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] (conditions de la connaissance).
-- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
-- **Bien** → [[E_Concepts/Bien/Bien|Bien]].
-- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
-- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
-- **Raison** → [[E_Concepts/Raison/Raison|Raison]].
-- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]].
+## Hubs
+- **Période** → [[04_Modernite/periode|Modernité]]
+- **Œuvre centrale** → [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] (conditions de la connaissance)
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 
-- **Œuvre** → [[D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant|La Critique de la faculté de juger]].
+## Concepts associés
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
+- **Justice** → [[E_Concepts/Justice/Justice|Justice]]
+- **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 
 ## Notes personnelles
 - La **Critique de la Raison pure** est l'un des livres les plus difficiles jamais écrits en philosophie. Kant utilise un langage technique (transcendantal, a priori, synthétique) qu'il faut apprendre.
 - Le **dualisme phénomènes/noumènes** est la clé de toute la philosophie kantienne : il permet de sauver à la fois la science (phénomènes déterminés) et la liberté/morale (noumènes libres).
-- La **philosophie pratique** kantienne (morale, politique) est aussi importante que la philosophie théorique. « Paix perpétuelle » est un texte fondateur de la pensée internationaliste contemporaine.
+- La **philosophie pratique** kantienne (morale, droit, religion, politique) est aussi importante que la philosophie théorique. *Vers la paix perpétuelle* demeure un texte fondateur de la pensée internationaliste contemporaine.
+- La **Critique de la faculté de juger** ouvre un pont entre nature et liberté par le concept de finalité, annonçant à la fois la biologie du XIXe siècle et l'esthétique moderne.
 
 ---
 *Créée le : 2026-07-25*

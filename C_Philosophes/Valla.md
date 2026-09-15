@@ -53,7 +53,6 @@
 - **Continuité · [[C_Philosophes/Erasme|Érasme]]** → Érasme prolonge directement Valla : philologie critique au service de la piété éclairée, pureté du latin, édition des textes antiques et bibliques.
 - **Continuité · [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]]** → Bruni, son maître florentin, a transmis le modèle cicéronien de la prose humaniste et de la traduction philologique.
 - **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin]]** → Valla puise chez Augustin la théologie de la grâce et de la volonté, qu'il articule avec sa propre défense de la liberté.
-- **Opposition · [[C_Philosophes/Savonarole|Savonarole]]** → Savonarole incarne la ferveur religieuse anti-humaniste et anti-mondaine à Florence ; Valla, au contraire, défend les lettres païennes et le plaisir chrétien.
 - **Continuité · [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole]]** → Pico prolonge l'humanisme vallien vers la synthèse philosophique et la dignité de l'homme ; Valla reste plus philologue et polémiste.
 - **Continuité · [[C_Philosophes/Guillaume_Budé|Guillaume Budé]]** → Budé importe la philologie humaniste en France et reprend le combat vallien pour la pureté du latin et la critique des juristes.
 - **Opposition · [[C_Philosophes/Pierre_de_la_Ramée|Pierre de la Ramée]]** → Ramée prolonge la critique de la logique aristotélicienne, mais avec un souci systématique et pédagogique que Valla, volontiers oratoire et sarcastique, aurait sans doute trouvé trop scolaire.
@@ -61,11 +60,21 @@
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
-- **Philologie** → [[E_Concepts/Philologie/Philologie|Philologie]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
-- **Rhétorique** → [[E_Concepts/Rhetorique/Rhetorique|Rhétorique]].
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
+
+## Hubs
+- **Période** → [[03_Renaissance/periode|Renaissance]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+
+## Concepts associés
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]]
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 
 ## Notes personnelles
 Valla est l'un des « ancêtres oubliés » de la critique moderne : sa démonstration de la fausseté de la Donation de Constantin (1440) est le modèle de toute critique textuelle — la langue, datée et comparée, devient un tribunal de la vérité historique. Ce n'est pas un hasard si Luther et les humanistes protestants se réclament de lui : Valla montre que l'Église a bâti une partie de son pouvoir temporel sur un faux document.
