@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-14** (Phase 6 terminée + fiches Renaissance Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni créées)
+> Dernière mise à jour : **2026-09-15** (Phase 7 vérifiée + documentation consolidée)
 
 ## 🎯 Objectif du projet
 
@@ -19,7 +19,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 | Zone | Statut réel |
 | --- | --- |
-| `C_Philosophes/` (par penseur) | ✅ **89 fiches** remplies, qualité homogène — de Thalès à Latour (+ Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni) |
+| `C_Philosophes/` (par penseur) | ✅ **96 fiches** remplies, qualité homogène — de Thalès à Latour (+ Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla, Kuhn, Morton, Bostrom, Hardt & Negri, Butler, Xenophon, Abelard, Antisthene) |
 | `01_Antiquite` | ✅ Pré-socratiques (4 fiches) + 3 fiches de période (`Socrate_Platon_Aristote`, `Ecoles_hellenistiques`, `Neoplatonisme`) |
 | `02_Moyen_Age` | 🟡 `periode.md` seul. Anselme, Ockham dans `C_Philosophes/` |
 | `03_Renaissance` | 🟡 `periode.md` seul. Sous-dossiers courants `Humanisme/`, `Philosophie_Politique/`, `Science/` **CRÉÉS MAIPS VIDES** (10 penseurs déjà dans `C_Philosophes/`) |
@@ -32,8 +32,8 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `A_Grege_Traditions/Africaine` | ✅ Fiche de tradition (`periode.md`) : sagesse orale, ethnophilosophie (Tempels, Kagame), ubuntu, critique hountondjienne |
 | `A_Grege_Traditions/Moyen_Orientale` | ✅ Fiche pilote : Avicenne (essence/existence, Être nécessaire, homme volant) |
 | `B_Disciplines/` (9 dossiers) | ✅ **9/9 remplies** : 2 historiques + **7 fiches-matières créées** (Phase 2) |
-| `D_Oeuvres/` (par livre) | ✅ **6 œuvres fondatrices** (Phase 3) : Méditations (Descartes), République (Platon), Organon (Aristote), Éthique (Spinoza), Généalogie de la Morale (Nietzsche), Critique de la Raison pure (Kant) |
-| `E_Concepts/` | ✅ **29 concepts** (4 + 25 issus du wiki Karpathy, Phase 5) |
+| `D_Oeuvres/` (par livre) | ✅ **14 œuvres** (Phase 3 : 6 fondatrices + Phase 7 : 8 2e vague) : Méditations, République, Organon, Éthique Nicomée, Éthique Spinoza, Généalogie Morale, Critique Raison Pure, Critique Jugement, Essai connaissance Hume, Capital Marx, Confessions Augustin, Summa Theologiae Thomas, Etre Temps Heidegger, Structure Revolutions Kuhn |
+| `E_Concepts/` | ✅ **51 concepts** (4 + 25 wiki + 22 Phase 7, Phase 5+7) |
 | `F_Auteurs_Contemporains/` | ✅ Fiche pilote : **Bernard Stiegler** (technique, pharmakon, psychopouvoir) |
 
 ### Points de vigilance
@@ -163,6 +163,15 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - [x] ~25 concepts wiki convertis en fiches `E_Concepts/` (nommage sans accents), liens bidirectionnels vers les fiches penseurs ; entités wiki sans fiche penseur (Xénophon, Abélard, Antisthène, Sophistes, Mort de Socrate) NON traitées (création de fiches penseurs = tâche séparée)
 - Commits : familles **B** aristotélicienne (`cc933cf`), **A** socratique (`1ef2806`), **C** médiévale (`c6f672d`), **D** allemande (`680dac5`) — 25 fiches, 35 lignes de retour, plus la clôture (`TODO` + `liaison_plan`).
 
+### Phase 7 — Enrichissement (vérifié 2026-09-15) ✅
+
+- [x] **Étape 2** — 22 concepts 2e vague + 4 fiches penseurs (Xenophon, Abelard, Antisthene, Kuhn)
+- [x] **Étape 3** — 8 œuvres 2e vague + retours bidirectionnels
+- [x] **Étape 4** — Timothy Morton, Nick Bostrom, courant IA_Transhumanisme + retours
+- [x] **Étape 5** — Valla + lien bidirectionnel Renaissance
+- [x] **Étape 6** — Homogénéisation au fil de l'eau : enrichissement des 7 nouvelles fiches penseurs, corrections
+- [x] **Vérification finale** — 0 lien cassé, 0 fuite wiki/, 0 fuite LLM, 0 accent dans noms
+
 ### Phase 6 — Restes optionnels (backlog, non bloquant)
 
 - **Fiches de courants (11 prévues)** — sur le modèle de `05_XIXe_Siecle/` (Idealisme, Positivisme…) : chaque fiche de courant relie les penseurs déjà fichés, avec retours.
@@ -187,10 +196,11 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 ## 📏 Métrique de fin de projet
 
 - Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — ✅ **atteint** : tous les sous-dossiers « courants » sont remplis → Phase 6 terminée (**11/11 faits** : Patristique, Rationalisme, Scolastique, Humanisme, Philosophie_Politique, Empirisme, Lumieres, Existentialisme, Phenomenologie, Philosophie_Analytique, Science)
-- Toute fiche ≥ 2 liens sortants — ✅ **atteint** (83/83 au 2026-09-11, Phase 1)
+- Toute fiche ≥ 2 liens sortants — ✅ **atteint** (96/96 au 2026-09-15, Phase 1+7)
 - Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
-- `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (les 6 fondatrices, 2026-09-12)
+- `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (14 œuvres, Phase 3+7)
 - `wiki/` réintégré ou archivé avec décision tracée — ✅ réintégré (Phase 5)
+- 0 lien cassé, 0 fuite wiki/, 0 fuite LLM, 0 accent dans noms — ✅ **atteint** (Phase 7 vérif.)
 
 ## 🧭 Conventions (rappel)
 
