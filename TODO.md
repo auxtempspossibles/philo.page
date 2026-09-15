@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-14** (nettoyage des plans obsolètes + backlog réécrit ; phases 0→7 inchangées)
+> Dernière mise à jour : **2026-09-15** (P3 batch 1 — 8 fiches enrichies ; P1 traditions non-occidentales validé)
 
 ## 🎯 Objectif du projet
 
@@ -176,12 +176,9 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 > Le backlog complet des phases 5, 6 et 7 est clos : 11 courants, penseurs Renaissance (Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla), penseurs XXIe (Morton, Bostrom, IA/transhumanisme) et concepts 2ᵉ vague sont créés et commités. Restent les vrais creux :
 
-- **[P1] Traditions non-occidentales** — zone la plus fine du projet, cohérente avec l'ambition du README (`A_Grege_Traditions/`). À combler selon `_TEMPLATE.md`, avec retours bidirectionnels :
-  - `Africaine/` : une fiche penseur (ex. **Mogobe Ramose** — ubuntu comme philosophie systématique ; sagesse orale, ethnophilosophie). Actuellement `periode.md` seul.
-  - `Moyen_Orientale/` : **Averroès** (rationalisme, Aristote) et/ou **Al-Ghazali** (théologie, critique de la raison). Actuellement Avicenne seul.
-  - Chinoise (3) et Indienne (3) déjà correctes.
+- **[P1] Traditions non-occidentales** ✅ FAIT (`198bbb5`) — Mogobe Ramose (Africaine), Averroès + Al-Ghazali (Moyen_Orientale). Chinoise (3) et Indienne (3) déjà correctes.
 - **[P2] Liens bidirectionnels restants** ✅ FAIT (`db03088`) — `06_Xxe_Siecle/Phenomenologie/Phenomenologie.md` cite Heidegger & Sartre, retours ajoutés dans leurs fiches.
-- **[P3] Profondeur hétérogène** — certaines fiches ≈ 40 lignes vs ~200+. À homogénéiser au fil des retouches, pas d'atelier dédié.
+- **[P3] Profondeur hétérogène** ✅ **Batch 1 fait** (`41e5b71`) — 8 fiches enrichies (Bruni 43→57, Budé 44→89, Pomponazzi 44→73, Owen 45→70, Zénon 45→74, Ramée 47→78, Bacon 48→80, Schopenhauer 48→77). Restent ~20 fiches entre 54-79 lignes à traiter en batches suivants.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
 
