@@ -1,15 +1,17 @@
 # Zénon de Kition
 
 ## Biographie
+
 - **Naissance :** ~334 av. J.-C., Kition (Chypre) — cité phénicienne et grecque, port prospère du commerce méditerranéen.
 - **Décès :** ~262 av. J.-C., Athènes (Grèce).
 - **Contexte historique :** Début de la période hellénistique. Après la mort d'Alexandre (323) et d'Aristote (322), la cité-État athénienne perd son autorité politique mais reste le centre intellectuel du monde grec. Les nouvelles écoles cherchent moins à définir l'être qu'à guérir l'âme.
-- **Formation / Parcours :** Zénon arrive à Athènes vers l'âge de 22 ans comme marchand, probablement négociant en pourpre ou en laine. Selon la tradition rapportée par Diogène Laërce, il fait naufrage au Pirée. Débarqué sans fortune, il entre dans une librairie et lit le *Mémorables* de Xénophon, où il découvre la figure de Socrate. Le libraire lui conseille de suivre le philosophe cynique **Cratès de Thèbes**, qui passe justement devant la boutique. Zénon devient son disciple, puis étudie aussi avec les dialecticiens **Philón d'Elis** et **Stilpón de Mégare**. Vers 300 av. J.-C., il commence à enseigner dans la *Stoa Poikilè* (Portique peint), une galerie monumentale du marché d'Athènes décorée de peintures de la bataille de Marathon. De ce lieu vient le nom de **stoïciens**. Il y enseigne gratuitement pendant une quarantaine d'années, attire des disciples de tout le bassin méditerranéen et meurt à Athènes, peut-être par suicide selon quelques témoignages, après une chute ou une maladie.
+- **Formation / Parcours :** Zénon arrive à Athènes vers l'âge de 22 ans comme marchand, probablement négociant en pourpre ou en laine. Selon la tradition rapportée par Diogène Laërce (VII.2-4), il fait naufrage au Pirée vers 312 av. J.-C., transportant une cargaison de peinture — ce qui n'est pas sans symbolisme pour un futur penseur de l'ordre cosmique. Débarqué sans fortune, il entre dans une librairie et lit le *Mémorables* (Apophthegmata) de Xénophon, où il découvre la figure de Socrate. Le libraire lui conseille de suivre le philosophe cynique **Cratès de Thèbes**, qui passe justement devant la boutique. Zénon devient son disciple, puis étudie aussi avec les dialecticiens **Philón d'Elis** et **Stilpón de Mégare**. Vers 300 av. J.-C., il commence à enseigner dans la *Stoa Poikilè* (Portique peint), une galerie monumentale du marché d'Athènes décorée de peintures de la bataille de Marathon. De ce lieu vient le nom de **stoïciens**. Il y enseigne gratuitement pendant une quarantaine d'années, attire des disciples de tout le bassin méditerranéen — Cléanthe de Soles, Ariston de Chios, Hégésias de Cyrène — et meurt à Athènes vers 262 av. J.-C., à l'âge d'environ 72 ans. Selon Diogène Laërce, il se serait suicidé en se strangulant après une chute de pied, ou par refus de s'alimenter face à la maladie.
 - **Portrait moral :** Vertueux, austère mais non provocateur, Zénon incarne le stoïcisme comme un cynisme « domestiqué » : la même rigueur éthique, sans le scandale. On le décrit comme sobre, patient, d'une grande force physique et d'une modestie telle qu'il refusait d'être appelé philosophe.
 
 ## Œuvres majeures
+
 | Titre | Année (estimée) | Notes |
-|---|---|---|
+| --- | --- | --- |
 | *République* (Politeia) | ~300 av. J.-C. | Utopie stoïcienne radicale. Ville unique des sages, sans institutions traditionnelles (pas de temples, de tribunaux, de monnaie, ni de mariage exclusif). Les femmes sont communes. Le sage est citoyen du monde. Seuls des fragments conservés par Plutarque et Diogène Laërce subsistent. |
 | *Lois* (Nomoi) | ~295 av. J.-C. | Traité de droit naturel et de législation. Contrairement à la *République*, il semble admettre une loi positive adaptée aux non-sages. Perdu, connu par des citations. |
 | *De la vie humaine* (Peri tou anthrôpinou biou) | ~290 av. J.-C. | Traité d'éthique pratique : devoirs, rôles sociaux, conduite selon la nature. Fragments. |
@@ -21,6 +23,7 @@
 > **Note :** Aucun ouvrage de Zénon ne nous est parvenu directement. Sa pensée est reconstituée à partir des citations, résumés et polémiques de Plutarque, Cicéron, Sénèque, Épictète, Marc Aurèle et Diogène Laërce.
 
 ## Idées clés
+
 1. **Vivre selon la nature (homologoumenôs têi phusei zên)** — Le souverain bien consiste à vivre en accord avec la raison universelle, le *logos*, qui pénètre et ordonne le cosmos. C'est aussi vivre selon la vertu, car la nature humaine est essentiellement raisonnable.
 2. **Le logos cosmique** — L'univers est un tout organisé, animé et gouverné par une raison divine (le *pneuma*, souffle actif). Le destin est la chaîne des causes rationnelles. Le stoïcien apprend à vouloir ce qui arrive, non par résignation passive, mais par compréhension du tout.
 3. **La vertu comme seul bien véritable** — Seule la vertu (la bonne disposition de l'âme) est un bien ; seul le vice est un mal. Santé, richesse, gloire, plaisir ne sont ni bons ni mauvais en eux-mêmes : ce sont des « indifférents » (*adiaphora*).
@@ -31,14 +34,17 @@
 8. **L'égalité stoïcienne** — Tous les êtres humains participent de la raison divine. Le sage est roi, prêtre, seul vrai citoyen ; le fou, quelle que soit sa naissance, est esclave et exilé. Zénon esquisse ainsi une révolution morale universelle.
 
 ## Courant / École philosophique
+
 - **Stoïcisme** (fondateur historique)
 - Courants associés : cynisme (héritage éthique via Cratès), socratisme (vertu = science), déterminisme cosmique, cosmopolitisme.
 
 ## Influences
+
 - **À l'influence de :** Cratès de Thèbes (cynisme pratique), Diogène de Sinope (radicalité éthique), Xénophon (figure de Socrate), Philón d'Elis et Stilpón de Mégare (logique et dialectique), Socrate (vertu comme science du bien), Héraclite (logos cosmique).
 - **Il a influencé :** Cléanthe (successeur à la tête du Portique), Chrysippe (systématisateur du stoïcisme), Panétius et Posidonius (stoïcisme moyen), Cicéron (éthique romaine), Sénèque, Épictète, Marc Aurèle (stoïcisme impérial), Spinoza (déterminisme et intellectualisme éthique), les stoïciens contemporains.
 
 ## Citations marquantes
+>
 > « Le but de la vie est de vivre en accord avec la nature, c'est-à-dire selon la vertu. » — *fragments, retransmis par Diogène Laërce*
 > « Le sage est l'ami des dieux, car il est semblable à eux ; et les dieux l'aiment, comme ils aiment tous ceux qui leur ressemblent. » — *fragments*
 > « Le bien consiste dans la bonne disposition de l'âme ; le mal dans la mauvaise. » — *fragments, éthique stoïcienne*
@@ -46,6 +52,7 @@
 > « Le sage, même s'il est torturé, est heureux ; car il possède la seule chose qui compte vraiment. » — *tradition stoïcienne, attribué à Zénon*
 
 ## Liens avec d'autres philosophes
+
 - **Influence · Cratès de Thèbes** → maître direct de Zénon, lui transmet le cynisme pratique : vie selon la nature, autarcie, rejet des conventions inutiles. Zénon conserve l'éthique mais abandonne la provocation et la mendicité.
 - **Influence · Diogène de Sinope** → ancêtre du cynisme, dont la radicalité éthique et le cosmopolitisme (« Je suis un cosmopolite ») préfigurent l'universalisme stoïcien.
 - **Continuité · Cléanthe** → disciple et successeur de Zénon à la tête de l'école. Cléanthe accentue la dimension religieuse du stoïcisme (*Hymne à Zeus*).
@@ -58,7 +65,26 @@
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 - **Concept** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
 
+## Hubs
+
+- **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]]
+- **École** → Stoïcisme (fondateur)
+- **Concept central** → Logos cosmique, Apatheia, Cosmopolitisme
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+
+- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] (bonheur par la vertu)
+- **Vertu** — aretê, seule vraie richesse ; fondement de l'éthique stoïcienne.
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]] (logos cosmique, principe organisateur du monde).
+- **Destin** — heimarmenê, chaîne des causes rationnelles qui gouverne le cosmos.
+- **Cosmopolitisme** — l'idée que tous les êtres raisonnables forment une seule communauté.
+- **Apatheia** — impassibilité intérieure atteinte par la raison et la compréhension du réel.
+- **Oikeiôsis** — mouvement naturel d'appropriation qui fonde l'éthique sur l'instinct de conservation élargi à tous les êtres raisonnables.
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (autonomie intérieure face au destin).
+
 ## Notes personnelles
+
 Zénon est le penseur qui a transformé le **cynisme en stoïcisme** : il garde l'exigence éthique — vivre selon la nature, maîtriser les passions, ne rien accorder d'absolu aux biens extérieurs — mais la rend compatible avec la vie en société. C'est une révolution philosophique comparable à celle de Socrate : la philosophie n'est plus une doctrine abstraite, mais un art de vivre, un exercice quotidien de l'âme.
 
 Sa *République* est encore plus radicale que celle de Platon : pas de famille, pas de cité close, pas de religion civique. Seule une communauté universelle des sages, unie par la raison. C'est le premier texte de philosophie politique à penser l'humanité comme une seule cité.

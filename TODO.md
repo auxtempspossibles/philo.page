@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-15** (P3 batch 3 — 29 fiches enrichies avec Hubs+Concepts ; liens cassés corrigés)
+> Dernière mise à jour : **2026-09-16** (Top-up batch 1 — Bruni, Owen, Pomponazzi, Zénon de Kition, Schopenhauer portées ≥ 80 lignes ; liens cassés Owen nettoyés)
 
 ## 🎯 Objectif du projet
 

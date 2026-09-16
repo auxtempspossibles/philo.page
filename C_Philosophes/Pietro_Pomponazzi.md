@@ -59,6 +59,20 @@
 - **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 
+## Hubs
+
+- **Période** → [[03_Renaissance/periode|Renaissance]]
+- **École** → Aristotélisme padouan / Averroïsme de la Renaissance
+- **Concept central** — mortalité naturelle de l'âme, double vérité, naturalisme intégral
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]], [[B_Disciplines/Ethique/Ethique|Éthique]]
+
+## Concepts associés
+
+- **Double vérité** — la vérité philosophique (raison) et la vérité religieuse (foi) ont chacune leur domaine propre.
+- **Mortalité de l'âme** — conséquence naturelle de la physique aristotélicienne ; seule la foi garantit l'immortalité.
+- **Averroïsme** — intellect agent unique, âme individuelle périssable.
+- **Naturalisme** → miracles et magie expliqués par imagination, tempérament et influences célestes.
+
 ## Notes personnelles
 Pomponazzi est le **philosophe du paradoxe renaissant** : profondément chrétien dans sa foi, il pousse la raison aristotélicienne jusqu'à des conclusions que l'Église juge **hétérodoxes**. Son courage intellectuel vient de ce refus de tricher : il ne dit pas « la raison prouve ce que la foi veut », mais « la raison proube autre chose, et la foi est un ordre différent de vérité ».
 
