@@ -19,7 +19,7 @@
 
 ## Batch 4 — ensuite (même protocole, glm+qwen, PAS de subagents sans accord)
 - 29 fiches 49-53 lignes : Epicure, Berkeley, Rawls, Russell, Saint_Simon, Fourier, Diogene_de_Sinope, Foucault, Hannah_Arendt, Jean_Bodin, Merleau-Ponty, Pyrrhon, Thomas_Hobbes, Peirce, Renan, Habermas, Soren_Kierkegaard, Renouvier, Locke, Green, Soloviev, Wittgenstein, Bauman, Spencer, Husserl, Lyotard, Kuhn, Bakunin, William_James
-- Top-up 5 fiches batch 1 < 80 : Bruni 57, Owen 70, Pomponazzi 73, Zenon_de_Kition 74, Schopenhauer 77
+- ✅ TERMINÉ (2026-09-16) — Top-up 5 fiches batch 1 < 80 : Bruni 57, Owen 70, Pomponazzi 73, Zenon_de_Kition 74, Schopenhauer 77
 
 ## Règles permanentes
 - Ne JAMAIS lier un concept/fiche/œuvre non listé par `ls` (concepts inexistants = ne pas créer).
