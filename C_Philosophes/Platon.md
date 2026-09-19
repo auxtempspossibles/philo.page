@@ -39,11 +39,19 @@
 8. **Amour ascendant (Éros)** — Dans *Le Banquet*, Diotime enseigne l'échelle de l'amour : du beau d'un corps au beau de tous les corps, de la beauté des âmes à celle des lois et des sciences, jusqu'à la Beauté en soi, éternelle et absolue.
 9. **Critique de l'écriture** (*Phèdre*, 274-278) — L'écriture fige la pensée, ne répond pas, risque de tomber entre toutes les mains. L'oral dialectique demeure le vrai moyen d'enseignement.
 10. **Dialectique et le Bien** — La dialectique conduit l'âme du multiple sensible à l'unité intelligible. Le Bien est le principe suprême qui donne être et intelligibilité aux Formes.
+- **La doctrine non écrite (doctrine écryptique)** — Au-delà des dialogues, la tradition rapporte que Platon transmit à l'Académie des « principes non écrits » : le principe du doublement (l'Un et le « double », le non-être), dont dériverait les mathématiques. Enseignement oral, dialectique, réservé aux initiés ; source des débats sur un « platonisme écryptique ».
+- **Les trois classes et la paideia** (*République*) — La juste cité repose sur trois ordres : les gouvernants-philosophes (or), les guerriers/gardiens (airain), les producteurs (fer), correspondant aux trois parties de l'âme. L'éducation citoyenne (paideia) monte, par ordre croissant, de la gymnastique et la musique aux mathématiques, puis à la dialectique.
+- **Le mythe des métaux et le navire** — Chaque classe a son métal ; « le navire » (République IV) : le capitaine, plus grand mais sourd et avide de pouvoir, est disputé par les matelots qui se battent pour le timon — image des philosophes ignorés par le pouvoir.
 
 ## Courant / École philosophique
 - **Platonisme** (fondé par Platon à l'Académie), première grande école philosophique d'Occident.
 - Rattaché à la philosophie grecque classique, avec Socrate et Aristote (le « triumvirat » athénien).
 - Influence majeure sur le néoplatonisme (Plotin, Proclus), la pensée chrétienne (Augustin, Pseudo-Denys), la Renaissance (Marsile Ficin) et la philosophie moderne (Descartes, Berkeley, Whitehead).
+## Postérité / Héritage
+- **Alfred North Whitehead** : dans *Processus et Réalité*, il écrit que « toute philosophie occidentale n'est qu'une série de notes de bas de page à Platon » — formule qui place Platon comme source du canon occidental.
+- **Néoplatonisme** : Plotin (IIIe s.), Proclus (Ve s.) systématisent la hiérarchie des hypostases (l'Un, le Nous, l'Âme) et réinterprète Platon dans une perspective mystique : pont vers la pensée chrétienne (Augustin, Pseudo-Denys l'Aréopagite).
+- **Platonisme de la Renaissance** : Marsile Ficin traduit quarante-deux dialogues de Platon en 1484 ; à Florence, l'Académie des Médicis flatte une philosophie de l'amour et de la beauté (Botticelli, « Naissance de Vénus »).
+- **Platonisme britannique (XIXe–XXe)** : à Cambridge, **A. E. Taylor** (sa biographie *Plato: the Man and His Work*, 1926) ; à Oxford, **F. H. Bradley** (idéalisme) — un idéalisme britannique marqué par Platon.
 
 ## Influences
 - **A l'influence de :** Socrate (maître et modèle), Parménide (l'être/un et l'ontologie), Héraclite (devenu critique), Pythagore et ses disciples (âme immortelle, mathématiques), Anaxagore (le *Nous*).
@@ -54,6 +62,8 @@
 > « Jusqu'à ce que les rois deviennent philosophes, ou les philosophes rois, les cités n'auront point de trêve de leurs maux. » — *La République*, V
 > « L'amour est l'enfant du Ressource et de l'Expédient. » — *Le Banquet* (discours de Diotime)
 > « Le plus grand bien de l'âme, c'est de devenir aussi semblable que possible au divin. » — *Théétète*
+> « Tant que les cités ne seront pas gouvernées par les philosophes, ou que les hommes d'État ne deviendront de vrais philosophes, aucun mal n'arrive aux cités. » — *La République*, IV-V (le philosophe-roi)
+> « Compare la cité à un navire : le capitaine, plus grand mais sourd et à l'affût du gouvernement, et les matelots se battant pour le timon. » — *La République*, IV (le mythe du navire)
 
 ## Liens avec d'autres philosophes
 - **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** → Fiche de contexte historique et point d'entrée vers Socrate, Platon et Aristote.
@@ -103,6 +113,9 @@
 - Le mythe de la Caverne reste l'une des métaphores les plus puissantes de l'histoire de la philosophie — toujours pertinent pour parler d'illusion, d'idéologie, d'éducation et de responsabilité du philosophe.
 - La critique de l'écriture dans le *Phèdre* ne condamne pas la littérature en bloc, mais souligne la supériorité de l'oral vivant : seul le dialogue peut éprouver et rectifier la pensée.
 - La tripartition de l'âme, reprise par Aristote et le stoïcisme, continue de structurer les débats sur la raison, les passions et la volonté.
+- Le **troisième homme** (argument du tiers) : si une Forme « Homme » et les hommes participent d'elle, il faut une troisième Forme pour relier les deux — à l'infini (Parménide, 132b). Difficulté interne que Platon semble reconnaître dans le *Parménide*.
+- La tension **mythe / dialectique** : Platon alterne mythes (Caverne, Timée, Er de l'âme) et démonstration dialectique ; le mythe comble où la raison atteint ses limites, sans les remplacer.
+- La **doctrine non écrite** : les « principes non écrits » (l'Un et le Double) — une tradition dialectique orale à l'Académie, source des débats sur un « platonisme écryptique ».
 
 ---
 *Créée le : 2026-07-25*

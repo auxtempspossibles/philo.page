@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-19** (Batch 5 — enrichissement de 24 fiches courtes (Épicure→Wittgenstein) : sections `## Hubs` + `## Concepts associés` ajoutées, contenus amplifiés ; toutes passées de 49-53 à 50-65 lignes ; lien relatif Bauman corrigé en absolu, décès Merleau-Ponty réparé ; `verify_links.py` : 0 lien cassé)
+> Dernière mise à jour : **2026-09-19** (Approche « un philosophe à un » — **Platon** creusé en profondeur : 109→122 lignes, doctrine non écrite, trois classes/paideia, mythe du navire, section Postérité/Héritage [Whitehead, néoplatonisme, Renaissance, platonisme britannique], 6 citations ; `verify_links.py` : 0 lien cassé). Batch 5 (24 fiches courtes) fait, passées de 49-53 à 50-65 lignes)
 
 ## 🎯 Objectif du projet
 
@@ -181,6 +181,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - **[P3] Profondeur hétérogène** ✅ **Batch 2 fait** (`8d75dd4`) — 10 fiches enrichies (Anselme 57→85, Antisthene 54→86, Camus 54→95, Rousseau 54→123, Morton 54→84, Butler 55→96, Bostrom 55→94, Thomas_Aquin 55→88, Latour 56→102, Valla 56→83) ; liens cassés nettoyés, `verify_links.py` → 0. Restent ~29 fiches entre 54-79 lignes à traiter en batches suivants.
 - **[P3] Batch 3** ✅ **FAIT** — 29 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) ; liens cassés corrigés (Kropotkine, Savonarole, Philologie, Rhétorique, Economie_Politique, Epistémologie accent, Plotin ../../) ; `verify_links.py` → 0 lien cassé. Toutes les fiches ≥ 85 lignes.
 - **[P3] Batch 5 — enrichissement fiches courtes ✅ FAIT (2026-09-19)** — 24 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) et contenus amplifiés : Épicure, Berkeley, Rawls, Russell, Saint-Simon, Fourier, Diogène, Foucault, Arendt, Bodin, Merleau-Ponty, Pyrrhon, Hobbes, Peirce, Renan, Habermas, Kierkegaard, Renouvier, Locke, T.H. Green, Soloviev, Wittgenstein, Bauman, Spencer. Liens relatifs corrigés (Bauman → absolu), décès Merleau-Ponty réparé. `verify_links.py` : 0 lien cassé, 0 fuite wiki/. Toutes passées de 49-53 à 50-65 lignes.
+- **[P3] Platon — creusement en profondeur ✅ FAIT (2026-09-19)** — fiche passée de 109 à 122 lignes : idées clés approfondies (doctrine non écrite / principe du doublement, trois classes et paideia, mythe des métaux et navire) ; section `## Postérité / Héritage` (Whitehead « notes de bas de page à Platon », néoplatonisme Plotin/Proclus, Platonisme de la Renaissance [Ficin], platonisme britannique [A. E. Taylor, F. H. Bradley]) ; 2 citations ajoutées (philosophe-roi, mythe du navire) ; notes approfondies (argument du « troisième homme », tension mythe/dialectique). `verify_links.py` : 0 lien cassé.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
 
