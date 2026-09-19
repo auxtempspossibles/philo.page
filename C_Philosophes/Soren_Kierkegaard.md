@@ -43,8 +43,22 @@
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]].
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]].
 
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
+
+## Concepts associés
+- **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] (vertige de la liberté)
+- **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]] (l'existence authentique vs le « on »)
+- **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fida quaerens intellectum]] (la foi cherchant l'entendement : le saut de la foi)
+- **Être** → [[E_Concepts/Etre/Etre|Être]] (les trois stades d'existence : esthétique, éthique, religieux)
+
 ## Notes personnelles
-[à compléter : rapport entre Kierkegaard et les thérapies existentielles, influence sur la psychiatrie]
+- Kierkegaard père de l'existentialisme : il pose l'**existence** individuelle, le choix, la subjectivité comme vérité (« La subjectivité est la vérité »).
+- Les **trois stades** (esthétique, éthique, religieux) et le **saut de la foi** — paradoxe irrationnel (Isaac sacrifié) — font de lui un critique du système hégélien.
+- L'**angoisse** comme « vertige de la liberté » : conscience des possibilités infinies ; le **désespoir** (*Maladie mortelle*) comme maladie du moi.
+- Influence sur Sartre, Camus, les existentialistes chrétiens (Marcel) ; lien avec les thérapies **existentielles** modernes.
 
 ---
 *Créée le : 2025-07-25*

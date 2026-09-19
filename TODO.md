@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-16** (Top-up batch 1 — Bruni, Owen, Pomponazzi, Zénon de Kition, Schopenhauer portées ≥ 80 lignes ; liens cassés Owen nettoyés)
+> Dernière mise à jour : **2026-09-19** (Batch 5 — enrichissement de 24 fiches courtes (Épicure→Wittgenstein) : sections `## Hubs` + `## Concepts associés` ajoutées, contenus amplifiés ; toutes passées de 49-53 à 50-65 lignes ; lien relatif Bauman corrigé en absolu, décès Merleau-Ponty réparé ; `verify_links.py` : 0 lien cassé)
 
 ## 🎯 Objectif du projet
 
@@ -180,6 +180,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - **[P2] Liens bidirectionnels restants** ✅ FAIT (`db03088`) — `06_Xxe_Siecle/Phenomenologie/Phenomenologie.md` cite Heidegger & Sartre, retours ajoutés dans leurs fiches.
 - **[P3] Profondeur hétérogène** ✅ **Batch 2 fait** (`8d75dd4`) — 10 fiches enrichies (Anselme 57→85, Antisthene 54→86, Camus 54→95, Rousseau 54→123, Morton 54→84, Butler 55→96, Bostrom 55→94, Thomas_Aquin 55→88, Latour 56→102, Valla 56→83) ; liens cassés nettoyés, `verify_links.py` → 0. Restent ~29 fiches entre 54-79 lignes à traiter en batches suivants.
 - **[P3] Batch 3** ✅ **FAIT** — 29 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) ; liens cassés corrigés (Kropotkine, Savonarole, Philologie, Rhétorique, Economie_Politique, Epistémologie accent, Plotin ../../) ; `verify_links.py` → 0 lien cassé. Toutes les fiches ≥ 85 lignes.
+- **[P3] Batch 5 — enrichissement fiches courtes ✅ FAIT (2026-09-19)** — 24 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) et contenus amplifiés : Épicure, Berkeley, Rawls, Russell, Saint-Simon, Fourier, Diogène, Foucault, Arendt, Bodin, Merleau-Ponty, Pyrrhon, Hobbes, Peirce, Renan, Habermas, Kierkegaard, Renouvier, Locke, T.H. Green, Soloviev, Wittgenstein, Bauman, Spencer. Liens relatifs corrigés (Bauman → absolu), décès Merleau-Ponty réparé. `verify_links.py` : 0 lien cassé, 0 fuite wiki/. Toutes passées de 49-53 à 50-65 lignes.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
 

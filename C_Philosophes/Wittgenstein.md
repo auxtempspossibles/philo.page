@@ -43,9 +43,22 @@
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
 
+## Hubs
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
+
+## Concepts associés
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]] (limites du langage, jeux de langage)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (propositions images de la réalité)
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+
 ## Notes personnelles
 - Wittgenstein est le philosophe de la "clarté". Il ne cherche pas à construire un système, mais à nettoyer les malentendus du langage.
 - Sa vie est aussi importante que sa pensée : une quête de pureté et d'authenticité presque monacale.
+- La **seconde période** (Recherches philosophiques) opère un tournant : du « Tractatus » (langage image de la réalité, atomisme logique) aux **jeux de langage** (le sens est l'usage dans une forme de vie).
+- Le **silence** comme limite : « Ce dont on ne peut parler, il faut le taire » — éthique, esthétique, sens de la vie échappent à la logique.
+- Son influence traverse l'analytique (Austin, Strawson) et la philosophie du langage ordinaire ; dialogue critique avec les post-structuralistes.
 
 ---
 *Créée le : 2026-09-06*

@@ -39,11 +39,21 @@
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+## Hubs
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (l'action politique comme liberté collective)
+- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (condition humaine, totalitarisme comme événement)
+
 ## Notes personnelles
 - Arendt distingue l'**action** (politique) du **travail** (survie) et de l'**œuvre** (création d'objets). Pour elle, la politique est le sommet de l'activité humaine : c'est là que nous révélons qui nous sommes.
 - Elle refuse d'être qualifiée de "phénoménologue" ou d'"existentialiste", préférant se définir par son intérêt pour la condition humaine et les structures politiques.
 - La **banalité du mal** est souvent mal comprise : ce n'est pas que le mal est banal, mais qu'il peut être commis par des gens ordinaires qui cessent de penser. C'est une critique de l'obéissance aveugle à l'autorité.
 - Son concept d'**espace public** est crucial pour comprendre la démocratie : sans espace où les citoyens peuvent se voir et parler, il n'y a pas de politique.
+- Le **totalitarisme** comme phénomène nouveau (nazisme, stalinisme) rompt avec les régimes dominateurs précédents : il vise à détruire l'espace entre les individus, pas seulement à dominer.
+- Le lien avec Foucault (le pouvoir) et Habermas (l'espace public) fait d'elle un pivot de la pensée politique contemporaine.
 
 ---
 *Créée le : 2026-09-06*

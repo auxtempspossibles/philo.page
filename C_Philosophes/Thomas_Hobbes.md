@@ -42,8 +42,22 @@
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]].
 - **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]].
 
+## Hubs
+- **Période** → [[04_Modernite/periode|Modernité]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+
+## Concepts associés
+- **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] (léviathérique : souverain absolu)
+- **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]]
+- **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]] (état de nature « guerre de tous contre tous »)
+- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (état de nature vs état civil)
+
 ## Notes personnelles
-[à compléter : rapport entre Hobbes et les théories de la sécurité internationale, influence sur le réalisme politique]
+- Hobbes écrit Léviathan dans la guerre civile anglaise (1642-1651) : son état de nature « solitaire, pauvre, désagréable, brutale et courte » fonde une métaphysique matérialiste (tout est mouvement corporel, la pensée est un calcul).
+- Le **contrat social** : les individus cèdent leurs droits à un souverain absolu en échange de sécurité — réponse au chaos. Le lien avec Bodin (souveraineté) et Spinoza (continuité matérialiste) est direct.
+- **Léviathan** (1651) mêle philosophie politique et métaphysique : le « Leviathan » est à la fois le corps divinisé de l'État (« God mortal ») et la garantie de la sécurité.
+- Influence : Locke (réponse : droits naturels vs absolutisme), Spinoza, et tout le contratualisme moderne ; réactualisé par les théories de la sécurité internationale.
 
 ---
 *Créée le : 2025-07-25*

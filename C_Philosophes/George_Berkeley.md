@@ -41,8 +41,20 @@
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]].
+## Hubs
+- **Période** → [[04_Modernite/periode|Modernité]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (critique de la matière, théorie de la connaissance)
+
+## Concepts associés
+- **Substance** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] (critique : pas de matière substra)
+- **Être** → [[E_Concepts/Etre/Etre|Être]] (esse est percipi : être, c'est être perçu)
+- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]] (critique : seules des idées particulières)
+
 ## Notes personnelles
-[à compléter : rapport entre Berkeley et les sciences cognitives contemporaines, lien avec le solipsisme]
+- Berkeley part d'une critique de Locke (l'idée de matière abstraite) pour aboutir à un idéalisme radical : seules l'esprit et ses idées existent.
+- Le **solipsisme** est la difficulté interne : si n'existent que les esprits et leurs idées, comment garantir l'existence du monde partagé ? La réponse de Berkeley repose sur Dieu, qui perçoit constamment l'univers.
+- Le lien avec les sciences cognitives contemporaines est à explorer : l'idée qu'il n'y a que des « perceptions » anticipent certaines formes de constructivisme perceptif.
+- La critique de l'abstraction (seule l'idée particulière est réelle) fait de Berkeley un empiriste cohérent jusqu'au bout, mais au prix du rejet des généralités.
 
 ---
 *Créée le : 2025-07-25*

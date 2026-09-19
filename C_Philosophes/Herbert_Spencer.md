@@ -45,8 +45,18 @@
 
 - **Progres** → [[E_Concepts/Progres/Progres|Progres]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+
+## Concepts associés
+- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] (l'évolution universelle, homogène → hétérogène)
+- **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]] (la finalité dans l'évolution)
+
 ## Notes personnelles
-[à compléter]
+- Spencer est le fondateur en philosophie de l'**évolutionnisme** : tout évolue de l'homogène à l'hétérogène (loi des astres, espèces, sociétés).
+- La **« survivance du plus apte »** (1864) — formule reprise par Darwin — applique la sélection aux sociétés humaines.
+- Le **darwinisme social** : laissez-faire radical, les lois sociales (poor laws, instruction) entravent la sélection.
+- L'**Inconnaissable** : la science explique le relatif ; l'Absolu reste inconnaissable — agnosticisme réconciliant science et religion.
 
 ---
 *Créée le : 2026-09-07*

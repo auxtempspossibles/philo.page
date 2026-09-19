@@ -41,10 +41,19 @@
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
 
+## Hubs
+- **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles helléniques]]
+
+## Concepts associés
+- **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]] (suspension du jugement)
+- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] (l'ataraxie, tranquillité issue du doute)
+- **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
+
 ## Notes personnelles
 - Le scepticisme pyrrhonien n'est pas un nihilisme : c'est une pratique de libération. En cessant d'affirmer des choses qu'on ne peut pas savoir, on atteint la tranquillité (ataraxie).
 - La relation entre le scepticisme et le bouddhisme Madhyamaka est fascinante : les deux rejettent l'existence intrinsèque des phénomènes, mais par des voies différentes. Le sceptique suspend le jugement ; Nāgārjuna montre que toute affirmation est vide.
 - L'influence sur les sciences modernes est indirecte mais réelle : Descartes reprend la méthode du doute (doute hyperbolique), mais pour fonder une certitude absolue, à l'opposé de Pyrrhon qui refuse toute fondation.
+- Les **10 tropes** (modes de Pyrrhon) montrent que toute affirmation est relative : ils offrent dix façons de suspendre le jugement en exhibant les variations (animales, humaines, sensorielles) du point de vue.
 ---
 *Créée le : 2025-07-25*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*

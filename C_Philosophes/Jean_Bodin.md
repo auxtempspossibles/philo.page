@@ -43,8 +43,19 @@
 
 - **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]].
 
-## Notes personnelles
+## Hubs
+- **Période** → [[03_Renaissance/periode|Renaissance]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 
+## Concepts associés
+- **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] (concept moderne : puissance absolue et perpétuelle)
+- **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]]
+
+## Notes personnelles
+- Bodin pose le concept moderne de **souveraineté** : puissance absolue et perpétuelle d'une République, laïque, limitée par la loi naturelle et divine. Il fonde le public moderne.
+- Sa **méthode historique** (*Methodus*) — comparer les institutions des peuples pour en comprendre l'histoire — en fait un précurseur de la science historique et comparative.
+- Précurseur de Montesquieu (théorie des climats) et d'Hobbes (souveraineté radicalisée), il est aussi un théoricien de la nation (civilisation et géographie, non origine ethnique).
+- Son traité sur la sorcellerie (*De la Démonomanie*) marque une tension dans son œuvre : entre tolérance (*Heptaplomères*) et engagement contre les sorciers.
 ---
 *Créée le : 2026-09-14*
 *Source de première ébauche : Wikipédia / SEP*

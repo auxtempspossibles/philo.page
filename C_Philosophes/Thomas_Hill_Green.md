@@ -44,8 +44,19 @@
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (liberté positive : être *doté* des moyens de se réaliser)
+- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] (le progrès par la liberté collective, bien commun)
+
 ## Notes personnelles
-Green est la clé de voûte du passage du libéralisme classique (liberté-négative, État gendarme) au libéralisme moderne (« New Liberalism », État providence). Sa notion de **liberté positive** — être *doté* des moyens de se réaliser, pas seulement libre de toute contrainte — traverse tout le XXe siècle et nourrit les justifications modernes de l'État social. À relier avec [[E_Concepts/Progres/Progres|progrès]] (le progrès par la liberté collective) et avec le libéralisme politique du XIXe (Tocqueville, J.S. Mill).
+- Green est la clé de voûte du passage du libéralisme classique (liberté-négative, État gendarme) au libéralisme moderne (« New Liberalism », État providence).
+- Sa notion de **liberté positive** — être *doté* des moyens de se réaliser, pas seulement libre de toute contrainte — traverse tout le XXe siècle et nourrit les justifications modernes de l'État social.
+- Le **bien commun** : les libertés ne sont réelles que partagées par tous ; le bien de chacun est lié au bien commun, ce qui fonde un rôle positif de l'État.
+- Héritier Hegel + Kant + Rousseau (volonté générale), il inspire F.H. Bradley, Bosanquet, et le « New Liberalism » (État providence de Lloyd George).
 
 ---
 *Créée le : 2026-09-07*

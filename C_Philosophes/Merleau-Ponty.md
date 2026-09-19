@@ -2,7 +2,7 @@
 
 ## Biographie
 - **Naissance :** 1908, Nantes (France)
-- **Décès :** 196 Merleau-Ponty, 196 Porlet-la-Forêt (France)
+- **Décès :** 1960, Paris (France)
 - **Contexte historique :** Deux guerres mondiales, montée de l'existentialisme français.
 - **Parcours :** Études à Paris ; professeur de philosophie ; figure majeure de la phénoménologie française.
 
@@ -41,9 +41,19 @@
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]].
 - **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]].
 
+## Hubs
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]]
+
+## Concepts associés
+- **Être** → [[E_Concepts/Etre/Etre|Être]] (la « chair du monde », être au monde)
+- **Tathandlung** → [[E_Concepts/Tathandlung/Tathandlung|Le monde tel qu'il est]] (le vécu, avant la réflexion)
+
 ## Notes personnelles
 - Merleau-Ponty réconcilie le sujet et l'objet par la notion de "corps". Il refuse de voir la conscience comme une entité désincarnée.
 - Sa pensée est une critique de l'intellectualisme pur : on ne pense pas avec un esprit abstrait, mais avec un corps vivant.
+- La notion de **corps-propre** : le corps n'est pas un objet mais mon moyen d'avoir un monde — il perçoit sans se voir objet.
+- Le lien avec les sciences cognitives (embodied cognition) et la phénoménologie américaine montre la vitalité de son projet d'une philosophie de l'incarnation.
 
 ---
 *Créée le : ce jour*

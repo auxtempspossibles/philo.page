@@ -39,11 +39,20 @@
 - **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** : du biopouvoir au **psychopouvoir** — le gouvernement des désirs et de l'attention.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+## Hubs
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+
+## Concepts associés
+- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (méthodes archéologique et généalogique : histoires spécifiques des systèmes de pensée)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (pouvoir/vérité : les « régimes de vérité »)
+
 ## Notes personnelles
 - Foucault ne cherche pas la "vérité" absolue, mais à comprendre comment les systèmes de savoir produisent des vérités. Sa méthode est une critique immanente : montrer que ce qui nous paraît naturel (la folie, le crime, la sexualité) est historiquement construit.
 - Sa pensée est une critique radicale des institutions (prison, hôpital, école) qui façonnent nos identités. Le pouvoir n'est pas un objet qu'on possède mais une relation qui s'exerce entre les individus.
 - L'**épistémè** est le concept clé de *Les Mots et les Choses* : c'est la matrice invisible qui détermine ce qui peut être pensé, dit et connu dans une époque donnée. Les ruptures épistémiques (Renaissance → Classique → Moderne) sont des changements de paradigme.
 - Le **panoptisme** est devenu un concept majeur pour comprendre les sociétés de surveillance modernes : du carcéral au numérique, le pouvoir s'exerce par la visibilité asymétrique.
+- Les **trois types de pouvoir** : pouvoir souverain (tuer/laisser vivre), pouvoir disciplinaire (dresser les corps — prison, école, hôpital) et biopolitique (gérer les populations — santé, reproduction). Cette triangulation éclaire toute son œuvre.
+- Le lien avec Bauman et Stiegler : du biopouvoir au **psychopouvoir**, le gouvernement des désirs et de l'attention prolonge Foucault dans la modernité tardive numérique.
 
 ---
 *Créée le : ce jour*

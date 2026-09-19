@@ -40,10 +40,24 @@
 - **Opposition · Épicure** ↔ **[[C_Philosophes/Aristote|Aristote]]** → opposition sur la physique et l'éthique
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
+## Hubs
+- **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles helléniques]]
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (atomisme, substance, vide)
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] (le plaisir comme souverain bien)
+
+## Concepts associés
+- **Substance / atomes** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance]]
+- **Être** → [[E_Concepts/Etre/Etre|Être]] (atomes et vide, réalité du monde physique)
+- **Le bien** → [[E_Concepts/Bien/Bien|Bien]] (le plaisir est le souverain bien)
+- **Bonheur / eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] (ataraxie, tranquillité de l'âme)
+
 ## Notes personnelles
 - L'épicurisme est souvent mal compris : ce n'est pas le plaisir immédiat, mais la tranquillité durable. Le calcul épicurien du plaisir est une forme de rationalité pratique.
 - La comparaison avec le stoïcisme est instructive : les deux visent l'ataraxie, mais par des voies opposées. L'épicurien cherche à éviter la douleur ; le stoïcien accepte tout ce qui arrive comme nécessaire.
 - Le rapport aux philosophies orientales (bouddhisme, taoïsme) est fascinant : les trois poisons du bouddhisme (avidité, aversion, ignorance) correspondent aux désirs vains de l'épicurisme.
+- L'athéisme pratique d'Épicure (dieux indifférents) nourrit la critique de la religion : Marx y verra un précurseur du matérialisme.
+- Le lien avec l'utilitarisme moderne (Bentham, Mill) est formel : tous deux font du plaisir la mesure du bien, mais Épicure privilégie l'ataraxie (plaisir stable) plutôt que l'accumulation des plaisirs.
+- La « théorie des désirs » (naturels-nécessaires / naturels-non nécessaires / vains) est une anticipation d'une éthique du calcul et de la modération.
 ---
 *Créée le : 2025-07-25*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*

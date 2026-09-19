@@ -41,8 +41,19 @@
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (industrialisme : pouvoir aux producteurs, contre les oisifs)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] (le progrès scientifique et industriel organisant la société)
+- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (loi du progrès : état théologique, métaphysique, positif)
+
 ## Notes personnelles
-[à compléter]
+- Saint-Simon conçoit la société comme une machine à organiser, dominée par les « industriels » (savants, artistes, producteurs) plutôt que par les oisifs (aristocrates, rentiers).
+- Sa formule « l'administration des choses » au lieu de « le gouvernement des hommes » anticipe la technocratie et les grandes administrations modernes.
+- La rupture avec Comte (son secrétaire devenu rival) marque la naissance d'un mouvement autonome : le saint-simonisme, qui influencera l'économie, les travaux publics (canal, chemin de fer) et Marx.
+- *Le Nouveau Christianisme* mêle foi du progrès et fraternité universelle : l'âge d'or est « au-devant, non derrière » — une religion laïque du progrès.
 
 ---
 *Créée le : 2026-09-07*

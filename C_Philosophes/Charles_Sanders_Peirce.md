@@ -43,8 +43,20 @@
 
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+
+## Concepts associés
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]] (la maxime pragmatiste, méthode doute→croyance)
+- **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] (conttre Duns Scot)
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]] (abduction : la logique de la découverte)
+
 ## Notes personnelles
-[à compléter : logique des relatifs, diagrammes existentiels]
+- Peirce est le fondateur méconnu du pragmatisme et de la sémiotique, publié surtout à titre posthume (Collected Papers).
+- La **maxime pragmatiste** clarifie le sens d'une idée dans ses effets pratiques possibles : c'est une règle de clarté, pas un critère d'utilité.
+- Les **trois catégories** (priméité/qualité, secondéité/fait, tiercéité/loi) sont la grammaire de toute expérience ; l'**abduction** comme troisième inférence (deviner l'hypothèse).
+- Son **réalisme** (duns-scotiste) contre le nominalisme : les généraux sont réels ; le hasard (tychisme), la continuité (synéchisme) et l'amour (agapisme) forment son cosmisme.
 
 ---
 *Créée le : 2026-09-07*

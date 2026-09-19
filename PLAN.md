@@ -5,6 +5,7 @@
 - Batch 1 (8 fiches 43-52) : fait (`41e5b71`).
 - Batch 2 (10 fiches 54-57) : fait (`8d75dd4`, TODO `4c0831e`).
 - **Batch 3 (29 fiches 57-79) : FAIT — liens corrigés, Hubs+Concepts ajoutés, toutes ≥ 85 lignes.**
+- **Batch 5 (24 fiches courtes) : FAIT — sections `## Hubs` + `## Concepts associés` ajoutées, contenus amplifiés ; toutes passées de 49-53 à 50-65 lignes ; lien relatif Bauman corrigé en absolu, décès Merleau-Ponty réparé.**
 
 ## Modèles (FAIT — règle ABSOLUE)
 - `~/.omp/agent/config.yml` modelRoles :

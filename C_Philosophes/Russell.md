@@ -40,9 +40,21 @@
 - **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
 
+## Hubs
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
+
+## Concepts associés
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]] (la reason formalisée dans la logique mathématique)
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] (théorie des descriptions, référence)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (propositions vraies/fausses)
+
 ## Notes personnelles
-- Russell est le pilètre de la rigueur logique appliquée à la philosophie. Il veut que la pensée soit aussi précise qu'une équation.
+- Russell est le philosophe de la rigueur logique appliquée à la philosophie. Il veut que la pensée soit aussi précise qu'une équation.
 - Sa vie est un exemple de l'intellectuel engagé, passant de la logique pure à la défense des droits humains.
+- La **théorie des descriptions** résout les paradoxes de l'être existant (« l'homme actuel roi de France est barbu ») en décomposant les énoncés indéfinis.
+- Le **logisme** (Principia Mathematica) — réduire les mathématiques à la logique — a été en partie contredit par Gödel (théorèmes d'incomplétude), mais a fondé la logique moderne.
+- Le lien avec Wittgenstein (son élève, génie découvert puis perdu de vue) reste un moment clé de l'histoire de la philosophie analytique.
 
 ---
 *Créée le : 2026-09-06*

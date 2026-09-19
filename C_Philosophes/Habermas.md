@@ -41,10 +41,19 @@
 - **Opposition · Derrida / Deleuze** : Figure du « rationalisme des Lumières » que les post-structuralistes critiquent.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+## Hubs
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (démocrité délibérative)
+
+## Concepts associés
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]] (la raison des meilleures raisons)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (validité des normes par le débat rationnel)
+
 ## Notes personnelles
-- Habermas est le grand « reconstructionniste » du XXe : après la crise des grands systèmes, il tente de sauver une raison rationnelle **sans** métaphysique — en la cherchant dans le langage et le débat.
-- Question critique : son idéal du débat (libre, égalitaire, aux meilleures raisons) est-il réaliste dans un monde dominé par l'argent, le média et les intérêts ? (cf. critique de Foucault.)
+- Habermas est le grand « reconstructionniste » du XXe : après la crise des grands systèmes, il tente de sauver une **reason** rationnelle sans métaphysique — en la cher dans le langage et le débat.
+- Question critique : son idéal du débat (libre, **égalitaire**, aux meilleures raisons) est-il réaliste dans un monde dominé par l'argent, le média et les intérêts ? (cf. critique de Foucault.)
 - À relier à `E_Concepts/Langage/` et à la philosophie politique (démocrité délibérative).
+- Le **langage** : l'agir communicationnel vise l'**accord** sans domination ; les « bonnes raisons » légitimant la norme (l'unbedingte Zwang der besseren Argumente).
 
 ---
 *Créée le : 2026-09-08 (axe XXe — fiche Habermas, Axe 3 du plan)*

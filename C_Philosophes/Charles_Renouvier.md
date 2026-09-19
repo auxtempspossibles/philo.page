@@ -44,8 +44,20 @@
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (républicanisme, morale indépendante, école laïque)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]] (la critique générale : logique, psychologie, nature, morale)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (la vérité comme adéquation vérifiable)
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (la liberté première : postulat avant toute preuve)
+
 ## Notes personnelles
-[à compléter : rapport Renouvier–Bois–Pillon, école néo-criticiste]
+- Renouvier fonde le **neo-criticisme** français : retour à Kant, mais corrigé — rejet de la chose en soi, du noumène, de la substance.
+- Le **finitisme** : l'infini actuel n'existe pas ; seul le fini est réel (espace, temps, matière composés d'éléments finis).
+- La **liberté première** : croire à la liberté est lui-même un acte libre — le libre arbitre est le postulat inaugural, avant toute preuve.
+- Le **personnalisme** : substances et Absolu remplacés par des « personnes en relation » ; la morale fonde la métaphysique, non l'inverse. Son influence sur James (sortie de dépression, 1870) et la philosophie républicaine (Ferry, Buisson) est réelle.
 
 ---
 *Créée le : 2026-09-07*

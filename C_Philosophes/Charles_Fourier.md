@@ -42,8 +42,19 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]].
 
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+- **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]] (le phalanstère : utopie pratiquée)
+- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] (la « civilisation » à dépasser par l'association)
+
 ## Notes personnelles
-[à compléter]
+- Fourier fait des « passions » douze, toutes bonnes par nature : c'est la « civilisation » qui les comprime. Le phalanstère est organisé en « séries passionnées » pour les exprimer (« Les attractions sont proportionnelles aux destinées »).
+- Sa critique du mariage (« esclavage domestique ») et du commerce (parasitisme) en fait un critique radical de la société bourgeoise ; l'émancipation des femmes mesure son progrès.
+- L'utopie pratiquée : Godin (familistère de Guise) et les communautés américaines concrétisent partiellement son projet, sans jamais voir le mécène attendu chaque jour à midi.
+- Marx et Engels lui reconnaissent une dette (critique du capitalisme) mais le dépassent ; Breton et les surréalistes le redécouvrent (*Ode à Fourier*, 1947).
 
 ---
 *Créée le : 2026-09-07*

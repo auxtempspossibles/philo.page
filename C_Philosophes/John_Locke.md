@@ -44,8 +44,21 @@
 - **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]].
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]].
 
+## Hubs
+- **Période** → [[04_Modernite/periode|Modernité]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+- **Tabula rasa** → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]] (toute connaissance de l'expérience)
+- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]] (critique : pas d'idées innées)
+- **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] (lettres sur la tolérance)
+
 ## Notes personnelles
-[à compléter : rapport entre Locke et les droits de l'homme, influence sur la Déclaration d'Indépendance des États-Unis]
+- Locke est le père de l'empirisme anglais et du libéralisme classique : l'esprit « page blanche » (tabula rasa) contre Descartes (idées innées).
+- Ses **droits naturels** (vie, liberté, propriété) et le **consentement** des gouvernés fondent la légitimité politique ; droit de résistance si le contrat est rompu.
+- Influence directe sur les Pères fondateurs des États-Unis (Jefferson, Déclaration d'Indépendance) et Montesquieu (séparation des pouvoirs).
+- La tension dans son œuvre : empirisme radical (pas d'intuition) mais croyance en Dieu et en un ordre naturel des choses.
 
 ---
 *Créée le : 2025-07-25*

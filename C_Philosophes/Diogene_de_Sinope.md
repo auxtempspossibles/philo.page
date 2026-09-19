@@ -42,8 +42,19 @@
 - **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → résonance moderne (« Dionysiaque », l'homme libre des conventions)
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
+## Hubs
+- **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles helléniques]]
+
+## Concepts associés
+- **Zoon politikon** → [[E_Concepts/Zoon_politikon/Zoon_politikon|Homme politique]] (le cynique rejette l'homme « naturellement » politique)
+- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] (le bonheur par la vie selon la nature)
+- **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] (l'examen de soi, hérité de Socrate)
+
 ## Notes personnelles
-[à compléter : rapport entre cynisme et bouddhisme (renoncement), comparaison avec les vagabonds philosophes modernes, influence sur la contre-culture]
+- Diogène radicalise le cynisme d'Antisthène : où Antisthène garde une éthique de la vertu, Diogène vit la philosophie dans le geste, la provocation et l'ascèse.
+- Sa philosophie est transmise par l'anecdote et le geste (lanterne à plein jour, « ne m'empêche pas de voir le soleil ») plutôt que par les textes — il n'a rien écrit.
+- Le lien avec le bouddhisme (renoncement, détachement) et les contre-cultures modernes (liberté des conventions, cosmopolitisme) reste une source d'inspiration comparée.
+- La **parrhèsia** (franchise) et l'**autarkeia** (autosuffisance) en font un modèle de liberté négative avant la lettre : libre parce qu'il ne dépend de rien d'extérieur.
 
 ---
 *Créée le : 2026-09-05*

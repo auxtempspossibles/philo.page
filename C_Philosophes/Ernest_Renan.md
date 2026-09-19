@@ -43,8 +43,19 @@
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → lecteur admiratif puis critique (le « dilettantisme » parisien)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+
+## Concepts associés
+- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (histoire des origines du christianisme, histoire des langues)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (le Jésus historique, démythisation)
+- **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fida quaerens intellectum]] (la foi cherchant l'entendement, reprise sans dogme)
+
 ## Notes personnelles
-[à compléter]
+- Renan est un cas unique : séministe puis ex-séministe, archéologue et académique, il traverse la foi pour la science sans détruire l'idéal.
+- Le **positivisme spiritualiste** : la science explique tout sauf l'idéal ; garder la religion comme poésie et morale, sans dogme.
+- **Qu'est-ce qu'une nation ?** (1882) : « une âme, un principe spirituel » — héritage commun + « plébiscite de tous les jours » : **définition** voluntariste **contre les** définitions ethniques.
+- Son **Vie de Jésus** (1863), best-seller et scandale : « homme incomparable », génie religieux dont l'Église a trahi puis porté le message — fondation de l'exégèse historico-critique.
 
 ---
 *Créée le : 2026-09-07*

@@ -44,8 +44,19 @@
 - **Filiation · Berdiaev, Boulgakov** → les héritiers sophiologues
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+## Hubs
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (unitotalité, être)
+
+## Concepts associés
+- **Être** → [[E_Concepts/Etre/Etre|Être]] (l'unitotalité : tout existe dans l'unité du tout)
+- **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]] (dépassant Hegel par la Sophia)
+
 ## Notes personnelles
-[à compléter : Soloviev et l'islam/le judaïsme, lectures œcuméniques]
+- Soloviev fonde la **philosophie religieuse russe** : la connaissance intégrale (science, philosophie, mystique) contre la « philosophie abstraite » d'Occident.
+- L'**unitotalité** (vseedinstvo) : tout existe dans l'unité vivante du tout, contre l'individualisme occidental.
+- La **Sophia** (Sagesse divine, principe féminin) médie entre Dieu et le monde ; la **théocratie libre** (Rome, État, prophètes) réconcilie Orient et Occident.
+- Son *Trois entretiens* (1900), récit de l'Antéchrist, prophétise les totalitarismes ; influence Berdiaev, Boulgakov, Florenski (sophiologie).
 
 ---
 *Créée le : 2026-09-07*

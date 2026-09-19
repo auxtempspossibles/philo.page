@@ -40,9 +40,22 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]].
 
+## Hubs
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+
+## Concepts associés
+- **Justice** → [[E_Concepts/Justice/Justice|Justice]] (justice comme équité)
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (liberté préservée par les principes de justice)
+- **Égalité des chances** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] (au sens large : équité des points de départ)
+
 ## Notes personnelles
-- Rawls a redonné vie à la philosophie politique en la rendant rigoureuse et "normative" (elle ne se contente pas de décrire, elle propose des modèles de justice).
+- Rawls a redonné vie à la politique en la rendant rigoureuse et "normative" (elle ne se contente pas de décrire, elle propose des modèles de justice).
 - Sa théorie est un pont entre le libéralisme classique et la recherche d'une justice sociale distributive.
+- Le **voile d'ignorance** et la **position originelle** ne sont pas des institutions réelles mais un dispositif heuristique : ils formalisent l'impartialité en retirant les informations sur sa propre place dans la société.
+- Le **principe de différence** est le point le plus discutable : il n'autorise les inégalités que si elles profitent aux plus défavorisés, ce qui exige une preuve empirique à chaque fois.
+- La critique utilitariste est fondamentale : Rawls refuse que le bonheur du plus grand nombre justifie le sacrifice d'une minorité, et priorise la justice sur l'utilité.
+- L'actualité de Rawls reste vive : débats sur la justice intergénérationnelle (climat, dette), le droit international et la démocratie délibérative.
 
 ---
 *Créée le : 2026-09-06*

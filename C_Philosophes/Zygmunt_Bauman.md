@@ -41,11 +41,18 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → Opposition : pour Habermas l'espace public peut être sauvé par le débat rationnel ; pour Bauman, les conditions même du débat sont dissoutes (médias, marché de l'attention).
 - **Continuité · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]** → Continuité sur la fin des grands récits et la fragmentation sociale.
 
+## Hubs
+- **Période** → [[07_Contemporain/periode|Contemporain]]
+
+## Concepts associés
+- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] (la modernité liquide comme fin du progrès linéaire)
+- **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]] (liés humains en transactions réversibles)
+
 ## Notes personnelles
 - Bauman est un penseur de la *condition* : il ne propose pas de solutions mais décrit avec une précision chirurgicale comment le capitalisme tardif transforme les liens humains en transactions réversibles.
 - Sa notion d'« individualisation forcée » est particulièrement utile pour penser le télétravail, les plateformes (Uber, Deliveroo) et la précarité des jeunes diplômés.
-- À relier à `E_Concepts/Progres/` (la modernité liquide comme fin du progrès linéaire) et à `B_Disciplines/Philosophie_Politique/`.
-- Placé dans le dossier chronologique : [`../07_Contemporain/periode.md`](../07_Contemporain/periode.md).
+- À relier à `E_Concepts/Progres/` (la modernité liquide comme fin du progrès linéaire) et à la philosophie politique.
+- Figure dans le dossier chronologique : [[07_Contemporain/periode|Contemporain]].
 
 ---
 *Créée le : 2026-09-08 (Priorité 1 — dossier chronologique XXIe)*
