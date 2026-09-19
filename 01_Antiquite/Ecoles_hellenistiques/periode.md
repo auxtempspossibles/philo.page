@@ -13,17 +13,17 @@
 
 ## Les quatre écoles et leurs fondateurs
 
-| École | Fondateur | Fiche détaillée | Remède proposé |
-|---|---|---|---|
-| **Stoïcisme** | Zénon de Kition (~334–262) | [C_Philosophes/Zenon_de_Kition.md](../../C_Philosophes/Zenon_de_Kition.md) | Vivre en accord avec la nature ; la vertu suffit |
-| **Épicurisme** | Épicure (341–270) | [C_Philosophes/Epicure.md](../../C_Philosophes/Epicure.md) | Le plaisir tranquille (ataraxie) par la modération et l'atomisme |
-| **Cynisme** | Diogène de Sinope (~412–323) | [C_Philosophes/Diogene_de_Sinope.md](../../C_Philosophes/Diogene_de_Sinope.md) | Vivre selon la nature, rejeter les conventions ; l'ascèse libère |
-| **Scepticisme** | Pyrrhon d'Élis (~360–270) | [C_Philosophes/Pyrrhon.md](../../C_Philosophes/Pyrrhon.md) | Suspendre le jugement (épochè) pour atteindre l'ataraxie |
+| École | Fondateur | Fiche de courant | Fiche penseur | Remède proposé |
+|---|---|---|---|---|
+| **Stoïcisme** | Zénon de Kition (~334–262) | [Stoicisme.md](Stoicisme/Stoicisme.md) | [C_Philosophes/Zenon_de_Kition.md](../../C_Philosophes/Zenon_de_Kition.md) | Vivre en accord avec la nature ; la vertu suffit |
+| **Épicurisme** | Épicure (341–270) | [Epicurisme.md](Epicurisme/Epicurisme.md) | [C_Philosophes/Epicure.md](../../C_Philosophes/Epicure.md) | Le plaisir tranquille (ataraxie) par la modération et l'atomisme |
+| **Cynisme** | Diogène de Sinope (~412–323) | [Cynisme.md](Cynisme/Cynisme.md) | [C_Philosophes/Diogene_de_Sinope.md](../../C_Philosophes/Diogene_de_Sinope.md) | Vivre selon la nature, rejeter les conventions ; l'ascèse libère |
+| **Scepticisme** | Pyrrhon d'Élis (~360–270) | [Scepticisme.md](Scepticisme/Scepticisme.md) | [C_Philosophes/Pyrrhon.md](../../C_Philosophes/Pyrrhon.md) | Suspendre le jugement (épochè) pour atteindre l'ataraxie |
 
 ## Tensions et convergences entre écoles
 
 ### Le problème commun : **l'ataraxie**
-Toutes les écoles cherchent la tranquillité de l'âme, mais par des voies opposées :
+Toutes les écoles cherchent la tranquillité de l'âme, mais par des voies opposées (concept détaillé : [`../../E_Concepts/Ataraxie/Ataraxie.md`](../../E_Concepts/Ataraxie/Ataraxie.md)) :
 - **Stoïciens & Épicuriens** → ataraxie par la **connaissance** (du monde ou du corps)
 - **Cyniques** → ataraxie par le **rejet** des désirs et conventions
 - **Sceptiques** → ataraxie par l'**abstention** de juger
@@ -49,9 +49,9 @@ Pyrrhon s'oppose à toutes les écoles qui affirment des vérités (Platon, Aris
 
 ## À compléter
 
-- [ ] Fiches de période pour chaque école (stoïcisme, épicurisme, cynisme, scepticisme) avec leurs développements ultérieurs (Chrysippe, Lucrèce, Épictète, Marc Aurèle…)
-- [ ] Lien vers `B_Disciplines/Ethique/` — les écoles hellénistiques sont le premier grand système éthique
-- [ ] Lien vers `E_Concepts/Ataraxie/` — concept central partagé par stoïciens, épicuriens et sceptiques
+- [x] Fiches de courant pour chaque école avec leurs développements ultérieurs (Chrysippe, Lucrèce, Épictète, Marc Aurèle…) — [`Stoicisme/`](Stoicisme/Stoicisme.md) · [`Epicurisme/`](Epicurisme/Epicurisme.md) · [`Cynisme/`](Cynisme/Cynisme.md) · [`Scepticisme/`](Scepticisme/Scepticisme.md) (2026-09-19)
+- [x] Lien vers `B_Disciplines/Ethique/` — fait dans les quatre fiches de courant
+- [x] Lien vers `E_Concepts/Ataraxie/` — concept central partagé, fiche créée (2026-09-19)
 
 ---
 *Créée le : 2026-09-05*

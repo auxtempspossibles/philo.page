@@ -2,7 +2,7 @@
 
 > **Source de vérité unique** du projet (registre d'avancement + feuille de route).
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-19** (Approche « un philosophe à un » — **Platon** creusé en profondeur : 109→122 lignes, doctrine non écrite, trois classes/paideia, mythe du navire, section Postérité/Héritage [Whitehead, néoplatonisme, Renaissance, platonisme britannique], 6 citations ; `verify_links.py` : 0 lien cassé). Batch 5 (24 fiches courtes) fait, passées de 49-53 à 50-65 lignes)
+> Dernière mise à jour : **2026-09-19** (Phase écoles hellénistiques — **4 fiches de courant créées** sous `01_Antiquite/Ecoles_hellenistiques/` : `Stoicisme/`, `Epicurisme/`, `Cynisme/`, `Scepticisme/` [lignées complètes : Chrysippe, Lucrèce, Cratès, Sextus Empiricus…] + **fiche concept `Ataraxie` créée** ; `periode.md` parente mise à jour : table avec colonne fiches de courant, checklist « À compléter » 3/3 cochée ; mention périmée « à créer » nettoyée chez `Socrate_Platon_Aristote` ; `verify_links.py` : 0 lien cassé, 2405 liens). Audit fact-check **Platon** (skill `philo-verify`) : 4 corrections posées [navire → Rép. VI ; gardiens → argent ; Éros → fils de Poros **et de Pénia** ; Apologie → rédaction années 390] + 10 idées clés approfondies, 12 liens ajoutés. Batch 5 (24 fiches courtes) fait, passées de 49-53 à 50-65 lignes)
 
 ## 🎯 Objectif du projet
 

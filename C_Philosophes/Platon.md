@@ -12,7 +12,7 @@
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
 |---|---|---|
-| Apologie de Socrate | ~399 av. J.-C. | Défense de Socrate lors de son procès ; récit de son engagement philosophique. |
+| Apologie de Socrate | ~399 (procès) ; rédaction années 390 | Défense de Socrate lors de son procès ; récit de son engagement philosophique. (399 = date de l'événement, la rédaction est généralement placée dans les années 390 et reste débattue.) |
 | Criton | ~399 av. J.-C. | Socrate refuse de s'évader de prison : la justice vaut plus que la vie. |
 | Protagoras, Gorgias | ~390-380 av. J.-C. | Critique des sophistes et de leur relativisme. |
 | Ménon | ~385 av. J.-C. | Théorie de la réminiscence et de la connaissance innée. |
@@ -29,19 +29,19 @@
 | Les Lois | ~348-347 av. J.-C. | Dernière grande œuvre : législation, éducation citoyenne, théologie. |
 
 ## Idées clés
-1. **Théorie des Formes ou Idées** — Le monde sensible est une copie imparfaite du monde intelligible, où subsistent des Formes éternelles, immuables et parfaites (le Beau en soi, le Juste en soi, le Bien en soi). La connaissance véritable porte sur les Formes, non sur les choses sensibles.
-2. **Allégorie de la Caverne** (*République*, VII) — Les humains sont comme des prisonniers enchaînés qui ne voient que des ombres. Le philosophe se libère, s'élève vers la lumière du soleil (le Bien en soi), puis doit redescendre pour instruire les autres.
-3. **Allégorie de la Ligne** (*République*, VI) — Ligne divisée en quatre segments : conjecture, croyance (monde sensible) ; pensée discursive, intellection (monde intelligible). La dialectique est le sommet.
-4. **Allégorie de l'attelage ailé** (*Phèdre*) — L'âme est comparée à un char tiré par deux chevaux : l'un blanc (aspiration au bien) et l'autre noir (pulsion sensible). Le cocher (la raison) doit les maîtriser pour contempler les Formes.
-5. **Réminiscence (anamnèse)** — L'apprentissage est un rappel : l'âme a contemplé les Formes avant son incarnation et les retrouve par la dialectique et l'étonnement.
-6. **Tripartition de l'âme** — L'âme possède trois parties : rationnelle (*logistikon*), irascible (*thymoeides*) et concupiscible (*epithymetikon*). La justice individuelle suppose que la raison gouverne les deux autres avec le concours du thymos.
-7. **Le philosophe-roi** — Seuls ceux qui ont contemplé le Bien peuvent gouverner justement. Le pouvoir politique doit être uni à la connaissance des Formes.
-8. **Amour ascendant (Éros)** — Dans *Le Banquet*, Diotime enseigne l'échelle de l'amour : du beau d'un corps au beau de tous les corps, de la beauté des âmes à celle des lois et des sciences, jusqu'à la Beauté en soi, éternelle et absolue.
-9. **Critique de l'écriture** (*Phèdre*, 274-278) — L'écriture fige la pensée, ne répond pas, risque de tomber entre toutes les mains. L'oral dialectique demeure le vrai moyen d'enseignement.
-10. **Dialectique et le Bien** — La dialectique conduit l'âme du multiple sensible à l'unité intelligible. Le Bien est le principe suprême qui donne être et intelligibilité aux Formes.
-- **La doctrine non écrite (doctrine écryptique)** — Au-delà des dialogues, la tradition rapporte que Platon transmit à l'Académie des « principes non écrits » : le principe du doublement (l'Un et le « double », le non-être), dont dériverait les mathématiques. Enseignement oral, dialectique, réservé aux initiés ; source des débats sur un « platonisme écryptique ».
-- **Les trois classes et la paideia** (*République*) — La juste cité repose sur trois ordres : les gouvernants-philosophes (or), les guerriers/gardiens (airain), les producteurs (fer), correspondant aux trois parties de l'âme. L'éducation citoyenne (paideia) monte, par ordre croissant, de la gymnastique et la musique aux mathématiques, puis à la dialectique.
-- **Le mythe des métaux et le navire** — Chaque classe a son métal ; « le navire » (République IV) : le capitaine, plus grand mais sourd et avide de pouvoir, est disputé par les matelots qui se battent pour le timon — image des philosophes ignorés par le pouvoir.
+1. **Théorie des Formes ou Idées** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] — Le monde sensible est une copie imparfaite du monde intelligible, où subsistent des Formes éternelles, immuables et parfaites (le Beau en soi, le Juste en soi, le Bien en soi). La connaissance véritable porte sur les Formes, non sur les choses sensibles. La théorie synthétise l'héritage de Parménide (l'être immuable) et d'Héraclite (le devenir) : les choses sensibles participent (*methexis*) des Formes, qui en sont les paradigmes. Platon est ainsi le premier grand représentant du [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|réalisme des universaux]] — les universaux existent indépendamment des choses — position que [[C_Philosophes/Aristote|Aristote]] critiquera en réintégrant la forme dans la substance concrète.
+2. **Allégorie de la Caverne** (*République*, VII, 514a-521b) → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] — Les humains sont comme des prisonniers enchaînés qui ne voient que des ombres. Le philosophe se libère, s'élève vers la lumière du soleil (le Bien en soi), puis doit redescendre pour instruire les autres. Avec l'allégorie du Soleil et celle de la Ligne, elle forme le triptyque du livre VI-VII : elle décrit l'éducation comme une conversion du regard (*periagôgê*) — non un remplissage, mais un retournement de l'âme vers l'intelligible.
+3. **Allégorie de la Ligne** (*République*, VI, 509d-511e) → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] — Ligne divisée en quatre segments : conjecture (*eikasia*) et croyance (*pistis*) pour le monde sensible ; pensée discursive (*dianoia*) et intellection (*noèsis*) pour le monde intelligible. La dialectique est le sommet, seule méthode qui remonte sans images jusqu'au principe non hypothétique (le Bien). → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
+4. **Allégorie de l'attelage ailé** (*Phèdre*, 246a-254e) — L'âme est comparée à un char tiré par deux chevaux : l'un blanc (aspiration au bien) et l'autre noir (pulsion sensible). Le cocher (la raison) doit les maîtriser pour contempler les Formes. Version mythique de la tripartition de l'âme, et preuve de son immortalité : l'âme est principe d'auto-mouvement, donc indestructible.
+5. **Réminiscence (anamnèse)** → [[E_Concepts/Idee_innee/Idee_innee|idée innée]] — L'apprentissage est un rappel : l'âme a contemplé les Formes avant son incarnation et les retrouve par la dialectique et l'étonnement. Démonstration emblématique dans le *Ménon* (l'esclave de Ménon qui « découvre » une vérité géométrique sans leçons). Cette thèse sera reprise et transformée par [[C_Philosophes/Descartes|Descartes]] (idées innées) et discutée par [[C_Philosophes/Augustin_d_Hippone|Augustin]] (illumination).
+6. **Tripartition de l'âme** (*République* IV, 436b-441c ; *Phèdre*) — L'âme possède trois parties : rationnelle (*logistikon*), irascible (*thymoeides*) et concupiscible (*epithymetikon*). La justice individuelle suppose que la raison gouverne les deux autres avec le concours du thymos. Parallèle structurel avec la cité : même architecture à trois étages. → [[E_Concepts/Justice/Justice|Justice]]
+7. **Le philosophe-roi** (*République* V, 473c-d) → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] — Seuls ceux qui ont contemplé le Bien peuvent gouverner justement. Le pouvoir politique doit être uni à la connaissance des Formes : tant que les philosophes ne règnent pas, « les cités n'auront point de trêve de leurs maux ». Idée radicale qui inspirera l'utopie politique (et sera critiquée par Popper comme antilibérale).
+8. **Amour ascendant (Éros)** (*Le Banquet*, discours de Diotime) — L'amour, fils de Poros (l'Expédient) et de Pénia (la Pauvreté), est désir perpétuellement insatisfait : intermédiaire (*daimôn*) entre mortels et dieux. Diotime enseigne l'échelle de l'amour : du beau d'un corps au beau de tous les corps, de la beauté des âmes à celle des lois et des sciences, jusqu'à la Beauté en soi, éternelle et absolue — l'« escalier de l'amour » que la Renaissance relira (cf. [[C_Philosophes/Marsile_Ficin|Marsile Ficin]]).
+9. **Critique de l'écriture** (*Phèdre*, 274b-278e) → [[E_Concepts/Langage/Langage|Langage]] — L'écriture fige la pensée, ne répond pas, risque de tomber entre toutes les mains (« pharmacon » à la fois remède et poison). L'oral dialectique demeure le vrai moyen d'enseignement : le dialogue vivant seul peut éprouver et rectifier la pensée. Ce jugement conditionne toute l'interprétation des dialogues (pourquoi Platon écrit en s'auto-dévaluant ?).
+10. **Dialectique et le Bien** → [[E_Concepts/Dialectique/Dialectique|Dialectique]] · [[E_Concepts/Bien/Bien|Bien]] — La dialectique conduit l'âme du multiple sensible à l'unité intelligible. Héritière de la maïeutique de [[C_Philosophes/Socrate|Socrate]] (qu'elle systématise : → [[E_Concepts/Maieutique/Maieutique|Maïeutique]]), elle culmine dans la contemplation du Bien, principe suprême qui donne être et intelligibilité aux Formes.
+- **La doctrine non écrite (ésotérisme platonicien)** — Au-delà des dialogues, la tradition rapporte que Platon transmit à l'Académie des « principes non écrits » : l'Un et la Dyade (le « double », principe de l'inégal et du non-être), dont dériveraient les principes des mathématiques (témoin principal : [[C_Philosophes/Aristote|Aristote]], *Métaphysique* A 6 et M 4). Enseignement oral, réservé aux initiés ; la « École de Tübingen » (Krämer, Gaiser) en a fait la clé de tout le platonisme, contre la lecture centrée sur les seuls dialogues.
+- **Les trois classes et la paideia** (*République* II-IV) → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] — La juste cité repose sur trois ordres : les gouvernants-philosophes (**or**), les guerriers/gardiens (**argent**), les producteurs (**fer et bronze**), correspondant aux trois parties de l'âme. La justice y est définie comme l'ordre où « chacun fait sa propre besogne » (433a). L'éducation citoyenne (paideia) monte, par ordre croissant, de la gymnastique et la musique aux mathématiques, puis à la dialectique.
+- **Le mythe du navire** (*République* VI, 488a-489a) — Le propriétaire du navire, « plus fort que tous les autres, mais un peu sourd, myope et également ignorant de l'art de naviguer », voit les matelots se disputer le timon sans posséder la technique (technè) de la navigation : image de la cité qui écarte le philosophe du pouvoir. Le mythe interroge le rapport entre compétence et légitimité politique — au cœur de la critique platonicienne de la démocratie.
 
 ## Courant / École philosophique
 - **Platonisme** (fondé par Platon à l'Académie), première grande école philosophique d'Occident.
@@ -50,20 +50,20 @@
 ## Postérité / Héritage
 - **Alfred North Whitehead** : dans *Processus et Réalité*, il écrit que « toute philosophie occidentale n'est qu'une série de notes de bas de page à Platon » — formule qui place Platon comme source du canon occidental.
 - **Néoplatonisme** : Plotin (IIIe s.), Proclus (Ve s.) systématisent la hiérarchie des hypostases (l'Un, le Nous, l'Âme) et réinterprète Platon dans une perspective mystique : pont vers la pensée chrétienne (Augustin, Pseudo-Denys l'Aréopagite).
-- **Platonisme de la Renaissance** : Marsile Ficin traduit quarante-deux dialogues de Platon en 1484 ; à Florence, l'Académie des Médicis flatte une philosophie de l'amour et de la beauté (Botticelli, « Naissance de Vénus »).
+- **Platonisme de la Renaissance** : [[C_Philosophes/Marsile_Ficin|Marsile Ficin]] traduit l'ensemble des dialogues de Platon en latin (*Opera*, 1484) ; à Florence, l'Académie des Médicis cultive une philosophie de l'amour et de la beauté (Botticelli, « Naissance de Vénus »).
 - **Platonisme britannique (XIXe–XXe)** : à Cambridge, **A. E. Taylor** (sa biographie *Plato: the Man and His Work*, 1926) ; à Oxford, **F. H. Bradley** (idéalisme) — un idéalisme britannique marqué par Platon.
 
 ## Influences
-- **A l'influence de :** Socrate (maître et modèle), Parménide (l'être/un et l'ontologie), Héraclite (devenu critique), Pythagore et ses disciples (âme immortelle, mathématiques), Anaxagore (le *Nous*).
-- **Il a influencé :** Aristote (son élève, critique de la séparation des Formes), Plotin et le néoplatonisme, Augustin d'Hippone, Descartes (dualisme et fondation de la science par la raison), Marsile Ficin, Nietzsche (qui le critique comme le grand ennemi de la vie).
+- **A l'influence de :** [[C_Philosophes/Socrate|Socrate]] (maître et modèle, vers 407), Parménide (l'être/un et l'ontologie), Héraclite (via Cratyle, puis devenu critique), Pythagore et ses disciples (âme immortelle, mathématiques, via Archytas de Tarente), Anaxagore (le *Nous*).
+- **Il a influencé :** [[C_Philosophes/Aristote|Aristote]] (son élève pendant vingt ans, critique de la séparation des Formes), [[C_Philosophes/Plotin|Plotin]] et le néoplatonisme, [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]], [[C_Philosophes/Descartes|Descartes]] (dualisme et idées innées), [[C_Philosophes/Marsile_Ficin|Marsile Ficin]], [[C_Philosophes/Nietzsche|Nietzsche]] (qui le critique comme le grand ennemi de la vie).
 
 ## Citations marquantes
 > « Je sais que je ne sais rien. » — *Apologie de Socrate* (interprétation platonicienne)
 > « Jusqu'à ce que les rois deviennent philosophes, ou les philosophes rois, les cités n'auront point de trêve de leurs maux. » — *La République*, V
-> « L'amour est l'enfant du Ressource et de l'Expédient. » — *Le Banquet* (discours de Diotime)
+> « L'amour est le fils de l'Expédient et de la Pauvreté. » — *Le Banquet*, 203b (discours de Diotime ; Éros, fils de Poros et de Pénia)
 > « Le plus grand bien de l'âme, c'est de devenir aussi semblable que possible au divin. » — *Théétète*
 > « Tant que les cités ne seront pas gouvernées par les philosophes, ou que les hommes d'État ne deviendront de vrais philosophes, aucun mal n'arrive aux cités. » — *La République*, IV-V (le philosophe-roi)
-> « Compare la cité à un navire : le capitaine, plus grand mais sourd et à l'affût du gouvernement, et les matelots se battant pour le timon. » — *La République*, IV (le mythe du navire)
+> « Compare la cité à un navire : le capitaine, plus grand mais sourd et à l'affût du gouvernement, et les matelots se battant pour le timon. » — *La République*, VI (488a-489a, le mythe du navire)
 
 ## Liens avec d'autres philosophes
 - **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** → Fiche de contexte historique et point d'entrée vers Socrate, Platon et Aristote.
@@ -89,6 +89,10 @@
 - **Concept · [[E_Concepts/Verite/Verite|Vérité]]**.
 - **Concept · [[E_Concepts/Etre/Etre|Être]]**.
 - **Concept · [[E_Concepts/Liberte/Liberte|Liberté]]**.
+- **Concept · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]]** — la théorie des Formes comme première formulation du réalisme.
+- **Concept · [[E_Concepts/Idee_innee/Idee_innee|Idée innée]]** — héritée de la réminiscence (*anamnèse*).
+- **Concept · [[E_Concepts/Langage/Langage|Langage]]** — la critique de l'écriture dans le *Phèdre*.
+- **Concept · [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]]** — point de départ de la dialectique platonicienne.
 
 - **Œuvre · [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]** → Justice, cité idéale, philosophe-roi, allégories de la Caverne et de la Ligne.
 
