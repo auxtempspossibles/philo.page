@@ -1,30 +1,128 @@
 # PLAN — Philo
 
-## État (2026-09-15)
-- Phase 1 & 2 : fait (commits `198bbb5`, `db03088`).
-- Batch 1 (8 fiches 43-52) : fait (`41e5b71`).
-- Batch 2 (10 fiches 54-57) : fait (`8d75dd4`, TODO `4c0831e`).
-- **Batch 3 (29 fiches 57-79) : FAIT — liens corrigés, Hubs+Concepts ajoutés, toutes ≥ 85 lignes.**
-- **Batch 5 (24 fiches courtes) : FAIT — sections `## Hubs` + `## Concepts associés` ajoutées, contenus amplifiés ; toutes passées de 49-53 à 50-65 lignes ; lien relatif Bauman corrigé en absolu, décès Merleau-Ponty réparé.**
+> Ce fichier dit **où en est le chantier en cours et dans quel ordre continuer**.
+> L'avancement détaillé et l'historique vivent dans [`TODO.md`](./TODO.md) (source de vérité).
+> La façon de vérifier les faits et de chercher en ligne : [`VERIFICATION.md`](./VERIFICATION.md).
+> Point d'entrée pour un agent qui reprend le vault : [`AGENTS.md`](./AGENTS.md).
 
-## Modèles (FAIT — règle ABSOLUE)
-- `~/.omp/agent/config.yml` modelRoles :
-  - `default`, `task`, `vision`, `advisor` = `ollama-cloud/glm-5.3-flash`
-  - `smol` = `lmstudio/qwen3.6-35b-a3b-mtp` (LM Studio 127.0.0.1:1234, local, gratuit, ctx 262k)
-  - `plan`, `designer` = glm-5.2 ; `commit`, `tiny` = deepseek-v4-flash
-- kimi-k2.7-code : **ZÉRO référence dans config.yml**. Interdit.
-- Pattern retenu : glm-5.3-flash (Main) décompose + distribue + surveille ; qwen3.6 (smol) exécute les tâches mécaniques. **JAMAIS de batch de subagents sans accord explicite de Jean-Christophe.**
-- Règle mémorisée dans `memory://root` (memory_summary.md).
+## État (2026-09-19)
 
-## Batch 3 — ✅ TERMINÉ (liens fixés, Hubs+Concepts ajoutés, toutes ≥ 85 lignes)
+- **Phases 1 → 7 : faites** — liens transversaux, 7 fiches-matières, œuvre fondatrices,
+  traditions non-occidentales, réintégration de `wiki/`, 11 fiches de courant, enrichissement.
+- **Homogénéisation par batches (1 → 5) : faite** — les fiches courtes ont reçu `## Hubs` +
+  `## Concepts associés`, format `C_Philosophes/Kant.md`.
+- **Creusements en profondeur (nouveau chantier, 2026-09-19)** :
+  - **Platon** : 109 → 126 lignes (idées clés, `## Postérité / Héritage`, citations sourcées).
+  - **Aristote** : 80 → 141 lignes, commit `0824f58` (13 idées clés, postérité, 11 citations
+    sourcées, 19 liens typés penseur↔penseur + lien de période, réciproque posée pour `Epicurisme`).
 
-## Batch 4 — ensuite (même protocole, glm+qwen, PAS de subagents sans accord)
-- 29 fiches 49-53 lignes : Epicure, Berkeley, Rawls, Russell, Saint_Simon, Fourier, Diogene_de_Sinope, Foucault, Hannah_Arendt, Jean_Bodin, Merleau-Ponty, Pyrrhon, Thomas_Hobbes, Peirce, Renan, Habermas, Soren_Kierkegaard, Renouvier, Locke, Green, Soloviev, Wittgenstein, Bauman, Spencer, Husserl, Lyotard, Kuhn, Bakunin, William_James
-- ✅ TERMINÉ (2026-09-16) — Top-up 5 fiches batch 1 < 80 : Bruni 57, Owen 70, Pomponazzi 73, Zenon_de_Kition 74, Schopenhauer 77
+## Chantier en cours — « un philosophe à la fois »
+
+**Principe** : on creuse **une seule fiche à la fois**, en allant des penseurs **les plus centraux et
+les plus courts** vers les autres. Un creusement = une fiche + sa vérification + son commit.
+
+**Mesure de la centralité** — `scripts/rank_philosophes.py` : nombre de fiches distinctes qui citent
+le penseur, **toutes formes de liens** (wiki-racine *et* relatifs), dans les dossiers analysés par
+`verify_links.py`.
+
+```bash
+python3 scripts/rank_philosophes.py --max-lines 100   # candidats prioritaires
+python3 scripts/rank_philosophes.py --top 25          # vue générale
+```
+
+> ⚠️ **Piège de mesure** : ne compter que les liens `[[C_Philosophes/Platon|Platon]]` (wiki-racine)
+> **sous-estime fortement** — Kant passe de 40 à 28 selon la méthode, et l'ordre de la file change.
+> Utiliser le script, pas une improvisation.
+
+### File d'attente (mesurée le 2026-09-19)
+
+| # | Fiche | Renvois | Lignes | Statut |
+|---|---|---|---|---|
+| 1 | `Kant` | 40 | 83 | ⬜ **prochain** |
+| 2 | `Aristote` | 40 | 141 | ✅ `0824f58` |
+| 3 | `Descartes` | 39 | 106 | ⬜ (fiche déjà épaisse) |
+| 4 | `Platon` | 35 | 126 | ✅ creusé (109→126) |
+| 5 | `Hegel` | 32 | 90 | ⬜ |
+| 6 | `Hume` | 30 | 87 | ⬜ |
+| 7 | `Karl_Marx` | 29 | 89 | ⬜ |
+| 8 | `Heidegger` | 25 | 90 | ⬜ |
+| 9 | `Nietzsche` | 25 | 91 | ⬜ |
+| 10 | `Augustin_d_Hippone` | 21 | 100 | ⬜ |
+| 11 | `Jean_Jacques_Rousseau` | 21 | 118 | ⬜ |
+| 12 | `Spinoza` | 20 | 99 | ⬜ |
+| 13 | `Socrate` | 19 | 100 | ⬜ |
+| 14 | `Thomas_Hobbes` | 18 | **64** | ⬜ le plus court des centraux |
+| 15 | `Thomas_d_Aquin` | 18 | 87 | ⬜ |
+| 16 | `Husserl` | 15 | **53** | ⬜ le plus court du vault parmi les centraux |
+| 17 | `John_Locke` | 13 | 65 | ⬜ |
+| 18 | `Soren_Kierkegaard` | 13 | 65 | ⬜ |
+
+Les fiches à **moins de 70 lignes** (Hobbes, Husserl, Locke, Kierkegaard, Wittgenstein, Anselme)
+sont les gains les plus rapides ; les fiches à forte centralité et 85-100 lignes (Kant, Hume, Hegel,
+Marx) demandent un vrai travail de fond. Réinterroger le script avant chaque nouveau chantier.
+
+## Structure cible d'une fiche creusée
+
+Modèle de référence : `C_Philosophes/Platon.md` et `C_Philosophes/Aristote.md`.
+Le gabarit officiel reste `C_Philosophes/_TEMPLATE.md` (et la taxonomie des quatre relations y est
+documentée : **Filiation · Influence · Opposition · Continuité**).
+
+1. `# Nom`
+2. `## Biographie` — naissance, mort, contexte historique, formation/parcours (4 à 8 puces)
+3. `## Œuvres majeures` — tableau `Titre | Année (estimée) | Notes` ; **lien `[[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]` uniquement
+   si la fiche-œuvre existe** (`ls D_Oeuvres`), sinon titre en texte
+4. `## Idées clés` — 10 à 13 entrées numérotées, chacune avec sa référence et ses liens
+   vers `E_Concepts/` et `B_Disciplines/`
+5. `## Courant / École philosophique`
+6. `## Postérité / Héritage` — qui reprend, qui critique, comment l'œuvre a circulé
+7. `## Influences` — « A l'influence de » / « Il a influencé »
+8. `## Citations marquantes` — chaque citation **avec sa référence** (voir [`VERIFICATION.md`](./VERIFICATION.md))
+9. `## Liens avec d'autres philosophes` — lignes typées + ligne `Période`
+10. `## Hubs` — période, œuvre(s) centrale(s), disciplines
+11. `## Concepts associés`
+12. `## Notes personnelles` — dont les points critiques assumés (ex. l'« esclavage naturel » chez Aristote)
+13. Pied : `*Créée le : …*` · `*Enrichie le : …*` · `*Source de première ébauche : …*`
+
+> **Convention de liens** (les deux formes coexistent dans le dépôt), exemples réels :
+> `[[C_Philosophes/Platon|Platon]]`, `[[04_Modernite/periode|Modernité]]`,
+> `[[E_Concepts/Justice/Justice|Justice]]`, `[[B_Disciplines/Ethique/Ethique|Éthique]]`,
+> `[[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]`.
+> **Piège** : il n'existe **pas** de `01_Antiquite/periode.md` — pour l'Antiquité, la fiche réelle est
+> `[[01_Antiquite/Socrate_Platon_Aristote/periode|…]]`. Vérifier l'existence avant d'écrire un lien.
+
+## Checklist de sortie (à faire avant chaque commit)
+
+1. `python3 scripts/verify_links.py` → doit afficher **LIENS CASSÉS : AUCUN** et **FUITES wiki/ : AUCUNE**.
+2. `python3 scripts/verify_links.py --bidirectional` → le compte des retours manquants **ne doit pas
+   augmenter**. S'il diminue (réciproque posée), **le noter** dans `TODO.md` : c'est arrivé pour
+   `Aristote` (41 → 40).
+3. `python3 scripts/rank_philosophes.py` → mettre à jour la file d'attente ci-dessus.
+4. Vérification factuelle des ajouts → [`VERIFICATION.md`](./VERIFICATION.md) ; marquer en pied de
+   fiche ce qui reste à vérifier.
+5. `TODO.md` : ligne « Dernière mise à jour » + entrée détaillée du creusement.
+6. Commit (message en français, avec les chiffres : lignes, liens, état `verify_links`) puis **hash
+   reporté dans `TODO.md`**.
 
 ## Règles permanentes
-- Ne JAMAIS lier un concept/fiche/œuvre non listé par `ls` (concepts inexistants = ne pas créer).
-- Liens : `[[C_Philosophes/Nom|Nom]]`, `[[0X_<Periode>/periode|<Periode>]]`, `[[E_Concepts/<C>/<C>|<C>]]`, `[[B_Disciplines/<D>/<D>|<D>]]` — chemins absolus vault, jamais `../../`.
-- Pas d'accents dans les noms de dossiers ; commit chaque batch ; TODO.md à jour.
-- Vérification obligatoire : `scripts/verify_links.py` avant tout commit.
-- Le disque est la seule preuve — vérifier chaque livrable (grep liens + `[ -e ]`).
+
+- **Ne jamais lier une fiche inexistante** : vérifier par `ls` (ou `verify_links.py`) avant d'écrire
+  un lien ; ne pas créer une fiche « pour aller avec » un lien.
+- **Bidirectionnalité** : pour les hubs (concepts, disciplines, périodes, œuvres), tout lien
+  `hub → penseur` exige le retour dans la fiche penseur. **L'asymétrie entre penseurs est voulue**
+  (décision du 2026-09-11) : ne pas inventer de contrepartie.
+- **Nommage** : pas d'accents dans les noms de dossiers, `camelCase` ou `_`, ordre alphabétique.
+- **Le disque est la seule preuve** : vérifier chaque livrable (grep, `wc -l`, `[ -e ]`), ne pas
+  annoncer un résultat non mesuré.
+- **Honnêteté de vérification** : ce qui n'a pas été vérifié est signalé comme tel, jamais présenté
+  comme un fait (voir [`VERIFICATION.md`](./VERIFICATION.md)).
+- **Pas de batch de subagents sans accord explicite de Jean-Christophe.**
+
+## Historique court
+
+| Date | Étape |
+|---|---|
+| 2026-09-15 | Batches 1-3, phases 1-7 closes, métriques de fin atteintes |
+| 2026-09-16 | Top-up 5 fiches (Bruni, Owen, Pomponazzi, Zénon, Schopenhauer) |
+| 2026-09-19 | Batch 5 (24 fiches courtes) ; écoles hellénistiques (4 courants + `Ataraxie`) |
+| 2026-09-19 | Creusement **Platon** (109 → 126) puis **Aristote** (80 → 141, `0824f58`) |
+| 2026-09-19 | Protocole « un philosophe à la fois » + docs de reprise (`PLAN`, `VERIFICATION`, `AGENTS`) |
