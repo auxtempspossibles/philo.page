@@ -15,6 +15,7 @@
   - **Platon** : 109 → 126 lignes (idées clés, `## Postérité / Héritage`, citations sourcées).
   - **Aristote** : 80 → 141 lignes, commit `0824f58` (13 idées clés, postérité, 11 citations
     sourcées, 19 liens typés penseur↔penseur + lien de période, réciproque posée pour `Epicurisme`).
+  - **Kant** : 83 → 94 lignes, commit `a8f2e26` (section `## Postérité / Héritage`, 2 idées clés [jugés synthétiques *a priori*, idées de la raison], biographie enrichie, 5 citations sourcées [AK V, 126 ; AK IV, §42/§43 ; épigramme KrP 2e édition, AK V, 13]).
 
 ## Chantier en cours — « un philosophe à la fois »
 
@@ -38,7 +39,7 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 
 | # | Fiche | Renvois | Lignes | Statut |
 |---|---|---|---|---|
-| 1 | `Kant` | 40 | 83 | ⬜ **prochain** |
+| 1 | `Kant` | 40 | 94 | ✅ `a8f2e26` |
 | 2 | `Aristote` | 40 | 141 | ✅ `0824f58` |
 | 3 | `Descartes` | 39 | 106 | ⬜ (fiche déjà épaisse) |
 | 4 | `Platon` | 35 | 126 | ✅ creusé (109→126) |
