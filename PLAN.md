@@ -38,34 +38,43 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 > **sous-estime fortement** — Kant passe de 40 à 28 selon la méthode, et l'ordre de la file change.
 > Utiliser le script, pas une improvisation.
 
-### File d'attente (mesurée le 2026-09-19)
+### File d'attente (mesurée le 2026-09-20, post-batch 5 fiches)
 
 | # | Fiche | Renvois | Lignes | Statut |
 |---|---|---|---|---|
-| 1 | `Kant` | 40 | 94 | ✅ `a8f2e26` |
+| 1 | `Kant` | 42 | 94 | ✅ `a8f2e26` |
 | 2 | `Aristote` | 40 | 141 | ✅ `0824f58` |
-| 3 | `Descartes` | 39 | 106 | ⬜ (fiche déjà épaisse) |
-| 4 | `Platon` | 35 | 126 | ✅ creusé (109→126) |
-| 5 | `Hegel` | 32 | 120 | ✅ `2e8b095` |
-| 6 | `Hume` | 30 | 105 | ✅ `48fb191` |
-| 7 | `Karl_Marx` | 29 | 114 | ✅ `2383b5a` |
-| 8 | `Heidegger` | 25 | 104 | ✅ `9108a2c` |
-| 9 | `Nietzsche` | 25 | 107 | ✅ `b2cbb0f` |
-| 10 | `Thomas_Hobbes` | 18 | 84 | ✅ `36cf73d` |
+| 3 | `Descartes` | 39 | 106 | ⬜ (creusé en branche parente, **pas dans cette branche**) |
+| 4 | `Platon` | 36 | 126 | ✅ creusé (109→126) |
+| 5 | `Karl_Marx` | 32 | 114 | ✅ `2383b5a` |
+| 6 | `Hegel` | 32 | 120 | ✅ `2e8b095` |
+| 7 | `Hume` | 30 | 105 | ✅ `48fb191` |
+| 8 | `Heidegger` | 26 | 104 | ✅ `9108a2c` |
+| 9 | `Nietzsche` | 26 | 107 | ✅ `b2cbb0f` |
+| 10 | `Jean_Jacques_Rousseau` | 22 | 103 | ✅ `e0c1d45` |
 | 11 | `Augustin_d_Hippone` | 21 | 107 | ✅ `0b8fa43` |
-| 12 | `Jean_Jacques_Rousseau` | 21 | 118 | ⬜ |
-| 12 | `Spinoza` | 20 | 99 | ⬜ |
-| 13 | `Socrate` | 19 | 100 | ⬜ |
-| 14 | `Thomas_Hobbes` | 18 | **64** | ⬜ le plus court des centraux |
-| 15 | `Thomas_d_Aquin` | 18 | 87 | ⬜ |
-| 16 | `Husserl` | 15 | 87 | ✅ `d74231f` |
-| 17 | `John_Locke` | 13 | 76 | ✅ `9873645` |
-| 18 | `Soren_Kierkegaard` | 13 | 81 | ✅ `7fb249a` |
-| 19 | `Thomas_d_Aquin` | 18 | 98 | ✅ `e0c2b1e` |
+| 12 | `Spinoza` | 20 | 83 | ✅ `e0c1d45` |
+| 13 | `Thomas_Hobbes` | 18 | 83 | ✅ `36cf73d` |
+| 14 | `Thomas_d_Aquin` | 18 | 98 | ✅ `e0c2b1e` |
+| 15 | `Socrate` | 18 | 100 | ⬜ (creusé en branche parente `d21aae5`, **pas dans cette branche**) |
+| 16 | `Sartre` | 17 | 121 | ✅ `08793d1` |
+| 17 | `John_Locke` | 15 | 76 | ✅ `9873645` |
+| 18 | `Husserl` | 15 | 87 | ✅ `d74231f` |
+| 19 | `Montaigne` | 15 | 121 | ✅ `6ed4457` |
+| 20 | `Comte` | 15 | 135 | ✅ `6d350c9` |
+| 21 | `Soren_Kierkegaard` | 13 | 81 | ✅ `7fb249a` |
+| 22 | `John_Stuart_Mill` | 13 | 146 | ✅ `3363c31` |
+| 23 | `Leibniz` | 12 | 100 | ⬜ (creusé en branche parente `d21aae5`, **pas dans cette branche**) |
+| 24 | `Anselme_de_Cantorbery` | 11 | 84 | ⬜ le plus court des centraux restants |
+| 25 | `Wittgenstein` | 11 | 124 | ✅ `4d2df63` |
 
-Les fiches à **moins de 70 lignes** (Hobbes, Husserl, Locke, Kierkegaard, Wittgenstein, Anselme)
-sont les gains les plus rapides ; les fiches à forte centralité et 85-100 lignes (Kant, Hume, Hegel,
-Marx) demandent un vrai travail de fond. Réinterroger le script avant chaque nouveau chantier.
+**Bilan du batch 2026-09-20 (5 fiches creusées en parallèle sur cette branche)** : Sartre 96→121, Montaigne 97→121, Comte 93→135, Mill 95→146, Wittgenstein 65→124. +31 lignes en moyenne ; 5 corrections factuelles majeures (date décès Montaigne, date naissance Sartre, Manchester vs Wuppertal pour Wittgenstein, œuvre fictive supprimée, attribution Berlin/Mill).
+
+**Restant à creuser sur cette branche** (par ordre de centralité) : Socrate (18 renvois), Leibniz (12, déjà creusé en branche parente), Anselme (11). Pour Socrate et Leibniz, l'option est soit de cherry-pick les commits de la branche parente, soit de re-creuser (gain marginal vu le travail déjà fait).
+
+Les fiches à **moins de 70 lignes** (Anselme seul désormais) sont les gains les plus rapides ; les fiches
+à forte centralité et 100+ lignes (Sartre, Mill, Comte, Wittgenstein désormais) ont pris leur forme
+creusée définitive. Réinterroger `scripts/rank_philosophes.py` avant chaque nouveau chantier.
 
 ## Structure cible d'une fiche creusée
 
