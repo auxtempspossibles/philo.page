@@ -60,7 +60,8 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 15 | `Thomas_d_Aquin` | 18 | 87 | ⬜ |
 | 16 | `Husserl` | 15 | 87 | ✅ `d74231f` |
 | 17 | `John_Locke` | 13 | 76 | ✅ `9873645` |
-| 18 | `Soren_Kierkegaard` | 13 | 65 | ⬜ |
+| 18 | `Soren_Kierkegaard` | 13 | 81 | ✅ `7fb249a` |
+| 19 | `Thomas_d_Aquin` | 18 | 87 | ⬜ |
 
 Les fiches à **moins de 70 lignes** (Hobbes, Husserl, Locke, Kierkegaard, Wittgenstein, Anselme)
 sont les gains les plus rapides ; les fiches à forte centralité et 85-100 lignes (Kant, Hume, Hegel,
@@ -140,3 +141,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-20 | Creusement **Thomas Hobbes** (64 → 84, `36cf73d`) : refonte complète — 12 idées clés (matérialisme mécaniste, contrat mutuel, souveraineté absolue, loi du silence, corps artificiel), section `## Postérité / Héritage` (libéralisme, matérialisme, Kelsen, Hart, Schmitt, RI), 2 citations sourcées (Leviathan Part I Ch.XIII) ; correction critique : « homo homini lupus » ≠ Hobbes (proverbe Plaute/Érasme, Hobbes l'utilise dans dédicace *De Cive*) |
 | 2026-09-20 | Creusement **Husserl** (53 → 87, `d74231f`) : refonte complète — 12 idées clés (noèse-noème, réduction transcendantale, epochè, Lebenswelt, intersubjectivité transcendantale, temporalité immanente, antipsychologisme), section `## Postérité / Héritage` (Heidegger/Sartre/Merleau-Ponty/Lévinas, Gadamer/Ricoeur, philosophie de l'esprit), 3 citations sourcées (Hua XIX/1 S.10, Hua 3/177, Hua 3/1 §24) ; correction critique : « consciousness is always consciousness of something » = Brentano 1874, pas Husserl |
 | 2026-09-20 | Creusement **John Locke** (65 → 76, `9873645`) : 12 idées clés (tabula rasa, critique idées innées, qualités premières/secondes, nominalisme, état de nature, droits naturels, loi naturelle, droit de résistance, tolérance, théorie perception, séparation pouvoirs), section `## Postérité / Héritage` (empirisme → Berkeley/Hume, libéralisme → Déclaration Indépendance 1776, Marx vs propriété), 2 citations sourcées (*Essay* I.1.2, *Second Treatise* §57 Nidditch) |
+| 2026-09-20 | Creusement **Kierkegaard** (65 → 81, `7fb249a`) : 12 idées clés (stades existence, saut foi, vertige liberté [SKS 4, 365], subjectivité=vérité [SKS 7, 186-187], paradoxe, individu singulier, communication indirecte, désespoir, critique hégélianisme), section `## Postérité / Héritage` (Heidegger/Sartre/Camus/Arendt/Jaspers/Marcel/Buber/Frankl/Tillich), 2 citations sourcées (SKS 4/365, SKS 7/186-187) |
