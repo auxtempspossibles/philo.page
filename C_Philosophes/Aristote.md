@@ -1,80 +1,141 @@
 # Aristote
 
 ## Biographie
-- **Naissance :** 384 av. J.-C., Stagire (Macédoine)
-- **Décès :** 322 av. J.-C., Chalcis (Eubée)
-- **Contexte historique :** Apogée de la puissance macédonienne, montée de Philippe II et Alexandre
-- **Formation / Parcours :** Orphelin dès 14 ans, éduqué par son père Nicomaque (médecin du roi Amyntas). Entre à l'Académie de Platon à 17 ans, y reste 20 ans. Devient le précepteur d'Alexandre le Grand (343-340). Retour à Athènes en 335, fonde le Lycée (ou « Collège »). Mort exilé après la mort d'Alexandre.
+- **Naissance :** 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
+- **Décès :** 322 av. J.-C., Chalcis (Eubée), des suites d'une maladie d'estomac ; il avait 62 ans.
+- **Contexte historique :** fin de l'indépendance des cités grecques sous Philippe II de Macédoine, conquêtes d'Alexandre, Athènes déchirée entre nostalgie démocratique et tutelle macédonienne.
+- **Formation / Parcours :** Fils de Nicomaque, médecin du roi Amyntas III, orphelin très jeune et élevé par Proxène. Entré à l'Académie de Platon à 17 ans (367), il y reste vingt ans — d'abord élève, puis enseignant, surnommé « le Liseur » (anagnōstēs). Diogène Laërce affirme qu'il s'en serait éloigné avant la mort de Platon ; la chronologie classique situe son départ en 347.
+- **Premier exil (347-343) :** À la mort de Platon, il quitte Athènes ; séjourne à Atarnée (Asie Mineure) auprès du tyran Hermias, dont il épouse la nièce Pythias, puis à Lesbos (Mytilène) avec Théophraste — années d'observations biologiques.
+- **Précepteur d'Alexandre (343/342) :** Appelé par Philippe II pour former le jeune prince (13 ans), à Pella ; on lui attribue l'éducation « à la royauté » du futur conquérant.
+- **Fondation du Lycée (335) :** De retour à Athènes, il loue des bâtiments près du gymnase consacré à Apollon Lycien : le **Lycée**. Enseignement en marchant — d'où le nom d'école **péripatéticienne** ; cours du matin réservés (acroamatiques), cours du soir publics (exotériques).
+- **Fuite et mort (323-322) :** Après la mort d'Alexandre, Athènes se soulève contre la Macédoine ; accusé d'impiété, il gagne Chalcis « afin d'épargner aux Athéniens un second crime contre la philosophie » (allusion au procès de Socrate, rapportée par Diogène Laërce). Théophraste lui succède à la tête du Lycée.
 
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
 |---|---|---|
-| Métaphysique | ~340-320 av. J.-C. | Philosophie première : être, substance, cause, Dieu |
-| Éthique à Nicomaque | ~340 av. J.-C. | Vertu, bonheur (eudaimonia), juste milieu |
-| Politique | ~340 av. J.-C. | L'homme est un animal politique (zoon politikon) |
-| Poétique | ~335 av. J.-C. | Tragédie, catharsis, mimesis |
-| Organon (6 traités) | ~340 av. J.-C. | Logique formelle : Catégories, Analytiques, etc. |
-| Métaphysique (livre Lambda) | ~340 av. J.-C. | Moteur immobile, Dieu penseur |
+| [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (6 traités) | ~350-340 av. J.-C. | Logique formelle : Catégories, De l'interprétation, Analytiques (syllogisme), Topiques, Réfutations sophistiques |
+| Physique | ~350 av. J.-C. | Mouvement, lieu, temps, infini, les quatre causes ; critique du vide |
+| De la génération et de la corruption | ~350 av. J.-C. | Devenir, éléments, contrariétés |
+| De l'âme (Peri psychēs) | ~350 av. J.-C. | L'âme forme du corps ; sensation, imagination, intellect agent et passif |
+| [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|Éthique à Nicomaque]] | ~340 av. J.-C. | Eudaimonia, juste milieu, vertus, amitié, bonheur contemplatif |
+| Politique | ~340 av. J.-C. | Cité, zoon politikon, régimes et leurs corruptions |
+| Métaphysique | ~340-320 av. J.-C. | Être en tant qu'être, substance, acte et puissance, moteur immobile (livre Lambda) |
+| Rhétorique | ~340 av. J.-C. | Persuasion, preuves (ethos, pathos, logos), passions, genres du discours |
+| Poétique | ~335 av. J.-C. | Mimèsis, catharsis, structure de la tragédie |
+| Histoire des animaux / Parties des animaux | ~340 av. J.-C. | Zoologie, classification, finalisme naturel |
 
 ## Idées clés
-1. **La substance (ousia)** — Ce qui existe fondamentalement, ce n'est pas les Formes séparées (contre Platon) mais les individus concrets. Chaque être est un composé de **matière** (hylé) et de **forme** (morphé).
-2. **Les quatre causes** — Pour expliquer un être, il faut quatre réponses : cause matérielle (de quoi ?), formelle (quelle forme ?), motrice (qui/quoi l'a fait ?), finale (à quoi sert-il ?). La téléologie : la nature agit en vue d'une fin.
-3. **La vertu comme juste milieu** — L'éthique nicomachéenne : la vertu est un « juste milieu » entre deux excès (courage = entre lâcheté et témérité). Le but de la vie est l'**eudaimonia** (bonheur/floraison), atteint par l'exercice de la raison.
-4. **L'homme, animal politique (zoon politikon)** — L'homme est fait pour vivre en cité. La vie politique n'est pas un mal nécessaire mais l'accomplissement de la nature humaine.
-5. **Le moteur immobile** — Dans Métaphysique Lambda : il doit exister un premier principe qui meut sans être mû, pur acte (energeia), pensée de pensée. Identifié à Dieu par la tradition médiévale.
+1. **La substance (ousia) et l'hylémorphisme** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]] — Ce qui existe fondamentalement, ce ne sont pas les Formes séparées mais les individus concrets (le « ceci déterminé », tode ti), composés de **matière** (hylē) et de **forme** (morphē). La forme est l'essence immanente de la chose, non un modèle séparé : c'est la réponse d'Aristote au *chorismos* (séparation) de [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]].
+2. **Les quatre causes et la téléologie** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]] — Expliquer un être, c'est répondre à quatre questions : cause matérielle (de quoi ?), formelle (qu'est-ce ?), motrice (par quoi ?), finale (en vue de quoi ?). La cause finale fait de la nature un ordre finalisé : « la nature ne fait rien en vain ».
+3. **Acte et puissance (energeia / dynamis)** — Le devenir s'explique par le passage de la puissance à l'acte : le gland est l'arbre en puissance, l'arbre en acte. L'acte est premier dans l'ordre de l'intelligibilité — de là découle toute la théologie d'Aristote (un être purement en acte, sans matière). Ce couple conceptuel traverse ensuite Plotin, Thomas d'Aquin, Schelling et Heidegger.
+4. **La syllogistique et la science démonstrative** → [[B_Disciplines/Logique/Logique|Logique]] · [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] — Aristote invente la logique formelle : les dix catégories, la théorie de la proposition, le syllogisme (de deux prémisses découle une conclusion nécessaire) et la démonstration (syllogisme scientifique partant de prémisses vraies, premières et causes de la conclusion).
+5. **Le principe de non-contradiction** — « Il est impossible que le même attribut appartienne et n'appartienne pas en même temps au même sujet » (Métaphysique Γ) : le plus ferme de tous les principes, sans lequel aucun discours ni aucune science n'est possible. Aristote en fait le fondement de l'ontologie, non une simple convention de langage.
+6. **L'âme forme du corps, et la connaissance** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] — Dans le *De l'âme*, l'âme n'est pas un prisonnier du corps (contre Platon) : elle est la forme d'un corps organisé. La connaissance part des sens, et l'universel s'abstrait de l'expérience — formule scolastique : « rien n'est dans l'intelligence qui n'ait d'abord été dans les sens ». → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Table rase]]
+7. **Intellect agent et intellect passif** — Distinction célèbre du *De l'âme* III : l'intellect « passif » reçoit les formes, l'« intellect agent » les rend intelligibles en acte ; Aristote le dit « séparé, impassible, sans mélange » et immortel. Les commentateurs — Alexandre d'Aphrodise, [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès]] — en tireront des lectures opposées (unité ou individualité de l'intellect), au cœur des crises doctrinales du XIIIe siècle.
+8. **L'eudaimonia et le juste milieu** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] — Le bien suprême est l'activité de l'âme selon la vertu, non le plaisir ni l'honneur. La vertu éthique est une disposition acquise par l'habitude (hexis), « juste milieu relatif à nous » entre deux vices ; c'est la prudence (phronēsis) qui détermine ce milieu dans la situation.
+9. **L'amitié et le bonheur contemplatif** — Les livres VIII-IX de l'*Éthique à Nicomaque* font de l'amitié vertueuse (philia, fondée sur le bien de l'autre et non sur l'utilité) une condition du bonheur : « l'ami est un autre soi-même ». Au sommet, le bonheur parfait est l'activité théorétique (bios theōrētikos), la vie contemplative, la plus proche du divin.
+10. **L'homme, animal politique** → [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] — La cité (polis) est une communauté naturelle et non un contrat : « l'homme est par nature un animal politique ». La *Politique* analyse les régimes (royauté, aristocratie, politeia) et leurs déviations (tyrannie, oligarchie, démocratie), et cherche la constitution la plus stable.
+11. **Le moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — Puisque tout mouvement a une cause, il faut un premier principe qui meut sans être mû : pur acte, sans matière, « pensée de la pensée » (noēsis noēseōs), qui meut comme cause finale — c'est-à-dire comme objet d'amour et de désir. La tradition médiévale l'identifiera à Dieu ; Thomas d'Aquin en fera le sommet de ses « cinq voies ».
+12. **Mimèsis, catharsis, rhétorique** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]] — La *Poétique* définit la tragédie comme imitation (mimèsis) d'une action, produisant par la pitié et la crainte la purgation (catharsis) de ces passions. La *Rhétorique*, symétrique, analyse les trois preuves (ethos, pathos, logos) et les trois genres du discours (délibératif, judiciaire, épidictique).
+13. **L'organisation du savoir** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] — Aristote divise les sciences en théorétiques (métaphysique, physique, mathématiques), pratiques (éthique, politique, économie) et poïétiques (techniques et arts). Le savoir forme un système hiérarchisé : c'est le premier « arbre » de la connaissance occidentale, matrice de tous les classements universitaires ultérieurs.
 
 ## Courant / École philosophique
-- **Aristotélisme** (fondé par Aristote)
-- École péripatéticienne (Lycée)
-- Influence majeure sur la scolastique médiévale (Thomas d'Aquin), la philosophie islamique (Averroès, Avicenne)
+- **Aristotélisme** (fondé par Aristote), l'un des courants majeurs de toute l'histoire de la philosophie.
+- École **péripatéticienne** (le Lycée), fondée en 335 av. J.-C.
+- Rattaché à la philosophie grecque classique, avec Socrate et Platon (le « triumvirat » athénien).
+- Grandes relèves : philosophie islamique ([[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]], [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès]]) et scolastique chrétienne (Albert le Grand, [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]) → [[E_Concepts/Scolastique/Scolastique|Scolastique]]
+
+## Postérité / Héritage
+- **Le Lycée après lui** : Théophraste (successeur, botanique et *Caractères*), Eudème de Rhodes (éthique), Straton de Lampsaque ; l'école décline après 300 av. J.-C., mais le corpus survit et renaîtra.
+- **Édition et commentaires** : Andronicos de Rhodes (Ier s. av. J.-C.) organise les traités et leur donne leur forme actuelle ; Alexandre d'Aphrodise (IIe-IIIe s.) en devient le grand commentateur. Nous ne lisons que les écrits « acroamatiques » (notes de cours) ; les dialogues « exotériques », admirés dans l'Antiquité, sont perdus.
+- **Monde islamique** : [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]] (« le Deuxième maître ») refonde la logique et la métaphysique ; [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès]] (« le Commentateur ») défend l'aristotélisme contre [[A_Grege_Traditions/Moyen_Orientale/Al-Ghazali|Al-Ghazali]], dont la *Tahāfut al-falāsifa* attaque l'éternité du monde et la nécessité causale. L'**averroïsme latin** (Siger de Brabant) sera condamné à Paris en 1277.
+- **Scolastique chrétienne** : [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] et Albert le Grand christianisent « le Philosophe » ; l'aristotélisme devient l'ossature de l'université médiévale. [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] rompt l'accord en niant les universaux réels → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]].
+- **Renaissance et science nouvelle** : l'aristotélisme padouan ([[C_Philosophes/Pietro_Pomponazzi|Pomponazzi]]) et la critique humaniste de la logique ([[C_Philosophes/Pierre_de_la_Ramée|Pierre de la Ramée]]) ; puis [[C_Philosophes/Galilee|Galilée]] ruine la physique aristotélicienne (chute des corps, mouvement de la Terre) et [[C_Philosophes/Giordano_Bruno|Giordano Bruno]] l'infini et le géocentrisme.
+- **Modernité et XXe siècle** : Kant conteste le cadre, [[C_Philosophes/Hegel|Hegel]] réhabilite « la substance devenue sujet » ; [[C_Philosophes/Brentano|Brentano]] relit la multiplicité des sens de l'être (1862) et transmet l'intentionnalité à [[C_Philosophes/Husserl|Husserl]] ; [[C_Philosophes/Heidegger|Heidegger]] et [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] (praxis, *vita activa*) en tirent des philosophies originales. L'éthique des vertus (Anscombe, 1958 ; MacIntyre, Nussbaum) le replace au centre du débat moral.
 
 ## Influences
-- **A l'influence de :** Platon (qu'il critique violemment : « Ami de Platon, mais plus ami la vérité »), Pythagore (mathématiques), les médecins
-- **Il a influencé :** Thomas d'Aquin, Averroès, Avicenne, la scolastique médiévale, la philosophie moderne (qui se définit souvent contre lui), les sciences naturelles
+- **A l'influence de :** Platon (vingt ans à l'Académie), Socrate (à travers les dialogues), la médecine hippocratique (son père était médecin), Eudoxe de Cnide (astronomie et mathématiques), et les présocratiques dont il discute toutes les thèses (Parménide, Héraclite, Démocrite).
+- **Il a influencé :** [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]], [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]], [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès]], [[C_Philosophes/Plotin|Plotin]], [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]], [[C_Philosophes/Pietro_Pomponazzi|Pomponazzi]], [[C_Philosophes/Thomas_Hobbes|Hobbes]], [[C_Philosophes/Hegel|Hegel]], [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Brentano|Brentano]], [[C_Philosophes/Husserl|Husserl]], [[C_Philosophes/Heidegger|Heidegger]], [[C_Philosophes/Hannah_Arendt|Hannah Arendt]], [[C_Philosophes/Charles_Sanders_Peirce|Peirce]] ; et, en creux, la science moderne qui s'est construite contre sa physique ([[C_Philosophes/Galilee|Galilée]]).
 
 ## Citations marquantes
-> « L'homme est par nature un animal politique. » — Politique, I, 1
-> « La philosophie commence dans l'étonnement. » — Métaphysique, I, 2
-> « C'est l'ami de Platon, mais c'est plus ami la vérité. » — (attribué)
-> « L'éducation est amère, mais ses fruits sont doux. » — (attribué)
-> « Le bonheur dépend de nous-mêmes. » — Éthique à Nicomaque
+> « L'homme est par nature un animal politique. » — *Politique*, I, 1253a
+> « C'est par l'étonnement que les hommes ont commencé à philosopher. » — *Métaphysique*, I, 982b
+> « L'être se dit de multiples façons. » — *Métaphysique*, Γ, 1003a
+> « L'âme est en quelque façon toutes choses. » — *De l'âme*, III, 431b
+> « La nature ne fait rien en vain. » — *De l'âme*, III, 434a (et *De la génération des animaux*)
+> « La vertu est une disposition à choisir, consistant en une moyenne relative à nous, déterminée par la raison. » — *Éthique à Nicomaque*, II, 1106b
+> « Le bonheur est une activité de l'âme selon une vertu parfaite. » — *Éthique à Nicomaque*, I, 1098a
+> « L'ami est un autre soi-même. » — *Éthique à Nicomaque*, IX, 1166a
+> « L'ensemble est autre chose que la somme de ses parties. » — *Métaphysique*, H, 1045a
+> « Platon m'est cher, mais la vérité l'est plus. » — *Éthique à Nicomaque*, I, 1096a (formule rapportée et amplifiée ; le grec dit : « les deux me sont chers, mais il est pieux de préférer la vérité »)
+> « Les racines de l'éducation sont amères, mais ses fruits sont doux. » — (attribué, Diogène Laërce, V, 18)
 
 ## Liens avec d'autres philosophes
-- **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
-- **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
-- **Période** → Fiche de contexte : [01_Antiquite/Socrate_Platon_Aristote/periode.md](../01_Antiquite/Socrate_Platon_Aristote/periode.md)
-- **Œuvre** → [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (logique, syllogisme).
-- **Filiation · [[C_Philosophes/Platon|Platon]]** → Élève de Platon pendant 20 ans. Critique la théorie des Formes : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
-- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
-- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → le « Deuxième maître » reprend et refonde la logique de l'Organon ; sa métaphysique de l'Être nécessaire prolonge le moteur immobile.
-- **Opposition · [[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
-- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
+- **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** → Fiche de contexte : la chaîne Socrate → Platon → Aristote et la césure de 322 av. J.-C.
+- **Filiation · [[C_Philosophes/Platon|Platon]]** → Élève de Platon pendant vingt ans à l'Académie. Critique la séparation des Formes (*chorismos*) : les Formes ne peuvent exister séparément des choses sensibles. « Les parents nous sont chers, mais la vérité l'est plus. »
+- **Filiation · [[C_Philosophes/Socrate|Socrate]]** → Héritier indirect (par les dialogues de Platon) de la question socratique « qu'est-ce que X ? » — transposée en recherche de la définition et de l'essence.
+- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne (substance, causes, moteur immobile).
+- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → le « Deuxième maître » reprend et refonde la logique de l'*Organon* ; sa métaphysique de l'Être nécessaire prolonge le moteur immobile.
+- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès]]** → le « Commentateur » lit Aristote comme la vérité achevée, distincte de la vérité révélée (thèse de la « double vérité » chez ses lecteurs latins).
+- **Opposition · [[A_Grege_Traditions/Moyen_Orientale/Al-Ghazali|Al-Ghazali]]** → la *Tahāfut al-falāsifa* (« Incohérence des philosophes ») attaque les thèses aristotéliciennes de l'éternité du monde et de la causalité nécessaire, au nom de la toute-puissance divine.
+- **Continuité · [[C_Philosophes/Plotin|Plotin]]** → le néoplatonisme intègre des pièces aristotéliciennes (les Catégories, l'acte et la puissance, le moteur immobile comme cause finale) dans la hiérarchie des hypostases.
+- **Opposition · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]]** → le nominalisme refuse les universaux réels et l'essence commune : seuls les individus existent, les concepts n'étant que des signes.
+- **Opposition · [[C_Philosophes/Pierre_de_la_Ramée|Pierre de la Ramée]]** → sa *Dialectique* (1543) attaque la logique aristotélicienne (« tout ce qu'Aristote a dit est faux ») et propose une méthode fondée sur le jugement naturel.
+- **Opposition · [[C_Philosophes/Galilee|Galilée]]** → ruine la physique du lieu naturel et du mouvement violent : la chute des corps est mathématisable, la Terre tourne, l'autorité du texte cède devant l'expérience.
+- **Continuité · [[C_Philosophes/Hegel|Hegel]]** → réhabilite Aristote contre Kant : la substance aristotélicienne se dialectise en sujet, et l'acte/puissance devient le moteur du devenir spéculatif.
+- **Opposition · [[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette l'idée d'une vertu comme « juste milieu ».
+- **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → refuse le zoon politikon : l'homme naturel n'est pas sociable, la société naît du contrat et de la peur de la mort violente.
+- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotélicienne, malgré l'admiration de Marx pour « le plus grand penseur de l'Antiquité ».
+- **Continuité · [[C_Philosophes/Brentano|Brentano]]** → sa thèse *De la multiplicité des sens de l'être chez Aristote* (1862) relance la question de l'être et transmet l'intentionnalité à [[C_Philosophes/Husserl|Husserl]].
+- **Continuité · [[C_Philosophes/Husserl|Husserl]]** → hérite, via Brentano, de l'idée aristotélicienne d'une « intentionnalité » de la conscience et d'une science descriptive des vécus.
+- **Continuité · [[C_Philosophes/Heidegger|Heidegger]]** → ses premiers cours interprètent Aristote comme un phénoménologue de la vie facticielle, avant de le lire comme l'oubli de l'être.
+- **Continuité · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]** → reprend la distinction aristotélicienne entre praxis et poiesis pour penser la *vita activa*, l'action politique et la condition humaine.
+- **Continuité · [[C_Philosophes/Charles_Sanders_Peirce|Peirce]]** → revendique un « réalisme scolastique » d'inspiration aristotélicienne, contre le nominalisme, pour fonder sa sémiotique et sa logique.
 
-- **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
-- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
-- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
-- **Juste_milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste_milieu]].
-- **Les_quatre_causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les_quatre_causes]].
-- **Moteur_immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur_immobile]].
-- **Substance_ousia** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance_ousia]].
-- **Theorie_des_Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes]].
-- **Teleologie** → [[E_Concepts/Teleologie/Teleologie|Teleologie]].
-- **Zoon_politikon** → [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon_politikon]].
-- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
-- **Justice** → [[E_Concepts/Justice/Justice|Justice]].
-- **Bien** → [[E_Concepts/Bien/Bien|Bien]].
-- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
-- **Raison** → [[E_Concepts/Raison/Raison|Raison]].
-- **Être** → [[E_Concepts/Etre/Etre|Être]].
+## Hubs
+- **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique — Socrate, Platon, Aristote]]
+- **Courant (postérité hellénistique)** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|Épicurisme]] — hérite de l'eudémonisme aristotélicien (le bien comme fin) tout en rejetant sa téléologie et sa physique.
+- **Œuvre centrale** → [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (logique, syllogisme)
+- **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|Éthique à Nicomaque]] (eudaimonia, juste milieu)
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+- **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+- **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
 
-- **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque]].
+## Concepts associés
+- **Substance (ousia)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]]
+- **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]]
+- **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]]
+- **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]]
+- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]]
+- **Juste milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]]
+- **Zoon politikon** → [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]]
+- **Table rase** → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Table rase]]
+- **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]]
+- **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]]
+- **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]]
+- **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
+- **Être** → [[E_Concepts/Etre/Etre|Être]]
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Bien** → [[E_Concepts/Bien/Bien|Bien]]
+- **Justice** → [[E_Concepts/Justice/Justice|Justice]]
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 
 ## Notes personnelles
-- Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).
-- Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent au XIXe-XXe siècle.
-- La **téléologie** (finalisme) d'Aristote — l'idée que la nature agit en vue d'une fin — a été rejetée par la science moderne (Galilée, Newton), mais est revenue en philosophie de l'écologie et de la biologie.
-- Le **juste milieu** n'est pas une moyenne arithmétique mais un « juste relatif à nous » — il varie selon les situations et les personnes.
+- Aristote est **le premier grand systématicien** : logique, métaphysique, physique, biologie, psychologie, éthique, politique, rhétorique, poétique — presque toutes les disciplines savantes descendent de ses traités, qui ont servi de manuels pendant deux millénaires.
+- Ses écrits sont des **notes de cours** (acroamatiques), non des traités destinés au public : d'où les répétitions, les renvois internes et l'incertitude sur l'ordre chronologique (la « question de l'évolution » d'Aristote, encore débattue).
+- Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent (logique des relations, quantification) au XIXe-XXe siècle.
+- La **téléologie** — l'idée que la nature agit en vue d'une fin — a été rejetée par la science moderne (Galilée, Newton, Darwin), mais la question de la finalité revient en philosophie de la biologie et de l'écologie.
+- Le **juste milieu** n'est pas une moyenne arithmétique mais un « juste relatif à nous » — il varie selon les situations et les personnes, d'où le rôle central de la prudence (phronēsis) dans l'éthique.
+- Point sombre : la *Politique* justifie l'« **esclavage naturel** » et la subordination des femmes — thèses déjà contestées dans l'Antiquité (les stoïciens affirment l'égale dignité humaine) et rejetées sans appel par la pensée moderne.
+- Sa **théologie naturelle** (moteur immobile, « pensée de la pensée ») a fait de lui, pour les médiévaux, le philosophe providentiel — jusqu'à ce que la physique moderne sépare la question du premier principe de celle des causes naturelles.
 
 ---
 *Créée le : 2026-07-25*
+*Enrichie le : 2026-09-19 (creusement : biographie, œuvres, 13 idées clés, postérité, 20 liens typés)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
