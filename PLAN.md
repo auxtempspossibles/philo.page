@@ -18,6 +18,7 @@
   - **Kant** : 83 → 94 lignes, commit `a8f2e26` (section `## Postérité / Héritage`, 2 idées clés [jugés synthétiques *a priori*, idées de la raison], biographie enrichie, 5 citations sourcées [AK V, 126 ; AK IV, §42/§43 ; épigramme KrP 2e édition, AK V, 13]).
   - **Hume** : 87 → 105 lignes, commit `48fb191` (13 idées clés, section `## Postérité / Héritage`, 4 citations sourcées [T 1.1.1.7 ; T 2.3.3.4 SBN 415 ; T 3.1.1.27 SBN 469-70 ; EHU §12]).
   - **Hegel** : 90 → 120 lignes, commit `2e8b095` (13 idées clés, section `## Postérité / Héritage`, 5 citations sourcées [HW 7:24 ; PhG §17-18, §20 ; Leçons phil. histoire]).
+  - **Karl Marx** : 89 → 114 lignes, commit `2383b5a` (13 idées clés, section `## Postérité / Héritage`, 4 citations sourcées [MEW 3, S.5-7 ; MEW 1, S.378 ; MEW 23, S.788 ; Manifeste 1848]).
 
 ## Chantier en cours — « un philosophe à la fois »
 
@@ -47,7 +48,7 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 4 | `Platon` | 35 | 126 | ✅ creusé (109→126) |
 | 5 | `Hegel` | 32 | 120 | ✅ `2e8b095` |
 | 6 | `Hume` | 30 | 105 | ✅ `48fb191` |
-| 7 | `Karl_Marx` | 29 | 89 | ⬜ |
+| 7 | `Karl_Marx` | 29 | 114 | ✅ `2383b5a` |
 | 8 | `Heidegger` | 25 | 90 | ⬜ |
 | 9 | `Nietzsche` | 25 | 91 | ⬜ |
 | 10 | `Augustin_d_Hippone` | 21 | 100 | ⬜ |
@@ -131,3 +132,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-19 | Protocole « un philosophe à la fois » + docs de reprise (`PLAN`, `VERIFICATION`, `AGENTS`) |
 | 2026-09-20 | Creusement **Hume** (87 → 105, `48fb191`) : 13 idées clés, postérité, 4 citations sourcées |
 | 2026-09-20 | Creusement **Hegel** (90 → 120, `2e8b095`) : 13 idées clés, postérité, 5 citations sourcées |
+| 2026-09-20 | Creusement **Karl Marx** (89 → 114, `2383b5a`) : 13 idées clés, postérité, 4 citations sourcées |
