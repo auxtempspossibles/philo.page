@@ -1,7 +1,7 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-09-19**.
+> quoi que ce soit dans le vault. Dernière révision : **2026-09-20** (soir — ajout §« Cadence de batches »).
 
 ## Ce qu'est ce dépôt
 
@@ -49,19 +49,54 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
    attributions de citations se contrôlent (Perseus, SEP, Britannica, Wikisource) — cf.
    [`VERIFICATION.md`](./VERIFICATION.md).
 
-## État au 2026-09-19 et prochaine tâche
+## État au 2026-09-20 (soir) et prochaine tâche
 
 - Chantier en cours : **« un philosophe à la fois »** — creuser les fiches les plus centrales et les
   plus courtes, dans l'ordre de la file d'attente de [`PLAN.md`](./PLAN.md).
-- Fait : **Platon** (109 → 126 lignes) et **Aristote** (80 → 141 lignes, commit `0824f58`).
-- **Prochaine tâche : `Kant`** (40 renvois, 83 lignes) — protocole complet dans [`PLAN.md`](./PLAN.md),
-  contrôle factuel des ajouts dans [`VERIFICATION.md`](./VERIFICATION.md).
+- Fait depuis la dernière révision : **15 creusements** en 2 vagues —
+  - Vague 1 (2026-09-19 → 2026-09-20, branche parente `feat/auto-20260919-135239c6`) : Kant, Aristote,
+    Descartes, Platon, Hegel, Hume, Marx, Heidegger, Nietzsche, Hobbes, Augustin, Rousseau, Spinoza,
+    Thomas d'Aquin, Husserl, Locke, Kierkegaard, Leibniz, Socrate.
+  - Vague 2 (2026-09-20, branche `feat/auto-20260920-e05c586e`, ce batch) : **Sartre, Montaigne,
+    Comte, Mill, Wittgenstein** — 6 commits (`08793d1`, `6ed4457`, `6d350c9`, `4d2df63`, `3363c31`,
+    docs `fbdfe89`).
+- Reste à creuser (par ordre de centralité, dans cette branche) : Socrate (18 renvois, déjà creusé en
+  branche parente — cherry-pick possible), Leibniz (12, idem), Anselme (11, 84 lignes — gain rapide).
 - Trous connus à ne pas perdre de vue :
-  - **Aristote** : les numéros Bekker de 7 citations et la phrase sur Hegel (point « substance
-    devenue sujet ») n'ont **pas** été vérifiés en ligne ; audit `philo-verify` à faire.
-  - `verify_links.py --bidirectional` signale **40 retours manquants**, tous antérieurs au
-    2026-09-19 (surtout `E_Concepts/` et `B_Disciplines/` citant Kant, Rousseau, Schopenhauer,
-    Epicure…). Chantier ouvert, non bloquant.
+  - **Aristote** : les numéros Bekker de 7 citations et la phrase sur Hegel (« substance devenue
+    sujet ») n'ont **pas** été vérifiés en ligne ; audit `philo-verify` à faire.
+  - `verify_links.py --bidirectional` signale des retours manquants côté hubs `E_Concepts/` et
+    `B_Disciplines/` (vivier des fiches courtes). Chantier ouvert, non bloquant.
+  - 5 corrections factuelles notées dans le batch du 2026-09-20 (détails dans `TODO.md`) — décès
+    Montaigne, naissance Sartre, Manchester vs Wuppertal (Wittgenstein), œuvre fictive supprimée,
+    Berlin/Mill (liberté positive/négative).
+
+## Cadence de batches (depuis 2026-09-20)
+
+L'orchestration tourne en **batches** plutôt qu'en continu. Pattern observé :
+
+- **Une session orchestrateur `mavis`** = un **worktree jetable** (branche `feat/auto-YYYYMMDD-<hash>`)
+  + **N workers en parallèle** (typiquement 5) qui creusent chacun une fiche.
+- Chaque worker :
+  1. Lit sa cible + le gabarit (`_TEMPLATE.md`) + `PLAN.md` (protocole) ;
+  2. Creuse la fiche (12-13 idées clés, `## Postérité / Héritage`, `## Hubs`, `## Concepts`,
+     citations sourcées) ;
+  3. `verify_links.py` puis `verify_links.py --bidirectional <sa fiche>` ;
+  4. Commit en français avec chiffres.
+  - **Strict out-of-scope worker** : ne modifie **que** sa fiche cible ; ne touche **jamais**
+    `TODO.md`/`PLAN.md`/hubs ; ne crée aucune fiche.
+- L'orchestrateur fait **un seul commit docs** à la fin (consolidation `TODO.md` + `PLAN.md`) pour
+  éviter les conflits entre N docs en parallèle.
+- À la fin : fermer le worktree (`git worktree remove`) ; la branche reste en refs git, à merger
+  sur `main` quand voulu.
+
+**Pourquoi ce pattern** : le sequential bottleneck de `verify_links.py` + le risque de conflits git
+sur des hubs partagés favorisent la séparation worker/parent. Les 5 commits sont linéaires sur la
+branche, le commit docs vient en dernier.
+
+**Limites** : un worker qui rate son commit laisse un trou dans la branche ; les retours
+bidirectionnels sont omis pour éviter les conflits inter-workers (à poser dans un commit de cleanup
+ultérieur si besoin).
 
 ## Commit
 
