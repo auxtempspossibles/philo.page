@@ -5,20 +5,34 @@
 > La façon de vérifier les faits et de chercher en ligne : [`VERIFICATION.md`](./VERIFICATION.md).
 > Point d'entrée pour un agent qui reprend le vault : [`AGENTS.md`](./AGENTS.md).
 
-## État (2026-09-19)
+## État (2026-09-20)
 
 - **Phases 1 → 7 : faites** — liens transversaux, 7 fiches-matières, œuvre fondatrices,
   traditions non-occidentales, réintégration de `wiki/`, 11 fiches de courant, enrichissement.
 - **Homogénéisation par batches (1 → 5) : faite** — les fiches courtes ont reçu `## Hubs` +
   `## Concepts associés`, format `C_Philosophes/Kant.md`.
-- **Creusements en profondeur (nouveau chantier, 2026-09-19)** :
-  - **Platon** : 109 → 126 lignes (idées clés, `## Postérité / Héritage`, citations sourcées).
-  - **Aristote** : 80 → 141 lignes, commit `0824f58` (13 idées clés, postérité, 11 citations
-    sourcées, 19 liens typés penseur↔penseur + lien de période, réciproque posée pour `Epicurisme`).
-  - **Kant** : 83 → 94 lignes, commit `a8f2e26` (section `## Postérité / Héritage`, 2 idées clés [jugés synthétiques *a priori*, idées de la raison], biographie enrichie, 5 citations sourcées [AK V, 126 ; AK IV, §42/§43 ; épigramme KrP 2e édition, AK V, 13]).
-  - **Hume** : 87 → 105 lignes, commit `48fb191` (13 idées clés, section `## Postérité / Héritage`, 4 citations sourcées [T 1.1.1.7 ; T 2.3.3.4 SBN 415 ; T 3.1.1.27 SBN 469-70 ; EHU §12]).
-  - **Hegel** : 90 → 120 lignes, commit `2e8b095` (13 idées clés, section `## Postérité / Héritage`, 5 citations sourcées [HW 7:24 ; PhG §17-18, §20 ; Leçons phil. histoire]).
-  - **Karl Marx** : 89 → 114 lignes, commit `2383b5a` (13 idées clés, section `## Postérité / Héritage`, 4 citations sourcées [MEW 3, S.5-7 ; MEW 1, S.378 ; MEW 23, S.788 ; Manifeste 1848]).
+- **Creusements en profondeur (nouveau chantier, 2026-09-19 → 2026-09-20)** :
+  - **Platon** : 109 → 126 lignes.
+  - **Aristote** : 80 → 141 lignes, `0824f58`.
+  - **Kant** : 83 → 94 lignes, `a8f2e26`.
+  - **Hume** : 87 → 105 lignes, `48fb191`.
+  - **Hegel** : 90 → 120 lignes, `2e8b095`.
+  - **Karl Marx** : 89 → 114 lignes, `2383b5a`.
+  - **Heidegger** : 90 → 104 lignes, `9108a2c`.
+  - **Nietzsche** : 91 → 107 lignes, `b2cbb0f`.
+  - **Augustin** : 100 → 107 lignes, `0b8fa43`.
+  - **Thomas Hobbes** : 64 → 84 lignes, `36cf73d`.
+  - **Husserl** : 53 → 87 lignes, `d74231f`.
+  - **John Locke** : 65 → 76 lignes, `9873645`.
+  - **Kierkegaard** : 65 → 81 lignes, `7fb249a`.
+  - **Thomas d'Aquin** : 87 → 98 lignes, `e0c2b1e`.
+  - **Rousseau** : 118 → 103 lignes (nettoyage + enrichissement).
+  - **Spinoza** : 99 → 83 lignes (nettoyage + enrichissement).
+  - **Leibniz** : 100 → 130 lignes, `6028694`.
+  - **Anselme** : 84 → 122 lignes, `227a1e7`.
+  - **Voltaire** : 90 → 120 lignes, `bdf4b75`.
+  - **Épicure** : 63 → 102 lignes, `eae354a`.
+  - **Érasme** : 14 → 90 lignes, `5659092`.
 
 ## Chantier en cours — « un philosophe à la fois »
 
@@ -38,34 +52,47 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 > **sous-estime fortement** — Kant passe de 40 à 28 selon la méthode, et l'ordre de la file change.
 > Utiliser le script, pas une improvisation.
 
-### File d'attente (mesurée le 2026-09-19)
+### File d'attente (mesurée le 2026-09-20, batch 5 agents)
 
 | # | Fiche | Renvois | Lignes | Statut |
 |---|---|---|---|---|
 | 1 | `Kant` | 40 | 94 | ✅ `a8f2e26` |
 | 2 | `Aristote` | 40 | 141 | ✅ `0824f58` |
-| 3 | `Descartes` | 39 | 106 | ⬜ (fiche déjà épaisse) |
-| 4 | `Platon` | 35 | 126 | ✅ creusé (109→126) |
+| 3 | `Descartes` | 39 | 106 | ⬜ (fiche déjà épaisse, ≥90) |
+| 4 | `Platon` | 35 | 126 | ✅ `creusé` |
 | 5 | `Hegel` | 32 | 120 | ✅ `2e8b095` |
 | 6 | `Hume` | 30 | 105 | ✅ `48fb191` |
 | 7 | `Karl_Marx` | 29 | 114 | ✅ `2383b5a` |
 | 8 | `Heidegger` | 25 | 104 | ✅ `9108a2c` |
 | 9 | `Nietzsche` | 25 | 107 | ✅ `b2cbb0f` |
-| 10 | `Thomas_Hobbes` | 18 | 84 | ✅ `36cf73d` |
-| 11 | `Augustin_d_Hippone` | 21 | 107 | ✅ `0b8fa43` |
-| 12 | `Jean_Jacques_Rousseau` | 21 | 118 | ⬜ |
-| 12 | `Spinoza` | 20 | 99 | ⬜ |
+| 10 | `Augustin_d_Hippone` | 21 | 107 | ✅ `0b8fa43` |
+| 11 | `Jean_Jacques_Rousseau` | 21 | 118 | ✅ (2026-09-20) |
+| 12 | `Spinoza` | 20 | 83 | ✅ (2026-09-20) |
 | 13 | `Socrate` | 19 | 100 | ⬜ |
-| 14 | `Thomas_Hobbes` | 18 | **64** | ⬜ le plus court des centraux |
-| 15 | `Thomas_d_Aquin` | 18 | 87 | ⬜ |
-| 16 | `Husserl` | 15 | 87 | ✅ `d74231f` |
-| 17 | `John_Locke` | 13 | 76 | ✅ `9873645` |
-| 18 | `Soren_Kierkegaard` | 13 | 81 | ✅ `7fb249a` |
-| 19 | `Thomas_d_Aquin` | 18 | 98 | ✅ `e0c2b1e` |
+| 14 | `Thomas_Hobbes` | 18 | 84 | ✅ `36cf73d` |
+| 15 | `Thomas_d_Aquin` | 18 | 98 | ✅ `e0c2b1e` |
+| 16 | `Sartre` | 18 | 96 | ✅ (2026-09-20) |
+| 17 | `Husserl` | 15 | 87 | ✅ `d74231f` |
+| 18 | `Comte` | 15 | 93 | ✅ (2026-09-20) |
+| 19 | `Montaigne` | 15 | 97 | ✅ (2026-09-20) |
+| 20 | `John_Locke` | 13 | 76 | ✅ `9873645` |
+| 21 | `Soren_Kierkegaard` | 13 | 81 | ✅ `7fb249a` |
+| 22 | `Leibniz` | 12 | 130 | ✅ `6028694` |
+| 23 | `John_Stuart_Mill` | 12 | 95 | ✅ (2026-09-20) |
+| 24 | `Anselme_de_Cantorbery` | 11 | 122 | ✅ `227a1e7` |
+| 25 | `Wittgenstein` | 11 | 65 | ✅ (2026-09-20) |
+| 26 | `Voltaire` | 10 | 120 | ✅ `bdf4b75` |
+| 27 | `Montesquieu` | 10 | 91 | ⬜ |
+| 28 | `Pascal` | 10 | 94 | ⬜ |
+| 29 | `Erasme` | 10 | 90 | ✅ `5659092` |
+| 30 | `Foucault` | 9 | 59 | ⬜ |
+| 31 | `Epicure` | 8 | 102 | ✅ `eae354a` |
 
-Les fiches à **moins de 70 lignes** (Hobbes, Husserl, Locke, Kierkegaard, Wittgenstein, Anselme)
-sont les gains les plus rapides ; les fiches à forte centralité et 85-100 lignes (Kant, Hume, Hegel,
-Marx) demandent un vrai travail de fond. Réinterroger le script avant chaque nouveau chantier.
+**Prochain batch candidates** (mesuré depuis rank_philosophes.py 2026-09-20) :
+`Socrate`, `Descartes`, `Montesquieu`, `Pascal`, `Foucault`, `Saint_Simon`, `Diderot`, `Petrarque`, `Friedrich_Engels`.
+
+> Descartes est déjà à 106 lignes — potentiellement skip ou creusement léger.
+> Réinterroger `python3 scripts/rank_philosophes.py --max-lines 100` avant chaque nouveau batch.
 
 ## Structure cible d'une fiche creusée
 
@@ -143,3 +170,9 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-20 | Creusement **John Locke** (65 → 76, `9873645`) : 12 idées clés (tabula rasa, critique idées innées, qualités premières/secondes, nominalisme, état de nature, droits naturels, loi naturelle, droit de résistance, tolérance, théorie perception, séparation pouvoirs), section `## Postérité / Héritage` (empirisme → Berkeley/Hume, libéralisme → Déclaration Indépendance 1776, Marx vs propriété), 2 citations sourcées (*Essay* I.1.2, *Second Treatise* §57 Nidditch) |
 | 2026-09-20 | Creusement **Kierkegaard** (65 → 81, `7fb249a`) : 12 idées clés (stades existence, saut foi, vertige liberté [SKS 4, 365], subjectivité=vérité [SKS 7, 186-187], paradoxe, individu singulier, communication indirecte, désespoir, critique hégélianisme), section `## Postérité / Héritage` (Heidegger/Sartre/Camus/Arendt/Jaspers/Marcel/Buber/Frankl/Tillich), 2 citations sourcées (SKS 4/365, SKS 7/186-187) |
 | 2026-09-20 | Creusement **Thomas d'Aquin** (87 → 98, `e0c2b1e`) : 12 idées clés (essence/existence, participation, causalité instrumentale, libre arbitre, connaissance), section `## Postérité / Héritage` (Vitoria/Suárez, droit naturel, Gilson/Maritain, Église), 5 citations ST I-II (q.1 a.8 ; q.76 a.1 ; q.2 a.1 ; q.91 a.2) ; correction attribution « foi/raison » → Jean-Paul II *Fides et ratio* 1998, pas Thomas |
+| 2026-09-20 | **Batch 5 agents** — Leibniz ✅ (100→130, `6028694`) · Anselme ✅ (84→122, `227a1e7`) · Voltaire ✅ (90→120, `bdf4b75`) · Epicure ✅ (63→102, `eae354a`) · Erasme ✅ (14→90, `5659092`) |
+| 2026-09-20 | Creusement **Leibniz** (100 → 130, `6028694`) : 13 idées clés (monades, harmonie préétablie, meilleur des mondes, calcul infinitésimal, identité indiscernables, vérités raison/fait, compossibilité, liberté/grâce), section `## Postérité / Héritage` (Wolff, Kant, Hume, Frege, Russell, Gödel), 6 citations sourcées (Discours §5/§8, Monadologie §1/§65/§78, Principes §7) |
+| 2026-09-20 | Creusement **Anselme** (84 → 122, `227a1e7`) : 13 idées clés (argument ontologique, fides quaerens intellectum, Gaunilon, Trinité, péché originel, satisfaction vicaire), section `## Postérité / Héritage` (Thomas, Descartes, Hegel, Kant, Gödel, Plantinga), 6 citations sourcées (Proslogion ch.2/4, De lib. arb. ch.1, De veritate ch.2, Cur Deus homo I ch.4, Monologion ch.1) ; correction : « Tu nous as créés pour toi » → Augustin, pas Anselme |
+| 2026-09-20 | Creusement **Voltaire** (90 → 120, `bdf4b75`) : 13 idées clés (candide, optimisme, tolérance, déisme, prose comme arme, progrès), section `## Postérité / Héritage` (Lumières, Comte, laïcité, Hegel/Taine, Nietzsche, Berlin), 9 citations (Candide I/XXX, Dict. « Fanatisme ») ; correction liens Hume/Locke/Bayle inexistants |
+| 2026-09-20 | Creusement **Épicure** (63 → 102, `eae354a`) : 12 idées clés (tétrapharmakos, clinamen, ataraxie, aponie, plaisirs stabiques, amitié, canonique), section `## Postérité / Héritage` (Lucrèce, Gassendi, Bentham/Mill, Marx, Nietzsche), 4 citations sourcées (DK 135 ×2, Sent. Vat. 25/78) |
+| 2026-09-20 | Creusement **Érasme** (14 → 90, `5659092`) : refonte complète — 13 idées clés (philosophia Christi, ironie, édition critique, tolérance, pacifisme), section `## Postérité / Héritage` (érasmisme, Luther, Lumières, Montaigne, Gide, Zweig), 4 citations (2 sourcées Adagia/Enchiridion, 2 non vérifiées), correction : « homo homini lupus » → proverbe Érasme, pas Hobbes |
