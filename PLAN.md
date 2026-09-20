@@ -50,7 +50,7 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 6 | `Hume` | 30 | 105 | ✅ `48fb191` |
 | 7 | `Karl_Marx` | 29 | 114 | ✅ `2383b5a` |
 | 8 | `Heidegger` | 25 | 104 | ✅ `9108a2c` |
-| 9 | `Nietzsche` | 25 | 91 | ⬜ |
+| 9 | `Nietzsche` | 25 | 107 | ✅ `b2cbb0f` |
 | 10 | `Augustin_d_Hippone` | 21 | 100 | ⬜ |
 | 11 | `Jean_Jacques_Rousseau` | 21 | 118 | ⬜ |
 | 12 | `Spinoza` | 20 | 99 | ⬜ |
@@ -134,3 +134,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-20 | Creusement **Hegel** (90 → 120, `2e8b095`) : 13 idées clés, postérité, 5 citations sourcées |
 | 2026-09-20 | Creusement **Karl Marx** (89 → 114, `2383b5a`) : 13 idées clés, postérité, 4 citations sourcées |
 | 2026-09-20 | Creusement **Heidegger** (90 → 104, `9108a2c`) : 13 idées clés (Zuhandenheit, Verfallen, temporalité ekstatique), section `## Postérité / Héritage`, citations SZ §41/§50, GA 7, GA 9 vérifiées |
+| 2026-09-20 | Creusement **Nietzsche** (91 → 107, `b2cbb0f`) : 13 idées clés (Dionysos/Apollon, Umwertung, innocence du devenir, éternel retour comme critère), section `## Postérité / Héritage`, 6 citations KSA vérifiées (GD §8, Z Vorrede §4/§5, FW §341, EH KSA 6 S.258) |
