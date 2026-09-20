@@ -4,7 +4,7 @@
 - **Naissance :** 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
 - **Décès :** 12 février 1804, Königsberg
 - **Contexte historique :** Siècle des Lumières, révolution scientifique (Newton), montée de l'empirisme britannique, émergence des États-nations en Europe
-- **Formation / Parcours :** Étudie la théologie, la physique et les mathématiques à l'université de Königsberg. Devient professeur privé (Hauslehrer) pendant 8 ans. Habilité à Königsberg en 1755. Professeur ordinaire de logique et métaphysique à partir de 1770. Vie solitaire et régulière, célèbre pour ses promenades horaires (les citoyens de Königsberg règlent leur montre sur sa sortie).
+- **Formation / Parcours :** Étudie la théologie, la physique et les mathématiques à l'université de Königsberg. Devient professeur privé (Hauslehrer) pendant 8 ans. Habilité à Königsberg en 1755. Professeur ordinaire de logique et métaphysique à partir de 1770. Il donne pendant **53 ans des leçons de géographie** très suivies (célèbres, publiées après sa mort). Vie solitaire et régulière, célèbre pour ses promenades horaires (les citoyens de Königsberg règlent leur montre sur sa sortie). Sa **Querelle des philosophes** (1798), à propos de sa religion, le voit opposé à Fichte et à la censure prussienne ; il laisse inacheée son **Opus Postumum**.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -27,6 +27,8 @@
 8. **Les postulats de la raison pratique** — Liberté, immortalité de l'âme, existence de Dieu : ce ne sont pas des connaissances théoriques mais des « postulats pratiques » nécessaires pour agir moralement.
 9. **Jugement réfléchissant et finalité** — Dans la [[B_Disciplines/Esthetique/Esthetique|Critique de la faculté de juger]], Kant distingue le jugement déterminant (subsomption sous une loi) et le jugement réfléchissant (recherche d'une loi pour le particulier). La finalité sans but caractérise le jugement esthétique et biologique.
 10. **Projet de paix perpétuelle** — La paix durable suppose une fédération d'États républicains soumis au droit, le respect des droits de l'homme et l'hospitalité cosmopolitique entre les peuples.
+11. **Jugés synthétiques *a priori*** — Kant distingue les jugements analytiques (le prédicat est contenu dans le sujet) et synthétiques (il ajoute quelque chose). La question centrale de la *Critique de la Raison pure* : comment les **jugés synthétiques *a priori*** (mathématiques, métaphysique) sont-ils possibles ? C'est le cœur de la « deduction transcendantale ».
+12. **Les idées de la raison** — Âme, monde (cosmos) et Dieu sont des **idations rationnelles** : elles ne correspondent à aucune experience possible mais guident la connaissance comme objets **régulateurs**. On ne peut pas *connaître* (théorique), seulement *penser* (noumène).
 
 ## Courant / École philosophique
 - **Idéalisme critique** ou **philosophie critique**
@@ -34,16 +36,24 @@
 - **Déontologie** (éthique du devoir)
 - Philosophe central de la [[04_Modernite/periode|Modernité]] philosophique
 
+## Postérité / Héritage
+- **Idéalisme allemand** : Fichte, Schelling et surtout **Hegel** tentent de dépasser la distinction phénomènes/noumènes — Hegel reproche à Kant de parler des « choses en soi » sans pouvoir les penser.
+- **Néokantianisme** (XIXe-XXe) : retour à la « question : comment une science est-elle possible ? » — **école de Marbourg** (**Hermann Cohen**, **Paul Natorp**) et **école du Sud-Ouest** (**Wilhelm Windelband**, **Heinrick Rickert**) ; relance la philosophie comme « théorie du savoir scientifique » (Helmholtz).
+- **Phenoménologie** : **Husserl** hérite de la question des conditions de l'expérience et de l'a priori.
+- **Philosophie politique contemporaine** : **Rawls** réactive l'universalisation de l'impératif catégorique dans *Un monde juste* ; **Habermas** développe le projet de *Paaz perpétuelle* (droit cosmopolitique, démocratie libérale).
+- **Déconstruction** : **Derrida** interroge « aux fins de la philosophie » les limites du sujet kantien.
+- **Éthique contemporaine** : référence fondatrice de la **déontologie** et des débats sur le devoir, les obligations et l'impératif catégorique.
+
 ## Influences
 - **À l'influence de :** Leibniz (monades, principe de raison suffisante), Newton (physique), [[C_Philosophes/Hume|Hume]] (qui le « réveille du sommeil dogmatique »), [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]] (conscience morale et dignité du citoyen)
 - **Il a influencé :** Fichte, Schelling, Hegel (idéalisme allemand), Husserl (phénoménologie), [[C_Philosophes/Heidegger|Heidegger]] (herméneutique de la facticité), Rawls (philosophie politique), la philosophie analytique
 
 ## Citations marquantes
-> « Deux choses remplissent l'âme d'un respect toujours nouveau : le ciel étoilé au-dessus de moi, et la loi morale en moi. » — Critique de la Raison pratique
-> « Agis seulement selon la maxime grâce à laquelle tu peux vouloir en même temps qu'elle devienne loi universelle. » — Fondements de la Métaphysique des Mœurs
-> « Traite l'humanité, aussi bien dans ta personne que dans celle d'autrui, toujours comme une fin, jamais seulement comme un moyen. » — Fondements de la Métaphysique des Mœurs
-> « La raison a une manière singulière de se perdre elle-même : dès qu'elle a construit un système, elle se laisse séduire par des illusions. » — Critique de la Raison pure
-> « Sage, fais-toi connaître ! » — devise personnelle
+> « Deux choses remplissent l'âme d'un respect toujours nouveau : le ciel étoilé au-dessus de moi, et la loi morale en moi. » — **Critique de la Raison pratique**, conclusion (AK V, 126)
+> « Agis seulement selon la maxime grâce à laquelle tu peux vouloir en même temps qu'elle devienne loi universelle. » — **Fondements de la Métaphysique des Mœurs**, 2e formule de l'impératif catégorique (AK IV, §42)
+> « Traite l'humanité, aussi bien dans ta personne que dans celle d'autrui, toujours comme une fin, jamais seulement comme un moyen. » — **Fondements de la Métaphysique des Mœurs**, 3e formule (AK IV, §43)
+> « La raison a une manière singulière de se perdre elle-même : dès qu'elle a construit un système, elle se laisse séduire par des illusions. » — *paraphrase* de la Dialectique transcendantale (KrB, B xvi), à ne pas lire comme citation textuelle
+> « Sage, fais-toi connaître ! » — **épigramme** de la préface de la 2e édition de la *Critique de la Raison pratique* (AK V, 13)
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Hume|Hume]]** — Kant dit avoir été « réveillé de son sommeil dogmatique » par la lecture de Hume. Répond au scepticisme empiriste en montrant que certaines connaissances sont a priori.
@@ -80,4 +90,5 @@
 
 ---
 *Créée le : 2026-07-25*
+*Enrichie le : 2026-09-19 (creusement « un philosophe à la fois » : section **Postérité / Héritage**, 2 idées clés [jugés synthétiques *a priori*, idées de la raison], references Stephanus/Bekker des citations)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
