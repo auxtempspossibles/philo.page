@@ -32,6 +32,9 @@
 8. **Vérité comme dévoilement (*aléthéia*)** — Contre la vérité comme adéquation propositionnelle, Heidegger retrouve le sens grec de l'oubli déchiré : la vérité est un événement de dévoilement dans lequel l'être se donne, tout en maintenant le voile du mystère.
 9. **Le *Gestell*** — Dans l'ère moderne, la technique ne se réduit pas aux machines ; elle est un mode de dévoilement (*Bestellen*) qui commande la nature et l'homme comme fonds (*Bestand*) disponible et calculable.
 10. **L'*Ereignis*** — Au tournant (*Kehre*), Heidegger pense l'appropriation réciproque de l'être et de l'Homme dans un événement qui donne l'être tout en retirant la présence. La pensée devient alors écoute poétique et méditative du langage de l'être.
+11. **L'être-maniable (*Zuhandenheit*) et l'être-devant-les-yeux (*Vorhandenheit*)** — L'outil en usage se dévoile comme *Zuhandenheit* (maniable, à-portée-de-main) ; c'est seulement en cas de rupture ou de dysfonctionnement qu'il devient *Vorhandenheit* (objet théorique, devant les yeux). Cette distinction renverse la posture objectivante classique et montre que la connais­sance théorétique n'est qu'un mode dérivé du rapport au monde.
+12. **La quotidienneté et la chute (*Verfallen*)** — Le Dasein tombe dans le *Man* (on) par trois tendances : le *Gerede* (bavardage), la *Neugier* (curiosité), l'*Zweideutigkeit* (ambiguïté). Cette chute n'est pas une erreur morale mais la structure même du quotidien, que l'angoisse vient révéler comme facticité.
+13. **La temporalité ekstatique** — Le Dasein n'a pas un temps que l'on mesure ; il *est* le temps en tant qu'il s'écarte (*ek-stasis*) de lui-même comme être-été (répétition), être-présent (instant) et être-en-avance (anticipation). C'est à partir de cette temporalité ekstatique que se structure l'analytique du Dasein.
 
 ## Courant / École philosophique
 - Ontologie fondamentale
@@ -42,15 +45,26 @@
 
 ## Influences
 - **À l'influence de :** [[C_Philosophes/Husserl|Husserl]] (phénoménologie), [[C_Philosophes/Aristote|Aristote]] (ontologie, *praxis* et *phronèsis*), [[C_Philosophes/Kant|Kant]] (imagination transcendantale), la tradition métaphysique grecque, la mystique rhénane, [[C_Philosophes/Augustin_d_Hippone|Augustin]] (intériorité et *tempus*).
-- **Il a influencé :** [[C_Philosophes/Sartre|Sartre]], Hannah Arendt, la déconstruction (Derrida), la théologie dialectique (Bultmann), l'herméneutique (Gadamer), la psychiatrie existentielle (Binswanger), la pensée écologique et la critique des technologies contemporaines.
+- **Il a influencé :** [[C_Philosophes/Sartre|Sartre]], Hannah Arendt, la déconstruction (Derrida), la théologie dialectique (Bultmann), l'herméneutique (Gadamer), la psychiatrie existentielle (Binswanger), la pensée de la technique et la critique de la modernité.
+
+## Postérité / Héritage
+Heidegger a été l'une des influences les plus durables de la philosophie du XXe siècle, dans des directions souvent contradictoires :
+
+- **Herméneutique et méthodologie** : Hans-Georg Gadamer (*Vérité et Méthode*, 1960) systématise l'herméneutique philosophique à partir de la circularité de la compréhension ; Paul Ricoeur intègre l'herméneutique heideggérienne à une philosophie du langage et du récit.
+- **Déconstruction et post-structuralisme** : Jacques Derrida radicalise le motif de la différence et de l'effacement de la présence, mais prend ses distances avec l'ontologie heideggérienne de l'*Ereignis* ; Jean-François Lyotard, Deleuze et Foucault prolongent chacun la critique de la métaphysique.
+- **Phénoménologie** : Emmanuel Lévinas reproche à Heidegger son impasse politique et son oubli de l'autre visage ; Merleau-Ponty prolonge la chair et la perception en dialogue constant avec lui.
+- **Anthropologie et politique** : Hannah Arendt (condition humaine, totalitarisme, *vita activa*), Leo Strauss (relecture critique de la métaphysique politique), Leo Löwith (critique de la philosophie de l'histoire).
+- **Psychanalyse et technique** : Lacan se réclame de la distinction ontologique pour repenser le sujet ; Bernard Stiegler développe une pharmaco-anthropologie de la technique à partir de l'*Ereignis*.
+- **Théologie** : Rudolf Bultmann (démythisation du Nouveau Testament), Jean Beaufret (qui suscita la *Lettre sur l'humanisme*), Emmanuel Martineau.
+- **Pensée contemporaine** : Richard Rorty (pragmatisme et critique de la métaphysique), Gianni Vattimo (pensée faible, nihilisme chrétien), la deep ecology (Arne Næss), la philosophie du *care*.
 
 ## Citations marquantes
-> « L'être est le plus proche de nous, et pourtant il nous échappe. »
-> « L'homme est un être-pour-la-mort. »
-> « L'être du *Dasein* est le souci. » — *Être et Temps*, § 41
-> « La mort est la possibilité de l'impossibilité de l'existence. » — *Être et Temps*, § 50
-> « Où le danger croît, croît aussi ce qui sauve. » — *Question de la technique*
-> « La langue est la maison de l'être. » — *Lettre sur l'humanisme*
+> « L'être est le plus proche de nous, et pourtant il nous échappe. » *(attribué, source non vérifiée)*
+> « L'homme est un être-pour-la-mort. » *(attribué)*
+> « L'être du *Dasein* est le souci. » — *Sein und Zeit*, § 41 (SZ §41, S. 191–192 : *« Das Sein des Daseins ist die Sorge »*)
+> « La mort est la possibilité de l'impossibilité de l'existence. » — *Sein und Zeit*, § 50 (SZ §50, S. 258 : *« Der Tod ist die Möglichkeit der äußersten Befähigung des Daseins »*)
+> « Où croît le danger, croît aussi ce qui sauve. » — Hölderlin, *Patmos* IV, 2, v. 227 ; intégré par Heidegger dans *Die Frage nach der Technik* (GA 7, S. 36)
+> « La langue est la maison de l'être. » — *Brief über den Humanismus* (GA 9, S. 342 : *« Die Sprache ist das Haus des Seins »*)
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Husserl|Husserl]]** : Son maître, dont il radicalise la phénoménologie pour passer de la conscience intentionnelle à l'interrogation de l'Être.
