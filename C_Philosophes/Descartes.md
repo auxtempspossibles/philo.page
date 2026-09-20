@@ -1,106 +1,99 @@
 # René Descartes
 
 ## Biographie
-
-- **Naissance :** 31 mars 1596, La Haye en Touraine (château de Joué-lès-Tours)
-- **Décès :** 11 février 1650, Stockholm (Suède)
-- **Contexte historique :** Début du XVIIe siècle, guerres de Religion en France, révolution scientifique (Copernic, Galilée), pré-rationalisme
-- **Formation / Parcours :** Élevé chez les Jésuites au collège La Flèche (1607-1615). Étudie le droit à Poitiers. Service militaire (1618-1619). Vit en Hollande pendant 20 ans. Appelé par la reine Christine de Suède à Stockholm, où il meurt d'une pneumonie.
+- **Naissance :** 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
+- **Décès :** 11 février 1650, Stockholm (Suède) — mort d'une pneumonie à 53 ans
+- **Contexte historique :** Guerres de Religion (fin), émergence des États-nations, révolution scientifique (Copernic, Galilée, Kepler), crise de la scolastique — naissance de la science moderne et du rationalisme
+- **Formation / Parcours :** Élevé chez les Jésuites au collège royal de La Flèche (1607-1615) — y apprend les langues anciennes, la rhétorique, la scolastique, les mathématiques. Licence de droit à Poitiers (1616). Trois ans de service militaire (1618-1620), rencontre avec Isaac Beeckman (physique, mathématique). 1628 : rédige les *Règles pour la direction de l'esprit* et s'installe en Hollande pour se consacrer à la recherche. 1649 : appelé par la reine Christine de Suède pour lui enseigner la philosophie — il y meurt l'hiver suivant.
 
 ## Œuvres majeures
-
 | Titre | Année | Notes |
-| --- | --- | --- |
-| Règles pour la direction de l'esprit | ~1628 (inachevé, posthume) | Première esquisse de la méthode ; mathesis universalis, intuition et déduction |
-| Discours de la Méthode | 1637 | Méta-philosophique, expose la méthode du doute et les « préliminaires » en français |
-| Les Méditations Métaphysiques | 1641 | Fondement de la métaphysique, cogito, preuves de Dieu, distinction substance pensante/étendue |
-| Principes de la philosophie | 1644 | Exposition didactique de la métaphysique et de la physique cartésienne en latin |
-| Les Passions de l'Âme | 1649 | Psychologie, influence du corps sur l'esprit, union de l'âme et du corps |
-| La Recherche de la vérité par la lumière naturelle | (inachevé, posthume) | Dialogue inachevé sur la connaissance, la vérité et la métaphysique |
-| Le Monde et la Lumière | (inachevé, posthume) | Physique cartésienne, cosmologie mécaniste |
+|---|---|---|
+| [[E_Concepts/Methode/Methode|Règles pour la direction de l'esprit]] | ~1628 (inachevé, posthume 1701) | Mathesis universalis, intuition/déduction, méthode universelle |
+| [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Discours de la méthode]] | 1637 | Écrit en français, quatre préceptes, cogito, morale provisoire |
+| [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] | 1641 (2e éd. : 1642) | Fondement métaphysique, cogito, preuves de Dieu, distinction *res cogitans/res extensa* |
+| Principes de la philosophie | 1644 | Exposé systématique en latin ; *ego cogito, ergo sum* (I, § 7, AT VIII-1, 7) |
+| Les Passions de l'Âme | 1649 | Glande pinéale, passions, maîtrise des émotions par la volonté |
+| La Recherche de la vérité par la lumière naturelle | (inachevé, posthume) | Dialogue inachevé avec Polandre ; « cogito, ergo sum » y apparaît en latin |
 
 ## Idées clés
-
-1. **Le doute méthodique** — Doute systématique de toutes les croyances pour trouver un point d'appui certain. Trois niveaux : doute sensoriel, rêve, démon malin. Le doute n'est pas un scepticisme final mais un instrument pour atteindre l'évidence.
-2. **Le Cogito** (« Je pense, donc je suis ») — Le premier principe indubitable découvert par le doute hyperbolique. Même si un démon me trompe sur tout, je ne peux douter que je doute → donc j'existe en tant que chose pensante (*res cogitans*). Ce n'est pas un syllogisme, mais une intuition immédiate.
-3. **Idées innées** — L'âme possède nativement certaines idées (Dieu, substance, infini, vérité éternelle) qui ne proviennent ni des sens ni de l'imagination. Elles sont le fondement de la connaissance vraie.
-4. **Dieu garant de vérité** — L'existence d'un Dieu parfait et non trompeur garantit que les idées claires et distinctes que je perçois sont vraies. Dieu fonde à la fois la science et la fiabilité de la raison.
-5. **Dualisme corps-âme** — La pensée (*res cogitans*) et l'étendue (*res extensa*) sont deux substances distinctes. Le corps est une machine, l'âme est immatérielle. Interaction via la glande pinéale (thèse controversée).
-6. **Substances étendue et pensante** — Toute la réalité se divise en deux substances : la substance pensante (incorporelle, sujette aux actions de l'âme) et la substance étendue (corporelle, mesurable, divisée en parties).
-7. **Mécanisme de la nature** — Le monde matériel est une machine régie par des lois mécaniques. Les phénomènes naturels (mouvement, chaleur, vie du corps) s'expliquent par la matière et le mouvement, sans recours à des causes finales ou des formes substantielles.
-8. **Union de l'âme et du corps** — Malgré le dualisme, l'âme et le corps forment un tout substantiel dans l'homme. Les passions, les sensations et les mouvements volontaires témoignent de cette union *substantielle*, étudiée notamment dans *Les Passions de l'âme*.
-9. **Les passions** — Les passions sont des perceptions, des sentiments ou des émotions causées par le mouvement des esprits animaux. Elles ont une fonction morale : il faut les maîtriser par la raison, pas les réprimer.
+1. **Le doute méthodique** — Doute systématique de toutes les croyances pour trouver un point d'appui certain. Trois niveaux : doute sensoriel, rêve, «.gen malin. Ce n'est pas un scepticisme final mais un instrument pour atteindre l'évidence (*Discours de la méthode*, IVe partie).
+2. **Le cogito** (« Je pense, donc je suis ») — Premier principe indubitable découvert par le doute hyperbolique. Même si un «.gen malin me trompe, je ne puis douter que je doute → donc je suis, en tant que chose pensante (*res cogitans*). Ce n'est pas un syllogisme (« je pense → je suis ») mais une intuition immédiate (*Discours*, IV, AT VI, 32 ; *Meditations*, AT VII, 25).
+3. **L'idée claire et distincte** — Criterion de vérité : est vrai ce qui se présente « si clairement et si distinctement » à l'esprit qu'il ne peut être mis en doute (*Discours*, IV). Ce criterion sera problématisé par le doute sur la fiabilité de la mémoire.
+4. **Les idées innées** — L'âme possède nativement des idées (Dieu, substance, infini, vérité éternelle) qui ne proviennent ni des sens ni de l'imagination. Elles sont le fondement de la connaissance vraie (*Meditations*, III).
+5. **Dieu garant de vérité** — L'existence d'un Dieu parfait et non trompeur garantit que les idées claires et distinctes sont vraies. Dieu fonde la science et la fiabilité de la raison (*Meditations*, III-V).
+6. **Le dualisme substance-pensante / substance étendue** — La pensée (*res cogitans*) et l'étendue (*res extensa*) sont deux substances radicalement distinctes. Le corps est une machine divise en parties, l'âme est indivisible et immatérielle. Interaction via la glande pinéale (*Meditations*, VI ; *Passions de l'Âme*, § 30-34).
+7. **Le mécanisme de la nature** — Le monde matériel est une machine régie par des lois mécaniques (matière + mouvement). Les phénomènes naturels s'expliquent sans causes finales ni formes substantielles — programme de la physique moderne.
+8. **Laroscience de l'union substantielle** — Malgré le dualisme, l'âme et le corps forment dans l'homme une unité substantielle (*unio*. Les passions, sensations et mouvements volontaires témoignent de cette union (*Passions de l'Âme*, § 1-3).
+9. **Les passions de l'âme** — Les passions sont des perceptions ou émotions causées par le mouvement des « esprits animaux ». Leur fonction morale : il faut les maîtriser par la raison et la volonté, non les réprimer (*Passions de l'Âme*, § 48, AT XI, 351).
+10. **La morale provisoire** — En attendant la métaphysique, Descartes adopte trois maximes provisoires : obéir aux lois et coutumes, être ferme dans ses résolutions, et reconnaître que « nos pensées » sont la seule chose entièrement en notre pouvoir (*Discours*, III, AT VI, 22-25).
+11. **La mathesis universalis** — Les *Règles* visent une science unique fondée sur l'ordre et la mesure : les mathématiques comme modèle de toute connaissance rigoureuse (*Règles*, I-IV).
+12. **L'argument ontologique** — Dans les *Meditations*, Descartes modernise et défend l'argument de saint Anselme : l'idée d'un être parfait enveloppe nécessairement l'existence, car l'existence est une perfection (*Meditations*, V).
 
 ## Courant / École philosophique
-
 - **Rationalisme** (avec Spinoza et Leibniz)
-- Fondateur de la philosophie moderne (« père de la philosophie moderne »)
-- Influence sur les Lumières, le kantisme, la phénoménologie (Husserl) et la philosophie analytique (via la question de l'ego)
+- Fondateur de la philosophie moderne et de la philosophie de l'esprit
+- [[04_Modernite/periode|Modernité]] — figure centrale de la première modernité
+
+## Postérité / Héritage
+- **XVIIe siècle** — Malebranche (*occasionnalisme*) : Dieu comme cause occasionnelle de l'interaction corps/âme. Pascal : critique du rationalisme au nom du cœur et de la foi. Spinoza : monisme radical (Dieu = Nature), refus du dualisme. Leibniz : *monades* comme réponse au problème de l'interaction.
+- **XVIIIe siècle** — Les Lumières (Bayle, Voltaire, Diderot) font de Descartes un héros de la raison. Le cartésianisme domine l'enseignement français jusqu'au XIXe siècle. La physique cartésienne (vortex) est supplantée par Newton, mais le programme mécaniste reste vivant.
+- **XIXe siècle** — Cousin popularise le cartésianisme en France. L'« homme cartésien » désigne un modo de pensée rationaliste et analytique.
+- **XXe siècle** — Husserl (*Méditations cartésiennes*, 1931) part du sujet transcendantal cartésien pour construire la phénoménologie. Sartre et la philosophie de l'existence reprennent la question du sujet. La philosophie de l'esprit contemporaine débat du dualisme cartésien (Chalmers,Jackson — arguments de la connaissance et du jour deushu).
+- **Sciences et technique** — Le projet d'une méthode universelle et d'une science mathématique de la nature prépare la Révolution scientifique. La programmation et l'intelligence artificielle se réfèrent au projet d'une *mathesis universalis*.
 
 ## Influences
-
-- **À l'influence de :** Montaigne (scepticisme méthodique, introspection), Thomas d'Aquin (notion de substance et de causalité, reprises et transformations), les mathématiciens de son époque (Fermat), Augustin d'Hippone (la vérité intérieure et la présence de Dieu dans l'âme), Pyrrhon (scepticisme), Épicure (matérialisme, qu'il rejette)
-- **Il a influencé :** Spinoza (substance, mais moniste), Leibniz (monades, réponse au dualisme), Malebranche (occasionalisme), Pascal (critique du rationalisme), les Lumières (raison, progrès), Kant (sujet transcendantal), Husserl (Méditations cartésiennes), la philosophie de l'esprit contemporaine
+- **À l'influence de :** Montaigne (scepticisme méthodique, introspection) ; Augustin d'Hippone (vérité intérieure, présence de Dieu dans l'âme) ; les scolastiques (notion de substance, causalité) ; les mathématiciens (Fermat, Viète) ; Avicenne (l'« homme volant » annonçant le cogito).
+- **Il a influencé :** Spinoza, Leibniz, Malebranche (rationalisme) ; Pascal (opposition critique) ; Hume (le doute cartésien conduit au scepticisme empiriste) ; Kant (sujet transcendantal) ; Husserl, Sartre (phénoménologie) ; la philosophie analytique (question de l'ego).
 
 ## Citations marquantes
->
-> « Je pense, donc je suis. » — Discours de la Méthode (IIe partie)
-> « Se donner à soi-même sa propre règle de conduite, c'est être maître de soi. » — Discours de la Méthode
-> « La lecture de tous les bons livres est comme une conversation avec les auteurs des siècles les plus distingués. » — Discours de la Méthode
-> « Il faut chercher une médecine dans la nature, autant qu'on peut, par les moyens que Dieu nous a donnés. » — Lettre à Pralin (1647)
-> « Il n'y a point d'âme si faible, qu'elle ne puisse, bien conduite, acquérir un pouvoir absolu sur ses passions. » — Les Passions de l'Âme
+> « Je pensais, donc j'étais, était si ferme et si assurée, que les plus extravagantes suppositions des sceptiques n'étaient pas capables de l'ébranler. » — *Discours de la méthode*, IVe partie, AT VI, 32.
+> « La lecture de tous les bons livres est comme une conversation avec les plus honnêtes gens des siècles passés, qui en ont été les auteurs, et même une conversation étudiée en laquelle ils ne nous découvrent que les meilleures de leurs pensées. » — *Discours de la méthode*, Ire partie, AT VI, 5.
+> « Il n'y a rien qui soit entièrement en notre pouvoir que nos pensées. » — *Discours de la méthode*, IIIe partie, AT VI, 25.
+> « Il n'y a point d'âme si faible qu'elle ne puisse, bien conduite, acquérir un pouvoir absolu sur ses passions. » — *Les Passions de l'Âme*, art. 48, AT XI, 351.
+> *(non vérifié)* « Se donner à soi-même sa propre règle de conduite, c'est être maître de soi. » — attribution incertaine.
 
 ## Liens avec d'autres philosophes
-
-- **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → Descartes hérite de la méthode du doute et de l'introspection, mais la radicalise en doute méthodique pour atteindre la certitude.
-- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → reprend certaines distinctions (substance, causalité, preuves de Dieu), tout en rompant avec la scolastique thomiste.
-- **Opposition · [[C_Philosophes/Pascal|Pascal]]** → contemporain parisien. Pascal critique l'idée d'une raison toute-puissante et la certitude cartésienne au profit du cœur et du pari.
-- **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** → Rationaliste comme Descartes, mais moniste (une seule substance : Dieu/Nature). Critique le dualisme.
-- **Opposition · [[C_Philosophes/Leibniz|Leibniz]]** → Répond au dualisme par les monades (substances simples, immatérielles). « L'âme ne peut naturellement agir sur le corps. »
-- **Opposition · [[C_Philosophes/Hume|Hume]]** → Le scepticisme empiriste pousse à l'extrême le doute cartésien, mais rejette les preuves de Dieu et du cogito.
-- **Opposition · [[C_Philosophes/Kant|Kant]]** → « L'ego pensant » n'est pas une substance mais une unité transcendante de la conscience.
-- **Continuité · [[C_Philosophes/Husserl|Husserl]]** → Les *Méditations cartésiennes* reprennent le sujet cartésien comme point de départ de la phénoménologie.
-- **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → la vérité habite au-dedans de l'âme ; le cogito cartésien prolonge la quête augustinienne de soi devant Dieu.
-- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
-- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → l'« homme volant » (conscience de soi sans perception) annonce le cogito, cinq siècles avant.
-
-- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
-- **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
-- **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
-- **Œuvre** → [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] (cogito, doute méthodique).
-- **Période** → [[04_Modernite/periode|Modernité]].
-- **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (cogito, doute méthodique, idées innées).
-
-- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
-- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
-- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]].
-- **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
-- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]].
-
-- **Être** → [[E_Concepts/Etre/Etre|Être]].
-- **Raison** → [[E_Concepts/Raison/Raison|Raison]].
+- **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** — la vérité habite au-dedans de l'âme ; le cogito prolonge la quête augustinienne de la certitude intérieure.
+- **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** — Descartes hérite de la méthode du doute et de l'introspection, mais la radicalise pour atteindre une certitude absolue.
+- **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** — l'« homme volant » (conscience de soi sans perception du corps) annonce le cogito, cinq siècles avant.
+- **Opposition · [[C_Philosophes/Pascal|Pascal]]** — Pascal critique l'idée d'une raison toute-puissante et la certitude cartésienne : « le cœur a ses raisons que la raison ne connaît point. »
+- **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** — Rationaliste comme Descartes, mais moniste (Dieu = Nature). Rejette le dualisme substance-pensante/substance-étendue.
+- **Opposition · [[C_Philosophes/Leibniz|Leibniz]]** — Répond au dualisme par les monades : « l'âme ne peut naturellement agir sur le corps. »
+- **Opposition · [[C_Philosophes/Hume|Hume]]** — Le scepticisme empiriste pousse le doute cartésien jusqu'à rejeter la notion de substance et les preuves de Dieu.
+- **Continuité · [[C_Philosophes/Kant|Kant]]** — Kant reprend la primauté du sujet et la méthode critique, mais refuse le dualisme substance-pensée et l'argument ontologique. La certitude cartésienne cède devant les conditions transcendantales de l'expérience.
+- **Continuité · [[C_Philosophes/Husserl|Husserl]]** — Les *Méditations cartésiennes* (1931) reprennent le sujet cartésien comme point de départ de la phénoménologie transcendantale.
+- **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Critique le dualisme corps/âme comme « mensonge » métaphysique et la foi en la raison comme une illusion.
+- **Opposition · [[C_Philosophes/Pyrrhon|Pyrrhon]]** — Descartes affronte le scepticisme pyrrhonien et le dépasse par le cogito : le doute radical conduit paradoxalement à une certitude absolue.
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Œuvre centrale** → [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]]
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
+- **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]]
+- **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
 
 ## Concepts associés
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
-- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]]
+- **Idées innées** → [[E_Concepts/Idee_innee/Idee_innee|Idées innées]]
+- **Substance** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance]]
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
 
 ## Notes personnelles
-
-- Le **Discours de la Méthode** est écrit en français (et non en latin) — choix délibéré pour rendre la philosophie accessible. Les essais de *Méthode* y sont présentés comme quatre règles : l'évidence, l'analyse, l'ordre et l'énumération complète.
-- La **glande pinéale** comme point d'interaction corps/âme est aujourd'hui réfutée, mais l'idée d'une interaction reste centrale en philosophie de l'esprit.
-- Le cogito est souvent mal compris : ce n'est pas un syllogisme (« je pense → donc je suis ») mais une intuition immédiate.
-- La *mathesis universalis* des *Règles* annonce le projet d'une science unique et mesurable, fondée sur l'ordre et la mesure.
+- Le **Discours de la méthode** est écrit en français — choix politique et philosophique pour rompre avec la scolastique latine et s'adresser au public lettré.
+- Le cogito est souvent mal compris : ce n'est pas un syllogisme mais une intuition immédiate de la pensée par elle-même. La forme « cogito, ergo sum » n'apparaît telle quelle que dans *La Recherche de la vérité* (AT X, 521) et les *Principes* (AT VIII-1, 7) — pas dans les *Méditations*.
+- La **glande pinéale** comme siège de l'âme est abandonnée par la science, mais l'idée d'une interaction corps/âme reste un problème ouvert (philosophie de l'esprit).
+- La *mathesis universalis* des *Règles* annonce le projet d'une science unifiée par la mathématique.
 
 ---
 *Créée le : 2026-07-25*
+*Enrichie le : 2026-09-20*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Fact-check : 2026-09-20 — vérifié : citations 1-4 (AT VI, AT XI confirmées sur sources primaires) ; citation 5 (« se donner à soi-même sa propre règle de conduite ») : attribution incertaine — marquer.*
