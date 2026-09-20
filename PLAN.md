@@ -51,8 +51,9 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 7 | `Karl_Marx` | 29 | 114 | ✅ `2383b5a` |
 | 8 | `Heidegger` | 25 | 104 | ✅ `9108a2c` |
 | 9 | `Nietzsche` | 25 | 107 | ✅ `b2cbb0f` |
-| 10 | `Augustin_d_Hippone` | 21 | 107 | ✅ `0b8fa43` |
-| 11 | `Jean_Jacques_Rousseau` | 21 | 118 | ⬜ |
+| 10 | `Thomas_Hobbes` | 18 | 84 | ✅ `36cf73d` |
+| 11 | `Augustin_d_Hippone` | 21 | 107 | ✅ `0b8fa43` |
+| 12 | `Jean_Jacques_Rousseau` | 21 | 118 | ⬜ |
 | 12 | `Spinoza` | 20 | 99 | ⬜ |
 | 13 | `Socrate` | 19 | 100 | ⬜ |
 | 14 | `Thomas_Hobbes` | 18 | **64** | ⬜ le plus court des centraux |
@@ -136,3 +137,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-20 | Creusement **Heidegger** (90 → 104, `9108a2c`) : 13 idées clés (Zuhandenheit, Verfallen, temporalité ekstatique), section `## Postérité / Héritage`, citations SZ §41/§50, GA 7, GA 9 vérifiées |
 | 2026-09-20 | Creusement **Nietzsche** (91 → 107, `b2cbb0f`) : 13 idées clés (Dionysos/Apollon, Umwertung, innocence du devenir, éternel retour comme critère), section `## Postérité / Héritage`, 6 citations KSA vérifiées (GD §8, Z Vorrede §4/§5, FW §341, EH KSA 6 S.258) |
 | 2026-09-20 | Creusement **Augustin** (100 → 107, `0b8fa43`) : 13 idées clés (ajoutées : Trinité comme analogie de l'âme, création ex nihilo/aevum vs tempus, herméneutique littéral/allégorique), postérité enrichie, 5 citations CSEL/CCSL sourcées (Conf. I 1,1 ; Conf. XI 26,33 ; Sol. II 1,1 ; De lib. arb. CCSL 29 ; In Io. ev. CCSL 36) |
+| 2026-09-20 | Creusement **Thomas Hobbes** (64 → 84, `36cf73d`) : refonte complète — 12 idées clés (matérialisme mécaniste, contrat mutuel, souveraineté absolue, loi du silence, corps artificiel), section `## Postérité / Héritage` (libéralisme, matérialisme, Kelsen, Hart, Schmitt, RI), 2 citations sourcées (Leviathan Part I Ch.XIII) ; correction critique : « homo homini lupus » ≠ Hobbes (proverbe Plaute/Érasme, Hobbes l'utilise dans dédicace *De Cive*) |
