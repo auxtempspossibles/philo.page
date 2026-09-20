@@ -59,7 +59,7 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 14 | `Thomas_Hobbes` | 18 | **64** | ⬜ le plus court des centraux |
 | 15 | `Thomas_d_Aquin` | 18 | 87 | ⬜ |
 | 16 | `Husserl` | 15 | 87 | ✅ `d74231f` |
-| 17 | `John_Locke` | 13 | 65 | ⬜ |
+| 17 | `John_Locke` | 13 | 76 | ✅ `9873645` |
 | 18 | `Soren_Kierkegaard` | 13 | 65 | ⬜ |
 
 Les fiches à **moins de 70 lignes** (Hobbes, Husserl, Locke, Kierkegaard, Wittgenstein, Anselme)
@@ -139,3 +139,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-20 | Creusement **Augustin** (100 → 107, `0b8fa43`) : 13 idées clés (ajoutées : Trinité comme analogie de l'âme, création ex nihilo/aevum vs tempus, herméneutique littéral/allégorique), postérité enrichie, 5 citations CSEL/CCSL sourcées (Conf. I 1,1 ; Conf. XI 26,33 ; Sol. II 1,1 ; De lib. arb. CCSL 29 ; In Io. ev. CCSL 36) |
 | 2026-09-20 | Creusement **Thomas Hobbes** (64 → 84, `36cf73d`) : refonte complète — 12 idées clés (matérialisme mécaniste, contrat mutuel, souveraineté absolue, loi du silence, corps artificiel), section `## Postérité / Héritage` (libéralisme, matérialisme, Kelsen, Hart, Schmitt, RI), 2 citations sourcées (Leviathan Part I Ch.XIII) ; correction critique : « homo homini lupus » ≠ Hobbes (proverbe Plaute/Érasme, Hobbes l'utilise dans dédicace *De Cive*) |
 | 2026-09-20 | Creusement **Husserl** (53 → 87, `d74231f`) : refonte complète — 12 idées clés (noèse-noème, réduction transcendantale, epochè, Lebenswelt, intersubjectivité transcendantale, temporalité immanente, antipsychologisme), section `## Postérité / Héritage` (Heidegger/Sartre/Merleau-Ponty/Lévinas, Gadamer/Ricoeur, philosophie de l'esprit), 3 citations sourcées (Hua XIX/1 S.10, Hua 3/177, Hua 3/1 §24) ; correction critique : « consciousness is always consciousness of something » = Brentano 1874, pas Husserl |
+| 2026-09-20 | Creusement **John Locke** (65 → 76, `9873645`) : 12 idées clés (tabula rasa, critique idées innées, qualités premières/secondes, nominalisme, état de nature, droits naturels, loi naturelle, droit de résistance, tolérance, théorie perception, séparation pouvoirs), section `## Postérité / Héritage` (empirisme → Berkeley/Hume, libéralisme → Déclaration Indépendance 1776, Marx vs propriété), 2 citations sourcées (*Essay* I.1.2, *Second Treatise* §57 Nidditch) |
