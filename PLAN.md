@@ -58,7 +58,7 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 13 | `Socrate` | 19 | 100 | ⬜ |
 | 14 | `Thomas_Hobbes` | 18 | **64** | ⬜ le plus court des centraux |
 | 15 | `Thomas_d_Aquin` | 18 | 87 | ⬜ |
-| 16 | `Husserl` | 15 | **53** | ⬜ le plus court du vault parmi les centraux |
+| 16 | `Husserl` | 15 | 87 | ✅ `d74231f` |
 | 17 | `John_Locke` | 13 | 65 | ⬜ |
 | 18 | `Soren_Kierkegaard` | 13 | 65 | ⬜ |
 
@@ -138,3 +138,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-20 | Creusement **Nietzsche** (91 → 107, `b2cbb0f`) : 13 idées clés (Dionysos/Apollon, Umwertung, innocence du devenir, éternel retour comme critère), section `## Postérité / Héritage`, 6 citations KSA vérifiées (GD §8, Z Vorrede §4/§5, FW §341, EH KSA 6 S.258) |
 | 2026-09-20 | Creusement **Augustin** (100 → 107, `0b8fa43`) : 13 idées clés (ajoutées : Trinité comme analogie de l'âme, création ex nihilo/aevum vs tempus, herméneutique littéral/allégorique), postérité enrichie, 5 citations CSEL/CCSL sourcées (Conf. I 1,1 ; Conf. XI 26,33 ; Sol. II 1,1 ; De lib. arb. CCSL 29 ; In Io. ev. CCSL 36) |
 | 2026-09-20 | Creusement **Thomas Hobbes** (64 → 84, `36cf73d`) : refonte complète — 12 idées clés (matérialisme mécaniste, contrat mutuel, souveraineté absolue, loi du silence, corps artificiel), section `## Postérité / Héritage` (libéralisme, matérialisme, Kelsen, Hart, Schmitt, RI), 2 citations sourcées (Leviathan Part I Ch.XIII) ; correction critique : « homo homini lupus » ≠ Hobbes (proverbe Plaute/Érasme, Hobbes l'utilise dans dédicace *De Cive*) |
+| 2026-09-20 | Creusement **Husserl** (53 → 87, `d74231f`) : refonte complète — 12 idées clés (noèse-noème, réduction transcendantale, epochè, Lebenswelt, intersubjectivité transcendantale, temporalité immanente, antipsychologisme), section `## Postérité / Héritage` (Heidegger/Sartre/Merleau-Ponty/Lévinas, Gadamer/Ricoeur, philosophie de l'esprit), 3 citations sourcées (Hua XIX/1 S.10, Hua 3/177, Hua 3/1 §24) ; correction critique : « consciousness is always consciousness of something » = Brentano 1874, pas Husserl |
