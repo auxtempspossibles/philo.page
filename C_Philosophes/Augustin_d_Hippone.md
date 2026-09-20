@@ -17,16 +17,19 @@
 | *De la doctrine chrétienne* (*De doctrina christiana*) | 396–426 | Herméneutique biblique, théorie du signe (*signum*) et distinction signe/chose signifiée |
 
 ## Idées clés
-1. **Le temps comme distension de l'âme** — Le passé n'est plus, le futur pas encore, le présent sans étendue : le temps n'existe que dans l'âme qui se souvient, attend et s'attentionne (*distentio animi*, *Confessions* XI). Cette analyse phénoménologique du temps avant la lettre influencera Husserl et Heidegger.
+1. **Le temps comme distension de l'âme** — Le passé n'est plus, le futur pas encore, le présent sans étendue : le temps n'existe que dans l'âme qui se souvient, attend et s'attentionne (*distentio animi*, *Confessions* XI, 26, 33). Cette analyse pré-phénoménologique du temps influencera Husserl (temporalité interne) et Heidegger (*Être et temps*, qui commente explicitement ce livre XI).
 2. **L'illumination divine** — La vérité n'est pas produite par l'esprit humain ; elle est intérieurement éclairée par la lumière divine. Comprendre, c'est être illuminé par Dieu : Augustin christianise le néoplatonisme de Plotin tout en maintenant la distance créateur-créature.
-3. **La grâce et le péché originel** — Après la Chute, la volonté humaine est *libre* mais *blessée* (*liberum arbitrium captivum*) : elle ne peut se tourner vers le bien sans la grâce divine. Augustin affirme la prédestination efficace contre le pélagianisme, tout en défendant que Dieu n'est pas l'auteur du mal.
-4. **Le mal comme privation du bien** — Le mal n'est pas une substance (contre les manichéens) mais une *privatio boni*, une absence ou un désordre dans l'ordre de l'amour.
-5. **Les deux cités** — Dans *La Cité de Dieu*, Augustin distingue la *civitas Dei* (amour de Dieu jusqu'au mépris de soi) et la *civitas terrena* (amour de soi jusqu'au mépris de Dieu). Les deux se mêlent ici-bas mais ont des destins éternels opposés.
-6. **La *caritas* ordonnée et l'*ordo amoris*** — L'éthique augustinienne est une économie de l'amour : tout doit être aimé selon son rang. Aimer les choses temporelles comme si elles étaient éternelles, c'est le péché ; les aimer dans leur juste ordre, c'est la charité.
-7. **Foi et raison** — *Crede ut intelligas* (« crois pour comprendre ») : la foi précède la raison, mais la raison éclaire la foi. Augustin refuse la foi irrationnelle comme la raison autosuffisante ; la pensée chrétienne est *fides quaerens intellectum*.
+3. **La grâce et le péché originel** — Après la Chute, la volonté humaine est *libre* mais *blessée* (*liberum arbitrium captivum*) : elle ne peut se tourner vers le bien sans la grâce divine. Augustin affine la prédestination efficace contre le pélagianisme, tout en défendant que Dieu n'est pas l'auteur du mal.
+4. **Le mal comme privation du bien** — Le mal n'est pas une substance (contre les manichéens) mais une *privatio boni*, une absence ou un désordre dans l'ordre de l'amour (*ordo amoris*).
+5. **Les deux cités** — Dans *La Cité de Dieu* (413-426), Augustin distingue la *civitas Dei* (amour de Dieu jusqu'au mépris de soi) et la *civitas terrena* (amour de soi jusqu'au mépris de Dieu). Les deux se mêlent ici-bas mais ont des destins éternels distincts.
+6. **La *caritas* ordonnée et l'*ordo amoris*** — L'éthique augustinienne est une économie de l'amour hiérarchisé : tout doit être aimé selon son rang. Aimer les choses temporelles comme si elles étaient éternelles, c'est le péché ; les aimer dans leur juste ordre, c'est la charité.
+7. **Foi et raison** — *Crede ut intelligas* (« crois pour comprendre ») : la foi précède la raison comme l'autorité (*auctoritas*) précède la raison (*ratio*), mais la raison éclaire la foi. Augustin pose le programme *fides quaerens intellectum* qui structurera toute la scolastique.
 8. **Théorie du signe** — Dans *De doctrina christiana* et *De magistro*, Augustin distingue le *signum* (qui renvoie à autre chose, comme les mots) et la *res* (la chose). Le langage est un système de signes conventionnels ; le sens véritable exige le Maître intérieur, le Christ-Logos.
-9. **La mémoire et l'intériorité** — *Confessions* X développe une phénoménologie de la mémoire : Dieu est cherché au-dedans, dans les profondeurs de l'âme, plus intime à soi que soi-même.
-10. **Anticipation du cogito** — Dans les *Soliloques* (386–387), Augustin écrit : « Si tu te trompes, tu existes » (*Si fallor, sum*). Cette certitude de l'existence du sujet pensant, plus de douze siècles avant Descartes, montre que la pensée de soi est le point d'ancrage premier de la certitude.
+9. **La mémoire et l'intériorité** — *Confessions* X développe une phénoménologie de la mémoire : Dieu est cherché au-dedans, dans les profondeurs de l'âme, plus intime à soi que soi-même (*intimior intimo meo*).
+10. **La Trinité comme analogie de l'âme** — Dans *De Trinitate* (399-419), Augustin cherche Dieu dans la structure même de l'âme humaine : mémoire (*memoria*), intelligence (*intellegentia*) et volonté (*voluntas*) font trois et un — image de la Trinité. Ce mouvement vers l'intérieur comme voie vers Dieu structure toute la spiritualité occidentale.
+11. **Anticipation du cogito** — Dans les *Soliloques* (386–387), Augustin écrit : « Si tu te trompes, tu existes » (*Si fallor, sum*, Soliloques II, 1, 1 — CSEL 89). Cette certitude de l'existence du sujet pensant, plus de douze siècles avant Descartes, montre que la pensée de soi est le point d'ancrage premier de la certitude.
+12. **Création ex nihilo et*aevum* vs *tempus*** — Augustin distingue l'éternité divine (*aeternitas*), le temps créé (*tempus*) et l' *aevum* (durée des créatures spirituelles qui ne changent pas). Le temps n'existe qu'avec la création et avec elle才会有 un début — *Confessions* XI反对l'éternité, *De Genesi contra Manichaeos* contre la matière préexistante.
+13. **Herméneutique et distinction literal/allégorique** — Dans *De doctrina christiana*, Augustin pose les fondements de l'interprétation biblique : le sens littéral (pour ce qui est clair), le sens spirituel/allégorique (pour ce qui obscur). La règle : tout ce qui touche à la charité et à l'*ordo amoris* est conformes à l'Écriture. Cette méthode deviendra la base de l'exégèse médiévale (Ans. : *Monologion*).
 
 ## Courant / École philosophique
 - **Patristique** (Pères de l'Église latins)
@@ -37,11 +40,15 @@
 - **À l'influence de :** [[C_Philosophes/Platon|Platon]] (via le néoplatonisme et les traductions latines), [[C_Philosophes/Plotin|Plotin]] (source directe des hypostases, de l'émanation et du retour de l'âme), Cicéron (rhétorique et scepticisme académique), Ambroise de Milan, la Bible (Paul surtout)
 - **Il a influencé :** [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]], [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]], Bonaventure, Luther, Calvin, [[C_Philosophes/Pascal|Blaise Pascal]] (jansénisme), la scolastique, la phénoménologie (Husserl, [[C_Philosophes/Heidegger|Heidegger]]), la philosophie de l'histoire moderne
 
-## Postérité et actualité
-- L'*ordo amoris* et la critique de l'*amor sui* moderne nourrissent les débats contemporains sur l'éthique, le consumérisme et l'identité.
-- La phénoménologie du temps augustinienne reste centrale en philosophie de l'esprit et en théologie.
-- L'herméneutique biblique moderne (Ricœur, Gadamer) reprend la distinction signe/chose, héritée de *De doctrina christiana*.
-- Le dialogue foi-raison dépasse le cadre chrétien : on le retrouve dans les débats sur la laïcité, la rationalité et le pluralisme religieux.
+## Postérité / Héritage
+L'augustinisme est l'un des courants les plus durables de l'histoire intellectuelle occidentale :
+
+- **Moyen Âge** : Anselme de Cantorbéry (*fides quaerens intellectum* du *Proslogion*), Bonaventure (influences augustiniennes sur la scolastique franciscaine), Guillaume d'Occam (qui rompt avec l'augustinisme au profit de l'aristotélisme).
+- **Réforme et early modern** : Luther et Calvin reprennent la grâce, la prédestination et le péché originel ; le jansénisme (Port-Royal, Arnauld, Pascal) est un augustinisme radical ; Descartes entre en dialogue direct avec le *Si fallor, sum* via Mersenne.
+- **Philosophie de l'histoire** : Bossuet (*Discours sur l'histoire universelle*) et Vico (*La Science nouvelle*) prolongent la distinction des deux cités ; Voltaire et les Lumières critiquent la théologie augustinienne de l'histoire.
+- **Phénoménologie** : Husserl et Heidegger commentent explicitement les *Confessions* XI ; la *distentio animi* devient un modèle de la temporalité subjective. Merleau-Ponty prolonge l'analyse du temps incarné.
+- **Herméneutique** : Gadamer (*Vérité et Méthode*) et Ricœur reprennent la distinction signe/chose et le modèle de l'interprétation comme dialogue ; la notion de *sola scriptura* protestante prolonge la primauté augustinienne de l'Écriture.
+- **Pensée contemporaine** : Charles Taylor (*Sources of the Self*) fait d'Augustin un tournant majeur dans la genèse de l'identité moderne ; l'*ordo amoris* nourit les débats sur l'éthique du care et la philosophie politique de la reconnaissance ; la critique de l'*amor sui* (l'amour de soi désordonné) est mobilisée par la critique contemporaine du néolibéralisme.
 
 ## Lecture conseillée
 - *Confessions*, livres X et XI : mémoire, temps, intériorité.
@@ -50,11 +57,11 @@
 - *De la Trinité*, livre X : analogie de la mémoire, de l'intelligence et de la volonté avec la Trinité.
 
 ## Citations marquantes
-> « Tu nous as faits pour toi, Seigneur, et notre cœur est sans repos tant qu'il ne repose en toi. » — *Confessions* I, 1
-> « Que le temps n'est autre chose qu'une distension — mais de quoi ? de l'âme. » — *Confessions* XI
-> « Si tu te trompes, tu existes. » — *Soliloques* II, 1
-> « Croire, c'est entendre avec assentiment. » — *Du libre arbitrio*
-> « Aime, et fais ce que tu veux. » — *In epistulam Ioannis ad Parthos*, tractatus VII
+> « Tu nous as faits pour toi, Seigneur, et notre cœur est sans repos tant qu'il ne repose en toi. » — *Confessions* I, 1, 1 (CSEL 33 : *« fecisti nos ad te et inquietum est cor nostrum donec requiescat in te »*)
+> « Le temps n'est autre chose qu'une distension de l'âme. » — *Confessions* XI, 26, 33 (CSEL 33 : *« distentio animi »*)
+> « Si tu te trompes, tu existes. » — *Soliloques* II, 1, 1 (CSEL 89 : *« si fallor, sum »*)
+> « Croire, c'est entendre avec assentiment. » *(paraphrase de De libero arbitrio I, 4 ; II, 6 — le texte exact cite Isaïe 7,9 : « Nisi credideritis, non intellegetis »* — CCSL 29)
+> « Aime, et fais ce que tu veux. » — *In Io. ev. tract.* VII, 8 (PL 35, 2023 / CCSL 36)
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → Augustin adapte la théorie des Formes, l'allégorie de la caverne et l'ascension de l'âme au langage chrétien de la création et de l'illumination.
@@ -96,5 +103,5 @@ Point de vigilance : Augustin n'est pas seulement un « Platon chrétien ». Sa 
 
 ---
 *Créée le : 2025-07-25*
-*Mise à jour : 2026-09-15*
+*Mise à jour : 2026-09-20*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
