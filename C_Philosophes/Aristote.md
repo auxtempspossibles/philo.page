@@ -62,7 +62,7 @@
 > « C'est par l'étonnement que les hommes ont commencé à philosopher. » — *Métaphysique*, I, 982b
 > « L'être se dit de multiples façons. » — *Métaphysique*, Γ, 1003a
 > « L'âme est en quelque façon toutes choses. » — *De l'âme*, III, 431b
-> « La nature ne fait rien en vain. » — *De l'âme*, III, 434a (et *De la génération des animaux*)
+> « La nature ne fait rien en vain. » — ***De Motu Animalium*** (cf. P.-M. Morel, 2016) — formule aussi dans *Génération des animaux*, II.
 > « La vertu est une disposition à choisir, consistant en une moyenne relative à nous, déterminée par la raison. » — *Éthique à Nicomaque*, II, 1106b
 > « Le bonheur est une activité de l'âme selon une vertu parfaite. » — *Éthique à Nicomaque*, I, 1098a
 > « L'ami est un autre soi-même. » — *Éthique à Nicomaque*, IX, 1166a
