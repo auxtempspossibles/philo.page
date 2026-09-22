@@ -9,6 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Pseudonyme | Notes |
 |---|---|---|---|
+| *Le concept d'ironie* (*Om Begrebet Ironi*) | 1841 | — | Dissertation de maîtrise sur Socrate — l'ironie socratique comme catégorie esthétique |
 | *Ou bien… ou bien* (*Enten-Eller*) | 1843 | Victor Eremita | Esthétique vs éthique, Don Giovanni, juge Wilhelm |
 | *Crainte et tremblement* (*Frygt og Bæven*) | 1843 | Johannes de Silentio | Foi comme paradoxe, sacrifice d'Isaac |
 | *Le concept de l'angoisse* (*Begrebet Angest*) | 1844 | Vigilius Haufniensis | Angoisse comme vertige de la liberté, péché originel |
@@ -53,6 +54,7 @@ Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le
 - **Filiation · [[C_Philosophes/Sartre|Sartre]]** → *L'existentialisme est un humanisme* (1946) proclame Kierkegaard précurseur ; Sartre radicalise la liberté kierkegaardienne en l'athéisme — là où Kierkegaard fait de la foi un engagement irrationnel, Sartre fait du choix une liberté radicale sans fondement.
 - **Continuité · Camus** → *Le Mythe de Sisyphe* (1942) : l'absurde camusien prolonge l'angoisse kierkegaardienne ; mais Camus refuse le « saut » kierkegaardien vers la foi et répond par la révolte (révolte).
 - **Continuité · Arendt** → La catégorie du « individu » kierkegaardien irrigue la pensée de la pluralité et de la natalité chez Arendt (*Condition de l'homme moderne*, 1958).
+- **Influence · [[C_Philosophes/Socrate|Socrate]]** → dans *Le concept d'ironie* (*Om Begrebet Ironi*, 1841), Kierkegaard fait de l'ironie socratique une catégorie esthétique fondamentale : Socrate est le premier à se tenir dans une distance absolue par rapport au monde.
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Ethique]].
