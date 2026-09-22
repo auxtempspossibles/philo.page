@@ -1,7 +1,7 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-09-20** (soir — ajout §« Cadence de batches »).
+> quoi que ce soit dans le vault. Dernière révision : **2026-09-22** (merges des branches de batch closes, règle « merger à la fin du batch » ajoutée).
 
 ## Ce qu'est ce dépôt
 
@@ -49,22 +49,30 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
    attributions de citations se contrôlent (Perseus, SEP, Britannica, Wikisource) — cf.
    [`VERIFICATION.md`](./VERIFICATION.md).
 
-## État au 2026-09-20 (soir) et prochaine tâche
+## État au 2026-09-22 et prochaine tâche
 
 - Chantier en cours : **« un philosophe à la fois »** — creuser les fiches les plus centrales et les
   plus courtes, dans l'ordre de la file d'attente de [`PLAN.md`](./PLAN.md).
-- Fait depuis la dernière révision : **15 creusements** en 2 vagues —
-  - Vague 1 (2026-09-19 → 2026-09-20, branche parente `feat/auto-20260919-135239c6`) : Kant, Aristote,
-    Descartes, Platon, Hegel, Hume, Marx, Heidegger, Nietzsche, Hobbes, Augustin, Rousseau, Spinoza,
-    Thomas d'Aquin, Husserl, Locke, Kierkegaard, Leibniz, Socrate.
-  - Vague 2 (2026-09-20, branche `feat/auto-20260920-e05c586e`, ce batch) : **Sartre, Montaigne,
-    Comte, Mill, Wittgenstein** — 6 commits (`08793d1`, `6ed4457`, `6d350c9`, `4d2df63`, `3363c31`,
-    docs `fbdfe89`).
-- Reste à creuser (par ordre de centralité, dans cette branche) : Socrate (18 renvois, déjà creusé en
-  branche parente — cherry-pick possible), Leibniz (12, idem), Anselme (11, 84 lignes — gain rapide).
+- Fait depuis la dernière révision : **30 creusements** (tous sur `main`) —
+  - Vague 1 (2026-09-19 → 2026-09-20, séquentiel) : Kant, Aristote, Platon, Hegel, Hume, Marx,
+    Heidegger, Nietzsche, Hobbes, Augustin, Rousseau, Spinoza, Thomas d'Aquin, Husserl, Locke,
+    Kierkegaard, Leibniz*, Socrate* (*versions finales : Socrate `b06a51c` du 2026-09-22).
+  - Vague 2 (2026-09-20, branche `feat/auto-20260920-e05c586e`) : **Sartre, Montaigne, Comte, Mill,
+    Wittgenstein** — **mergés sur `main` le 2026-09-22**.
+  - Batch 5 agents (2026-09-20, branche `feat/auto-20260920-aeb21e90`) : **Leibniz, Anselme,
+    Voltaire, Épicure, Érasme** — **mergés sur `main` le 2026-09-22**.
+  - Batch 3 workers (2026-09-22, sur `main`) : **Socrate `b06a51c`, Foucault `9b437dd`, Saint_Simon
+    `b68d34c`** + audit `philo-verify` Aristote clos (`e1f9cdb`).
+  - Cherry-picks depuis `135239c6` (branche supersédée, **non mergée**) : Descartes `07ddedf`,
+    correction Kierkegaard `06aa360`.
+- ⚠️ **Anomalie du 2026-09-22 (levée)** : 10 creusements annoncés faits vivaient hors `main` —
+  mergés dans la journée ; worktree retiré. **Règle** : à la fin de tout batch orchestre,
+  `git merge` de la branche `feat/auto-*` sur `main` avant de clôturer.
+- Reste à creuser (prochain batch, ordre `rank_philosophes.py --max-lines 100`) : Montesquieu
+  (10 renvois, 91 lignes), Pascal (10, 94), Diderot (9, 83), Petrarque (9, 86), Friedrich_Engels (9, 98).
 - Trous connus à ne pas perdre de vue :
   - **Aristote** : audit `philo-verify` **clos** (2026-09-22) — 8 Bekker + Hegel §20 confirmés, 0 correction.
-  - `verify_links.py --bidirectional` signale des retours manquants côté hubs `E_Concepts/` et
+  - `verify_links.py --bidirectional` signale **40** retours manquants côté hubs `E_Concepts/` et
     `B_Disciplines/` (vivier des fiches courtes). Chantier ouvert, non bloquant.
   - 5 corrections factuelles notées dans le batch du 2026-09-20 (détails dans `TODO.md`) — décès
     Montaigne, naissance Sartre, Manchester vs Wuppertal (Wittgenstein), œuvre fictive supprimée,
