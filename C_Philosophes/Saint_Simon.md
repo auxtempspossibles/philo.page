@@ -1,60 +1,106 @@
-# Claude-Henri de Saint-Simon
+# Henri de Saint-Simon
 
 ## Biographie
-- **Naissance :** 17 octobre 1760, Paris
-- **Décès :** 19 mai 1825, Paris
-- **Contexte historique :** Fin de l'Ancien Régime, Révolution française (il y participe puis spécule sur les biens nationaux), Empire, Restauration.
-- **Formation / Parcours :** Comte, officier pendant la guerre d'indépendance américaine (Yorktown, 1781). Renonce à son titre sous la Révolution. S'enrichit puis se ruine. Prend pour secrétaires Augustin Thierry puis Comte (1817–1824, rupture en 1824). Fonde le journal *Le Producteur* (1825). Tentative de suicide (1823). *Le Nouveau Christianisme* paraît après sa mort.
+- **Identité :** Claude Henri de Rouvroy, comte de Saint-Simon (1760–1825), fondateur du saint-simonisme. **À ne pas confondre** avec Claude-Louis Henri de Saint-Simon (1675–1755), géologue, « le bon Henry » des Encyclopédistes.
+- **Naissance :** 17 octobre 1760, Paris — famille d'ancienne noblesse, d'une branche cadette parente du duc de Saint-Simon, mémorialiste de Louis XIV (Britannica / Wikisource 1911).
+- **Décès :** 19 mai 1825, Paris (enterré au Père-Lachaise).
+- **Contexte historique :** Fin de l'Ancien Régime, Révolution française (il n'y joue pas de rôle politique notable mais s'enrichit par la spéculation sur les biens nationaux), Empire, Restauration.
+- **Formation / parcours :** Éducation privée dirigée par d'Alembert (selon la *Encyclopædia Britannica* 1911). Officier ; en Amérique de 1779 à 1783 : siège de **Yorktown** (1781), fait prisonnier par les Britanniques (1782), libéré fin 1782-début 1783.
+- **Vie mondaine et misère :** marié en août 1801 (Sophie de Champgrand), divorcé en 1802 ; ruiné vers 1805, copiste au Mont-de-Piété (à partir de 1807) ; crise de maladie mentale 1812–1813 soignée par Philippe Pinel, rétablissement en 1814.
+- **Secrétaires successifs :** Augustin Thierry (à partir de 1814), puis Auguste Comte (**1817–1824**) ; rupture publique après la publication du 3ᵉ cahier du *Catéchisme des industriels*, le « Système de politique positive » rédigé par Comte (1824).
+- **Dernières années :** tentative de suicide le **9 mars 1823** (tirs de pistolet, perte d'un œil) ; soutenu dès mai 1823 par **Olinde Rodrigues** ; lucidité finale 1824–1825 : il dicte le *Nouveau christianisme* (paru avril 1825, inachevé) et meurt le 19 mai 1825.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Lettres d'un habitant de Genève* | 1803 | Culte de Newton, projet de conseil savant européen |
-| *L'Industrie* | 1816–1818 | Les producteurs contre les oisifs |
-| *Catéchisme des industriels* | 1823–1824 | Le programme industriel |
-| *Le Nouveau Christianisme* | 1825 (posth.) | Religion des producteurs, fraternité universelle |
+| *Lettres d'un habitant de Genève à ses contemporains* | 1802 | Premier écrit ; culte de Newton, projet de conseil savant européen (éd. souvent datée 1803) |
+| *De la réorganisation de la société européenne* | 1814 | Écrit avec Augustin Thierry ; paix par l'industrie, fédération européenne |
+| *L'Industrie* | 1816–1818 | Les producteurs contre les oisifs ; le tome III (1817) est rédigé par Comte |
+| *Opinions littéraires, industrielles et philosophiques* | 1819–1820 | Revue ; continuation posthume en 1825 (Rodrigues, Halévy) — dates à préciser |
+| *Du système industriel* | 1821–1822 | Exposition systématique de l'industrialisme |
+| *Catéchisme des industriels* | 1823–1824 | 4 cahiers (déc. 1823 – juin 1824) ; le terme « industrialisme » y naît ; le 3ᵉ cahier est de Comte |
+| *Nouveau christianisme* | 1825 (posth.) | Inachevée ; morale de la fraternité, religion du progrès au service des plus pauvres |
 
 ## Idées clés
-1. **L'industrialisme** — Le pouvoir aux producteurs (industriels, savants, artistes), non aux oisifs (aristocrates, rentiers) : les abeilles contre les frelons.
-2. **L'administration des choses** — Le gouvernement des hommes fera place à l'administration des choses (formule reprise par Engels dans l'*Anti-Dühring*).
-3. **La science organisatrice** — Réorganiser la société entière sur une base scientifique (thèse qui inspire directement Comte).
-4. **Le Nouveau Christianisme** — « Tous les hommes doivent se conduire en frères » ; l'âge d'or est devant nous, non derrière.
-5. **À chacun selon sa capacité** — Devise du mouvement (formulée par l'école : Enfantin, Bazard) : à chacun selon sa capacité, à chaque capacité selon ses œuvres.
+1. **L'industrialisme** — Le pouvoir aux « industriels » (producteurs, savants, artistes), non aux oisifs (aristocrates, rentiers) : les abeilles contre les frelons (*Sur la querelle des abeilles et des frelons*, 1819). → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+2. **L'administration des choses** — Formule résumant le système : substituer au gouvernement des hommes l'administration des choses. Souvent attribuée à Saint-Simon (période industrielle), le locus exact reste débattu (attribué) ; popularisée par Engels dans l'*Anti-Dühring*. → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+3. **La politique comme science positive** — Réorganiser la société entière sur une base scientifique ; la politique devient « science de la production » et l'administration se substitue au commandement (*Encyclopædia Universalis*). → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+4. **Hiérarchie des capacités** — Le pouvoir revient aux savants, industriels et artistes, selon la compétence ; société organisée mais **non égalitaire** : les inégalités sont conçues comme fonctionnelles (suivant Bichat, cf. Stanford exhibits).
+5. **Anti-parlementarisme et critique de la Charte** — Contre le parlementarisme restauré : la Charte n'est légitime que « parce qu'elle est industrielle » ; les rentiers et législateurs oisifs vivent sur le travail d'autrui (*L'Industrie*, 1817).
+6. **Une morale laïque de la fraternité** — La morale se fonde sur la solidarité : « les hommes doivent se conduire en frères », indépendamment du dogme. → [[B_Disciplines/Ethique/Ethique|Éthique]]
+7. **Le Nouveau christianisme** — Réforme du christianisme : la morale passe avant le culte et le dogme ; l'âge d'or n'est pas derrière mais devant nous ; la religion doit servir l'amélioration la plus rapide de la classe la plus pauvre. → [[E_Concepts/Progres/Progres|Progrès]]
+8. **Critique de la propriété héréditaire** — Attaque des rentes oisives et de l'héritage improductif ; l'école poussera la thèse jusqu'à l'abolition du droit d'héritage (proclamation saint-simonienne de 1830). → [[E_Concepts/Utopie/Utopie|Utopie]]
+9. **Deux systèmes politiques** — Le régime **féodal et militaire** contre le régime **industriel et pacifique** : l'ère industrielle clôt l'ère critique et rouvre une ère organique. → [[E_Concepts/Histoire/Histoire|Histoire]]
+10. **La science de l'homme** — *Mémoire sur la science de l'homme* (1813) : « la politique deviendra le complément de la science de l'homme » ; la société devient un objet d'observation et d'administration. → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+11. **Le pouvoir spirituel des savants** — Contre la théologie, un pouvoir spirituel laïque (savants, artistes) qui éduque et moralise ; première ébauche dans les *Lettres d'un habitant de Genève* (1802), développée dans *L'Organisateur* (1819–1820).
+12. **La paix par l'industrie** — Réorganiser l'Europe par une fédération des peuples producteurs, contre l'équilibre diplomatique féodal (*De la réorganisation de la société européenne*, 1814).
+13. **Le travail comme valeur** — Le travail est à la fois droit, devoir et essence de la classe utile ; l'oisiveté seule est parasitaire — thèse qui fonde la critique sociale du XIXe siècle.
 
 ## Courant / École philosophique
 - **Saint-simonisme** (fondateur)
-- Socialisme utopique, industrialisme
+- **Socialisme utopique** — l'un des trois « socialistes utopiques » avec Fourier et Owen (classement popularisé par Engels, *Socialisme utopique et socialisme scientifique*, 1880)
+- **Industrialisme** — terme forgé dans le *Catéchisme des industriels* (2ᵉ cahier, mars 1824)
+- **Matrice du positivisme et de la sociologie** — le 3ᵉ cahier du *Catéchisme* (1824) est le point d'origine du positivisme comtien ; Saint-Simon est reconnu comme un des pères de la sociologie (Aron, Gurvitch)
+
+## Postérité / Héritage
+- **École saint-simonienne (1825–1832)** — Olinde Rodrigues et Barthélemy Prosper Enfantin reçoivent les dernières instructions du maître ; journal *Le Producteur* (1825–1826) ; Amand Bazard et Enfantin « Pères suprêmes » ; *Exposition de la doctrine de Saint-Simon* (Bazard, 2 vol., 1828–1830) ; journal *Le Globe* (acquis en 1831 via Pierre Leroux) ; afflux de polytechniciens ; scissions (Bazard/Enfantin, 1831) ; condamnation des chefs et dispersion de l'école (1832).
+- **Saint-simonisme « pratique »** — Frères Péreire et le **Crédit mobilier** (Second Empire) ; le canal de Suez et Ferdinand de Lesseps sortis du réseau saint-simonien (« saint-simonisme pratique », Bellet, *Cahiers d'économie politique* 2016 — rôle précis de Lesseps à vérifier) ; ingénieurs des corps d'État (Michel Chevalier, Paulin Talabot) et filiation invoquée par la technocratie française (grands corps, Fondation Saint-Simon — cf. HAL).
+- **Marx et Engels** — Classés puis dépassés : Saint-Simon « utopiste » devient précurseur du « socialisme scientifique » ; Engels reprend et cite la formule gouvernement des hommes / administration des choses (*Anti-Dühring*, 1878).
+- **Comte et le positivisme** — Le disciple rompt en 1824 et nie ensuite sa dette ; pourtant le *Catéchisme* porte le germe de la politique positive, de la sociologie et du pouvoir spirituel comtien.
+- **La sociologie** — Raymond Aron (*Les Étapes de la pensée sociologique*, 1948) traite Saint-Simon comme un des fondateurs ; Georges Gurvitch (*Saint-Simon sociologue*, 1955).
+- **Économie et libéralisme** — Mill reconnaît une dette envers Saint-Simon (réorganisation industrielle de la société) ; héritage revendiqué ensuite par l'économie sociale et le solidarisme (lien de filiation détaillé non vérifié).
 
 ## Influences
-- **À l'influence de :** Condorcet (le progrès), les Encyclopédistes, Newton (le modèle du savant)
-- **Il a influencé :** Comte (le secrétaire devenu rival), l'école saint-simonienne (Enfantin, Bazard), Marx et Engels (dette reconnue puis dépassement)
+- **A l'influence de :** les Encyclopédistes (éducation par [[C_Philosophes/D_Alembert|d'Alembert]]), [[C_Philosophes/Helvetius|Helvétius]] (héritage des Lumières matérialistes, selon la fiche Helvétius), Condorcet (le progrès indéfini, sans fiche), Newton (le modèle du savant — *Lettres de Genève*), l'économie politique anglaise (Adam Smith, repris et discutés dans *L'Industrie*), les crises de 1789–1794 comme matrice d'un projet de réorganisation.
+- **Il a influencé :** [[C_Philosophes/Comte|Comte]] (le secrétaire devenu rival), l'école saint-simonienne (Rodrigues, Enfantin, Bazard), [[C_Philosophes/Karl_Marx|Marx]] et [[C_Philosophes/Friedrich_Engels|Engels]], [[C_Philosophes/John_Stuart_Mill|Mill]], [[C_Philosophes/Proudhon|Proudhon]], [[C_Philosophes/Mikhail_Bakunin|Bakounine]], la sociologie naissante (Aron), la technocratie et l'économie politique françaises.
 
 ## Citations marquantes
-> « L'âge d'or du genre humain n'est point derrière nous, il est au-devant. » — *Le Nouveau Christianisme* (attribution courante)
-> « À chacun selon sa capacité, à chaque capacité selon ses œuvres. » — devise de l'école saint-simonienne
+> « Les hommes doivent se conduire en frères à l'égard les uns des autres. » — *Nouveau christianisme* (1825) · [(attesté)](https://fr.wikisource.org/wiki/Nouveau_Christianisme)
+>
+> « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre. » — *Nouveau christianisme* (1825) · [(attesté)](https://fr.wikisource.org/wiki/Nouveau_Christianisme)
+>
+> « L'âge d'or du genre humain n'est point derrière nous, il est au-devant. » — attribution courante au *Nouveau christianisme* (1825) — (attribué, non tracé à la ligne dans l'édition consultée)
+>
+> « Remplacer le gouvernement des hommes par l'administration des choses. » — formule d'école souvent attribuée à Saint-Simon (attribué ; locus exact débattu) ; popularisée par Engels, *Anti-Dühring* (1878)
+>
+> « À chacun selon sa capacité, à chaque capacité selon ses œuvres. » — devise de l'école saint-simonienne (Enfantin, Bazard), non de Saint-Simon personnellement
+>
+> « Souviens-toi que pour faire de grandes choses, il faut être passionné. » — dernier mot à Olinde Rodrigues (attribué, *Catholic Encyclopedia* 1913)
+>
+> « Rappelez-vous, monsieur le comte, que vous avez de grandes choses à faire. » — le valet chaque matin (attribué, *Encyclopædia Britannica* 1911)
 
 ## Liens avec d'autres philosophes
-- **Opposition · [[C_Philosophes/Comte|Comte]]** → le secrétaire devenu rival et fondateur du positivisme
-- **Influence · Condorcet** → le progrès indéfini
-- **Influence · [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → dette reconnue, dépassement matérialiste
-- **Continuité · [[C_Philosophes/Charles_Fourier|Fourier]], [[C_Philosophes/Robert_Owen|Owen]]** → les autres « utopistes »
-- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (industrialisme : pouvoir aux producteurs, contre les oisifs)
+- **Filiation · [[C_Philosophes/Comte|Comte]]** → le secrétaire 1817–1824, devenu rival ; Comte revendique d'abord, puis nie sa dette (réciprocité : Comte le range en « Filiation »).
+- **Influence · [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → dette reconnue puis dépassement en « socialisme scientifique » ; Engels cite Saint-Simon en *Opposition*.
+- **Continuité · [[C_Philosophes/Charles_Fourier|Fourier]], [[C_Philosophes/Robert_Owen|Owen]]** → la même génération de « socialistes utopiques ».
+- **Continuité · [[C_Philosophes/Proudhon|Proudhon]]** → le socialisme industriel traversé et retourné (Proudhon lui-même invoque Saint-Simon).
+- **Opposition · [[C_Philosophes/Mikhail_Bakunin|Bakounine]]** → critique anarchiste du socialisme industriel hiérarchisé.
+- **Influence · [[C_Philosophes/John_Stuart_Mill|Mill]]** → dette intellectuelle reconnue par Mill (réorganisation industrielle de la société).
+- **Influence · [[C_Philosophes/Helvetius|Helvétius]]** → les Lumières matérialistes (selon la fiche Helvétius).
+- **Filiation · Olinde Rodrigues, Barthélemy Prosper Enfantin, Amand Bazard** (non fichés) → l'école saint-simonienne, ses journaux et son *Exposition*.
+- **Continuité · Raymond Aron** (non fiché) → *Les Étapes de la pensée sociologique* (1948) : Saint-Simon, fondateur de la sociologie.
 
-- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 
 ## Concepts associés
-- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] (le progrès scientifique et industriel organisant la société)
-- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (loi du progrès : état théologique, métaphysique, positif)
+- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] (l'âge d'or est devant nous ; progrès scientifique et industriel organisant la société)
+- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (succession des époques critiques et organiques ; l'ère industrielle comme nouvelle ère organique — le triptyque théologique/métaphysique/positif est de **Comte**, pas de Saint-Simon)
+- **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]] (socialisme utopique, projets d'organisation de la société)
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] (science de l'homme, pouvoir spirituel des savants)
 
 ## Notes personnelles
-- Saint-Simon conçoit la société comme une machine à organiser, dominée par les « industriels » (savants, artistes, producteurs) plutôt que par les oisifs (aristocrates, rentiers).
-- Sa formule « l'administration des choses » au lieu de « le gouvernement des hommes » anticipe la technocratie et les grandes administrations modernes.
-- La rupture avec Comte (son secrétaire devenu rival) marque la naissance d'un mouvement autonome : le saint-simonisme, qui influencera l'économie, les travaux publics (canal, chemin de fer) et Marx.
-- *Le Nouveau Christianisme* mêle foi du progrès et fraternité universelle : l'âge d'or est « au-devant, non derrière » — une religion laïque du progrès.
+- Saint-Simon conçoit la société comme une machine à organiser, dominée par les « industriels » (savants, artistes, producteurs) plutôt que par les oisifs (aristocrates, rentiers) : une hiérarchie des capacités, pas l'égalité.
+- Sa formule « l'administration des choses » au lieu du « gouvernement des hommes » anticipe la technocratie et les grandes administrations modernes — mais la formule exacte est d'école plus que d'auteur (locus débattu).
+- La rupture avec Comte (1824) marque la naissance d'un mouvement autonome : le saint-simonisme, qui irriguera l'économie (Crédit mobilier), les travaux publics (Suez), la sociologie et Marx.
+- *Le Nouveau christianisme* mêle foi du progrès et fraternité universelle : une religion laïque du progrès, inachevée au moment de sa mort.
+- ⚠️ **Deux Saint-Simon** : cette fiche ne traite que d'Henri (1760–1825). Le géologue (1675–1755), « le bon Henry » des Encyclopédistes, n'est pas fiché et ne doit pas être confondu.
 
 ---
 *Créée le : 2026-09-07*
+*Enrichie le : 2026-09-22*
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
+*Fact-check : 2026-09-22 — vérifié : 17/10/1760 et 19/05/1825 (Britannica/Wikisource 1911), Yorktown 1781, prison de la Terreur puis libération post-9-Thermidor, secrétariat Comte 1817–1824 et 3ᵉ cahier du Catéchisme, suicide 9/3/1823, citations du Nouveau christianisme (Wikisource FR). Reste à vérifier : dates exactes des *Opinions littéraires, industrielles et philosophiques* (1819-1820 vs continuation 1825), rôle de Ferdinand de Lesseps, dénonciation pendant la Terreur, lieu de détention (Luxembourg vs Sainte-Pélagie, sources divergentes).*
