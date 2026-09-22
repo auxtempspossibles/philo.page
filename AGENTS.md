@@ -53,7 +53,7 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 
 - Chantier en cours : **« un philosophe à la fois »** — creuser les fiches les plus centrales et les
   plus courtes, dans l'ordre de la file d'attente de [`PLAN.md`](./PLAN.md).
-- Fait depuis la dernière révision : **30 creusements** (tous sur `main`) —
+- Fait depuis la dernière révision : **33 creusements** (tous sur `main`) —
   - Vague 1 (2026-09-19 → 2026-09-20, séquentiel) : Kant, Aristote, Platon, Hegel, Hume, Marx,
     Heidegger, Nietzsche, Hobbes, Augustin, Rousseau, Spinoza, Thomas d'Aquin, Husserl, Locke,
     Kierkegaard, Leibniz*, Socrate* (*versions finales : Socrate `b06a51c` du 2026-09-22).
@@ -63,13 +63,15 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
     Voltaire, Épicure, Érasme** — **mergés sur `main` le 2026-09-22**.
   - Batch 3 workers (2026-09-22, sur `main`) : **Socrate `b06a51c`, Foucault `9b437dd`, Saint_Simon
     `b68d34c`** + audit `philo-verify` Aristote clos (`e1f9cdb`).
+  - Batch 4 workers (2026-09-22, sur `main`, orchestrecommitte — workers ne committent pas) :
+    **Montesquieu `6c82123`, Pascal `a547e68`, Diderot `fa3d468`**.
   - Cherry-picks depuis `135239c6` (branche supersédée, **non mergée**) : Descartes `07ddedf`,
     correction Kierkegaard `06aa360`.
 - ⚠️ **Anomalie du 2026-09-22 (levée)** : 10 creusements annoncés faits vivaient hors `main` —
   mergés dans la journée ; worktree retiré. **Règle** : à la fin de tout batch orchestre,
   `git merge` de la branche `feat/auto-*` sur `main` avant de clôturer.
-- Reste à creuser (prochain batch, ordre `rank_philosophes.py --max-lines 100`) : Montesquieu
-  (10 renvois, 91 lignes), Pascal (10, 94), Diderot (9, 83), Petrarque (9, 86), Friedrich_Engels (9, 98).
+- Reste à creuser (prochain batch, ordre `rank_philosophes.py --max-lines 100`) : Schopenhauer
+  (9 renvois, 91 lignes), Friedrich_Engels (9, 98), Petrarque (8, 86), Camus (8, 91), Thomas_More (8, 94).
 - Trous connus à ne pas perdre de vue :
   - **Aristote** : audit `philo-verify` **clos** (2026-09-22) — 8 Bekker + Hegel §20 confirmés, 0 correction.
   - `verify_links.py --bidirectional` signale **40** retours manquants côté hubs `E_Concepts/` et

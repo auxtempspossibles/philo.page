@@ -18,7 +18,7 @@
   traditions non-occidentales, réintégration de `wiki/`, 11 fiches de courant, enrichissement.
 - **Homogénéisation par batches (1 → 5) : faite** — les fiches courtes ont reçu `## Hubs` +
   `## Concepts associés`, format `C_Philosophes/Kant.md`.
-- **Creusements en profondeur (2026-09-19 → 2026-09-22, 30 fiches — tous sur `main`)** :
+- **Creusements en profondeur (2026-09-19 → 2026-09-22, 33 fiches — tous sur `main`)** :
   - Séquentiels (16) : **Platon** 109→126 · **Aristote** 80→141 `0824f58` · **Kant** 83→94 `a8f2e26`
     · **Hume** 87→105 `48fb191` · **Hegel** 90→120 `2e8b095` · **Karl Marx** 89→114 `2383b5a`
     · **Heidegger** 90→104 `9108a2c` · **Nietzsche** 91→107 `b2cbb0f` · **Augustin** 100→107 `0b8fa43`
@@ -33,6 +33,8 @@
     · **Mill** 95→146 `3363c31` · **Wittgenstein** 65→124 `4d2df63`.
   - Cherry-picks (2026-09-22) : **Descartes** 106→99 `07ddedf` (Postérité + 12 idées + citations AT)
     · **Kierkegaard** +2 lignes `06aa360` (concept d'ironie 1841, retour Socrate).
+  - Batch 4 workers (2026-09-22) : **Montesquieu** 91→126 `6c82123` · **Pascal** 94→122 `a547e68`
+    · **Diderot** 83→158 `fa3d468`.
 - **Audit `philo-verify` Aristote clos (2026-09-22, `e1f9cdb`)** : 8 Bekker + Hegel §20 — 9/9 confirmés, 0 correction.
 
 ## Chantier en cours — « un philosophe à la fois »
@@ -83,16 +85,17 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 24 | `Anselme_de_Cantorbery` | 11 | 122 | ✅ `227a1e7` (mergé 2026-09-22) |
 | 25 | `Wittgenstein` | 11 | 124 | ✅ `4d2df63` (mergé 2026-09-22) |
 | 26 | `Voltaire` | 10 | 120 | ✅ `bdf4b75` (mergé 2026-09-22) |
-| 27 | `Montesquieu` | 10 | 91 | ⬜ |
-| 28 | `Pascal` | 10 | 94 | ⬜ |
-| 29 | `Erasme` | 10 | 90 | ✅ `5659092` (mergé 2026-09-22) |
-| 30 | `Foucault` | 9 | 107 | ✅ `9b437dd` (2026-09-22) |
-| 31 | `Saint_Simon` | 9 | 106 | ✅ `b68d34c` (2026-09-22) |
-| 32 | `Epicure` | 8 | 102 | ✅ `eae354a` (mergé 2026-09-22) |
+| 27 | `Montesquieu` | 10 | 126 | ✅ `6c82123` (2026-09-22) |
+| 28 | `Pascal` | 10 | 122 | ✅ `a547e68` (2026-09-22) |
+| 29 | `Diderot` | 9 | 158 | ✅ `fa3d468` (2026-09-22) |
+| 30 | `Erasme` | 10 | 90 | ✅ `5659092` (mergé 2026-09-22) |
+| 31 | `Foucault` | 9 | 107 | ✅ `9b437dd` (2026-09-22) |
+| 32 | `Saint_Simon` | 9 | 106 | ✅ `b68d34c` (2026-09-22) |
+| 33 | `Epicure` | 8 | 102 | ✅ `eae354a` (mergé 2026-09-22) |
 
-**Prochain batch candidates** (restants ⬜, mesuré 2026-09-22) :
-`Montesquieu` (10, 91), `Pascal` (10, 94), `Diderot` (9, 83), `Petrarque` (9, 86),
-`Friedrich_Engels` (9, 98).
+**Prochain batch candidates** (restants ⬜, mesuré 2026-09-22 après batch) :
+`Schopenhauer` (9, 91), `Friedrich_Engels` (9, 98), `Petrarque` (8, 86), `Camus` (8, 91),
+`Thomas_More` (8, 94).
 > Réinterroger `python3 scripts/rank_philosophes.py --max-lines 100` avant chaque nouveau batch.
 > ⚠️ Avant tout nouveau batch orchestre : penser à **commiter la branche de batch sur `main`**
 > (règle tirée de l'anomalie du 2026-09-22 : `git merge` de la branche `feat/auto-*` à la fin du batch).
@@ -182,3 +185,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-22 | **Audit `philo-verify` Aristote clos** : 8 citations Bekker (1253a, 982b, 1003a, 431b, 1106b, 1098a, 1166a, 1096a) + Hegel « substance devenue sujet » (PhG §20) — **9/9 confirmés, 0 correction** ; trou de vérification de `TODO.md` levé (`e1f9cdb`) |
 | 2026-09-22 | **Batch 3 workers** (accord JC) — **Socrate** ✅ 100→142 `b06a51c` · **Foucault** ✅ 59→107 `9b437dd` · **Saint_Simon** ✅ 60→106 `b68d34c` ; retours manquants 44→41 ; corrections Saint_Simon (triptyque → Comte, suicide 9 mars 1823) ; verify_links 0 cassé ; consolidation docs `fb0eb6e` |
 | 2026-09-22 | **Anomalie git découverte puis levée** : 10 creusements ✅ vivaient sur `aeb21e90` ×5 et `e05c586e` ×5 — **mergés sur `main`** (conflits TODO/PLAN résolus en faveur de `main`), worktree retiré ; `135239c6` **non mergée** (supersédée) : cherry-picks Descartes `07ddedf` + Kierkegaard `06aa360` ; `verify_links` 0 cassé, retours 41→40 |
+| 2026-09-22 | **Batch 4 workers** (accord JC) — **Montesquieu** ✅ 91→126 `6c82123` (13 idées, 9 citations attestées, 3 fausses retirées, vente de charge 1718→1726) · **Pascal** ✅ 94→122 `a547e68` (13 idées, clé Laf./Br./Sel., 12 citations, cote Br. 146) · **Diderot** ✅ 83→158 `fa3d468` (13 idées, 15 citations) ; workers ne committent pas → orchestrecommitte séquentiellement ; `verify_links` 0 cassé |
