@@ -63,8 +63,7 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 - Reste à creuser (par ordre de centralité, dans cette branche) : Socrate (18 renvois, déjà creusé en
   branche parente — cherry-pick possible), Leibniz (12, idem), Anselme (11, 84 lignes — gain rapide).
 - Trous connus à ne pas perdre de vue :
-  - **Aristote** : les numéros Bekker de 7 citations et la phrase sur Hegel (« substance devenue
-    sujet ») n'ont **pas** été vérifiés en ligne ; audit `philo-verify` à faire.
+  - **Aristote** : audit `philo-verify` **clos** (2026-09-22) — 8 Bekker + Hegel §20 confirmés, 0 correction.
   - `verify_links.py --bidirectional` signale des retours manquants côté hubs `E_Concepts/` et
     `B_Disciplines/` (vivier des fiches courtes). Chantier ouvert, non bloquant.
   - 5 corrections factuelles notées dans le batch du 2026-09-20 (détails dans `TODO.md`) — décès
