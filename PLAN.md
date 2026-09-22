@@ -5,34 +5,31 @@
 > La façon de vérifier les faits et de chercher en ligne : [`VERIFICATION.md`](./VERIFICATION.md).
 > Point d'entrée pour un agent qui reprend le vault : [`AGENTS.md`](./AGENTS.md).
 
-## État (2026-09-20)
+## État (2026-09-22)
+
+> ⚠️ **Anomalie git** : 10 creusements marqués ✅ ci-dessous (batch 5 : Leibniz, Anselme, Voltaire,
+> Épicure, Érasme · vague 2 : Sartre, Montaigne, Comte, Mill, Wittgenstein) sont sur les branches
+> **non mergées** `feat/auto-20260920-aeb21e90` (worktree actif) et `feat/auto-20260920-e05c586e` —
+> les fiches sur `main` sont aux tailles d'avant. Une 3e branche `feat/auto-20260919-135239c6`
+> (9 commits, supersédée, contient un Descartes 106→99 introuvable ailleurs) ne doit pas être mergée
+> en l'état. **Décision de merge en attente.** Détail dans `TODO.md` § Points de vigilance.
 
 - **Phases 1 → 7 : faites** — liens transversaux, 7 fiches-matières, œuvre fondatrices,
   traditions non-occidentales, réintégration de `wiki/`, 11 fiches de courant, enrichissement.
 - **Homogénéisation par batches (1 → 5) : faite** — les fiches courtes ont reçu `## Hubs` +
   `## Concepts associés`, format `C_Philosophes/Kant.md`.
-- **Creusements en profondeur (nouveau chantier, 2026-09-19 → 2026-09-20)** :
-  - **Platon** : 109 → 126 lignes.
-  - **Aristote** : 80 → 141 lignes, `0824f58`.
-  - **Kant** : 83 → 94 lignes, `a8f2e26`.
-  - **Hume** : 87 → 105 lignes, `48fb191`.
-  - **Hegel** : 90 → 120 lignes, `2e8b095`.
-  - **Karl Marx** : 89 → 114 lignes, `2383b5a`.
-  - **Heidegger** : 90 → 104 lignes, `9108a2c`.
-  - **Nietzsche** : 91 → 107 lignes, `b2cbb0f`.
-  - **Augustin** : 100 → 107 lignes, `0b8fa43`.
-  - **Thomas Hobbes** : 64 → 84 lignes, `36cf73d`.
-  - **Husserl** : 53 → 87 lignes, `d74231f`.
-  - **John Locke** : 65 → 76 lignes, `9873645`.
-  - **Kierkegaard** : 65 → 81 lignes, `7fb249a`.
-  - **Thomas d'Aquin** : 87 → 98 lignes, `e0c2b1e`.
-  - **Rousseau** : 118 → 103 lignes (nettoyage + enrichissement).
-  - **Spinoza** : 99 → 83 lignes (nettoyage + enrichissement).
-  - **Leibniz** : 100 → 130 lignes, `6028694`.
-  - **Anselme** : 84 → 122 lignes, `227a1e7`.
-  - **Voltaire** : 90 → 120 lignes, `bdf4b75`.
-  - **Épicure** : 63 → 102 lignes, `eae354a`.
-  - **Érasme** : 14 → 90 lignes, `5659092`.
+- **Creusements en profondeur (nouveau chantier, 2026-09-19 → …)** :
+  - Sur `main` (19) : **Platon** 109→126 · **Aristote** 80→141 `0824f58` · **Kant** 83→94 `a8f2e26`
+    · **Hume** 87→105 `48fb191` · **Hegel** 90→120 `2e8b095` · **Karl Marx** 89→114 `2383b5a`
+    · **Heidegger** 90→104 `9108a2c` · **Nietzsche** 91→107 `b2cbb0f` · **Augustin** 100→107 `0b8fa43`
+    · **Hobbes** 64→84 `36cf73d` · **Husserl** 53→87 `d74231f` · **Locke** 65→76 `9873645`
+    · **Kierkegaard** 65→81 `7fb249a` · **Thomas d'Aquin** 87→98 `e0c2b1e` · **Rousseau** 118→103
+    · **Spinoza** 99→83 `e0c1d45` · **Socrate** 100→142 `b06a51c` · **Foucault** 59→107 `9b437dd`
+    · **Saint_Simon** 60→106 `b68d34c` (3 derniers le 2026-09-22).
+  - Sur branches non mergées (10) : Leibniz `6028694` · Anselme `227a1e7` · Voltaire `bdf4b75`
+    · Épicure `eae354a` · Érasme `5659092` (`aeb21e90`) ; Sartre `08793d1` · Montaigne `6ed4457`
+    · Comte `6d350c9` · Mill `3363c31` · Wittgenstein `4d2df63` (`e05c586e`).
+- **Audit `philo-verify` Aristote clos (2026-09-22, `e1f9cdb`)** : 8 Bekker + Hegel §20 — 9/9 confirmés, 0 correction.
 
 ## Chantier en cours — « un philosophe à la fois »
 
@@ -68,30 +65,32 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 10 | `Augustin_d_Hippone` | 21 | 107 | ✅ `0b8fa43` |
 | 11 | `Jean_Jacques_Rousseau` | 21 | 118 | ✅ (2026-09-20) |
 | 12 | `Spinoza` | 20 | 83 | ✅ (2026-09-20) |
-| 13 | `Socrate` | 19 | 100 | ⬜ |
-| 14 | `Thomas_Hobbes` | 18 | 84 | ✅ `36cf73d` |
+| 13 | `Socrate` | 19 | 142 | ✅ `b06a51c` (2026-09-22) |
+| 14 | `Thomas_Hobbes` | 18 | 83 | ✅ `36cf73d` |
 | 15 | `Thomas_d_Aquin` | 18 | 98 | ✅ `e0c2b1e` |
-| 16 | `Sartre` | 18 | 96 | ✅ (2026-09-20) |
+| 16 | `Sartre` | 18 | 96 | ⚠️ `08793d1` **branche e05c586e non mergée** |
 | 17 | `Husserl` | 15 | 87 | ✅ `d74231f` |
-| 18 | `Comte` | 15 | 93 | ✅ (2026-09-20) |
-| 19 | `Montaigne` | 15 | 97 | ✅ (2026-09-20) |
+| 18 | `Comte` | 15 | 93 | ⚠️ `6d350c9` **branche e05c586e non mergée** |
+| 19 | `Montaigne` | 15 | 97 | ⚠️ `6ed4457` **branche e05c586e non mergée** |
 | 20 | `John_Locke` | 13 | 76 | ✅ `9873645` |
 | 21 | `Soren_Kierkegaard` | 13 | 81 | ✅ `7fb249a` |
-| 22 | `Leibniz` | 12 | 130 | ✅ `6028694` |
-| 23 | `John_Stuart_Mill` | 12 | 95 | ✅ (2026-09-20) |
-| 24 | `Anselme_de_Cantorbery` | 11 | 122 | ✅ `227a1e7` |
-| 25 | `Wittgenstein` | 11 | 65 | ✅ (2026-09-20) |
-| 26 | `Voltaire` | 10 | 120 | ✅ `bdf4b75` |
+| 22 | `Leibniz` | 12 | 100 | ⚠️ `6028694` **branche aeb21e90 non mergée** |
+| 23 | `John_Stuart_Mill` | 12 | 95 | ⚠️ `3363c31` **branche e05c586e non mergée** |
+| 24 | `Anselme_de_Cantorbery` | 11 | 84 | ⚠️ `227a1e7` **branche aeb21e90 non mergée** |
+| 25 | `Wittgenstein` | 11 | 65 | ⚠️ `4d2df63` **branche e05c586e non mergée** |
+| 26 | `Voltaire` | 10 | 90 | ⚠️ `bdf4b75` **branche aeb21e90 non mergée** |
 | 27 | `Montesquieu` | 10 | 91 | ⬜ |
 | 28 | `Pascal` | 10 | 94 | ⬜ |
-| 29 | `Erasme` | 10 | 90 | ✅ `5659092` |
-| 30 | `Foucault` | 9 | 59 | ⬜ |
-| 31 | `Epicure` | 8 | 102 | ✅ `eae354a` |
+| 29 | `Erasme` | 10 | 99 | ⚠️ `5659092` **branche aeb21e90 non mergée** |
+| 30 | `Foucault` | 9 | 107 | ✅ `9b437dd` (2026-09-22) |
+| 31 | `Saint_Simon` | 9 | 106 | ✅ `b68d34c` (2026-09-22) |
+| 32 | `Epicure` | 8 | 63 | ⚠️ `eae354a` **branche aeb21e90 non mergée** |
 
-**Prochain batch candidates** (mesuré depuis rank_philosophes.py 2026-09-20) :
-`Socrate`, `Descartes`, `Montesquieu`, `Pascal`, `Foucault`, `Saint_Simon`, `Diderot`, `Petrarque`, `Friedrich_Engels`.
-
-> Descartes est déjà à 106 lignes — potentiellement skip ou creusement léger.
+**Prochain batch candidates** (mesuré 2026-09-22, hors fiches >100 lignes) :
+`Diderot` (9, 83), `Petrarque` (9, 86), `Friedrich_Engels` (9, 98), `Montesquieu` (10, 91), `Pascal` (10, 94).
+> ⚠️ **Priorité 0 avant tout nouveau batch** : statuer sur le merge des branches `aeb21e90` + `e05c586e`
+> (10 creusements perdus autrement) et le sort de `135239c6`.
+> Descartes est déjà à 106 lignes sur `main` (creusement partiel disponible sur `135239c6`).
 > Réinterroger `python3 scripts/rank_philosophes.py --max-lines 100` avant chaque nouveau batch.
 
 ## Structure cible d'une fiche creusée
@@ -175,5 +174,7 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-20 | Creusement **Anselme** (84 → 122, `227a1e7`) : 13 idées clés (argument ontologique, fides quaerens intellectum, Gaunilon, Trinité, péché originel, satisfaction vicaire), section `## Postérité / Héritage` (Thomas, Descartes, Hegel, Kant, Gödel, Plantinga), 6 citations sourcées (Proslogion ch.2/4, De lib. arb. ch.1, De veritate ch.2, Cur Deus homo I ch.4, Monologion ch.1) ; correction : « Tu nous as créés pour toi » → Augustin, pas Anselme |
 | 2026-09-20 | Creusement **Voltaire** (90 → 120, `bdf4b75`) : 13 idées clés (candide, optimisme, tolérance, déisme, prose comme arme, progrès), section `## Postérité / Héritage` (Lumières, Comte, laïcité, Hegel/Taine, Nietzsche, Berlin), 9 citations (Candide I/XXX, Dict. « Fanatisme ») ; correction liens Hume/Locke/Bayle inexistants |
 | 2026-09-20 | Creusement **Épicure** (63 → 102, `eae354a`) : 12 idées clés (tétrapharmakos, clinamen, ataraxie, aponie, plaisirs stabiques, amitié, canonique), section `## Postérité / Héritage` (Lucrèce, Gassendi, Bentham/Mill, Marx, Nietzsche), 4 citations sourcées (DK 135 ×2, Sent. Vat. 25/78) |
-| 2026-09-20 | Creusement **Érasme** (14 → 90, `5659092`) : refonte complète — 13 idées clés (philosophia Christi, ironie, édition critique, tolérance, pacifisme), section `## Postérité / Héritage` (érasmisme, Luther, Lumières, Montaigne, Gide, Zweig), 4 citations (2 sourcées Adagia/Enchiridion, 2 non vérifiées), correction : « homo homini lupus » → proverbe Érasme, pas Hobbes |
-| 2026-09-22 | **Audit `philo-verify` Aristote clos** : 8 citations Bekker (1253a, 982b, 1003a, 431b, 1106b, 1098a, 1166a, 1096a) + Hegel « substance devenue sujet » (PhG §20) — **9/9 confirmés, 0 correction** ; trou de vérification de `TODO.md` levé |
+| 2026-09-20 | Creusement **Érasme** (14 → 90, `5659092`) : refonte complète — 13 idées clés (philosophia Christi, ironie, édition critique, tolérance, pacifisme), section `## Postérité / Héritage` (érasmisme, Luther, Lumières, Montaigne, Gide, Zweig), 4 citations (2 sourcées Adagia/Enchiridion, 2 non vérifiées), correction : « homo homini lupus » → proverbe Érasme, pas Hobbes ⚠️ *commit sur branche `aeb21e90`, non mergé* |
+| 2026-09-22 | **Audit `philo-verify` Aristote clos** : 8 citations Bekker (1253a, 982b, 1003a, 431b, 1106b, 1098a, 1166a, 1096a) + Hegel « substance devenue sujet » (PhG §20) — **9/9 confirmés, 0 correction** ; trou de vérification de `TODO.md` levé (`e1f9cdb`) |
+| 2026-09-22 | **Batch 3 workers** (accord JC) — **Socrate** ✅ 100→142 `b06a51c` · **Foucault** ✅ 59→107 `9b437dd` · **Saint_Simon** ✅ 60→106 `b68d34c` ; retours manquants 44→41 ; corrections Saint_Simon (triptyque → Comte, suicide 9 mars 1823) ; verify_links 0 cassé |
+| 2026-09-22 | **Anomalie git découverte** : 10 creusements ✅ (`aeb21e90` ×5, `e05c586e` ×5) ne sont pas sur `main` ; 3e branche `135239c6` supersédée (Descartes 106→99 exclusif). Merge à statuer par JC — cf. `TODO.md` § Points de vigilance |
