@@ -2,66 +2,90 @@
 
 ## Biographie
 - **Naissance :** 19 juin 1623, Clermont-Ferrand (Auvergne, royaume de France)
-- **Décès :** 19 août 1662, Paris
-- **Contexte historique :** France de Louis XIII puis Louis XIV. Conflits jansénistes (Port-Royal, contre les jésuites). Frontière science/foi, raison/religion.
-- **Formation / Parcours :** Enfant prodige, **précoce en mathématiques** (essaie de réécrire les *Éléments* d'Euclide à 12 ans, *Essai pour les coniques*, 1640). Fonde avec Fermat le **calcul des probabilités** (1654, *Correspondance avec Fermat*). Converti en 1654 (nuit du 23 novembre, « nuit de feu », mémorial cousu dans son habit). Retraite à **Port-Royal** (jansénistes). Polémiques avec les jésuites (*Provinciales*, 1656–1657). Mort à 39 ans.
+- **Décès :** 19 août 1662, Paris (39 ans)
+- **Contexte historique :** France de Louis XIII puis Louis XIV. Conflits jansénistes (Port-Royal contre les jésuites). Frontière science/foi, raison/religion au XVIIe siècle.
+- **Formation / Parcours :** Enfant prodige, **précoce en mathématiques** (réécrit les *Éléments* d'Euclide à 12 ans, *Essai pour les coniques*, 1640). Invente la **roue Pascaline** (1642). Expériences sur le vide et la pression atmosphérique (*Expériences nouvelles touchant le vide*, 1647 ; expérience du Puy-de-Dôme, 1648).
+- **1654 (année charnière) :** Fonde avec Fermat le **calcul des probabilités** (lettre du 29 juillet 1654 sur le « parti des dés »). La **nuit de feu** du 23 novembre 1654 : il coud dans son habit le *Mémorial* (« Feu. Dieu d'Abraham, d'Isaac, de Jacob… »), retrouvé après sa mort.
+- **Port-Royal :** Retraite auprès des jansénistes. *Entretien avec M. de Sacy* (1655) sur Épictète, Épicure et Montaigne. Polémiques avec les jésuites (*Les Provinciales*, 1656–1657). Débats sur la grâce (*Écrits sur la grâce*).
+- **Dernières années :** Maths et pédagogie pour les messieurs de Port-Royal (*Traité du triangle arithmétique*, écrit 1654 ; *Traités de géométrie et d'arithmétique*, 1657–1658). Maladie de l'estomac, mort à 39 ans.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
 | *Essai pour les coniques* | 1640 | Première publication (16 ans) — théorème de Pascal (hexagone mystique) |
-| *Expériences nouvelles touchant le vide* | 1647 | Contre le « vide qui fait horreur à la nature » (Aristote, scolastique) |
-| *Traités de l'équilibre des liqueurs et de la pesanteur de la masse de l'air* | 1653 (publié 1663) | La pression atmosphérique — réponse à Torricelli |
-| *Correspondance avec Fermat* | 1654 | Fondation du **calcul des probabilités** |
-| *Traité du triangle arithmétique* | posth. 1654 | Combinatoire, formule des probabilités |
+| *Expériences nouvelles touchant le vide* | 1647 | Contre le « vide qui fait horreur à la nature » (scolastique) |
+| *Traité de l'équilibre des liqueurs et de la pesanteur de la masse de l'air* | 1653 (publié 1663) | La pression atmosphérique — réponse à Torricelli |
+| *Correspondance avec Fermat* | juillet 1654 | Fondation du **calcul des probabilités** (lettre du 29 juillet 1654) |
+| *Traité du triangle arithmétique* | écrit 1654, **publié posth. 1665** | Combinatoire et probabilités (édition Desprez, MDCLXV) |
 | *Entretien avec M. de Sacy* | 1655 (publié posthume, 1728) | Dialogue entre Port-Royal, Épictète et Montaigne sur la conversion |
 | *Les Provinciales* (18 lettres) | 1656–1657 | Pamphlets antijésuites — chef-d'œuvre de prose française |
-| *Pensées* (posthume, 1670) | inachevé | Fragments d'un projet d'*Apologie de la religion chrétienne* |
+| *Écrits sur la grâce* | c. 1656–1658 (posth.) | Débat port-royalien sur la grâce efficace et le jansénisme |
 | *Traités de géométrie et de l'arithmétique* | 1657–1658 | Pédagogie mathématique pour les messieurs de Port-Royal |
+| *Pensées* | inachevées, **posth. 1670** | Fragments d'un projet d'*Apologie de la religion chrétienne* |
 
 ## Idées clés
-1. **Misère et grandeur de l'homme** — L'homme est un **roseau pensant** (*Pensées*, II, 200) : le plus faible de la nature, mais noble par la pensée. Cette **disproportion** le tient suspendu entre un néant et un infini qu'il dépasse et ne saisit pas. C'est le drame anthropologique pascalien.
-2. **Le divertissement** — L'homme fuit son vide intérieur par les passions, les affaires, le jeu, la cour. Le divertissement n'est pas un plaisir, c'est une **évasion de soi**. Pascal en fait une analyse morale et existentielle : toute notre vie consiste à chercher ce qui nous distraira de notre condition.
-3. **Le pari** — On ne peut pas **prouver** l'existence de Dieu, mais on doit **parier**. Parier pour Dieu a un gain infini et une perte finie ; parier contre a un gain fini et une perte infinie. C'est un **calcul d'espérance**, pas une démonstration — et un acte existentiel.
-4. **Cœur et raisons** — « Le cœur a ses raisons que la raison ne connaît point » (*Pensées*, IV, 277). La foi ne se démontre pas, elle se **sent**. Pascal rompt avec l'idée que la religion devienne un théorème de la raison : le cœur est l'organe d'une connaissance propre.
-5. **Esprit de géométrie vs esprit de finesse** — Deux démarches de la raison. L'esprit de géométrie **déduit** à partir de principes clairs ; l'esprit de finesse **sent** d'un coup, par l'intuition d'un tout. Le géomètre prouve, le fin **découvre**. Les deux sont irréductibles : on ne démontre pas une vérité morale ou spirituelle comme une proposition.
-6. **La critique de Descartes** — Pascal refuse la raison toute-puissante. Les preuves métaphysiques cartésiennes de Dieu sont pour lui des **vanités**. Il n'admet pas le Dieu des philosophes, clair et distinct : Dieu se connaît par le cœur, dans un rapport d'amour et d'humiliation.
-7. **Les trois ordres** — *La chair* (corps, intérêt), l'*esprit* (raison, gloire), la *charité* (amour divin). Les trois ordres ne se déduisent pas les uns des autres ; le dernier est le plus haut. La charité ouvre un **ordre du cœur** où l'amour de Dieu règle l'amour de soi et du prochain.
-8. **L'usage et la définition** — « Se moquer de la philosophie, c'est vraiment philosopher » (*Pensées*, IV, 4). Pascal est **philosophe en se moquant** de la philosophie : il use du doute, de l'ironie et de l'apologie pour détourner la raison de ses prétentions excessives.
+1. **Misère et grandeur de l'homme** — L'homme est un **roseau pensant**, « le plus faible de la nature » mais noble par la pensée (*Pensées*, Laf. 200 / Br. 347). Il est « un néant à l'égard de l'infini, un tout à l'égard du néant, un **milieu entre rien et tout** » (Laf. 199 / Br. 72). Toutes ces misères « prouvent sa grandeur » (Br. 397-398, 416) : c'est le drame anthropologique pascalien, ni ange ni bête. → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+2. **Le divertissement** — L'homme fuit son vide intérieur par les passions, les affaires, le jeu, la cour. Le divertissement n'est pas un plaisir, c'est une **évasion de soi** : « Tout le malheur des hommes […] [vient] de ne savoir pas demeurer en repos dans une chambre » (Laf. 136 / Br. 139). Toute notre vie consiste à chercher ce qui nous distraira de notre condition. → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
+3. **L'angoisse cosmique** — « Le silence éternel de ces espaces infinis m'effraie » (Laf. 201 / Br. 206). Les sciences, en élargissant l'univers, rendent l'homme plus petit et plus seul : l'infini n'est pas une consolation mais un **néant menaçant**. C'est le versant cosmique de la misère. → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
+4. **Le cœur contre la démonstration** — « Le cœur a ses raisons que la raison ne connaît point ; on le sait en mille choses » (Laf. 423 / Br. 277). La foi ne se démontre pas, elle se **sent** : le cœur est l'organe d'une connaissance propre, irréductible à la géométrie. Pascal rompt avec l'idée que la religion devienne un théorème de la raison. → [[E_Concepts/Raison/Raison|Raison]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+5. **Le pari** — On ne peut pas **prouver** l'inexistence ou l'existence de Dieu, mais on doit **parier** : « Il faut parier ; cela n'est pas volontaire, vous êtes embarqué » (Laf. 418 / Br. 233). Parier pour Dieu a un gain infini et une perte finie ; parier contre, l'inverse. C'est un **calcul d'espérance** — pas une démonstration — et un acte existentiel forcé par l'incertitude. → [[E_Concepts/Methode/Methode|Méthode]]
+6. **Probabilités et décision sous incertitude** — Avant le pari, Pascal **fonde le calcul des probabilités** avec Fermat (lettre du 29 juillet 1654, sur le « parti des dés et des parties » posé par de Méré). La mathématique du hasard devient une **technique de la décision** : raisonner non plus sur le certain, mais sur l'incertain et l'espérance. → [[E_Concepts/Methode/Methode|Méthode]]
+7. **Esprit de géométrie et esprit de finesse** — Deux démarches de la raison (Br. 1). L'esprit de géométrie **déduit** à partir de principes clairs et éloignés de l'usage commun ; l'esprit de finesse **sent** d'un coup, par des principes « devant les yeux de tout le monde ». Le géomètre prouve, le fin découvre. On ne démontre pas une vérité morale ou spirituelle comme une proposition. → [[B_Disciplines/Logique/Logique|Logique]] · [[E_Concepts/Raison/Raison|Raison]]
+8. **Raison des effets et pensée de derrière** — « Il faut avoir une **pensée de derrière**, et juger de tout par là, en parlant cependant comme le peuple » (Laf. 91 / Br. 336, section V du Brunschvicg). Juger les choses par leurs effets, non par leurs principes apparents : le respect dû à un homme « vêtu de brocatelle » tient à la force sociale qu'il incarne. Méthode de lecture du réel, opposée à l'abstraction. → [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Raison/Raison|Raison]]
+9. **Les trois ordres** — « Il y a trois ordres de choses : la chair, l'esprit, la volonté » (Br. 460). *Chair* (corps, intérêt), *esprit* (raison, gloire, science), *volonté/charité* (amour divin). Les trois ne se déduisent pas les uns des autres ; le dernier est le plus haut, et l'ordre de la charité ne se confond ni avec le corps ni avec l'esprit. → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
+10. **Le moi haïssable et l'amour-propre** — « Le moi est haïssable » (Br. 455) : tout moi qui se fait centre est haïssable aux autres et à lui-même. L'**amour-propre** explique la vanité, la gloire, la « pensée de derrière » des jugements humains. Analyse morale qui nourrira la psychologie des moralistes. → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+11. **Critique de Descartes et des preuves de Dieu** — « Se moquer de la philosophie, c'est vraiment philosopher » (Laf. 513 / Br. 4). Pascal refuse la raison toute-puissante : à Descartes, qui « aurait bien voulu […] pouvoir se passer de Dieu », il reproche de lui « faire donner une chiquenaude pour mettre le monde en mouvement » (Br. 77) — « Descartes inutile et incertain » (Br. 78). Dieu des philosophes clair et distinct ≠ Dieu du cœur, connu dans l'amour et l'humiliation. → [[E_Concepts/Raison/Raison|Raison]]
+12. **Coutume, autorité, préjugés** — « La coutume est notre nature » (Br. 89) : la foi elle-même s'installe par l'accoutumance, non par la démonstration. Face à la raison qui prétend tout fonder, Pascal tient compte des **préjugés, de l'éducation, du poids du passé** — une antique parenté avec le scepticisme, mise au service de l'apologie. → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+13. **Jansénisme, grâce et combat antijésuite** — Héritier d'[[C_Philosophes/Augustin_d_Hippone|Augustin]] par Port-Royal : la grâce est efficace, l'homme ne se sauve pas par ses forces. Les *Provinciales* attaquent la morale relâchée des jésuites (casuistique, probabilisme) et défendent une rigueur morale et théologique austère. La foi sans démonstration et la grâce structurent toute l'apologie. → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
 
 ## Courant / École philosophique
-- **Rationalisme critique** (XVIIe siècle)
-- **Fidéisme** (la foi avant la raison)
-- Jansénisme (Port-Royal)
-- Courants associés : augustinisme, scepticisme pyrrhonien, critique de la scolastique
+- **Jansénisme** (Port-Royal) — augustinisme radical : grâce efficace, prédestination, rigueur morale
+- **Apologiste chrétien** du XVIIe siècle (projet d'*Apologie de la religion chrétienne*)
+- Courants associés : critique du rationalisme (Descartes), héritage sceptique (Montaigne/Pyrrhon), moraliste, précurseur de la théorie des probabilités
+
+## Postérité / Héritage
+- **Circulation des *Pensées*** : publication posthume 1670 par Port-Royal ; les éditeurs ultérieurs (Molinais, Condorcet, Faugère, **Lafuma**, **Brunschvicg**, **Sellier**) ont reclassé les fragments — d'où l'existence de plusieurs systèmes de numérotation (d'où les références Laf./Br. utilisées ici).
+- **Théologie et philosophie religieuse** : héritage janséniste, débat sur la grâce ; lecteur majeur pour la théologie du XXe (de Lubac cite Pascal dans *Histoire et Esprit*).
+- **Kierkegaard** reprend le pari et l'existence « embarquée » ; l'existentialisme du XXe (Sartre, **Camus**) prolonge la condition de l'homme seul face au néant — Camus, dans *L'Homme révolté*, relit Pascal comme penseur du « souci de l'absolu ».
+- **Nietzsche** : lecteur passionné — « le seul **chrétien logique** » (lettre à Georg Brandes, 20 novembre 1888) ; cf. aussi *Aurore* §192 (Pascal, « premier d'entre tous les chrétiens »). Pascal incarne pour Nietzsche la probité intellectuelle poussée jusqu'à l'autodestruction de la raison.
+- **Sciences et décision** : le pari est discuté en théorie des jeux, en épistémologie (croire sans preuve), en éthique du risque — Pascal reste un des philosophes les plus actuels.
+- **Prose française** : les *Provinciales* sont le modèle du pamphlet moderne ; le style fragmentaire, l'aporisme et le choc des paradoxes font des *Pensées* une œuvre-monde à part.
 
 ## Influences
-- **À l'influence de :** Montaigne (le pyrrhonisme), Épictète (le stoïcisme, *De l'art de penser*), Descartes (lui-même rationaliste, mais Pascal le corrige), Augustin, Jansénius, Saint-Cyran (directeur de Port-Royal)
-- **Il a influencé :** Kierkegaard (le « saut »), Nietzsche (*Pensées* lues en traduction), Joseph de Maistre, Maine de Biran, le **jansénisme politique** (cf. *Ancien Régime*), l'existentialisme, la prose française moderne, l'argument de la *pari* discuté en théorie des jeux (Pascal est un précurseur)
+- **A l'influence de :** [[C_Philosophes/Montaigne|Montaigne]] (le pyrrhonisme, le *Moi*), Épicure et Épictète (les deux « moitiés » de la vérité humaine, opposées dans l'*Entretien avec M. de Sacy*), [[C_Philosophes/Descartes|Descartes]] (qu'il combat et dont il hérite la méthode mathématique), [[C_Philosophes/Augustin_d_Hippone|Augustin]] (par Jansénius et Saint-Cyran, théologie de la grâce)
+- **Il a influencé :** [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] (le « saut »), [[C_Philosophes/Nietzsche|Nietzsche]] (« le seul chrétien logique »), [[C_Philosophes/Malebranche|Malebranche]], [[C_Philosophes/Hume|Hume]] et l'épistémologie du risque, [[C_Philosophes/Camus|Camus]] et l'existentialisme, Joseph de Maistre et le jansénisme politique, la théorie des jeux (le « jeu de Pascal »), la prose française moderne
 
 ## Citations marquantes
-> « L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant. » — *Pensées* (II, 200)
-> « Le cœur a ses raisons que la raison ne connaît point. » — *Pensées* (IV, 277)
-> « L'homme est visiblement fait pour penser ; c'est toute sa dignité et tout son mérite ; et tout son devoir est de penser comme il faut. » — *Pensées* (I, 7)
-> « Il faut parier : cela n'est pas volontaire, vous êtes embarqué. » — *Pensées* (III, 233)
-> « Se moquer de la philosophie, c'est vraiment philosopher. » — *Pensées* (IV, 4)
-> « L'imagination se plaît à se grossir plutôt qu'à se rétrécir. » — *Pensées* (II, 88)
-> « L'homme est un néant à l'égard de l'infini, un tout à l'égard du néant, un milieu entre rien et tout. » — *Pensées* (II, 199)
+> Références : **Laf.** = éd. Lafuma · **Br.** = éd. Brunschvicg · **Sel.** = éd. Sellier. Toutes les références ci-dessous sont **attestées** (contrôlées dans le texte des éditions).
+> « L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant. » — *Pensées*, Laf. 200 / Br. 347 (Sel. 231)
+> « Le cœur a ses raisons que la raison ne connaît point ; on le sait en mille choses. » — *Pensées*, Laf. 423 / Br. 277
+> « Il faut parier : cela n'est pas volontaire, vous êtes embarqué. » — *Pensées*, Laf. 418 / Br. 233
+> « Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos, dans une chambre. » — *Pensées*, Laf. 136 / Br. 139 (Sel. 168)
+> « Le silence éternel de ces espaces infinis m'effraie. » — *Pensées*, Laf. 201 / Br. 206 (Sel. 233)
+> « Se moquer de la philosophie, c'est vraiment philosopher. » — *Pensées*, Laf. 513 / Br. 4
+> « L'homme est visiblement fait pour penser ; c'est toute sa dignité et tout son mérite [texte : métier] ; et tout son devoir est de penser comme il faut. » — *Pensées*, Br. 146
+> « L'homme est un néant à l'égard de l'infini, un tout à l'égard du néant, un milieu entre rien et tout. » — *Pensées*, Laf. 199 / Br. 72 (Sel. 230)
+> « Le moi est haïssable. » — *Pensées*, Br. 455
+> « La coutume est notre nature. » — *Pensées*, Br. 89
+> « Il faut avoir une pensée de derrière, et juger de tout par là, en parlant cependant comme le peuple. » — *Pensées*, Laf. 91 / Br. 336
+> « La vérité est la même à Toulouse qu'à Paris. » — Lettre à Fermat, 29 juillet 1654 (sur le « parti des dés »)
 
 ## Liens avec d'autres philosophes
-- **Opposition · [[C_Philosophes/Descartes|Descartes]]** → contemporain, parisien. Pascal critique l'idée d'une raison toute-puissante et le « Dieu des philosophes » démontrable par idées claires et distinctes. Le cartésianisme croit pouvoir prouver Dieu ; Pascal réplique que Dieu se connaît par le cœur, non par la géométrie.
-- **Influence · [[C_Philosophes/Montaigne|Montaigne]]** → modèle pour Pascal. L'*Entretien avec M. de Sacy* oppose Épictète (homme-grand) à Montaigne (homme-petit) pour montrer que seul le christianisme tient ensemble la grandeur et la misère. Le *Moi* pascalien dialogue constamment avec le *Moi* montaignien.
-- **Influence · Épictète** → Pascal l'a lu en détail, voir *De l'art de penser* : le stoïcisme est une **moitié** de la vérité (l'homme-grand), l'épicurisme l'autre (l'homme-petit). La vérité complète est chrétienne.
-- **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → influence majeure (jansénisme = augustinisme radical).
-- **Continuité · [[C_Philosophes/Malebranche|Malebranche]]** → continuateur de la critique pascalienne de la raison.
-- **Continuité · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → le « saut » (pascalien) est central dans la philosophie kierkegaardienne.
-- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → Pascal est « le seul logicien chrétien » (avant-propos d'*Aurore*).
-- **Filiation · Joseph de Maistre** → janséniste politique.
-- **Continuité · [[C_Philosophes/Hume|Hume]]** → le pari pascalien anticipe le **problème de l'induction** : comment justifier un raisonnement sans preuve absolue ?
-- **Continuité · [[C_Philosophes/Camus|Camus]]** → dans *L'Homme révolté*, Camus relit Pascal comme le penseur du **souci de l'absolu** et de la révolte face à l'absurde. L'homme « dépossédé » camusien prolonge la misère pascalienne sans l'issue de la foi.
+- **Opposition · [[C_Philosophes/Descartes|Descartes]]** → contemporain, parisien. Pascal critique l'idée d'une raison toute-puissante et le « Dieu des philosophes » démontrable par idées claires et distinctes ; le cartésianisme croit pouvoir prouver Dieu, Pascal réplique que Dieu se connaît par le cœur, non par la géométrie (Br. 77-78 : la « chiquenaude », Descartes « inutile et incertain »).
+- **Influence · [[C_Philosophes/Montaigne|Montaigne]]** → modèle pour Pascal. L'*Entretien avec M. de Sacy* oppose Épictète (homme-grand) à Montaigne (homme-petit) pour montrer que seul le christianisme tient ensemble grandeur et misère. Le *Moi* pascalien dialogue constamment avec le *Moi* montaignien (Laf. 5 « Disproportion de l'homme »).
+- **Influence · [[C_Philosophes/Epicure|Épicure]]** → dans l'*Entretien avec M. de Sacy*, l'épicurisme est la seconde « moitié » de la vérité humaine (l'homme-petit) : stoïcisme et épicurisme se complètent comme demi-vérités que le christianisme surplombe.
+- **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → influence majeure par Port-Royal : le jansénisme est l'augustinisme radicalisé (grâce efficace, prédestination, misère de l'homme sans Dieu).
+- **Continuité · [[C_Philosophes/Malebranche|Malebranche]]** → continuateur de la critique pascalienne de la raison orgueilleuse, prolongée dans sa théorie de la vision en Dieu.
+- **Continuité · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → le « saut » et l'engagement existentiel du pari sont centraux chez Kierkegaard, qui cite les *Pensées*.
+- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → lecteur admiratif : Pascal est « le seul chrétien logique » (lettre à Brandes, 20 nov. 1888) et « premier d'entre tous les chrétiens » (*Aurore* §192).
+- **Continuité · [[C_Philosophes/Hume|Hume]]** → le pari pascalien résonne avec la question humienne de la croyance sans preuve absolue (justification de l'attente, du risque).
+- **Continuité · [[C_Philosophes/Camus|Camus]]** → dans *L'Homme révolté*, Camus relit Pascal comme le penseur du « souci de l'absolu » : l'homme camusien prolonge la misère pascalienne sans l'issue de la foi.
+- **Filiation · Joseph de Maistre** → jansénisme politique (non fiché).
+- **Période** → [[04_Modernite/periode|Modernité]]
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]]
+- **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
@@ -73,22 +97,26 @@
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
+- **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
 
 ## Notes personnelles
-Pascal est **l'unique génie universel** français : mathématicien de génie (calcul des probabilités, calcul infinitésimal en concurrence avec Newton, machines à calculer), physicien (vidée, pression atmosphérique, équilibre des liqueurs), polémiste (les *Provinciales* sont le modèle du pamphlet français), théologien, moraliste, écrivain.
+Pascal est **l'unique génie universel** français : mathématicien (probabilités, machines à calcul), physicien (vide, pression atmosphérique), polémiste (*Provinciales*), théologien, moraliste, écrivain.
 
-Sa nuit du 23 novembre 1654 — il **coud** dans son habit un texte mystique (le *Mémorial*) qu'on retrouvera après sa mort. C'est le moment de la **conversion** : Pascal quitte la « science profane » pour Port-Royal. Mais il ne quitte **pas** la science : il continue à travailler, à s'intéresser aux mathématiques jusqu'à la fin (la *Roulette* est de 1658–1659).
+Sa nuit du 23 novembre 1654 — il **coud** dans son habit un texte mystique (le *Mémorial*). C'est le moment de la **conversion** : Pascal quitte la « science profane » pour Port-Royal, sans jamais cesser totalement la science (jeu de palet, *Roulette*, 1658-1659).
 
-L'argument du pari est **récurrent** en philosophie et en théologie modernes. Il est discuté en théorie des jeux (jeu de Pascal), en épistémologie (croire sans preuve), en éthique animale (dommage asymétrique), en intelligence artificielle (thique à long terme). Pascal est, à cet égard, l'un des philosophes les **plus actuels**.
+L'argument du pari est **récurrent** en philosophie et en théologie modernes — théorie des jeux, épistémologie, éthique du risque, IA. La *Roue Pascaline* (1642) fait de Pascal un ancêtre de l'informatique.
 
-L'invention de la **machine à calculer** (1642, *Roue Pascaline*) fait de Pascal un ancêtre de l'informatique. Il est aussi l'inventeur de la première **calculatrice commerciale** de l'histoire. Comme quoi, on peut être mathématicien, physicien, théologien, polémiste et ingénieur en une seule vie.
+**Points critiques / corrections apportées lors du creusement :**
+- *Traité du triangle arithmétique* : écrit en 1654, **publié posthume en 1665** (Desprez) — la fiche indiquait à tort « posth. 1654 ».
+- Numérotation des *Pensées* : la fiche utilisait un système hybride non explicité ; références désormais en **Laf./Br./Sel.**, avec la clé d'édition rappelée en tête des citations.
+- « Silence des espaces infinis » → fragment exact : Laf. 201 / Br. 206, texte : « Le silence **éternel**… » ; « L'homme est visiblement fait pour penser » → Br. 146 (l'ancienne cote « I, 7 » était erronée) ; « cœur » → Br. 277 / Laf. 423.
+- Citation « L'imagination se plaît à se grossir » : **non retrouvée** dans le Brunschvicg consulté → retirée des citations (statut : non vérifié).
+- Attribution Nietzsche : « seul logicien chrétien » (avant-propos d'Aurore) corrigé en « seul **chrétien logique** » (lettre à Brandes, 20 nov. 1888) + *Aurore* §192.
 
-Son style est un modèle de **prose classique** : la phrase courte, l'aporisme, le choc des paradoxes. Il pense en **fragments** parce qu'il pense par **contrastes** : grandeur/misère, cœur/raison, géométrie/finesse, foi/charité. La forme des *Pensées* est à la mesure d'une pensée qui refuse les systèmes.
-
-Sa pensée reste un **laboratoire philosophique permanent** : théorie des jeux, éthique du risque, épistémologie des croyances, phénoménologie du divertissement, philosophie du cœur. Rarement une œuvre inachevée aura produit autant de lignes de fuite.
-
-Sur le plan strictement philosophique, Pascal marque un tournant : il déplace la question de la **vérité** de la démonstration vers le **témoignage du cœur**, et la question de la **connaissance** de l'universalité abstraite vers l'intuition du particulier. Son apport à la théorie de la connaissance est moins un système qu'une mise en garde contre les prétentions exclusives de la raison géométrique.
+Son style est un modèle de **prose classique** : phrase courte, aporisme, choc des paradoxes. Il pense en **fragments** parce qu'il pense par **contrastes** : grandeur/misère, cœur/raison, géométrie/finesse, chair/esprit/charité. La forme des *Pensées* est à la mesure d'une pensée qui refuse les systèmes.
 
 ---
 *Créée le : 2026-09-06*
+*Enrichie le : 2026-09-22 (creusement : biographie, 13 idées clés, section Postérité, 12 citations Laf./Br. attestées, 2 corrections factuelles)*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
