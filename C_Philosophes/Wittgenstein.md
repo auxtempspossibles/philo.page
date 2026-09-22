@@ -1,65 +1,124 @@
 # Ludwig Wittgenstein
 
 ## Biographie
-- **Naissance :** 26 avril 1889, Wien (Autriche)
-- **Décès :** 29 avril 1951, Cambridge (Royaume-Uni)
-- **Contexte historique :** Première Guerre mondiale, déclin de l'Empire austro-hongrois, entre-deux-guerres.
-- **Parcours :** Études à l'École polytechnique de Wuppertal, puis à Cambridge sous Russell. Il alterne entre la vie de professeur et des périodes d'isolement (jardinage, architecture).
+- **Naissance :** 26 avril 1889, Wien (Autriche-Hongrie), dans l'une des plus riches familles industrielles et culturelles de Vienne (père : Karl Wittgenstein, ingénieur et industriel ; mère : Leopoldine, musicienne).
+- **Décès :** 29 avril 1951, Cambridge (Royaume-Uni), d'un cancer (diagnostiqué en 1949) ; il avait 61 ans. Dernières paroles rapportées : « Tell them I've had a wonderful life » (Monk 1990 : 579, légende rapportée par Norman Malcolm).
+- **Contexte historique :** Apogée et effondrement de l'Empire austro-hongrois, Première Guerre mondiale (1914-1918), Vienne de la *fin de siècle* (Musil, Kraus, Schönberg, Loos, Mach, Boltzmann), entre-deux-guerres, montée du nazisme, Seconde Guerre mondiale, naissance de la philosophie analytique et du positivisme logique.
+- **Formation / Parcours :**
+  - Études d'**ingénierie aéronautique à Manchester** (1908-1911) où son intérêt pour la philosophie des mathématiques pures le détourne de l'ingénierie et le pousse à lire Russell et Frege. *(Note critique : la fiche antérieure disait « École polytechnique de Wuppertal » — c'est faux, voir [VERIFICATION.md](./VERIFICATION.md) ; correction faite.)*
+  - Sur le conseil de **Frege**, entre à **Cambridge** en 1911 pour étudier la logique sous **Bertrand Russell** ; discussions également avec **G. E. Moore** et **John Maynard Keynes**. Russell note en 1911 : « An unknown German appeared … obstinate and perverse, but I think not stupid » (Monk 1990 : 38).
+  - **Première Guerre mondiale** (1914-1918) : s'engage dans l'armée austro-hongroise ; écrit l'essentiel du *Tractatus* dans les tranchées et en captivité (prisonnier en Italie de nov. 1918 à août 1919).
+  - Dans les **années 1920**, se considère comme ayant résolu tous les problèmes philosophiques : donne sa part de l'héritage familial (selon Monk, environ 150 millions d'euros actuels), exerce divers métiers (jardinier, instituteur, architecte assistant, moine).
+  - Rencontre les membres du **Cercle de Vienne** (Schlick, Carnap, Waismann) à plusieurs reprises entre 1926 et 1930, ce qui contribuera à son retour à la philosophie.
+  - Retourne à **Cambridge en 1929** (PhD en 1929 sur le *Tractatus*, avec Russell et Moore comme examinateurs).
+  - Professeur à Cambridge **1930-1947** ; retraites périodiques en Norvège et en Irlande.
+  - Diagnostic de **cancer de la prostate en 1949**. Travaille à *On Certainty* jusqu'à ses derniers jours. Mort le 29 avril 1951 (à peine trois jours après son 62e anniversaire).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| Tractatus Logico-Philosophicus | 1921 | Sa première période : logique et limites du langage |
-| Recherches philosophiques | 1953 | Posthume : jeux de langage, usage du langage |
-| Philosophie de l'Autriche (essais divers) | - | Recueil de réflexions sur la logique et le langage |
+| *Notes on Logic* / *Notes Dictated to G. E. Moore* | 1913-1914 | Cahiers manuscrits préparatoires au *Tractatus* |
+| *Tractatus Logico-Philosophicus* | 1921 (all.) / 1922 (angl. trad. Ogden & Ramsey) | Œuvre de la première philosophie : image logique du monde, atomisme logique, limites du langage. Re-traduit par Pears & McGuinness (1961). |
+| *Some Remarks on Logical Form* | 1929 | Conférence à l'Aristotelian Society : fissuration de l'atomisme logique strict |
+| *Philosophical Remarks* | 1964 (ms. années 1930) | « Wittgenstein intermédiaire » : transition entre *Tractatus* et *Investigations* |
+| *The Blue and Brown Books* | 1958 (dictées 1933-1935) | Préparations des *Investigations*, publiées à partir des notes d'étudiants |
+| *Philosophical Grammar* | 1974 (ms. années 1930) | Édité par Rhees ; discussions sur la logique et la grammaire |
+| *Remarks on the Foundations of Mathematics* | 1956 (ms. 1937-1944) | Phil. des maths : anticonstructivisme, conventionnalisme |
+| *Philosophical Investigations* | 1953 (posthume) | Œuvre majeure de la seconde philosophie ; jeux de langage, usage, règle, langage privé |
+| *On Certainty* | 1969 (ms. 1949-1951) | Derniers écrits : hinges, doute, fondement non-propositionnel de la connaissance |
+| *Zettel* | 1967 | Fragments édités par Anscombe et von Wright |
+| *Culture and Value* | 1977 | Aphorismes sur la culture, la musique, la religion, la vie |
+| *Geheime Tagebücher* (Secret Diaries) | 1991 | Journaux intimes de la période 1914-1916 ; lecture de Tolstoi, conversion morale |
+| *Big Typescript* (TS 213) | 2000 | Manuscrit des années 1930, préfiguration des *Investigations* |
 
 ## Idées clés
-1. **La limite du langage** — "Les limites de mon langage signifient les limites de mon propre moi." Le langage ne décrit pas le monde, il est la structure qui permet d'en parler.
-2. **Le Tractatus (Logique-Atomisme)** — Le langage est une image de la réalité. Ce qui ne peut être dit logiquement (l'éthique, l'esthétique, le sens de la vie) doit être gardé pour le silence.
-3. **Les Jeux de Langage (Philosophie de la seconde période)** — Le sens d'un mot n'est pas son objet, mais son *usage* dans un contexte social donné. Le langage est une activité régie par des règles.
-4. **Le Silence** — La philosophie ne doit pas chercher à résoudre des problèmes métaphysiques, mais clarifier le langage pour dissiper les "faux problèmes".
+1. **L'image logique du monde (Bildtheorie)** (*TLP* 1, 1.1, 2.12) → [[B_Disciplines/Logique/Logique|Logique]] — Le monde est la totalité des faits, non des choses (*TLP* 1.1). Une proposition est une image (*Bild*) d'un état de choses : ses éléments représentent des objets combinés comme les éléments de l'image. L'image « saisit la réalité » par la forme de représentation (Form der Abbildung), partagée entre l'image et le représenté (*TLP* 2.1511 : « *That is how a picture is attached to reality; it reaches right out to it* »). Cette théorie conditionne toute la première philosophie.
+2. **L'atomisme logique et la proposition élémentaire** (*TLP* 2.02, 2.0201, 3.25) — « Les objets sont simples » (*TLP* 2.02). Les propositions complexes s'analysent en propositions élémentaires (vraies ou fausses en vertu d'un seul état de choses), elles-mêmes fonctions de vérité des noms. La forme logique de la proposition est isomorphe à la forme du fait représenté : d'où l'idée que la logique montre la structure du monde (« la logique est une image du monde », *TLP* 4.121). La distinction *senseless* (tautologies) / *nonsensical* (métaphysique) en découle.
+3. **Ce qui ne peut être dit doit être montré** (*TLP* 4.1212, 6.522) — La proposition montre son sens ; les tautologies et contradictions montrent la structure logique sans rien dire (*sinnlos*, dénuées de sens au sens strict) ; les énoncés métaphysiques, éthiques, esthétiques et religieux sont *unsinnig* (dépourvus de sens) parce qu'ils transgressent les limites du langage. D'où la phrase finale, 7 : « *Wovon man nicht sprechen kann, darüber muss man schweigen* » (Ogden : « What we cannot speak about we must pass over in silence »). Wittgenstein lui-même considérait cette proposition comme un « *Klimax* » et non comme une thèse métaphysique.
+4. **Le mystique, l'éthique et la valeur** (*TLP* 6.41-6.522) — « Le sens du monde doit être en dehors du monde » (*TLP* 6.41). L'éthique, l'esthétique et la religion sont des questions de valeur absolue, qui se *montrent* dans l'existence même du monde mais ne se *disent* pas dans le langage. Cette lecture éthique du *Tractatus* (la plus discutée) est attestée par les *Notebooks 1914-1916*, le *Conference on Ethics* (1929) et la correspondance.
+5. **L'image et la proposition comme analyse logique** (*TLP* 4.011, 4.112) — La philosophie doit rendre les propositions claires en montrant leur forme logique ; « la totalité des propositions vraies est la totalité des sciences de la nature » (*TLP* 4.11). Le philosophe n'énonce pas de thèses : il analyse, clarifie, « élucide » les propositions des autres. Le but est de « tracer une limite à l'expression des pensées » (Préface).
+6. **Le « second » Wittgenstein : jeux de langage et forme de vie** → [[E_Concepts/Langage/Langage|Langage]] — À partir des années 1930, Wittgenstein abandonne l'atomisme logique. Le langage n'est pas une image du monde mais une **activité réglée** (*Tätigkeit*), diversifiée en d'innombrables **jeux de langage** (*Sprachspiele*) — formes primitives ou sophistiquées d'usage des mots, ancrées dans des **formes de vie** (*Lebensformen*). La phrase programmatique de *PI* §23 (« *if anyone utters the word … I'll show him the game with the words … as a game …* ») marque le tournant. Référence principale : *Philosophical Investigations* §1-§133 (partie I) et §§ p. 174-242 (partie II).
+7. **Le sens d'un mot est son usage dans le langage** (*PI* §43) — « For a large class of cases — though not for all — in which we employ the word 'meaning' it can be defined thus : the meaning of a word is its use in the language. » La citation souvent isolée est en fait encadrée par une restriction : tous les mots ne se réduisent pas à leur usage (notamment les noms propres). Cf. *PI* §§ 10-12, 23, 30, 43, 138-141, où Wittgenstein précise progressivement la thèse.
+8. **L'argument du langage privé** (*PI* §§ 243-315) → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] — Il ne peut exister un « langage que seul un individu peut comprendre », parce que les règles et les significations sont publiques (savoir une règle suppose un critère d'application partagée) et parce que l'idée d'une « sensation purement privée » repose sur une mauvaise grammaire des mots « savoir », « croire », « se tromper ». Wittgenstein ne « réfute » pas le langage privé au sens empirique ; il dissout l'illusion grammaticale qui en fait un concept cohérent.
+9. **Suivre une règle et le paradoxe de la règle** (*PI* §§ 138-242, surtout §201 et §202) — « This was our paradox : no course of action could be determined by a rule, because every course of action can be made out to accord with the rule. » La réponse n'est pas un réalisme des « interprétations » mais un rappel à la pratique (*PI* §202 : « *That's why 'following a rule' is a practice* ») : suivre une règle suppose un usage, un entraînement, une forme de vie. À *PI* §217, « *my spade is turned. Then I am inclined to say : 'This is simply what I do.'* » — formulation du « bedrock » (socle) qui résiste à toute justification ultérieure.
+10. **Ressemblance de famille** (*PI* §§ 66-67, cf. aussi *Philosophical Investigations* I, §67) — Les concepts (par exemple « jeu ») ne sont pas définis par un ensemble de propriétés communes à tous les exemplaires mais par un **réseau de ressemblances qui se chevauchent** : « I can think of no better expression to characterize these similarities than 'family resemblances' ». Le modèle classique de la définition par genre prochain et différence spécifique est remplacé par celui des **familles finies** — Wittgenstein applique à la grammaire ce que Darwin a appliqué aux espèces.
+11. **Philosophie comme thérapie grammaticale** (*PI* §133, *PI* §255, *PI* §309) — La philosophie n'est ni une théorie ni une doctrine, mais une activité : dissiper les illusions métaphysiques en montrant la grammaire des mots qui les engendrent. « What is your aim in philosophy ? — To show the fly the way out of the fly-bottle. » (*PI* §309). La méthode est comparative : on assemble des cas d'usage pour voir où l'analogie va et où elle s'arrête (« langage-jeu de philosophie »).
+12. **Mathématiques et anticonstructivisme** (*RFM*, *Big Typescript*, *Lectures on the Foundations of Mathematics* 1939) — Contre Frege, Russell et le constructivisme (Brouwer, Heyting), Wittgenstein considère les mathématiques comme un **réseau de règles et de techniques grammaticales** : « *Mathematics is a method* » (TLP 6.2 reprise critique) ; on ne « découvre » pas des vérités mathématiques, on **suit des règles**. Les propositions mathématiques ne sont pas vraies ou fausses au sens empirique : ce sont des règles de grammaire ou des règles de transformation de signes. Voir §1-§3 de *RFM*.
+13. **La certitude et les « hinges » (gonds)** (*On Certainty*, §94-§299, surtout §341, §494) — Le doute a besoin de **gonds** sur lesquels il s'appuie : « *If I am in doubt whether this is my hand, how can I be in any doubt about the meaning of the word 'hand' ?* » (*OC* §494). Les propositions de certitude (*hinge certainties*) ne sont ni empiriques ni a priori : elles sont la trame non-propositionnelle qui rend possible le jeu des propositions douteuses. Wittgenstein réplique aussi à Moore (*A Defence of Common Sense*, 1925 ; *Proof of an External World*, 1939) : la réponse à l'idéalisme et au scepticisme ne passe pas par la démonstration, mais par le rappel que le doute n'a pas de sens hors d'un jeu de langage.
 
 ## Courant / École philosophique
-- Philosophie analytique (période 1)
-- Philosophie du langage ordinaire (période 2)
+- **Philosophie analytique** (fondateur au sens fort, avec Frege et Russell).
+- **Première philosophie** : **atomisme logique** ; lecture picturale du langage.
+- **Seconde philosophie** : **philosophie du langage ordinaire**, proche d'Oxford (Ryle, Austin) sur le versant de l'usage, mais en rupture avec le programme oxonien sur l'argument du langage privé et le suivi d'une règle.
+- **Rejet de l'école** : Wittgenstein n'a fondé ni école ni institution ; sa pensée a été diffusée par ses éditeurs-traducteurs (Anscombe, Rhees, von Wright, Hacker, McGuinness).
+
+## Postérité / Héritage
+- **Bertrand Russell** (Cambridge, 1911-1913) : maître, puis interlocuteur inquiet. Russell introduit le *Tractatus* (1922) mais Wittgenstein juge cette lecture « pleine de malentendus » ; la rupture consomme la séparation entre la philosophie russellienne et la tradition wittgensteinienne.
+- **L'**[[C_Philosophes/John_Locke|influence]] est surtout transmise au **Cercle de Vienne** par les visites de Wittgenstein à Schlick (1926-1930) et la rencontre avec Carnap et Waismann. Moritz Schlick, Rudolf Carnap, Friedrich Waismann, Otto Neurath reconnaissent leur dette envers la conception de la logique comme tautologie et de la philosophie comme syntaxe logique. **A. J. Ayer** (*Language, Truth and Logic*, 1936) popularise cette lecture en Grande-Bretagne. Wittgenstein récuse pourtant le label d'« empirisme logique » et insiste sur le caractère non-doctrinal de son projet.
+- **Oxford — philosophie du langage ordinaire** : **Gilbert Ryle** (bien que critique de la mystique), **J. L. Austin** (sens et force, performatifs — Wittgensteins influence indirecte), **P. F. Strawson** (*Individuals*, 1959 — la « descriptive metaphysics » partage avec le second Wittgenstein le refus de réviser la grammaire commune).
+- **Saul Kripke** (*Wittgenstein on Rules and Private Language*, 1982) : la lecture « sceptique » du paradoxe de la règle fait de Wittgenstein un *sceptique solutionnant* — le scepticisme est résolu, non en montrant qu'une interprétation correcte existe, mais en montrant que l'idée même d'un fait objectif déterminant l'application correcte n'a pas de sens. Cette lecture, contestée par Baker & Hacker, McDowell, Wright, Putnam, relance tout le débat sur la normativité.
+- **Stanley Cavell** (*The Claim of Reason*, 1979 ; *Must We Mean What We Say?*, 1969) : la lecture « thérapeutique » qui prolonge les *Investigations* sur la question du **scepticisme ordinaire** (autrui, monde extérieur, connaissance) — un Wittgenstein qui lit la philosophie comme attention aux formes de l'expression.
+- **G. E. M. Anscombe**, **P. M. S. Hacker**, **Gordon Baker**, **Cora Diamond**, **Rush Rhees**, **Georg Henrik von Wright** : la tradition « orthodoxe » de l'exégèse wittgensteinienne, attachée à la lettre des *Nachlass* et hostile aux lectures « néo-wittgensteiniennes » (Kripke, Cavell). Hacker a consacré un monumental *Analytical Commentary on the Philosophical Investigations* (4 volumes).
+- **John McDowell** (*Mind and World*, 1994) et **Robert Brandom** (*Making It Explicit*, 1994 ; *Articulating Reasons*, 2000) : Wittgenstein relu en grammaire normative du « jeu de donner et demander des raisons ». Brandom fait des *Investigations* la matrice d'une **philosophie du langage** pragmatique et inferentialiste, qui informe le néopragmatisme et la sémantique contemporaine.
+- **Michael Dummett** (*The Seas of Language*, 1993) et **Crispin Wright** (commentaire de *On Certainty*, 1985) : la philosophie des mathématiques et l'épistémologie contemporaines prolongent la discussion wittgensteinienne sur les règles, le constructivisme, le réalisme.
+- **Continuum analytique/continental** : **Gilles Deleuze** (cours sur Wittgenstein, 1980-1986, publiés), **Jacques Derrida** (lectures de Wittgenstein, mais critiques sur l'idée de « jeu de langage » comme idéal régulateur), **Pierre Bourdieu** (usage critique de l'« illusion wittgensteinienne »). Une tradition francophone, autour de **Christian Sommer**, **Elisabeth Rigal**, **Jean-Pierre Cometti**, **Gérard Granel**, lit Wittgenstein comme philosophe de la **différence** plutôt que de l'usage.
+- **Reconnaissance institutionnelle** : Wittgenstein est, avec Frege et Russell, l'un des trois philosophes unanimement reconnus comme fondateurs de la philosophie analytique du XXe siècle. Sa pensée a refaçonné la philosophie du langage, la philosophie de l'esprit, l'épistémologie et la philosophie des mathématiques.
 
 ## Influences
-- **A l'influence de :** Bertrand Russell (logique), Gottlob Frege, la structure mathématique.
-- **Il a influencé :** Toute la philosophie analytique anglo-saxonne, le structuralisme.
+- **À l'influence de :** [[C_Philosophes/Russell|Russell]] (maître, logique, atomisme logique), [[C_Philosophes/Schopenhauer|Schopenhauer]] (lecteur jeune, thématique du vouloir, ascétisme, *World as Will and Representation*), Arthur Schopenhauer (influence stylistique avouée dans le *Tractatus*), Gottlob Frege (logique, rencontre à Iéna 1911 — Wittgenstein n'a presque rien publié de son vivant, mais reconnaît dans *Tractatus* et *Grundgesetze* l'origine du programme), G. E. Moore (Common Sense, *A Defence of Common Sense*, *A Reply to My Critics*), Henri Bergson (le temps, la durée — influences discutées), [[C_Philosophes/Kant|Kant]] (la dimension transcendantale du *Tractatus*), [[C_Philosophes/Platon|Platon]] (ascétisme moral, mystique), Mach, Hertz (la représentation scientifique), Tolstoï (*Évangile abrégé* — journal 1914-1916 : conversion morale), Karl Kraus (satire du langage journalistique), Adolf Loos (architecture, rejet de l'ornement).
+- **Il a influencé :** la philosophie analytique du XXe siècle dans son ensemble, le positivisme logique (Cercle de Vienne), la philosophie du langage ordinaire d'Oxford, la philosophie de l'esprit (sur le langage privé et l'intentionnalité), la philosophie des mathématiques (constructivisme, finitisme), Kripke, Cavell, Diamond, Hacker, McDowell, Brandom, Dummett, Wright ; en France, Deleuze, Derrida, Bourdieu.
 
 ## Citations marquantes
-> « Ce dont on ne peut parler, il faut le taire. » — Tractatus Logico-Philosophicus
-> « Le sens d'un mot est son usage dans le langage. » — Recherches philosophiques
+> « The world is all that is the case. » — *Tractatus Logico-Philosophicus*, 1 (Ogden trans.)
+> « What we cannot speak about we must pass over in silence. » — *Tractatus Logico-Philosophicus*, 7 (Ogden trans.)
+> « The picture is a model of reality. » — *Tractatus*, 2.12 (Ogden trans.)
+> « My fundamental thought is that the *logical constants* do not represent. That the *logic* of the facts cannot be represented. » — *Tractatus*, 4.0312 (Ogden trans.)
+> « The totality of true propositions is the total natural science (or the totality of the natural sciences). » — *Tractatus*, 4.11 (Ogden trans.)
+> « For a large class of cases — though not for all — in which we employ the word 'meaning' it can be defined thus : the meaning of a word is its use in the language. » — *Philosophical Investigations*, §43 (Anscombe trans.)
+> « I can think of no better expression to characterize these similarities than 'family resemblances' ; for the various resemblances between members of a family : build, features, colour of eyes, gait, temperament, etc. overlap and criss-cross in the same way. » — *Philosophical Investigations*, §67 (Anscombe trans.)
+> « This was our paradox : no course of action could be determined by a rule, because every course of action can be made out to accord with the rule. » — *Philosophical Investigations*, §201 (Anscombe trans.)
+> « What is your aim in philosophy ? — To show the fly the way out of the fly-bottle. » — *Philosophical Investigations*, §309 (Anscombe trans.)
+> « If you know that here is one hand, we'll grant you all the rest. » — *On Certainty*, §1 (Anscombe & Paul trans.)
 
 ## Liens avec d'autres philosophes
-- **Filiation · [[C_Philosophes/Russell|Russell]]** : Son mentor et ami, qui a été dérouté par la radicalité de sa logique.
-- **Continuité · Le passage du "Premier" au "Second" Wittgenstein** : Le défi de concililier la logique pure du *Tractatus* avec l'usage quotidien des mots.
-
-- **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
-- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
-- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
-- **Raison** → [[E_Concepts/Raison/Raison|Raison]].
-- **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+- **Période · [[06_Xxe_Siecle/periode|XXe siècle]]** → Fiche de contexte du XXe siècle philosophique.
+- **Filiation · [[C_Philosophes/Russell|Russell]]** → Maître et ami à Cambridge (1911-1913) ; Wittgenstein élabore le *Tractatus* en réaction à Russell (atomisme logique, types, neutralité du métalangage). Russell écrit l'introduction au *Tractatus* (1922), jugée par Wittgenstein « pleine de malentendus ». La rupture consomme la séparation entre Russell et la tradition wittgensteinienne.
+- **Filiation · Frege** (Gottlob Frege) → Wittgenstein rencontre Frege en 1911 (Iéna) sur le conseil de Russell ; Frege est l'inspirateur méconnu du programme logique du *Tractatus*. Sa mort en 1925 et la publication posthume des *Nachlass* renforceront l'influence de Frege sur le second Wittgenstein. *(Note : Frege n'a pas de fiche dans le vault ; le lien est documenté en prose.)*
+- **Filiation · Moore** (G. E. Moore) → Wittgenstein suit les cours de Moore à Cambridge en 1911 ; la *Moore's Notes* de 1930-1933 documente les séminaires de Wittgenstein. *On Certainty* est une réponse directe à *A Defence of Common Sense* (1925).
+- **Continuité · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → Lecteur fervent dans sa jeunesse, Wittgenstein place *Le monde comme volonté et comme représentation* (1818) au-dessus de tous les autres livres. L'influence est repérable dans le *Tractatus* (la volonté comme limite du monde, 6.43) et dans l'éthique du silence.
+- **Influence · Cercle de Vienne** (Schlick, Carnap, Waismann) → L'empirisme logique s'inspire du *Tractatus* (conception tautologique de la logique, syntaxe logique). Wittgenstein critique ce programme dès 1929-1931 et refuse l'étiquette.
+- **Continuité · [[C_Philosophes/Kant|Kant]]** → Le *Tractatus* reprend l'idée transcendantale d'une condition de possibilité de l'expérience (la forme logique), tout en récusant la chose en soi. Le second Wittgenstein déplace la question transcendantale vers la grammaire.
+- **Influences (non-fiches) — Hertz, Tolstoi, Kraus, Mach, Loos, Spengler** → cités pour la formation intellectuelle : la *Mechanik* de Hertz (l'image comme modèle), *L'Évangile abrégé* de Tolstoï (1914-1916 : conversion morale), *Die demolirte Literatur* de Kraus (satire du langage journalistique), la *Mach's Analyse der Empfindungen* (lecture empiriste), *Ornament und Verbrechen* de Loos.
+- **Influence · Kripke** (Saul Kripke) → Lecture « sceptique » du paradoxe de la règle (*Wittgenstein on Rules and Private Language*, 1982), qui a profondément renouvelé la réception des *Investigations* et ouvert un débat toujours ouvert sur la normativité sémantique. *(Note : Kripke n'a pas de fiche dans le vault.)*
+- **Continuité · Strawson** (P. F. Strawson) → *Individuals* (1959) prolonge l'attention wittgensteinienne à la grammaire des termes descriptifs, dans une « descriptive metaphysics » qui refuse de réviser la grammaire commune.
+- **Continuité · Brandom** (Robert Brandom) → *Making It Explicit* (1994) construit une sémantique inferentialiste en référence explicite aux *Investigations* et au slogan « meaning is use ».
+- **Influence · Carnap** (Rudolf Carnap) → Confrontation directe à Vienne et à Cambridge (visites 1926-1930) ; Carnap reconnaît la dette mais Wittgenstein critique le « programme logique » de Carnap dès 1931 (*Waismann, The Voices of Wittgenstein*).
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+- **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
+- **Discipline (philosophie du langage)** → [[E_Concepts/Langage/Langage|Langage]] *(proxy : pas de fiche `B_Disciplines/Philosophie_du_langage/`)*
 
 ## Concepts associés
-- **Langage** → [[E_Concepts/Langage/Langage|Langage]] (limites du langage, jeux de langage)
-- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (propositions images de la réalité)
-- **Raison** → [[E_Concepts/Raison/Raison|Raison]]
-- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]] — limite du langage (*Tractatus*), jeu de langage et usage (*Investigations*)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — proposition comme image de la réalité
+- **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — hinges (*On Certainty*)
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]] — la grammaire des mots « raison », « règle », « fondement »
+- *(Note : les concepts canoniques de la seconde philosophie — **jeu de langage**, **forme de vie**, **suivre une règle**, **ressemblance de famille**, **image**, **proposition**, **atomisme logique**, **certitude / hinge** — ne sont pas encore fichés comme entrées `E_Concepts/` ; ils restent documentés ici en prose.)*
 
 ## Notes personnelles
-- Wittgenstein est le philosophe de la "clarté". Il ne cherche pas à construire un système, mais à nettoyer les malentendus du langage.
-- Sa vie est aussi importante que sa pensée : une quête de pureté et d'authenticité presque monacale.
-- La **seconde période** (Recherches philosophiques) opère un tournant : du « Tractatus » (langage image de la réalité, atomisme logique) aux **jeux de langage** (le sens est l'usage dans une forme de vie).
-- Le **silence** comme limite : « Ce dont on ne peut parler, il faut le taire » — éthique, esthétique, sens de la vie échappent à la logique.
-- Son influence traverse l'analytique (Austin, Strawson) et la philosophie du langage ordinaire ; dialogue critique avec les post-structuralistes.
+- Wittgenstein est le philosophe qui a le plus refaçonné la **philosophie du langage** au XXe siècle. Sa double philosophie (atomisme logique, puis grammaire de l'usage) est souvent lue comme une rupture ; la recherche actuelle (Stern, Kuusela) défend plutôt une **continuité problématique** — les deux phases partagent le refus de la psychologie, la critique des généralités métaphysiques et l'attention aux usages effectifs des mots.
+- La **dimension éthique** du *Tractatus* est souvent négligée par les lectures purement logiques : « le sens du monde doit être en dehors du monde » (*TLP* 6.41) fait de l'éthique le lieu où la logique rencontre son silence. Les *Geheime Tagebücher* (1914-1916) éclairent ce moment : Wittgenstein y consigne la lecture de Tolstoï et une demande de pureté éthique qui commande la rédaction du *Tractatus*.
+- Sa **vie** est elle-même philosophique : donner sa part d'héritage, enseigner dans des écoles de campagne, tailler des branches en Norvège, architecte assistant à Vienne. Le style austère, la musique (il joueait du sifflet et avait une sensibilité musicale exceptionnelle — voir *Culture and Value*), le refus des honneurs académiques.
+- Point critique assumé : la lecture **kripkensteinienne** (Kripke 1982) a popularisé une interprétation « sceptique » que Baker, Hacker, McDowell et Diamond ont vigoureusement combattue comme caricaturale. Le débat reste ouvert et structure toute la philosophie analytique contemporaine de la normativité et de la signification.
+- Le contraste avec **Frege** : Frege est l'inspirateur caché ; Wittgenstein a rencontré Frege en 1911, l'a lu à fond, mais a rompu avec son réalisme platonicien dès le *Tractatus*. La question de la **transmission effective** de Frege à Wittgenstein (par Russell, par le *Begriffsschrift*, par la correspondance) reste débattue.
+- Le **« second Wittgenstein »** n'est pas un retournement : il prolonge une préoccupation constante pour la grammaire, l'usage et la grammaire philosophique. Le « Wittgenstein intermédiaire » (années 1930 — *Philosophical Remarks*, *Blue and Brown Books*, *Big Typescript*) montre une évolution continue, non une rupture.
 
 ---
 *Créée le : 2026-09-06*
-*Source de première ébauphase : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Enrichie le : 2026-09-20*
+*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Fact-check : 2026-09-20 — biographie, dates et œuvres vérifiées via SEP (Biletzki & Matar, révision 2026-09-17) et *Ludwig Wittgenstein: The Duty of Genius* (Monk, 1990). Citations *Tractatus* et *Philosophical Investigations* vérifiées sur la SEP ; les traductions Ogden (1922) pour le *Tractatus* et Anscombe (1953) pour les *Investigations* sont les références canoniques. Correction critique : la fiche antérieure indiquait « École polytechnique de Wuppertal » — c'est Manchester University (1908-1911, ingénierie aéronautique) ; voir SEP §1 « Biographical Sketch ». Dernière parole (« Tell them I've had a wonderful life », Monk 1990 : 579) rapportée comme légende par Malcolm, non attestée au sens strict.*
