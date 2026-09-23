@@ -18,7 +18,7 @@
   traditions non-occidentales, réintégration de `wiki/`, 11 fiches de courant, enrichissement.
 - **Homogénéisation par batches (1 → 5) : faite** — les fiches courtes ont reçu `## Hubs` +
   `## Concepts associés`, format `C_Philosophes/Kant.md`.
-- **Creusements en profondeur (2026-09-19 → 2026-09-22, 33 fiches — tous sur `main`)** :
+- **Creusements en profondeur (2026-09-19 → 2026-09-22, 38 fiches — tous sur `main`)** :
   - Séquentiels (16) : **Platon** 109→126 · **Aristote** 80→141 `0824f58` · **Kant** 83→94 `a8f2e26`
     · **Hume** 87→105 `48fb191` · **Hegel** 90→120 `2e8b095` · **Karl Marx** 89→114 `2383b5a`
     · **Heidegger** 90→104 `9108a2c` · **Nietzsche** 91→107 `b2cbb0f` · **Augustin** 100→107 `0b8fa43`
@@ -35,6 +35,8 @@
     · **Kierkegaard** +2 lignes `06aa360` (concept d'ironie 1841, retour Socrate).
   - Batch 4 workers (2026-09-22) : **Montesquieu** 91→126 `6c82123` · **Pascal** 94→122 `a547e68`
     · **Diderot** 83→158 `fa3d468`.
+  - Batch 5 workers (2026-09-22) : **Schopenhauer** 91→131 `682c78a` · **Engels** 98→118 `9e0acfa`
+    · **Petrarque** 86→122 `f63840e` · **Camus** 91→132 `11ad7b2` · **Thomas More** 94→130 `7084993`.
 - **Audit `philo-verify` Aristote clos (2026-09-22, `e1f9cdb`)** : 8 Bekker + Hegel §20 — 9/9 confirmés, 0 correction.
 
 ## Chantier en cours — « un philosophe à la fois »
@@ -92,10 +94,15 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 31 | `Foucault` | 9 | 107 | ✅ `9b437dd` (2026-09-22) |
 | 32 | `Saint_Simon` | 9 | 106 | ✅ `b68d34c` (2026-09-22) |
 | 33 | `Epicure` | 8 | 102 | ✅ `eae354a` (mergé 2026-09-22) |
+| 34 | `Schopenhauer` | 9 | 131 | ✅ `682c78a` (2026-09-22) |
+| 35 | `Friedrich_Engels` | 9 | 118 | ✅ `9e0acfa` (2026-09-22) |
+| 36 | `Petrarque` | 8 | 122 | ✅ `f63840e` (2026-09-22) |
+| 37 | `Camus` | 8 | 132 | ✅ `11ad7b2` (2026-09-22) |
+| 38 | `Thomas_More` | 8 | 130 | ✅ `7084993` (2026-09-22) |
 
-**Prochain batch candidates** (restants ⬜, mesuré 2026-09-22 après batch) :
-`Schopenhauer` (9, 91), `Friedrich_Engels` (9, 98), `Petrarque` (8, 86), `Camus` (8, 91),
-`Thomas_More` (8, 94).
+**Prochain batch candidates** (restants ⬜, mesuré 2026-09-22 après batch 5) :
+`Marsile_Ficin` (8, 95), `Habermas` (7, 60), `Merleau-Ponty` (7, 60),
+`George_Berkeley` (7, 61), `Machiavel` (7, 80).
 > Réinterroger `python3 scripts/rank_philosophes.py --max-lines 100` avant chaque nouveau batch.
 > ⚠️ Avant tout nouveau batch orchestre : penser à **commiter la branche de batch sur `main`**
 > (règle tirée de l'anomalie du 2026-09-22 : `git merge` de la branche `feat/auto-*` à la fin du batch).
@@ -186,3 +193,4 @@ documentée : **Filiation · Influence · Opposition · Continuité**).
 | 2026-09-22 | **Batch 3 workers** (accord JC) — **Socrate** ✅ 100→142 `b06a51c` · **Foucault** ✅ 59→107 `9b437dd` · **Saint_Simon** ✅ 60→106 `b68d34c` ; retours manquants 44→41 ; corrections Saint_Simon (triptyque → Comte, suicide 9 mars 1823) ; verify_links 0 cassé ; consolidation docs `fb0eb6e` |
 | 2026-09-22 | **Anomalie git découverte puis levée** : 10 creusements ✅ vivaient sur `aeb21e90` ×5 et `e05c586e` ×5 — **mergés sur `main`** (conflits TODO/PLAN résolus en faveur de `main`), worktree retiré ; `135239c6` **non mergée** (supersédée) : cherry-picks Descartes `07ddedf` + Kierkegaard `06aa360` ; `verify_links` 0 cassé, retours 41→40 |
 | 2026-09-22 | **Batch 4 workers** (accord JC) — **Montesquieu** ✅ 91→126 `6c82123` (13 idées, 9 citations attestées, 3 fausses retirées, vente de charge 1718→1726) · **Pascal** ✅ 94→122 `a547e68` (13 idées, clé Laf./Br./Sel., 12 citations, cote Br. 146) · **Diderot** ✅ 83→158 `fa3d468` (13 idées, 15 citations) ; workers ne committent pas → orchestrecommitte séquentiellement ; `verify_links` 0 cassé |
+| 2026-09-22 | **Batch 5 workers** (accord JC, 5 en parallèle) — **Schopenhauer** ✅ 91→131 `682c78a` · **Engels** ✅ 98→118 `9e0acfa` · **Petrarque** ✅ 86→122 `f63840e` · **Camus** ✅ 91→132 `11ad7b2` · **Thomas More** ✅ 94→130 `7084993` — tous 13 idées + Postérité ; corrections : Francfort 1833-1860, attributions Marx/Engels, Grand Schisme posthume, Villeblevin, béatification 1886/canonisation 1935 ; retours manquants 40→**39** ; `verify_links` 0 cassé |
