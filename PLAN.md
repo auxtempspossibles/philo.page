@@ -103,20 +103,40 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 40 | `Habermas` | 7 | 124 | ✅ `e043580` (2026-09-27) |
 | 41 | `Merleau-Ponty` | 7 | 134 | ✅ `0b05457` (2026-09-27) |
 | 42 | `George_Berkeley` | 7 | 125 | ✅ `8169d4c` (2026-09-27) |
+| 43 | `Plotin` | 7 | 132 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
+| 44 | `Giordano_Bruno` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
+| 45 | `Fichte` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
+| 46 | `Feuerbach` | 7 | 118 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
+| 47 | `Galilee` | 7 | 120 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
+| 48 | `Taine` | 7 | 117 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
+| 49 | `Machiavel` | 7 | 110 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
 
-**Prochain batch candidates** (restants ⬜, **remesuré le 2026-09-27** après recoupement) :
-`Machiavel` (7, 80) — chef de file, puis `Fichte` (7, 83), `Giordano_Bruno` (7, 84),
-`Feuerbach` (7, 85), `Plotin` (7, 85), `Galilee` (7, 87), `Taine` (7, 97), `Condillac` (7, 98),
-`Guillaume_d_Ockham` (7, 100), `Pyrrhon` (6, 59), `Hannah_Arendt` (6, 60).
+**Prochain batch candidates** (restants ⬜, **remesuré le 2026-09-27** après le batch de 11 fiches,
+filtre « déjà creusé ? » appliqué — voir l'encadré ci-dessous) :
+`Simone_de_Beauvoir` (7 renvois, 89 l. — chef de file), `Francis_Bacon` (7, 80),
+`Jean_Bodin` (7, 61), `Charles_Fourier` (6, 61), `Hannah_Arendt` (6, 60), `Pyrrhon` (6, 59),
+`Condillac` (7, 98), `Guillaume_d_Ockham` (7, 99).
+Les 9 autres fiches courtes remontées par le script — Kant (94), Descartes (99), Spinoza (83),
+Locke (76), Hobbes (83), Thomas d'Aquin (98), Husserl (87), Kierkegaard (83), Érasme (90) —
+sont **déjà creusées puis compactées**, et ne sont pas des cibles.
 
+> ✅ **Filtre fiable « déjà creusé ? »** — vérifié le 2026-09-27 sur les 17 fiches courtes :
+> une fiche creusée porte **toujours** une section `## Postérité / Héritage` **et** ≥ 12 idées
+> clés numérotées. Les 9 « déjà creusées » ci-dessus : `Postérité` = 1, 12-13 idées.
+> Les 8 cibles réelles : `Postérité` = 0, 4 à 11 idées. En une passe :
+> ```bash
+> for f in <liste>; do printf "%-20s %s\n" "$f" "$(grep -c '^## Postérité' C_Philosophes/$f.md)"; done
+> ```
+> Plus sûr que le classement, qui ne connaît pas l'historique des fiches.
+>
 > ⚠️ **Piège de mesure (à relire avant chaque batch)** : `rank_philosophes.py --max-lines 100` classe
 > par taille **sans savoir ce qui a déjà été creusé**. Les fiches creusées puis **compactées**
-> (Kant 94 l., Descartes 99, Spinoza 83, Locke 76, Thomas d'Aquin 98, Husserl 87, Kierkegaard 83,
-> Érasme 90…) remontent donc en tête du classement alors qu'elles sont ✅. **Toujours recouper avec
-> le tableau ci-dessus** avant de choisir les cibles d'un batch.
+> remontent donc en tête du classement alors qu'elles sont ✅.
 > Réinterroger `python3 scripts/rank_philosophes.py --max-lines 100` avant chaque nouveau batch.
 > ⚠️ Avant tout nouveau batch orchestre : penser à **commiter la branche de batch sur `main`**
 > (règle tirée de l'anomalie du 2026-09-22 : `git merge` de la branche `feat/auto-*` à la fin du batch).
+> ⚠️ **Vérifier `git status` dans `/Users/jeanchri/Philo` avant de commencer un batch** : le merge
+> du 2026-09-27 a été bloqué par 11 fichiers modifiés mais non commités depuis le 2026-09-23.
 
 ## Structure cible d'une fiche creusée
 

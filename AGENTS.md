@@ -109,9 +109,18 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
   `Soren_Kierkegaard` (83), `Erasme` (90) — **toutes déjà creusées** (cf. tableau de `PLAN.md`).
   **Toujours recouper le classement avec le tableau de `PLAN.md`** avant de choisir un batch ;
   ne jamais re-creuser une fiche déjà ✅.
-- Reste à creuser, après recoupement : **Machiavel** (7 renvois, 80 l. — chef de file), puis
-  Fichte (83), Giordano_Bruno (84), Feuerbach (85), Plotin (85), Galilee (87), Taine (97),
-  Condillac (98), Guillaume_d'Ockham (100), Pyrrhon (59), Hannah_Arendt (60).
+- Reste à creuser, après recoupement : **Simone_de_Beauvoir** (7 renvois, 89 l. — chef de file),
+  `Francis_Bacon` (7, 80), `Jean_Bodin` (7, 61), `Charles_Fourier` (6, 61),
+  `Hannah_Arendt` (6, 60), `Pyrrhon` (6, 59), `Condillac` (7, 98), `Guillaume_d_Ockham` (7, 99).
+- ✅ **Filtre « déjà creusé ? », plus sûr que le classement** : une fiche creusée porte toujours
+  une section `## Postérité / Héritage` **et** ≥ 12 idées clés. Vérifié le 2026-09-27 sur les
+  17 fiches courtes : les 9 déjà creusées ont `Postérité` = 1, les 8 cibles réelles = 0.
+- ⚠️ **Dette de revue ouverte** : 7 fiches ont été creusées le 2026-09-23 et commitées à froid le
+  2026-09-27 (`eb67414`) **sans relecture ni fact-check** — `Plotin` (132 l.), `Giordano_Bruno`
+  (124), `Fichte` (124), `Galilee` (120), `Feuerbach` (118), `Taine` (117), `Machiavel` (110).
+  `Plotin` n'a qu'**une seule** citation, `Galilee` 4 : ce sont les deux plus fragiles du lot.
+  Une session les a creusées et n'a jamais commité — même symptôme que l'anomalie du 2026-09-22.
+  **Vérifier `git status` dans le worktree principal avant de commencer un batch.**
 - ⚠️ **Le plan de contenu d'un worker peut être corrompu** (fragments illisibles, fausses dates,
   fausses attributions). Le pattern qui a marché le 2026-09-27 : envoyer en cours de route une
   consigne explicite « **rien de ce plan n'est retenu sans confirmation en ligne** », puis
