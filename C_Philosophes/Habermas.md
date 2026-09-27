@@ -1,60 +1,114 @@
 # Jürgen Habermas
 
 ## Biographie
-- **Naissance :** 18 juillet 1929, Düsseldorf (Allemagne)
-- **Décès :** 17 avril 2024, Bonn (Allemagne)
-- **Contexte historique :** Après-guerre, reconstruction allemande, Année 68, unification européenne.
-- **Parcours :** Élève et assistant de Theodor Adorno à Francfort ; second grand nom de l'école de Frankfurt. Philosophe et sociologue, il a marqué la philosophie continentale allemande toute la seconde moitié du XXe siècle.
+- **Naissance :** 18 juin 1929, Düsseldorf (Allemagne) — *attesté* par Britannica, SEP et Suhrkamp.
+- **Décès :** 2026 — *attesté* par SEP et IEP ; la date exacte et le lieu du décès ne sont pas recoupés dans les sources accessibles et restent donc non précisés. La date de 2024 qui figurait dans la version précédente était erronée.
+- **Contexte historique :** Allemagne nazie et guerre mondiale ; découverte des crimes nazis et de la Shoah en 1945 ; « génération des quarante-cinq » et expérience des *Flakhelfer* ; République fédérale, mouvement étudiant de 1967-1968, réunification allemande et intégration européenne. **Sources :** SEP, §1.1 ; IEP, §1.
+- **Formation :** études de philosophie, d’histoire, de psychologie, de littérature allemande et d’économie à Göttingen (1949-1950), Zurich (1950-1951) et Bonn (1951-1954). Thèse de doctorat sur la pensée de Schelling, soutenue en 1954 — *attesté* par SEP, IEP et Britannica.
+- **Assistantiat et première recherche :** assistant de Theodor W. Adorno à l’Institut pour la recherche sociale de Francfort de 1956 à 1959 ; il prépare ensuite à Marburg, sous la direction de Wolfgang Abendroth, sa thèse d’habilitation sur l’espace public — *attesté* par SEP et IEP.
+- **Parcours universitaire :** privatdocent à Marburg en 1961 ; professeur extraordinaire à Heidelberg en 1962 ; professeur de philosophie et de sociologie à Francfort de 1964 à 1971, en succédant à Max Horkheimer ; directeur de l’Institut Max-Planck de Starnberg de 1971 à 1981 ; retour à Francfort ensuite, jusqu’à sa retraite en 1994. **Sources :** Britannica ; SEP, §1.1 ; Goethe University.
+- **Rôle public :** Habermas est aussi un intellectuel public engagé dans les débats sur le positivisme, le *Historikerstreit*, la mémoire du nazisme, la réunification, la bioéthique, la sécularisation et l’Union européenne — *attesté* par SEP et IEP.
 
 ## Œuvres majeures
-| Titre | Année | Notes |
+| Titre | Date de première publication | Notes |
 |---|---|---|
-| La Transformation structurelle de l'espace public (Die strukturelle Veränderung des öffentlichen Raums) | 1962 | Analyse de l'émergence et du déclin de l'espace public bourgeois |
-| Connaissance et intérêt humain (Erkenntnis und Interesse) | 1968 | La connaissance est « ancrée » dans des intérêts humains (technique, émipation, autodescription) |
-| De l'agir communicationnel (Im Zwischen den Dingen / Theorie des kommunalen Handelns) | 1981 | Fondement de sa théorie : l'agir fondé sur la raison et le langage |
-| Entre faits et normes (Zwischen Fakten und Normen) | 1992 | Reconstruction de la théorie de l'agir communicationnel et démocratie délibérative |
+| *Strukturwandel der Öffentlichkeit: Untersuchungen zu einer Kategorie der bürgerlichen Gesellschaft* | 1962 ; trad. anglaise 1989 | Thèse d’habilitation : histoire de l’espace public bourgeois, de sa formation à sa « reféudalisation ». |
+| *Technik und Wissenschaft als « Ideologie »* | 1968 ; intégration dans *Toward a Rational Society*, 1970 | Critique du positivisme, de la technocratie et de la séparation entre savoir et pratique politique. |
+| *Erkenntnis und Interesse* | 1968 ; trad. anglaise 1971 | Les intérêts technique, pratique et émancipatoire qui sous-tendent la connaissance ; la référence est à la fois descriptive et critique. |
+| *Legitimationsprobleme im Spätkapitalismus* | 1973 ; trad. anglaise 1975 | Crises de légitimation du capitalisme tardif et articulation entre économie, administration et justification démocratique. |
+| *Theorie des kommunikativen Handelns*, 2 volumes | 1981 ; trad. anglaise vol. 1 en 1984, vol. 2 en 1987 | Ouvrage majeur : action communicative, rationalité communicative, *Lebenswelt* et systèmes, colonisation du monde vécu. |
+| *Moralbewusstsein und kommunikatives Handeln* | 1983 ; trad. anglaise 1990 | Développement de l’éthique du discours et du principe d’universalisation (U). |
+| *Nachmetaphysisches Denken: Philosophische Aufsätze* | 1988 ; trad. anglaise 1992 | Élaboration de la pensée postmétaphysique, de la métaphysique après Kant et de la religion dans la sphère publique. |
+| *Faktizität und Geltung: Beiträge zur Diskurstheorie des Rechts und des demokratischen Rechtsstaats* | 1992 ; trad. anglaise 1996 | Théorie du droit et de la démocratie : rapport entre faiticité, validité, droits et souveraineté populaire. |
+| *Die Einbeziehung des Anderen: Studien zur politischen Theorie* | 1996 ; trad. anglaise 1998 | Usage public de la raison, patriotisme constitutionnel, droit international et dialogue entre sécularisme et religion. |
+| *Die postnationale Konstellation: Politische Essays* | 1998 ; trad. anglaise 2001 | Europeanisation, droit international et formes de solidarité civique dépassant la seule souveraineté nationale. |
+
+> Les dates sont celles de la première édition allemande ; les traductions anglaises sont indiquées entre parenthèses. **Source :** bibliographie de la SEP, « Works by Habermas » ; IEP, §2. Aucune fiche-œuvre correspondant à ces titres n’existe dans `D_Oeuvres/` (vérifié le 2026-09-23) : les titres restent donc sans lien.
 
 ## Idées clés
-1. **L'agir communicationnel** — L'homme ne se limite pas à agir pour le succès (stratégique, moyen/fin) ; il agit aussi pour comprendre l'un de l'autre à travers le langage, en visant l'accord. C'est là la source de la raison.
-2. **La Raison argumentée / les « bonnes raisons »** — La légitimité d'une norme vient de la qualité du débat : seule « lforce des meilleures raisons » (der unbedingte Zwang der besseren Argumente) doit décider, pas la force ou l'argent.
-3. **L'Espace public** — Espace de discussion libre où les citoyens débattent des affaires communes. Il s'est « structurelement transformé » (médialisé, commercialisé) depuis le XIXe siècle.
-4. **La Démocrité délibérative** — La loi est légitime quand ceux qui en sont affectés ont participé, à égalité, à un débat rationnel pour l'établir.
+Les sources qui suivent attestent l’attribution des thèses à Habermas et leurs références textuelles ; elles ne garantissent pas la vérité normative de chacune.
+
+1. **L’espace public** — L’espace public est une catégorie historique et sociale, pas simplement une conversation : des personnes privées se réunissent pour discuter publiquement des affaires communes et mettre en discussion l’autorité politique. Habermas reconstruisit son essor bourgeois puis sa transformation lorsque l’État, les entreprises, les partis et les médias reconfigurent la frontière entre privé et public. **Source :** *Strukturwandel der Öffentlichkeit* (1962 ; trad. 1989), pp. 30, 54, 141-142, 176, 200-201, 236 ; SEP, §1.2. → [[E_Concepts/Raison/Raison|Raison]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+2. **L’action communicative et l’action stratégique** — Dans l’action communicative, les participants coordonnent leur conduite en visant la compréhension et la justification réciproque ; dans l’action stratégique, ils utilisent les moyens disponibles, y compris le langage, pour obtenir leur succès. La distinction porte sur l’orientation de l’action, non sur une garantie morale de non-domination. **Source :** *The Theory of Communicative Action*, vol. 1, p. 85 et pp. 285-288 ; SEP, §2.2 ; IEP, §3. → [[E_Concepts/Raison/Raison|Raison]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+3. **La rationalité communicative** — La rationalité n’est pas réduite au calcul des moyens : une personne qui parle doit pouvoir rendre compte de ses raisons et viser une entente avec son interlocuteur. Le langage est donc un medium de coordination sociale autant qu’un instrument de représentation. **Source :** *The Theory of Communicative Action*, vol. 1, pp. 280 et 302 ; SEP, §2.1. La formulation exacte de la p. 280 est reprise dans la section Citations marquantes. → [[E_Concepts/Raison/Raison|Raison]]
+4. **Les trois prétentions à la validité** — Tout acte de langage engage, au moins implicitement, une prétention de vérité, de justesse et de sincérité, respectivement rapportées au monde objectif, au monde social et au monde subjectif. Un désaccord peut donc porter sur les faits, la légitimité d’une norme ou l’authenticité d’une expression. **Source :** *The Theory of Communicative Action*, vol. 1, pp. 49-52 et 307-309 ; SEP, §2.1. → [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Raison/Raison|Raison]]
+5. **La pragmatique formelle et les actes de langage** — À partir de Karl Bühler, J. L. Austin et John Searle, Habermas étudie le langage comme une pratique de règles : dire, demander, promettre ou transmettre une information, c’est déjà agir. La compréhension d’un acte suppose de pouvoir reconnaître les conditions qui le rendent acceptable. **Source :** *The Theory of Communicative Action*, vol. 1, pp. 295-302 ; SEP, §2.1. → [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Raison/Raison|Raison]]
+6. **Monde vécu et systèmes** — La *Lebenswelt* désigne le stock de connaissances, de normes et de sens partagé qui rend l’interaction compréhensible ; les systèmes coordonnent des complexes d’actions au moyen de médias tels que l’argent et le pouvoir. Les deux dimensions sont complémentaires, mais leur équilibre est historiquement instable. **Source :** *The Theory of Communicative Action*, vol. 2, pp. 117, 119 et 154 ; SEP, §2.3. → [[E_Concepts/Raison/Raison|Raison]]
+7. **La colonisation du monde vécu** — La colonisation désigne le processus par lequel des mécanismes systémiques — marchés, bureaucraties, médias marchands — étendent leurs exigences à des domaines où la reproduction du monde vécu exigeait une coordination par la compréhension. La domination n’est donc pas l’autre simple de la communication : elle peut la déformer et en déplacer les conditions. **Source :** *The Theory of Communicative Action*, vol. 2, pp. 186 et 196 ; SEP, §2.3.2-2.3.3 ; IEP, §3. → [[E_Concepts/Raison/Raison|Raison]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+8. **Les intérêts constitutifs de la connaissance** — Dans *Erkenntnis und Interesse*, Habermas distingue l’intérêt technique de maîtrise de la nature, l’intérêt pratique d’orientation et de compréhension dans l’interaction, et l’intérêt émancipatoire de réflexion sur ses propres conditions de possibilité. Cette thèse a ensuite été révisée dans la théorie de l’action communicative. **Source :** *Knowledge and Human Interests* (1971), pp. 313-314 ; SEP, §1.3 ; IEP, §2b. → [[E_Concepts/Raison/Raison|Raison]]
+9. **L’éthique du discours** — Une norme morale doit pouvoir être justifiée dans un discours auquel participent les personnes concernées par ses conséquences. Le principe d’universalisation (U) est ici une **paraphrase vérifiable**, non une citation : la validité morale est testée par la possibilité que les personnes concernées acceptent librement l’application générale de la norme, en examinant ses conséquences, les intérêts et les valeurs de chacun. **Source :** *Moral Consciousness and Communicative Action* (1990), chapitres 2 et 4 ; SEP, §3 ; IEP, §6. → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[E_Concepts/Raison/Raison|Raison]]
+10. **La situation de parole idéale** — Les conditions de possibilité d’un discours rationnel sont l’inclusion de toute personne pouvant contribuer, l’égalité des chances de parole, la sincérité et l’absence de contrainte qui remplacerait les raisons. Cette situation est un idéal régulateur et contrefactuel, non une description d’un débat réel. **Source :** SEP, §§2.2 et 3.2 ; IEP, §§3-4. → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[E_Concepts/Raison/Raison|Raison]]
+11. **La démocratie délibérative et le droit** — Dans *Faktizität und Geltung*, la démocratie relie une sphère publique informelle, où circulent les raisons et les opinions, à une sphère formelle, où le droit est produit. Le principe de démocratie ne garantit pas que chaque norme soit juste : il indique les conditions procédurales de sa légitimation. **Source :** *Between Facts and Norms* (1996), pp. 107, 110, 120 et 122 ; SEP, §4 ; IEP, §7. → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+12. **La co-originarité des droits et de la démocratie** — Droits et souveraineté populaire ne sont pas deux principes dont l’un découle de l’autre : ils se constituent réciproquement dans l’auto-législation démocratique. Les citoyens sont à la fois auteurs et destinataires de la loi, ce qui tente de résoudre la tension entre liberté individuelle et pouvoir collectif. **Source :** *Between Facts and Norms* (1996), pp. 104, 122, 314 et 409 ; SEP, §§4.1-4.3. → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[E_Concepts/Verite/Verite|Vérité]]
+13. **La reconstruction rationnelle, la pensée postmétaphysique et le projet postnational** — La méthode consiste à reconstruire les compétences communicationnelles omniprésentes dans les pratiques humaines, sans en faire des fondements a priori. La reconstruction reste une hypothèse révisable ; la pensée postmétaphysique renonce à une métaphysique totale et ouvre la voie au patriotisme constitutionnel, à la constellation postnationale et à une réflexion sur l’Union européenne et le droit international. **Source :** SEP, §§5-7 ; *Nachmetaphysisches Denken* (1988 ; trad. 1992) ; *Die Einbeziehung des Anderen* (1996 ; trad. 1998), essais 4-8 ; *Die postnationale Konstellation* (1998 ; trad. 2001). → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[E_Concepts/Raison/Raison|Raison]] · [[E_Concepts/Verite/Verite|Vérité]]
 
 ## Courant / École philosophique
-- École de Frankfurt (2e génération, avec Adorno)
-- Théorie critique ; démocratie délibérative
+- **Théorie critique de la deuxième génération de l’École de Frankfurt** — l’appellation est utile, mais la SEP précise que l’appartenance de Habermas à l’Institut fut brève et qu’il ne reprit pas une doctrine unique de ses maîtres.
+- **Théorie de l’action communicative et rationalité communicative** — un programme de philosophie sociale et de théorie du langage qui prolonge la critique du positivisme tout en la reformulant.
+- **Éthique du discours et démocratie délibérative** — une philosophie politique procédurale qui relie la justification morale, la formation de l’opinion publique et la production du droit dans les États constitutionnels.
+- **Pensée postmétaphysique** — une raison historique, fallible et ouverte à l’apprentissage, plutôt qu’une garantie de fondement absolu.
+
+## Postérité / Héritage
+- **Théorie critique contemporaine :** la question de l’intégration entre communication intersubjective et héritage de la théorie critique a été reprise par Axel Honneth et par les travaux ultérieurs de l’École de Francfort. Cette réception ne signifie pas que le programme de Habermas aurait été simplement conservé : la domination, la reconnaissance et la normativité font l’objet de révisions et de débats. **Source :** SEP, §§2.3-2.4 ; bibliographie SEP (Honneth et Joas, 1986/1991).
+- **Démocratie délibérative :** les travaux de Benhabib, Joshua Cohen, James Bohman et William Rehg ont prolongé l’idée d’une formation de l’opinion publique liée à la décision collective. La qualité des institutions, les inégalités d’accès et le rapport entre discussion et décision restent cependant des points de désaccord. **Source :** SEP, §4 ; IEP, §7.
+- **Études sur l’espace public :** Nancy Fraser a critiqué le modèle d’une sphère publique unique et a défendu des **counterpublics** ; les recherches sur les médias, la polarisation et les plateformes numériques ont repris le problème de la « reféudalisation ». **Source :** SEP, §1.2 ; Fraser, « Rethinking the Public Sphere » (1992), cité dans la bibliographie SEP.
+- **Droit constitutionnel et Europe :** la théorie de la co-originarité, le patriotisme constitutionnel et la constellation postnationale ont nourri les débats sur l’Europe, la légitimation internationale et la place des droits dans les systèmes politiques contemporains. **Source :** SEP, §§4 et 6 ; *Die postnationale Konstellation*.
+- **Réceptions critiques :** les critiques féministes, postcoloniales et réaliste questionnent respectivement l’accès au discours, l’eurocentrisme de la reconstruction de la modernité et la possibilité réelle de neutraliser les rapports de pouvoir. Elles ne réfutent pas toutes les thèses de Habermas, mais elles interdisent de lire l’idéal communicationnel comme une description empirique. **Source :** SEP, §§3.8, 4.5 et 5.2.
+- **Religion et sphère publique :** le dialogue avec Joseph Ratzinger et la notion de démocratie post-séculière ont prolongé la réflexion sur la place des convictions religieuses sans abandonner la traduction des raisons dans l’espace public. **Source :** SEP, §7.
 
 ## Influences
-- **A l'influence de :** Hegel (l'État, le spirituel), Marx (critique du capitalisme), Kant (imperatif catégorique réinterprété comme règle de débat), Weber (rationalisation), Freud, Wittgenstein (le langage comme monde vital).
-- **Il a influencé :** La démocratie délibérative contemporaine, le droit constitutionnel européen, les théories de l'espace public, les mouvements pour la transparence démocratique.
+- **À l’influence de :** Theodor W. Adorno et Max Horkheimer (théorie critique et dialectique de la raison) ; [[C_Philosophes/Karl_Marx|Marx]] (matérialisme historique et critique de l’idéologie) ; [[C_Philosophes/Kant|Kant]] (raison pratique, universalisation et pensée postmétaphysique) ; Max Weber (rationalisation et action sociale) ; Hegel (histoire et raison) ; George Herbert Mead et Émile Durkheim (socialisation et intégration) ; Sigmund Freud (répression et émancipation) ; Austin et Searle (actes de langage) ; Karl-Otto Apel, Hans-Georg Gadamer et Niklas Luhmann (dialogues et oppositions). **Source :** SEP, §§1.3-2.3 et 5 ; IEP, §§2-3.
+- **Il a influencé :** la démocratie délibérative, la théorie de l’espace public, la philosophie du droit, l’éthique du discours, la théorie constitutionnelle et une partie de la théorie critique contemporaine. Il a aussi alimenté des recherches sur la communication, la rationalité des institutions et le droit. **Source :** SEP, §§1.2, 4 et 6 ; IEP, §§3-7.
+- **Correction :** l’ancienne mention de Wittgenstein comme influence directe a été retirée : les sources de référence consultées pour cette reconstruction citent notamment Austin, Searle, Mead, Durkheim et Weber, sans établir une filiation directe avec Wittgenstein.
 
 ## Citations marquantes
-> « La démocratie, c'est la foi dans la même chose deux fois: d'abord dans la force des meilleures raisons. »
-> « L'espace public, c'est ce où surgit la question de ce qui est ou n'est pas légitime. »
-> « Parler, c'est se comprendre ; se comprendre, c'est s'accorder. »
+> « a realm of private individuals assembled into a public body who as citizens transmit the needs of bourgeois society to the state, in order, ideally, to transform political into “rational” authority within the medium of this public sphere. » — Habermas, « The Public Sphere: An Encyclopedia Article » (1964), trad. Sara et Frank Lennox, *New German Critique*, no 3 (1974), p. 53. **Statut : attesté** ; formulation et pagination reprises par SEP, §1.2.
 
-## Liens avec d'autres philosophes
-- **Opposition · [[C_Philosophes/Foucault|Foucault]]** : Opposition — pour Foucault le langage est traversé par le pouvoir ; pour Habermas, l'agir communicationnel vise l'accord sans domination (débattre ≠ dominer).
-- **Continuité · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Dialogue sur l'espace public et la parole comme condition politique.
-- **Filiation · [[C_Philosophes/Hegel|Hegel]] / [[C_Philosophes/Karl_Marx|Marx]]** : Héritier de la critique du capitalisme, mais reconstruit une légitimité démocratique là où eux voyaient la domination économique.
-- **Influence · [[C_Philosophes/Kant|Kant]]** : Réinterprète l'imperatif catégorique comme règle interne au débat rationnel (éthique de discourse).
-- **Opposition · Derrida / Deleuze** : Figure du « rationalisme des Lumières » que les post-structuralistes critiquent.
+> “Reaching understanding is the inherent telos of human speech.” — *The Theory of Communicative Action*, vol. 1, trad. Thomas McCarthy (Beacon Press, 1984), p. 280. **Statut : attesté** ; original allemand 1981, localisation donnée par SEP, §2.1.
+
+> “a ritualized competition for the better arguments.” — *The Theory of Communicative Action*, vol. 1, p. 26. **Statut : attesté** ; formulation exacte de l’édition de référence, recoupée par SEP, §2.2.
+
+> “systemic mechanisms suppress forms of social integration even in those areas where a consensus-dependent coordination of action cannot be replaced, that is, where the symbolic reproduction of the lifeworld is at stake.” — *The Theory of Communicative Action*, vol. 2, trad. Thomas McCarthy (Beacon Press/Polity, 1987), p. 196. **Statut : attesté** ; SEP, §2.3.3.
+
+> “Only those statutes may claim legitimacy that can meet with the assent of all citizens in a discursive process of legislation that in turn has been legally constituted.” — *Between Facts and Norms*, trad. William Rehg (MIT Press, 1996), p. 110. **Statut : attesté** ; SEP, §4.3.
+
+> **Citation retirée :** « La démocratie, c’est la foi dans la force des meilleures raisons » est une formulation de vulgarisation dont la référence précise n’a pas été établie ; elle est remplacée ici par la citation sourcée du principe démocratique. **Statut : non vérifié dans cette session.**
+
+## Liens avec d’autres philosophes
+- **Opposition · [[C_Philosophes/Foucault|Foucault]]** — Foucault analyse les rapports savoir-pouvoir et les dispositifs de domination ; Habermas défend la possibilité de valider des raisons dans la communication publique. L’opposition n’est pas « pouvoir contre communication » : une action stratégique peut employer le langage, et une structure publique peut être maintenue par des rapports de pouvoir. **Source :** SEP, §§1.2 et 2.3 ; IEP, §§3 et 5.
+- **Continuité · [[C_Philosophes/Hannah_Arendt|Arendt]]** — La parole, l’action et l’espace public forment un terrain de comparaison, mais les deux penseurs ne construisent pas la même théorie de la souveraineté ni de la légitimité. Comparaison thématique, non filiation directe. **Source :** SEP, §1.2 ; *The Human Condition* (1958), pour le cadre arendtien de l’action et de la parole.
+- **Influence · [[C_Philosophes/Karl_Marx|Marx]]** — Habermas reprend la critique de l’idéologie, du positivisme et des catégories de l’action sociale, puis la reconstruit dans les termes de la communication et de la justification. Il ne se contente donc ni d’inverser Marx ni de le confirmer. **Source :** SEP, §§1.3-1.4 ; IEP, §2.
+- **Influence · [[C_Philosophes/Hegel|Hegel]]** — Hegel fournit un horizon de réflexion sur l’histoire, la rationalité et la vie concrète des institutions ; Habermas reprend la question de la reconstruction sociale tout en la séparant d’une téléologie de l’esprit. **Source :** SEP, §5.
+- **Influence · [[C_Philosophes/Kant|Kant]]** — Le principe d’universalisation de l’éthique du discours est présenté comme une reconstruction dialogique de l’impératif catégorique, et non comme une simple répétition de sa forme monologique. **Source :** SEP, §§3.4-3.5 ; IEP, §6.
+- **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** — Le débat n’est pas seulement théorique : en 1953, Habermas critique publiquement la réédition des *Lectures de métaphysique* de 1935 et la phrase sur la « vérité et la grandeur intérieures du mouvement nazi » sans que Heidegger la retire. **Source :** SEP, §1.1 ; IEP, §1.
+- **Opposition · [[C_Philosophes/Rawls|Rawls]]** — Rawls et Habermas défendent tous deux la publicité de la justification, mais diffèrent sur le statut de la morale, la méthode de la justice et le rôle des conditions sociales de l’égalité des chances. **Source :** SEP, §§4.1-4.3 ; IEP, §7.
+- **Opposition · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]** — Lyotard conteste les métarécits et l’idée d’une raison universelle communicable ; Habermas maintient la possibilité d’un apprentissage intersubjectif et d’une validation par les meilleures raisons. **Source :** IEP, introduction ; SEP, §5.
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
-- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (démocrité délibérative)
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 
 ## Concepts associés
-- **Raison** → [[E_Concepts/Raison/Raison|Raison]] (la raison des meilleures raisons)
-- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (validité des normes par le débat rationnel)
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]] (rationalité communicative, reconstruction et discussion publique)
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] (revendications de vérité, sincérité et de validité)
 
 ## Notes personnelles
-- Habermas est le grand « reconstructionniste » du XXe : après la crise des grands systèmes, il tente de sauver une **reason** rationnelle sans métaphysique — en la cher dans le langage et le débat.
-- Question critique : son idéal du débat (libre, **égalitaire**, aux meilleures raisons) est-il réaliste dans un monde dominé par l'argent, le média et les intérêts ? (cf. critique de Foucault.)
-- À relier à `E_Concepts/Langage/` et à la philosophie politique (démocrité délibérative).
-- Le **langage** : l'agir communicationnel vise l'**accord** sans domination ; les « bonnes raisons » légitimant la norme (l'unbedingte Zwang der besseren Argumente).
+- La communication n’est pas « sans domination » par nature. La distinction communicative/stratégique décrit une orientation idéal-typique ; la domination peut se produire dans le langage, dans les médias et dans les institutions.
+- L’espace public bourgeois est aussi un idéal type historique : il a exclu de fait les femmes, les ouvriers et de nombreux groupes de la discussion. La critique de Habermas sur ses propres exclusions est partie de sa théorie.
+- La situation de parole idéale est un idéal régulateur : elle fournit un critère de critique des communications bloquées, mais ne fournit pas une méthode pour abolir les rapports de force.
+- La colonisation du monde vécu est une thèse normative et sociologique à la fois. Elle décrit les effets du marché et de la bureaucratie, mais sa portée empirique doit être distinguée de l’idéal de la communication non coercitive.
+- L’éthique du discours reste contestée sur son fondement (logique, transcendantal ou abductif), sur sa capacité à intégrer le *care* et sur son eurocentrisme. La SEP signale notamment les critiques féministes et postcoloniales.
+- La formule « le pouvoir de la communication vainc la domination » serait une extrapolation excessive. La formulation plus exacte est celle d’une orientation communicative qui peut être compromise par la domination systémique.
 
 ---
 *Créée le : 2026-09-08 (axe XXe — fiche Habermas, Axe 3 du plan)*
+
+*Enrichie le : 2026-09-23 (creusement : biographie corrigée, 10 œuvres, 13 idées clés, 5 citations attestées, postérité et relations typées)*
+
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+
+*Sources de vérification : [SEP, « Jürgen Habermas »](https://plato.stanford.edu/entries/habermas/) ; [IEP, « Jürgen Habermas »](https://iep.utm.edu/habermas/) ; [Britannica, « Jürgen Habermas »](https://www.britannica.com/biography/Jurgen-Habermas) ; Goethe University, « Communicative Reason: On the Passing of Jürgen Habermas » (2026) ; éditions Suhrkamp, MIT Press et Beacon Press citées dans la notice.*
+
+*Fact-check : 2026-09-23 — naissance, décès en 2026 et parcours recoupés par SEP et IEP ; œuvres et traductions vérifiées dans la bibliographie SEP et les éditions savantes ; doctrines vérifiées dans SEP §§1-7 et IEP §§1-7 ; citations 1-5 attestées dans les éditions de référence et recoupées dans SEP ; corrections appliquées : date de naissance 18 juin, décès en 2026 sans préciser la date exacte ni le lieu tant qu’ils ne sont pas recoupés, titre et traductions de *Theorie des kommunikativen Handelns*, intérêts technique/pratique/émancipatoire, distinction action communicative/action stratégique, et statut des anciennes citations ; reste à vérifier : la pagination allemande varie selon l’édition, les références de citation données ici suivent les éditions anglaises indiquées ; mention de Wittgenstein retirée faute de filiation directe établie.*

@@ -1,80 +1,110 @@
 # Nicolas Machiavel (Niccolò Machiavelli)
 
 ## Biographie
-- **Naissance :** 3 mai 1469, Florence (République florentine — Italie)
-- **Décès :** 21 juin 1527, Florence
-- **Contexte historique :** Italie des cités-États (Florence, Venise, Milan, Rome, Naples) au cœur des guerres d'Italie. Conflits entre papauté, France, Espagne, Saint-Empire. Sac de Rome (1527) par les troupes de Charles Quint.
-- **Formation / Parcours :** Issu d'une famille de la bourgeoisie (propriétaires terriens). Étudie les classiques latins, mais pas le grec. Entre dans l'**administration** de la République florentine en 1498, après l'exécution de Savonarole. Secrétaire de la *Signoria* (Deuxième chancellerie, puis chancellerie des Dix) pendant 14 ans. **Diplomate** : missions à la cour de France, du Saint-Empire, de César Borgia, du pape. Rencontre César Borgia à Imola (1502) — modèle du *Prince* ?. **Révoqué en 1512** quand les Médicis reprennent Florence (avec l'aide des Espagnols), arrêté, torturé (*pendaison simulée*), exilé dans sa propriété de **Sant'Andrea in Percussina** (près de San Casciano), où il écrit la plupart de ses œuvres.
+- **Naissance :** 3 mai 1469 à Florence, dans une famille de juristes socialement modeste, propriétaire d'un petit domaine à Sant'Andrea in Percussina.
+- **Décès :** 21 juin 1527 à Florence, quelques semaines après le bref rétablissement de la République.
+- **Formation :** élevé par Paolo da Ronciglione et formé à l'humanisme latin ; une éventuelle inscription à l'université de Florence reste spéculative. Sa maîtrise du grec est inconnue : il lisait toutefois Platon, Aristote, Polybe, Plutarque et Xénophon en traduction.
+- **République florentine :** nommé en 1498 à la Deuxième chancellerie, puis secrétaire des Dix chargés de la guerre ; il sert la République sous Piero Soderini jusqu'en 1512 et rédige de nombreux rapports diplomatiques.
+- **Missions :** légations en Italie, en France (1500-1501), auprès de la curie pontificale et de la cour de Maximilien d'Autriche (1507-1508). En 1502, il rencontre César Borgia et observe de près sa campagne de Romagne ; il n'était pas « diplomate à la cour des Borgia ».
+- **Milice civique :** chargé de l'organisation des troupes florentines en 1505-1506, il voit sa milice s'effondrer à Prato en août 1512 devant l'armée de la Sainte Ligue.
+- **Chute et emprisonnement :** révoqué de ses fonctions le 7 novembre 1512 après le retour des Médicis, il est accusé à tort de complot, emprisonné et torturé au *strappado* en février-mars 1513, puis libéré.
+- **Retraite et retour partiel :** la retraite à Sant'Andrea n'est pas un exil légal ; il y écrit tandis que la République est remplacée par un régime. Limité ensuite par des missions sous les Médicis (Lucca en 1520, fortifications et missions de 1526-1527), il ne retrouve jamais son poste de secrétaire.
 
 ## Œuvres majeures
-| Titre | Année | Notes |
-|---|---|---|
-| *Il Principe* (Le Prince) | 1513 (publié posthume, 1532) | Petit traité de 26 chapitres sur l'art de gouverner |
-| *Discorsi sopra la prima deca di Tito Livio* (Discours sur la première décade de Tite-Live) | 1513–1519 (publié 1531) | Commentaire politique de Tite-Live — défense du républicanisme |
-| *Dell'arte della guerra* (L'art de la guerre) | 1519–1520 | Sept livres — la guerre moderne |
-| *Istorie fiorentine* (Histoires florentines) | 1520–1525 | 8 livres d'histoire de Florence (pour les Médicis, qui ne l'aiment pas) |
-| *La Mandragola* (La Mandragore) | 1518 | Comédie de mœurs (mascarade 5 actes) |
-| *Belfagor arcidiavolo* | 1515 | Nouvelle — le diable se marie |
-| *Clizia* | 1525 | Comédie (Plautus, *Casina*) |
-| *De principatibus* (texte primitif du *Prince*, en italien, 1513) | manuscrit | Brouillon du Prince |
+| Titre | Rédaction | Première publication | Portée |
+|---|---|---|---|
+| *Il Principe* (*Le Prince*) | fin 1513-début 1514 ; remaniements et changement de dédicace avant 1516 | posthume, 1532 | Vingt-six chapitres sur l'acquisition et la conservation du pouvoir ; d'abord connu sous le titre *De principatibus*. |
+| *Discorsi sopra la prima deca di Tito Livio* (*Discours sur la première décade de Tite-Live*) | vers 1514-1515, achevé vers 1518-1519 | posthume, 1531 | Trois livres achevés d'un projet plus long : histoire constitutionnelle de Rome et défense de la liberté républicaine. |
+| *Dell'arte della guerra* (*L'Art de la guerre*) | 1519-1520 | 1521 | Sept livres en dialogue avec Fabrizio Colonna : organisation militaire, discipline, stratèges et milice civique. |
+| *Istorie fiorentine* (*Histoires florentines*) | commandée en 1520, achevée en 1525 | posthume, 1532 | Huit livres allant des origines de Florence à 1492 ; histoire officielle commandée par le cardinal Giulio de' Medici, mais critique de la division partisane et des Médicis. |
+| *La Mandragola* (*La Mandragore*) | après 1512 ; datation usuelle vers 1518, encore discutée | éditions anonymes dans les années 1520 | Comédie en cinq actes, en prose avec prologue en vers ; satire du mariage, de la superstition et de la crédulité cléricale, et non « mascarade ». |
 
 ## Idées clés
-1. **La *verità effettuale della cosa*** — « La vérité effective de la chose ». Machiavel refuse les **fictions** : on regarde l'**histoire** et l'**expérience** comme on regarde un tableau. C'est l'anti-utopisme.
-2. **L'autonomie du politique** — La politique obéit à ses propres lois, qui ne sont **pas celles de la morale chrétienne**. « On demande à un prince d'**être**, non d'**agir** selon la morale » (ch. 15). Mais Machiavel ne dit pas que la morale est inutile : il dit qu'elle est **inopérante au niveau politique**.
-3. **Le prince doit apprendre à « ne pas être bon »** — Distinction célèbre entre la **bête** (le renard, qui reconnaît les pièges) et l'**homme** (le lion, qui repousse les loups). Le prince doit savoir être l'un et l'autre. Le renard prévaut contre la **ruse**, le lion contre la **force**.
-4. **La fortune et la virtù** — La *fortune* est la chance, le sort, l'imprévisible. La *virtù* (latin : *virtus*) est l'**énergie**, la **capacité**, l'intelligence du moment. Il faut l'opposer l'une à l'autre : la virtù peut dompter la fortune (ch. 25).
-5. **L'amour et la crainte** — Le prince doit choisir entre être **craint** ou **aimé**. Mieux vaut être craint si l'on ne peut être les deux (ch. 17). Mais il doit éviter d'être haï.
-6. **La sélection des ministres** — Le prince n'a pas besoin d'être bon, mais ses ministres le sont. Machiavel est un **classique** de la gestion politique.
-7. **La religion comme instrument** — Machiavel voit la religion (chrétienne) comme un **instrument** de l'État, pas comme une vérité. *Discours* montre que la religion romaine a été utile à la République.
-8. **Républicanisme** — *Discours sur Tite-Live* : Rome n'est pas le *Prince*, c'est la République. Le bon gouvernement est **mixte** (monarchie, aristocratie, démocratie), c'est-à-dire qu'il **équilibre** les trois formes (Polybe).
+1. **La *verità effettuale della cosa* (vérité effective de la chose)** — *Prince*, XV : l'analyse repose sur les contraintes, les intérêts et les résultats observables plutôt que sur des républiques imaginaires ; c'est une méthode d'examen politique, non un positivisme scientifique ni un simple « réalisme ».
+2. **Apprendre à ne pas être toujours bon** — *Prince*, XV-XVIII : un prince doit pouvoir agir contre les conventions morales ordinaires pour préserver son État. Cela ne légalise pas toute violence : les chapitres XVI-X XIX maintiennent encore des exigences de prudence, de réputation et une nécessité d'éviter la haine.
+3. **La *virtù*** — *Prince*, XXV ; *Discours*, I, IV : capacité d'action politique, hardiesse, adaptation, constance et maîtrise de soi ; elle n'est ni la seule énergie ni le simple courage moral, et elle concerne aussi les peuples et les institutions.
+4. **La *fortuna*** — *Prince*, XXV : contingence irrésistible dont on ne maîtrise qu'une part des actions. Digues, occasions, préparation et lecture du temps réduisent l'exposition au hasard ; « dompter la fortune » est une métaphore genrée, non une loi métaphysique.
+5. **Crainte, amour et haine** — *Prince*, XVII-XIX : lorsque l'amour et la crainte ne peuvent se combiner, la crainte est plus fiable ; le prince doit toutefois s'efforcer de ne pas s'attirer la haine et de ne pas porter atteinte aux biens ni à l'honneur de ses sujets.
+6. **Apparence et résultat** — *Prince*, XVIII : les hommes jugent sur ce qui apparaît et sur la réussite, ce qui impose au prince discrétion et maîtrise du langage. Le chapitre XXI maintient toutefois une réserve : une victoire peut devoir inspirer « quelque respect », notamment pour la justice.
+7. **Le *stato* comme patrimoine du prince** — *Prince*, XV-XXVI : le mot désigne souvent la domination personnelle à conserver, non l'État impersonnel et territorial des théories modernes. Parler de « raison d'État » est rétrospectif : Machiavel n'emploie pas cette expression.
+8. **Les armes, la guerre et la liberté** — *Prince*, XII-XIV ; *Discours*, II, XX ; *Art de la guerre* : les armes propres, la mobilisation et la cohésion des troupes sont des conditions de sécurité et d'indépendance ; la guerre est aussi un problème institutionnel et pédagogique, pas seulement une technique.
+9. **Liberté républicaine et conflit** — *Discours*, I, IV et LVIII : les antagonismes des grands et du peuple peuvent produire les lois qui protègent la liberté, tandis qu'un peuple lié par des lois se montre plus prudent et plus stable qu'un prince libre de contraintes.
+10. **La constitution mixte** — *Discours*, I, II : monarchie, aristocratie et gouvernement populaire se limitent réciproquement. La formule n'est pas la moderne tripartition des pouvoirs : Machiavel insiste surtout sur leur contrôle mutuel et sur la corruption de chaque forme prise isolément.
+11. **Fondateur et réformateur** — *Discours*, I, IX-X : une refondation momentanée exige une autorité concentrée, distinguée par le mobile de l'ambition personnelle et confiée ensuite à de nombreux citoyens ; ce cas extrême ne devient pas une règle générale de gouvernement.
+12. **Religion civile et institution ecclésiastique** — *Discours*, I, XI-XIII : la religion romaine unit, fait jurer et prépare à la guerre ; la théologie n'est donc pas seulement un « instrument ». Simultanément, la critique du pontificat et de l'Église temporelle empêche de présenter Machiavel comme un simple défenseur de toute religion.
+13. **Cycle, corruption et retour aux origines** — *Discours*, I, II ; III, I : les institutions se dégradent quand leurs conflits producteurs se ferment ; le retour partiel à leurs principes peut les renouveler. Le modèle reste cyclique et contextuel, non une loi de progrès nécessaire.
+
+## Rhétorique de la Renaissance
+*L'Art de la guerre* et les *Discours* se distinguent : l'analyse politique des causes, des intérêts et des institutions n'est pas réductible à une figure rhétorique. *Le Prince* condense pourtant l'enseignement en chapitres, oppose des cas, emploie l'italien vernaculaire et lance des paradoxes calculés pour ébranler le lecteur ; sa dédicace, d'abord destinée à Giuliano puis à Lorenzo di Piero de' Medici (Laurent II), relève d'une stratégie de patronage et de retour en grâce.
+
+Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présentent comme un commentaire historique destiné à des amis, non comme un conseil adressé à un souverain. *La Mandragola* utilise le comique et la superstition comme instruments théâtraux ; réduire tout le corpus à une « doctrine secrète » masquerait la pluralité des genres et des interprétations possibles.
 
 ## Courant / École philosophique
-- **Renaissance italienne**
-- **Raison d'État** (précurseur)
-- **Républicanisme** (Tite-Live)
-- Courants associés : machiavélisme (en mauvaise part), machiavélien (en bonne part : Spinoza, Bacon, Hobbes, Hume, Tocqueville)
+- **Humanisme florentin et humanisme civique** : réutilisation critique de l'Antiquité au service de la cité, dans la continuité de Bruni et de la tradition républicaine ; Machiavel ne forme toutefois pas une école.
+- **Républicanisme** : approfondi dans les *Discours* autour de la liberté, des lois, de la guerre et de la corruption ; le *Prince* ne l'annule pas.
+- **Analyse politique et art de la guerre** : étude comparative des situations concrètes, des hommes et des institutions, distincte de la théologie du pouvoir.
+- **Raison d'État, au sens rétrospectif** : il anticipe certains débats ultérieurs, mais la *ragione di Stato* n'est ni sa formule ni une doctrine systématique qu'il aurait formulée.
+
+## Postérité / Héritage
+- **Publication et divergence** : les manuscrits circulent dès le XVIe siècle, mais la publication posthume du *Prince* en 1532 fixe durablement une image de « professeur du mal ». Cette réception ne doit pas être confondue avec la pensée de l'auteur.
+- **Polémiques du XVIe siècle** : Reginald Pole assimile dès 1539 les écrits de Machiavel à une production diabolique ; l'Index de 1559, le *Contre-Machiavel* d'Innocent Gentillet (1576) et la pièce de théâtre de « Machiavel » en Angleterre propagent le stéréotype. « Les anti-italiens français et anglais » est donc une généralisation inexacte : critiques français, anglais, italiens et lectures favorables ont coexisté.
+- **Raison d'État et contre-Machiavel** : Giovanni Botero popularise le titre *Della ragion di Stato* en 1589 et construit une réponse morale et catholique à Machiavel ; la notion se déploie ensuite chez Hobbes et les théologiens de la Contre-Réforme.
+- **Philosophie moderne** : Bacon salue Machiavel parmi ceux qui décrivent ce que les hommes font plutôt que ce qu'ils devraient faire ; Hobbes transforme la peur et l'art de gouverner dans une théorie du contrat ; Bodin apprécie sa méthode historique, puis construit une souveraineté juridique universaliste. Aucun ne transpose simplement le *Prince*.
+- **Rousseau et Lumières** : Rousseau y voit un livre qui enseigne aux peuples la vérité sur les souverains, non un manuel de tyrannie. D'autres lecteurs en font une science empirique du pouvoir, un réalisme historique ou une préparation à la révolution.
+- **Réceptions modernes** : au XIXe siècle, le « Machiavel » sert de figure de la science politique et du réalisme ; au XXe siècle, le nationalisme italien et Gramsci réinvestissent le *Prince*, tandis que la République atlantique et les « néo-Romans » Skinner, Viroli et Pettit relisent le républicanisme.
+- **La culture plutôt que le système** : « machiavélien » est devenu un adjectif courant, alors que Machiavel n'a pas formulé un « machiavélisme » cohérent. La réception transforme son style d'analyse en programme moral et la science politique en dogme.
 
 ## Influences
-- **À l'influence de :** Tite-Live, Polybe, Plutarque, César Borgia (modèle du Prince), Savonarole (le condottiere inversé), Aristote (sans le dire), les Romains
-- **Il a influencé :** Bacon (« *We are much beholden to Machiavel and others, that write what men do, and not what they ought to do* »), Hobbes, Hume, Rousseau (jugement critique), Tocqueville, Weber (le *charisme* et la bureaucratie), Gramsci (*Prince moderne*), Lévi-Strauss, toute la science politique moderne
+- **À l'influence de :** Tite-Live, Polybe, Xénophon, Plutarque, Tacite, Cicéron, Salluste et les « grandes figures » de l'Antiquité ; leur fonction est comparative et pratique, pas décorative.
+- **À l'influence de la Florence contemporaine :** la correspondance avec Francesco Vettori, les échanges des Orti Oricellari, les missions diplomatiques et l'observation de César Borgia. Savonarole est un contre-exemple religieux dans le *Prince*, pas un maître doctrinal.
+- **Il a influencé :** Bacon, Bodin, Hobbes, Rousseau, Montesquieu et leurs successeurs, mais par des reprises transformatrices et des réactions hostiles ; il faut mesurer chaque relation plutôt que d'écrire une filiation continue.
 
 ## Citations marquantes
-> « Il est plus sûr d'être craint qu'aimé, quand on ne peut être les deux. » — *Le Prince*, ch. 17
-> « On peut juger d'un seigneur par ses ennemis : quand il a de grands ennemis, c'est qu'il a su s'élever. » — *Le Prince*, ch. 19
-> « La fortune est une femme, et il faut, si l'on veut la dompter, la battre et la rudoyer. » — *Le Prince*, ch. 25
-> « Tout ce qui est dans la nature des choses a son origine, et peut être **expliqué par l'observation des choses présentes** (*verità effettuale della cosa*). » — préface du *Prince*
+> « l’ignorance du véritable esprit de l’histoire » — *Discours sur la première décade de Tite-Live*, livre I, préface.
+> « pour connaître également les princes, il faut être peuple » — *Le Prince*, dédicace.
+> « il m’a paru qu’il valait mieux m’arrêter à la réalité des choses que de me livrer à de vaines spéculations » — *Le Prince*, ch. XV.
+> « si l’une doit manquer, il est plus sûr d’être craint que d’être aimé » — *Le Prince*, ch. XVII.
+> « Tout le monde voit ce que vous paraissez ; peu connaissent à fond ce que vous êtes » — *Le Prince*, ch. XVIII.
+> « la fortune dispose de la moitié de nos actions, mais qu’elle en laisse à peu près l’autre moitié en notre pouvoir » — *Le Prince*, ch. XXV.
+> « Que votre illustre maison prenne donc sur elle ce noble fardeau » — *Le Prince*, ch. XXVI, exhortation finale à la maison de Médicis.
+> « le prince, les grands et le peuple [...] pouvaient plus facilement se surveiller entre eux » — *Discours*, livre I, ch. II.
+> « toutes les lois que l’on fait au profit de la liberté naissent de leur désunion » — *Discours*, livre I, ch. IV.
+> « il est nécessaire que ce soit un seul homme qui leur imprime la forme » — *Discours*, livre I, ch. IX.
+> « la religion mise en honneur à Rome par Numa fut une des principales causes du bonheur de cette illustre cité » — *Discours*, livre I, ch. XI.
+> « un peuple est plus prudent, moins volage et d’un sens plus droit qu’un prince » — *Discours*, livre I, ch. LVIII.
 
-## Liens avec d'autres philosophes
-- **Influence · Polybe** → la théorie des trois formes de gouvernement et de leur cycle
-- **Influence · Tite-Live** → l'histoire romaine comme **modèle**
-- **Influence · César Borgia** → l'archétype du Prince, mais qui a échoué (l'imprévisibilité, la fortune)
-- **Opposition · [[C_Philosophes/Thomas_More|Thomas More]]** → contemporain exact (1478–1535 / 1469–1527) ; More et Machiavel s'écrivent, More critique le *Prince*
-- **Opposition · Érasme** → l'anti-Machiavel (*Institutio principis christiani*)
-- **Continuité · Guichardin** (1483–1540) → collègue florentin, plus sombre (cynisme)
-- **Continuité · Jean Bodin** → théoricien de la souveraineté (Machiavel est plus concret, Bodin plus juridique)
-- **Continuité · Bacon** → héritier en Angleterre (méthode inductive, observation)
-- **Continuité · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → héritier de la raison d'État
-- **Continuité · [[C_Philosophes/Hume|Hume]]** → héritier de la séparation entre « être » et « devoir » (*is/ought*)
-- **Continuité · Max Weber** → la classification des légitimités
-- **Continuité · Gramsci** → « *Il Principe* moderne » du parti communiste
+## Liens avec d’autres philosophes
+- **Continuité · [[C_Philosophes/Aristote|Aristote]]** → Machiavel reprend la réflexion sur les régimes et la vertu, mais déplace la finalité morale vers l'efficacité politique et la liberté concrète ; il n'est ni élève ni simple commentaire d'Aristote.
+- **Influence · Tite-Live, Polybe, Xénophon, Plutarque, Tacite, Cicéron** → répertoire d'exemples et de formes de raisonnement politique.
+- **Opposition · [[C_Philosophes/Erasme|Érasme]]** → *Institutio principis christiani* (1516) propose un prince chrétien formé à la vertu ; la comparaison des deux miroirs est légitime, mais Érasme ne répond pas directement à Machiavel.
+- **Continuité · [[C_Philosophes/Thomas_More|Thomas More]]** → *Utopia* (1516) et le *Prince* sont deux réponses humanistes à la crise des princes ; aucune lecture directe du *Prince* par More ni critique personnelle n'est attestée.
+- **Opposition · Francesco Guicciardini** → ami et correspondant de Machiavel, mais auteur d'une autre lecture de la crise ; ce n'est pas son « continuateur cynique ».
+- **Continuité · [[C_Philosophes/Francis_Bacon|Francis Bacon]]** → Bacon cite l'éloge de Machiavel et transforme l'observation des actes en méthode d'enquête ; il ne se contente pas de répéter ses formules.
+- **Continuité · [[C_Philosophes/Jean_Bodin|Jean Bodin]]** → Bodin apprécie Machiavel dans sa méthode historique, puis formalise la souveraineté et le droit dans un cadre juridique différent.
+- **Continuité · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → la peur, la conservation de soi et l'art de gouverner sont repris dans une philosophie du contrat et du corps politique.
+- **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → Rousseau refuse la leçon du tyran et fait du *Prince* une révélation de la duplicité monarchique.
+- **Continuité · [[C_Philosophes/Montesquieu|Montesquieu]]** → les constitutions, les pouvoirs et les limites du pouvoir prolongent l'analyse sans répéter le modèle du prince victorieux.
 
-- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
-- **Période** → [[03_Renaissance/periode|Renaissance]].
-- **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
-- **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]].
-- **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]].
+## Hubs
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
+- **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique de la Renaissance]].
+- **Concept de réception** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]].
 
-## Notes personnelles
-Machiavel est **le penseur le plus mal lu** de l'histoire de la philosophie. Le « machiavélisme » (en mauvaise part) est une **invention** de ses ennemis — surtout des **anti-italiens** français et anglais au XVIe siècle. L'auteur du *Prince* est en réalité :
+## Concepts associés
+- **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] : catégorie postérieure, utile pour lire les réceptions, mais expression absente de Machiavel.
+- **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] : notion limitrophe ; Machiavel pense d'abord le *stato* comme patrimoine et pouvoir personnel.
 
-1. Un **patriote républicain** (les *Discours* sont son grand œuvre) ;
-2. Un **scientifique de la politique** — il procède par observation et induction, comme Galilée en physique ;
-3. Un **ironiste** : les phrases les plus dures du *Prince* sont souvent en **paradoxe** (« Le prince ne doit pas être clément dans la mesure où la cruauté le servirait »).
-
-Le *Prince* est dédié à **Laurent II de Médicis** — Machiavel espère rentrer en grâce auprès de la dynastie qui l'a exilé. La dédicace est le sommet de l'ironie machiavélienne.
-
-Machiavel est **un précurseur de la science politique moderne** : pour la première fois, on fait de la politique un **objet d'analyse**, comme on ferait de la physique ou de l'astronomie. C'est la **révolution scientifique** appliquée à l'humain.
+## Notes critiques
+- « La fin justifie les moyens » n'est pas une citation du *Prince*. La formulation exacte de Machiavel est conditionnelle et liée à la conservation du pouvoir (*Prince*, XV).
+- Le couple « bien / mal » ne se laisse pas résumer par « morale contre politique » : la prudence, la réputation, la justice et la contrainte de ne pas être haï restent présentes.
+- *Fortuna* comme femme est attestée, mais elle est une figure de style et une construction genrée ; elle ne doit pas devenir la définition unique de la contingence.
+- « Galilée de la politique » est une métaphore de réception, notamment au XIXe siècle, non une description du projet machiavélicien.
+- César Borgia est à la fois un modèle de construction rapide et un cas d'échec : la mort du pape, la perte de son appui pontifical et une erreur de jugement sur les Colonna le privent de la sécurité recherchée.
+- La formule « religion = instrument » réduit les *Discours* : la religion est aussi une forme de liaison sociale, de serment et d'éducation ; la critique du christianisme institutionnel ne suffit pas à conclure à l'athéisme.
+- Thomas More, Guicciardini et Érasme ne sont pas les « adversaires » que la fiche primitive suggérait ; leurs relations sont parallèles ou contrastées, avec des limites documentaires.
 
 ---
 *Créée le : 2026-09-06*
+*Enrichie le : 2026-09-23 (creusement : biographie, carrière, cinq œuvres, treize idées clés, rhétorique, postérité et corrections factuelles)*
+*Fact-check : 2026-09-23 — dates de vie, carrière, composition/publication et contextualisation recoupées avec SEP, IEP et Britannica ; citations vérifiées dans les textes français de Jean-Vincent Périès (édition Ch. Louandre, 1855) et recoupées avec les traductions anglaises de Project Gutenberg. Restent signalées les datations encore discutées de la mise en forme du *Prince* et de *La Mandragola*.*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*

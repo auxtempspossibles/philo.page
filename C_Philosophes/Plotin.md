@@ -1,85 +1,132 @@
 # Plotin
 
 ## Biographie
-- **Naissance :** v. 204–205, à Lycopolis (Égypte)
-- **Décès :** 270, à Minturno (sud de Rome)
-- **Contexte historique :** Antiquité tardive — crise de l'Empire romain, syncrétisme religieux et philosophique entre traditions grecque, orientale et chrétienne naissante.
-- **Formation / Parcours :**
-  - Étudie la philosophie à Alexandrie chez **Ammonios Saccas** pendant 11 ans (232–243).
-  - À 38 ans, suit l'armée de l'empereur Gordien III en Perse pour découvrir la philosophie orientale (expédition ratée).
-  - S'installe à **Rome** en 245 et enseigne la philosophie pendant 26 ans.
-  - Ses enseignements sont consignés et organisés par son disciple **Porphyre**, qui les publie sous le titre *Ennéades* (six groupes de neuf traités).
-  - Malgré de forts appels à l'action politique, Plotin refuse de fonder une cité platonicienne en Campanie et reste un maître spirituel et théoricien.
-  - Il écrit malgré une santé fragile et une cécité partielle, dictant ses traités à Porphyre et à d'autres disciples.
+- **Naissance — c. 204/205 (attestation forte) :** Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/205. Le lieu précis n'est pas donné par Porphyre : **Lycopolis** est une tradition à degré de confiance moyen, non une donnée de la *Vie de Plotin*.
+- **Formation — v. 231/232–243 (attesté, ±1 an) :** Plotin s'initie à la philosophie à Alexandrie, puis suit Ammonios Saccas pendant onze ans. Porphyre donne 27 ans ; la chronologie moderne retient souvent 28 ans.
+- **Expédition de Gordien III — 243 (rapporté, Porphyre, *VP* 3) :** Plotin rejoint l'armée partie contre les Perses, afin de connaître les philosophies perse et indienne. L'échec de l'expédition à Mésopotamie le force à gagner Antioche.
+- **Rome — fin 244 ou 244/245 (attesté, marge d'un an) :** il s'y installe et y enseigne vingt-six ans. Son cercle réunit aristocrates, philosophes et jeunes aristocrates ; ce n'est pas une école institutionnelle.
+- **Écriture — c. 253–270 (attesté, *VP* 4-6) :** Plotin commence à écrire sous Gallien. En 263, vingt-un traités sont achevés ; vingt-quatre suivent pendant la proximité de Porphyre (263-268) ; neuf autres jusqu'à sa mort.
+- **Porphyre — rencontre vers 263 (attesté) :** disciple, correspondant et garant du maître, il révisa les traités, établit leur ordre et composa la *Vie de Plotin*. L'édition est généralement datée vers 300, sans date certaine.
+- **Mort — 270 (attesté) :** Plotin quitte Rome et meurt en Campanie, sur une propriété proche de Minturnae. Le lieu exact et la cause de la mort restent inconnus.
+- **Politique (attesté, *VP* 12) :** il demande à Gallien de rebâtir *Platonopolis* et d'y vivre avec ses amis ; le projet est empêché à la cour, mais la formule usuelle « Plotin refusa la couronne » n'est pas sourcée.
 
 ## Œuvres majeures
-| Titre | Date (approx.) | Notes |
+| Corpus | Date | Statut et contenu |
 |---|---|---|
-| **Ennéades** (*Enneades*) | 253–269 | 54 traités rédigés par Plotin et regroupés par Porphyre en 6 × 9 (d'où le nom). Recueil le plus complet de la pensée plotinienne. |
+| **Ennéades** | c. 253–270 | **Attesté :** 54 traités de Plotin, rédigés en grec pour son cercle, puis édités par Porphyre. Ce titre d'ensemble n'est pas un titre unique donné par l'auteur. |
 
-- Les *Ennéades* ne sont pas un système rédigé de manière linéaire : ce sont des textes de séminaire, souvent issus de discussions avec le cercle romain de Plotin.
-- Porphyre les classe selon une progression pédagogique et thématique : éthique, physique, cosmologie, psychologie, métaphysique, théologie.
-- Le titre même — *Ennéades* — souligne l'importance du nombre neuf et de la structure ternaire dans la pensée plotinienne.
+- Les traités sont des reprises d'enseignement, de discussions et de recherches ; leur rédaction orale, leur syntaxe dense et leurs reprises expliquent leur aspect non linéaire (attesté, *VP* 8 et 13-14).
+- **54 traités + une introduction :** Porphyre compte 54 traités de Plotin (*VP* 4-6), répartis en six ensembles de neuf. Son *Introduction aux Ennéades* est un texte séparé de Plotin ; elle ne doit pas être confondue avec I.9, le court traité plotinien sur le départ de l'âme du corps.
+
+### Ordre de Porphyre, distinct de l'ordre chronologique
+| Ennéade | Domaines répartis par Porphyre |
+|---|---|
+| **I.1-9** | Personne humaine, âme, bonheur, beauté, dialectique et départ de l'âme du corps ; I.9 est un court traité de Plotin. |
+| **II.1-9** | Nature, corps, matière, Cosmos, puissances astrales et critique des gnostiques. |
+| **III.1-9** | Destin, providence, âme du Cosmos, corps incorporels, temps et contemplation. |
+| **IV.1-9** | Psychologie, sensation, mémoire, immortalité, « descente » et unité des âmes. |
+| **V.1-9** | Trois hypostases, procession, genres de l'être, Intellect, Formes et beauté. |
+| **VI.1-9** | Ontologie, nombres, multiplicité, liberté de l'Un, puis Bien et Un. |
+
+- Porphyre redistribue cet ensemble en trois volumes : I-III, IV-V, VI (*VP* 24-26). Ce regroupement thématique n'est pas l'ordre de composition : I.6 est le premier traité dans la chronologie conservée par Porphyre, tandis que l'ordre des *Ennéades* réorganise les textes par thèmes.
+- « Émanation » est un résumé historique commode, mais les termes grecs de *proodos*, *genesis* et *aporrhoia* ne signifient pas qu'une substance perde une parcelle de son être.
 
 ## Idées clés
-
-1. **L'Un au-delà de l'être** — L'Un (*to hen*) est le principe absolu, antérieur même à l'être et à l'essence. Plotin reprend la formule platonicienne de l'*epekeina tês ousias* : l'Un est « au-delà de l'essence ». Il est simple, illimité, sans forme, sans qualité, sans pensée discursive ; il est cause première et ultime.
-2. **Les trois hypostases** — L'Un engendre par débordement l'Intellect (*Noûs*) puis l'Âme (*Psychê*). L'Intellect est le monde des Formes éternelles ; l'Âme mediate entre l'intelligible et le sensible. Toute réalité dérive de l'Un et y retourne.
-3. **L'émanation (*aporroia*)** — L'Un produit le multiple par débordement nécessaire de sa perfection, sans effort ni diminution. Comme le soleil rayonne sans s'épuiser, chaque hypostase engendre l'inférieure sans se vider ni se diviser.
-4. **L'Intellect et la noèsis** — Dans l'Intellect, la pensée (*noesis*) et son objet coïncident : le Noûs pense les Formes en se pensant lui-même. C'est la connaissance intuitive, éternelle et totale, par opposition à la raison discursive humaine.
-5. **L'Âme du monde et l'âme individuelle** — L'Âme hypostase gouverne le cosmos et en assure l'unité ; les âmes individuelles en sont des émanations qui descendent dans les corps. Plotin refuse l'incarnation comme chute totale : l'âme reste essentiellement liée à l'intelligible.
-6. **Le retour (*epistrophè*)** — Toute chose tend naturellement à revenir vers son principe. Pour l'âme humaine, ce retour s'opère par la vertu, la purification et surtout la contemplation (*theôria*) mystique.
-7. **La contemplation** — Le monde sensible lui-même est produit par la contemplation inférieure de l'Âme. Même la nature, sans conscience discursive, contemple ; toute réalité est ainsi gradation de contemplation.
-8. **La théologie négative** — De l'Un, on ne peut dire ce qu'il est, seulement ce qu'il n'est pas. Il n'est ni pensée, ni être, ni bien au sens ordinaire, bien qu'il soit source de tout bien et de tout être.
-9. **La matière comme non-être** — La matière n'est pas un « néant » absolu mais l'absence de forme, de lumière et de bonté. Elle est le principe du mal en tant que privation du Bien ; le corps tire de là sa limitation et son imperfection.
-10. **L'union mystique** — Le but ultime de la philosophie est l'*hésychia* (tranquillité) et l'union avec l'Un — expérience indicible, au-delà de toute pensée discursive et de tout langage.
+1. **L'Un n'est pas un être suprême parmi d'autres —** il est la source ontologique de l'Être, de la vie et de l'intelligence, au-delà de toute prédication. « Au-delà de l'Être » ne veut donc pas dire néant, ni objet situé au sommet de l'échelle du monde.
+   **Statut : attesté** (*Ennéades* V.1.7 ; V.3.13 ; VI.9.3-6).
+2. **Trois hypostases —** Un, Intellect (*Noûs*) et Âme (*Psychê*) désignent des niveaux et des activités d'un même ordre intelligible, non trois dieux séparés ; la procession ne coupe pas leur unité.
+   **Statut : attesté** (*Ennéades* V.1 ; VI.4-5).
+3. **Procession et production —** le supérieur produit l'inférieur par nécessité de nature, sans perte, division, décision ou passage temporel. Le terme « création » serait chronologique et théologique : Plotin ne crée pas *ex nihilo*.
+   **Statut : attesté** (*Ennéades* V.1.6-8 ; V.4.1).
+4. **Intellect et Formes —** dans le Noûs, penser et intelligible coïncident : les Formes ne sont pas des archétypes séparés, mais les pensées éternelles que l'Intellect pense en pensant sa propre unité.
+   **Statut : attesté** (*Ennéades* V.3.5 ; V.5 ; V.8 ; V.9).
+5. **L'âme est incorporeelle et indivisible —** elle ne se loge pas dans une partie du corps et ne se coupe pas en fragments. Le vivant est plutôt l'image ou la puissance de l'âme dans le corps ; l'âme supérieure reste toujours attachée à l'intelligible.
+   **Statut : attesté** (*Ennéades* I.1.7-8 ; IV.2.1 ; IV.8.8).
+6. **Descente et incarnation —** la « chute » décrit l'orientation de l'attention et l'identification au sensible, non la destruction de l'identité de l'âme ni son enfermement ontologique. Plotin admet des existences dans plusieurs corps, mais cette « incarnation successive » ne doit pas être assimilée sans nuance à une réincarnation punitive d'une âme entière déchue.
+   **Statut : attesté quant au passage ; interprétation débattue quant à la réincarnation** (*Ennéades* I.1.11-12 ; IV.8.4-8).
+7. **Matière, non-être et mal —** la matière est le substrat sans qualité ni forme, non le néant absolu. Le mal est principalement privation de forme et de bien ; le Cosmos reste bon. Plotin combat ainsi les gnostiques qui font du monde et des âmes des puissances déchues.
+   **Statut : attesté** (*Ennéades* I.8 ; II.9 ; II.4).
+8. **Nature, providence et beauté —** les *logoi* reçus de l'âme organisent la matière sans lutte ; la « nature » agit comme puissance cosmique, non comme conscience. La beauté sensible participe au modèle intelligible ; elle n'en est pas l'unique cause.
+   **Statut : attesté** (*Ennéades* III.2 ; III.8 ; I.6 ; V.8).
+9. **Vertus et eudaimonia —** l'ordre des vertus va des vertus politiques à la purification, puis à la vie Intellectuelle et aux vertus paradigmatiques. Le bonheur suprême n'est pas le seul plaisir : c'est une vie stable dans l'intelligence.
+   **Statut : attesté** (*Ennéades* I.2 ; I.4 ; I.6.6).
+10. **La dialectique est une méthode discursive —** elle analyse, distingue, relie, compose et remonte jusqu'aux principes (*Ennéades* I.3.4-5). Elle prépare l'intuition, mais n'est ni l'intuition ni l'union mystique.
+    **Statut : attesté**.
+11. **Contemplation —** la *theoria* est active et transitive dans l'Intellect, l'âme et la nature, mais elle varie en degré de conscience. L'intuition (*noêsis*) est non discursive et immédiate ; elle ne se déduit pas d'un raisonnement.
+    **Statut : attesté** (*Ennéades* III.8 ; V.3 ; V.8 ; VI.9).
+12. **Purification, retour et union —** l'âme revient à l'intelligence par les vertus, la mémoire, la conversion (*epistrophê*) et la contemplation. Son union à l'Un (« seule à seule ») est un contact intellectuel, pas une technique théurgique ; le mot « henosis » est surtout postérieur.
+    **Statut : attesté pour l'expérience ; datation du terme « henosis » incertaine** (*Ennéades* I.6.8-9 ; V.1.12 ; VI.9.3-9).
 
 ## Courant / École philosophique
-- **Néoplatonisme** (fondateur)
-- Platonisme de l'Antiquité tardive — s'inscrit dans la tradition platonicienne mais la développe en une synthèse métaphysique systématique intégrant Aristote, le stoïcisme et le pythagorisme.
+- Plotin se reconnaît comme platonicien et se veut interprète de Platon ; « néoplatonisme » est un terme moderne, non son nom d'école.
+- Il appartient à l'Antiquité tardive, dans le contexte de la crise du IIIe siècle et de la renaissance hellénistique des écoles.
+- Sa pensée absorbe Aristote, les *logoi* stoïciens et des thèmes pythagoriciens, tout en rejetant le dualisme gnostique.
+- Son cercle de Rome n'est pas une université ; sa postérité forme une tradition, pas une lignée institutionnelle unique.
+
+## Postérité / Héritage
+- **Porphyre et Jamblique (attesté)** : Porphyre conserve et ordonne les traités ; Jamblique déplace l'accent vers les rites, les mystères et la théurgie, que Plotin ne place pas au centre de son ascension intellectuelle.
+- **Proclus (attesté)** : il systématise les trois hypostases, mais critique plusieurs thèses de Plotin, notamment sur l'Un, le mal et l'âme.
+- **Augustin (attesté, avec réserve)** : il lit des traductions latines de Plotin et de Porphyre, sans se reconnaître comme plotinien ; son usage de l'intériorité et de la transcendance est donc une reprise transformée.
+- **Pseudo-Denys (attesté, par la tradition)** : il réécrit le néoplatonisme, de Plotin à Proclus, dans une théologie chrétienne de la lumière et de la déification.
+- **Transmission arabe (attesté, médiatisée)** : des extraits des *Ennéades* alimentent la *Théologie d'Aristote* ; l'attribution d'une influence plotinienne directe à chaque philosophe arabe est plus incertaine.
+- **Renaissance (attesté)** : [[C_Philosophes/Marsile_Ficin|Marsile Ficin]] publie en 1492 la première traduction latine complète des *Ennéades*, qui rend le texte accessible à l'Europe latine.
 
 ## Influences
-- **A influencé :** Augustin d'Hippone, Pseudo-Denys l'Aréopagite, Al-Farabi, Avicenne, Maïmonide, Pic de la Mirandole, Marsile Ficin, Hegel, Schelling, les mystiques rhénans, Nicolas de Cues.
-- **A été influencé par :** Platon (surtout le *Parménide* et la République), Ammonios Saccas, médio-platonisme, Aristote, stoïcisme, pythagorisme, les traditions orientales.
+- **À l'influence de [[C_Philosophes/Platon|Platon]]** : dialogues, Formes, Bien, beauté et méthode dialectique, mais avec une métaphysique propre.
+- **Influences intellectuelles (attestées)** : Aristote pour l'acte, la puissance et les genres de l'être ; le stoïcisme pour les *logoi* ; le pythagorisme pour certains thèmes de l'harmonie.
+- **Formation attestée** : Ammonios Saccas ; l'existence d'une méthode distincte d'Ammonios est rapportée par Porphyre, sans traité d'Ammonios permettant une comparaison précise.
+- **Il a influencé (attesté, souvent médiatisé)** : Porphyre, Proclus, Augustin, la tradition néoplatonique arabe et la Renaissance.
 
 ## Citations marquantes
-> « Il faut fuir dans la chère patrie. » (*Ennéades*, I, 6, 8) — citation souvent interprétée comme l'appel mystique à retourner à l'Un.
-> « Le Bien est au-delà de l'essence. » (*Ennéades*, V, 5, 6)
-> « L'Un est parfait parce qu'il ne cherche rien, n'a besoin de rien. » (*Ennéades*, VI, 9, 6)
+- **I.6.8 (attesté ; reprise plotinienne d'un écho d'Homère, *Odyssée* XX.269)** : « C'est ici réellement qu'on peut dire avec vérité : fuyons dans notre chère patrie. »
+- **I.1.8 (attesté)** : « elle forme en chacun d'eux des images d'elle-même, comme le visage se réfléchit dans plusieurs miroirs. »
+- **I.3.4 (attesté)** : « enfin, par une marche rétrograde, elle remonte au principe même d'où elle était d'abord partie. »
+- **IV.8.8 (attesté)** : « notre âme n'entre pas tout entière dans le corps. »
+- **V.1.6 (attesté)** : « puisque l'Un est immobile, c'est sans consentement, sans volonté, sans aucune espèce de mouvement, qu'il produit l'hypostase qui tient le second rang. »
+- **VI.9.3 (attesté)** : « Pour parler avec exactitude, il ne faut donc pas dire de l'Un qu'il est ceci ou cela [...] nous ne pouvons, pour ainsi dire, que tourner autour de lui. »
+- **VI.9.9 (attesté)** : « elle a lieu en vertu de l'intime parenté qui unit l'âme avec l'Un, sans que rien les sépare. »
+
+> Les formulations ci-dessus sont des traductions françaises exactes de M.-N. Bouillet (1857-1861), collationnées avec Plotin, *Ennéades*, trad. MacKenna, et le texte de référence Henry–Schwyzer. La référence suit le format **Ennéade, traité, chapitre** ; « […] » marque une coupe, pas un manque de texte source.
 
 ## Liens avec d'autres philosophes
-- **Filiation · [[C_Philosophes/Platon|Platon]]** → source centrale — Plotin se veut le lecteur authentique de Platon, notamment du *Parménide* et du livre VII de la *République*. L'Un plotinien relit le Bien au-delà de l'être de la République.
-- **Influence · [[C_Philosophes/Aristote|Aristote]]** → intégré dans le système plotinien : l'Intellect pense l'intelligible comme la noèsis aristotélicienne pense son objet, mais subordonné à Platon et à l'Un.
-- **Filiation · Ammonios Saccas** → son maître qui lui ouvrit la voie du néoplatonisme.
-- **Filiation · Porphyre** → disciple direct, éditeur des *Ennéades*, transmetteur de la doctrine au monde antique tardif et médiéval.
-- **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → le plus grand lecteur latin de Plotin ; de nombreux concepts plotiniens se retrouvent chez Augustin (lumière, descente/retour de l'âme, péché comme privation, mémoire et intériorité).
-- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → reçoit Plotin à travers Proclus, Pseudo-Denys et la tradition arabe. La distinction être/essence, l'acte pur d'être et la théologie négative scolastique portent l'empreinte de ce courant néoplatonicien.
-- **Continuité · Proclus** → le développe en système (« le Diadoque », celui qui reçoit la succession).
-- **Continuité · Marsile Ficin** → ressuscite le néoplatonisme à la Renaissance en traduisant Plotin en latin et en fondant la théologie platonicienne de Florence.
+- **Filiation · [[C_Philosophes/Platon|Platon]]** → source dominante, réinterprétée dans les *Ennéades* ; la méthode reste critique, pas un commentaire servile.
+- **Influence · [[C_Philosophes/Aristote|Aristote]]** → catégories, acte et puissance, causalité et objections d'Aristote sont intégrés, puis réorientés.
+- **Opposition · les gnostiques combattus dans *Ennéades* II.9** → Plotin refuse le monde mauvais, le démiurge malveillant et les âmes exilées dans des corps.
+- **Filiation · Ammonios Saccas** → maître alexandrin ; sa doctrine n'est connue que par les témoignages qui survivent.
+- **Filiation · Porphyre** → disciple, éditeur, classificateur et biographe ; la transmission de Plotin dépend fortement de son travail.
+- **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → lecture directe partielle, puis transformation chrétienne ; Plotin n'est pas le théologien de la Trinité plotinienne.
+- **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → transmission surtout par le néoplatonisme tardif et la tradition arabe, non par une lecture directe exclusive de Plotin.
+- **Continuité · Proclus** → héritier et critique de Plotin ; il radicalise la systématisation et la question de l'âme.
+- **Influence · [[C_Philosophes/Marsile_Ficin|Marsile Ficin]]** → traduction latine de 1492 et commentaire qui fixent la réception renaissante.
+
+## Hubs
+- **Période et courant** → [[01_Antiquite/Neoplatonisme/periode|Antiquité tardive — Néoplatonisme]]
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 
 ## Concepts associés
+- **Un, Intellect, Âme** ; **procession, conversion, union** ; **intuition et dialectique**.
+- **Corps, sensible et passages successifs** ; **matière et privation** ; **vertu, purification, bonheur**.
+- **Contemplation** ; **beauté** ; **logos et providence** ; **retour à la patrie intelligible**.
 
-- **Bien** — l'Un est le Bien premier, source de tout être et de toute valeur : cf. [[E_Concepts/Bien/Bien|Bien]].
-- **Dialectique** — la montée vers l'Un emprunte une voie négative et ascendante qui purifie l'âme de toute affirmation sensible : cf. [[E_Concepts/Dialectique/Dialectique|Dialectique]].
-- **Eudaimonia** — le bonheur suprême plotinien dépasse la vertu pratique aristotélicienne pour atteindre la contemplation de l'Un : cf. [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
-- **Métaphysique** — la question de l'être, de la cause première et de la procession des hypostases constitue le cœur de l'œuvre : cf. [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
-- **Contemplation** — l'acte fondamental de toute réalité, de l'Intellect jusqu'à la nature, est une théorie plus ou moins consciente du principe.
+## Notes critiques
+- **Un / être :** « au-delà de l'Être » ne signifie pas que l'Un est une entité distincte du monde. Il n'est pas non plus un néant.
+- **Procession / création :** « émanation » masque le risque de comprendre une perte de substance. Les textes parlent de production et de causalité éternelles.
+- **Âme / chute :** la « descente » est une convention argumentative qui doit être conciliée avec l'âme « non descendue » (*I.1.12* ; *IV.8.8*).
+- **Incarnation / réincarnation :** le passage dans plusieurs corps est attesté, mais sa traduction par la métempsychose indienne est discutée ; Plotin ne décrit pas une âme entière immigrant en série.
+- **Méthode / contemplation :** la dialectique prépare l'intuition ; elle n'est pas une technique mystique qui remplacerait la raison purgée.
+- **Citations :** « Le Bien est au-delà de l'essence » et « L'Un est parfait parce qu'il ne cherche rien... » n'ont pas été conservées comme citations exactes : ce sont des formulations composées, sans référence sûre.
+- **Sources :** Bréhier est une édition savante importante, mais Henry–Schwyzer est le texte de référence ; MacKenna et Bouillet sont des traductions, à collationner avec lui.
 
-## Hubs thématiques
-- **Période :** [[01_Antiquite/Neoplatonisme/periode|Antiquité tardive — Néoplatonisme]]
-- **Courant :** [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]]
-- **Discipline :** [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
-- **Concepts :** [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Dialectique/Dialectique|Dialectique]] · [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]]
-
-## Notes personnelles
-
-- Plotin est souvent considéré comme **le philosophe antique le plus influent** sur la philosophie médiévale et moderne, précisément parce qu'il constitue le pont entre la pensée antique et les trois monothéismes.
-- Sa lecture de Platon est sélective et créative : il lit le *Parménide* comme une théologie affirmative de l'Un, alors que Platon l'avait probablement conçu comme un exercice dialectique.
-- La théorie de l'émanation permet à Plotin de penser la multiplicité sans postuler un acte créateur volontaire : le monde naît de la surabondance de l'Un, non d'une décision.
-- L'âme plotinienne n'est pas prisonnière du corps : elle peut s'élever par la vertu intellectuelle et la contemplation, mais reste attachée au cosmos parce qu'elle en est la source vitale.
-- La fiche de période ([`01_Antiquite/Neoplatonisme/periode.md`](../01_Antiquite/Neoplatonisme/periode.md)) place Plotin dans l'enchaînement chronologique des écoles hellénistiques au Moyen Âge.
-- Lire aussi : Augustin ([`Augustin_d_Hippone.md`](./Augustin_d_Hippone.md)) pour la transmission au christianisme latin, et Thomas d'Aquin pour la médiation scolastique.
+## Sources consultées
+- [SEP, « Plotinus » (Paul Kalligas, 2024)](https://plato.stanford.edu/entries/plotinus/) ; [SEP, « Neoplatonism »](https://plato.stanford.edu/entries/neoplatonism/).
+- [IEP, « Plotinus »](https://iep.utm.edu/plotinus/) : utile pour l'approche d'ensemble, avec réserve sur les formulations schématiques.
+- Porphyre, *Vie de Plotin et ordre des écrits*, chapitres 1-26.
+- Émile Bréhier, *Plotin, Ennéades*, 1924-1938 ; P. Henry et H.-R. Schwyzer, *Plotini Opera*, 1964-1982.
+- Lloyd Gerson et al., *Plotinus: The Enneads*, Cambridge University Press, 2018 ; A. H. Armstrong, *Plotinus*, Loeb, 1966-1988.
+- Stephen MacKenna et B. S. Page, *The Enneads* ; M.-N. Bouillet, *Plotin, Ennéades*, 1857-1861.
 
 ---
 *Créée le : 2026-09-06*
+*Enrichie le : 2026-09-23*
+*Fact-check : 2026-09-23 — chronologie, structure des Ennéades, distinctions Un/être, procession/création, âme/descente et méthode/contemplation vérifiées dans la SEP, l'IEP, la *Vie de Plotin*, et les éditions Bréhier, Henry–Schwyzer, Armstrong et Gerson ; formulations encore discutées signalées dans la fiche.*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy / LAROUSSE / philosophes.org*
