@@ -99,6 +99,10 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 36 | `Petrarque` | 8 | 122 | ✅ `f63840e` (2026-09-22) |
 | 37 | `Camus` | 8 | 132 | ✅ `11ad7b2` (2026-09-22) |
 | 38 | `Thomas_More` | 8 | 130 | ✅ `7084993` (2026-09-22) |
+| 39 | `Marsile_Ficin` | 8 | 124 | ✅ `4007263` (2026-09-27) |
+| 40 | `Habermas` | 7 | 124 | ✅ `e043580` (2026-09-27) |
+| 41 | `Merleau-Ponty` | 7 | 134 | ✅ `0b05457` (2026-09-27) |
+| 42 | `George_Berkeley` | 7 | 125 | ✅ `8169d4c` (2026-09-27) |
 
 **Prochain batch candidates** (restants ⬜, **remesuré le 2026-09-27** après recoupement) :
 `Machiavel` (7, 80) — chef de file, puis `Fichte` (7, 83), `Giordano_Bruno` (7, 84),
