@@ -99,10 +99,21 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 36 | `Petrarque` | 8 | 122 | ✅ `f63840e` (2026-09-22) |
 | 37 | `Camus` | 8 | 132 | ✅ `11ad7b2` (2026-09-22) |
 | 38 | `Thomas_More` | 8 | 130 | ✅ `7084993` (2026-09-22) |
+| 39 | `Marsile_Ficin` | 8 | 124 | ✅ `4007263` (2026-09-27) |
+| 40 | `Habermas` | 7 | 124 | ✅ `e043580` (2026-09-27) |
+| 41 | `Merleau-Ponty` | 7 | 134 | ✅ `0b05457` (2026-09-27) |
+| 42 | `George_Berkeley` | 7 | 125 | ✅ `8169d4c` (2026-09-27) |
 
-**Prochain batch candidates** (restants ⬜, mesuré 2026-09-22 après batch 5) :
-`Marsile_Ficin` (8, 95), `Habermas` (7, 60), `Merleau-Ponty` (7, 60),
-`George_Berkeley` (7, 61), `Machiavel` (7, 80).
+**Prochain batch candidates** (restants ⬜, **remesuré le 2026-09-27** après recoupement) :
+`Machiavel` (7, 80) — chef de file, puis `Fichte` (7, 83), `Giordano_Bruno` (7, 84),
+`Feuerbach` (7, 85), `Plotin` (7, 85), `Galilee` (7, 87), `Taine` (7, 97), `Condillac` (7, 98),
+`Guillaume_d_Ockham` (7, 100), `Pyrrhon` (6, 59), `Hannah_Arendt` (6, 60).
+
+> ⚠️ **Piège de mesure (à relire avant chaque batch)** : `rank_philosophes.py --max-lines 100` classe
+> par taille **sans savoir ce qui a déjà été creusé**. Les fiches creusées puis **compactées**
+> (Kant 94 l., Descartes 99, Spinoza 83, Locke 76, Thomas d'Aquin 98, Husserl 87, Kierkegaard 83,
+> Érasme 90…) remontent donc en tête du classement alors qu'elles sont ✅. **Toujours recouper avec
+> le tableau ci-dessus** avant de choisir les cibles d'un batch.
 > Réinterroger `python3 scripts/rank_philosophes.py --max-lines 100` avant chaque nouveau batch.
 > ⚠️ Avant tout nouveau batch orchestre : penser à **commiter la branche de batch sur `main`**
 > (règle tirée de l'anomalie du 2026-09-22 : `git merge` de la branche `feat/auto-*` à la fin du batch).
