@@ -1,7 +1,8 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-09-22** (merges des branches de batch closes, règle « merger à la fin du batch » ajoutée).
+> quoi que ce soit dans le vault. Dernière révision : **2026-09-27** (piège de mesure `rank_philosophes.py`
+> documenté — voir « État au 2026-09-27 » ; docs refreshées après 5 jours d'arrêt).
 
 ## Ce qu'est ce dépôt
 
@@ -49,7 +50,9 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
    attributions de citations se contrôlent (Perseus, SEP, Britannica, Wikisource) — cf.
    [`VERIFICATION.md`](./VERIFICATION.md).
 
-## État au 2026-09-22 et prochaine tâche
+## Historique des creusements (jusqu'au 2026-09-22)
+
+> Pour l'état courant, lire la section « État au 2026-09-27 » plus bas.
 
 - Chantier en cours : **« un philosophe à la fois »** — creuser les fiches les plus centrales et les
   plus courtes, dans l'ordre de la file d'attente de [`PLAN.md`](./PLAN.md).
@@ -72,16 +75,32 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 - ⚠️ **Anomalie du 2026-09-22 (levée)** : 10 creusements annoncés faits vivaient hors `main` —
   mergés dans la journée ; worktree retiré. **Règle** : à la fin de tout batch orchestre,
   `git merge` de la branche `feat/auto-*` sur `main` avant de clôturer.
-- Reste à creuser (prochain batch, ordre `rank_philosophes.py --max-lines 100`) : Marsile_Ficin
-  (8 renvois, 95 lignes), Habermas (7, 60), Merleau-Ponty (7, 60), George_Berkeley (7, 61),
-  Machiavel (7, 80).
 - Trous connus à ne pas perdre de vue :
   - **Aristote** : audit `philo-verify` **clos** (2026-09-22) — 8 Bekker + Hegel §20 confirmés, 0 correction.
-  - `verify_links.py --bidirectional` signale **40** retours manquants côté hubs `E_Concepts/` et
+  - `verify_links.py --bidirectional` signale **39** retours manquants côté hubs `E_Concepts/` et
     `B_Disciplines/` (vivier des fiches courtes). Chantier ouvert, non bloquant.
   - 5 corrections factuelles notées dans le batch du 2026-09-20 (détails dans `TODO.md`) — décès
     Montaigne, naissance Sartre, Manchester vs Wuppertal (Wittgenstein), œuvre fictive supprimée,
     Berlin/Mill (liberté positive/négative).
+
+## État au 2026-09-27
+
+- Arrêt de 5 jours depuis le batch 5 workers du 2026-09-22 (dernier commit `531aec7`).
+  **Aucun travail en suspens** : `main` et la branche du worktree du jour étaient alignées sur
+  `531aec7`, working tree propre, aucune branche en attente de merge.
+- **38 creusements** au total (décompte inchangé — le batch du jour n'était pas encore lancé).
+- Mesures du jour : `verify_links.py` → **0 lien cassé**, **3094** liens, 0 fuite `wiki/` ;
+  `--bidirectional` → **39** retours manquants (40 au 2026-09-22).
+- ⚠️ **Piège de mesure (`rank_philosophes.py --max-lines 100`)** : le script classe par taille
+  **sans savoir ce qui a déjà été creusé**. Les fiches creusées puis **compactées** réapparaissent
+  donc en tête comme « à creuser » : au 2026-09-27 il sortait `Kant` (94 l.), `Descartes` (99),
+  `Spinoza` (83), `Thomas_Hobbes` (84), `John_Locke` (76), `Thomas_d_Aquin` (98), `Husserl` (87),
+  `Soren_Kierkegaard` (83), `Erasme` (90) — **toutes déjà creusées** (cf. tableau de `PLAN.md`).
+  **Toujours recouper le classement avec le tableau de `PLAN.md`** avant de choisir un batch ;
+  ne jamais re-creuser une fiche déjà ✅.
+- Reste à creuser, après recoupement : **Machiavel** (7 renvois, 80 l. — chef de file), puis
+  Fichte (83), Giordano_Bruno (84), Feuerbach (85), Plotin (85), Galilee (87), Taine (97),
+  Condillac (98), Guillaume_d'Ockham (100), Pyrrhon (59), Hannah_Arendt (60).
 
 ## Cadence de batches (depuis 2026-09-20)
 
