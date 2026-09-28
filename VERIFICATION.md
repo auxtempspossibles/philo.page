@@ -85,6 +85,65 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
 - **Homonymes.** Pierre de la Ramée = Petrus Ramus ; Al-Ghazali = Algazel (latin) ; Averroès =
   Ibn Rushd ; Aristote d'Athènes ≠ le Stagirite.
 
+- **Référence héritée non refaite.** Le lot du 23-09 portait, sur Plotin I.6.8, « écho d'Homère,
+  *Odyssée* XX.269 » : **aucun témoin consulté n'atteste ce vers** — ni Bouillet (dont l'apparat du
+  livre VI ne mentionne ni Homère, ni Ulysse, ni l'*Odyssée*), ni MacKenna, ni les sources secondaires
+  du 28-09. Le vers homérique réellement mobilisé sur ce thème du *nostos* est ***Odyssée* V, 399**,
+  cité par Porphyre *VP* 22.27 (d'après Lamberton, *Homer the Theologian*). **Leçon** : une référence
+  précise et plausibile est *plus* dangereuse qu'une absence de référence — elle n'est jamais
+  recoupée par le lecteur. Remonter à l'apparat de l'édition, et écrire « non attesté » plutôt que
+  de laisser un numéro inventé ou déplacé.
+- **Collation annoncée et non faite.** Le bloc « Citations marquantes » de `Plotin.md` affirmait des
+  traductions « collationnées avec MacKenna et le texte de référence Henry–Schwyzer » : seule I.6.8
+  était collationnée, l'édition critique n'avait pas été ouverte. **Une fiche ne doit revendiquer
+  que la vérification réellement effectuée** — dater et chiffrer l'état réel (« 7/7 mot à mot sous
+  Bouillet, 1/7 collationnée avec MacKenna, 0/7 sur Henry–Schwyzer »).
+
+## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
+
+> Le provider par défaut est **`ollama`** (`~/.pi/agent/web-search.json`, `searchProvider`). Il
+> n'est **pas** faible : il renvoie le **texte intégral scrapé** de chaque résultat, ce qui déborde
+> la coupure de sortie de l'outil et **enterre les URLs** (la ligne `Source: …` est en fin de bloc).
+> « La recherche ne marche pas » était presque toujours « la sortie a été tronquée ».
+
+**Discipline d'appel — à appliquer systématiquement :**
+
+1. `numResults` : **3** au plus, **une requête par call** (jamais `queries` × 5-6 : ~150 KB).
+2. `domainFilter: ["-archive.org", "-plzhalp.us", "-scrape.sacred-texts.com"]`. Un URL
+   `archive.org/stream/…` revient en **blob OCR d'environ 1 000 000 d'octets** (mesuré) — c'est ce
+   qui a détruit la sortie lors de la session du 28-09. `maxInlineContentChars` ne plafonne **pas**
+   les résultats de recherche : seule la coupure de l'harness (50 KB) s'applique.
+3. **Miroirs** : `sacred-texts.com` / `scrape.sacred-texts.com` / `sacred.plzhalp.us` sont la **même
+   page** — `numResults: 5` ≈ 2 pages uniques. Dédupliquer mentalement avant de conclure à un
+   « consensus des sources ».
+4. Les résultats complets sont **stockés** : relire par
+   `get_search_content(responseId, findText: "…")` plutôt que de se fier au bloc tronqué.
+5. **Séparation des rôles** : `source_check` pour **localiser** (liste d'URLs compacte),
+   `fetch_content` pour **prouver** (texte exact d'une URL), `web_search` pour **ouvrir des pistes**.
+   Un extrait de recherche n'est pas une preuve (règle 5 d'`AGENTS.md`).
+6. `curl` direct + `grep` **hors contexte** est la meilleure façon de collationner beaucoup de
+   citations : `fr.wikisource.org` répond en 200 avec un `User-Agent` d'usage (l'API `action=parse`
+   sans UA renvoie 403). Les 7 citations de Plotin ont été vérifiées ainsi, sans saturer la session.
+
+**État des providers et des modèles :**
+
+- `ollama` (search) : **configuré et bon** — index réel, et son scraper passe sur des pages qui
+  renvoient **403** en curl direct (`sacred-texts.com`). Ne pas retirer `"ollama"` de
+  `fetchRouting.providers`.
+- `brave`, `openai` : **sans clé** → indisponibles. `parallel-mcp`, `duckduckgo`, `kimi`, `exa`,
+  `perplexity`, `serpapi`… : non configurés ; certains ne sont jamais choisis par `auto`.
+- `provider` en **tableau** (`["brave","exa"]`) : documenté comme valide, **refusé par le schéma
+  d'appel de cet harness** → un seul provider en chaîne par call.
+- `summaryModel` : `minimax/MiniMax-M2.7:low` (formats `provider/modèle[:réflexion]` ; suffixes
+  `off/minimal/low/medium/high/xhigh/max`). **Un `summaryModel` introuvable ne déclenche aucune
+  erreur** : le module retombe silencieusement sur un résumé déterministe, ce qui ressemble à un
+  provider « nul ». Après tout changement de modèle, **tester** avec `workflow: "auto-summary"`
+  et `numResults: 1`.
+- ⚠️ Deux chemins d'accès à Ollama coexistent et ne se ressemblent pas : l'outil intégré passe par
+  `https://ollama.com/api/web_search` (hébergé, `OLLAMA_API_KEY`), le paquet `@ollama/pi-web-search`
+  par `localhost:11434/api/experimental/web_search` avec l'hôte **codé en dur** (ignore `OLLAMA_HOST`),
+  en enregistrant ses **propres tools homonymes**. Désinstallé le 28-09.
+
 ## Skill `philo-verify`
 
 Disponible localement dans `.agents/skills/philo-verify/` (`SKILL.md` + `research.sh`) : extraction

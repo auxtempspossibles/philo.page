@@ -41,6 +41,14 @@
 
 ## Chantier en cours — « un philosophe à la fois »
 
+> 🔍 **Chantier ouvert au 2026-09-28 (prioritaire) — A : relecture / fact-check de la dette de
+> revue.** Les 7 fiches creusées le 2026-09-23 et committées à froid le 27-09 (`eb67414`) sont
+> revues **une par une**, avec contrôle sur source primaire et commit séparé. Fait : `Plotin` ✅
+> `b1e8ee0`. Restent, dans l'ordre : `Giordano_Bruno` 124 · `Fichte` 124 · `Galilee` 120 ·
+> `Feuerbach` 118 · `Taine` 117 · `Machiavel` 110. **Un creusement neuf ne reprend qu'une fois
+> la dette de revue close** (arbitrage du 28-09 : le risque de qualité sur 7 fiches non relues
+> passe avant l'ajout de fiches).
+
 **Principe** : on creuse **une seule fiche à la fois**, en allant des penseurs **les plus centraux et
 les plus courts** vers les autres. Un creusement = une fiche + sa vérification + son commit.
 
@@ -103,13 +111,13 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 40 | `Habermas` | 7 | 124 | ✅ `e043580` (2026-09-27) |
 | 41 | `Merleau-Ponty` | 7 | 134 | ✅ `0b05457` (2026-09-27) |
 | 42 | `George_Berkeley` | 7 | 125 | ✅ `8169d4c` (2026-09-27) |
-| 43 | `Plotin` | 7 | 132 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
-| 44 | `Giordano_Bruno` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
-| 45 | `Fichte` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
-| 46 | `Feuerbach` | 7 | 118 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
-| 47 | `Galilee` | 7 | 120 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
-| 48 | `Taine` | 7 | 117 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
-| 49 | `Machiavel` | 7 | 110 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** |
+| 43 | `Plotin` | 7 | 132→141 | ✅ **revu le 2026-09-28** (`b1e8ee0`) — 7/7 citations retrouvées mot à mot sous Bouillet, I.6.8 collationnée avec MacKenna, attribution « *Odyssée* XX.269 » retirée (non attestée), postérité Augustin X.17 / Proclus / Syrianus ajoutée |
+| 44 | `Giordano_Bruno` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°2) |
+| 45 | `Fichte` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°3) |
+| 46 | `Feuerbach` | 7 | 118 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°5) |
+| 47 | `Galilee` | 7 | 120 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°4, 4 citations) |
+| 48 | `Taine` | 7 | 117 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°6) |
+| 49 | `Machiavel` | 7 | 110 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°7 ; **faux négatif** du filtre « déjà creusé ? » : 12 idées mais pas de section `## Postérité`) |
 
 **Prochain batch candidates** (restants ⬜, **remesuré le 2026-09-27** après le batch de 11 fiches,
 filtre « déjà creusé ? » appliqué — voir l'encadré ci-dessous) :
@@ -120,14 +128,22 @@ Les 9 autres fiches courtes remontées par le script — Kant (94), Descartes (9
 Locke (76), Hobbes (83), Thomas d'Aquin (98), Husserl (87), Kierkegaard (83), Érasme (90) —
 sont **déjà creusées puis compactées**, et ne sont pas des cibles.
 
-> ✅ **Filtre fiable « déjà creusé ? »** — vérifié le 2026-09-27 sur les 17 fiches courtes :
-> une fiche creusée porte **toujours** une section `## Postérité / Héritage` **et** ≥ 12 idées
-> clés numérotées. Les 9 « déjà creusées » ci-dessus : `Postérité` = 1, 12-13 idées.
-> Les 8 cibles réelles : `Postérité` = 0, 4 à 11 idées. En une passe :
+> ⚠️ **Filtre « déjà creusé ? » — utile, mais faux dans les deux sens** (recoupé le 2026-09-28) :
+> le critère « section `## Postérité / Héritage` **et** ≥ 12 idées clés » triait correctement les 17
+> fiches courtes le 27-09, mais **classe ailleurs** : **faux négatif** `Machiavel` (12 idées, pas de
+> section `## Postérité` — en réalité creusé, et membre de la dette de revue) ; **faux positifs**
+> `Descartes` et `Leibniz` (section présente sur des fiches compactées). **Croiser quatre signaux** :
+> lignes, idées numérotées, section `## Postérité`, citations avec référence — et, en cas de doute,
+> `git log -1 --format=%s -- C_Philosophes/<fiche>.md`. En une passe :
 > ```bash
-> for f in <liste>; do printf "%-20s %s\n" "$f" "$(grep -c '^## Postérité' C_Philosophes/$f.md)"; done
+> for f in <liste>; do printf "%-22s l.%4s  Postérité:%s\n" "$f" "$(wc -l < C_Philosophes/$f.md)" "$(grep -c '^## Postérité' C_Philosophes/$f.md)"; done
 > ```
-> Plus sûr que le classement, qui ne connaît pas l'historique des fiches.
+>
+> ⚠️ **La file est incomplète** : `rank_philosophes.py --max-lines 100` sort **16** fiches courtes
+> sans `## Postérité`, pas 8. Les 8 **absentes du tableau ci-dessus** (mesurées le 2026-09-28) :
+> `Diogene_de_Sinope` (61), `Rawls` (62), `Herbert_Spencer` (63), `Tocqueville` (87),
+> `Brentano` (96), `Proudhon` (96), `Pic_de_la_Mirandole` (97), `Zenon_de_Kition` (100).
+> **Remesurer la file avec la commande plutôt qu'avec le tableau avant chaque batch.**
 >
 > ⚠️ **Piège de mesure (à relire avant chaque batch)** : `rank_philosophes.py --max-lines 100` classe
 > par taille **sans savoir ce qui a déjà été creusé**. Les fiches creusées puis **compactées**

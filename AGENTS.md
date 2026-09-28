@@ -1,8 +1,10 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-09-27** (piège de mesure `rank_philosophes.py`
-> documenté — voir « État au 2026-09-27 » ; docs refreshées après 5 jours d'arrêt).
+> quoi que ce soit dans le vault. Dernière révision : **2026-09-28** (ouverture du chantier **A —
+> relecture / fact-check de la dette de revue**, `Plotin` revu ✅ `b1e8ee0` ; discipline de recherche
+> web ajoutée dans `VERIFICATION.md` ; erreur de mesure « `Plotin` 1 citation » rectifiée — la fiche
+> en contenait déjà 7). Voir « État au 2026-09-28 » plus bas.
 
 ## Ce qu'est ce dépôt
 
@@ -52,7 +54,7 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 
 ## Historique des creusements (jusqu'au 2026-09-22)
 
-> Pour l'état courant, lire la section « État au 2026-09-27 » plus bas.
+> Pour l'état courant, lire la section « État au 2026-09-28 » plus bas.
 
 - Chantier en cours : **« un philosophe à la fois »** — creuser les fiches les plus centrales et les
   plus courtes, dans l'ordre de la file d'attente de [`PLAN.md`](./PLAN.md).
@@ -85,6 +87,43 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
   - 5 corrections factuelles notées dans le batch du 2026-09-20 (détails dans `TODO.md`) — décès
     Montaigne, naissance Sartre, Manchester vs Wuppertal (Wittgenstein), œuvre fictive supprimée,
     Berlin/Mill (liberté positive/négative).
+
+## État au 2026-09-28 (chantier A — revue de la dette de revue)
+
+- **1/7 fait** : `Plotin` revu et commité seul → **`b1e8ee0`** (132→141 l.). Restent, dans l'ordre
+  décidé : `Giordano_Bruno` 124, `Fichte` 124, `Galilee` 120, `Feuerbach` 118, `Taine` 117,
+  `Machiavel` 110.
+- **Ce que la revue a donné sur Plotin** : les **7 citations retrouvées mot à mot** dans la traduction
+  Bouillet (Ennéades I/1, I/3, I/6, IV/8, V/1, VI/9 — téléchargées en local puis `grep`, sans saturer
+  la session) ; I.6.8 collationnée avec MacKenna ; **attribution « *Odyssée* XX.269 » retirée** (non
+  attestée — voir le piège dans `VERIFICATION.md`) ; 4 mentions de postérité ajoutées d'après
+  l'apparat de Bouillet (Augustin *Cité de Dieu* X, 17 ; Proclus *Theol. Plat.* II, 11 ; Syrianus
+  *in Metaph.* f. 6 ; *Confessions* IV, 13) ; **une revendication de collation Henry–Schwyzer qui
+  n'avait jamais été faite, corrigée**.
+- ⚠️ **La mesure du 27-09 était fausse** : « `Plotin` n'a qu'**une seule** citation » → **7** sur
+  disque. **Leçon générale : ne jamais reprendre un chiffre compté dans un doc — le remesurer sur
+  le disque** (règle 6). Un chiffre erroné oriente l'attaque du lot dans le mauvais ordre.
+- ⚠️ **Le filtre « déjà creusé ? » est faux dans les deux sens** (recoupé le 28-09) : **faux négatif**
+  `Machiavel` — 12 idées clés mais **pas** de section `## Postérité` ; **faux positifs** `Descartes`
+  et `Leibniz` — section `## Postérité` présente alors que les fiches ont été compactées. Croiser
+  lignes + idées + `## Postérité` + nombre de citations sourcées.
+- ⚠️ **La file sous-comptait** : `rank_philosophes.py --max-lines 100` sort **16** fiches courtes non
+  creusées, pas 8. Absentes de `PLAN.md` : `Diogene_de_Sinope` 61, `Rawls` 62, `Herbert_Spencer` 63,
+  `Tocqueville` 87, `Brentano` 96, `Proudhon` 96, `Pic_de_la_Mirandole` 97, `Zenon_de_Kition` 100.
+- **Outillage de recherche (hors dépôt, `~/.pi/agent/`) réparé** : `summaryModel` était **mort**
+  (modèle absent de tout registre, LM Studio éteint → résumé déterministe de repli, lu comme
+  « provider nul ») → `minimax/MiniMax-M2.7:low`, testé ; **`npm:@ollama/pi-web-search`
+  désinstallé** (tools homonymes `web_search`/`web_fetch`, hôte codé en dur ignorant `OLLAMA_HOST`).
+  Le provider `ollama` n'était pas faible, il **noyait la sortie** : un seul résultat
+  `archive.org/stream` ≈ **1 000 000 o** d'OCR, miroirs triples, coupure à 50 KB qui écrasait les
+  URLs. **Discipline d'appel à lire dans [`VERIFICATION.md`](./VERIFICATION.md) avant toute
+  recherche** : `numResults` ≤ **3**, **une requête par call**, `domainFilter` excluant
+  `archive.org`/miroirs, relecture par `get_search_content(findText:)`, `source_check` pour
+  localiser et `fetch_content` pour prouver.
+- Mesures après la revue n°1 : **3288 liens**, **0 cassé**, **0 fuite `wiki/`**, **39 retours
+  manquants (inchangés — une revue ne doit jamais les faire monter)**. `main` à `b1e8ee0` ;
+  l'`?? .worktrees/` du worktree mergé `feat-auto-20260927-8c0c2d44` reste à retirer
+  (`git worktree remove`).
 
 ## État au 2026-09-27
 
@@ -119,6 +158,9 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
   2026-09-27 (`eb67414`) **sans relecture ni fact-check** — `Plotin` (132 l.), `Giordano_Bruno`
   (124), `Fichte` (124), `Galilee` (120), `Feuerbach` (118), `Taine` (117), `Machiavel` (110).
   `Plotin` n'a qu'**une seule** citation, `Galilee` 4 : ce sont les deux plus fragiles du lot.
+  ⚠️ **Rectifié le 2026-09-28 : ce comptage était faux, `Plotin.md` contenait déjà 7 citations**
+  (mesure refaite sur disque lors de la revue `b1e8ee0`). La phrase ci-dessus est conservée telle
+  quelle comme trace du registre ; `Galilee` (4) reste à contrôler.
   Une session les a creusées et n'a jamais commité — même symptôme que l'anomalie du 2026-09-22.
   **Vérifier `git status` dans le worktree principal avant de commencer un batch.**
 - ⚠️ **Le plan de contenu d'un worker peut être corrompu** (fragments illisibles, fausses dates,
