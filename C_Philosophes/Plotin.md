@@ -66,7 +66,10 @@
 ## Postérité / Héritage
 - **Porphyre et Jamblique (attesté)** : Porphyre conserve et ordonne les traités ; Jamblique déplace l'accent vers les rites, les mystères et la théurgie, que Plotin ne place pas au centre de son ascension intellectuelle.
 - **Proclus (attesté)** : il systématise les trois hypostases, mais critique plusieurs thèses de Plotin, notamment sur l'Un, le mal et l'âme.
+  **Mention textuelle de I.6 (apparat de Bouillet, § II « Mentions qui ont été faites de ce livre ») :** Proclus cite la **fin** du traité « Du Beau » en termes généraux dans la *Théologie selon Platon* (II, 11, p. 106) : « *ὅθεν, οἶμαι, καὶ Πλωτῖνος πηγὴν τοῦ καλοῦ τὸν πρῶτον θεὸν προσειπεῖν οὐκ ὤκνησε* », c'est-à-dire que Plotin n'a pas hésité à nommer le premier dieu la **source** du Beau.
+- **Syrianus (attesté par le témoignage de Bouillet)** : il cite I.6.2 (p. 102) dans son *Commentaire sur la Métaphysique d'Aristote* (f. 6, éd. de Venise, 1558) : « *turpium et imperfectorum et malorum non omnino esse ideas* », soit : il n'y a pas d'idées du laid, de l'imparfait et du mal. Intéressant parce qu'il place la réception du traité dès le Ve siècle.
 - **Augustin (attesté, avec réserve)** : il lit des traductions latines de Plotin et de Porphyre, sans se reconnaître comme plotinien ; son usage de l'intériorité et de la transcendance est donc une reprise transformée.
+  **Cas précis, attesté dans l'apparat de Bouillet (I/Livre 6, Notes) :** Augustin **recite I.6.8** dans la *Cité de Dieu*, X, 17 (trad. Saisset, t. II, p. 166) : « Fuyons, fuyons vers notre chère patrie. Là est le Père et tout le reste avec lui. Mais quelle flotte ou quel autre moyen nous y conduira ? **Le vrai moyen, c'est de devenir semblable à Dieu.** » Le retournement chrétien est lisible dans la phrase même : la fuite plotinienne aboutit chez Augustin à l'*assimilatio Deo*, reprise du *Théétète* 176b de [[C_Philosophes/Platon|Platon]]. Relevé depuis l'apparat de Bouillet, **non collationné sur le texte latin**. Bouillet signale aussi *De Vera Religione* 38 et, d'après les *Confessions* IV, 13, un écrit perdu d'Augustin sur le Beau.
 - **Pseudo-Denys (attesté, par la tradition)** : il réécrit le néoplatonisme, de Plotin à Proclus, dans une théologie chrétienne de la lumière et de la déification.
 - **Transmission arabe (attesté, médiatisée)** : des extraits des *Ennéades* alimentent la *Théologie d'Aristote* ; l'attribution d'une influence plotinienne directe à chaque philosophe arabe est plus incertaine.
 - **Renaissance (attesté)** : [[C_Philosophes/Marsile_Ficin|Marsile Ficin]] publie en 1492 la première traduction latine complète des *Ennéades*, qui rend le texte accessible à l'Europe latine.
@@ -78,7 +81,10 @@
 - **Il a influencé (attesté, souvent médiatisé)** : Porphyre, Proclus, Augustin, la tradition néoplatonique arabe et la Renaissance.
 
 ## Citations marquantes
-- **I.6.8 (attesté ; reprise plotinienne d'un écho d'Homère, *Odyssée* XX.269)** : « C'est ici réellement qu'on peut dire avec vérité : fuyons dans notre chère patrie. »
+- **I.6.8 (attesté)** : « C'est ici réellement qu'on peut dire avec vérité : fuyons dans notre chère patrie. »
+  Vérifié mot à mot dans Bouillet, *Ennéades* I, livre VI « Du Beau », § VIII, **p. 111** (l'apparat de Bouillet date le passage : « § 8, 9, p. 110-113 »), et collationné avec MacKenna, I.6.8 : « *"Let us flee then to the beloved Fatherland": this is the soundest counsel* ».
+  **Résonance homérique : attribuée, vers non attesté.** Le texte même de Plotin fait d'**Ulysse** le modèle de cette fuite : « *For Odysseus is surely a parable to us when he commands the flight from the sorceries of Circe or Calypso* » (Circé, *Odyssée* X-XII ; Calypso, V-VII). La formule « fuyons vers la chère patrie » est **composée par Plotin** : ce n'est pas un vers cité, et aucun témoin consulté n'en donne un numéro de vers.
+  ⚠️ **La mention « *Odyssée* XX, 269 », portée par cette fiche depuis le 2026-09-23, est retirée : elle n'est attestée nulle part**, ni dans l'apparat de Bouillet pour le livre VI (qui ne mentionne ni Homère, ni Ulysse, ni l'*Odyssée*), ni chez MacKenna, ni dans les sources secondaires interrogées le 2026-09-28. Le vers homérique que la critique rattache à ce thème du *nostos* est ***Odyssée* V, 399** (νήχ᾽ ἐπειγόμενος, Ulysse nageant vers les Phéaciens), que Porphyre cite dans la *Vie de Plotin* 22.27, d'après R. Lamberton, *Homer the Theologian* : information lue sur une source secondaire de second ordre, **non collationnée sur édition critique**, donc à traiter comme piste et non comme preuve.
 - **I.1.8 (attesté)** : « elle forme en chacun d'eux des images d'elle-même, comme le visage se réfléchit dans plusieurs miroirs. »
 - **I.3.4 (attesté)** : « enfin, par une marche rétrograde, elle remonte au principe même d'où elle était d'abord partie. »
 - **IV.8.8 (attesté)** : « notre âme n'entre pas tout entière dans le corps. »
@@ -86,7 +92,7 @@
 - **VI.9.3 (attesté)** : « Pour parler avec exactitude, il ne faut donc pas dire de l'Un qu'il est ceci ou cela [...] nous ne pouvons, pour ainsi dire, que tourner autour de lui. »
 - **VI.9.9 (attesté)** : « elle a lieu en vertu de l'intime parenté qui unit l'âme avec l'Un, sans que rien les sépare. »
 
-> Les formulations ci-dessus sont des traductions françaises exactes de M.-N. Bouillet (1857-1861), collationnées avec Plotin, *Ennéades*, trad. MacKenna, et le texte de référence Henry–Schwyzer. La référence suit le format **Ennéade, traité, chapitre** ; « […] » marque une coupe, pas un manque de texte source.
+> Les formulations ci-dessus sont des traductions françaises exactes de M.-N. Bouillet (1857-1861). **État réel de la vérification (2026-09-28) :** les 7 citations ont été retrouvées **mot à mot dans le texte de Bouillet** (Ennéades I, livres 1, 3 et 6 ; IV, livre 8 ; V, livre 1 ; VI, livre 9) ; **une seule** (I.6.8) est collationnée avec la traduction MacKenna. **Henry–Schwyzer n'a pas été consulté** : l'édition critique n'était pas accessible, elle reste le texte à confronter et non une collation déjà faite. La référence suit le format **Ennéade, traité, chapitre** ; « […] » marque une coupe, pas un manque de texte source.
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → source dominante, réinterprétée dans les *Ennéades* ; la méthode reste critique, pas un commentaire servile.
@@ -115,11 +121,13 @@
 - **Incarnation / réincarnation :** le passage dans plusieurs corps est attesté, mais sa traduction par la métempsychose indienne est discutée ; Plotin ne décrit pas une âme entière immigrant en série.
 - **Méthode / contemplation :** la dialectique prépare l'intuition ; elle n'est pas une technique mystique qui remplacerait la raison purgée.
 - **Citations :** « Le Bien est au-delà de l'essence » et « L'Un est parfait parce qu'il ne cherche rien... » n'ont pas été conservées comme citations exactes : ce sont des formulations composées, sans référence sûre.
+- **Homère et la « chère patrie » :** ne **pas** réintroduire la référence « *Odyssée* XX, 269 », supprimée le 2026-09-28 faute d'attestation (voir la citation I.6.8). Pour un ancrage homérique, poser la formule prudente « allégorie plotinienne du *nostos* : Ulysse arraché à Circé et à Calypso », et mentionner *Odyssée* V, 399 comme le vers que Porphyre (*VP* 22.27) mobilise sur ce thème, en signalant que l'information vient d'une source secondaire non collationnée.
 - **Sources :** Bréhier est une édition savante importante, mais Henry–Schwyzer est le texte de référence ; MacKenna et Bouillet sont des traductions, à collationner avec lui.
 
 ## Sources consultées
 - [SEP, « Plotinus » (Paul Kalligas, 2024)](https://plato.stanford.edu/entries/plotinus/) ; [SEP, « Neoplatonism »](https://plato.stanford.edu/entries/neoplatonism/).
 - [IEP, « Plotinus »](https://iep.utm.edu/plotinus/) : utile pour l'approche d'ensemble, avec réserve sur les formulations schématiques.
+- Textes vus et cités directement le 2026-09-28 : [Bouillet, *Ennéades* I/Livre 6 « Du Beau »](https://fr.wikisource.org/wiki/Enn%C3%A9ades_(trad._Bouillet)/I/Livre_6) et [Notes du livre VI](https://fr.wikisource.org/wiki/Enn%C3%A9ades_(trad._Bouillet)/I/Livre_6/Notes) ; I/Livre 1, I/Livre 3, IV/Livre 8, V/Livre 1 et VI/Livre 9 de la même édition ; [MacKenna, *Ennead* 1.6](https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_1/Ennead_1.6) et [sacred-texts, I.6 §8](https://sacred-texts.com/cla/plotenn/enn068.htm).
 - Porphyre, *Vie de Plotin et ordre des écrits*, chapitres 1-26.
 - Émile Bréhier, *Plotin, Ennéades*, 1924-1938 ; P. Henry et H.-R. Schwyzer, *Plotini Opera*, 1964-1982.
 - Lloyd Gerson et al., *Plotinus: The Enneads*, Cambridge University Press, 2018 ; A. H. Armstrong, *Plotinus*, Loeb, 1966-1988.
@@ -129,4 +137,5 @@
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-09-23*
 *Fact-check : 2026-09-23 — chronologie, structure des Ennéades, distinctions Un/être, procession/création, âme/descente et méthode/contemplation vérifiées dans la SEP, l'IEP, la *Vie de Plotin*, et les éditions Bréhier, Henry–Schwyzer, Armstrong et Gerson ; formulations encore discutées signalées dans la fiche.*
+*Fact-check : 2026-09-28 (revue après le commit eb67414) — les 7 citations retrouvées mot à mot sous Bouillet (I.1.8, I.3.4, I.6.8 avec p. 111, IV.8.8, V.1.6, VI.9.3, VI.9.9) ; I.6.8 collationnée avec MacKenna ; attribution « Odyssée XX.269 » retirée faute d'attestation et remplacée par la mention prudente du nostos ; postérité enrichie d'Augustin, *Cité de Dieu* X, 17, de Proclus, *Theol. Plat.* II, 11, et de Syrianus, *in Metaph.* f. 6, tels que rapportés par l'apparat de Bouillet et non collationnés sur le latin ; le pied de bloc qui annonçait une collation avec Henry–Schwyzer était surévalué, corrigé.*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy / LAROUSSE / philosophes.org*
