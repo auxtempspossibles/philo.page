@@ -1,10 +1,12 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-09-28** (ouverture du chantier **A —
-> relecture / fact-check de la dette de revue**, `Plotin` revu ✅ `b1e8ee0` ; discipline de recherche
-> web ajoutée dans `VERIFICATION.md` ; erreur de mesure « `Plotin` 1 citation » rectifiée — la fiche
-> en contenait déjà 7). Voir « État au 2026-09-28 » plus bas.
+> quoi que ce soit dans le vault. Dernière révision : **2026-09-28** — la **reprise immédiate**
+> (fiches à revoir, protocole, pièges, angles morts) est groupée dans la section
+> « ▶ Reprise — prochaine session » ci-dessous ; état détaillé dans « État au 2026-09-28 ».
+> Résumé : chantier **A (relecture / fact-check de la dette de revue) 2/7** (`Plotin` ✅ `b1e8ee0`,
+> `Giordano_Bruno` ✅ `a028c78`) ; discipline de recherche web dans `VERIFICATION.md` ; erreur de
+> mesure « `Plotin` 1 citation » rectifiée (7 en réalité).
 
 ## Ce qu'est ce dépôt
 
@@ -87,6 +89,79 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
   - 5 corrections factuelles notées dans le batch du 2026-09-20 (détails dans `TODO.md`) — décès
     Montaigne, naissance Sartre, Manchester vs Wuppertal (Wittgenstein), œuvre fictive supprimée,
     Berlin/Mill (liberté positive/négative).
+
+## ▶ Reprise — prochaine session (à lire avant « État au 2026-09-28 »)
+
+**En cours : chantier A = relecture / fact-check de la dette `eb67414` — 2/7 faits.**
+
+### 1. Terminer la dette de revue (une fiche = un commit, puis un commit docs)
+
+| Revue | Fiche | Lignes | Citations |
+|---|---|---|---|
+| n°3 | `Fichte` | 124 | à contrôler |
+| n°4 | `Galilee` | 120 | 4 |
+| n°5 | `Feuerbach` | 118 | à contrôler |
+| n°6 | `Taine` | 117 | à contrôler |
+| n°7 | `Machiavel` | 110 | à contrôler — **pas de section `## Postérité` : l'ajouter** |
+
+**Protocole éprouvé (Plotin, Bruno) — dans cet ordre :**
+
+1. **Corpus local d'abord, `grep` ensuite** :
+   ```bash
+   UA="Mozilla/5.0 (X11; Linux x86_64) research/1.0"
+   curl -sSL -m 45 -A "$UA" -o /tmp/<nom>/page.html "<url>"   # Wikisource FR/IT/EN répond en 200
+   grep -n -i -E "fragment de citation" /tmp/<nom>/*.txt        # jamais de lecture pleine page en contexte
+   ```
+   `zeno.org` et `de.wikisource.org` sont **inaccessibles** depuis cette machine : basculer sur
+   IEP, Britannica, Gutenberg, archive.org, ou une traduction anglaise/française.
+2. **Trois outils, trois rôles** : `source_check` **localise** (liste d'URLs), `fetch_content`
+   **prouve** (texte exact d'une URL ouverte), `web_search` (`provider: "ollama"`)
+   **ouvre des pistes** — voir le protocole d'appel dans [`VERIFICATION.md`](./VERIFICATION.md).
+3. **Statut explicite pour chaque citation** : *attesté* (œuvre + partie + **page de l'édition
+   réellement consultée**), *reproduit par une source secondaire* (le dire), *non vérifié* (le dire
+   aussi). Un extrait de recherche n'est pas une preuve ; une page non ouverte ne se cite pas.
+4. **Contrôle avant commit** : `python3 scripts/verify_links.py` (**0 cassé**, **0 fuite `wiki/`**)
+   puis `python3 scripts/verify_links.py --bidirectional` → **jamais plus de 39 retours manquants**.
+5. **Pied de fiche** : ajouter une ligne `*Fact-check : <date> (revue après <hash>) — …*` avec les
+   corrections, ce qui reste non atteint, et le chiffre des citations (vérifiées / reproduites /
+   écartées). Ne pas écraser la ligne `Fact-check` antérieure : la conserver comme trace.
+
+**Pièges déjà rencontrés dans ce lot** (à rechercher activement, ils reviennent) :
+attribution **composite** (deux passages fondus en une seule « citation » : Bruno) ; **référence
+héritée jamais recoupée** (Odyssée XX.269 : Plotin) ; **collation annoncée mais non faite**
+(Henry–Schwyzer : Plotin) ; traduction qui **déplace le sujet ou change le nombre** (Bruno) ; page
+citée d'une **édition non ouverte** (Aquilecchia BOI/BOL) ; **œuvre et volume confondus** ; section
+de fiche **absente** (`Machiavel`) ; fiche annoncée creusée sur un **compteur faux**.
+
+### 2. Angles morts assumés (les garder en tête, non bloquants)
+
+- **Pagination Aquilecchia (BOI/BOL)** : les 4 citations « SEP » de Bruno reposent sur des pages
+  non ouvertes — marquées comme telles. Reprendre si une édition est consultable.
+- **Textes non atteints** : italien du *Spaccio* (absent d'it.wikisource), latin du *De triplici
+  minimo* et de la *Summa terminorum* ; « 9 juin 1889 » (monument de Bruno) et la phrase de
+  Spampanato (« *Maiori forsan cum timore…* ») restent à confirmer sur les actes.
+- **39 retours bidirectionnels manquants** (hubs → penseurs) : chantier de cleanup à part, jamais
+  aggravé par une revue.
+- **Compteurs des docs** : toujours **remesurer sur disque** (`wc -l`, `grep -c`, `verify_links.py`)
+  avant de s'en servir — trois erreurs de comptage ont été rectifiées le 28-09.
+- **Corpus jetable** : `/tmp/bouillet` (Plotin) et `/tmp/bruno` (Bruno) peuvent être supprimés.
+
+### 3. Après la dette de revue seulement : creusements
+
+La file doit être **remesurée**, jamais lue dans le tableau seul (`PLAN.md`, bloc « filtre » qui
+donne la commande) : `rank_philosophes.py --max-lines 100` sort **16** fiches courtes sans
+`## Postérité`, dont **8 absentes de `PLAN.md`** — `Diogene_de_Sinope` 61, `Rawls` 62,
+`Herbert_Spencer` 63, `Tocqueville` 87, `Brentano` 96, `Proudhon` 96, `Pic_de_la_Mirandole` 97,
+`Zenon_de_Kition` 100.
+
+### 4. Outillage de session (hors dépôt, `~/.pi/agent/`)
+
+- `web-search.json` : `summaryModel` = **`minimax/MiniMax-M2.7:low`** (l'ancien modèle n'existait
+  pas → résumés silencieusement dégradés ; sauvegarde `web-search.json.bak-20260928`).
+- `npm:@ollama/pi-web-search` : **désinstallé** (il réenregistrait des tools homonymes avec
+  `localhost:11434` codé en dur). Ne pas le réinstaller.
+- Après tout changement de `summaryModel`, **tester** avec `workflow: "auto-summary"` et
+  `numResults: 1`.
 
 ## État au 2026-09-28 (chantier A — revue de la dette de revue)
 

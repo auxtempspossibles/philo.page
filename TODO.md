@@ -246,6 +246,34 @@ faux négatif côté `Machiavel` (12 idées mais pas de section `## Postérité`
 creusées, pas 8. Les 8 absentes de `PLAN.md` : `Diogene_de_Sinope` 61, `Rawls` 62, `Herbert_Spencer`
 63, `Tocqueville` 87, `Brentano` 96, `Proudhon` 96, `Pic_de_la_Mirandole` 97, `Zenon_de_Kition` 100.
 
+### ▶ Reprise — prochaine session (détail complet : [`AGENTS.md`](./AGENTS.md), section « ▶ Reprise »)
+
+1. **Finir la dette de revue** (chantier A) — une fiche = un commit, puis un commit docs :
+   `Fichte` (n°3) → `Galilee` (n°4, 4 citations) → `Feuerbach` (n°5) → `Taine` (n°6) →
+   `Machiavel` (n°7, **ajouter la section `## Postérité` manquante**).
+2. **Méthode imposée** : corpus téléchargé en local puis `grep` (jamais de lecture pleine page en
+   contexte) ; `source_check` pour localiser, `fetch_content` pour prouver ; statut explicite de
+   chaque citation (attesté / reproduit par une source secondaire / non vérifié) ; pied
+   `Fact-check` daté sans effacer le précédent ; `verify_links.py` **0 cassé** et
+   `--bidirectional` **jamais > 39** avant chaque commit. Protocole détaillé :
+   [`VERIFICATION.md`](./VERIFICATION.md). Sources à éviter car **inaccessibles** ici : `zeno.org`,
+   `de.wikisource.org`.
+3. **Pièges à rechercher activement** (tous rencontrés une fois) : attribution composite (deux
+   passages fondus), référence héritée jamais recoupée, collation annoncée mais non faite,
+   traduction qui déplace le sujet ou change le nombre, page d'une édition non ouverte, œuvre et
+   volume confondus, section de fiche absente, compteur de doc faux (remesurer sur disque).
+4. **Angles morts assumés** : pagination Aquilecchia (BOI/BOL) des citations de Bruno ; italien du
+   *Spaccio* ; latin du *De triplici minimo* et de la *Summa terminorum* ; « 9 juin 1889 » et phrase
+   de Spampanato ; **39 retours bidirectionnels manquants** (cleanup séparé) ; corpus jetable
+   `/tmp/bouillet`, `/tmp/bruno`.
+5. **Ne reprendre les creusements qu'après la dette de revue**, et **remesurer la file** avant :
+   16 fiches courtes sans `## Postérité`, dont 8 hors `PLAN.md` (`Diogene_de_Sinope` 61, `Rawls` 62,
+   `Herbert_Spencer` 63, `Tocqueville` 87, `Brentano` 96, `Proudhon` 96, `Pic_de_la_Mirandole` 97,
+   `Zenon_de_Kition` 100).
+6. **Outillage `~/.pi/agent/`** : `summaryModel` = `minimax/MiniMax-M2.7:low` (sauvegarde
+   `.bak-20260928`) ; `npm:@ollama/pi-web-search` **désinstallé** (ne pas le remettre) ; tester
+   tout changement de modèle avec `workflow: "auto-summary"` + `numResults: 1`.
+
 ### 🔁 Batch 2026-09-27 — 4 workers en parallèle (branche `feat/auto-20260927-8c0c2d44`)
 
 > Protocole : 4 workers, **aucun commit** (l'orchestrateur commite pour éviter les conflits d'index
