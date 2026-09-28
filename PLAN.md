@@ -43,8 +43,8 @@
 
 > 🔍 **Chantier ouvert au 2026-09-28 (prioritaire) — A : relecture / fact-check de la dette de
 > revue.** Les 7 fiches creusées le 2026-09-23 et committées à froid le 27-09 (`eb67414`) sont
-> revues **une par une**, avec contrôle sur source primaire et commit séparé. Fait : `Plotin` ✅
-> `b1e8ee0`. Restent, dans l'ordre : `Giordano_Bruno` 124 · `Fichte` 124 · `Galilee` 120 ·
+> revues **une par une**, avec contrôle sur source primaire et commit séparé. Faits : `Plotin` ✅
+> `b1e8ee0`, `Giordano_Bruno` ✅ `a028c78`. Restent, dans l'ordre : `Fichte` 124 · `Galilee` 120 ·
 > `Feuerbach` 118 · `Taine` 117 · `Machiavel` 110. **Un creusement neuf ne reprend qu'une fois
 > la dette de revue close** (arbitrage du 28-09 : le risque de qualité sur 7 fiches non relues
 > passe avant l'ajout de fiches).
@@ -112,7 +112,7 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 41 | `Merleau-Ponty` | 7 | 134 | ✅ `0b05457` (2026-09-27) |
 | 42 | `George_Berkeley` | 7 | 125 | ✅ `8169d4c` (2026-09-27) |
 | 43 | `Plotin` | 7 | 132→141 | ✅ **revu le 2026-09-28** (`b1e8ee0`) — 7/7 citations retrouvées mot à mot sous Bouillet, I.6.8 collationnée avec MacKenna, attribution « *Odyssée* XX.269 » retirée (non attestée), postérité Augustin X.17 / Proclus / Syrianus ajoutée |
-| 44 | `Giordano_Bruno` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°2) |
+| 44 | `Giordano_Bruno` | 7 | 124→131 | ✅ **revu le 2026-09-28** (`a028c78`) — 4 citations collationnées sur le texte italien (éd. Gentile 1925 : p. 249, 264, 304, 338, 340, 405), 4 reproduites par la SEP ; formule « un, infini et immobile » restituée à ses trois passages ; biographie et postérité précisées |
 | 45 | `Fichte` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°3) |
 | 46 | `Feuerbach` | 7 | 118 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°5) |
 | 47 | `Galilee` | 7 | 120 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°4, 4 citations) |

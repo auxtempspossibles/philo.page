@@ -90,9 +90,22 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 
 ## État au 2026-09-28 (chantier A — revue de la dette de revue)
 
-- **1/7 fait** : `Plotin` revu et commité seul → **`b1e8ee0`** (132→141 l.). Restent, dans l'ordre
-  décidé : `Giordano_Bruno` 124, `Fichte` 124, `Galilee` 120, `Feuerbach` 118, `Taine` 117,
-  `Machiavel` 110.
+- **2/7 faits** : `Plotin` revu et commité seul → **`b1e8ee0`** (132→141 l.) ; `Giordano_Bruno` →
+  **`a028c78`** (124→131 l.). Restent, dans l'ordre décidé : `Fichte` 124, `Galilee` 120,
+  `Feuerbach` 118, `Taine` 117, `Machiavel` 110.
+- **Ce que la revue a donné sur Bruno** : corpus italien téléchargé et interrogé hors session
+  (it.wikisource, éd. **Giovanni Gentile**, *Dialoghi metafisici*, Laterza, 1925) — **4 citations
+  collationnées** (p. 249, 264, 304, 338, 340, 405) et 4 reproduites par la SEP ; **« L'univers est
+  donc un, infini et immobile » était un montage de trois passages distincts** (*De l'infinito* I
+  p. 304, *De l'infinito* V p. 405, *De la causa* V p. 249) ; « tirer **les contraires** » corrigé
+  en « tirer **le contraire** » ; traduction de *De l'infinito* III corrigée (le sujet est « il
+  cielo » et « il seno » avait disparu) ; biographie fixée au jour près (novice 15 juin 1565,
+  licence juillet 1575, 14 janvier 1599 Bellarmin/Tragagliolo, torture écartée le 9 septembre 1599,
+  20 janvier 1600 consignation, sentence lue le 8 février, exécution à l'aube du 17 février) ;
+  postérité enrichie (Mersenne *L'Impiété des déistes* I.10 ; Franckenberg *Oculus sidereus* 1644 ;
+  Hegel « a sense of indwelling spirit »). Non atteint et signalé : pagination Aquilecchia
+  (BOI/BOL), texte italien du *Spaccio*, latin du *De triplici minimo* et de la *Summa*,
+  « 9 juin 1889 » (monument), phrase de Spampanato.
 - **Ce que la revue a donné sur Plotin** : les **7 citations retrouvées mot à mot** dans la traduction
   Bouillet (Ennéades I/1, I/3, I/6, IV/8, V/1, VI/9 — téléchargées en local puis `grep`, sans saturer
   la session) ; I.6.8 collationnée avec MacKenna ; **attribution « *Odyssée* XX.269 » retirée** (non
