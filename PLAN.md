@@ -5,7 +5,7 @@
 > La façon de vérifier les faits et de chercher en ligne : [`VERIFICATION.md`](./VERIFICATION.md).
 > Point d'entrée pour un agent qui reprend le vault : [`AGENTS.md`](./AGENTS.md).
 
-## État (2026-09-22)
+## État (2026-09-22 — ⚠️ **compteurs et file remesurés sur disque le 2026-09-28**)
 
 > ✅ **Anomalie git levée (2026-09-22)** : les 10 creusements qui vivaient sur les branches
 > `feat/auto-20260920-aeb21e90` (Leibniz, Anselme, Voltaire, Épicure, Érasme) et
@@ -48,6 +48,14 @@
 > `Feuerbach` 118 · `Taine` 117 · `Machiavel` 110. **Un creusement neuf ne reprend qu'une fois
 > la dette de revue close** (arbitrage du 28-09 : le risque de qualité sur 7 fiches non relues
 > passe avant l'ajout de fiches).
+> 📚 **Corpora déjà localisés et chiffrés** (mesures du 28-09, voir
+> [`VERIFICATION.md`](./VERIFICATION.md) § « Corpora localisés pour la dette de revue ») : `Machiavel`
+> = édition **nommée par la fiche** atteinte (Périès / Louandre 1855, 15 pages, 205 Ko) + italien
+> (27 + 148 sous-pages) ; `Feuerbach` = 33 sous-pages fr + *Thesen über Feuerbach* en allemand ;
+> `Fichte` = *Destination de l'homme* en français **mais en Barchou de Penhoën 1832** (361 Ko), donc
+> avertir que la division « III » ne correspond pas à l'édition de 1800, et **les *Discours à la
+> nation germanique* comme la *Grundlage* sont absents des quatre Wikisource** (pages inexistantes,
+> non pas inaccessibles).
 
 **Principe** : on creuse **une seule fiche à la fois**, en allant des penseurs **les plus centraux et
 les plus courts** vers les autres. Un creusement = une fiche + sa vérification + son commit.
@@ -113,11 +121,11 @@ python3 scripts/rank_philosophes.py --top 25          # vue générale
 | 42 | `George_Berkeley` | 7 | 125 | ✅ `8169d4c` (2026-09-27) |
 | 43 | `Plotin` | 7 | 132→141 | ✅ **revu le 2026-09-28** (`b1e8ee0`) — 7/7 citations retrouvées mot à mot sous Bouillet, I.6.8 collationnée avec MacKenna, attribution « *Odyssée* XX.269 » retirée (non attestée), postérité Augustin X.17 / Proclus / Syrianus ajoutée |
 | 44 | `Giordano_Bruno` | 7 | 124→131 | ✅ **revu le 2026-09-28** (`a028c78`) — 4 citations collationnées sur le texte italien (éd. Gentile 1925 : p. 249, 264, 304, 338, 340, 405), 4 reproduites par la SEP ; formule « un, infini et immobile » restituée à ses trois passages ; biographie et postérité précisées |
-| 45 | `Fichte` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°3) |
+| 45 | `Fichte` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°3, **6** citations). ⚠️ *Destination de l'homme* III : unique texte français atteint = trad. **Barchou de Penhoën, Paulin 1832** → nommer l'édition ouverte ; *Grundlage*, *Naturrecht*, *Discours à la nation germanique* **absents** des 4 Wikisource |
 | 46 | `Feuerbach` | 7 | 118 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°5) |
 | 47 | `Galilee` | 7 | 120 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°4, 4 citations) |
 | 48 | `Taine` | 7 | 117 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°6) |
-| 49 | `Machiavel` | 7 | 110 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°7 ; **faux négatif** du filtre « déjà creusé ? » : 12 idées mais pas de section `## Postérité`) |
+| 49 | `Machiavel` | 7 | 110 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°7 ; 12 citations). ⚠️ **rectifié le 28-09** : ce n'est **pas** un faux négatif du filtre — `## Postérité / Héritage` est présente (l. 48) avec 13 idées numérotées |
 
 **Prochain batch candidates** (restants ⬜, **remesuré le 2026-09-27** après le batch de 11 fiches,
 filtre « déjà creusé ? » appliqué — voir l'encadré ci-dessous) :
@@ -128,13 +136,15 @@ Les 9 autres fiches courtes remontées par le script — Kant (94), Descartes (9
 Locke (76), Hobbes (83), Thomas d'Aquin (98), Husserl (87), Kierkegaard (83), Érasme (90) —
 sont **déjà creusées puis compactées**, et ne sont pas des cibles.
 
-> ⚠️ **Filtre « déjà creusé ? » — utile, mais faux dans les deux sens** (recoupé le 2026-09-28) :
+> ⚠️ **Filtre « déjà creusé ? » — utile, mais faux dans un seul sens** (recoupé le 2026-09-28) :
 > le critère « section `## Postérité / Héritage` **et** ≥ 12 idées clés » triait correctement les 17
-> fiches courtes le 27-09, mais **classe ailleurs** : **faux négatif** `Machiavel` (12 idées, pas de
-> section `## Postérité` — en réalité creusé, et membre de la dette de revue) ; **faux positifs**
-> `Descartes` et `Leibniz` (section présente sur des fiches compactées). **Croiser quatre signaux** :
-> lignes, idées numérotées, section `## Postérité`, citations avec référence — et, en cas de doute,
-> `git log -1 --format=%s -- C_Philosophes/<fiche>.md`. En une passe :
+> fiches courtes le 27-09 et **ne trompe que dans un sens**. **Faux négatif : aucun.** `Machiavel`,
+> que les docs disaient dépourvue de la section, a bien `## Postérité / Héritage` (l. 48)
+> **et** 13 idées numérotées (remesuré le 28-09) : l'exception annoncée était l'erreur. **Faussaires
+> avérés** : `Descartes` (99 l., 12 idées), `Leibniz` (130 l., 13), `Spinoza` (83 l., 12) et `Kant`
+> (94 l., 12) — section présente sur des fiches creusées puis **compactées**, donc ✅ et non ciblables.
+> **Croiser quatre signaux** : lignes, idées numérotées, section `## Postérité`, citations avec
+> référence — et, en cas de doute, `git log -1 --format=%s -- C_Philosophes/<fiche>.md`. En une passe :
 > ```bash
 > for f in <liste>; do printf "%-22s l.%4s  Postérité:%s\n" "$f" "$(wc -l < C_Philosophes/$f.md)" "$(grep -c '^## Postérité' C_Philosophes/$f.md)"; done
 > ```

@@ -6,7 +6,9 @@
 > « ▶ Reprise — prochaine session » ci-dessous ; état détaillé dans « État au 2026-09-28 ».
 > Résumé : chantier **A (relecture / fact-check de la dette de revue) 2/7** (`Plotin` ✅ `b1e8ee0`,
 > `Giordano_Bruno` ✅ `a028c78`) ; discipline de recherche web dans `VERIFICATION.md` ; erreur de
-> mesure « `Plotin` 1 citation » rectifiée (7 en réalité).
+> mesure « `Plotin` 1 citation » rectifiée (7 en réalité) ; **deux consignes de revue rectifiées le
+> 28-09 après remesure** : `de.wikisource.org` n'est **pas** inaccessible (le corpus Fichte/Feuerbach
+> y est) et `Machiavel` **a bien** une section `## Postérité` (l. 48) — ne pas l'« ajouter ».
 
 ## Ce qu'est ce dépôt
 
@@ -60,7 +62,9 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 
 - Chantier en cours : **« un philosophe à la fois »** — creuser les fiches les plus centrales et les
   plus courtes, dans l'ordre de la file d'attente de [`PLAN.md`](./PLAN.md).
-- Fait depuis la dernière révision : **38 creusements** (tous sur `main`) —
+- Fait depuis la dernière révision : **38 creusements** (tous sur `main`) — ⚠️ *compteur arrêté au
+  22-09. Total remesuré le 28-09 sur le tableau de `PLAN.md` : **49** fiches creusées, dont **44** ✅
+  et **5** en dette de revue (`Fichte`, `Galilee`, `Feuerbach`, `Taine`, `Machiavel`).*
   - Vague 1 (2026-09-19 → 2026-09-20, séquentiel) : Kant, Aristote, Platon, Hegel, Hume, Marx,
     Heidegger, Nietzsche, Hobbes, Augustin, Rousseau, Spinoza, Thomas d'Aquin, Husserl, Locke,
     Kierkegaard, Leibniz*, Socrate* (*versions finales : Socrate `b06a51c` du 2026-09-22).
@@ -98,22 +102,28 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 
 | Revue | Fiche | Lignes | Citations |
 |---|---|---|---|
-| n°3 | `Fichte` | 124 | à contrôler |
+| n°3 | `Fichte` | 124 | **6** citations à contrôler — ⚠️ *Destination de l'homme* III : le seul texte français atteint est la trad. **Barchou de Penhoën, Paulin 1832** (361 Ko), pas l'éd. de 1800 ni Barni → **nommer l'édition ouverte** ; *Grundlage*, *Naturrecht* et les *Discours à la nation germanique* sont **absents** des 4 Wikisource |
 | n°4 | `Galilee` | 120 | 4 |
 | n°5 | `Feuerbach` | 118 | à contrôler |
 | n°6 | `Taine` | 117 | à contrôler |
-| n°7 | `Machiavel` | 110 | à contrôler — **pas de section `## Postérité` : l'ajouter** |
+| n°7 | `Machiavel` | 110 | **12** citations à contrôler — ⚠️ la section `## Postérité / Héritage` **existe déjà** (l. 48, 13 idées) : ne rien « ajouter », vérifier |
 
 **Protocole éprouvé (Plotin, Bruno) — dans cet ordre :**
 
 1. **Corpus local d'abord, `grep` ensuite** :
    ```bash
    UA="Mozilla/5.0 (X11; Linux x86_64) research/1.0"
-   curl -sSL -m 45 -A "$UA" -o /tmp/<nom>/page.html "<url>"   # Wikisource FR/IT/EN répond en 200
+   curl -sSL -m 45 -A "$UA" -o /tmp/<nom>/page.html "<url>"   # Wikisource FR/DE/IT/EN répondent en 200
    grep -n -i -E "fragment de citation" /tmp/<nom>/*.txt        # jamais de lecture pleine page en contexte
    ```
-   `zeno.org` et `de.wikisource.org` sont **inaccessibles** depuis cette machine : basculer sur
-   IEP, Britannica, Gutenberg, archive.org, ou une traduction anglaise/française.
+   ⚠️ **Rectifié le 28-09 après remesure** : `de.wikisource.org` **est accessible** (200 sur
+   `Hauptseite` et sur l'API) — le claim contraire venait de ce que **l'API est à `/w/api.php`**
+   (`/api.php` → 404 de 16 octets lu comme un blocage) et qu'**une page-racine Wikisource ne
+   contient que le menu** : le texte est dans les **sous-pages**, à énumérer par
+   `list=allpages&apprefix=<Titre>/`. **`zeno.org`, lui, est vraiment injoignable** (curl exit 28,
+   0 octet) : basculer sur IEP, Britannica, Gutenberg, archive.org, ou une traduction
+   anglaise/française. Tableaux d'accessibilité et corpora déjà localisés par fiche :
+   [`VERIFICATION.md`](./VERIFICATION.md), § « Accessibilité réelle des sources ».
 2. **Trois outils, trois rôles** : `source_check` **localise** (liste d'URLs), `fetch_content`
    **prouve** (texte exact d'une URL ouverte), `web_search` (`provider: "ollama"`)
    **ouvre des pistes** — voir le protocole d'appel dans [`VERIFICATION.md`](./VERIFICATION.md).
@@ -130,8 +140,12 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 attribution **composite** (deux passages fondus en une seule « citation » : Bruno) ; **référence
 héritée jamais recoupée** (Odyssée XX.269 : Plotin) ; **collation annoncée mais non faite**
 (Henry–Schwyzer : Plotin) ; traduction qui **déplace le sujet ou change le nombre** (Bruno) ; page
-citée d'une **édition non ouverte** (Aquilecchia BOI/BOL) ; **œuvre et volume confondus** ; section
-de fiche **absente** (`Machiavel`) ; fiche annoncée creusée sur un **compteur faux**.
+citée d'une **édition non ouverte** (Aquilecchia BOI/BOL) ; **œuvre et volume confondus** ; fiche
+annoncée creusée sur un **compteur faux** ; et, douzième piège rencontré le 28-09 au soir,
+**une affirmation des docs de reprise qui ne correspond pas au disque** : `AGENTS.md` et
+`PLAN.md` annonçaient `Machiavel` **sans** section `## Postérité` à ajouter — elle est là
+(à la ligne 48, avec 13 idées numérotées). **Une consigne de travail lue dans un doc doit être
+remesurée comme un fait** : sinon on « crée » une section qui existe et on écrase du contenu.
 
 ### 2. Angles morts assumés (les garder en tête, non bloquants)
 
@@ -191,10 +205,17 @@ donne la commande) : `rank_philosophes.py --max-lines 100` sort **16** fiches co
 - ⚠️ **La mesure du 27-09 était fausse** : « `Plotin` n'a qu'**une seule** citation » → **7** sur
   disque. **Leçon générale : ne jamais reprendre un chiffre compté dans un doc — le remesurer sur
   le disque** (règle 6). Un chiffre erroné oriente l'attaque du lot dans le mauvais ordre.
-- ⚠️ **Le filtre « déjà creusé ? » est faux dans les deux sens** (recoupé le 28-09) : **faux négatif**
-  `Machiavel` — 12 idées clés mais **pas** de section `## Postérité` ; **faux positifs** `Descartes`
-  et `Leibniz` — section `## Postérité` présente alors que les fiches ont été compactées. Croiser
-  lignes + idées + `## Postérité` + nombre de citations sourcées.
+- ⚠️ **Le filtre « déjà creusé ? » ne trompe que dans un sens** (recoupé le 28-09 au soir) :
+  **faux positifs** confirmés — `Descartes` (99 l., 12 idées, `Postérité` = 1), `Leibniz`
+  (130 l., 13 idées), `Spinoza` (83 l., 12 idées) et `Kant` (94 l., 12 idées) portent la section
+  alors qu'ils ont été creusés puis **compactées** : ce ne sont pas des cibles. **Faux négatif :
+  aucun.** La fiche `Machiavel` — que cette note donnait pour dépourvue de `## Postérité` — a
+  bien la section (l. 48) **et** 13 idées numérotées : l'exception signalée était l'erreur. Sur les
+  8 cibles réelles mesurées ce soir, `Postérité` = **0** partout (`Simone_de_Beauvoir` 89 l./9 idées,
+  `Francis_Bacon` 80/8, `Jean_Bodin` 61/4, `Charles_Fourier` 61/5, `Hannah_Arendt` 60/6,
+  `Pyrrhon` 59/5, `Condillac` 98/11, `Guillaume_d_Ockham` 99/9). Le critère reste donc valable —
+  mais **toujours** croiser avec `git log -1 --format=%s -- C_Philosophes/<fiche>.md` avant de
+  choisir une cible.
 - ⚠️ **La file sous-comptait** : `rank_philosophes.py --max-lines 100` sort **16** fiches courtes non
   creusées, pas 8. Absentes de `PLAN.md` : `Diogene_de_Sinope` 61, `Rawls` 62, `Herbert_Spencer` 63,
   `Tocqueville` 87, `Brentano` 96, `Proudhon` 96, `Pic_de_la_Mirandole` 97, `Zenon_de_Kition` 100.
@@ -209,9 +230,13 @@ donne la commande) : `rank_philosophes.py --max-lines 100` sort **16** fiches co
   `archive.org`/miroirs, relecture par `get_search_content(findText:)`, `source_check` pour
   localiser et `fetch_content` pour prouver.
 - Mesures après la revue n°1 : **3288 liens**, **0 cassé**, **0 fuite `wiki/`**, **39 retours
-  manquants (inchangés — une revue ne doit jamais les faire monter)**. `main` à `b1e8ee0` ;
-  l'`?? .worktrees/` du worktree mergé `feat-auto-20260927-8c0c2d44` reste à retirer
-  (`git worktree remove`).
+  manquants (inchangés — une revue ne doit jamais les faire monter)**. Remesuré le 28-09 au soir
+  (après `65aeefd` + `22c1c2a`) : **221 fichiers, 3288 liens, 0 cassé, 0 fuite `wiki/`,
+  39 retours manquants — baseline inchangée**, `git status` **propre** sur `main`.
+  **L'`?? .worktrees/` annoncé « reste à retirer » était périmé** : `git worktree list` ne montre
+  plus que `/Users/jeanchri/Philo [main]` (le `git worktree remove` a bien été fait) et le
+  répertoire ne contenait qu'un `.DS_Store` ignoré — coquille vide, supprimée le 28-09. Les quatre
+  branches `feat/auto-*` du 19-27 sept. restent en refs (à merger seulement si besoin).
 
 ## État au 2026-09-27
 

@@ -4,7 +4,8 @@
 > n'est pas déjà sourcée. À lire avant tout **creusement** de fiche
 > (cf. [`PLAN.md`](./PLAN.md)) et avant tout commit qui ajoute des dates, des citations
 > ou des attributions doctrinales.
-> Dernière révision : **2026-09-19**.
+> Dernière révision : **2026-09-28** (accessibilité réelle des sources remesurée ; deux pièges de
+> mesure produisaient de faux « inaccessibles » — voir la section dédiée plus bas).
 
 ## Règle d'or
 
@@ -31,7 +32,7 @@ citer une page qu'on n'a pas ouverte (un extrait de résultat de recherche n'est
 | Stanford Encyclopedia of Philosophy (SEP) | https://plato.stanford.edu/ | Doctrine, débats, état de la recherche |
 | Internet Encyclopedia of Philosophy (IEP) | https://iep.utm.edu/ | Doctrine, notices plus courtes |
 | Britannica | https://www.britannica.com/biography/ | Chronologie biographique (dates, lieux, charges) |
-| Wikisource (fr / en) | https://fr.wikisource.org · https://en.wikisource.org | Textes traduits ; *Vies* de Diogène Laërce, livre V |
+| Wikisource (fr / de / it / en) | https://fr.wikisource.org · de · it · en | Textes traduits ; *Vies* de Diogène Laërce, livre V. ⚠️ **le texte est dans les sous-pages**, jamais dans la page-racine (voir plus bas) |
 | Remacle | https://remacle.org/ | Textes grecs/latins traduits en français |
 | Gallica (BnF) · Persée · Cairn | https://gallica.bnf.fr · https://www.persee.fr · https://shs.cairn.info | Sources savantes francophones |
 | ToposText · Loeb Classical Library | https://topostext.org · https://www.loebclassics.com | Passages numérotés, bilingues |
@@ -125,6 +126,69 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
    citations : `fr.wikisource.org` répond en 200 avec un `User-Agent` d'usage (l'API `action=parse`
    sans UA renvoie 403). Les 7 citations de Plotin ont été vérifiées ainsi, sans saturer la session.
 
+## Accessibilité réelle des sources (remesurée le 2026-09-28)
+
+> `AGENTS.md` affirmait : « `zeno.org` et `de.wikisource.org` sont **inaccessibles** depuis cette
+> machine ». **`zeno.org` : confirmé. `de.wikisource.org` : faux.** Les deux pièges ci-dessous ont
+> fabriqué la fausse conclusion — ils entrent donc dans le protocole, parce qu'ils produisent des
+> faux négatifs **silencieux**.
+
+| Hôte | Verdict (mesuré) | Preuve |
+|---|---|---|
+| `fr.wikisource.org` | ✅ | `Destination de l’homme/Texte entier` → **360 744 o** de prose ; `…(Louandre)/Le Prince/Texte` → **204 788 o** |
+| **`de.wikisource.org`** | ✅ (contrairement au doc) | 200 sur `Hauptseite` **et** sur l'API · `Thesen über Feuerbach` = 9 066 o |
+| `it.wikisource.org` | ✅ | `Il Principe/` → **27 sous-pages** · `Discorsi sopra la prima Deca…/` → **148 sous-pages** |
+| `en.wikisource.org` | ✅ | `Fichte's Science of Knowledge` (éd. Knight) et `The Prince` présents |
+| **`zeno.org`** | ❌ injoignable | `curl` **exit 28** (timeout 18-20 s), **0 octet reçu** → le claim est vrai |
+| `britannica.com` | 🟡 | **403** en curl direct ; le scraper `ollama`, lui, y passe |
+| `gallica.bnf.fr` | 🟡 | 200 ou **400 selon l'ark** (un ark inexistant renvoie 400 — ce n'est pas un défaut réseau) |
+| `perseus.tufts.edu` · `gutenberg.org` · `archive.org` | ✅ | 200 (23 961 / 30 438 / 1 872 o en page d'accueil) |
+
+### Les deux pièges qui produisent de faux « inaccessibles »
+
+1. **L'API MediaWiki est à `/w/api.php`, pas `/api.php`.** `/api.php` renvoie un **404 de 16
+   octets** disant `File not found.` — pris pour un blocage d'hôte, il fait conclure à tort que tout
+   le domaine est mort, et l'on renonce à un corpus qui existe. Toujours vérifier la **racine du
+   site** (`/wiki/Hauptseite`, `/wiki/Wikisource:Accueil`) avant de déclarer un domaine inaccessible.
+2. **Une page-racine Wikisource est une coquille de navigation.** `Die Bestimmung des Menschen`
+   (de.wikisource) rendu = **6 039 o** dont le menu (`Hauptseite … Pagine speciali`) fait l'essentiel
+   : on le lit comme une page vide, puis comme un domaine inaccessible. **Le texte est dans les
+   sous-pages.** Recette éprouvée :
+
+   ```bash
+   UA="Mozilla/5.0 (X11; Linux x86_64) research/1.0"
+   # 1. énumérer les sous-pages du titre
+   curl -sSL -m 25 -A "$UA" -o /tmp/x/list.json \
+     "https://fr.wikisource.org/w/api.php?action=query&list=allpages&apprefix=<Titre>/&aplimit=200&format=json"
+   # 2. récupérer le HTML rendu de chaque sous-page (segments encodés séparément), puis grep hors contexte
+   curl -sSL -m 40 -A "$UA" -o /tmp/x/livre.html "https://fr.wikisource.org/wiki/<Titre>/<Sous-page>"
+   grep -n -i -E "fragment de citation" /tmp/x/*.html      # jamais de lecture pleine page en contexte
+   ```
+
+   ⚠️ `action=parse&prop=wikitext` **et** `action=query&prop=revisions&rvprop=content&rvslots=main`
+   m'ont rendu **0 octet** sur trois sous-pages qui contenaient pourtant du texte : **ne pas s'y
+   fier**. Le **HTML rendu** est la seule voie éprouvée sur cette machine.
+
+### Corpora localisés pour la dette de revue (mesures du 28-09)
+
+| Fiche | Édition nommée par la fiche | Corpus **atteint** | Volume |
+|---|---|---|---|
+| `Machiavel` | trad. **J.-V. Périès**, éd. **Ch. Louandre, 1855** | 🟢 fr `Œuvres politiques de Machiavel (Louandre)/` — **15 pages** : `Le Prince/Texte`, *Discours sur la première décade* (Livre 1-3, Avant-propos, Dédicace, Appendice), `Biographie`, `Avertissement` ; le nom **Périès** y apparaît | **205 Ko** |
+| `Machiavel` | texte italien | 🟢 it `Il Principe/` (27 pp.) · `Discorsi sopra la prima Deca di Tito Livio/` (148 pp.) | — |
+| `Fichte` | *Destination de l'homme* III | 🟡 **attention** : fr `Destination de l'homme/` (5 pages) existe, mais l'édition rendue est la **traduction d'Auguste Barchou de Penhoën, Paulin, 1832** — ni l'édition de 1800, ni Barni (le nom « Barni » n'y figure pas) | 361 Ko |
+| `Fichte` | *Grundlage* I §1 · *Naturrecht* I §1 · IIᵉ/VIIᵉ *Discours à la nation germanique* | 🔴 **absents des quatre Wikisource** : `Reden an die deutsche Nation` et `Grundlage der gesammten Wissenschaftslehre` sont des pages **inexistantes**, non des pages inaccessibles → IEP + *Gesammelte Werke* (Breazeale) ou archive.org téléchargé en local | — |
+| `Feuerbach` | *L'Essence du christianisme* | 🟢 fr `Essence du Christianisme` + `Essence du christianisme/Deuxième partie/` — **33 sous-pages** (chap. 20 et suivants) | 22,6 Ko/chap. |
+| `Feuerbach` | *Thesen über Feuerbach* (Marx, 1845) | 🟢 de `Thesen über Feuerbach` (9 066 o) | — |
+| `Galilee` · `Taine` | — | non sondé ce jour (la revue le fera) ; Gallica reste la voie pour Taine | à mesurer |
+
+**Ce que ça change, concrètement** : pour `Machiavel`, les 12 citations sont collationnables **sur
+l'édition que la fiche nomme elle-même** — l'excuse de la « page citée d'une édition non ouverte »
+tombe. Pour `Fichte`, l'avertissement est plus fin : le seul texte français atteignable de la
+*Destination de l'homme* est **Barchou de Penhoën (1832)**, qui reorganise l'œuvre de 1800 ; une
+citation marquée « III » ne se vérifie donc **ni** contre l'édition allemande de 1800 **ni** contre
+Barni, et le pied de fiche doit **nommer l'édition réellement ouverte** — à défaut, dire
+« reproduite par une source secondaire ».
+
 **État des providers et des modèles :**
 
 - `ollama` (search) : **configuré et bon** — index réel, et son scraper passe sur des pages qui
@@ -162,3 +226,12 @@ document suffit — la procédure en 5 étapes et le tableau de sources sont aut
   l'**œuvre + référence**, qui restent valides même si le lien casse.
 - Le fact-check ne s'applique pas aux liens internes du vault : ceux-là sont du ressort de
   `scripts/verify_links.py` (voir [`PLAN.md`](./PLAN.md)).
+- ⚠️ **Troisième angle mort de mesure (découvert le 2026-09-28) : « 0 lien cassé » ne couvre que les
+  wikilinks.** `scripts/verify_links.py` ne parse que `[[…]]` (un seul `re.compile` de chemin, aucun
+  motif markdown) : les **114** liens Markdown `[Titre](../C_Philosophes/X.md)` disséminés dans **13**
+  fiches de période (`05_XIXe_Siecle/periode.md` en porte 34, `04_Modernite` 20, `03_Renaissance` 11,
+  `06_Xxe_Siecle` 13, `02_Moyen_Age` 10, `07_Contemporain` 7…) sont **totalement ignorés** du contrôle
+  — et donc du compteur de 3288 liens, comme des **39 retours bidirectionnels**.
+  Remesuré manuellement ce jour (résolution des chemins) : **0 cassé** parmi eux — mais rien, dorénavant,
+  ne le garantira. **Ne donc pas écrire « le vault est sans lien cassé » sans préciser** : « sur les
+  wikilinks contrôlés par le script ».
