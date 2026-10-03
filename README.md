@@ -59,3 +59,23 @@ Chaque dossier peut contenir :
 - Dossiers en **camelCase** ou `_` pour les espaces
 - Pas d'accents dans les noms de dossiers (sauf README)
 - Ordre alphabétique pour les sous-dossiers
+
+## Reprendre le travail — ordre de lecture
+
+| Fichier | Rôle |
+|---|---|
+| [`PLAN.md`](./PLAN.md) | **Entrée. Quoi faire maintenant**, dans quel ordre, critères de sortie, pièges. |
+| [`TODO.md`](./TODO.md) | Source de vérité de l'avancement : phases 0→7, métriques, historique des commits. |
+| [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) | Modèle de fiche penseur + taxonomie des 4 relations (Filiation · Influence · Opposition · Continuité). |
+| [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md) | Modèle de fiche œuvre — à suivre à la lettre. |
+| [`scripts/verify_links.py`](./scripts/verify_links.py) | Gate avant tout commit. `--bidirectional <dossier>` vérifie les retours des hubs. |
+
+**Vérification systématique** :
+
+```bash
+python3 scripts/verify_links.py                                   # « LIENS CASSÉS : AUCUN ✓ »
+python3 scripts/verify_links.py --bidirectional 07_Contemporain   # retours, après création d'une fiche
+```
+
+⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
+relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.
