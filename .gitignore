@@ -8,10 +8,8 @@
 # IA tooling configs / state (hors sujet)
 .agents/
 .claude/
-.copilot/
 .obsidian/
 .opencode/
-copilot/copilot-conversations/
 
 # Python
 __pycache__/
