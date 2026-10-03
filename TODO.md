@@ -1,8 +1,25 @@
 # TODO — Projet Philo
 
-> **Source de vérité unique** du projet (registre d'avancement + feuille de route).
+> **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [`PLAN.md`](./PLAN.md)**
+> — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-09-16** (Top-up batch 1 — Bruni, Owen, Pomponazzi, Zénon de Kition, Schopenhauer portées ≥ 80 lignes ; liens cassés Owen nettoyés)
+> Dernière mise à jour : **2026-10-01** (plan d'exécution écrit dans `PLAN.md`)
+>
+> ### ⏳ OUVERT — non commité depuis `cc3b4fd`
+> 7 fichiers de travail réel sont **unstaged** et ne sont pas protégés : `01_Antiquite/periode.md`,
+> `07_Contemporain/{Postmodernisme,Ecologie_Politique,Genre_et_Critique}/`, `07_Contemporain/periode.md`,
+> `B_Disciplines/Ethique/Ethique.md` (+ section Bioéthique), `TODO.md`.
+> ➡️ **Étape 1 du `PLAN.md` = les committer.** Ne rien écrire d'autre avant.
+>
+> Ces ajouts datent du **2026-09-30** : `01_Antiquite/periode.md` créé (synthèse des 4 sous-périodes) ;
+> 3 nouvelles fiches de courant dans `07_Contemporain/` ; section **Bioéthique** dans `B_Disciplines/Ethique/`.
+> `verify_links.py` : **0 lien cassé** sur 220 fichiers / 2257 liens · 0 fuite `wiki/`.
+> **Mais** `--bidirectional 07_Contemporain` → **20 retours manquants**, `--bidirectional B_Disciplines` → **5**
+> (et 12 manquances préexistantes, non liées à cette session). C'est `PLAN.md` §2.
+>
+> Un document de **stratégie monétaire** (`.worktrees/feat-auto-20260930-b223ea72/strategie/roadmap-monetisation.html`,
+> 30/09) conclut à **geler l'enrichissement du corpus** et à se positionner sur la **gouvernance morale de l'IA**.
+> Il n'est **pas fusionné** dans `main` et attend un arbitrage de Jean-Christophe — `PLAN.md` §4.
 
 ## 🎯 Objectif du projet
 
@@ -20,18 +37,18 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | Zone | Statut réel |
 | --- | --- |
 | `C_Philosophes/` (par penseur) | ✅ **96 fiches** remplies, qualité homogène — de Thalès à Latour (+ Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla, Kuhn, Morton, Bostrom, Hardt & Negri, Butler, Xenophon, Abelard, Antisthene) |
-| `01_Antiquite` | ✅ Pré-socratiques (4 fiches) + 3 fiches de période (`Socrate_Platon_Aristote`, `Ecoles_hellenistiques`, `Neoplatonisme`) |
-| `02_Moyen_Age` | 🟡 `periode.md` seul. Anselme, Ockham dans `C_Philosophes/` |
-| `03_Renaissance` | 🟡 `periode.md` seul. Sous-dossiers courants `Humanisme/`, `Philosophie_Politique/`, `Science/` **CRÉÉS MAIPS VIDES** (10 penseurs déjà dans `C_Philosophes/`) |
-| `04_Modernite` | 🟡 `periode.md` seul. Sous-dossiers courants `Rationalisme/`, `Empirisme/`, `Lumieres/` **CRÉÉS MAIPS VIDES** (penseurs déjà dans `C_Philosophes/`) |
-| `05_XIXe_Siecle` | ✅ 4 notes de courants (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`) + `periode.md` |
-| `06_Xxe_Siecle` | ✅ Deleuze, Derrida, Lacan + `plan.md` + `Axe2_Intro.md` + `periode.md` ⚠️ (l'ancien plan « Axe 1/2/3 » du TODO est périmé) |
-| `07_Contemporain` | 🟡 `periode.md` seul dans le reste. **5 penseurs (Lyotard, Bauman, Hardt & Negri, Butler, Latour) créés et déjà committés** (Phase 0) + `periode.md` à lier vers eux |
+| `01_Antiquite` | ✅ `periode.md` top-level (synthèse 4 sous-périodes) + 4 sous-dossiers (Pre_socratiques, Socrate_Platon_Aristote, Ecoles_hellenistiques, Neoplatonisme) — chaque sous-dossier avec sa propre fiche de période |
+| `02_Moyen_Age` | 🟡 `periode.md` + 2 courant fiches (`Patristique/`, `Scolastique/`). Anselme, Ockham dans `C_Philosophes/` |
+| `03_Renaissance` | ✅ `periode.md` + 3 courant fiches (`Humanisme/`, `Philosophie_Politique/`, `Science/`) |
+| `04_Modernite` | ✅ `periode.md` + 3 courant fiches (`Rationalisme/`, `Empirisme/`, `Lumieres/`) |
+| `05_XIXe_Siecle` | ✅ `periode.md` + 4 courant fiches (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`) |
+| `06_Xxe_Siecle` | ✅ `periode.md` + 6 sous-dossiers : courants (`Existentialisme/`, `Phenomenologie/`, `Philosophie_Analytique/`) + penseurs (`Deleuze/`, `Derrida/`, `Lacan/`) ; `plan.md` et `Axe2_Intro.md` = notes de travail historiques |
+| `07_Contemporain` | ✅ `periode.md` + **4 courant fiches** (`IA_Transhumanisme/`, `Postmodernisme/`, `Ecologie_Politique/`, `Genre_et_Critique/`) + 6 penseurs (Lyotard, Bauman, Hardt & Negri, Butler, Latour, Morton, Bostrom) dans `C_Philosophes/` |
 | `A_Grege_Traditions/Chinoise` | ✅ 3 fiches (Confucius, Laozi, **Han_Feizi** — légalisme) |
 | `A_Grege_Traditions/Indienne` | ✅ 3 fiches (Siddhartha_Gautama, **Mahavira** — jaïnisme, **Shankara** — Advaita) |
 | `A_Grege_Traditions/Africaine` | ✅ Fiche de tradition (`periode.md`) : sagesse orale, ethnophilosophie (Tempels, Kagame), ubuntu, critique hountondjienne |
 | `A_Grege_Traditions/Moyen_Orientale` | ✅ Fiche pilote : Avicenne (essence/existence, Être nécessaire, homme volant) |
-| `B_Disciplines/` (9 dossiers) | ✅ **9/9 remplies** : 2 historiques + **7 fiches-matières créées** (Phase 2) |
+| `B_Disciplines/` (9 dossiers) | ✅ **9/9 remplies** : 2 historiques + 7 fiches-matières ; **section Bioéthique ajoutée à `Ethique/`** (Stiegler, Bostrom, Butler, Latour, Morton) — 2026-09-30 |
 | `D_Oeuvres/` (par livre) | ✅ **14 œuvres** (Phase 3 : 6 fondatrices + Phase 7 : 8 2e vague) : Méditations, République, Organon, Éthique Nicomée, Éthique Spinoza, Généalogie Morale, Critique Raison Pure, Critique Jugement, Essai connaissance Hume, Capital Marx, Confessions Augustin, Summa Theologiae Thomas, Etre Temps Heidegger, Structure Revolutions Kuhn |
 | `E_Concepts/` | ✅ **51 concepts** (4 + 25 wiki + 22 Phase 7, Phase 5+7) |
 | `F_Auteurs_Contemporains/` | ✅ Fiche pilote : **Bernard Stiegler** (technique, pharmakon, psychopouvoir) |
@@ -181,7 +198,21 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - **[P3] Profondeur hétérogène** ✅ **Batch 2 fait** (`8d75dd4`) — 10 fiches enrichies (Anselme 57→85, Antisthene 54→86, Camus 54→95, Rousseau 54→123, Morton 54→84, Butler 55→96, Bostrom 55→94, Thomas_Aquin 55→88, Latour 56→102, Valla 56→83) ; liens cassés nettoyés, `verify_links.py` → 0. Restent ~29 fiches entre 54-79 lignes à traiter en batches suivants.
 - **[P3] Batch 3** ✅ **FAIT** — 29 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) ; liens cassés corrigés (Kropotkine, Savonarole, Philologie, Rhétorique, Economie_Politique, Epistémologie accent, Plotin ../../) ; `verify_links.py` → 0 lien cassé. Toutes les fiches ≥ 85 lignes.
 
+#### Priorités ouvertes (détaillées et chiffrées dans [`PLAN.md`](./PLAN.md) §2 et §5)
+
+- **[P0] Commiter les 7 fichiers du 30/09** + ajouter `.worktrees/` au `.gitignore` — `PLAN.md` §1.
+- **[P1] Refermer le maillage des 3 courants neufs** — 20 retours penseur→courant (07) + 5 discipline→penseur.
+  Inclut : créer `## Hubs` chez **Lyotard** et **Bauman** et les porter ≥ 85 lignes pendant qu'on y est.
+- **[P2] Décider l'unification du style de liens** — le dépôt a **deux** conventions (`[[X|…]]` racine
+  vs `[[../../X|…]]` relatif) ; `verify_links.py` **accepte les deux**, donc un lien `../../` vérifie vert
+  mais peut être mort dans le graphe Obsidian. → `PLAN.md` §3.
+- **[P3] Arbitrage stratégie** — adopter la roadmap monétisation (→ gel du corpus, page de vente comme
+  prochain livrable) ou continuer l'enrichissement (→ backlog K1…K6). **Décision à Jean-Christophe.**
+- **[P4] 12 manquances préexistantes** (Kant ×7, Schopenhauer ×2, Thomas d'Aquin, Beauvoir, Socrate,
+  archive `06_Xxe_Siecle/{plan,Axe2_Intro}.md`) — hors session du 30/09, à ne pas confondre avec la dette neuve.
+
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
+> Vérifier après chaque création de fiche : `python3 scripts/verify_links.py --bidirectional <dossier>`.
 
 ---
 
