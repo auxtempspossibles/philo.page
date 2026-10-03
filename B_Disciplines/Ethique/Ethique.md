@@ -38,10 +38,21 @@ règle suivie par habitude ?
 - [[A_Grege_Traditions/Indienne/Mahavira|Mahavira]] : l'**ahimsa** — non-violence radicale envers tout vivant, jusqu'au moindre insecte ; le karma comme matière à purifier par l'ascèse et la non-possession (*aparigraha*).
 - **Traditions africaines (ubuntu)** — « une personne est une personne par les autres personnes » : l'humanité se conquiert dans la relation communautaire, non dans le contrat — cf. [[A_Grege_Traditions/Africaine/periode|Philosophie africaine]].
 
+## Bioéthique et éthique du XXIe siècle
+
+> Le XXIe siècle fait de la technique le terrain principal de l'éthique : biotechnologies, IA, données, environnement, genre.
+
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] : la technique comme *pharmakon* — à la fois remède et poison ; la « prolétarisation » des savoirs par les industries de programme ; l'attention comme bien commun à protéger ; l'**économie de la contribution** (avec la *politique des communs*).
+- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] : le **risque existentiel** de l'IA superintelligente ; le **problème de l'alignement** ; l'argument de la simulation ; le **transhumanisme** comme poursuite rationnelle du projet humain (vs bioconservatisme).
+- [[C_Philosophes/Judith_Butler|Judith Butler]] : éthique de la **subversion** des normes de genre ; la performativité comme levier de transformation ; l'**intelligibilité** des vies ; la critique de l'hétéronormativité et de la naturalisation du sexe.
+- [[C_Philosophes/Bruno_Latour|Bruno Latour]] : éthique de la **Terre** et des non-humains — la « nature-politique » ; le **dialogue** entre humains et non-humains ; la **trajectoire de Gaïa** (ni nature fixe ni pure construction sociale).
+- [[C_Philosophes/Timothy_Morton|Timothy Morton]] : l'**écologie sombre** — penser avec la mélancolie ; les hyperobjets nous obligent à une humilité épistémique ; l'**inter-être** rend l'éthique omniprésente.
+
 ## Voir aussi
 
-- Périodes : [[../../02_Moyen_Age/periode|Moyen Âge]] · [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]]
+- Périodes : [[../../02_Moyen_Age/periode|Moyen Âge]] · [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]] · [[../../07_Contemporain/periode|XXIe siècle]]
 - Concepts : [[../../E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[../../E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] · [[../../E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[../../E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]]
+- Courants voisins (XXIe siècle) : [[../../07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA & transhumanisme]] · [[../../07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]] · [[../../07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre & critique]]
 
 ---
 *Créée le : 2026-09-12*

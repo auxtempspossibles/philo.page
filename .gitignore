@@ -20,3 +20,6 @@
 __pycache__/
 *.pyc
 .zcode/
+
+# Worktrees git (autre arbre de travail, autre branche)
+.worktrees/

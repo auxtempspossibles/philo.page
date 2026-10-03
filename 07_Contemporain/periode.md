@@ -36,6 +36,8 @@ La fin des « grands récits » (Lyotard, 1979) — progrès, émipation, esprit
 | **Zygmunt Bauman** | La « modernité liquide » : relations, identités, institutions qui se délient | [C_Philosophes/Zygmunt_Bauman.md](../C_Philosophes/Zygmunt_Bauman.md) ✅ |
 | **Michael Hardt & Antonio Negri** | Le « peuple-en-réseau » et les « communs » ; le politique sans État | [C_Philosophes/Hardt_et_Negri.md](../C_Philosophes/Hardt_et_Negri.md) ✅ |
 
+> **Fiche de courant** : [Postmodernisme (courant)](Postmodernisme/Postmodernisme.md) ✅ — synthèse avec concepts clés (différend, modernité liquide, communs) et débats internes.
+
 ## II — Philosophie de l'IA, des données et des techniques
 
 > « Comment une intelligence sans conscience nous parle-t-elle ? »
@@ -55,6 +57,18 @@ Nouveau champ du XXIe : l'intelligence artificielle, les algorithmes, le big dat
 - Questions sur le commencement et la fin de la vie, l'édition génétique (CRISPR), le statut des animaux, la santé.
 - Lien avec les sciences de la vie et le droit : **le pouvoir sur la vie** hérité de Foucault (biopolitique) devient **pouvoir sur le vivant lui-même**.
 
+### III.bis — Théories du genre, féminisme contemporain, études queer
+
+> *« On ne naît pas femme, on le devient. »* (Beauvoir) — et au XXIe : *« On ne devient pas une fois pour toutes. »* (Butler)
+
+Le XXIe siècle approfondit la critique du naturalisme sexué héritée de Beauvoir et Foucault. Le genre devient une **performance** (Butler), un **devenir**, un **carrefour d'oppressions** (intersectionnalité).
+
+| Penseur / thème | Apport | Fiche |
+|---|---|---|
+| **Judith Butler** | Genre comme performance, subversion, théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) ✅ |
+
+> **Fiche de courant** : [Genre & critique (courant)](Genre_et_Critique/Genre_et_Critique.md) ✅ — concepts clés (genre, performativité, intersectionnalité, hétéronormativité, care).
+
 ## IV — Écologie politique et anthropocène
 
 > « La Terre n'a pas de remplaçant. »
@@ -65,6 +79,8 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 |---|---|---|
 | **Bruno Latour** | Écologie politique, « nature-politique », les non-humains en scène | [C_Philosophes/Bruno_Latour.md](../C_Philosophes/Bruno_Latour.md) ✅ |
 | **Timothy Morton** | « Écologie profonde », l'esthétique du monstrueux et de l'interdépendance ; hyperobjets | [[C_Philosophes/Timothy_Morton\|Timothy Morton]] ✅ |
+
+> **Fiche de courant** : [Écologie politique & anthropocène (courant)](Ecologie_Politique/Ecologie_Politique.md) ✅ — concepts clés (hyperobjets, acteur-réseau, anthropocène, habiter).
 
 ## V — Philosophie politique contemporaine
 
