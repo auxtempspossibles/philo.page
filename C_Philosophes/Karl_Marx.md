@@ -61,7 +61,7 @@
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
-- **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]]
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]].
 - **Œuvre centrale** → [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]]
 

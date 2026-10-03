@@ -61,12 +61,10 @@
 - **Continuité · [[C_Philosophes/Zygmunt_Bauman|Bauman]]** → Convergence sur le diagnostic (mondialisation, précarité, liquéfaction du politique), divergence sur la solution (communs révolutionnaires vs réformes sociales).
 
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
-- **Hub chronologique** → [[07_Contemporain/periode|période contemporaine]].
-- **Hub disciplinaire** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|philosophie politique]].
-- **Concepts** → [[E_Concepts/Souverainete/Souverainete|souveraineté]], [[E_Concepts/Liberte/Liberte|liberté]], [[E_Concepts/Justice/Justice|justice]].
 
 ## Hubs
-- **Période** → [[07_Contemporain/periode|Contemporain]]
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]].
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]]
 
 ## Concepts associés
@@ -75,6 +73,7 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]]
+- **Genre et critique** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
 
 ## Notes personnelles
 - *Empire* (2000) a été lu comme un « manifeste du mouvement altermondialiste » : il donne un cadre théorique à la mondialisation vue d'en bas.

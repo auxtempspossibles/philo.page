@@ -37,8 +37,13 @@
 - **Filiation · [[C_Philosophes/Heidegger|Heidegger]]** : Son maître, dont elle a radicalisé la question de l'existence vers le politique.
 - **Continuité · [[C_Philosophes/Foucault|Foucault]]** : Dialogue sur les structures de pouvoir et la gestion des corps/sujets.
 
-- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+## Hubs
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]].
+
+## Concepts associés
+- **Genre et critique** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
+
 ## Notes personnelles
 - Arendt distingue l'**action** (politique) du **travail** (survie) et de l'**œuvre** (création d'objets). Pour elle, la politique est le sommet de l'activité humaine : c'est là que nous révélons qui nous sommes.
 - Elle refuse d'être qualifiée de "phénoménologue" ou d'"existentialiste", préférant se définir par son intérêt pour la condition humaine et les structures politiques.

@@ -82,6 +82,9 @@
 - **Hub principal** → [[07_Contemporain/periode|Contemporain]].
 - **Hub secondaire** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] / [[B_Disciplines/Ethique/Ethique|Éthique environnementale]] / Science, technique et société.
 
+## Hubs
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
+
 ## Notes personnelles
 - La **« clef de Berlin »** est le paradigme pédagogique de Latour : un objet banal qui, dès qu'on le décrit de près, révèle une épaisseur de morale, de technique, de droit et de société. C'est l'exemple parfait de la **médiation technique** : la clef ne porte pas simplement un sens préexistant, elle l'invente.
 - Latour est **rare** en philosophie française par son **pragmatisme méthodologique** : il ne théorise pas depuis son bureau, mais suit les acteurs dans les laboratoires, les tribunaux, les usines, les forêts amazoniennes, les salles de rédaction.

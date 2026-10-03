@@ -40,7 +40,9 @@
 - **Influence · [[C_Philosophes/Kant|Kant]]** : Réinterprète l'imperatif catégorique comme règle interne au débat rationnel (éthique de discourse).
 - **Opposition · Derrida / Deleuze** : Figure du « rationalisme des Lumières » que les post-structuralistes critiquent.
 
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+## Hubs
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
+
 ## Notes personnelles
 - Habermas est le grand « reconstructionniste » du XXe : après la crise des grands systèmes, il tente de sauver une raison rationnelle **sans** métaphysique — en la cherchant dans le langage et le débat.
 - Question critique : son idéal du débat (libre, égalitaire, aux meilleures raisons) est-il réaliste dans un monde dominé par l'argent, le média et les intérêts ? (cf. critique de Foucault.)

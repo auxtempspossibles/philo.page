@@ -64,7 +64,7 @@
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (courant)]].
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (courant)]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
 - **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
@@ -76,6 +76,7 @@
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]].
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+- **IA et transhumanisme** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
 
 ## Œuvres associées
 - **Œuvre centrale** → [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps]].

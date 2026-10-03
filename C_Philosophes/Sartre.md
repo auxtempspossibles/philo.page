@@ -59,8 +59,6 @@
 - **Pensée · [[E_Concepts/Authenticite/Authenticite|Authenticité]]** → L'authenticité, chez Sartre, suppose d'assumer pleinement sa liberté sans se réfugier dans la mauvaise foi ou les rôles sociaux.
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
-- **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
-- **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (courant)]].
@@ -70,6 +68,7 @@
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
 
 ## Concepts associés

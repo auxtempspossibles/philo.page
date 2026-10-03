@@ -78,6 +78,9 @@
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique (non-violence, reconnaissance)]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit (sujet, identité)]] · [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].
 - **Concepts** → [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Langage/Langage|Langage]].
 
+## Hubs
+- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
+
 ## Notes personnelles
 Judith Butler est une philosophe *politique* au sens fort : sa théorie du genre n'est pas une simple description sociologique mais une **critique des normes** qui vise à ouvrir des espaces de vie viables pour ceux que l'ordre social exclut, méconnaît ou expose à la mort. Sa pensée est toujours située : elle répond aux guerres, aux violences étatiques, aux nationalismes et aux nouvelles formes de fascisme.
 

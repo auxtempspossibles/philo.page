@@ -38,7 +38,9 @@
 - **Filiation · [[C_Philosophes/Nietzsche|Nietzsche]]** : Héritier de la méthode généalogique pour déconstruire les valeurs.
 - **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** : du biopouvoir au **psychopouvoir** — le gouvernement des désirs et de l'attention.
 
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
+## Hubs
+- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
+
 ## Notes personnelles
 - Foucault ne cherche pas la "vérité" absolue, mais à comprendre comment les systèmes de savoir produisent des vérités. Sa méthode est une critique immanente : montrer que ce qui nous paraît naturel (la folie, le crime, la sexualité) est historiquement construit.
 - Sa pensée est une critique radicale des institutions (prison, hôpital, école) qui façonnent nos identités. Le pouvoir n'est pas un objet qu'on possède mais une relation qui s'exerce entre les individus.

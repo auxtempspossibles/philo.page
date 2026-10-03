@@ -71,6 +71,12 @@
 - **Être** → [[E_Concepts/Etre/Etre|Être]].
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]].
 
+## Hubs
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
+
+## Concepts associés
+- **IA et transhumanisme** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+
 ## Notes personnelles
 - Les **hyperobjets** sont le geste le plus original de Morton : penser une entité dont la grandeur échappe à la perception sensible et au cadre philosophique du « sujet qui se représente le monde ». Le réchauffement climatique n'est plus un problème à résoudre mais un objet philosophique qui réorganise le temps, l'espace et le sujet.
 - L'« écologie sans nature » est un renversement éclairant : défendre la nature, c'est souvent figer un paysage esthétique ; penser l'interdépendance, c'est engager tout ce qui est — humains, animaux, plantes, roches, plastiques, algorithmes.
