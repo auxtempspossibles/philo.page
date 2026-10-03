@@ -6,7 +6,12 @@
 *~
 
 # IA tooling configs / state (hors sujet)
-.agents/
+# Exception : dsh-research-verify est un skill écrit à la main, pas de la config
+# d'outil — il est versionné pour ne pas rester sans sauvegarde.
+.agents/*
+!.agents/skills/
+.agents/skills/*
+!.agents/skills/dsh-research-verify/
 .claude/
 .obsidian/
 .opencode/
