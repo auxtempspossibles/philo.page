@@ -23,3 +23,6 @@ __pycache__/
 
 # Worktrees git (autre arbre de travail, autre branche)
 .worktrees/
+
+# État local des goals pi (cache d'exécution, pas du contenu)
+.pi/
