@@ -45,6 +45,7 @@
 - **Tri-individuation** — trois ordres s'individent ensemble, sans se réduire : l'individu **biologique**, l'individu **psychique** (affect, sensation, représentation), le **collectif** (technique, psychique, social) — d'où la notion de groupe, de culture, de milieu technique commun.
 
 ## Liens avec d'autres philosophes
+- **Filiation lointaine · [[C_Philosophes/Thales|Thalès]]** → l'hylozoïsme milésien (« toutes choses sont pleines de dieux ») comme ancêtre de la matière active : la matière n'est pas une pâte inerte, elle porte des tensions qui informent.
 - **Filiation · [[C_Philosophes/Aristote|Aristote]]** → lecteur et renverseur de l'hylémorphisme : la matière n'est pas passive, elle porte des tensions qui se résolvent en formes.
 - **Continuité · [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]]** → l'un des maîtres de Simondon ; la perception comme contact, le corps comme milieu — prolongés par une ontologie technique du milieu associé.
 - **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** → Stiegler fait de Simondon la source de sa philosophie des techniques : la prothèse, la capture du temps, la tri-individuation (technique, psychique, collective).
