@@ -35,6 +35,9 @@
 - **Anaximène** → Continuateur : il replace l'arché dans un élément concret (l'air/l'aether), par le processus de condensation-dilatation.
 - **Platon** → Le Timée reprend la question d'un principe matériel du cosmos ; Thalès y apparaît comme le point de départ de la physique grecque.
 
+## Hubs
+- **Période** → [[01_Antiquite/periode|Antiquité]].
+
 ## Notes personnelles
 - Le mérite de Thalès n'est pas tant sa réponse (l'eau) que le **type de question** posée : chercher l'unité derrière la diversité sans recourir au mythe. C'est le passage du μῦθος (mythe) au λόγος (raison).
 - Sa double casquette : penseur **et** ingénieur/politique (canal qui fit gagner une bataille à Milet en inondant l'armée ennemie). La philosophie grecque naît donc liée au pouvoir concret.

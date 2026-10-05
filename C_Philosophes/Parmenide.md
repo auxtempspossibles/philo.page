@@ -34,6 +34,9 @@
 - **Platon** → Le *Sophiste* et le *Timée* sont en partie une réponse à Parménide : comment parler du non-être sans contradiction ? Platon « sauve » les apparences du changement.
 - **Zénon d'Elée** → Élève qui défend Parménide par des paradoxes (la flèche immobile, Achille et la tortue).
 
+## Hubs
+- **Période** → [[01_Antiquite/periode|Antiquité]].
+
 ## Notes personnelles
 - Le génie de Parménide est d'avoir fait **grimper la métaphysique par la logique pure** : montrer que l'être doit être « un » sous peine de contradiction. Tout Platon, Aristote, et la tradition occidentale se définissent par rapport à lui.
 - Sa méthode (démontrer par le raisonnement ce que les senses contredisent) est une révolution : la vérité ne se trouve pas dans l'expérience, mais dans la cohérence logique des idées.

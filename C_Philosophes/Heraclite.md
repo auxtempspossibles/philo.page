@@ -35,6 +35,9 @@
 - **Anaximandre** → Répond à son maître : le principe n'est pas une chose mais un processus (le feu, le changement).
 - **Hegel** → Le cite comme fondateur de la dialectique : « rien n'existe que dans le mouvement ».
 
+## Hubs
+- **Période** → [[01_Antiquite/periode|Antiquité]].
+
 ## Notes personnelles
 - Héraclite est **paradoxal et aphoristique** : sa difficulté de lecture est elle-même un message (la vérité n'est pas facile). À ne pas lire comme un traité systématique.
 - Sa notion de **Logos** sera reprise par le stoïcisme puis, très différemment, par la philosophie moderne du sujet rationnel.

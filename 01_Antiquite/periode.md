@@ -3,7 +3,7 @@
 > **Fiche de période** — synthèse top-level pour l'Antiquité.
 > Les fiches détaillées vivent dans [`../C_Philosophes/`](../C_Philosophes/) : pas de duplication,
 > seulement des liens (convention du projet).
-> Chaque sous-période a sa propre fiche dans un sous-dossier (Pre_socratiques, Socrate_Platon_Aristote,
+> Chaque sous-période a sa propre fiche dans un sous-dossier (les Pré-socratiques sont fichés dans C_Philosophes/, les autres périodes dans Socrate_Platon_Aristote,
 > Ecoles_hellenistiques, Neoplatonisme).
 
 ## Contexte historique
@@ -22,7 +22,7 @@ Cette invention se déploie en quatre grandes phases, chacune ayant sa fiche dé
 
 | Phase | Période | Sous-dossier | Question centrale |
 |---|---|---|---|
-| **Pré-socratiques** | VIe–Ve s. av. J.-C. | [Pre_socratiques/](Pre_socratiques/) | Quelle est l'**archè** (principe) du monde ? |
+| **Pré-socratiques** | VIe–Ve s. av. J.-C. | [C_Philosophes/](../C_Philosophes/) | Quelle est l'**archè** (principe) du monde ? |
 | **Socrate, Platon, Aristote** | Ve–IVe s. av. J.-C. | [Socrate_Platon_Aristote/](Socrate_Platon_Aristote/) | Comment **vivre** et **connaître** ? |
 | **Écoles hellénistiques** | IVe–Ier s. av. J.-C. | [Ecoles_hellenistiques/](Ecoles_hellenistiques/) | Comment **atteindre le bonheur** dans un monde en ruines ? |
 | **Néoplatonisme** | IIIe–VIe s. apr. J.-C. | [Neoplatonisme/](Neoplatonisme/) | Comment **remonter** vers l'Un ? |
@@ -35,12 +35,12 @@ Les **pré-socratiques** sont les premiers penseurs grecs qui cherchent une **ex
 
 | Philosophe | École | Apport principal | Fiche |
 |---|---|---|---|
-| **Thalès** | Ionienne (Milet) | L'eau comme archè ; géométrie | [Pre_socratiques/Thales.md](Pre_socratiques/Thales) |
+| **Thalès** | Ionienne (Milet) | L'eau comme archè ; géométrie | [../C_Philosophes/Thales.md](../C_Philosophes/Thales) |
 | **Anaximandre** | Ionienne | L'apeiron (l'illimité) | — |
 | **Anaximène** | Ionienne | L'air comme archè | — |
-| **Héraclite** | Éphèse | Le devenir ; tout coule (*panta rhei*) | [Pre_socratiques/Heraclite.md](Pre_socratiques/Heraclite) |
-| **Parménide** | Élée | L'être est un ; la raison contre les sens | [Pre_socratiques/Parmenide.md](Pre_socratiques/Parmenide) |
-| **Empédocle** | Agrigente | Les quatre éléments + Amour et Discorde | [Pre_socratiques/Empedocle.md](Pre_socratiques/Empedocle) |
+| **Héraclite** | Éphèse | Le devenir ; tout coule (*panta rhei*) | [../C_Philosophes/Heraclite.md](../C_Philosophes/Heraclite) |
+| **Parménide** | Élée | L'être est un ; la raison contre les sens | [../C_Philosophes/Parmenide.md](../C_Philosophes/Parmenide) |
+| **Empédocle** | Agrigente | Les quatre éléments + Amour et Discorde | [../C_Philosophes/Empedocle.md](../C_Philosophes/Empedocle) |
 | **Anaxagore** | Clazomènes | Le *nous* (intellect) comme principe | — |
 | **Démocrite** | Abdère | L'atomisme ; le vide et les atomes | — |
 | **Pythagore** | Crotone | Le nombre comme archè ; mathématiques ; métempsycose | — |

@@ -35,6 +35,9 @@
 - **Héraclite** → Il accepte le changement mais le fonde sur des éléments fixes (les racines), non sur un processus unique.
 - **Aristote** → Le critique pour ses « éléments » et sa physique, mais reprend l'idée d'éléments multiples.
 
+## Hubs
+- **Période** → [[01_Antiquite/periode|Antiquité]].
+
 ## Notes personnelles
 - Empédocle est **poète et scientifique** à la fois : son système tente d'expliquer le multiple, le changement et la vie sans recourir au mythe, tout en gardant une dimension religieuse (la chute par la Haine).
 - Son idée de **forces d'attraction/séparation** (Amour/Haine) préfigure les débats modernes sur les forces de la nature.
