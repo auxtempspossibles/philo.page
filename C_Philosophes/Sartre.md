@@ -69,7 +69,7 @@
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
-- **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
+- **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]], [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]]
 
 ## Concepts associés
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]

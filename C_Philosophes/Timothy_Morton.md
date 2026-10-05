@@ -73,6 +73,7 @@
 
 ## Hubs
 - **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ## Concepts associés
 - **IA et transhumanisme** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].

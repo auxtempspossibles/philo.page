@@ -64,7 +64,7 @@
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **École** → Volontarisme / Pessimisme philosophique
 - **Concept central** — volonté comme chose-en-soi, pessimisme ontologique, rédemption esthétique
-- **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]], [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]], [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme (précurseur)]]
 
 ## Concepts associés
 

@@ -73,6 +73,7 @@
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ## Notes personnelles
 Bostrom est **le philosophe analytique du futur**. Là où la tradition continentale a souvent regardé la technique comme aliénation ou dévoilement, Bostrom la traite comme un **problème de décision sous incertitude** : connaissances limitées, enjeux cosmiques, actions irréversibles. Son style est celui d'un **ingénieur philosophique** : distinctions, taxonomies, scénarios, probabilités.

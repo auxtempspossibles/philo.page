@@ -74,7 +74,7 @@ Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, cha
 
 ## Hubs
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité — Socrate, Platon, Aristote]]
-- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 
 ## Concepts associés
 - **Maïeutique** → [[E_Concepts/Maieutique/Maieutique|Maïeutique]]
