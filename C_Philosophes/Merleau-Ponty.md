@@ -34,6 +34,7 @@
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Husserl|Husserl]]** : Il radicalise la phénoménologie en y intégrant le corps et l'incarnation.
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** : Ami et interlocuteur ; il s'oppose à l'abstraction de la liberté sartrienne en insistant sur la finitude corporelle.
+- **Continuité · [[C_Philosophes/Simondon|Simondon]]** : son lecteur le plus fécond — l'ontologie du milieu associé prolonge le *corps propre* : le monde n'est pas représenté, il est habité.
 
 - **Phenomenologie** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phenoménologie]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

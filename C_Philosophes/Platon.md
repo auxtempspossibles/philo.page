@@ -59,7 +59,7 @@
 - **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** → Fiche de contexte historique et point d'entrée vers Socrate, Platon et Aristote.
 - **Filiation · [[C_Philosophes/Socrate|Socrate]]** → Maître de Platon. Dans les dialogues jeunes, Socrate est le protagoniste ; dans les dialogues matures, Platon développe ses propres idées sous le masque de Socrate.
 - **Filiation · [[C_Philosophes/Xenophon|Xénophon]]** → Autre disciple de Socrate et mémorialiste, contemporain de Platon. Leur portrait de Socrate diverge : Xénophon insiste sur la prudence pratique, Platon sur la quête des Idées.
-- **Filiation · [[C_Philosophes/Aristote|Aristote]]** → Élève de Platon pendant vingt ans à l'Académie. Critique la séparation des Formes (*chorismos*) et réintègre la forme dans la matière. « Platon m'est cher, mais la vérité l'est plus. »
+- **Filiation · [[C_Philosophes/Aristote|Aristote]]** → Élève de Platon pendant vingt ans à l'Académie. Critique la séparation des Formes (*chorismos*) ; Aristote réintègre la forme dans la matière. « Platon m'est cher, mais la vérité l'est plus. »
 - **Continuité · [[C_Philosophes/Plotin|Plotin]]** → Néoplatonisme : réinterprète Platon dans une perspective mystique (l'Un, le Nous, l'Âme) et systématise la hiérarchie des hypostases.
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → Converti au christianisme sous l'influence des livres « des Platoniciens » ; intègre la théorie des Formes dans une théologie de la création et de l'illumination divine.
 - **Continuité · [[C_Philosophes/Descartes|Descartes]]** → Reprend l'opposition entre l'âme pensante et le corps étendu, et l'idée d'une connaissance fondée sur la raison et l'évidence.
