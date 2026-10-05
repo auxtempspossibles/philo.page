@@ -65,6 +65,7 @@
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
+- **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme (XXe, courant)]].
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
 
 ## Concepts associés

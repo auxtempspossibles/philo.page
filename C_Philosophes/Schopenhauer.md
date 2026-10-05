@@ -65,11 +65,12 @@
 - **École** → Volontarisme / Pessimisme philosophique
 - **Concept central** — volonté comme chose-en-soi, pessimisme ontologique, rédemption esthétique
 - **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]], [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme (précurseur)]]
+- **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme (XIXe, précurseur)]].
 
 ## Concepts associés
 
 - **Volonté de vivre** — force aveugle et insatiable animant tous les êtres, du minéral à l'humain.
-- **Pessimisme** → la souffrance est constitutive de l'existence ; pendule entre douleur et ennui.
+- **Pessimisme** → la souffrance est constitutive de l'existence ; pendule entre douleur et ennui — opposé à l'idée de [[E_Concepts/Progres/Progres|Progrès]].
 - **Compassion** — fondement de toute morale : identification spontanée avec l'autre.
 - **Ascétisme** — le renoncement comme négation de la volonté, libération finale (nirvâna).
 

@@ -53,18 +53,22 @@
 - **Continuité · [[C_Philosophes/Platon|Platon]]** — Kant reprend l'idée de formes a priori, mais les localise dans la structure cognitive humaine (transcendantal) plutôt que dans un monde intelligible séparé.
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** — Critique Kant pour sa distinction phénomènes/noumènes : si les choses en soi sont inconnaissables, comment pouvons-nous même parler d'elles ? Hegel veut une raison absolue.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Critique l'impératif catégorique comme morale abstraite et inhumaine, détachée des forces vitales et des valuations singulières.
+- **Rejet · [[C_Philosophes/Fichte|Fichte]]** — supprime la chose en soi : du criticisme à l'idéalisme subjectif du Moi pur ([[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idéalisme subjectif]], [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]], [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das absolute Ich]]) ; [[E_Concepts/Eudaimonia/Eudaimonia|eudémonisme]] et [[E_Concepts/Idee_innee/Idee_innee|idées innées]] écartés par la morale du devoir.
 - **Continuité · [[C_Philosophes/Rawls|Rawls]]** — Réactive la notion d'impératif catégorique dans sa théorie de la justice : les principes doivent être universalisables.
 - **Reprise · [[C_Philosophes/Heidegger|Heidegger]]** — Interprète et dépasse la Critique de la Raison pure dans une herméneutique de la facticité et une analytique de l'existence (Dasein).
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Œuvre centrale** → [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] (conditions de la connaissance)
+- **Œuvre** → [[D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant|Critique de la faculté de juger]] (jugement réfléchissant, finalité sans but)
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 
 ## Concepts associés
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
+- **Raison** → [[E_Concepts/Raison/Raison|Raison]] (liaison avec les concepts fichtéens/kantiens : [[E_Concepts/Idee_innee/Idee_innee|Idée innée]], [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]])
+- **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]] (jugement réfléchissant, finalité sans but)
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
