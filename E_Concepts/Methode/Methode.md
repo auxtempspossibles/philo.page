@@ -18,9 +18,9 @@ scolastiques.
 
 ## Voir aussi
 
-- Concepts : [[../Observation/Observation\|Observation]] · [[../Raison/Raison\|Raison]] · [[../Connaissance/Connaissance\|Connaissance]]
+- Concepts : [[E_Concepts/Observation/Observation\|Observation]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Francis_Bacon\|Francis Bacon]]
-- Disciplines : [[../../B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
+- Disciplines : [[B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
 
 ---
 *Créée le : 2026-09-14*

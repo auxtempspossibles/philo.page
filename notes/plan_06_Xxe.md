@@ -16,7 +16,7 @@ Ce document sert de feuille de route pour l'approfondissement des courants de pe
 ## Axe 3 : La Raison et l'Éthique dans la Cité (Le retour à l'agir)
 *Objectif : Reconstruire une pensée cohérente dans l'espace public.*
 
-- [x] **Habermas :** L'agir communicationnel et la reconstruction du consensus — fiche créée : [`../C_Philosophes/Habermas.md`](../C_Philosophes/Habermas.md)
+- [x] **Habermas :** L'agir communicationnel et la reconstruction du consensus — fiche créée : [../C_Philosophes/Habermas](../C_Philosophes/Habermas)
 
 ---
 *Dernière mise à jour: 2026-09-07*

@@ -37,10 +37,10 @@ Que reste-t-il des « grands récits » (progrès, émancipation, raison, histoi
 
 ## Voir aussi
 
-- Période : [[../periode|XXIe siècle]]
-- Concepts : [[../../E_Concepts/Liberte/Liberte|Liberté]] · [[../../E_Concepts/Progres/Progres|Progrès]] · [[../../E_Concepts/Raison/Raison|Raison]] · [[../../E_Concepts/Verite/Verite|Vérité]]
-- Disciplines : [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
-- Courants voisins : [[../IA_Transhumanisme/IA_Transhumanisme|IA & transhumanisme]] · [[../Genre_et_Critique/Genre_et_Critique|Genre & critique]] · [[../Ecologie_Politique/Ecologie_Politique|Écologie politique]]
+- Période : [[07_Contemporain/periode]]
+- Concepts : [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Progres/Progres]] · [[E_Concepts/Raison/Raison]] · [[E_Concepts/Verite/Verite]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]]
+- Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]]
 
 ---
 *Créée le : 2026-09-30*

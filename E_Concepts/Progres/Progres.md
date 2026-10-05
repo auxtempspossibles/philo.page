@@ -18,8 +18,8 @@
 
 ## Voir aussi
 
-- Courant : [[../../05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
-- Concepts : [[../Histoire/Histoire\|Histoire]]
+- Courant : [[05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
+- Concepts : [[E_Concepts/Histoire/Histoire\|Histoire]]
 
 ---
 *Créée le : 2026-09-07*

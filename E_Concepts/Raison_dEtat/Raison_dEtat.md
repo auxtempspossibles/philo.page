@@ -17,9 +17,9 @@ au XVIe siècle et scinde la politique de la théologie et de la morale privée.
 
 ## Voir aussi
 
-- Concepts : [[../Souverainete/Souverainete\|Souveraineté]] · [[../Justice/Justice\|Justice]]
+- Concepts : [[E_Concepts/Souverainete/Souverainete\|Souveraineté]] · [[E_Concepts/Justice/Justice\|Justice]]
 - Penseurs : [[C_Philosophes/Machiavel\|Machiavel]] · [[C_Philosophes/Jean_Bodin\|Jean Bodin]]
-- Disciplines : [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 
 ---
 *Créée le : 2026-09-14*

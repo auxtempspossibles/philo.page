@@ -25,8 +25,8 @@ Le XIXe déplace la question de « qu'est-ce que l'homme ? » vers « **qu'est-c
 
 ## Voir aussi
 
-- Courants : [[../../05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme]] · [[../../05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]] · [[../../05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
-- Concepts : [[../Progres/Progres\|Progrès]] · [[../Dialectique/Dialectique\|Dialectique]]
+- Courants : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]] · [[05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
+- Concepts : [[E_Concepts/Progres/Progres\|Progrès]] · [[E_Concepts/Dialectique/Dialectique\|Dialectique]]
 
 ---
 *Créée le : 2026-09-07*

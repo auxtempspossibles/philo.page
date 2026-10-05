@@ -36,7 +36,7 @@ La Patristique est la première philosophie chrétienne : les Pères de l'Églis
 
 ### Augustin comme pivot
 
-Augustin ([`../C_Philosophes/Augustin_d_Hippone.md`](../C_Philosophes/Augustin_d_Hippone.md)) est le pont entre la philosophie antique et la scolastique : il introduce Plotin en théologie chrétienne. Son influence traverse tout le Moyen Âge via l'*augustinisme*.
+Augustin ([../C_Philosophes/Augustin_d_Hippone](../C_Philosophes/Augustin_d_Hippone)) est le pont entre la philosophie antique et la scolastique : il introduce Plotin en théologie chrétienne. Son influence traverse tout le Moyen Âge via l'*augustinisme*.
 
 ## II — La Scolastique (IXe–XVe siècle)
 
@@ -49,7 +49,7 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Scot Érigène** (Johannes Scotus Eriugena) | ~815–877 | — | Premier grand philosophe scolastique ; néoplatonisme irlandais ; *De Praedestinatione* |
-| **Anselme de Cantorbéry** | 1033–1109 | [`C_Philosophes/Anselme_de_Cantorbery.md`](../C_Philosophes/Anselme_de_Cantorbery.md) | Preuve ontologique de l'existence de Dieu ; *Proslogion* |
+| **Anselme de Cantorbéry** | 1033–1109 | [C_Philosophes/Anselme_de_Cantorbery](../C_Philosophes/Anselme_de_Cantorbery) | Preuve ontologique de l'existence de Dieu ; *Proslogion* |
 | **Abélard** | 1079–1142 | — | Logique, universaux, *Dialectique* ; « je ne puis comprendre pour croire » |
 | **Pierre Lombard** | ~1100–1160 | — | *Sententiarum libri IV*, manuel de théologie du Moyen Âge |
 
@@ -60,11 +60,11 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Albert le Grand** (Albertus Magnus) | 1193–1280 | — | « Doctor universalis » ; introduction d'Aristote en Occident |
-| **Thomas d'Aquin** | ~1225–1274 | [`../C_Philosophes/Thomas_d_Aquin.md`](../C_Philosophes/Thomas_d_Aquin.md) | Synthèse aristotélicienne ; foi et raison ; *Somme théologique* |
+| **Thomas d'Aquin** | ~1225–1274 | [../C_Philosophes/Thomas_d_Aquin](../C_Philosophes/Thomas_d_Aquin) | Synthèse aristotélicienne ; foi et raison ; *Somme théologique* |
 | **Roger Bacon** | ~1214–1292 | — | Empirisme, science expérimentale |
 | **Jean Duns Scot** | 1266–1308 | — | Subtilité métaphysique ; distinction formelle ; volonté vs intellect |
 | **Raymond Lulle** | ~1232–1315 | — | *Ars Magna* ; tentative d'une science universelle |
-| **Avicenne** (Ibn Sina) | 980–1037 | [`../A_Grege_Traditions/Moyen_Orientale/Avicenne.md`](../A_Grege_Traditions/Moyen_Orientale/Avicenne.md) | Distinction essence/existence ; Être nécessaire ; *Canon de la médecine* |
+| **Avicenne** (Ibn Sina) | 980–1037 | [../A_Grege_Traditions/Moyen_Orientale/Avicenne](../A_Grege_Traditions/Moyen_Orientale/Avicenne) | Distinction essence/existence ; Être nécessaire ; *Canon de la médecine* |
 | **Averroès** (Ibn Rushd) | 1126–1198 | — | Aristotélisme arabe ; Grand Commentaire d'Aristote ; « vérité unique » |
 
 #### Le débat décisif : foi et raison
@@ -79,7 +79,7 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Guillaume d'Ockham** | ~1287–1347 | [`C_Philosophes/Guillaume_d_Ockham.md`](../C_Philosophes/Guillaume_d_Ockham.md) | Nominalisme ; rasoir d'Ockham ; séparation foi/raison ; influence sur la pensée moderne |
+| **Guillaume d'Ockham** | ~1287–1347 | [C_Philosophes/Guillaume_d_Ockham](../C_Philosophes/Guillaume_d_Ockham) | Nominalisme ; rasoir d'Ockham ; séparation foi/raison ; influence sur la pensée moderne |
 | **Jean Buridan** | ~1300–1358 | — | Buridan est fier — liberté de la volonté, logique modale |
 | **Nicolas d'Oresme** | ~1320–1382 | — | Mathématiques, économie, traductions d'Aristote en français |
 
@@ -95,17 +95,17 @@ Le débat sur les **universaux** (le problème de savoir si les concepts génér
 
 ## Avant / Après
 
-- **Avant :** Antiquité tardive — Néoplatonisme ([`../01_Antiquite/Neoplatonisme/`](../01_Antiquite/Neoplatonisme/)). Augustin ([`../C_Philosophes/Augustin_d_Hippone.md`](../C_Philosophes/Augustin_d_Hippone.md)) est le pont direct entre les deux.
-- **Après :** Renaissance — Humanisme ([`../03_Renaissance/periode.md`](../03_Renaissance/periode.md)). La redécouverte des textes antiques par Pétrarque, Érasme et les penseurs humanistes ouvre la voie à la Modernité. Fiches détaillées déjà en place : Pétrarque, Nicolas de Cues, Marsile Ficin, Pic de la Mirandole, Érasme, Thomas More, Machiavel, Montaigne, Giordano Bruno, Galilée.
+- **Avant :** Antiquité tardive — Néoplatonisme ([`../01_Antiquite/Neoplatonisme/`](../01_Antiquite/Neoplatonisme/)). Augustin ([../C_Philosophes/Augustin_d_Hippone](../C_Philosophes/Augustin_d_Hippone)) est le pont direct entre les deux.
+- **Après :** Renaissance — Humanisme ([../03_Renaissance/periode](../03_Renaissance/periode)). La redécouverte des textes antiques par Pétrarque, Érasme et les penseurs humanistes ouvre la voie à la Modernité. Fiches détaillées déjà en place : Pétrarque, Nicolas de Cues, Marsile Ficin, Pic de la Mirandole, Érasme, Thomas More, Machiavel, Montaigne, Giordano Bruno, Galilée.
 
 ## À compléter
 
 - [ ] Fiche Scot Érigène dans `C_Philosophes/`
-- [x] Fiche Anselme de Cantorbéry — [`C_Philosophes/Anselme_de_Cantorbery.md`](../C_Philosophes/Anselme_de_Cantorbery.md)
+- [x] Fiche Anselme de Cantorbéry — [C_Philosophes/Anselme_de_Cantorbery](../C_Philosophes/Anselme_de_Cantorbery)
 - [ ] Fiche Abélard dans `C_Philosophes/`
 - [ ] Fiche Albert le Grand dans `C_Philosophes/`
 - [ ] Fiche Jean Duns Scot dans `C_Philosophes/`
-- [x] Fiche Guillaume d'Ockham — [`C_Philosophes/Guillaume_d_Ockham.md`](../C_Philosophes/Guillaume_d_Ockham.md)
+- [x] Fiche Guillaume d'Ockham — [C_Philosophes/Guillaume_d_Ockham](../C_Philosophes/Guillaume_d_Ockham)
 - [ ] Fiche Averroès dans `C_Philosophes/` (lien Averroès → Thomas d'Aquin à créer)
 - [ ] Lien vers `B_Disciplines/Metaphysique/` — scolastique = métaphysique de l'être
 - [ ] Lien vers `B_Disciplines/Logique/` — la scolastique développe la logique aristotélicienne

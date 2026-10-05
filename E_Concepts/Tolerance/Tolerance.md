@@ -17,9 +17,9 @@ on ne tolère que ce que l'on juge faux, mais que la raison interdit de persécu
 
 ## Voir aussi
 
-- Concepts : [[../Souverainete/Souverainete\|Souveraineté]] · [[../Utopie/Utopie\|Utopie]]
+- Concepts : [[E_Concepts/Souverainete/Souverainete\|Souveraineté]] · [[E_Concepts/Utopie/Utopie\|Utopie]]
 - Penseurs : [[C_Philosophes/Voltaire\|Voltaire]] · [[C_Philosophes/John_Locke\|Locke]]
-- Disciplines : [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 
 ---
 *Créée le : 2026-09-14*

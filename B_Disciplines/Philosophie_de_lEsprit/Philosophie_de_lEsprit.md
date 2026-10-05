@@ -23,8 +23,8 @@ distinct du corps, ou ne font-ils qu'un seul réel ?
 
 ## Voir aussi
 
-- Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]] · [[../../06_Xxe_Siecle/periode|XXe siècle]]
-- Concepts : [[../../E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idéalisme subjectif]] · [[../../E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Moi absolu]]
+- Périodes : [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]] · [[06_Xxe_Siecle/periode]]
+- Concepts : [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif]] · [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich]]
 
 ---
 *Créée le : 2026-09-12*

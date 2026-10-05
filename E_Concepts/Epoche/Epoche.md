@@ -17,9 +17,9 @@ décrire ce qui apparaît avant toute position d'existence : le pur phénomène.
 
 ## Voir aussi
 
-- Concepts : [[../Intentionnalite/Intentionnalite\|Intentionnalité]] · [[../Scepticisme/Scepticisme\|Scepticisme]]
+- Concepts : [[E_Concepts/Intentionnalite/Intentionnalite\|Intentionnalité]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]]
 - Penseurs : [[C_Philosophes/Husserl\|Husserl]] · [[C_Philosophes/Merleau-Ponty\|Merleau-Ponty]]
-- Disciplines : [[../../B_Disciplines/Phenomenologie/Phenomenologie\|Phénoménologie]]
+- Disciplines : [[B_Disciplines/Phenomenologie/Phenomenologie\|Phénoménologie]]
 
 ---
 *Créée le : 2026-09-14*

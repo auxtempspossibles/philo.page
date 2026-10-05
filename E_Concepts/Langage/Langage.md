@@ -18,9 +18,9 @@ n'est plus « qu'est-ce que le monde ? », mais « comment parle-t-on du monde ?
 
 ## Voir aussi
 
-- Concepts : [[../Verite/Verite\|Vérité]] · [[../Raison/Raison\|Raison]] · [[../Scepticisme/Scepticisme\|Scepticisme]]
+- Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]]
 - Penseurs : [[C_Philosophes/Wittgenstein\|Wittgenstein]] · [[C_Philosophes/Russell\|Russell]]
-- Disciplines : [[../../B_Disciplines/Logique/Logique\|Logique]] · [[../../B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit\|Philosophie de l'esprit]]
+- Disciplines : [[B_Disciplines/Logique/Logique\|Logique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit\|Philosophie de l'esprit]]
 
 ---
 *Créée le : 2026-09-14*

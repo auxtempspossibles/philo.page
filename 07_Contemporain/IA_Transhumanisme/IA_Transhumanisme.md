@@ -32,9 +32,9 @@ et politiques ces technologies créent-elles ?
 
 ## Voir aussi
 
-- Période : [[../periode|XXIe siècle]]
-- Concepts : [[../../E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] · [[../../E_Concepts/Connaissance/Connaissance|Connaissance]] · [[../../E_Concepts/Liberte/Liberte|Liberté]] · [[../../E_Concepts/Authenticite/Authenticite|Authenticité]]
-- Disciplines : [[../../B_Disciplines/Ethique/Ethique|Éthique (bioéthique)]] · [[../../B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- Période : [[07_Contemporain/periode]]
+- Concepts : [[E_Concepts/Intentionnalite/Intentionnalite]] · [[E_Concepts/Connaissance/Connaissance]] · [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Authenticite/Authenticite]]
+- Disciplines : [[B_Disciplines/Ethique/Ethique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]]
 
 ---
 *Créée le : 2026-09-14*

@@ -25,8 +25,8 @@ l'incarnation du rationnel, ou une machine à abolir ? La liberté s'accorde-t-e
 
 ## Voir aussi
 
-- Période : [[../../05_XIXe_Siecle/periode\|période XIXe]] (sections IV et VII)
-- Courants : [[../../05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]] · [[../../05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]]
+- Période : [[05_XIXe_Siecle/periode\|période XIXe]] (sections IV et VII)
+- Courants : [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]] · [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]]
 
 ---
 *Créée le : 2026-09-07*

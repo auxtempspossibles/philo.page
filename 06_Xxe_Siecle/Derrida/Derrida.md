@@ -18,4 +18,4 @@ La déconstruction nous apprend que la vérité n'est pas un point fixe, mais un
 
 ## Voir aussi
 
-- Période : [[../periode|XXe siècle]]
+- Période : [[06_Xxe_Siecle/periode]]

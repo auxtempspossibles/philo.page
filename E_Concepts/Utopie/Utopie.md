@@ -17,9 +17,9 @@ d'un modèle à imiter ou satire du présent.
 
 ## Voir aussi
 
-- Concepts : [[../Justice/Justice\|Justice]] · [[../Progres/Progres\|Progrès]]
+- Concepts : [[E_Concepts/Justice/Justice\|Justice]] · [[E_Concepts/Progres/Progres\|Progrès]]
 - Penseurs : [[C_Philosophes/Thomas_More\|Thomas More]] · [[C_Philosophes/Charles_Fourier\|Charles Fourier]]
-- Disciplines : [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 
 ---
 *Créée le : 2026-09-14*

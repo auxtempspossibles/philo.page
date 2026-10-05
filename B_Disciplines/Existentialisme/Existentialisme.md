@@ -17,7 +17,7 @@ avec ou sans Dieu ? Le sens se découvre-t-il ou se choisit-il ?
 
 - [[C_Philosophes/Soren_Kierkegaard\|Kierkegaard]] : « la subjectivité est la vérité » ; trois stades (esthétique, éthique, religieux) ; **angoisse** (vertige de la liberté) ; **saut** de la foi (paradoxe, Abraham) ; contre le système hégélien.
 - Voisin : [[C_Philosophes/Schopenhauer\|Schopenhauer]] (volonté aveugle, pessimisme) — voir la note de courant.
-- Synthèse : [[../../05_XIXe_Siecle/Existentialisme/Existentialisme\|note de courant Existentialisme]].
+- Synthèse : [[05_XIXe_Siecle/Existentialisme/Existentialisme\|note de courant Existentialisme]].
 
 ## Le XXe siècle (à compléter)
 
@@ -25,8 +25,8 @@ avec ou sans Dieu ? Le sens se découvre-t-il ou se choisit-il ?
 
 ## Voir aussi
 
-- Période : [[../../05_XIXe_Siecle/periode\|période XIXe]] (section VI)
-- Concepts : [[../../E_Concepts/Alienation/Alienation\|Aliénation]] (désespoir, maladie mortelle)
+- Période : [[05_XIXe_Siecle/periode\|période XIXe]] (section VI)
+- Concepts : [[E_Concepts/Alienation/Alienation\|Aliénation]] (désespoir, maladie mortelle)
 
 ---
 *Créée le : 2026-09-07*

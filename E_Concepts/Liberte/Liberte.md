@@ -20,7 +20,7 @@ La liberté est la capacité d'un être rationnel à se déterminer par lui-mêm
 
 ## Voir aussi
 
-- Concepts : [[../Justice/Justice\|Justice]] · [[../Bien/Bien\|Bien]]
+- Concepts : [[E_Concepts/Justice/Justice\|Justice]] · [[E_Concepts/Bien/Bien\|Bien]]
 - Penseurs : [[C_Philosophes/Jean_Jacques_Rousseau\|Jean-Jacques Rousseau]] · [[C_Philosophes/Karl_Marx\|Karl Marx]] · [[C_Philosophes/Rawls\|Rawls]] · [[C_Philosophes/John_Stuart_Mill\|John Stuart Mill]]
 
 ---

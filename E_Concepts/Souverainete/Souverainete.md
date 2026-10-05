@@ -18,9 +18,9 @@ contrat social.
 
 ## Voir aussi
 
-- Concepts : [[../Raison_dEtat/Raison_dEtat\|Raison d'État]] · [[../Liberte/Liberte\|Liberté]] · [[../Justice/Justice\|Justice]]
+- Concepts : [[E_Concepts/Raison_dEtat/Raison_dEtat\|Raison d'État]] · [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Justice/Justice\|Justice]]
 - Penseurs : [[C_Philosophes/Jean_Bodin\|Jean Bodin]] · [[C_Philosophes/Machiavel\|Machiavel]]
-- Disciplines : [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 
 ---
 *Créée le : 2026-09-14*

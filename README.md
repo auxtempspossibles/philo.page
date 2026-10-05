@@ -64,10 +64,10 @@ Chaque dossier peut contenir :
 
 | Fichier | Rôle |
 |---|---|
-| [`PLAN.md`](./PLAN.md) | **Entrée. Quoi faire maintenant**, dans quel ordre, critères de sortie, pièges. |
-| [`TODO.md`](./TODO.md) | Source de vérité de l'avancement : phases 0→7, métriques, historique des commits. |
-| [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) | Modèle de fiche penseur + taxonomie des 4 relations (Filiation · Influence · Opposition · Continuité). |
-| [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md) | Modèle de fiche œuvre — à suivre à la lettre. |
+| [PLAN](./PLAN) | **Entrée. Quoi faire maintenant**, dans quel ordre, critères de sortie, pièges. |
+| [TODO](./TODO) | Source de vérité de l'avancement : phases 0→7, métriques, historique des commits. |
+| [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE) | Modèle de fiche penseur + taxonomie des 4 relations (Filiation · Influence · Opposition · Continuité). |
+| [D_Oeuvres/_TEMPLATE](./D_Oeuvres/_TEMPLATE) | Modèle de fiche œuvre — à suivre à la lettre. |
 | [`scripts/verify_links.py`](./scripts/verify_links.py) | Gate avant tout commit. `--bidirectional <dossier>` vérifie les retours des hubs. |
 
 **Vérification systématique** :

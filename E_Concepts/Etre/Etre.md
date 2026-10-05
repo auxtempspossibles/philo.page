@@ -19,8 +19,8 @@ relie à l'Idée, la scolastique en fait l'attribut divin, et Heidegger la réac
 
 ## Voir aussi
 
-- Concepts : [[../Substance_ousia/Substance_ousia\|Substance (ousia)]] · [[../Theorie_des_Formes/Theorie_des_Formes\|Théorie des Formes]] · [[../Verite/Verite\|Vérité]] · [[../Raison/Raison\|Raison]]
-- Disciplines : [[../../B_Disciplines/Metaphysique/Metaphysique\|Métaphysique]]
+- Concepts : [[E_Concepts/Substance_ousia/Substance_ousia\|Substance (ousia)]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes\|Théorie des Formes]] · [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]]
+- Disciplines : [[B_Disciplines/Metaphysique/Metaphysique\|Métaphysique]]
 
 ---
 *Créée le : 2026-09-14*

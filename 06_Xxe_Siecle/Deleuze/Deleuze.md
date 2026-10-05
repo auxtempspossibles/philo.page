@@ -16,4 +16,4 @@ La philosophie de Deleuze est une invitation à penser le devenir plutôt que l'
 
 ## Voir aussi
 
-- Période : [[../periode|XXe siècle]]
+- Période : [[06_Xxe_Siecle/periode]]

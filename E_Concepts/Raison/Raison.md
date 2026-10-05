@@ -21,7 +21,7 @@ La raison est la faculté humaine de penser, juger et raisonner. Elle se déclin
 
 ## Voir aussi
 
-- Concepts : [[../Connaissance/Connaissance\|Connaissance]] · [[../Verite/Verite\|Vérité]] · [[../Dialectique/Dialectique\|Dialectique]]
+- Concepts : [[E_Concepts/Connaissance/Connaissance\|Connaissance]] · [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Dialectique/Dialectique\|Dialectique]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Hegel\|Hegel]] · [[C_Philosophes/Hume\|Hume]] · [[C_Philosophes/Heidegger\|Heidegger]]
 
 ---

@@ -21,8 +21,8 @@ conserve et élève.
 
 ## Voir aussi
 
-- Courants : [[../../05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]] (le moteur) · [[../../05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]]
-- Concepts : [[../Histoire/Histoire\|Histoire]] · [[../Alienation/Alienation\|Aliénation]]
+- Courants : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]] (le moteur) · [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]]
+- Concepts : [[E_Concepts/Histoire/Histoire\|Histoire]] · [[E_Concepts/Alienation/Alienation\|Aliénation]]
 
 ---
 *Créée le : 2026-09-07*

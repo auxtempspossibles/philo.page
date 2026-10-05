@@ -13,13 +13,13 @@ asservir : l'homme adore ou sert sa propre création défigurée.
 
 - [[C_Philosophes/Feuerbach\|Feuerbach]] : l'aliénation **religieuse** — l'homme projette son essence générique (*Gattungswesen*) en Dieu ; « le secret de la théologie, c'est l'anthropologie ».
 - [[C_Philosophes/Karl_Marx\|Marx]] : l'aliénation du **travail** — le travailleur est aliéné par son produit, par le processus et par ses semblables (*Manuscrits de 1844*) ; à libérer par la **praxis**, non par la seule conscience.
-- [[C_Philosophes/Hegel\|Hegel]] : l'Esprit s'extériorise et se retrouve — l'aliénation comme moment surmonté (voir [[../Dialectique/Dialectique\|Dialectique]]).
+- [[C_Philosophes/Hegel\|Hegel]] : l'Esprit s'extériorise et se retrouve — l'aliénation comme moment surmonté (voir [[E_Concepts/Dialectique/Dialectique\|Dialectique]]).
 - **XXe siècle** — [[C_Philosophes/Sartre\|Sartre]] (*Saint Genet*), l'École de Francfort (matérialisme critique) : à développer.
 
 ## Voir aussi
 
-- Courant : [[../../05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]]
-- Concepts : [[../Dialectique/Dialectique\|Dialectique]] · [[../../B_Disciplines/Existentialisme/Existentialisme\|Existentialisme]] (désespoir)
+- Courant : [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]]
+- Concepts : [[E_Concepts/Dialectique/Dialectique\|Dialectique]] · [[B_Disciplines/Existentialisme/Existentialisme\|Existentialisme]] (désespoir)
 
 ---
 *Créée le : 2026-09-07*

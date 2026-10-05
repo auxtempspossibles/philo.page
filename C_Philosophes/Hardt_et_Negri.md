@@ -84,7 +84,7 @@
 - Une question politique centrale traverse toute l'œuvre : quelle démocratie réelle peut émerger d'un pouvoir constituant immanent, sans retomber dans les formes représentatives que la multitude désarticule ? Hardt & Negri ne proposent pas de constitution prête à l'emploi, mais une *orientation* : institution par le commun, désobéissance productive et assemblées globales.
 - Leur lecture de Foucault mérite d'être nuancée : elle radicalise le biopouvoir en le mondialisant, mais elle est aussi contestée pour son optimisme téléologique sur les potentialités libératrices du capitalisme cognitif.
 - À relier à `E_Concepts/Liberte/`, `B_Disciplines/Philosophie_Politique/` et à `C_Philosophes/Karl_Marx.md`.
-- Placés dans le dossier chronologique : [`../07_Contemporain/periode.md`](../07_Contemporain/periode.md).
+- Placés dans le dossier chronologique : [../07_Contemporain/periode](../07_Contemporain/periode).
 
 ---
 *Créée le : 2026-09-08 (Priorité 1 — dossier chronologique XXIe)*

@@ -18,7 +18,7 @@ ce qui résiste au doute) et une **thèse** (rien ne peut être connu avec certi
 
 ## Voir aussi
 
-- Concepts : [[../Verite/Verite\|Vérité]] · [[../Connaissance/Connaissance\|Connaissance]]
+- Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
 - Penseurs : [[C_Philosophes/Montaigne\|Montaigne]] · [[C_Philosophes/Pyrrhon\|Pyrrhon]]
 
 ---

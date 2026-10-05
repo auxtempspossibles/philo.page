@@ -20,7 +20,7 @@ Le Bien est le principe suprême, source de l'être et de la connaissance. Il se
 
 ## Voir aussi
 
-- Concepts : [[../Liberte/Liberte\|Liberté]] · [[../Justice/Justice\|Justice]]
+- Concepts : [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Justice/Justice\|Justice]]
 - Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Aristote\|Aristote]] · [[C_Philosophes/Kant\|Kant]]
 
 ---

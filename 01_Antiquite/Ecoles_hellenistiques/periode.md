@@ -15,10 +15,10 @@
 
 | École | Fondateur | Fiche détaillée | Remède proposé |
 |---|---|---|---|
-| **Stoïcisme** | Zénon de Kition (~334–262) | [C_Philosophes/Zenon_de_Kition.md](../../C_Philosophes/Zenon_de_Kition.md) | Vivre en accord avec la nature ; la vertu suffit |
-| **Épicurisme** | Épicure (341–270) | [C_Philosophes/Epicure.md](../../C_Philosophes/Epicure.md) | Le plaisir tranquille (ataraxie) par la modération et l'atomisme |
-| **Cynisme** | Diogène de Sinope (~412–323) | [C_Philosophes/Diogene_de_Sinope.md](../../C_Philosophes/Diogene_de_Sinope.md) | Vivre selon la nature, rejeter les conventions ; l'ascèse libère |
-| **Scepticisme** | Pyrrhon d'Élis (~360–270) | [C_Philosophes/Pyrrhon.md](../../C_Philosophes/Pyrrhon.md) | Suspendre le jugement (épochè) pour atteindre l'ataraxie |
+| **Stoïcisme** | Zénon de Kition (~334–262) | [C_Philosophes/Zenon_de_Kition.md](../../C_Philosophes/Zenon_de_Kition) | Vivre en accord avec la nature ; la vertu suffit |
+| **Épicurisme** | Épicure (341–270) | [C_Philosophes/Epicure.md](../../C_Philosophes/Epicure) | Le plaisir tranquille (ataraxie) par la modération et l'atomisme |
+| **Cynisme** | Diogène de Sinope (~412–323) | [C_Philosophes/Diogene_de_Sinope.md](../../C_Philosophes/Diogene_de_Sinope) | Vivre selon la nature, rejeter les conventions ; l'ascèse libère |
+| **Scepticisme** | Pyrrhon d'Élis (~360–270) | [C_Philosophes/Pyrrhon.md](../../C_Philosophes/Pyrrhon) | Suspendre le jugement (épochè) pour atteindre l'ataraxie |
 
 ## Tensions et convergences entre écoles
 

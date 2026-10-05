@@ -18,7 +18,7 @@ d'une connaissance nécessaire, que la seule expérience sensible ne peut garant
 
 ## Voir aussi
 
-- Concepts : [[../Tabula_Rasa/Tabula_Rasa\|Tabula rasa]] · [[../Connaissance/Connaissance\|Connaissance]] · [[../Raison/Raison\|Raison]]
+- Concepts : [[E_Concepts/Tabula_Rasa/Tabula_Rasa\|Tabula rasa]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]] · [[E_Concepts/Raison/Raison\|Raison]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Leibniz\|Leibniz]] · [[C_Philosophes/Kant\|Kant]]
 
 ---

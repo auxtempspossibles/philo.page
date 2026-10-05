@@ -18,9 +18,9 @@ devient le premier tribunal du savoir.
 
 ## Voir aussi
 
-- Concepts : [[../Methode/Methode\|Méthode]] · [[../Connaissance/Connaissance\|Connaissance]]
+- Concepts : [[E_Concepts/Methode/Methode\|Méthode]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
 - Penseurs : [[C_Philosophes/Francis_Bacon\|Francis Bacon]] · [[C_Philosophes/Galilee\|Galilée]]
-- Disciplines : [[../../B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
+- Disciplines : [[B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
 
 ---
 *Créée le : 2026-09-14*

@@ -1,8 +1,8 @@
 # TODO — Projet Philo
 
-> **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [`PLAN.md`](./PLAN.md)**
+> **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
-> Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
+> Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
 > Dernière mise à jour : **2026-10-05** (B1 clos — commits `31791cb` + `f3fa1db`)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
@@ -20,10 +20,10 @@
 ## 🎯 Objectif du projet
 
 Constituer une base de connaissances philosophique structurée et **liée entre elle**,
-organisée selon l'arborescence du [`README.md`](./README.md) : chronologie (`01`→`07`),
+organisée selon l'arborescence du [README](./README) : chronologie (`01`→`07`),
 traditions non-occidentales, disciplines, par penseur, par œuvre, par concept.
 
-Chaque fiche suit le modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) et respecte
+Chaque fiche suit le modèle [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE) et respecte
 les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alphabétique).
 
 ---
@@ -52,7 +52,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 ### Points de vigilance
 
 - **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
-- **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 **terminée** : décision = **convertir**, 4 familles committées (`cc933cf`, `1ef2806`, `c6f672d`, `680dac5`) — cf. [`wiki/liaison_plan.md`](./wiki/liaison_plan.md).
+- **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 **terminée** : décision = **convertir**, 4 familles committées (`cc933cf`, `1ef2806`, `c6f672d`, `680dac5`) — cf. [wiki/liaison_plan](./wiki/liaison_plan).
 - **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
 
 ---
@@ -86,7 +86,7 @@ le travail à plus haut rendu, sur du contenu déjà écrit.
 
 - [x] **Axe chronologique** (`071415b`) : **74 fiches** reliées à leur note de période/courant, avec les retours manquants côté notes (Anselme, Ockham, Engels, Nietzsche, Thomas_More) ; 10 mentions nues converties en liens dans `05_XIXe_Siecle/periode.md`, 2 lignes de tableau complétées dans `02_Moyen_Age/periode.md`, 3 liens cassés réparés dans `06_Xxe_Siecle/periode.md` (Derrida, Deleuze, Lacan). **83/83 fiches** ont désormais au moins un lien hub.
 - [x] **Graphe fiche↔fiche** (`6b6cb06`, `f37805d`) : **399 liens** créés — les noms en gras des sections « Liens avec d'autres philosophes » étaient du texte mort (le graphe penseur↔penseur passe de 0 arête à ~390), y compris les noms placés après un séparateur `↔`.
-- [x] **Relations typées** (`c8b151a` pilote 10 fiches, `a45cf1c` + `f342281` généralisation) : **648 lignes** typées sur **83/83 fiches** — Continuité 260 · Influence 167 · Opposition 123 · Filiation 98. Taxonomie et format documentés dans [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
+- [x] **Relations typées** (`c8b151a` pilote 10 fiches, `a45cf1c` + `f342281` généralisation) : **648 lignes** typées sur **83/83 fiches** — Continuité 260 · Influence 167 · Opposition 123 · Filiation 98. Taxonomie et format documentés dans [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
 - [x] **Métrique** : **561 liens sortants** (concepts 54 · disciplines 25 · périodes/courants 96 · fiches 386) ; **aucune fiche sous 2 liens sortants** ; bidirectionnalité des hubs vérifiée à 100 % (0 cible cassée, 0 auto-lien, 0 fuite LLM, 0 lien `[[wiki/`).
 - **Limite assumée, à lever en Phase 2** : un lien concept/discipline n'est posé que si le hub cite le penseur — **39/83 fiches** en ont un. Le reste (46 fiches) n'a qu'un lien de période/courant : c'est le vivier des 7 fiches-matières à créer.
 - **Règle** : un lien = bidirectionnel pour les hubs (concepts, disciplines, périodes). **Entre penseurs, l'asymétrie est assumée** (décision utilisateur du 2026-09-11) : une relation d'influence ou de réception n'a pas toujours de contrepartie chez l'autre, et l'inventer serait écrire de l'histoire fausse.
@@ -109,7 +109,7 @@ nouveau penseur créé) :
 
 ### Phase 3 — Œuvres fondatrices (lancer `D_Oeuvres/`) ✅ FAIT
 
-**Le moule est prêt : [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md)**, et un exemple
+**Le moule est prêt : [D_Oeuvres/_TEMPLATE](./D_Oeuvres/_TEMPLATE)**, et un exemple
 complet existe : [`D_Oeuvres/Meditations_Descartes/`](./D_Oeuvres/Meditations_Descartes/) — **le
 suivre à la lettre**, pas d'invention de structure.
 
@@ -176,7 +176,7 @@ Etre_et_Temps (Heidegger), Structure_Revolutions_Scientifiques (Kuhn).
 Le wiki Karpathy n'est pas un intrus : contenu philo réel (Socrate, Platon, Kant, Fichte, Anselme,
 Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, eudaimonia, Tathandlung…).
 
-- [x] Décision tracée : conversion (option a) — cf. [`wiki/liaison_plan.md`](./wiki/liaison_plan.md)
+- [x] Décision tracée : conversion (option a) — cf. [wiki/liaison_plan](./wiki/liaison_plan)
 - [x] ~25 concepts wiki convertis en fiches `E_Concepts/` (nommage sans accents), liens bidirectionnels vers les fiches penseurs ; entités wiki sans fiche penseur (Xénophon, Abélard, Antisthène, Sophistes, Mort de Socrate) NON traitées (création de fiches penseurs = tâche séparée)
 - Commits : familles **B** aristotélicienne (`cc933cf`), **A** socratique (`1ef2806`), **C** médiévale (`c6f672d`), **D** allemande (`680dac5`) — 25 fiches, 35 lignes de retour, plus la clôture (`TODO` + `liaison_plan`).
 
@@ -198,7 +198,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - **[P3] Profondeur hétérogène** ✅ **Batch 2 fait** (`8d75dd4`) — 10 fiches enrichies (Anselme 57→85, Antisthene 54→86, Camus 54→95, Rousseau 54→123, Morton 54→84, Butler 55→96, Bostrom 55→94, Thomas_Aquin 55→88, Latour 56→102, Valla 56→83) ; liens cassés nettoyés, `verify_links.py` → 0. Restent ~29 fiches entre 54-79 lignes à traiter en batches suivants.
 - **[P3] Batch 3** ✅ **FAIT** — 29 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) ; liens cassés corrigés (Kropotkine, Savonarole, Philologie, Rhétorique, Economie_Politique, Epistémologie accent, Plotin ../../) ; `verify_links.py` → 0 lien cassé. Toutes les fiches ≥ 85 lignes.
 
-#### Priorités ouvertes (détaillées et chiffrées dans [`PLAN.md`](./PLAN.md) §2 et §5)
+#### Priorités ouvertes (détaillées et chiffrées dans [PLAN](./PLAN) §2 et §5)
 
 - ~~**[P0] Commiter les 7 fichiers du 30/09**~~ ✅ FAIT (`6242b6a` + `.gitignore` `295c1ee`) — `PLAN.md` §1.
 - ~~**[P1] Refermer le maillage des 3 courants neufs**~~ ✅ FAIT (`31791cb` B1.a + `f3fa1db` B1.b) — Lyotard/Bauman ≥ 85 lignes avec `## Hubs` ; 6 retours discipline→penseur posés.
@@ -224,7 +224,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 ## 🧭 Conventions (rappel)
 
-- **Fiches** : modèle [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) — les quatre types de relations entre penseurs (Filiation · Influence · Opposition · Continuité) y sont documentés.
+- **Fiches** : modèle [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE) — les quatre types de relations entre penseurs (Filiation · Influence · Opposition · Continuité) y sont documentés.
 - **Dossiers** : camelCase / `_`, **pas d'accents**, ordre alphabétique (sauf README).
 - **Chaque fiche créée** : liens bidirectionnels dès la création (pas de fiches isolées).
 - Ce `TODO.md` est mis à jour à chaque coche + ligne « Dernière mise à jour » en tête.

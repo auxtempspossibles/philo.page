@@ -46,9 +46,9 @@ Le passage de l'un à l'autre marque l'évolution de la pensée vers une totalit
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Johann Gottlieb Fichte** | 1762–1814 | [C_Philosophes/Fichte.md](../C_Philosophes/Fichte.md) | **Idéalisme subjectif** : Le "Moi" est l'acte originaire qui pose le monde. La liberté est la base de toute réalité. |
-| **Friedrich Wilhelm Joseph Schelling** | 1775–1854 | [C_Philosophes/Schelling.md](../C_Philosophes/Schelling.md) | **Idéalisme de l'Identité** : La Nature et l'Esprit sont une seule et même force. La philosophie de la Nature est le miroir de l'Esprit. |
-| **Georg Wilhelm Friedrich Hegel** | 1770–1831 | [C_Philosophes/Hegel.md](../C_Philosophes/Hegel.md) | **Idéalisme absolu** : L'Esprit se déploie dans l'histoire. La réalité est le processus de la Raison qui se reconnaît elle-même. |
+| **Johann Gottlieb Fichte** | 1762–1814 | [C_Philosophes/Fichte.md](../C_Philosophes/Fichte) | **Idéalisme subjectif** : Le "Moi" est l'acte originaire qui pose le monde. La liberté est la base de toute réalité. |
+| **Friedrich Wilhelm Joseph Schelling** | 1775–1854 | [C_Philosophes/Schelling.md](../C_Philosophes/Schelling) | **Idéalisme de l'Identité** : La Nature et l'Esprit sont une seule et même force. La philosophie de la Nature est le miroir de l'Esprit. |
+| **Georg Wilhelm Friedrich Hegel** | 1770–1831 | [C_Philosophes/Hegel.md](../C_Philosophes/Hegel) | **Idéalisme absolu** : L'Esprit se déploie dans l'histoire. La réalité est le processus de la Raison qui se reconnaît elle-même. |
 
 ### Le moteur : La Dialectique
 
@@ -70,8 +70,8 @@ Le positivisme est la doctrine selon laquelle la science **positive** (empirique
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Auguste Comte** | 1798–1857 | [C_Philosophes/Comte.md](../C_Philosophes/Comte.md) | Loi des trois états ; sociologie ; religion de l'Humanité |
-| **Hippolyte Taine** | 1828–1893 | [C_Philosophes/Taine.md](../C_Philosophes/Taine.md) | Histoire positiviste ; race-milieu-moment ; critique d'art |
+| **Auguste Comte** | 1798–1857 | [C_Philosophes/Comte.md](../C_Philosophes/Comte) | Loi des trois états ; sociologie ; religion de l'Humanité |
+| **Hippolyte Taine** | 1828–1893 | [C_Philosophes/Taine.md](../C_Philosophes/Taine) | Histoire positiviste ; race-milieu-moment ; critique d'art |
 | **Ernest Renan** | 1823–1892 | (cf. *Vie de Jésus*) | Science des religions ; positivisme spiritualiste |
 | **Herbert Spencer** | 1820–1903 | — | Évolutionnisme philosophique ; darwinisme social |
 
@@ -91,7 +91,7 @@ L'utilitarisme fait du **plaisir** (ou de l'absence de douleur) le critère mora
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **John Stuart Mill** | 1806–1873 | [C_Philosophes/John_Stuart_Mill.md](../C_Philosophes/John_Stuart_Mill.md) | *Utilitarisme* ; *De la liberté* ; *La servitude des femmes* ; qualité des plaisirs |
+| **John Stuart Mill** | 1806–1873 | [C_Philosophes/John_Stuart_Mill.md](../C_Philosophes/John_Stuart_Mill) | *Utilitarisme* ; *De la liberté* ; *La servitude des femmes* ; qualité des plaisirs |
 
 ## IV — Le matérialisme et le socialisme (1840–1900)
 
@@ -107,11 +107,11 @@ Le XIXe siècle voit l'émergence du **socialisme** comme philosophie politique 
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Ludwig Feuerbach** | 1804–1872 | [C_Philosophes/Feuerbach.md](../C_Philosophes/Feuerbach.md) | *L'Essence du christianisme* ; matérialisme naturaliste ; critique de Hegel |
-| **Pierre-Joseph Proudhon** | 1809–1865 | [C_Philosophes/Proudhon.md](../C_Philosophes/Proudhon.md) | *Qu'est-ce que la propriété ?* ; mutuellisme ; « la propriété, c'est le vol » |
-| **Karl Marx** | 1818–1883 | [C_Philosophes/Karl_Marx.md](../C_Philosophes/Karl_Marx.md) | *Le Capital* ; matérialisme historique ; critique de l'économie politique |
-| **Friedrich Engels** | 1820–1895 | [`C_Philosophes/Friedrich_Engels.md`](../C_Philosophes/Friedrich_Engels.md) | *Anti-Dühring* ; *Socialisme utopique et socialisme scientifique* |
-| **Mikhail Bakounine** | 1814–1876 | [C_Philosophes/Mikhail_Bakunin.md](../C_Philosophes/Mikhail_Bakunin.md) | Anarchisme ; opposition à Marx dans l'AIT |
+| **Ludwig Feuerbach** | 1804–1872 | [C_Philosophes/Feuerbach.md](../C_Philosophes/Feuerbach) | *L'Essence du christianisme* ; matérialisme naturaliste ; critique de Hegel |
+| **Pierre-Joseph Proudhon** | 1809–1865 | [C_Philosophes/Proudhon.md](../C_Philosophes/Proudhon) | *Qu'est-ce que la propriété ?* ; mutuellisme ; « la propriété, c'est le vol » |
+| **Karl Marx** | 1818–1883 | [C_Philosophes/Karl_Marx.md](../C_Philosophes/Karl_Marx) | *Le Capital* ; matérialisme historique ; critique de l'économie politique |
+| **Friedrich Engels** | 1820–1895 | [C_Philosophes/Friedrich_Engels](../C_Philosophes/Friedrich_Engels) | *Anti-Dühring* ; *Socialisme utopique et socialisme scientifique* |
+| **Mikhail Bakounine** | 1814–1876 | [C_Philosophes/Mikhail_Bakunin.md](../C_Philosophes/Mikhail_Bakunin) | Anarchisme ; opposition à Marx dans l'AIT |
 
 ## V — Le pessimisme (Schopenhauer)
 
@@ -121,7 +121,7 @@ Schopenhauer est **à part** : c'est un **anti-hégélien**, un lecteur de Boudd
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Arthur Schopenhauer** | 1788–1860 | [C_Philosophes/Schopenhauer.md](../C_Philosophes/Schopenhauer.md) | *Le Monde comme volonté et comme représentation* ; pessimisme ; influence sur Wagner, Nietzsche, Freud |
+| **Arthur Schopenhauer** | 1788–1860 | [C_Philosophes/Schopenhauer.md](../C_Philosophes/Schopenhauer) | *Le Monde comme volonté et comme représentation* ; pessimisme ; influence sur Wagner, Nietzsche, Freud |
 
 ## VI — L'existentialisme (pré- XXe siècle)
 
@@ -131,7 +131,7 @@ Kierkegaard est l'**inventeur** de l'existentialisme (avant Sartre, Heidegger). 
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Søren Kierkegaard** | 1813–1855 | [C_Philosophes/Soren_Kierkegaard.md](../C_Philosophes/Soren_Kierkegaard.md) | *Ou bien… ou bien* ; *Crainte et tremblement* ; *Le concept d'angoisse* ; saut |
+| **Søren Kierkegaard** | 1813–1855 | [C_Philosophes/Soren_Kierkegaard.md](../C_Philosophes/Soren_Kierkegaard) | *Ou bien… ou bien* ; *Crainte et tremblement* ; *Le concept d'angoisse* ; saut |
 
 ## VII — Libéralisme politique et philosophie de la démocratie
 
@@ -141,7 +141,7 @@ Le XIXe siècle voit la **philosophie politique** confrontée à la **démocrati
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Alexis de Tocqueville** | 1805–1859 | [C_Philosophes/Tocqueville.md](../C_Philosophes/Tocqueville.md) | *De la démocratie en Amérique* ; *L'Ancien Régime et la Révolution* ; tyrannie de la majorité |
+| **Alexis de Tocqueville** | 1805–1859 | [C_Philosophes/Tocqueville.md](../C_Philosophes/Tocqueville) | *De la démocratie en Amérique* ; *L'Ancien Régime et la Révolution* ; tyrannie de la majorité |
 
 ## VIII — La transition vers le XXe siècle (Brentano)
 
@@ -151,11 +151,11 @@ Le XIXe siècle voit la **philosophie politique** confrontée à la **démocrati
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Franz Brentano** | 1838–1917 | [C_Philosophes/Brentano.md](../C_Philosophes/Brentano.md) | *Psychologie du point de vue empirique* ; intentionnalité ; maître de Husserl, Meinong, Freud, Twardowski |
+| **Franz Brentano** | 1838–1917 | [C_Philosophes/Brentano.md](../C_Philosophes/Brentano) | *Psychologie du point de vue empirique* ; intentionnalité ; maître de Husserl, Meinong, Freud, Twardowski |
 
 ## Avant / Après
 
-- **Avant :** Modernité ([`../04_Modernite/periode.md`](../04_Modernite/periode.md)). Le XIXe siècle hérite de Kant (subjectivité), de la Révolution française (liberté, égalité), de la révolution industrielle (technique), de Darwin (évolution).
+- **Avant :** Modernité ([../04_Modernite/periode](../04_Modernite/periode)). Le XIXe siècle hérite de Kant (subjectivité), de la Révolution française (liberté, égalité), de la révolution industrielle (technique), de Darwin (évolution).
 - **Après :** XXe siècle — Phénoménologie, existentialisme, philosophie analytique, structuralisme ([`../06_Xxe_Siecle/`](../06_Xxe_Siecle/)). Le XIXe fournit le matériau critique ([[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Nietzsche|Nietzsche]], [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]], [[C_Philosophes/Brentano|Brentano]]).
 
 ## Les grandes ruptures
@@ -170,26 +170,26 @@ Le XIXe siècle voit la **philosophie politique** confrontée à la **démocrati
 
 ## À compléter
 
-- [x] Fiche Friedrich Engels — [`C_Philosophes/Friedrich_Engels.md`](../C_Philosophes/Friedrich_Engels.md)
-- [x] Fiche Saint-Simon — [`C_Philosophes/Saint_Simon.md`](../C_Philosophes/Saint_Simon.md)
-- [x] Fiche Charles Fourier — [`C_Philosophes/Charles_Fourier.md`](../C_Philosophes/Charles_Fourier.md)
+- [x] Fiche Friedrich Engels — [C_Philosophes/Friedrich_Engels](../C_Philosophes/Friedrich_Engels)
+- [x] Fiche Saint-Simon — [C_Philosophes/Saint_Simon](../C_Philosophes/Saint_Simon)
+- [x] Fiche Charles Fourier — [C_Philosophes/Charles_Fourier](../C_Philosophes/Charles_Fourier)
 - [x] Fiche John Stuart Mill (fiche manquante — à créer)
-- [x] Fiche Robert Owen — [`C_Philosophes/Robert_Owen.md`](../C_Philosophes/Robert_Owen.md)
+- [x] Fiche Robert Owen — [C_Philosophes/Robert_Owen](../C_Philosophes/Robert_Owen)
 - [ ] Fiche Auguste Rodin (n'est pas philosophe) — à éviter
-- [x] Fiche William James (1842-1910) (transition XIXe-XXe, pragmatisme) — [`C_Philosophes/William_James.md`](../C_Philosophes/William_James.md)
-- [x] Fiche Charles Sanders Peirce (1839-1914) (pragmatisme) — [`C_Philosophes/Charles_Sanders_Peirce.md`](../C_Philosophes/Charles_Sanders_Peirce.md)
-- [x] Fiche Herbert Spencer (1820-1903) — [`C_Philosophes/Herbert_Spencer.md`](../C_Philosophes/Herbert_Spencer.md)
-- [x] Fiche Ernest Renan (1823-1892) — [`C_Philosophes/Ernest_Renan.md`](../C_Philosophes/Ernest_Renan.md)
-- [x] Fiche Charles Renouvier (1815-1903) (philosophie française) — [`C_Philosophes/Charles_Renouvier.md`](../C_Philosophes/Charles_Renouvier.md)
-- [x] Fiche Vladimir Soloviev (1853-1900) (philosophie russe) — [`C_Philosophes/Vladimir_Soloviev.md`](../C_Philosophes/Vladimir_Soloviev.md)
+- [x] Fiche William James (1842-1910) (transition XIXe-XXe, pragmatisme) — [C_Philosophes/William_James](../C_Philosophes/William_James)
+- [x] Fiche Charles Sanders Peirce (1839-1914) (pragmatisme) — [C_Philosophes/Charles_Sanders_Peirce](../C_Philosophes/Charles_Sanders_Peirce)
+- [x] Fiche Herbert Spencer (1820-1903) — [C_Philosophes/Herbert_Spencer](../C_Philosophes/Herbert_Spencer)
+- [x] Fiche Ernest Renan (1823-1892) — [C_Philosophes/Ernest_Renan](../C_Philosophes/Ernest_Renan)
+- [x] Fiche Charles Renouvier (1815-1903) (philosophie française) — [C_Philosophes/Charles_Renouvier](../C_Philosophes/Charles_Renouvier)
+- [x] Fiche Vladimir Soloviev (1853-1900) (philosophie russe) — [C_Philosophes/Vladimir_Soloviev](../C_Philosophes/Vladimir_Soloviev)
 - [x] Lien vers [`B_Disciplines/Philosophie_Politique/`](../B_Disciplines/Philosophie_Politique/) — Marx, Tocqueville
 - [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/) — Kierkegaard
 - [x] Lien vers [`E_Concepts/Histoire/`](../E_Concepts/Histoire/) — concept central du XIXe
 - [x] Lien vers [`E_Concepts/Dialectique/`](../E_Concepts/Dialectique/) — Hegel, Marx
 - [x] Lien vers [`E_Concepts/Alienation/`](../E_Concepts/Alienation/) — Marx, Hegel
 - [x] Lien vers [`E_Concepts/Progres/`](../E_Concepts/Progres/) — Comte, Mill, Spencer
-- [x] Fiche Thomas Hill Green (néo-hégélien) (+ lien [[05_XIXe_Siecle/Idealisme/Idealisme|idéalisme britannique]]) — [`C_Philosophes/Thomas_Hill_Green.md`](../C_Philosophes/Thomas_Hill_Green.md)
-- [x] Fiche Mikhail Bakounine — [`C_Philosophes/Mikhail_Bakunin.md`](../C_Philosophes/Mikhail_Bakunin.md) + lien §IV + checklist
+- [x] Fiche Thomas Hill Green (néo-hégélien) (+ lien [[05_XIXe_Siecle/Idealisme/Idealisme|idéalisme britannique]]) — [C_Philosophes/Thomas_Hill_Green](../C_Philosophes/Thomas_Hill_Green)
+- [x] Fiche Mikhail Bakounine — [C_Philosophes/Mikhail_Bakunin](../C_Philosophes/Mikhail_Bakunin) + lien §IV + checklist
 
 ---
 *Créée le : 2026-09-06*

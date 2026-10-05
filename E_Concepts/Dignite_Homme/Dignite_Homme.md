@@ -18,7 +18,7 @@ contre les hiérarchies médiévales figées.
 ## Voir aussi
 
 - Penseurs : [[C_Philosophes/Petrarque\|Pétrarque]] · [[C_Philosophes/Montaigne\|Montaigne]]
-- Période : [[../../03_Renaissance/Humanisme/Humanisme\|Humanisme (courant)]]
+- Période : [[03_Renaissance/Humanisme/Humanisme\|Humanisme (courant)]]
 
 ---
 *Créée le : 2026-09-14*

@@ -20,7 +20,7 @@ fichtéen.
 
 ## Voir aussi
 
-- Concepts : [[../Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]] · [[../Tathandlung/Tathandlung\|Tathandlung]]
+- Concepts : [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]] · [[E_Concepts/Tathandlung/Tathandlung\|Tathandlung]]
 
 ---
 *Créée le : 2026-09-11*

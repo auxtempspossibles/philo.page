@@ -35,7 +35,7 @@ En dessous de l'Âme : la **matière**, privation de forme, « bout de la chaîn
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Ammonios Saccas** | v. 175–242 | — (précurseur) | Fondateur du néoplatonisme à Alexandrie |
-| **Plotin** | 205–270 | [C_Philosophes/Plotin.md](../../C_Philosophes/Plotin.md) | Fondateur ; doctrine des trois hypostases ; *Ennéades* |
+| **Plotin** | 205–270 | [C_Philosophes/Plotin.md](../../C_Philosophes/Plotin) | Fondateur ; doctrine des trois hypostases ; *Ennéades* |
 | **Porphyre** | 234–v. 305 | — | Éditeur des *Ennéades* ; *Sentences* ; critique du christianisme |
 | **Jamblique** | v. 245–325 | — | Développe la **théurgie** comme méthode de remontée |
 | **Proclus** | 412–485 | — | Apogée spéculative ; *Éléments de théologie* |
@@ -45,14 +45,14 @@ En dessous de l'Âme : la **matière**, privation de forme, « bout de la chaîn
 
 Le néoplatonisme est le **pont** entre la philosophie antique et les trois grandes religions monothéistes :
 
-- **Christianisme** : Augustin d'Hippone (cf. [`../../C_Philosophes/Augustin_d_Hippone.md`](../../C_Philosophes/Augustin_d_Hippone.md)) lit Plotin et le convertit en théologie trinitaire. Augustin est le pont direct vers le Moyen Âge (cf. [`../../02_Moyen_Age/periode.md`](../../02_Moyen_Age/periode.md)).
+- **Christianisme** : Augustin d'Hippone (cf. [../../C_Philosophes/Augustin_d_Hippone](../../C_Philosophes/Augustin_d_Hippone)) lit Plotin et le convertit en théologie trinitaire. Augustin est le pont direct vers le Moyen Âge (cf. [../../02_Moyen_Age/periode](../../02_Moyen_Age/periode)).
 - **Islam** : Al-Farabi, Avicenne, Algazel dialoguent avec le néoplatonisme (le « Plotin arabe » — la *Théologie d'Aristote*, œuvre pseudo-aristotélicienne composée de paraphrases des *Ennéades* de Plotin).
 - **Judaïsme** : Philon d'Alexandrie avait déjà amorcé la synthèse ; Maïmonide la poursuit.
 
 ## Avant / Après
 
 - **Avant :** écoles hellénistiques (stoïcisme, épicurisme, cynisme, scepticisme) ([`../Ecoles_hellenistiques/`](../Ecoles_hellenistiques/)) — la philosophie comme thérapie de l'âme.
-- **Après :** Moyen Âge — Patristique et Scolastique ([`../../02_Moyen_Age/periode.md`](../../02_Moyen_Age/periode.md)). Augustin ([`../../C_Philosophes/Augustin_d_Hippone.md`](../../C_Philosophes/Augustin_d_Hippone.md)) est déjà dans `C_Philosophes/`.
+- **Après :** Moyen Âge — Patristique et Scolastique ([../../02_Moyen_Age/periode](../../02_Moyen_Age/periode)). Augustin ([../../C_Philosophes/Augustin_d_Hippone](../../C_Philosophes/Augustin_d_Hippone)) est déjà dans `C_Philosophes/`.
 
 ## À compléter
 

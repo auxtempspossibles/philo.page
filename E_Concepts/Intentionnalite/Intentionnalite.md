@@ -18,9 +18,9 @@ monde.
 
 ## Voir aussi
 
-- Concepts : [[../Etre/Etre\|Être]] · [[../Verite/Verite\|Vérité]]
+- Concepts : [[E_Concepts/Etre/Etre\|Être]] · [[E_Concepts/Verite/Verite\|Vérité]]
 - Penseurs : [[C_Philosophes/Husserl\|Husserl]] · [[C_Philosophes/Brentano\|Brentano]] · [[C_Philosophes/Merleau-Ponty\|Merleau-Ponty]]
-- Disciplines : [[../../B_Disciplines/Phenomenologie/Phenomenologie\|Phénoménologie]]
+- Disciplines : [[B_Disciplines/Phenomenologie/Phenomenologie\|Phénoménologie]]
 
 ---
 *Créée le : 2026-09-14*

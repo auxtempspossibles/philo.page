@@ -32,8 +32,8 @@ ma connaissance atteint-elle le réel, s'arrêtant parfois à l'apparence ?
 
 ## Voir aussi
 
-- Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]]
-- Concepts : [[../../E_Concepts/Maieutique/Maieutique|Maïutique]] · [[../../E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[../../E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[../../E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[../../E_Concepts/Dialectique/Dialectique|Dialectique]] · [[../../E_Concepts/Progres/Progres|Progrès]]
+- Périodes : [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]]
+- Concepts : [[E_Concepts/Maieutique/Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Question_socratique/Question_socratique]] · [[E_Concepts/Examen_de_vie/Examen_de_vie]] · [[E_Concepts/Dialectique/Dialectique]] · [[E_Concepts/Progres/Progres]]
 
 ---
 *Créée le : 2026-09-12*

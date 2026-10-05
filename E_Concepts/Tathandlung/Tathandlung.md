@@ -19,7 +19,7 @@ le sujet est pure activité — et constitue le moteur dynamique de l'idéalisme
 
 ## Voir aussi
 
-- Concepts : [[../Das_absolute_Ich/Das_absolute_Ich\|Das_absolute_Ich]] · [[../Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]]
+- Concepts : [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich\|Das_absolute_Ich]] · [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]]
 
 ---
 *Créée le : 2026-09-11*

@@ -32,11 +32,11 @@ Le rationalisme moderne s'appuie sur les mathématiques (Descartes, Spinoza) et 
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **René Descartes** | 1596–1650 | [C_Philosophes/Descartes.md](../C_Philosophes/Descartes.md) | *Cogito* ; doute méthodique ; dualisme ; *Méditations* |
-| **Blaise Pascal** | 1623–1662 | [C_Philosophes/Pascal.md](../C_Philosophes/Pascal.md) | *Pensées* ; pari de Pascal ; jansénisme ; esprit de géométrie / de finesse |
-| **Baruch Spinoza** | 1632–1677 | [C_Philosophes/Spinoza.md](../C_Philosophes/Spinoza.md) | *Éthique* ; Dieu *sive Natura* ; panthéisme ; parallélisme |
-| **Nicolas Malebranche** | 1638–1715 | [C_Philosophes/Malebranche.md](../C_Philosophes/Malebranche.md) | *Recherche de la vérité* ; « voir en Dieu » ; occasionnalisme |
-| **Gottfried Wilhelm Leibniz** | 1646–1716 | [C_Philosophes/Leibniz.md](../C_Philosophes/Leibniz.md) | Monadologie ; raison suffisante ; harmonie préétablie ; *Théodicée* |
+| **René Descartes** | 1596–1650 | [C_Philosophes/Descartes.md](../C_Philosophes/Descartes) | *Cogito* ; doute méthodique ; dualisme ; *Méditations* |
+| **Blaise Pascal** | 1623–1662 | [C_Philosophes/Pascal.md](../C_Philosophes/Pascal) | *Pensées* ; pari de Pascal ; jansénisme ; esprit de géométrie / de finesse |
+| **Baruch Spinoza** | 1632–1677 | [C_Philosophes/Spinoza.md](../C_Philosophes/Spinoza) | *Éthique* ; Dieu *sive Natura* ; panthéisme ; parallélisme |
+| **Nicolas Malebranche** | 1638–1715 | [C_Philosophes/Malebranche.md](../C_Philosophes/Malebranche) | *Recherche de la vérité* ; « voir en Dieu » ; occasionnalisme |
+| **Gottfried Wilhelm Leibniz** | 1646–1716 | [C_Philosophes/Leibniz.md](../C_Philosophes/Leibniz) | Monadologie ; raison suffisante ; harmonie préétablie ; *Théodicée* |
 
 ### Le débat central : les idées innées
 
@@ -54,11 +54,11 @@ L'empirisme est la doctrine philosophique de l'**expérience** comme source uniq
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Thomas Hobbes** | 1588–1679 | [C_Philosophes/Thomas_Hobbes.md](../C_Philosophes/Thomas_Hobbes.md) | *Léviathan* ; matérialisme ; état de nature ; droit naturel |
-| **John Locke** | 1632–1704 | [C_Philosophes/John_Locke.md](../C_Philosophes/John_Locke.md) | *Essai sur l'entendement humain* ; tabula rasa ; tolérance ; droits naturels |
-| **George Berkeley** | 1685–1753 | [C_Philosophes/George_Berkeley.md](../C_Philosophes/George_Berkeley.md) | *esse est percipi* ; immatérialisme ; idéalisme subjectif |
-| **David Hume** | 1711–1776 | [C_Philosophes/Hume.md](../C_Philosophes/Hume.md) | *Enquête sur l'entendement humain* ; scepticisme empirique ; problème de la causalité |
-| **Étienne Bonnot de Condillac** | 1714–1780 | [C_Philosophes/Condillac.md](../C_Philosophes/Condillac.md) | *Essai sur l'origine des connaissances humaines* ; sensation transformée ; statue |
+| **Thomas Hobbes** | 1588–1679 | [C_Philosophes/Thomas_Hobbes.md](../C_Philosophes/Thomas_Hobbes) | *Léviathan* ; matérialisme ; état de nature ; droit naturel |
+| **John Locke** | 1632–1704 | [C_Philosophes/John_Locke.md](../C_Philosophes/John_Locke) | *Essai sur l'entendement humain* ; tabula rasa ; tolérance ; droits naturels |
+| **George Berkeley** | 1685–1753 | [C_Philosophes/George_Berkeley.md](../C_Philosophes/George_Berkeley) | *esse est percipi* ; immatérialisme ; idéalisme subjectif |
+| **David Hume** | 1711–1776 | [C_Philosophes/Hume.md](../C_Philosophes/Hume) | *Enquête sur l'entendement humain* ; scepticisme empirique ; problème de la causalité |
+| **Étienne Bonnot de Condillac** | 1714–1780 | [C_Philosophes/Condillac.md](../C_Philosophes/Condillac) | *Essai sur l'origine des connaissances humaines* ; sensation transformée ; statue |
 
 ### Le problème de la causalité
 
@@ -77,13 +77,13 @@ Les Lumières sont un **mouvement européen** (France, Angleterre, Écosse, Alle
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Montesquieu** | 1689–1755 | [C_Philosophes/Montesquieu.md](../C_Philosophes/Montesquieu.md) | *De l'esprit des lois* ; séparation des pouvoirs ; typologie des gouvernements |
-| **Voltaire** | 1694–1778 | [C_Philosophes/Voltaire.md](../C_Philosophes/Voltaire.md) | Tolérance ; *Candide* ; critique de l'Église ; droit naturel |
-| **Denis Diderot** | 1713–1784 | [C_Philosophes/Diderot.md](../C_Philosophes/Diderot.md) | *Encyclopédie* ; matérialisme ; esthétique ; *Le Neveu de Rameau* |
-| **Jean d'Alembert** | 1717–1783 | [C_Philosophes/D_Alembert.md](../C_Philosophes/D_Alembert.md) | *Discours préliminaire* de l'*Encyclopédie* ; mathématicien ; mécanicien |
-| **Claude Adrien Helvétius** | 1715–1771 | [C_Philosophes/Helvetius.md](../C_Philosophes/Helvetius.md) | *De l'Esprit* ; utilitarisme ; égalité des intelligences ; éducation |
-| **Jean-Jacques Rousseau** | 1712–1778 | [C_Philosophes/Jean_Jacques_Rousseau.md](../C_Philosophes/Jean_Jacques_Rousseau.md) | *Du contrat social* ; *Émile* ; *Discours sur l'inégalité* ; bon sauvage |
-| **Giambattista Vico** | 1668–1744 | [C_Philosophes/Vico.md](../C_Philosophes/Vico.md) | *Science nouvelle* ; philosophie de l'histoire ; *verum factum* ; autocroissance |
+| **Montesquieu** | 1689–1755 | [C_Philosophes/Montesquieu.md](../C_Philosophes/Montesquieu) | *De l'esprit des lois* ; séparation des pouvoirs ; typologie des gouvernements |
+| **Voltaire** | 1694–1778 | [C_Philosophes/Voltaire.md](../C_Philosophes/Voltaire) | Tolérance ; *Candide* ; critique de l'Église ; droit naturel |
+| **Denis Diderot** | 1713–1784 | [C_Philosophes/Diderot.md](../C_Philosophes/Diderot) | *Encyclopédie* ; matérialisme ; esthétique ; *Le Neveu de Rameau* |
+| **Jean d'Alembert** | 1717–1783 | [C_Philosophes/D_Alembert.md](../C_Philosophes/D_Alembert) | *Discours préliminaire* de l'*Encyclopédie* ; mathématicien ; mécanicien |
+| **Claude Adrien Helvétius** | 1715–1771 | [C_Philosophes/Helvetius.md](../C_Philosophes/Helvetius) | *De l'Esprit* ; utilitarisme ; égalité des intelligences ; éducation |
+| **Jean-Jacques Rousseau** | 1712–1778 | [C_Philosophes/Jean_Jacques_Rousseau.md](../C_Philosophes/Jean_Jacques_Rousseau) | *Du contrat social* ; *Émile* ; *Discours sur l'inégalité* ; bon sauvage |
+| **Giambattista Vico** | 1668–1744 | [C_Philosophes/Vico.md](../C_Philosophes/Vico) | *Science nouvelle* ; philosophie de l'histoire ; *verum factum* ; autocroissance |
 
 ### Le conflit central des Lumières
 
@@ -99,16 +99,16 @@ Les Lumières sont un **mouvement européen** (France, Angleterre, Écosse, Alle
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Emmanuel Kant** | 1724–1804 | [C_Philosophes/Kant.md](../C_Philosophes/Kant.md) | *Critique de la raison pure* ; jugements synthétiques a priori ; impératif catégorique |
+| **Emmanuel Kant** | 1724–1804 | [C_Philosophes/Kant.md](../C_Philosophes/Kant) | *Critique de la raison pure* ; jugements synthétiques a priori ; impératif catégorique |
 
 ## Avant / Après
 
-- **Avant :** Renaissance ([`../03_Renaissance/periode.md`](../03_Renaissance/periode.md)). La modernité hérite de la Renaissance :
+- **Avant :** Renaissance ([../03_Renaissance/periode](../03_Renaissance/periode)). La modernité hérite de la Renaissance :
   - la **méthode** (Galilée, Bacon) → Descartes ;
   - la **dignité de l'homme** (Pic) → les droits naturels (Locke) ;
   - la **liberté de conscience** (Érasme, Montaigne) → la tolérance (Bayle, Locke, Voltaire) ;
   - la **séparation Église/État** (Machiavel, Cues) → laïcité.
-- **Après :** XIXe siècle — Idéalisme ([`../05_XIXe_Siecle/periode.md`](../05_XIXe_Siecle/periode.md)). Kant ouvre la voie à l'idéalisme allemand (Fichte, Schelling, Hegel) qui réagit à la fois au rationalisme et à l'empirisme. Fiches détaillées déjà en place : Hegel, Fichte, Schelling, Comte, John Stuart Mill, Tocqueville, Feuerbach, Proudhon, Taine, Brentano. Fiches préexistantes référencées : Marx, Nietzsche, Kierkegaard, Schopenhauer.
+- **Après :** XIXe siècle — Idéalisme ([../05_XIXe_Siecle/periode](../05_XIXe_Siecle/periode)). Kant ouvre la voie à l'idéalisme allemand (Fichte, Schelling, Hegel) qui réagit à la fois au rationalisme et à l'empirisme. Fiches détaillées déjà en place : Hegel, Fichte, Schelling, Comte, John Stuart Mill, Tocqueville, Feuerbach, Proudhon, Taine, Brentano. Fiches préexistantes référencées : Marx, Nietzsche, Kierkegaard, Schopenhauer.
 
 ## Les grandes ruptures
 

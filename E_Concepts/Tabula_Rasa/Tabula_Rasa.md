@@ -18,9 +18,9 @@ et fait de l'éducation le principal agent de la formation de l'esprit.
 
 ## Voir aussi
 
-- Concepts : [[../Idee_innee/Idee_innee\|Idée innée]] · [[../Connaissance/Connaissance\|Connaissance]]
+- Concepts : [[E_Concepts/Idee_innee/Idee_innee\|Idée innée]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
 - Penseurs : [[C_Philosophes/John_Locke\|Locke]] · [[C_Philosophes/Condillac\|Condillac]]
-- Disciplines : [[../../B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
+- Disciplines : [[B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
 
 ---
 *Créée le : 2026-09-14*

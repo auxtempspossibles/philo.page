@@ -21,7 +21,7 @@ La vérité est la propriété d'une proposition, d'une croyance ou d'une connai
 
 ## Voir aussi
 
-- Concepts : [[../Connaissance/Connaissance\|Connaissance]] · [[../Raison/Raison\|Raison]]
+- Concepts : [[E_Concepts/Connaissance/Connaissance\|Connaissance]] · [[E_Concepts/Raison/Raison\|Raison]]
 - Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Heidegger\|Heidegger]]
 
 ---

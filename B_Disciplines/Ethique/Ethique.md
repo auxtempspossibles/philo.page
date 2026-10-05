@@ -50,9 +50,9 @@ règle suivie par habitude ?
 
 ## Voir aussi
 
-- Périodes : [[../../02_Moyen_Age/periode|Moyen Âge]] · [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]] · [[../../07_Contemporain/periode|XXIe siècle]]
-- Concepts : [[../../E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[../../E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] · [[../../E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[../../E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]]
-- Courants voisins (XXIe siècle) : [[../../07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA & transhumanisme]] · [[../../07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]] · [[../../07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre & critique]]
+- Périodes : [[02_Moyen_Age/periode]] · [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]] · [[07_Contemporain/periode]]
+- Concepts : [[E_Concepts/Eudaimonia/Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience]]
+- Courants voisins (XXIe siècle) : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]]
 
 ---
 *Créée le : 2026-09-12*

@@ -20,4 +20,4 @@ Pour Lacan, le sujet n'est pas la cause du langage, il est l'effet du langage. L
 
 ## Voir aussi
 
-- Période : [[../periode|XXe siècle]]
+- Période : [[06_Xxe_Siecle/periode]]

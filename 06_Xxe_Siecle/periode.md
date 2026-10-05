@@ -32,9 +32,9 @@ La phénoménologie est le mouvement fondamental du XXe siècle : elle refuse de
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Edmund Husserl** | 1859–1938 | [C_Philosophes/Husserl.md](../C_Philosophes/Husserl.md) | Fondateur ; intentionnalité, réduction phénoménologique, monde vécu |
-| **Martin Heidegger** | 1889–1976 | [C_Philosophes/Heidegger.md](../C_Philosophes/Heidegger.md) | Être et Temps ; Dasein, temporalité, question de l'Être |
-| **Maurice Merleau-Ponty** | 1908–1961 | [C_Philosophes/Merleau-Ponty.md](../C_Philosophes/Merleau-Ponty.md) | Phénoménologie de la perception ; corps vécu, chair du monde |
+| **Edmund Husserl** | 1859–1938 | [C_Philosophes/Husserl.md](../C_Philosophes/Husserl) | Fondateur ; intentionnalité, réduction phénoménologique, monde vécu |
+| **Martin Heidegger** | 1889–1976 | [C_Philosophes/Heidegger.md](../C_Philosophes/Heidegger) | Être et Temps ; Dasein, temporalité, question de l'Être |
+| **Maurice Merleau-Ponty** | 1908–1961 | [C_Philosophes/Merleau-Ponty.md](../C_Philosophes/Merleau-Ponty) | Phénoménologie de la perception ; corps vécu, chair du monde |
 
 ### Le débat central : conscience vs Être
 
@@ -52,9 +52,9 @@ L'existentialisme est la philosophie de la **liberté** et de la **responsabilit
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Jean-Paul Sartre** | 1905–1980 | [C_Philosophes/Sartre.md](../C_Philosophes/Sartre.md) | L'Être et le Néant ; liberté, mauvaise foi, pour-soi/en-soi |
-| **Simone de Beauvoir** | 1908–1986 | [C_Philosophes/Simone_de_Beauvoir.md](../C_Philosophes/Simone_de_Beauvoir.md) | Le Deuxième Sexe ; altérité, situation, éthique de l'ambiguïté |
-| **Albert Camus** | 1913–1960 | [C_Philosophes/Camus.md](../C_Philosophes/Camus.md) | L'Étranger ; absurde, révolte, solidarité |
+| **Jean-Paul Sartre** | 1905–1980 | [C_Philosophes/Sartre.md](../C_Philosophes/Sartre) | L'Être et le Néant ; liberté, mauvaise foi, pour-soi/en-soi |
+| **Simone de Beauvoir** | 1908–1986 | [C_Philosophes/Simone_de_Beauvoir.md](../C_Philosophes/Simone_de_Beauvoir) | Le Deuxième Sexe ; altérité, situation, éthique de l'ambiguïté |
+| **Albert Camus** | 1913–1960 | [C_Philosophes/Camus.md](../C_Philosophes/Camus) | L'Étranger ; absurde, révolte, solidarité |
 
 ### Le débat central : liberté vs situation
 
@@ -71,9 +71,9 @@ La philosophie analytique est dominante dans le monde anglo-saxon. Elle se conce
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Ludwig Wittgenstein** | 1889–1951 | [C_Philosophes/Wittgenstein.md](../C_Philosophes/Wittgenstein.md) | Tractatus ; jeux de langage, limites du langage |
-| **Bertrand Russell** | 1872–1970 | [C_Philosophes/Russell.md](../C_Philosophes/Russell.md) | Théorie des descriptions, logique, pacifisme |
-| **John Rawls** | 1921–2002 | [C_Philosophes/Rawls.md](../C_Philosophes/Rawls.md) | Théorie de la justice ; voile d'ignorance, justice comme équité |
+| **Ludwig Wittgenstein** | 1889–1951 | [C_Philosophes/Wittgenstein.md](../C_Philosophes/Wittgenstein) | Tractatus ; jeux de langage, limites du langage |
+| **Bertrand Russell** | 1872–1970 | [C_Philosophes/Russell.md](../C_Philosophes/Russell) | Théorie des descriptions, logique, pacifisme |
+| **John Rawls** | 1921–2002 | [C_Philosophes/Rawls.md](../C_Philosophes/Rawls) | Théorie de la justice ; voile d'ignorance, justice comme équité |
 
 ### Le débat central : langage vs expérience
 
@@ -90,8 +90,8 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Hannah Arendt** | 1906–1975 | [C_Philosophes/Hannah_Arendt.md](../C_Philosophes/Hannah_Arendt.md) | Banalité du mal, espace public, pluralité |
-| **Michel Foucault** | 1926–1984 | [C_Philosophes/Foucault.md](../C_Philosophes/Foucault.md) | Pouvoir/savoir, biopolitique, dispositifs |
+| **Hannah Arendt** | 1906–1975 | [C_Philosophes/Hannah_Arendt.md](../C_Philosophes/Hannah_Arendt) | Banalité du mal, espace public, pluralité |
+| **Michel Foucault** | 1926–1984 | [C_Philosophes/Foucault.md](../C_Philosophes/Foucault) | Pouvoir/savoir, biopolitique, dispositifs |
 
 ### Le débat central : pouvoir vs liberté
 
@@ -102,7 +102,7 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 
 ## Avant / Après
 
-- **Avant :** XIXe siècle ([`../05_XIXe_Siecle/periode.md`](../05_XIXe_Siecle/periode.md)). Le XXe hérite de Marx (critique), Nietzsche (décadence), Kierkegaard (angoisse), Brentano (intentionnalité).
+- **Avant :** XIXe siècle ([../05_XIXe_Siecle/periode](../05_XIXe_Siecle/periode)). Le XXe hérite de Marx (critique), Nietzsche (décadence), Kierkegaard (angoisse), Brentano (intentionnalité).
 - **Après :** XXIe siècle — Postmodernisme, bioéthique, philosophie de l'information ([`../07_Contemporain/`](../07_Contemporain/)). Le XXe fournit le matériau critique (phénoménologie, existentialisme, analytique) et les questions ouvertes (pouvoir, liberté, langage).
 
 ## Les grandes ruptures
@@ -117,10 +117,10 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 
 ## À compléter (Prochaines étapes)
 
-- [x] Jacques Derrida — [`Derrida/Derrida.md`](Derrida/Derrida.md) (déconstruction)
-- [x] Gilles Deleuze — [`Deleuze/Deleuze.md`](Deleuze/Deleuze.md) (poststructuralisme)
-- [x] Jürgen Habermas — [`../C_Philosophes/Habermas.md`](../C_Philosophes/Habermas.md) (théorie de l'agir communicatif)
-- [x] Jacques Lacan — [`Lacan/Lacan.md`](Lacan/Lacan.md) (psychanalyse, langage)
+- [x] Jacques Derrida — [Derrida/Derrida](Derrida/Derrida) (déconstruction)
+- [x] Gilles Deleuze — [Deleuze/Deleuze](Deleuze/Deleuze) (poststructuralisme)
+- [x] Jürgen Habermas — [../C_Philosophes/Habermas](../C_Philosophes/Habermas) (théorie de l'agir communicatif)
+- [x] Jacques Lacan — [Lacan/Lacan](Lacan/Lacan) (psychanalyse, langage)
 - [ ] Lien vers `B_Disciplines/Phenomenologie/` — Husserl, Heidegger, Merleau-Ponty
 - [ ] Lien vers `B_Disciplines/Existentialisme/` — Sartre, Beauvoir, Camus
 - [ ] Lien vers `E_Concepts/Liberte/` — concept central du XXe

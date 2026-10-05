@@ -31,17 +31,17 @@
 9. **L'engagement et l'écriture** — Beauvoir refuse la séparation entre vie, pensée et action. Romancière, essayiste, autobiographe et militante, elle transforme chaque genre en véhicule philosophique : le récit personnel devient analyse de la situation, le roman une expérimentation morale, l'essai politique une prolongation de l'éthique de l'ambiguïté.
 
 ## Courant / École philosophique
-- **Existentialisme** (avec Sartre) → [[../B_Disciplines/Existentialisme/Existentialisme\|Existentialisme]]
+- **Existentialisme** (avec Sartre) → [[B_Disciplines/Existentialisme/Existentialisme\|Existentialisme]]
 - **Féminisme existentialiste** (courant qu'elle a fondé)
 - **Philosophies de l'engagement**
-- **Éthique** → [[../B_Disciplines/Ethique/Ethique\|Éthique]]
+- **Éthique** → [[B_Disciplines/Ethique/Ethique\|Éthique]]
 
 ## Période
-- **XXe siècle** → [[../06_Xxe_Siecle/periode\|XXe siècle]]
+- **XXe siècle** → [[06_Xxe_Siecle/periode\|XXe siècle]]
 
 ## Concepts liés
-- **Liberté** → [[../E_Concepts/Liberte/Liberte\|Liberté]]
-- **Authenticité** → [[../E_Concepts/Authenticite/Authenticite\|Authenticité]]
+- **Liberté** → [[E_Concepts/Liberte/Liberte\|Liberté]]
+- **Authenticité** → [[E_Concepts/Authenticite/Authenticite\|Authenticité]]
 
 ## Influences
 - **A l'influence de :** Hegel (maître/esclave), Sartre (liberté, mauvaise foi), Kierkegaard (angoisse)
@@ -81,7 +81,7 @@
 - La relation avec Sartre était **ouverte** (relations sexuelles multiples, mais engagement moral partagé). Beauvoir théorise cette ouverture dans ses romans et ses mémoires.
 - Elle a aussi écrit sur la **vieillesse** (*La Vieillesse*, 1970), un livre puissant sur la manière dont la société rejette les vieux, peu connu comparé au *Deuxième Sexe* mais analytiquement continu avec lui.
 - Le concept de **« situation »** est crucial : contrairement à l'idée reçue sur l'existentialisme comme « liberté absolue », Beauvoir insiste sur le fait que la liberté s'exerce toujours dans une situation concrète (classe, genre, âge, époque).
-- **Pour une morale de l'ambiguïté** est sa contribution propre à l'[[../B_Disciplines/Ethique/Ethique\|éthique]] : pas de valeurs transcendantes, mais une exigence de cohérence entre le projet libre et le respect de la liberté d'autrui.
+- **Pour une morale de l'ambiguïté** est sa contribution propre à l'[[B_Disciplines/Ethique/Ethique\|éthique]] : pas de valeurs transcendantes, mais une exigence de cohérence entre le projet libre et le respect de la liberté d'autrui.
 - **Tous les hommes sont mortels** explore, sous forme romanesque, la question de l'immortalité : un homme neuf qui vit plusieurs siècles finit par perdre le sens de l'engagement et de la nouveauté. L'ouvrage illustre que la mort et la finitude sont des conditions de la signification des projets.
 - **La force des choses** et **Une mort très douce** prolongent la méthode autobiographique : analyser une expérience vécue pour en dégager des structures générales de l'oppression, du vieillissement et de la relation au proche mourant.
 - **Postérité** : sa pensée reste centrale dans les études de genre, l'éthique féministe, la philosophie politique de la solidarité et la critique des âgismes. Son débat avec Judith Butler sur le statut du corps et du genre continue d'alimenter la théorie queer et l'anthropologie philosophique.

@@ -40,10 +40,10 @@ Comment repenser la relation de l'humain à la nature (et aux non-humains) à l'
 
 ## Voir aussi
 
-- Période : [[../periode|XXIe siècle]]
-- Concepts : [[../../E_Concepts/Raison/Raison|Raison]] · [[../../E_Concepts/Progres/Progres|Progrès]] · [[../../E_Concepts/Liberte/Liberte|Liberté]]
-- Disciplines : [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[../../B_Disciplines/Ethique/Ethique|Éthique]]
-- Courants voisins : [[../IA_Transhumanisme/IA_Transhumanisme|IA & transhumanisme]] · [[../Genre_et_Critique/Genre_et_Critique|Genre & critique]] · [[../Postmodernisme/Postmodernisme|Postmodernisme]]
+- Période : [[07_Contemporain/periode]]
+- Concepts : [[E_Concepts/Raison/Raison]] · [[E_Concepts/Progres/Progres]] · [[E_Concepts/Liberte/Liberte]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]] · [[B_Disciplines/Ethique/Ethique]]
+- Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]] · [[07_Contemporain/Postmodernisme/Postmodernisme]]
 
 ---
 *Créée le : 2026-09-30*

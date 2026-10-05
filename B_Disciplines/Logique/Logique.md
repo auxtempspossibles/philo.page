@@ -29,8 +29,8 @@ s'arrête ce que le langage peut dire sans se contredire ?
 
 ## Voir aussi
 
-- Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]] · [[../../06_Xxe_Siecle/periode|XXe siècle]]
-- Concepts : [[../../E_Concepts/Dialectique/Dialectique|Dialectique]]
+- Périodes : [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]] · [[06_Xxe_Siecle/periode]]
+- Concepts : [[E_Concepts/Dialectique/Dialectique]]
 
 ---
 *Créée le : 2026-09-12*

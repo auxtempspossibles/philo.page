@@ -20,7 +20,7 @@ La justice est le principe qui organise l'attribution des biens, droits et devoi
 
 ## Voir aussi
 
-- Concepts : [[../Liberte/Liberte\|Liberté]] · [[../Bien/Bien\|Bien]]
+- Concepts : [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Bien/Bien\|Bien]]
 - Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Aristote\|Aristote]] · [[C_Philosophes/Rawls\|Rawls]] · [[C_Philosophes/Jean_Jacques_Rousseau\|Jean-Jacques Rousseau]]
 
 ---

@@ -77,8 +77,8 @@
 - Sa lecture de Platon est sélective et créative : il lit le *Parménide* comme une théologie affirmative de l'Un, alors que Platon l'avait probablement conçu comme un exercice dialectique.
 - La théorie de l'émanation permet à Plotin de penser la multiplicité sans postuler un acte créateur volontaire : le monde naît de la surabondance de l'Un, non d'une décision.
 - L'âme plotinienne n'est pas prisonnière du corps : elle peut s'élever par la vertu intellectuelle et la contemplation, mais reste attachée au cosmos parce qu'elle en est la source vitale.
-- La fiche de période ([`01_Antiquite/Neoplatonisme/periode.md`](../01_Antiquite/Neoplatonisme/periode.md)) place Plotin dans l'enchaînement chronologique des écoles hellénistiques au Moyen Âge.
-- Lire aussi : Augustin ([`Augustin_d_Hippone.md`](./Augustin_d_Hippone.md)) pour la transmission au christianisme latin, et Thomas d'Aquin pour la médiation scolastique.
+- La fiche de période ([01_Antiquite/Neoplatonisme/periode](../01_Antiquite/Neoplatonisme/periode)) place Plotin dans l'enchaînement chronologique des écoles hellénistiques au Moyen Âge.
+- Lire aussi : Augustin ([Augustin_d_Hippone](./Augustin_d_Hippone)) pour la transmission au christianisme latin, et Thomas d'Aquin pour la médiation scolastique.
 
 ---
 *Créée le : 2026-09-06*

@@ -39,10 +39,10 @@ Qu'est-ce que le genre ? Comment se construit l'identité sexuée ? La philosoph
 
 ## Voir aussi
 
-- Période : [[../periode|XXIe siècle]]
-- Concepts : [[../../E_Concepts/Authenticite/Authenticite|Authenticité]] · [[../../E_Concepts/Liberte/Liberte|Liberté]] · [[../../E_Concepts/Verite/Verite|Vérité]] · [[../../E_Concepts/Raison/Raison|Raison]]
-- Disciplines : [[../../B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[../../B_Disciplines/Ethique/Ethique|Éthique]]
-- Courants voisins : [[../IA_Transhumanisme/IA_Transhumanisme|IA & transhumanisme]] · [[../Postmodernisme/Postmodernisme|Postmodernisme]] · [[../Ecologie_Politique/Ecologie_Politique|Écologie politique]]
+- Période : [[07_Contemporain/periode]]
+- Concepts : [[E_Concepts/Authenticite/Authenticite]] · [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Verite/Verite]] · [[E_Concepts/Raison/Raison]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]] · [[B_Disciplines/Ethique/Ethique]]
+- Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Postmodernisme/Postmodernisme]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]]
 
 ---
 *Créée le : 2026-09-30*

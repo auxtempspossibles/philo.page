@@ -32,11 +32,11 @@ La fin des « grands récits » (Lyotard, 1979) — progrès, émipation, esprit
 
 | Penseur | Apport | Fiche |
 |---|---|---|
-| **Jean-François Lyotard** | La condition postmoderne : fin des grands récits | [C_Philosophes/Jean-Francois_Lyotard.md](../C_Philosophes/Jean-Francois_Lyotard.md) ✅ |
-| **Zygmunt Bauman** | La « modernité liquide » : relations, identités, institutions qui se délient | [C_Philosophes/Zygmunt_Bauman.md](../C_Philosophes/Zygmunt_Bauman.md) ✅ |
-| **Michael Hardt & Antonio Negri** | Le « peuple-en-réseau » et les « communs » ; le politique sans État | [C_Philosophes/Hardt_et_Negri.md](../C_Philosophes/Hardt_et_Negri.md) ✅ |
+| **Jean-François Lyotard** | La condition postmoderne : fin des grands récits | [C_Philosophes/Jean-Francois_Lyotard.md](../C_Philosophes/Jean-Francois_Lyotard) ✅ |
+| **Zygmunt Bauman** | La « modernité liquide » : relations, identités, institutions qui se délient | [C_Philosophes/Zygmunt_Bauman.md](../C_Philosophes/Zygmunt_Bauman) ✅ |
+| **Michael Hardt & Antonio Negri** | Le « peuple-en-réseau » et les « communs » ; le politique sans État | [C_Philosophes/Hardt_et_Negri.md](../C_Philosophes/Hardt_et_Negri) ✅ |
 
-> **Fiche de courant** : [Postmodernisme (courant)](Postmodernisme/Postmodernisme.md) ✅ — synthèse avec concepts clés (différend, modernité liquide, communs) et débats internes.
+> **Fiche de courant** : [Postmodernisme (courant)](Postmodernisme/Postmodernisme) ✅ — synthèse avec concepts clés (différend, modernité liquide, communs) et débats internes.
 
 ## II — Philosophie de l'IA, des données et des techniques
 
@@ -48,8 +48,8 @@ Nouveau champ du XXIe : l'intelligence artificielle, les algorithmes, le big dat
 |---|---|---|
 | **Philosophie de l'IA** | Conscience artificielle, intentionnalité, test de Turing repensé | [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme (courant)]] ✅ |
 | **Transhumanisme / post-humanisme** | Dépassement du corps, augmentation, cyborg, éthique de l'avenir humain | [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme (courant)]] ✅ |
-| **Judith Butler** | Identité de genre comme performance ; théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) ✅ |
-| **Bernard Stiegler** | La technique comme mémoire tertiaire ; pharmakon, économie de l'attention, prolétarisation | [F_Auteurs_Contemporains/Bernard_Stiegler.md](../F_Auteurs_Contemporains/Bernard_Stiegler.md) ✅ |
+| **Judith Butler** | Identité de genre comme performance ; théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler) ✅ |
+| **Bernard Stiegler** | La technique comme mémoire tertiaire ; pharmakon, économie de l'attention, prolétarisation | [F_Auteurs_Contemporains/Bernard_Stiegler.md](../F_Auteurs_Contemporains/Bernard_Stiegler) ✅ |
 | **Nick Bostrom** | Risque existentiel de l'IA, prudence épistémologique | [[C_Philosophes/Nick_Bostrom\|Nick Bostrom]] ✅ |
 
 ## III — Bioéthique et philosophie de la vie
@@ -65,9 +65,9 @@ Le XXIe siècle approfondit la critique du naturalisme sexué héritée de Beauv
 
 | Penseur / thème | Apport | Fiche |
 |---|---|---|
-| **Judith Butler** | Genre comme performance, subversion, théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler.md) ✅ |
+| **Judith Butler** | Genre comme performance, subversion, théorie queer | [C_Philosophes/Judith_Butler.md](../C_Philosophes/Judith_Butler) ✅ |
 
-> **Fiche de courant** : [Genre & critique (courant)](Genre_et_Critique/Genre_et_Critique.md) ✅ — concepts clés (genre, performativité, intersectionnalité, hétéronormativité, care).
+> **Fiche de courant** : [Genre & critique (courant)](Genre_et_Critique/Genre_et_Critique) ✅ — concepts clés (genre, performativité, intersectionnalité, hétéronormativité, care).
 
 ## IV — Écologie politique et anthropocène
 
@@ -77,10 +77,10 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 
 | Penseur / thème | Apport | Fiche |
 |---|---|---|
-| **Bruno Latour** | Écologie politique, « nature-politique », les non-humains en scène | [C_Philosophes/Bruno_Latour.md](../C_Philosophes/Bruno_Latour.md) ✅ |
+| **Bruno Latour** | Écologie politique, « nature-politique », les non-humains en scène | [C_Philosophes/Bruno_Latour.md](../C_Philosophes/Bruno_Latour) ✅ |
 | **Timothy Morton** | « Écologie profonde », l'esthétique du monstrueux et de l'interdépendance ; hyperobjets | [[C_Philosophes/Timothy_Morton\|Timothy Morton]] ✅ |
 
-> **Fiche de courant** : [Écologie politique & anthropocène (courant)](Ecologie_Politique/Ecologie_Politique.md) ✅ — concepts clés (hyperobjets, acteur-réseau, anthropocène, habiter).
+> **Fiche de courant** : [Écologie politique & anthropocène (courant)](Ecologie_Politique/Ecologie_Politique) ✅ — concepts clés (hyperobjets, acteur-réseau, anthropocène, habiter).
 
 ## V — Philosophie politique contemporaine
 
@@ -90,7 +90,7 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 
 ## Avant / Après
 
-- **Avant :** XXe siècle — [`../06_Xxe_Siecle/periode.md`](../06_Xxe_Siecle/periode.md). Le XXIe hérite de la phénoménologie, de l'existentialisme, de l'analytique, du structuralisme et de la critique du pouvoir — mais les met à l'épreuve des données, de l'IA et de la crise écologique.
+- **Avant :** XXe siècle — [../06_Xxe_Siecle/periode](../06_Xxe_Siecle/periode). Le XXIe hérite de la phénoménologie, de l'existentialisme, de l'analytique, du structuralisme et de la critique du pouvoir — mais les met à l'épreuve des données, de l'IA et de la crise écologique.
 - **Après :** le XXIe se prolonge — questions non résolues de l'IA, de l'écologie et de la gouvernance mondiale. La philosophie contemporaine reste à écrire.
 
 ## À compléter (Prochaines étapes)

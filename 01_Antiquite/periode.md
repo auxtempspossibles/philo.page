@@ -35,12 +35,12 @@ Les **pré-socratiques** sont les premiers penseurs grecs qui cherchent une **ex
 
 | Philosophe | École | Apport principal | Fiche |
 |---|---|---|---|
-| **Thalès** | Ionienne (Milet) | L'eau comme archè ; géométrie | [Pre_socratiques/Thales.md](Pre_socratiques/Thales.md) |
+| **Thalès** | Ionienne (Milet) | L'eau comme archè ; géométrie | [Pre_socratiques/Thales.md](Pre_socratiques/Thales) |
 | **Anaximandre** | Ionienne | L'apeiron (l'illimité) | — |
 | **Anaximène** | Ionienne | L'air comme archè | — |
-| **Héraclite** | Éphèse | Le devenir ; tout coule (*panta rhei*) | [Pre_socratiques/Heraclite.md](Pre_socratiques/Heraclite.md) |
-| **Parménide** | Élée | L'être est un ; la raison contre les sens | [Pre_socratiques/Parmenide.md](Pre_socratiques/Parmenide.md) |
-| **Empédocle** | Agrigente | Les quatre éléments + Amour et Discorde | [Pre_socratiques/Empedocle.md](Pre_socratiques/Empedocle.md) |
+| **Héraclite** | Éphèse | Le devenir ; tout coule (*panta rhei*) | [Pre_socratiques/Heraclite.md](Pre_socratiques/Heraclite) |
+| **Parménide** | Élée | L'être est un ; la raison contre les sens | [Pre_socratiques/Parmenide.md](Pre_socratiques/Parmenide) |
+| **Empédocle** | Agrigente | Les quatre éléments + Amour et Discorde | [Pre_socratiques/Empedocle.md](Pre_socratiques/Empedocle) |
 | **Anaxagore** | Clazomènes | Le *nous* (intellect) comme principe | — |
 | **Démocrite** | Abdère | L'atomisme ; le vide et les atomes | — |
 | **Pythagore** | Crotone | Le nombre comme archè ; mathématiques ; métempsycose | — |
@@ -62,11 +62,11 @@ Les **pré-socratiques** sont les premiers penseurs grecs qui cherchent une **ex
 
 | Philosophe | Apport principal | Fiche |
 |---|---|---|
-| **Socrate** | Éthique, maïeutique, ironie socratique | [../C_Philosophes/Socrate.md](../C_Philosophes/Socrate.md) |
-| **Platon** | Théorie des Idées, dialectique, *République* | [../C_Philosophes/Platon.md](../C_Philosophes/Platon.md) |
-| **Aristote** | Logique, métaphysique, éthique, politique, biologie | [../C_Philosophes/Aristote.md](../C_Philosophes/Aristote.md) |
+| **Socrate** | Éthique, maïeutique, ironie socratique | [../C_Philosophes/Socrate.md](../C_Philosophes/Socrate) |
+| **Platon** | Théorie des Idées, dialectique, *République* | [../C_Philosophes/Platon.md](../C_Philosophes/Platon) |
+| **Aristote** | Logique, métaphysique, éthique, politique, biologie | [../C_Philosophes/Aristote.md](../C_Philosophes/Aristote) |
 
-Pour la fiche détaillée, voir [Socrate_Platon_Aristote/periode.md](Socrate_Platon_Aristote/periode.md).
+Pour la fiche détaillée, voir [Socrate_Platon_Aristote/periode.md](Socrate_Platon_Aristote/periode).
 
 ### Le débat central : les Idées et le réel
 
@@ -84,12 +84,12 @@ Avec la conquête d'Alexandre (336–323 av. J.-C.), la cité grecque s'effondre
 
 | École | Figures | Thèse centrale | Fiche |
 |---|---|---|---|
-| **Épicurisme** | Épicure, Lucrèce | Le **plaisir** (absence de douleur) ; l'**ataraxie** | [../C_Philosophes/Epicure.md](../C_Philosophes/Epicure.md) |
-| **Stoïcisme** | Zénon, Chrysippe, Sénèque, Marc Aurèle, Épictète | La **vertu** suffit au bonheur ; le *logos* gouverne le monde | [../C_Philosophes/Zenon_de_Kition.md](../C_Philosophes/Zenon_de_Kition.md) |
-| **Scepticisme** | Pyrrhon, Sextus Empiricus | L'**épochè** (suspension du jugement) | [../C_Philosophes/Pyrrhon.md](../C_Philosophes/Pyrrhon.md) |
-| **Cynisme** | Diogène, Antisthène, Cratès | Le retour à la **nature** ; l'ascèse | [../C_Philosophes/Diogene_de_Sinope.md](../C_Philosophes/Diogene_de_Sinope.md), [../C_Philosophes/Antisthene.md](../C_Philosophes/Antisthene.md) |
+| **Épicurisme** | Épicure, Lucrèce | Le **plaisir** (absence de douleur) ; l'**ataraxie** | [../C_Philosophes/Epicure.md](../C_Philosophes/Epicure) |
+| **Stoïcisme** | Zénon, Chrysippe, Sénèque, Marc Aurèle, Épictète | La **vertu** suffit au bonheur ; le *logos* gouverne le monde | [../C_Philosophes/Zenon_de_Kition.md](../C_Philosophes/Zenon_de_Kition) |
+| **Scepticisme** | Pyrrhon, Sextus Empiricus | L'**épochè** (suspension du jugement) | [../C_Philosophes/Pyrrhon.md](../C_Philosophes/Pyrrhon) |
+| **Cynisme** | Diogène, Antisthène, Cratès | Le retour à la **nature** ; l'ascèse | [../C_Philosophes/Diogene_de_Sinope.md](../C_Philosophes/Diogene_de_Sinope), [../C_Philosophes/Antisthene.md](../C_Philosophes/Antisthene) |
 
-Pour la fiche détaillée, voir [Ecoles_hellenistiques/periode.md](Ecoles_hellenistiques/periode.md).
+Pour la fiche détaillée, voir [Ecoles_hellenistiques/periode.md](Ecoles_hellenistiques/periode).
 
 ### Le débat central : comment vivre ?
 
@@ -108,24 +108,24 @@ Avec **Plotin** (205–270), la philosophie antique connaît son **dernier grand
 
 | Philosophe | Période | Apport principal | Fiche |
 |---|---|---|---|
-| **Plotin** | 205–270 | Trois hypostases ; émanation ; union mystique | [../C_Philosophes/Plotin.md](../C_Philosophes/Plotin.md) |
+| **Plotin** | 205–270 | Trois hypostases ; émanation ; union mystique | [../C_Philosophes/Plotin.md](../C_Philosophes/Plotin) |
 | **Porphyre** | 234–v. 305 | Éditeur des *Ennéades* ; critique du christianisme | — |
 | **Jamblique** | v. 245–325 | **Théurgie** (rituel de remontée) | — |
 | **Proclus** | 412–485 | Apogée du néoplatonisme ; *Éléments de théologie* | — |
 
-Pour la fiche détaillée, voir [Neoplatonisme/periode.md](Neoplatonisme/periode.md).
+Pour la fiche détaillée, voir [Neoplatonisme/periode.md](Neoplatonisme/periode).
 
 ### Le débat central : l'émanation vs la création
 
 | Position | Auteur | Thèse |
 |---|---|---|
 | **Émanation plotinienne** | Plotin | L'Un **débordemente** sans s'épuiser (comme le soleil rayonne) |
-| **Création chrétienne** | Augustin (lire aussi [../C_Philosophes/Augustin_d_Hippone.md](../C_Philosophes/Augustin_d_Hippone.md)) | Dieu **crée** à partir de rien (*creatio ex nihilo*) |
+| **Création chrétienne** | Augustin (lire aussi [../C_Philosophes/Augustin_d_Hippone.md](../C_Philosophes/Augustin_d_Hippone)) | Dieu **crée** à partir de rien (*creatio ex nihilo*) |
 | **Synthèse** | Augustin | Le néoplatonisme inspire la théologie chrétienne (cf. période Moyen Âge) |
 
 ## Avant / Après
 
-- **Après :** [Moyen Âge](../02_Moyen_Age/periode.md). La philosophie antique entre dans le christianisme via **Augustin** (qui lit Plotin) puis est transmise par les Arabes (Averroès, Avicenne) et Byzance. La scolastique médiévale absorbe Aristote.
+- **Après :** [Moyen Âge](../02_Moyen_Age/periode). La philosophie antique entre dans le christianisme via **Augustin** (qui lit Plotin) puis est transmise par les Arabes (Averroès, Avicenne) et Byzance. La scolastique médiévale absorbe Aristote.
 - **Fin :** L'empereur Justinien ferme l'Académie d'Athènes en **529** — fin symbolique de la philosophie antique.
 
 ## Les grandes ruptures
@@ -142,7 +142,7 @@ Pour la fiche détaillée, voir [Neoplatonisme/periode.md](Neoplatonisme/periode
 
 | Avant | Après |
 |---|---|
-| — (la philosophie **naît** ici) | [02_Moyen_Age](../02_Moyen_Age/periode.md) — Augustin, Aristote via les Arabes |
+| — (la philosophie **naît** ici) | [02_Moyen_Age](../02_Moyen_Age/periode) — Augustin, Aristote via les Arabes |
 
 ## À compléter
 
