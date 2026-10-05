@@ -26,3 +26,7 @@ __pycache__/
 
 # État local des goals pi (cache d'exécution, pas du contenu)
 .pi/
+
+# Veille locale du dépôt (script + journal d'un watcher, état d'exécution)
+.philowatch.py
+.philowatch.log
