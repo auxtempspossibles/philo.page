@@ -4,18 +4,20 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-01** · état vérifié sur le disque (`verify_links.py` : 220 fichiers, 2257 liens, 0 cassé, 0 fuite `wiki/`)
+> Maj : **2026-10-05** · état vérifié sur le disque (`verify_links.py` : 220 fichiers, 2282 liens, 0 cassé, 0 fuite `wiki/`)
 
 ---
 
 ## 0. Où on est — en 6 lignes
 
 - **96 fiches penseurs**, toutes ≥ 85 lignes. `E_Concepts/` 51 · `D_Oeuvres/` 14 · `B_Disciplines/` 9.
-- Périodes `01`→`07` toutes remplies. `01_Antiquite/periode.md` **vient d'être créé** (non commité).
-- **3 nouvelles fiches de courant dans `07_Contemporain/`** : `Postmodernisme/`, `Ecologie_Politique/`, `Genre_et_Critique/` (non commitées, non maillées en retour).
-- **Section « Bioéthique et éthique du XXIe siècle »** ajoutée à `B_Disciplines/Ethique/Ethique.md` (non commitée, 3 retours manquants).
-- Un **document de stratégie monétaire** (`strategie/roadmap-monetisation.html`) est écrit et chiffré, mais **dort dans un worktree non fusionné**.
-- **Rien n'est commité depuis `cc3b4fd`.** C'est le risque n°1 aujourd'hui.
+- Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
+- **B1 clos** : B1.a commité (`31791cb`, 20 retours penseur→courant + Lyotard/Bauman ≥ 85 lignes) ;
+  B1.b commité (`f3fa1db`, 6 retours discipline→penseur, dont Sartre→Phénoménologie apparu après le plan).
+- Il reste **12 manquances préexistantes** (§2.c) : Kant ×7, Schopenhauer ×2 (05 + `E_Concepts/Progres`),
+  Beauvoir, Thomas d'Aquin — à traiter en commit séparé ou backlog explicite. `Shankara→Plotin` = asymétrie **voulue**.
+- Un **document de stratégie monétaire** (`strategie/roadmap-monetisation.html`) est écrit et chiffré, mais **dort dans un worktree non fusionné** (`.worktrees/feat-auto-20260930-b223ea72`).
+- **Risque zéro côté git** : dépôt propre, tout est commité. Le blocage réel est l'**arbitrage §4**.
 
 ---
 
@@ -38,10 +40,12 @@ git add TODO.md && git commit -m "TODO: état 2026-09-30 (courants XXIe, Bioéth
 
 ---
 
-## 2. BLOCKER B1 — refermer le maillage des courants neufs (~45 min)
+## 2. BLOCKER B1 — refermer le maillage des courants neufs ✅ CLOS (2026-10-05)
 
-C'est **la seule incohérence ouverte** vis-à-vis de la convention du dépôt
-(« chaque fiche créée pose ses retours bidirectionnels dès la création »).
+> **B1.a commité (`31791cb`) · B1.b commité (`f3fa1db`).** `--bidirectional 07_Contemporain` OK,
+> `--bidirectional B_Disciplines` OK. Ne restent que les 12 manquances préexistantes du §2.c,
+> à traiter séparément ou à assumer en backlog. Les sections B1.a/B1.b ci-dessous sont conservées
+> comme référence de format (lignes `**Courant** →` / `**Discipline** →`).
 
 ### B1.a — Les 20 retours penseur → courant (07)
 
@@ -229,10 +233,9 @@ pas de merge commit à proprement parler. À **gitignorer** dès que traité.
 
 ## 8. Prochain agent — commence ici
 
-1. `cd ~/Philo && git log --oneline -3 && git status --short` — **si les 7 fichiers du §1 sont encore
-   unstaged, fais §1 avant toute autre chose.**
-2. §2 (B1) si le §1 est commité.
-3. §4 : **pose la question de l'arbitrage**, n'y réponds pas toi-même.
-4. §5 uniquement sur réponse explicite.
+1. `cd ~/Philo && git log --oneline -3 && git status --short` — dépôt propre au 2026-10-05 ; B0 et B1 sont clos.
+2. §2.c : trancher les **12 manquances préexistantes** (commit séparé) ou les assumer explicitement en backlog.
+3. §4 : **pose la question de l'arbitrage**, n'y réponds pas toi-même. C'est LE blocage en cours.
+4. §3 (unification du style de liens) et §5 (backlog K1…K6) uniquement sur réponse explicite.
 
 **Cette section se périmera : tenir §0 et §8 à jour à chaque blockage clos.**

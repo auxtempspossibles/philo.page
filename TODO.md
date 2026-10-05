@@ -3,23 +3,19 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [`PLAN.md`](./PLAN.md)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [`README.md`](./README.md) · Modèle de fiche : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md).
-> Dernière mise à jour : **2026-10-01** (plan d'exécution écrit dans `PLAN.md`)
+> Dernière mise à jour : **2026-10-05** (B1 clos — commits `31791cb` + `f3fa1db`)
 >
-> ### ⏳ OUVERT — non commité depuis `cc3b4fd`
-> 7 fichiers de travail réel sont **unstaged** et ne sont pas protégés : `01_Antiquite/periode.md`,
-> `07_Contemporain/{Postmodernisme,Ecologie_Politique,Genre_et_Critique}/`, `07_Contemporain/periode.md`,
-> `B_Disciplines/Ethique/Ethique.md` (+ section Bioéthique), `TODO.md`.
-> ➡️ **Étape 1 du `PLAN.md` = les committer.** Ne rien écrire d'autre avant.
->
-> Ces ajouts datent du **2026-09-30** : `01_Antiquite/periode.md` créé (synthèse des 4 sous-périodes) ;
-> 3 nouvelles fiches de courant dans `07_Contemporain/` ; section **Bioéthique** dans `B_Disciplines/Ethique/`.
-> `verify_links.py` : **0 lien cassé** sur 220 fichiers / 2257 liens · 0 fuite `wiki/`.
-> **Mais** `--bidirectional 07_Contemporain` → **20 retours manquants**, `--bidirectional B_Disciplines` → **5**
-> (et 12 manquances préexistantes, non liées à cette session). C'est `PLAN.md` §2.
+> ### ✅ BLOQUANT CLOS — B0 et B1 faits
+> - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
+> - **B1.a** (`31791cb`) : 20 retours penseur→courant (07) ; Lyotard et Bauman portent `## Hubs` et ≥ 85 lignes.
+> - **B1.b** (`f3fa1db`) : 6 retours discipline→penseur — Socrate→Épistémologie, Rousseau/Bostrom/Morton→Éthique,
+>   Schopenhauer→Existentialisme, Sartre→Phénoménologie (apparu après le plan).
+> - `verify_links.py` : **0 lien cassé** · 2282 liens · 0 fuite `wiki/` · `--bidirectional 07` OK · `--bidirectional B_Disciplines` OK.
+> - Restent **12 manquances préexistantes** (`PLAN.md` §2.c), hors dette neuve.
 >
 > Un document de **stratégie monétaire** (`.worktrees/feat-auto-20260930-b223ea72/strategie/roadmap-monetisation.html`,
 > 30/09) conclut à **geler l'enrichissement du corpus** et à se positionner sur la **gouvernance morale de l'IA**.
-> Il n'est **pas fusionné** dans `main` et attend un arbitrage de Jean-Christophe — `PLAN.md` §4.
+> Il n'est **pas fusionné** dans `main` et attend un arbitrage de Jean-Christophe — `PLAN.md` §4. **C'est le blocage en cours.**
 
 ## 🎯 Objectif du projet
 
@@ -200,16 +196,15 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 #### Priorités ouvertes (détaillées et chiffrées dans [`PLAN.md`](./PLAN.md) §2 et §5)
 
-- **[P0] Commiter les 7 fichiers du 30/09** + ajouter `.worktrees/` au `.gitignore` — `PLAN.md` §1.
-- **[P1] Refermer le maillage des 3 courants neufs** — 20 retours penseur→courant (07) + 5 discipline→penseur.
-  Inclut : créer `## Hubs` chez **Lyotard** et **Bauman** et les porter ≥ 85 lignes pendant qu'on y est.
+- ~~**[P0] Commiter les 7 fichiers du 30/09**~~ ✅ FAIT (`6242b6a` + `.gitignore` `295c1ee`) — `PLAN.md` §1.
+- ~~**[P1] Refermer le maillage des 3 courants neufs**~~ ✅ FAIT (`31791cb` B1.a + `f3fa1db` B1.b) — Lyotard/Bauman ≥ 85 lignes avec `## Hubs` ; 6 retours discipline→penseur posés.
 - **[P2] Décider l'unification du style de liens** — le dépôt a **deux** conventions (`[[X|…]]` racine
   vs `[[../../X|…]]` relatif) ; `verify_links.py` **accepte les deux**, donc un lien `../../` vérifie vert
   mais peut être mort dans le graphe Obsidian. → `PLAN.md` §3.
-- **[P3] Arbitrage stratégie** — adopter la roadmap monétisation (→ gel du corpus, page de vente comme
-  prochain livrable) ou continuer l'enrichissement (→ backlog K1…K6). **Décision à Jean-Christophe.**
-- **[P4] 12 manquances préexistantes** (Kant ×7, Schopenhauer ×2, Thomas d'Aquin, Beauvoir, Socrate,
-  archive `06_Xxe_Siecle/{plan,Axe2_Intro}.md`) — hors session du 30/09, à ne pas confondre avec la dette neuve.
+- **[P3] Arbitrage stratégie — ⬅ PROCHAINE DÉCISION (Jean-Christophe)** — adopter la roadmap monétisation (→ gel du corpus, page de vente comme
+  prochain livrable) ou continuer l'enrichissement (→ backlog K1…K6). → `PLAN.md` §4.
+- **[P4] 12 manquances préexistantes** (Kant ×7, Schopenhauer ×2, Beauvoir, Thomas d'Aquin, Socrate-rapport-stale,
+  archive `06_Xxe_Siecle/{plan,Axe2_Intro}.md`) — hors session du 30/09 ; `Shankara→Plotin` = asymétrie **voulue**, ne pas corriger.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
 > Vérifier après chaque création de fiche : `python3 scripts/verify_links.py --bidirectional <dossier>`.
