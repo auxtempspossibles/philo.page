@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-05** (B1 clos — commits `31791cb` + `f3fa1db`)
+> Dernière mise à jour : **2026-10-05** (P4, §3, puis **K1 lot 1** : 5 fiches ≥ 85 lignes — `f7df920`, `b6e34c0`, `180c078`, `20852d6`)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -15,7 +15,11 @@
 >
 > - ~~**[P4] 12 manquances préexistantes**~~ ✅ FAIT (`8a75c73`) — Kant ×7, Schopenhauer ×2, Beauvoir, Thomas d'Aquin ; notes `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivées dans `notes/`. Graphe **à z dette** (hors `Shankara→Plotin`, asymétrie voulue).
 >
-> **Arbitrage §4 tranché (2026-10-05)** : **corpus d'abord.** `strategie/roadmap-monetisation.html` fusionné dans `main` (`737aaf5`) mais **non adopté** ; worktree et branche `feat/auto-20260930` supprimés. Prochaine étape : décision §3 (style de liens), puis lot **K1 — philo de la technique / IA**.
+> **Arbitrage §4 tranché (2026-10-05)** : **corpus d'abord.** `strategie/roadmap-monetisation.html` fusionné dans `main` (`737aaf5`) mais **non adopté** ; worktree et branche `feat/auto-20260930` supprimés.
+>
+> **§3 clos** (`69ccadd`) : style de liens **unifié sur la racine**. **P4 clos** (`8a75c73`) : graphe à z dette (hors `Shankara→Plotin`, voulu).
+>
+> **K1 lot 1 fait (2026-10-05)** : [[C_Philosophes/Simondon|Simondon]] 96 l., [[C_Philosophes/Thales|Thalès]] 93 l., [[C_Philosophes/Heraclite|Héraclite]] 85 l., [[C_Philosophes/Parmenide|Parménide]] 85 l., [[C_Philosophes/Empedocle|Empédocle]] 85 l. — `verify_links.py` 0 lien cassé, 0 fuite ; bidirectionnel : 1 seule manquance (l'asymétrie voulue Shankara→Plotin). Reste de K1 : **Bergson**, **Wiener**, puis les concepts.
 
 ## 🎯 Objectif du projet
 
@@ -61,7 +65,18 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 > ### 🎯 En cours — K1 (backlog §5) : Philo de la technique / IA
 >
-> **Suite de P3 (batch 3 fait, 2026-09-16), P4 clos (2026-10-05, graphe à z dette). Prochaine décision ouverte : PLAN.md §3 — unifier le style de liens (`[[X|…]]` racine vs `[[../../X|…]]` relatif) avant tout gros maillage.**
+> **Lot 1 de K1 — les 5 fiches nouvelles/déplacées à ≥ 85 lignes — est FAIT
+> (2026-10-05)** : [[C_Philosophes/Simondon|Simondon]] 96 l. (`7aaa15b`, `f7df920`),
+> [[C_Philosophes/Thales|Thalès]] 93 l. (`f7df920`), [[C_Philosophes/Heraclite|Héraclite]] 85 l. (`b6e34c0`),
+> [[C_Philosophes/Parmenide|Parménide]] 85 l. (`180c078`), [[C_Philosophes/Empedocle|Empédocle]] 85 l. (`20852d6`).
+> Les 4 pré-socratiques avaient été rapatriés dans `C_Philosophes/` en `1430e50`.
+> `verify_links.py` : 0 lien cassé, 0 fuite ; contrôle bidirectionnel : 1 seule
+> manquance, l'asymétrie intentionnelle Shankara → Plotin.
+>
+> **Reste de K1 (non commencé, sur accord explicite)** : fiche **Bergson** et fiche
+> **Wiener**, puis les concepts (`Alignement`, `Pharmakon`, `Psychopouvoir`,
+> `Surveillance`, `Milieu_associé`, et les manques milésiens `Arché`/`Apeiron`).
+> **Pas de batch de subagents sans accord explicite.**
 >
 > ### ✅ Phase 6 (backlog clos) : fiches de courant des sous-dossiers vides
 >

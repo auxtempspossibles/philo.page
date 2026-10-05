@@ -20,6 +20,11 @@
   et commitée** (`strategie/roadmap-monetisation.html`, `737aaf5`) mais **non adoptée** ; le worktree
   et la branche `feat/auto-20260930` sont supprimés.
 - Prochain lot décidé : **K1 — Philo de la technique / IA** (§5). Le dépôt est propre, tout commité.
+- **K1, lot 1 FAIT (2026-10-05)** — les 5 fiches nouvelles/déplacées passent ≥ 85 lignes :
+  Simondon 96 (`7aaa15b`, `f7df920`), Thalès 93 (`f7df920`), Héraclite 85 (`b6e34c0`),
+  Parménide 85 (`180c078`), Empédocle 85 (`20852d6`). Périmètre volontairement limité à ces
+  5 fiches (les ~28 autres fiches courtes restent hors lot). Reste de K1 : Bergson, Wiener,
+  puis les concepts — **sur accord explicite seulement**.
 - **§3 clos** (`69ccadd`) : style de liens **unifié sur la racine** — 493 liens convertis/réparés dans 89 fichiers via `scripts/unify_links_root.py` ; verify vert sur 2304 liens, bidirectionnalité à z dette (hors Shankara→Plotin, voulu).
 
 ---
@@ -150,7 +155,7 @@ Par rendement, pas par ordre chronologique. Chaque lot = un commit, `verify_link
 
 | | Lot | Contenu | Pourquoi ce rang |
 |---|---|---|---|
-| **K1** ★★★★★ | **Philo de la technique / IA** | Fiches penseurs : **Simondon**, **Bergson**, **Norbert Wiener**, **Huelseley** (Haraway en K3). Concepts : `Alignement`, `Pharmakon`, `Psychopouvoir`, `Surveillance`, `Milieu_associé` | C'est le **seul** lot qui sert les deux directions (corpus **et** avenue 1). Simondon/Bergson manquent aussi côté `05`/`06` → double valeur de liaison |
+| **K1** ★★★★★ ⏳ *lot 1 fait* | **Philo de la technique / IA** | Fiches penseurs : ✅ **Simondon** 96 l. (`7aaa15b`, `f7df920`) · ⬜ **Bergson** · ⬜ **Norbert Wiener** · ⬜ **Huelseley** *(orthographe à confirmer au prochain passage)* · Haraway en K3. Concepts : ⬜ `Alignement`, `Pharmakon`, `Psychopouvoir`, `Surveillance`, `Milieu_associé`. **Hors lot, faits avec K1** : les 4 pré-socratiques rapatriés en `C_Philosophes/` (Thalès 93, Héraclite 85, Parménide 85, Empédocle 85). | C'est le **seul** lot qui sert les deux directions (corpus **et** avenue 1). Simondon/Bergson manquent aussi côté `05`/`06` → double valeur de liaison |
 | **K2** ★★★★ | **Concepts des 3 courants neufs** | `Différend`, `Modernite_liquide`, `Communs`, `Hyperobjet`, `Anthropocene`, `Performativite`, `Intersectionnalite`, `Heteronormativite`, `Post_verite` | **Coût quasi nul** : ces termes sont **déjà nommés** dans les tableaux « Concepts clés » des fiches de courant, mais ne sont pas fichés. 9 fiches, 9 retours, et les courants cessent d'être des impasses |
 | **K3** ★★★★ | **`F_Auteurs_Contemporains/`** (1 fiche : Stiegler) | **Haraway**, **Césaire**, **Mbembe**, **Said**, **Nussbaum**, **Sloterdijk** | Dossier le plus creux de l'arborescence `README` après les traditions. Haraway est à la charnière Genre + Écologie + Technique → la plus forte densité de liens |
 | **K4** ★★★ | **`06_Xxe_Siecle/` profondeur** | Créer `Philosophie_du_Langage/` (Russell, Wittgenstein) et combler les 9 fichiers du dossier. `Axe2_Intro.md`/`plan.md` = notes de travail : **archiver** dans `notes/` ou supprimer | Le XXe est le siècle le plus pauvre en courants au regard des 40 fiches penseurs concernées |
@@ -212,8 +217,9 @@ PY
 
 ## 8. Prochain agent — commence ici
 
-1. `cd ~/Philo && git log --oneline -3 && git status --short` — dépôt propre au 2026-10-05 ; B0/B1/P4/§3 clos, arbitrage §4 tranché (corpus d'abord).
-2. §5 **K1 — Philo de la technique / IA** : prochain lot de corpus (Simondon, Bergson, Wiener + concepts Alignement, Pharmakon, Psychopouvoir, Surveillance, Milieu_associé). **Pas de batch de subagents sans accord explicite.**
+1. `cd ~/Philo && git log --oneline -3 && git status --short` — dépôt propre au 2026-10-05 ; B0/B1/P4/§3 clos, arbitrage §4 tranché (corpus d'abord), **K1 lot 1 clos**.
+2. §5 **K1 — Philo de la technique / IA** : lot 1 fait (Simondon + les 4 pré-socratiques ≥ 85 l.). **Prochaine unité de travail : la fiche Bergson** (un commit), puis Wiener, puis les concepts (Alignement, Pharmakon, Psychopouvoir, Surveillance, Milieu_associé, Arché/Apeiron). **Pas de batch de subagents sans accord explicite.**
+3. Avant de créer une fiche : `ls C_Philosophes/ E_Concepts/ D_Oeuvres/` — ne jamais lier un nom non listé (`Ficher d'abord, lier ensuite`, §5).
 4. Tenir §0 à jour ; `verify_links.py` vert + tour complet à zéro manquance (hors Shankara→Plotin) avant chaque commit.
 
 **Cette section se périmera : tenir §0 et §8 à jour à chaque blockage clos.**
