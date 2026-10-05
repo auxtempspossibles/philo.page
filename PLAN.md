@@ -12,16 +12,18 @@
 
 - **96 fiches penseurs**, toutes ≥ 85 lignes. `E_Concepts/` 51 · `D_Oeuvres/` 14 · `B_Disciplines/` 9.
 - Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
-- **B1 clos** : B1.a commité (`31791cb`, 20 retours penseur→courant + Lyotard/Bauman ≥ 85 lignes) ;
-  B1.b commité (`f3fa1db`, 6 retours discipline→penseur, dont Sartre→Phénoménologie apparu après le plan).
-- Il reste **12 manquances préexistantes** (§2.c) : Kant ×7, Schopenhauer ×2 (05 + `E_Concepts/Progres`),
-  Beauvoir, Thomas d'Aquin — à traiter en commit séparé ou backlog explicite. `Shankara→Plotin` = asymétrie **voulue**.
-- Un **document de stratégie monétaire** (`strategie/roadmap-monetisation.html`) est écrit et chiffré, mais **dort dans un worktree non fusionné** (`.worktrees/feat-auto-20260930-b223ea72`).
-- **Risque zéro côté git** : dépôt propre, tout est commité. Le blocage réel est l'**arbitrage §4**.
+- **B1 clos** : B1.a commité (`31791cb`) ; B1.b commité (`f3fa1db`, 6 retours discipline→penseur).
+- **P4 clos** (`8a75c73`) : les 12 manquances préexistantes traitées (Kant ×7, Schopenhauer ×2,
+  Beauvoir, Thomas d'Aquin) ; notes `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivées dans `notes/`.
+  **Graphe à z dette** — seule reste `Shankara→Plotin`, asymétrie **voulue**, ne jamais corriger.
+- **Arbitrage §4 tranché (2026-10-05) : corpus d'abord.** La roadmap monétisation est **fusionnée
+  et commitée** (`strategie/roadmap-monetisation.html`, `737aaf5`) mais **non adoptée** ; le worktree
+  et la branche `feat/auto-20260930` sont supprimés.
+- Prochain lot décidé : **K1 — Philo de la technique / IA** (§5). Le dépôt est propre, tout commité.
 
 ---
 
-## 1. BLOCKER B0 — sécuriser avant tout (~10 min)
+## 1. BLOCKER B0 — sécuriser avant tout ✅ CLOS (2026-10-03, `6242b6a` + `c314fdb` + `295c1ee`)
 
 **Ne rien écrire d'autre avant d'avoir fait ça.** 7 fichiers de travail réel sont non protégés.
 
@@ -90,21 +92,14 @@ python3 scripts/verify_links.py --bidirectional B_Disciplines
 | `Epistemologie.md` | **Socrate** | ⚠️ le lien est dans `## Voir aussi` → **supprimer** ce lien plutôt que forcer un retour (règle : « Voir aussi » = unidirectionnel) |
 | `Existentialisme.md` (B_Disciplines) | **Schopenhauer** | ⚠️ même cas : lien ligne 19 sous forme de « Voisin » dans le corps → soit **promouvoir** Schopenhauer en section « Penseurs », soit retirer |
 
-### B1.c — 12 manquances **préexistantes** (pas de la session du 30/09)
+### B1.c — 12 manquances **préexistantes** ✅ CLOS (`8a75c73`, 2026-10-05)
 
-Trouvées en faisant un tour complet du graphe avec le script lui-même. À traiter **après** B1.a/b,
-dans un commit séparé, ou à laisser explicitement en backlog — **mais pas de les ignorer en croyant
-que le dépôt est à zéro** :
-
-```
-05_XIXe_Siecle/Existentialisme   -> Schopenhauer     06_Xxe_Siecle/Existentialisme -> Simone_de_Beauvoir
-D_Oeuvres/Critique_Jugement_Kant -> Kant             E_Concepts/Das_absolute_Ich   -> Kant
-E_Concepts/Eudaimonia            -> Kant             E_Concepts/Idealisme_subjectif -> Kant
-E_Concepts/Idee_innee            -> Kant             E_Concepts/Tathandlung        -> Kant
-E_Concepts/Theorie_des_Formes    -> Kant             E_Concepts/Scolastique        -> Thomas_d_Aquin
-E_Concepts/Progres               -> Schopenhauer
-```
-(`A_Grege_Traditions/Indienne/Shankara.md -> Plotin` : penseur→penseur, **asymétrie voulue**, ne pas corriger.)
+Traitées comme prévu : Kant ×7 (retours posés dans sa fiche — ligne `## Liens avec d'autres philosophes`
+pour les Figures fichtéennes/kantiennes, ligne `**Œuvre**` pour Critique_Jugement, `## Concepts associés`
+pour Raison/Téléologie), Schopenhauer ×2 (Courant 05 + lien `E_Concepts/Progres`), Beauvoir ×1
+(Courant `06_Xxe_Siecle/Existentialisme`), Thomas d'Aquin ×1 (lien Scolastique dans Influences).
+`06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivés dans `notes/`. **Le graphe est à z dette.**
+Ne subsiste que `Shankara→Plotin` : asymétrie **voulue** (règle du dépôt), à ne jamais « corriger ».
 
 ### Critère de sortie de B1
 
@@ -143,24 +138,17 @@ Obsidian, malgré `verify_links.py` vert. Le script ne peut pas détecter ça �
 
 ---
 
-## 4. ARBITRAGE À FAIRE PAR JEAN-CHRISTOPHE (pas par l'agent)
+## 4. ARBITRAGE — ✅ TRANCHÉ PAR JEAN-CHRISTOPHE le 2026-10-05 : **corpus d'abord**
 
-`strategie/roadmap-monetisation.html` (15 Ko, 30/09, dans le worktree `feat-auto-20260930-b223ea72`)
-conclut : **geler l'enrichissement du corpus**. Verbatim :
-
-> « Une 98ᵉ fiche n'a aucune valeur commerciale ici ; le premier euro, lui, en a une énorme. »
-
-Sa thèse : **ne pas** se positionner sur la formation IA générique (228 organismes en France, marché
-déclaré saturé) ni sur l'AI Act comme carnet de commandes (art. 4 n'exige **aucune** formation externe,
-**aucun** certificat), mais sur la **gouvernance morale de l'IA** — qui décide, sur quelle base, qui en
-répond — à 2 000–8 000 €/mission, où le corpus est le seul actif différenciant.
-
-**Question à poser, une fois, au début de la session. Ne pas trancher à sa place.**
-
-| Réponse | Ce qu'on fait |
-|---|---|
-| **OUI, on adopte** | (1) fusionner `strategie/` dans `main` ; (2) re-rubriquer `TODO.md` : le corpus passe en **« maintenance : mailonly, plus d'enrichissement »**, B0+B1 restent valides (ce sont des corrections, pas du contenu neuf) ; (3) le **livrable suivant n'est plus une fiche** mais **une page de vente « gouvernance morale de l'IA »**, appuyée sur des fiches existantes (Bostrom, Stiegler, Latour, Butler, Morton, Lyotard + `E_Concepts/Liberte`, `Intentionnalite`, `Moteur_immobile`) ; (4) puis 100 entreprises cibles → 10 RDV → **1 mission facturée** comme seuil avant tout autre investissement (pas de site, pas de logo, pas de Qualiopi avant). |
-| **NON, corpus d'abord** | On descend au §5, par rendement décroissant. |
+La roadmap de monétisation est **fusionnée dans `main`** (`strategie/roadmap-monetisation.html`)
+pour rester consultable, mais **non adoptée** : on continue l'enrichissement selon le §5.
+Le worktree `feat-auto-20260930-b223ea72` est supprimé. Prochaine décision de lot : **P4**
+(dette de liens, §2.c) **avant** K1. Si un jour la réponse devient « OUI, on adopte » :
+(1) le corpus repasse en maintenance, (2) le livrable suivant est **une page de vente
+« gouvernance morale de l'IA »** appuyée sur les fiches existantes (Bostrom, Stiegler, Latour,
+Butler, Morton, Lyotard + `E_Concepts/Liberte`, `Intentionnalite`, `Moteur_immobile`),
+(3) puis 100 entreprises cibles → 10 RDV → **1 mission facturée** comme seuil avant tout autre
+investissement (pas de site, pas de logo, pas de Qualiopi avant).
 
 ---
 
@@ -224,18 +212,17 @@ print(len(miss)); [print(s,"->",d) for s,d in miss]
 PY
 ```
 
-**Worktree en suspens** : `.worktrees/feat-auto-20260930-b223ea72` — branche `feat/auto-20260930-b223ea72`,
-base `a228682` (donc **antérieure** à `cc3b4fd`), contient **uniquement** `strategie/roadmap-monetisation.html`
-en untracked. Fusion = `git checkout main && git add` de ce fichier depuis l'autre arbre, ou `cp` ;
-pas de merge commit à proprement parler. À **gitignorer** dès que traité.
+**Worktree traité (2026-10-05)** : `strategie/roadmap-monetisation.html` fusionné dans `main`
+(`737aaf5`), worktree `.worktrees/feat-auto-20260930-b223ea72` et branche `feat/auto-20260930-b223ea72`
+**supprimés**. `.worktrees/` reste au `.gitignore` (d'autres worktrees peuvent exister plus tard).
 
 ---
 
 ## 8. Prochain agent — commence ici
 
-1. `cd ~/Philo && git log --oneline -3 && git status --short` — dépôt propre au 2026-10-05 ; B0 et B1 sont clos.
-2. §2.c : trancher les **12 manquances préexistantes** (commit séparé) ou les assumer explicitement en backlog.
-3. §4 : **pose la question de l'arbitrage**, n'y réponds pas toi-même. C'est LE blocage en cours.
-4. §3 (unification du style de liens) et §5 (backlog K1…K6) uniquement sur réponse explicite.
+1. `cd ~/Philo && git log --oneline -3 && git status --short` — dépôt propre au 2026-10-05 ; B0/B1/P4 clos, arbitrage §4 tranché (corpus d'abord).
+2. §3 : statuer sur l'**unification du style de liens** (a) racine vs (b) double style — décision ouverte, à poser avant un gros travail de maillage.
+3. §5 **K1 — Philo de la technique / IA** : prochain lot de corpus (Simondon, Bergson, Wiener + concepts Alignement, Pharmakon, Psychopouvoir, Surveillance, Milieu_associé). **Pas de batch de subagents sans accord explicite.**
+4. Tenir §0 à jour ; `verify_links.py` vert + tour complet à zéro manquance (hors Shankara→Plotin) avant chaque commit.
 
 **Cette section se périmera : tenir §0 et §8 à jour à chaque blockage clos.**

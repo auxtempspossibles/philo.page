@@ -13,9 +13,9 @@
 > - `verify_links.py` : **0 lien cassé** · 2282 liens · 0 fuite `wiki/` · `--bidirectional 07` OK · `--bidirectional B_Disciplines` OK.
 > - Restent **12 manquances préexistantes** (`PLAN.md` §2.c), hors dette neuve.
 >
-> Un document de **stratégie monétaire** (`.worktrees/feat-auto-20260930-b223ea72/strategie/roadmap-monetisation.html`,
-> 30/09) conclut à **geler l'enrichissement du corpus** et à se positionner sur la **gouvernance morale de l'IA**.
-> Il n'est **pas fusionné** dans `main` et attend un arbitrage de Jean-Christophe — `PLAN.md` §4. **C'est le blocage en cours.**
+> - ~~**[P4] 12 manquances préexistantes**~~ ✅ FAIT (`8a75c73`) — Kant ×7, Schopenhauer ×2, Beauvoir, Thomas d'Aquin ; notes `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivées dans `notes/`. Graphe **à z dette** (hors `Shankara→Plotin`, asymétrie voulue).
+>
+> **Arbitrage §4 tranché (2026-10-05)** : **corpus d'abord.** `strategie/roadmap-monetisation.html` fusionné dans `main` (`737aaf5`) mais **non adopté** ; worktree et branche `feat/auto-20260930` supprimés. Prochaine étape : décision §3 (style de liens), puis lot **K1 — philo de la technique / IA**.
 
 ## 🎯 Objectif du projet
 
@@ -59,7 +59,11 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 ## 🔜 Priorités (ordre d'exécution)
 
-> ### 🎯 En cours — Phase 6 (backlog) : fiches de courant des sous-dossiers vides
+> ### 🎯 En cours — K1 (backlog §5) : Philo de la technique / IA
+>
+> **Suite de P3 (batch 3 fait, 2026-09-16), P4 clos (2026-10-05, graphe à z dette). Prochaine décision ouverte : PLAN.md §3 — unifier le style de liens (`[[X|…]]` racine vs `[[../../X|…]]` relatif) avant tout gros maillage.**
+>
+> ### ✅ Phase 6 (backlog clos) : fiches de courant des sous-dossiers vides
 >
 > **11/11 faites** : `02/Patristique/Patristique`, `04/Rationalisme/Rationalisme`, `02/Scolastique/Scolastique`, `03/Humanisme/Humanisme`, `03/Philosophie_Politique/Philosophie_Politique`, `04/Empirisme/Empirisme`, `04/Lumieres/Lumieres`, `06/Existentialisme/Existentialisme`, `06/Phenomenologie/Phenomenologie`, `06/Philosophie_Analytique/Philosophie_Analytique`, `03/Science/Science`
 > (retours bidirectionnels posés ; `verify_links.py` : 0 lien cassé, bidirectionnalité OK).
@@ -201,10 +205,8 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - **[P2] Décider l'unification du style de liens** — le dépôt a **deux** conventions (`[[X|…]]` racine
   vs `[[../../X|…]]` relatif) ; `verify_links.py` **accepte les deux**, donc un lien `../../` vérifie vert
   mais peut être mort dans le graphe Obsidian. → `PLAN.md` §3.
-- **[P3] Arbitrage stratégie — ⬅ PROCHAINE DÉCISION (Jean-Christophe)** — adopter la roadmap monétisation (→ gel du corpus, page de vente comme
-  prochain livrable) ou continuer l'enrichissement (→ backlog K1…K6). → `PLAN.md` §4.
-- **[P4] 12 manquances préexistantes** (Kant ×7, Schopenhauer ×2, Beauvoir, Thomas d'Aquin, Socrate-rapport-stale,
-  archive `06_Xxe_Siecle/{plan,Axe2_Intro}.md`) — hors session du 30/09 ; `Shankara→Plotin` = asymétrie **voulue**, ne pas corriger.
+- **[P3] Arbitrage stratégie** ✅ TRANCHÉ (`2026-10-05`) — **corpus d'abord**. La roadmap est fusionnée dans `main` (`strategie/`, `737aaf5`), consultable mais non adoptée ; worktree supprimé. Prochain lot : **K1** (`PLAN.md` §5).
+- ~~**[P4] 12 manquances préexistantes**~~ ✅ FAIT (`8a75c73`) — retours posés (Kant ×7 dont Critique_Jugement en `**Œuvre**` + Figures fichtéennes en Liens/concepts ; Schopenhauer ×2 ; Beauvoir → courant 06 ; Thomas → E_Concepts/Scolastique) ; `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivés dans `notes/`. `Shankara→Plotin` = asymétrie **voulue**, laissée telle quelle.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
 > Vérifier après chaque création de fiche : `python3 scripts/verify_links.py --bidirectional <dossier>`.
