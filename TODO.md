@@ -202,9 +202,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 - ~~**[P0] Commiter les 7 fichiers du 30/09**~~ ✅ FAIT (`6242b6a` + `.gitignore` `295c1ee`) — `PLAN.md` §1.
 - ~~**[P1] Refermer le maillage des 3 courants neufs**~~ ✅ FAIT (`31791cb` B1.a + `f3fa1db` B1.b) — Lyotard/Bauman ≥ 85 lignes avec `## Hubs` ; 6 retours discipline→penseur posés.
-- **[P2] Décider l'unification du style de liens** — le dépôt a **deux** conventions (`[[X|…]]` racine
-  vs `[[../../X|…]]` relatif) ; `verify_links.py` **accepte les deux**, donc un lien `../../` vérifie vert
-  mais peut être mort dans le graphe Obsidian. → `PLAN.md` §3.
+- ~~**[P2] Décider l'unification du style de liens**~~ ✅ FAIT (`69ccadd`) — **option (a) : tout en style racine**. 340 wikilinks `[[../..]]` + 153 liens markdown `.md` convertis dans 89 fichiers via `scripts/unify_links_root.py` (conversion sémantique, alias préservés). `PLAN.md` §3 clos.
 - **[P3] Arbitrage stratégie** ✅ TRANCHÉ (`2026-10-05`) — **corpus d'abord**. La roadmap est fusionnée dans `main` (`strategie/`, `737aaf5`), consultable mais non adoptée ; worktree supprimé. Prochain lot : **K1** (`PLAN.md` §5).
 - ~~**[P4] 12 manquances préexistantes**~~ ✅ FAIT (`8a75c73`) — retours posés (Kant ×7 dont Critique_Jugement en `**Œuvre**` + Figures fichtéennes en Liens/concepts ; Schopenhauer ×2 ; Beauvoir → courant 06 ; Thomas → E_Concepts/Scolastique) ; `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivés dans `notes/`. `Shankara→Plotin` = asymétrie **voulue**, laissée telle quelle.
 
