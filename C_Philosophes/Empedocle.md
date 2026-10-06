@@ -73,6 +73,7 @@
 - **Fiches sœurs** de la période : [[C_Philosophes/Thales|Thalès]], [[C_Philosophes/Heraclite|Héraclite]], [[C_Philosophes/Parmenide|Parménide]] — les quatre pôles du débat ionien-italique.
 
 ## Concepts associés
+- **Archè / Apeiron** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — la réponse d'Empédocle à l'illimité : des **racines** déterminées en nombre fini, mues par deux forces (Amour et Discorde) — deux principes de natures différentes.
 - **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — le médecin-poète : les *pharmaka* guérissent et empoisonnent, et le savoir de la nature est indissociablement bienfait et menace (l'ancêtre grec du problème que Derrida et Stiegler rouvrent).
 
 ## Notes personnelles

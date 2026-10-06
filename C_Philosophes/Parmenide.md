@@ -69,6 +69,7 @@
 
 ## Hubs
 - **Période** → [[01_Antiquite/periode|Antiquité]] — section I (Pré-socratiques : l'être contre le devenir).
+- **Concepts** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — contre l'illimité d'Anaximandre : l'être est **borné** (*peras*), achevé, et la génération qui ferait naître l'être du non-être est impensable.
 - **À venir en concepts** : `E_Concepts/Etre` (à créer, ou homologue existant à rattacher), `E_Concepts/Un_et_multiple` — la question n'aura pas de fiche propre tant que ces entrées n'existent pas ; Zénon et Mélissos n'ont pas de fiche penseur.
 - **Fiches sœurs** : [[C_Philosophes/Thales|Thalès]] (Milet), [[C_Philosophes/Heraclite|Héraclite]] (Éphèse), [[C_Philosophes/Empedocle|Empédocle]] (Agrigente) — les quatre pôles du débat ionien-italique.
 

@@ -67,6 +67,7 @@
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
 - **Être** → [[E_Concepts/Etre/Etre|Être]].
 
+- **Archè** → [[E_Concepts/Arche/Arche|Archè]] — *Métaphysique* V, 1012b34-1013a23 : « ce dont une chose vient, ce par quoi elle est, ce par quoi elle est connue » ; l'archè devient la **cause** (*aitia*) et se déploie en quatre — matérielle, formelle, efficiente, finale.
 - **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — la *phronesis* (Éthique à Nicomaque, livre VI) est le savoir du **cas particulier** : l'alignement est le rêve inverse, formaliser d'avance ce que la prudence ne peut que décider en situation.
 - **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque]].
 

@@ -96,6 +96,7 @@
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
+- **Apeiron** → [[E_Concepts/Apeiron/Apeiron|Apeiron]] — le *Philèbe* (23c-27c) : tout étant est mélange de **limite** (*peras*) et d'**illimité** (*apeiron*), la juste mesure étant l'œuvre du *nous* — la paire pythagoricienne devient une grille ontologique.
 - **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — le *Phèdre* (274b-275b) : Theuth offre l'écriture comme **remède à la mémoire**, le roi la refuse comme **poison** ; Derrida lit dans cette indécision la structure de tout support de mémoire.
 
 ## Notes personnelles

@@ -76,7 +76,7 @@
 
 ## Hubs
 - **Période** → [[01_Antiquite/periode|Antiquité]] (section I — Pré-socratiques : tableau « Le débat central : l'un et le multiple », ligne **Monisme** ; Thalès y est nommé).
-- **À venir en concepts** : `Arché` et `Apeiron` — les deux termes milésiens manquants dans `E_Concepts/` ; pas de lien avant création (règle : ficher d'abord, lier ensuite). Thalès attend ses propres concepts.
+- **Concept** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — Thalès pose **l'eau** comme principe (l'archè comme élément observable) ; l'illimité d'Anaximandre, son cadet, est la première réponse **non élémentaire**.
 - **Fiches sœurs** de la même école : [[C_Philosophes/Heraclite|Héraclite]] (Éphèse, fr. 1-130), [[C_Philosophes/Parmenide|Parménide]] (Élée, fr. 1-28), [[C_Philosophes/Empedocle|Empédocle]] (Agrigente, fr. 1-177, les *racines* et les *forces*).
 
 ## Notes personnelles

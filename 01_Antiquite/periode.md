@@ -45,6 +45,8 @@ Les **pré-socratiques** sont les premiers penseurs grecs qui cherchent une **ex
 | **Démocrite** | Abdère | L'atomisme ; le vide et les atomes | — |
 | **Pythagore** | Crotone | Le nombre comme archè ; mathématiques ; métempsycose | — |
 
+**Concepts de la période :** [[E_Concepts/Arche/Arche|Archè]] (le principe premier : eau, illimité, air, feu, être, racines) · [[E_Concepts/Apeiron/Apeiron|Apeiron]] (l'illimité d'Anaximandre et la justice cosmique).
+
 ### Le débat central : l'un et le multiple
 
 | Position | Auteur | Thèse |
@@ -159,6 +161,7 @@ Pour la fiche détaillée, voir [Neoplatonisme/periode.md](Neoplatonisme/periode
 - [ ] Lien vers `B_Disciplines/Metaphysique/` — concept de l'être depuis Parménide jusqu'à Aristote
 - [ ] Lien vers `B_Disciplines/Logique/` — Aristote, l'*Organon*
 - [ ] Lien vers `B_Disciplines/Philosophie_Politique/` — Platon, Aristote
+- [x] Concepts milésiens : [[E_Concepts/Arche/Arche|Archè]] et [[E_Concepts/Apeiron/Apeiron|Apeiron]] (+ retours dans Thalès, Héraclite, Parménide, Empédocle)
 - [ ] Lien vers `E_Concepts/Verite/` — Parménide, Platon
 - [ ] Lien vers `E_Concepts/Justice/` — Platon, Aristote
 - [ ] Lien vers `E_Concepts/Bien/` — Socrate, Platon, Aristote
