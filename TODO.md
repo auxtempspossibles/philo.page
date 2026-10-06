@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-05** (P4, §3, puis **K1 lot 1** : 5 fiches ≥ 85 lignes — `f7df920`, `b6e34c0`, `180c078`, `20852d6`)
+> Dernière mise à jour : **2026-10-05** (P4, §3, **K1 complet** : lot 1 `f7df920`→`20852d6`, puis Bergson `227fba3`, Wiener `b82a808` et les 7 concepts `eb2d081`→`7e0283d`)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -19,7 +19,12 @@
 >
 > **§3 clos** (`69ccadd`) : style de liens **unifié sur la racine**. **P4 clos** (`8a75c73`) : graphe à z dette (hors `Shankara→Plotin`, voulu).
 >
-> **K1 lot 1 fait (2026-10-05)** : [[C_Philosophes/Simondon|Simondon]] 96 l., [[C_Philosophes/Thales|Thalès]] 93 l., [[C_Philosophes/Heraclite|Héraclite]] 85 l., [[C_Philosophes/Parmenide|Parménide]] 85 l., [[C_Philosophes/Empedocle|Empédocle]] 85 l. — `verify_links.py` 0 lien cassé, 0 fuite ; bidirectionnel : 1 seule manquance (l'asymétrie voulue Shankara→Plotin). Reste de K1 : **Bergson**, **Wiener**, puis les concepts.
+> **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » de bout en bout :
+> - **lot 1** : [[C_Philosophes/Simondon|Simondon]] 96 l., [[C_Philosophes/Thales|Thalès]] 93 l., [[C_Philosophes/Heraclite|Héraclite]] 85 l., [[C_Philosophes/Parmenide|Parménide]] 85 l., [[C_Philosophes/Empedocle|Empédocle]] 85 l. (`f7df920` → `20852d6`).
+> - **lot 2** : [[C_Philosophes/Bergson|Bergson]] 98 l. (`227fba3`, + §IX de `05_XIXe_Siecle/periode` et 4 disciplines) · [[C_Philosophes/Norbert_Wiener|Wiener]] 93 l. (`b82a808`, + §V de `06_Xxe_Siecle/periode`, IA/transhumanisme, 3 disciplines).
+> - **lot 3 — les 7 concepts** : [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] (`eb2d081`), [[E_Concepts/Surveillance/Surveillance|Surveillance]] (`d08f2e5`), [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] (`59913ce`), [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] (`7fb1f38`), [[E_Concepts/Alignement/Alignement|Alignement]] (`dc27c8f`), et la paire milésienne [[E_Concepts/Arche/Arche|Archè]] + [[E_Concepts/Apeiron/Apeiron|Apeiron]] (`7e0283d`).
+> - Chaque unité a posé ses **retours bidirectionnels dans le même commit**. `verify_links.py` : 228 fichiers, 2577 liens, 0 lien cassé, 0 fuite ; bidirectionnel : 1 seule manquance (l'asymétrie voulue Shankara→Plotin).
+> - **Non fait** : **Huelseley** (orthographe à confirmer) ; **Haraway** renvoyée en K3. **Dettes ouvertes** : fiches de courant `Spiritualisme` (05) et `Cybernetique` (06), concepts `Duree`/`Elan_vital`/`Intuition`, œuvres `Matiere_et_memoire_Bergson` et `Cybernetics_Wiener`.
 
 ## 🎯 Objectif du projet
 
@@ -73,9 +78,11 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > `verify_links.py` : 0 lien cassé, 0 fuite ; contrôle bidirectionnel : 1 seule
 > manquance, l'asymétrie intentionnelle Shankara → Plotin.
 >
-> **Reste de K1 (non commencé, sur accord explicite)** : fiche **Bergson** et fiche
-> **Wiener**, puis les concepts (`Alignement`, `Pharmakon`, `Psychopouvoir`,
-> `Surveillance`, `Milieu_associé`, et les manques milésiens `Arché`/`Apeiron`).
+> **Prochain lot : K2** (`PLAN.md` §5) — les concepts des 3 courants neufs de `07`
+> (`Différend`, `Modernite_liquide`, `Communs`, `Hyperobjet`, `Anthropocene`,
+> `Performativite`, `Intersectionnalite`, `Heteronormativite`, `Post_verite`) : 9 fiches,
+> 9 retours, coût quasi nul. **Alternative à trancher** : combler les 38 fiches penseurs
+> sous le plancher de 85 lignes, ou enchaîner K4 (`06_Xxe_Siecle/Philosophie_du_Langage/`).
 > **Pas de batch de subagents sans accord explicite.**
 >
 > ### ✅ Phase 6 (backlog clos) : fiches de courant des sous-dossiers vides
