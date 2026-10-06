@@ -67,6 +67,7 @@
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
 - **Être** → [[E_Concepts/Etre/Etre|Être]].
 
+- **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — la *phronesis* (Éthique à Nicomaque, livre VI) est le savoir du **cas particulier** : l'alignement est le rêve inverse, formaliser d'avance ce que la prudence ne peut que décider en situation.
 - **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque]].
 
 ## Notes personnelles

@@ -12,6 +12,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
+| « Some Moral and Technical Consequences of Automation » | 1960 | *Science* : la **patte de singe** et l'apprenti sorcier — la première formulation du problème que nous appelons « alignement » (repris par Bostrom en 2014). |
 | « Behavior, Purpose and Teleology » (avec Rosenblueth et Bigelow) | 1943 | Article fondateur : la **finalité** peut être définie *sans* intention, par le comportement et la **rétroaction** — la téléologie d'Aristote devient un mécanisme observable. |
 | *Cybernetics, or Control and Communication in the Animal and the Machine* | 1948 | Le livre-manifeste : la **boucle de rétroaction** (feedback), information et entropie, le « nég-entropie » du vivant, l'analogie animal/machine. |
 | *The Human Use of Human Beings* | 1950 (rév. 1954) | Le versant éthique : la **seconde révolution industrielle** (l'automatisation des décisions), la dégradation de l'information par les marchés et le spectacle, l'appel à une société « à taille humaine ». |
@@ -79,6 +80,7 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] (section « Sciences, technique, information »).
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] — Wiener comme **arrière-plan fondateur** (le Golem, la seconde révolution industrielle).
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]], [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
+- **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — l'ancêtre du mot : « Some Moral and Technical Consequences of Automation » (*Science*, 1960) — la patte de singe, l'apprenti sorcier, le Golem ; si une machine décide, il faut que **ses buts** soient les nôtres.
 - **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — la surveillance comme **boucle de contrôle** : un système observe son milieu, compare à une consigne, corrige ; la question politique devient « qui fixe la consigne ? ».
 - **Milieu associé** → [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] — l'écart avec Simondon : chez Wiener le milieu est ce que la **boucle de rétroaction** recoupe (environnement de contrôle), chez Simondon ce qui **se produit** dans l'individuation (genèse, non commande).
 

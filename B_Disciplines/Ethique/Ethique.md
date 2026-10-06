@@ -49,6 +49,8 @@ règle suivie par habitude ?
 - [[C_Philosophes/Bruno_Latour|Bruno Latour]] : éthique de la **Terre** et des non-humains — la « nature-politique » ; le **dialogue** entre humains et non-humains ; la **trajectoire de Gaïa** (ni nature fixe ni pure construction sociale).
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] : l'**écologie sombre** — penser avec la mélancolie ; les hyperobjets nous obligent à une humilité épistémique ; l'**inter-être** rend l'éthique omniprésente.
 
+**Concept à relier :** [[E_Concepts/Alignement/Alignement|Alignement]] — la conformité entre le comportement d'un système autonome et les valeurs humaines : spécifier, choisir les valeurs, décider qui décide. C'est le point où l'éthique contemporaine cesse d'être un discours sur les principes pour devenir une question de **conception**.
+
 ## Voir aussi
 
 - Périodes : [[02_Moyen_Age/periode]] · [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]] · [[07_Contemporain/periode]]

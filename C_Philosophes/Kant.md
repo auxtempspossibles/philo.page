@@ -75,6 +75,7 @@
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
+- **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — l'impératif catégorique comme tentative de donner à la morale une **forme** universalisable ; le débat sur l'alignement hérite de ce geste et de sa difficulté (une règle générale ne dit pas le cas singulier).
 
 ## Notes personnelles
 - La **Critique de la Raison pure** est l'un des livres les plus difficiles jamais écrits en philosophie. Kant utilise un langage technique (transcendantal, a priori, synthétique) qu'il faut apprendre.
