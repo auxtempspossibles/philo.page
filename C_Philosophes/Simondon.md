@@ -62,6 +62,7 @@
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — réhabilitée par Simondon : la perte de **sens de l'objet technique** plutôt que la perte de soi dans le travail (Marx).
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]] — la résolution des tensions (métastabilité) en donne une version non hégélienne : la contradiction ne se « dépasse » pas dans un concept supérieur, elle se **résout** en structure.
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — l'ontologie simondonienne est l'exact inverse : tout être est **métastable**, chargé de potentialités ; il n'y a pas de stable, seulement des individus en cours d'advenir.
+- **Psychopouvoir** → [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] — chez Simondon, l'individuation psychique et collective est **première** : toute captation de l'attention est une atteinte à l'individuation, donc au vivant — la politisation de la *métastabilité*.
 - **Milieu associé** → [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] — **le** concept clé : la turbine Guimbal, l'eau à la fois énergie et réfrigérant ; le milieu n'est pas un contenant mais ce que l'individuation produit en même temps qu'elle se produit.
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — lu chez Simondon comme *advenue du nouveau* : l'invention technique est ce qui contredit l'entropie et crée de la structure (contre le progrès linéaire).
 

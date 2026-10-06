@@ -42,6 +42,7 @@
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 
 ## Concepts associés
+- **Psychopouvoir** → [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] — l'étage suivant du biopouvoir (Stiegler) : non plus gérer la vie biologique des populations, mais **capter l'attention** et la vie psychique.
 - **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — le panoptique : voir sans être vu, produire des conduites par l'incertitude du regard ; de la société disciplinaire à la surveillance liquide.
 
 ## Notes personnelles
