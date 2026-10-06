@@ -72,6 +72,9 @@
 - **À venir en concepts** : `E_Concepts/Éléments` / `E_Concepts/Amour_et_Discorde` n'existent pas encore ; la physique d'Empédocle n'a pas de fiche concept, et le rapprochement avec l'écologie ([[C_Philosophes/Timothy_Morton|Morton]] et les éthiques animales) reste à écrire.
 - **Fiches sœurs** de la période : [[C_Philosophes/Thales|Thalès]], [[C_Philosophes/Heraclite|Héraclite]], [[C_Philosophes/Parmenide|Parménide]] — les quatre pôles du débat ionien-italique.
 
+## Concepts associés
+- **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — le médecin-poète : les *pharmaka* guérissent et empoisonnent, et le savoir de la nature est indissociablement bienfait et menace (l'ancêtre grec du problème que Derrida et Stiegler rouvrent).
+
 ## Notes personnelles
 - Empédocle est **poète et scientifique** à la fois : son système explique le multiple, le changement et la vie sans recourir au mythe, tout en gardant une dimension religieuse (la chute du *daimôn* par la Haine). La séparation des deux est un héritage moderne, pas une donnée du texte.
 - Ses **forces d'attraction et de séparation** préfigurent les débats modernes sur les forces de la nature — et la psychanalyse freudienne (Éros/Thanatos) les cite explicitement.

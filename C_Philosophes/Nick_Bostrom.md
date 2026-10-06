@@ -76,6 +76,7 @@
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ## Concepts associés
+- **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — la tension **gouvernance / pharmacologie** avec Stiegler : le risque à borner (alignement, moratoires) contre le soin à composer ; aucune des deux positions ne suffit seule.
 - **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — l'hypothèse du **monde vulnérable** (2019) : si une technologie de destruction est à portée d'un individu, la survie peut exiger une surveillance totale (le « totalitarisme à clé unique ») — l'argument qui inverse Foucault.
 
 ## Notes personnelles

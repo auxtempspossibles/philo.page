@@ -96,6 +96,7 @@
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
+- **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — le *Phèdre* (274b-275b) : Theuth offre l'écriture comme **remède à la mémoire**, le roi la refuse comme **poison** ; Derrida lit dans cette indécision la structure de tout support de mémoire.
 
 ## Notes personnelles
 - Le fait que Platon ait écrit sous forme de **dialogues** (et non de traités) est en soi un choix philosophique : la vérité se construit par l'échange dialectique, non par le dogme.

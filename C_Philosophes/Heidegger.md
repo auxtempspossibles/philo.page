@@ -76,6 +76,7 @@
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]].
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+- **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — « là où croît le danger croît aussi ce qui sauve » : l'ambiguïté de l'essence de la technique (danger et salut), pensée comme histoire de l'être là où Stiegler la pense comme **pharmacologie**.
 - **IA et transhumanisme** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
 
 ## Œuvres associées
