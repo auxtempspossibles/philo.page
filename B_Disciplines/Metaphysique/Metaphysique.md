@@ -29,6 +29,10 @@ sont-ils reliés par la cause et la fin ?
 - [[C_Philosophes/Leibniz|Leibniz]] : les **monades**, substances simples sans parties ; le possible et le réel dans le choix divin ; « préétablissement harmonique » pour rendre compte de la causalité.
 - Périodes : [[01_Antiquite/Socrate_Platon_Aristote/periode]] · [[02_Moyen_Age/periode]] · [[04_Modernite/periode]] · [[06_Xxe_Siecle/periode]]
 
+## Le tournant du XXe : la durée contre la substance
+
+- [[C_Philosophes/Bergson|Bergson]] : l'être est **durée**, non substance ; la réalité est un flux créateur (*élan vital*) dont les « choses » sont des coupes prises par l'action — la métaphysique comme **science qui se passe de symboles** (l'intuition), et non comme système de concepts.
+
 ## Le XXe siècle : la question de l'être
 
 - [[C_Philosophes/Heidegger|Heidegger]] : réouvre la **question de l'être**, oubliée depuis l'antiquité ; distinction être/étants (`Sein`/`Seiende`) ; le Dasein comme chemin d'accès à l'être.

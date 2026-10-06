@@ -66,7 +66,7 @@
 - **Continuité · [[C_Philosophes/Kant|Kant]]** → les monades sont les objets de la *Critique du jugement* (les *fins* de la nature)
 - **Continuité · Goethe, [[C_Philosophes/Schelling|Schelling]], Novalis** → les monades sont des âmes, et le monde est vivant
 - **Continuité · [[C_Philosophes/Husserl|Husserl]], Frege, [[C_Philosophes/Russell|Russell]]** → la *Caractéristique universelle* est une anticipation de la logique mathématique
-- **Influence · Bergson** → les petites perceptions inspirent l'**inconscient** bergsonien
+- **Influence · [[C_Philosophes/Bergson|Bergson]]** → les petites perceptions inspirent l'**inconscient** bergsonien
 - **Filiation · Whitehead** → la *process philosophy* est une forme de néo-leibnizianisme
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].

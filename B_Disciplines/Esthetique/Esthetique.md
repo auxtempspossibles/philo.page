@@ -23,6 +23,7 @@ plaisir ?
 
 - [[C_Philosophes/Hegel|Hegel]] : le **beau esthétique**, « sensation charnelle de l'idée » ; dans son système, l'art ne suffit plus à dire la vérité, dépassé par la religion et la philosophie (« fin de l'art »).
 - [[C_Philosophes/Nietzsche|Nietzsche]] : l'art comme véritable mission métaphysique — l'origine tragique de la grecque dans la tension **apollinien/dionysiaque** ; l'affirmation d'une vie au-delà du bien et du mal.
+- [[C_Philosophes/Bergson|Bergson]] : le **comique** comme « du mécanique plaqué sur du vivant » (*Le Rire*, 1900) — le rire est un fait social, une correction de la raideur ; et l'art comme perception **désintéressée**, qui déchire le voile utilitaire des concepts.
 
 ## Voir aussi
 

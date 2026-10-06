@@ -30,7 +30,7 @@
 
 ## Influences
 - **À l'influence de :** Peirce (la maxime pragmatiste), Emerson (l'individualisme), Darwin (l'adaptation), Renouvier (la liberté comme acte)
-- **Il a influencé :** Dewey (l'instrumentalisme), Bergson (admiration mutuelle), Russell (débats), Wittgenstein, Rorty (néo-pragmatisme)
+- **Il a influencé :** Dewey (l'instrumentalisme), [[C_Philosophes/Bergson|Bergson]] (admiration mutuelle), Russell (débats), Wittgenstein, Rorty (néo-pragmatisme)
 
 ## Citations marquantes
 > « La trace du serpent humain recouvre tout. » — *Pragmatisme* (1907)
@@ -39,7 +39,7 @@
 - **Filiation · [[C_Philosophes/Charles_Sanders_Peirce|Peirce]]** → le fondateur dont James popularise la maxime
 - **Influence · [[C_Philosophes/Charles_Renouvier|Renouvier]]** → la sortie de la dépression, la liberté
 - **Filiation · Dewey** → l'héritier instrumentaliste
-- **Continuité · Bergson** → alliés contre l'intellectualisme
+- **Continuité · [[C_Philosophes/Bergson|Bergson]]** → alliés contre l'intellectualisme
 - **Opposition · [[C_Philosophes/Hegel|Hegel]], Bradley** → l'Absolu combattu
 - **Filiation · Rorty** → la renaissance pragmatiste au XXe siècle
 

@@ -153,6 +153,16 @@ Le XIXe siècle voit la **philosophie politique** confrontée à la **démocrati
 |---|---|---|---|
 | **Franz Brentano** | 1838–1917 | [C_Philosophes/Brentano.md](../C_Philosophes/Brentano) | *Psychologie du point de vue empirique* ; intentionnalité ; maître de Husserl, Meinong, Freud, Twardowski |
 
+## IX — Le spiritualisme et la philosophie de la vie (1889–1934)
+
+> *« Le temps est invention, ou il n'est rien du tout »* (Bergson).
+
+Contre le **positivisme** qui achève le siècle, une ligne **spiritualiste** traverse le tournant du siècle : la philosophie française de Ravaisson à Boutroux et Lachelier, et surtout Bergson, dont l'œuvre déborde sur le XXe siècle (jusqu'en 1934 ; le débat avec Einstein a lieu en 1922). Elle affirme que la **durée vécue** n'est pas le temps mesuré, que la vie est création et non mécanisme, et que la technique doit être jugée à l'aune de la conscience qu'elle exige.
+
+| Philosophe | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Henri Bergson** | 1859–1941 | [C_Philosophes/Bergson.md](../C_Philosophes/Bergson) | **Durée** contre temps spatialisé ; mémoire et cerveau (*Matière et mémoire*) ; **élan vital** (*L'Évolution créatrice*, 1907) ; intuition ; morale close / ouverte (*Les Deux Sources*, 1932) ; « la mécanique appelle la mystique » — la ligne K1 de la philosophie de la technique |
+
 ## Avant / Après
 
 - **Avant :** Modernité ([../04_Modernite/periode](../04_Modernite/periode)). Le XIXe siècle hérite de Kant (subjectivité), de la Révolution française (liberté, égalité), de la révolution industrielle (technique), de Darwin (évolution).
@@ -190,6 +200,7 @@ Le XIXe siècle voit la **philosophie politique** confrontée à la **démocrati
 - [x] Lien vers [`E_Concepts/Progres/`](../E_Concepts/Progres/) — Comte, Mill, Spencer
 - [x] Fiche Thomas Hill Green (néo-hégélien) (+ lien [[05_XIXe_Siecle/Idealisme/Idealisme|idéalisme britannique]]) — [C_Philosophes/Thomas_Hill_Green](../C_Philosophes/Thomas_Hill_Green)
 - [x] Fiche Mikhail Bakounine — [C_Philosophes/Mikhail_Bakunin](../C_Philosophes/Mikhail_Bakunin) + lien §IV + checklist
+- [x] Fiche Henri Bergson (1859-1941) (spiritualisme, durée, élan vital, critique de la technique) — [C_Philosophes/Bergson](../C_Philosophes/Bergson) + §IX
 
 ---
 *Créée le : 2026-09-06*

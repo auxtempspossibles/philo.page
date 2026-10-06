@@ -23,6 +23,10 @@ ma connaissance atteint-elle le réel, s'arrêtant parfois à l'apparence ?
 - [[C_Philosophes/Hume|Hume]] : l'empirisme dans ses limites — l'habitude, non la raison, pour l'induction et la causalité ; ce que le savoir peut réellement promettre.
 - **Synthèse critique** — [[C_Philosophes/Kant|Kant]] : dépassement de la dispute rationalisme/empirisme ; la connaissance vient de l'expérience mais n'y reste pas (formes a priori de sensibilité, catégories de l'entendement) ; bornes entre phénomène connaissable et noumène pensable (*Critique de la Raison pure*).
 
+## Le temps de la science : mesuré ou vécu ?
+
+- [[C_Philosophes/Bergson|Bergson]] : la science **mesure** le temps (elle le spatialise) mais ne le saisit pas ; d'où le débat de 1922 avec Einstein (« le temps des philosophes n'existe pas ») et *Durée et simultanéité*. La connaissance scientifique est une **traduction symbolique utile**, non l'être même du réel.
+
 ## Les âges des sciences : une connaissance qui progresse
 
 - [[C_Philosophes/D_Alembert|D'Alembert]] : diffuser le savoir comme entreprise collective — préface de l'*Encyclopédie*, foi dans l'esprit scientifique et son usage social.

@@ -24,7 +24,7 @@
 - Existentialisme (dans sa dimension phénoménologique)
 
 ## Influences
-- **A l'influence de :** Husserl (phénoménologie), Bergson (durée, vitalisme).
+- **A l'influence de :** Husserl (phénoménologie), [[C_Philosophes/Bergson|Bergson]] (durée, vitalisme).
 - **Il a influencé :** La phénoménologie contemporaine, les sciences cognitives, la philosophie de l'esprit.
 
 ## Citations marquantes

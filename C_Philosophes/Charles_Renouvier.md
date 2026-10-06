@@ -40,7 +40,7 @@
 - **Opposition · Cousin** → l'éclectisme combattu
 - **Influence · Lequier** → la liberté qui se fait
 - **Filiation · James** → le disciple américain inattendu
-- **Opposition · Bergson** → voisin et rival sur la liberté et le temps
+- **Opposition · [[C_Philosophes/Bergson|Bergson]]** → voisin et rival sur la liberté et le temps
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]] (républicanisme, morale indépendante, école laïque)
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
