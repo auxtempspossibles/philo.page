@@ -75,6 +75,9 @@
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 
+## Concepts associés
+- **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — l'hypothèse du **monde vulnérable** (2019) : si une technologie de destruction est à portée d'un individu, la survie peut exiger une surveillance totale (le « totalitarisme à clé unique ») — l'argument qui inverse Foucault.
+
 ## Notes personnelles
 Bostrom est **le philosophe analytique du futur**. Là où la tradition continentale a souvent regardé la technique comme aliénation ou dévoilement, Bostrom la traite comme un **problème de décision sous incertitude** : connaissances limitées, enjeux cosmiques, actions irréversibles. Son style est celui d'un **ingénieur philosophique** : distinctions, taxonomies, scénarios, probabilités.
 

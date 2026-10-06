@@ -41,6 +41,9 @@
 ## Hubs
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 
+## Concepts associés
+- **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — le panoptique : voir sans être vu, produire des conduites par l'incertitude du regard ; de la société disciplinaire à la surveillance liquide.
+
 ## Notes personnelles
 - Foucault ne cherche pas la "vérité" absolue, mais à comprendre comment les systèmes de savoir produisent des vérités. Sa méthode est une critique immanente : montrer que ce qui nous paraît naturel (la folie, le crime, la sexualité) est historiquement construit.
 - Sa pensée est une critique radicale des institutions (prison, hôpital, école) qui façonnent nos identités. Le pouvoir n'est pas un objet qu'on possède mais une relation qui s'exerce entre les individus.

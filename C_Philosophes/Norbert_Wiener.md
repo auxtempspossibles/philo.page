@@ -79,6 +79,7 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] (section « Sciences, technique, information »).
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] — Wiener comme **arrière-plan fondateur** (le Golem, la seconde révolution industrielle).
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]], [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
+- **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — la surveillance comme **boucle de contrôle** : un système observe son milieu, compare à une consigne, corrige ; la question politique devient « qui fixe la consigne ? ».
 - **Milieu associé** → [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] — l'écart avec Simondon : chez Wiener le milieu est ce que la **boucle de rétroaction** recoupe (environnement de contrôle), chez Simondon ce qui **se produit** dans l'individuation (genèse, non commande).
 
 ## Notes personnelles
@@ -86,7 +87,7 @@
 - **Le malentendu à éviter** : Wiener n'annonce pas l'IA triomphante, il en **avertit**. Sa morale est celle d'un conservateur inquiet de la « société automatique » ; le lire comme un technophile serait prendre l'inverse de son propos.
 - **Le point aveugle** : le mot « cybernétique » désigne chez lui une science de la **commande**, non une philosophie de l'esprit ; le glissement du contrôle à la cognition (puis au « capitalisme de surveillance ») est un **effet de postérité**, à ne pas lui imputer.
 - **Réserve de méthode** : l'œuvre de Wiener est double — articles de mathématiques (vérifiables) et essais prophétiques (contestables) ; les biographies (Conway et Siegelman, 2005) rappellent la part d'exagération et de solitude du personnage. La prudence est de mise sur les anecdotes.
-- **À relier un jour** : `E_Concepts/Alignement` (Bostrom, Stiegler, Wiener), `E_Concepts/Surveillance` (Foucault, Bauman, Wiener), `D_Oeuvres/Cybernetics_Wiener`, et la fiche de courant `06_Xxe_Siecle/Cybernetique` — le mot n'est aujourd'hui fiché nulle part.
+- **À relier un jour** : `E_Concepts/Alignement` (Bostrom, Stiegler, Wiener), `D_Oeuvres/Cybernetics_Wiener`, et la fiche de courant `06_Xxe_Siecle/Cybernetique` — le mot n'est aujourd'hui fiché nulle part.
 
 ---
 *Créée le : 2026-10-05*

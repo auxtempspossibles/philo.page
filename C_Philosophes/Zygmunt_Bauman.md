@@ -74,6 +74,7 @@
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — la « peur liquide », disposition permanente sans objet identifiable.
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]] — ce que la rationalité bureaucratique accomplit sans directive morale explicite.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — l'individualisation forcée : être libre de gérer seul des risques systémiques.
+- **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — *Liquid Surveillance* (2013, avec D. Lyon) : la surveillance volontaire et réciproque du consommateur, où chacun se donne à voir et note les autres.
 
 ## Notes personnelles
 - Bauman est un penseur de la *condition* : il ne propose pas de solutions mais décrit avec une précision chirurgicale comment le capitalisme tardif transforme les liens humains en transactions réversibles.
