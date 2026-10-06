@@ -79,7 +79,7 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] (section « Sciences, technique, information »).
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] — Wiener comme **arrière-plan fondateur** (le Golem, la seconde révolution industrielle).
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]], [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
-- **Concepts à créer** : `E_Concepts/Alignement`, `E_Concepts/Surveillance`, `E_Concepts/Milieu_associe` — les fiches concept de la ligne technique, prévues dans le lot K1 (pas de lien avant création).
+- **Milieu associé** → [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] — l'écart avec Simondon : chez Wiener le milieu est ce que la **boucle de rétroaction** recoupe (environnement de contrôle), chez Simondon ce qui **se produit** dans l'individuation (genèse, non commande).
 
 ## Notes personnelles
 - **Ce que Wiener apporte au corpus** : la **boucle**. Toutes les fiches de la ligne technique (Simondon, Stiegler, Bostrom, Morton) supposent un monde de systèmes qui s'auto-régulent, s'adaptent et optimisent ; Wiener est le nom de cette rupture.

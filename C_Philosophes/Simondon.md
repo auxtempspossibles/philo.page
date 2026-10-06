@@ -62,6 +62,7 @@
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — réhabilitée par Simondon : la perte de **sens de l'objet technique** plutôt que la perte de soi dans le travail (Marx).
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]] — la résolution des tensions (métastabilité) en donne une version non hégélienne : la contradiction ne se « dépasse » pas dans un concept supérieur, elle se **résout** en structure.
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — l'ontologie simondonienne est l'exact inverse : tout être est **métastable**, chargé de potentialités ; il n'y a pas de stable, seulement des individus en cours d'advenir.
+- **Milieu associé** → [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] — **le** concept clé : la turbine Guimbal, l'eau à la fois énergie et réfrigérant ; le milieu n'est pas un contenant mais ce que l'individuation produit en même temps qu'elle se produit.
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — lu chez Simondon comme *advenue du nouveau* : l'invention technique est ce qui contredit l'entropie et crée de la structure (contre le progrès linéaire).
 
 ## Notes personnelles
@@ -80,7 +81,7 @@
 ## Où cette fiche s'insère dans le dépôt (à relire après chaque vague K1)
 - **Concepts à créer** : `Individuation`, `Milieu_associé`, `Transduction` — Simondon en est l'auteur de référence ; ils rejoindront ce hub.
 - **Penseurs à créer** : **Deleuze** (réception : *Logique du sens*, l'individuation sans individu). Filiation posée : [[C_Philosophes/Bergson|Bergson]] (durée, virtualité, élan vital) — K1.
-- **Gammes techniques** : la notion de **gamme** (outil → machine → automate → réseau → modèle) sera l'armature de la fiche `E_Concepts/Milieu_associé` ; elle relie directement `07_Contemporain/IA_Transhumanisme`.
+- **Gammes techniques** : la notion de **gamme** (outil → machine → automate → réseau → modèle) est l'armature de la fiche [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] ; elle relie directement `07_Contemporain/IA_Transhumanisme`.
 - **Merleau-Ponty** : ajouter dans sa fiche une ligne `- **Continuité · Gilbert Simondon** → le milieu associé prolonge le corps propre comme milieu` (asymétrie penseur↔penseur assumée — ne pas forcer).
 - **Stiegler** : le hub `F_Auteurs_Contemporains` — le retour penseur↔penseur est posé dans les deux fiches (l'influence de Simondon sur Stiegler est documentée).
 
