@@ -22,6 +22,10 @@ distinct du corps, ou ne font-ils qu'un seul réel ?
 - [[C_Philosophes/William_James|James]] : la conscience comme **« flux »**, un courant continu (et non une série d'éléments isolés) ; l'esprit vu comme usage, en évolution — un précurseur de la philosophie contemporaine de l'esprit.
 - [[C_Philosophes/Bergson|Bergson]] : le cerveau n'est pas un **magasin de souvenirs** mais un organe d'action ; la mémoire est la survivance du passé tout entier (*Matière et mémoire*, 1896) — la première critique systématique du « cerveau-archive », encore discutée par les neurosciences.
 
+## Le XXe : l'esprit comme machine
+
+- [[C_Philosophes/Norbert_Wiener|Wiener]] : la **boucle de rétroaction** et la « boîte noire » — l'esprit décrit comme système de contrôle et de communication, la téléologie sans intention ; le fonctionnalisme et les sciences cognitives naissent dans son sillage (et contre lui).
+
 ## Voir aussi
 
 - Périodes : [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]] · [[06_Xxe_Siecle/periode]]

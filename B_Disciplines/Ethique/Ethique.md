@@ -42,6 +42,7 @@ règle suivie par habitude ?
 
 > Le XXIe siècle fait de la technique le terrain principal de l'éthique : biotechnologies, IA, données, environnement, genre.
 
+- [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] : la **seconde révolution industrielle** — automatiser la décision, non le muscle — pose la question de la justice (répartition, formation, « usage humain des êtres humains ») ; et la responsabilité publique du savant : « A Scientist Rebels » (1947), le refus de la science servante.
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] : la technique comme *pharmakon* — à la fois remède et poison ; la « prolétarisation » des savoirs par les industries de programme ; l'attention comme bien commun à protéger ; l'**économie de la contribution** (avec la *politique des communs*).
 - [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] : le **risque existentiel** de l'IA superintelligente ; le **problème de l'alignement** ; l'argument de la simulation ; le **transhumanisme** comme poursuite rationnelle du projet humain (vs bioconservatisme).
 - [[C_Philosophes/Judith_Butler|Judith Butler]] : éthique de la **subversion** des normes de genre ; la performativité comme levier de transformation ; l'**intelligibilité** des vies ; la critique de l'hétéronormativité et de la naturalisation du sexe.

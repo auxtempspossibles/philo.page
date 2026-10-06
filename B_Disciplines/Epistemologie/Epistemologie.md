@@ -32,6 +32,7 @@ ma connaissance atteint-elle le réel, s'arrêtant parfois à l'apparence ?
 - [[C_Philosophes/D_Alembert|D'Alembert]] : diffuser le savoir comme entreprise collective — préface de l'*Encyclopédie*, foi dans l'esprit scientifique et son usage social.
 - [[C_Philosophes/Comte|Comte]] : le **positivisme** — loi des trois états (théologique, métaphysique, positif) ; la connaissance véritable n'interroge plus les causes mais les lois.
 - [[C_Philosophes/Charles_Sanders_Peirce|Peirce]] : le **pragmatisme** et l'abduction comme logique de la recherche ; le savoir comme enquête d'une communauté qui se corrige.
+- [[C_Philosophes/Norbert_Wiener|Wiener]] : la connaissance comme **traitement d'information** — la rétroaction transforme la finalité en propriété observable, et l'information devient une catégorie irréductible à la matière et à l'énergie (*Cybernetics*, 1948).
 - Voisin — [[C_Philosophes/Pascal|Pascal]] : l'autre voie épistémologique — distinguer les « esprits de géométrie » et « de finesse », et savoir croire sans prouver (le pari) où la raison ne suffit pas.
 
 ## Voir aussi

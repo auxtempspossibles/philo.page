@@ -100,6 +100,16 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 | **Arendt** | Comment préserver l'espace public face au totalitarisme ? |
 | **Foucault** | Comment le pouvoir produit-il des sujets et du savoir ? |
 
+## V — Sciences, technique, information (1930–1970)
+
+> *« Nous avons modifié notre environnement si radicalement que nous devons maintenant nous modifier nous-mêmes pour exister dans ce nouvel environnement »* (Wiener).
+
+Le XXe siècle invente une **troisième catégorie** du réel à côté de la matière et de l'énergie : l'**information**. Wiener en tire une science du contrôle et de la communication (la cybernétique), une théorie de la machine qui apprend, et un avertissement sur l'automatisation des décisions. C'est la charnière entre la technique industrielle et la question contemporaine de l'IA.
+
+| Penseur | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Norbert Wiener** | 1894–1964 | [C_Philosophes/Norbert_Wiener.md](../C_Philosophes/Norbert_Wiener) | **Cybernétique** (*Cybernetics*, 1948) : rétroaction, information, animal et machine ; la « seconde révolution industrielle » (*The Human Use of Human Beings*, 1950) ; le **Golem** et l'alignement (*God and Golem, Inc.*, 1964) ; le refus de 1947 (« A Scientist Rebels ») |
+
 ## Avant / Après
 
 - **Avant :** XIXe siècle ([../05_XIXe_Siecle/periode](../05_XIXe_Siecle/periode)). Le XXe hérite de Marx (critique), Nietzsche (décadence), Kierkegaard (angoisse), Brentano (intentionnalité).
@@ -126,6 +136,7 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 - [ ] Lien vers `E_Concepts/Liberte/` — concept central du XXe
 - [ ] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt
 - [ ] Lien vers `E_Concepts/Langage/` — Wittgenstein, Derrida
+- [x] Fiche Norbert Wiener (1894-1964) (cybernétique, information, éthique de la technique) — [../C_Philosophes/Norbert_Wiener](../C_Philosophes/Norbert_Wiener) + §V
 
 ---
 *Créée le : 2026-09-06*
