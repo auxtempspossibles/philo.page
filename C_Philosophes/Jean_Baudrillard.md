@@ -40,6 +40,7 @@
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
+- **Œuvre** → [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]].
 
 ---
 *Créée le : 2026-10-07*

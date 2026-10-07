@@ -17,6 +17,7 @@
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
+- Œuvre : [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]]
 - Concepts : [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]]
 
 ---

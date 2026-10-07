@@ -48,7 +48,7 @@ Que reste-t-il des « grands récits » (progrès, émancipation, raison, histoi
 
 - Période : [[07_Contemporain/periode]]
 - Concepts : [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Progres/Progres]] · [[E_Concepts/Raison/Raison]] · [[E_Concepts/Verite/Verite]] · [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]] · [[E_Concepts/Communs/Communs]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Simulacre/Simulacre]]
-- Œuvre : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]]
+- Œuvre : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] · [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]]
 - Épistémologie : [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|La Structure des révolutions scientifiques]] (Kuhn)
 - Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]]
