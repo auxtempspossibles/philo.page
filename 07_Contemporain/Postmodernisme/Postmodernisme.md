@@ -15,6 +15,13 @@ Que reste-t-il des « grands récits » (progrès, émancipation, raison, histoi
 - [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] : *Empire*, *Multitude* — le peuple-en-réseau, les communs immatériels, le pouvoir sans État ; critique du capitalisme cognitif.
 - (Arrière-plan) [[C_Philosophes/Foucault|Michel Foucault]] et [[C_Philosophes/Habermas|Jürgen Habermas]] : la critique du pouvoir et l'espace public comme héritages directs de la postmodernité.
 - (Anticipation) [[C_Philosophes/Sartre|Jean-Paul Sartre]] et [[C_Philosophes/Heidegger|Martin Heidegger]] : les précurseurs du soupçon envers la raison systémique.
+- [[06_Xxe_Siecle/Derrida/Derrida|Jacques Derrida]] : la déconstruction — l'instabilité du sens, la critique du logocentrisme ; arrière-plan direct du postmodernisme.
+- [[06_Xxe_Siecle/Deleuze/Deleuze|Gilles Deleuze]] : rhizome, désir productif, sociétés de contrôle ; référence constante des penseurs postmodernes (Hardt-Negri, Stiegler).
+- [[C_Philosophes/Judith_Butler|Judith Butler]] : la performativité du genre ; les identités comme constructions — pont entre poststructuralisme et critique contemporaine.
+- [[C_Philosophes/Richard_Rorty|Richard Rorty]] : pragmatisme et ironie libérale ; la vérité comme solidarité, non comme reflet du réel.
+- [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] : la « pensée faible » — fin des fondements forts, herméneutique, pluralité des récits.
+- [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] : le simulacre et l'hyperréalité ; la dissolution du réel dans ses images.
+- [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] : le postmodernisme comme « logique culturelle du capitalisme tardif » ; « toujours historiciser ! ».
 
 ## Débats internes
 
@@ -24,22 +31,26 @@ Que reste-t-il des « grands récits » (progrès, émancipation, raison, histoi
 | **Modernité liquide vs solide** | Bauman (liquide) vs Taylor / Sennett (défense de la durée) |
 | **Multitude vs peuple** | Hardt-Negri (multitude) vs Rancière (politique du peuple) |
 | **Post-vérité** | postmodernes (Lyotard) vs Rawls (rationalité publique, faits) |
-| **Identités** | reconnaissance des minorités (Fraser, Butler) vs critique du « différentialisme » (Nancy Fraser) |
+| **Identités** | reconnaissance des minorités (Butler, Fraser en partie) vs critique du « différentialisme » (Fraser : la reconnaissance au risque d'oublier la redistribution) |
 
 ## Concepts clés liés
 
 | Concept | Définition succincte |
 |---|---|
 | **Différend** | Conflit entre deux phrases qui ne peuvent pas être traduites dans le même registre (Lyotard) |
+| **Métarécit** | Grand récit de légitimation (progrès, émancipation, raison) dont Lyotard constate la perte de crédibilité |
 | **Modernité liquide** | Caractère fluide, évaporable des institutions et identités modernes (Bauman) |
 | **Communs** | Biens partagés, gérés collectivement (Hardt-Negri, Bollier, Linebaugh) |
 | **Post-vérité** | Régime où les « faits » comptent moins que les affects et les récits |
+| **Simulacre** | Copie sans original, qui finit par remplacer le réel (Baudrillard, évoqué chez Lyotard) |
 
 ## Voir aussi
 
 - Période : [[07_Contemporain/periode]]
-- Concepts : [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Progres/Progres]] · [[E_Concepts/Raison/Raison]] · [[E_Concepts/Verite/Verite]]
+- Concepts : [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Progres/Progres]] · [[E_Concepts/Raison/Raison]] · [[E_Concepts/Verite/Verite]] · [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]] · [[E_Concepts/Communs/Communs]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Simulacre/Simulacre]]
+- Œuvre : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]]
+- Épistémologie : [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|La Structure des révolutions scientifiques]] (Kuhn)
 - Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]]
 
 ---

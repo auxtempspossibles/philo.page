@@ -40,7 +40,7 @@
 - **Écocritique et éco-esthétique** — dialogue avec les études environnementales, l'art contemporain et la fiction spéculative
 
 ## Influences
-- **A l'influence de :** [[C_Philosophes/Heidegger|Heidegger]] (l'être des étants, le retrait, la finitude), [[C_Philosophes/Bruno_Latour|Bruno Latour]] (les actants non-humains, l'écologie politique des choses), le bouddhisme (Thich Nhat Hanh), les romantiques anglais (Shelley, Keats, Wordsworth), le romantisme allemand, la théorie queer et la déconstruction (Derrida, Butler), Jean Baudrillard, Henry David Thoreau
+- **A l'influence de :** [[C_Philosophes/Heidegger|Heidegger]] (l'être des étants, le retrait, la finitude), [[C_Philosophes/Bruno_Latour|Bruno Latour]] (les actants non-humains, l'écologie politique des choses), le bouddhisme (Thich Nhat Hanh), les romantiques anglais (Shelley, Keats, Wordsworth), le romantisme allemand, la théorie queer et la déconstruction (Derrida, Butler), [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]], Henry David Thoreau
 - **Il a influencé :** l'éco-esthétique, les études environnementales, les arts écologiques, le débat anthropocène (avec Latour, Haraway, Tsing), la philosophie de la technologie, la théorie de la culture populaire, la psychologie de l'éco-anxiété
 
 ## Citations marquantes
@@ -56,7 +56,7 @@
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Heidegger|Heidegger]]** → héritage assumé de la pensée de l'être des étants, du retrait et de la finitude. Morton retourne la perspective : les hyperobjets font apparaître la « profondeur » des objets à un humain, non l'inverse.
 - **Continuité · [[C_Philosophes/Bruno_Latour|Bruno Latour]]** → les non-humains comme acteurs politiques à part entière ; l'écologie politique des choses, la critique du Grand Partage nature/culture, le Parlament of Things.
-- **Influence · Jean Baudrillard** → la déréalisation, l'hyperréalité, la dissolution des frontières entre réel et simulation : les hyperobjets ressemblent à des simulacres qui structurent l'expérience sans être perceptibles.
+- **Influence · [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]]** → la déréalisation, l'hyperréalité, la dissolution des frontières entre réel et simulation : les hyperobjets ressemblent à des simulacres qui structurent l'expérience sans être perceptibles.
 - **Influence · Henry David Thoreau** → le rapport à la nature non comme décor idyllique mais comme pratique d'attention et d'étrangeté ; Morton déconstruit le romantisme waldenien tout en l'héritant.
 - **Continuité · Donna Haraway** → critique de l'anthropocentrisme, figures du cyborg, solidarité avec les non-humains, multi-espèces et chthulucène.
 - **Influence · Thich Nhat Hanh** → le concept bouddhiste d'« inter-être » (*interbeing*) : aucun être n'existe séparément, chaque chose est un nœud de relations.
