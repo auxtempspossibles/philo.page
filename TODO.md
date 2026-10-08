@@ -78,7 +78,10 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > `verify_links.py` : 0 lien cassé, 0 fuite ; contrôle bidirectionnel : 1 seule
 > manquance, l'asymétrie intentionnelle Shankara → Plotin.
 >
-> **Prochain lot : K2** (`PLAN.md` §5) — les concepts des 3 courants neufs de `07`
+> **✅ K2 FAIT (2026-10-08, `dbbe3e0`)** — les 9 concepts des 3 courants neufs de `07` sont fichés
+> (`Différend`, `Modernite_liquide`, `Communs`, `Post-verite`, `Hyperobjet`, `Anthropocene`,
+> `Performativite`, `Intersectionnalite`, `Heteronormativite`), chacun avec ses retours hubs.
+> **Prochain lot : K4** (`06_Xxe_Siecle/Philosophie_du_Langage/`) ou combler les 38 fiches penseurs < 85 l.
 > (`Différend`, `Modernite_liquide`, `Communs`, `Hyperobjet`, `Anthropocene`,
 > `Performativite`, `Intersectionnalite`, `Heteronormativite`, `Post_verite`) : 9 fiches,
 > 9 retours, coût quasi nul. **Alternative à trancher** : combler les 38 fiches penseurs
