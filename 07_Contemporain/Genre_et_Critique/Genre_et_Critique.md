@@ -40,7 +40,7 @@ Qu'est-ce que le genre ? Comment se construit l'identité sexuée ? La philosoph
 ## Voir aussi
 
 - Période : [[07_Contemporain/periode]]
-- Concepts : [[E_Concepts/Authenticite/Authenticite]] · [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Verite/Verite]] · [[E_Concepts/Raison/Raison]]
+- Concepts : [[E_Concepts/Authenticite/Authenticite]] · [[E_Concepts/Liberte/Liberte]] · [[E_Concepts/Verite/Verite]] · [[E_Concepts/Raison/Raison]] · [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]] · [[B_Disciplines/Ethique/Ethique]]
 - Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Postmodernisme/Postmodernisme]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]]
 

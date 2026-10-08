@@ -84,6 +84,7 @@
 
 ## Hubs
 - **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
+- **Concepts** → [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]].
 
 ## Notes personnelles
 - La **« clef de Berlin »** est le paradigme pédagogique de Latour : un objet banal qui, dès qu'on le décrit de près, révèle une épaisseur de morale, de technique, de droit et de société. C'est l'exemple parfait de la **médiation technique** : la clef ne porte pas simplement un sens préexistant, elle l'invente.

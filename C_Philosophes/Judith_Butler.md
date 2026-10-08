@@ -80,6 +80,7 @@
 
 ## Hubs
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
+- **Concepts** → [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]].
 
 ## Notes personnelles
 Judith Butler est une philosophe *politique* au sens fort : sa théorie du genre n'est pas une simple description sociologique mais une **critique des normes** qui vise à ouvrir des espaces de vie viables pour ceux que l'ordre social exclut, méconnaît ou expose à la mort. Sa pensée est toujours située : elle répond aux guerres, aux violences étatiques, aux nationalismes et aux nouvelles formes de fascisme.
