@@ -4,13 +4,13 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-08** · état vérifié sur le disque (`verify_links.py` : 248 fichiers, 2713 liens, 0 cassé, 0 fuite `wiki/`, bidirectionnalité à z dette — seule `Shankara→Plotin`, asymétrie voulue)
+> Maj : **2026-10-08** · état vérifié sur le disque (`verify_links.py` : 249 fichiers, 2749 liens, 0 cassé, 0 fuite `wiki/`, bidirectionnalité à z dette — seule `Shankara→Plotin`, asymétrie voulue)
 
 ---
 
 ## 0. Où on est — en 6 lignes
 
-- **107 fiches penseurs** (65 ≥ 85 lignes ; 42 fiches courtes hors lot). `E_Concepts/` 69 · `D_Oeuvres/` 19 · `B_Disciplines/` 9. Verify : 248 fichiers, 2713 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
+- **107 fiches penseurs** (65 ≥ 85 lignes ; 42 fiches courtes hors lot). `E_Concepts/` 69 · `D_Oeuvres/` 19 · `B_Disciplines/` 9. Verify : 249 fichiers, 2749 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
 - Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
 - **B1 clos** : B1.a commité (`31791cb`) ; B1.b commité (`f3fa1db`, 6 retours discipline→penseur).
 - **P4 clos** (`8a75c73`) : les 12 manquances préexistantes traitées (Kant ×7, Schopenhauer ×2,
@@ -24,9 +24,12 @@
   `Performativite`, `Intersectionnalite`, `Heteronormativite`).
   **Dettes de liens K1/K2 corrigées (2026-10-08)** : les 6 retours concept→penseur manquants
   (Morton, Hardt & Negri, Lyotard ×2, Bauman, Baudrillard) sont posés ; le tour complet de
-  bidirectionnalité ne remonte plus que `Shankara→Plotin` (voulue). **Prochain lot : K4**
-  (`06_Xxe_Siecle/Philosophie_du_Langage/`) — alternative à trancher : combler les 42 fiches
-  penseurs < 85 l.
+  bidirectionnalité ne remonte plus que `Shankara→Plotin` (voulue).
+- **K4 fait (2026-10-08)** — profondeur du XXe : courant neuf
+  `06_Xxe_Siecle/Philosophie_du_Langage/` (tournant linguistique, versants analytique et
+  structuraliste, figures fichées) ; §III de `06_Xxe_Siecle/periode` complété et checklist soldée ;
+  notes de dossier approfondies (Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.) avec leurs retours.
+  **Prochain lot : combler les 42 fiches penseurs < 85 l.**, puis **K3** et les dettes Bergson/Wiener.
 - **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » fait de bout en bout :
   - **lot 1** (5 fiches ≥ 85 l.) : Simondon 96 (`7aaa15b`, `f7df920`), Thalès 93 (`f7df920`),
     Héraclite 85 (`b6e34c0`), Parménide 85 (`180c078`), Empédocle 85 (`20852d6`).
@@ -170,7 +173,7 @@ Par rendement, pas par ordre chronologique. Chaque lot = un commit, `verify_link
 | **K1** ★★★★★ ✅ *fait (2026-10-05)* | **Philo de la technique / IA** | Fiches penseurs : ✅ **Simondon** 96 l. (`7aaa15b`, `f7df920`) · ✅ **Bergson** 98 l. (`227fba3`) · ✅ **Norbert Wiener** 93 l. (`b82a808`) · ⬜ **Huelseley** *(orthographe à confirmer)* · Haraway en K3. Concepts : ✅ `Alignement` (`dc27c8f`), `Pharmakon` (`7fb1f38`), `Psychopouvoir` (`59913ce`), `Surveillance` (`d08f2e5`), `Milieu_associe` (`eb2d081`), ✅ en prime `Arche` + `Apeiron` (`7e0283d`). **Hors lot, faits avec K1** : les 4 pré-socratiques rapatriés en `C_Philosophes/` (Thalès 93, Héraclite 85, Parménide 85, Empédocle 85). | C'est le **seul** lot qui sert les deux directions (corpus **et** avenue 1). Simondon/Bergson manquent aussi côté `05`/`06` → double valeur de liaison |
 | **K2** ★★★★ | **Concepts des 3 courants neufs** | `Différend`, `Modernite_liquide`, `Communs`, `Hyperobjet`, `Anthropocene`, `Performativite`, `Intersectionnalite`, `Heteronormativite`, `Post_verite` | **Coût quasi nul** : ces termes sont **déjà nommés** dans les tableaux « Concepts clés » des fiches de courant, mais ne sont pas fichés. 9 fiches, 9 retours, et les courants cessent d'être des impasses |
 | **K3** ★★★★ | **`F_Auteurs_Contemporains/`** (1 fiche : Stiegler) | **Haraway**, **Césaire**, **Mbembe**, **Said**, **Nussbaum**, **Sloterdijk** | Dossier le plus creux de l'arborescence `README` après les traditions. Haraway est à la charnière Genre + Écologie + Technique → la plus forte densité de liens |
-| **K4** ★★★ | **`06_Xxe_Siecle/` profondeur** | Créer `Philosophie_du_Langage/` (Russell, Wittgenstein) et combler les 9 fichiers du dossier. `Axe2_Intro.md`/`plan.md` = notes de travail : **archiver** dans `notes/` ou supprimer | Le XXe est le siècle le plus pauvre en courants au regard des 40 fiches penseurs concernées |
+| **K4** ★★★ ✅ *fait (2026-10-08)* | **`06_Xxe_Siecle/` profondeur** | ✅ courant `Philosophie_du_Langage/` créé (tournant linguistique : Russell, Wittgenstein + Lacan, Derrida, Deleuze) · ✅ §III de `periode.md` complété · ✅ checklist « À compléter » soldée · ✅ notes de dossier Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l. · `Axe2_Intro.md`/`plan.md` archivés dans `notes/` (P4) | Le XXe est le siècle le plus pauvre en courants au regard des 40 fiches penseurs concernées |
 | **K5** ★★ | **Traditions non-occidentales** | `Japonaise/` (Watsuji, Dōgen), `Hébraïque/` (Buber, Levinas), `Islamique/` propre (≠ `Moyen_Orientale`), préscolombienne ; concept `ubuntu` | Vrai creux, **mais hors cible** du marché francophone visé par la stratégie. À faire pour l'objectif « base liée », pas pour vendre |
 | **K6** ★★ | **`D_Oeuvres/` 14 → 20** | `Second_Sexe_Beauvoir`, `Etre_et_Neant_Sartre`, `La_Societe_du_spectacle_Debord`, `Technique_et_temps_Simondon`, `Capital_Livre_I_Marx` (tome déjà cité), `L_Avenir_d_une_illusion_Freud` ⚠️ *Freud non fiché → créer la fiche penseur d'abord* | Suit `D_Oeuvres/_TEMPLATE.md` **à la lettre** ; retours `**Œuvre** →` obligatoires dans les fiches penseurs |
 
@@ -230,8 +233,8 @@ PY
 ## 8. Prochain agent — commence ici
 
 1. `cd ~/Philo && git log --oneline -8 && git status --short` — dépôt propre au 2026-10-08 ; B0/B1/P4/§3 clos, arbitrage §4 tranché (corpus d'abord), **K1 COMPLET** (2 fiches penseurs + 7 concepts, un commit par unité), **K2 clos** (`dbbe3e0`, 9 concepts), dettes de liens K1/K2 corrigées (6 retours concept→penseur).
-2. §5 : **prochain lot = K4 — `06_Xxe_Siecle/Philosophie_du_Langage/`** (Russell, Wittgenstein) et profondeur du dossier `06`. Alternative à trancher avec Jean-Christophe : **combler les 42 fiches penseurs < 85 l.** (plancher de profondeur, §5 — le chiffre de 38 est périmé : Jameson, Vattimo, Rorty, Baudrillard sont arrivés après). **Pas de batch de subagents sans accord explicite.**
-   - **Dettes ouvertes à traiter un jour** : fiches de courant `Spiritualisme` (05) et `Cybernetique` (06) — les deux manquent et sont nommées dans les fiches Bergson/Wiener ; `E_Concepts/Duree`, `E_Concepts/Elan_vital`, `E_Concepts/Intuition` ; `D_Oeuvres/Matiere_et_memoire_Bergson` et `D_Oeuvres/Cybernetics_Wiener` ; **Huelseley** (orthographe à confirmer).
+2. §5 : **prochain lot = combler les 42 fiches penseurs < 85 l.** (plancher de profondeur ; le chiffre de 38 est périmé : Jameson, Vattimo, Rorty, Baudrillard sont arrivés après), puis **K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk). **K4 est fait** (`06_Xxe_Siecle/Philosophie_du_Langage/` + dossier `06` approfondi). **Pas de batch de subagents sans accord explicite.**
+   - **Dettes ouvertes à traiter un jour** : fiches de courant `Spiritualisme` (05) et `Cybernetique` (06) — les deux manquent et sont nommées dans les fiches Bergson/Wiener ; `E_Concepts/Duree`, `E_Concepts/Elan_vital`, `E_Concepts/Intuition`, `E_Concepts/Pouvoir` et `E_Concepts/Nature` (nommés dans les périodes 06/07, jamais fichés) ; `D_Oeuvres/Matiere_et_memoire_Bergson` et `D_Oeuvres/Cybernetics_Wiener` ; **Huelseley** (orthographe à confirmer).
 3. Avant de créer une fiche : `ls C_Philosophes/ E_Concepts/ D_Oeuvres/` — ne jamais lier un nom non listé (`Ficher d'abord, lier ensuite`, §5).
 4. Tenir §0 à jour ; `verify_links.py` vert + tour complet à zéro manquance (hors Shankara→Plotin) avant chaque commit.
 

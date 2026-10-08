@@ -35,13 +35,16 @@
 - **Filiation · [[C_Philosophes/Russell|Russell]]** : Son mentor et ami, qui a été dérouté par la radicalité de sa logique.
 - **Continuité · Le passage du "Premier" au "Second" Wittgenstein** : Le défi de concililier la logique pure du *Tractatus* avec l'usage quotidien des mots.
 
-- **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
+## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
+- **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (courant)]].
+- **Discipline** → [[B_Disciplines/Logique/Logique|Logique]].
+
+## Concepts associés
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]].
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
-- **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]] — « le sens d'un mot est son usage » : la philosophie du langage ordinaire naît des *Recherches philosophiques*.
 
 ## Notes personnelles
 - Wittgenstein est le philosophe de la "clarté". Il ne cherche pas à construire un système, mais à nettoyer les malentendus du langage.

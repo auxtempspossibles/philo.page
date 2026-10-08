@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05`, puis **K2 clos** `dbbe3e0` ; **dette de liens K1/K2 corrigée** : 6 retours concept→penseur posés — bidirectionnalité à z dette, hors `Shankara→Plotin` voulue)
+> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` + 6 retours concept→penseur ; **K4 fait** — courant `Philosophie_du_Langage` créé, dossier `06` approfondi)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -47,7 +47,7 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 | `03_Renaissance` | ✅ `periode.md` + 3 courant fiches (`Humanisme/`, `Philosophie_Politique/`, `Science/`) |
 | `04_Modernite` | ✅ `periode.md` + 3 courant fiches (`Rationalisme/`, `Empirisme/`, `Lumieres/`) |
 | `05_XIXe_Siecle` | ✅ `periode.md` + 4 courant fiches (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`) |
-| `06_Xxe_Siecle` | ✅ `periode.md` + 6 sous-dossiers : courants (`Existentialisme/`, `Phenomenologie/`, `Philosophie_Analytique/`) + penseurs (`Deleuze/`, `Derrida/`, `Lacan/`) ; `plan.md` et `Axe2_Intro.md` = notes de travail historiques |
+| `06_Xxe_Siecle` | ✅ `periode.md` + **7 sous-dossiers** : courants (`Existentialisme/`, `Phenomenologie/`, `Philosophie_Analytique/`, **`Philosophie_du_Langage/`**) + penseurs (`Deleuze/`, `Derrida/`, `Lacan/`) ; `plan.md` et `Axe2_Intro.md` archivés dans `notes/` |
 | `07_Contemporain` | ✅ `periode.md` + **4 courant fiches** (`IA_Transhumanisme/`, `Postmodernisme/`, `Ecologie_Politique/`, `Genre_et_Critique/`) + 6 penseurs (Lyotard, Bauman, Hardt & Negri, Butler, Latour, Morton, Bostrom) dans `C_Philosophes/` |
 | `A_Grege_Traditions/Chinoise` | ✅ 3 fiches (Confucius, Laozi, **Han_Feizi** — légalisme) |
 | `A_Grege_Traditions/Indienne` | ✅ 3 fiches (Siddhartha_Gautama, **Mahavira** — jaïnisme, **Shankara** — Advaita) |
@@ -84,9 +84,18 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > **Complément (2026-10-08)** : les 6 retours **concept→penseur** manquants ont été posés
 > (Morton · Hardt & Negri · Lyotard ×2 · Bauman · Baudrillard) — le tour complet de
 > bidirectionnalité ne remonte plus que l'asymétrie voulue `Shankara→Plotin`.
-> **Prochain lot : K4** (`06_Xxe_Siecle/Philosophie_du_Langage/`) ou combler les **42** fiches
-> penseurs < 85 l. (le chiffre de 38 est périmé : Jameson, Vattimo, Rorty, Baudrillard sont
-> arrivés après). **Pas de batch de subagents sans accord explicite.**
+> **✅ K4 FAIT (2026-10-08)** — profondeur du XXe siècle :
+> - **courant neuf** `06_Xxe_Siecle/Philosophie_du_Langage/` : le tournant linguistique, ses deux versants
+>   (analytique et structuraliste), les figures fichées (Russell, Wittgenstein, Lacan, Derrida, Deleuze),
+>   l'héritage ; retour de courant posé dans Russell, Wittgenstein, Deleuze, Derrida et Lacan.
+> - `06_Xxe_Siecle/periode.md` : §III complété (« Le tournant linguistique et son versant français »),
+>   checklist « À compléter » soldée (4 liens posés ; `E_Concepts/Pouvoir` = **dette**, non fiché).
+> - **notes de dossier approfondies** : Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.
+>   (œuvres, concepts, débats et postérité ajoutés ; `## Hubs` + concepts associés posés).
+> - `07_Contemporain/Postmodernisme` : lien vers le nouveau courant (réciprocité inter-courants).
+> **Prochain lot : combler les 42 fiches penseurs < 85 l.** (plancher de profondeur), puis **K3**
+> (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk) et les
+> **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >
 > ### ✅ Phase 6 (backlog clos) : fiches de courant des sous-dossiers vides
 >

@@ -51,7 +51,7 @@ Que reste-t-il des « grands récits » (progrès, émancipation, raison, histoi
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique]]
 - Épistémologie : [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|La Structure des révolutions scientifiques]] (Kuhn)
 - Œuvres majeures : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] · [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]] · [[D_Oeuvres/Modernite_liquide_Bauman/Modernite_liquide_Bauman|Modernité liquide]] · [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire]] · [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]]
-- Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]]
+- Courants voisins : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (XXe)]]
 
 ---
 *Créée le : 2026-09-30*

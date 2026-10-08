@@ -35,10 +35,13 @@
 - **Filiation · [[C_Philosophes/Wittgenstein|Wittgenstein]]** : Il a découvert le génie de Wittgenstein et l'a soutenu, bien que leurs approches divergent.
 - **Influence · Frege** : La base logique sur laquelle Russell a construit ses travaux.
 
-- **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
+## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
-- **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+- **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (courant)]].
+- **Discipline** → [[B_Disciplines/Logique/Logique|Logique]].
+
+## Concepts associés
+- **Langage** → [[E_Concepts/Langage/Langage|Langage]] — la théorie des descriptions et l'atomisme logique font de Russell l'un des fondateurs de la philosophie du langage.
 
 ## Notes personnelles
 - Russell est le pilètre de la rigueur logique appliquée à la philosophie. Il veut que la pensée soit aussi précise qu'une équation.

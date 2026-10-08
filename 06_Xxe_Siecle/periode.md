@@ -82,6 +82,18 @@ La philosophie analytique est dominante dans le monde anglo-saxon. Elle se conce
 | **Wittgenstein** | Comment le langage structure-t-il notre pensée ? |
 | **Rawls** | Quelles institutions sont justes dans une société pluraliste ? |
 
+### Le tournant linguistique et son versant français
+
+Le langage n'est pas seulement l'objet de la philosophie analytique : il devient, en France, le lieu où se reformulent l'inconscient, l'écriture et le pouvoir.
+
+| Penseur | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Jacques Lacan** | 1901–1981 | [Lacan/Lacan](Lacan/Lacan) | L'inconscient structuré comme un langage ; signifiant, sujet divisé |
+| **Jacques Derrida** | 1930–2004 | [Derrida/Derrida](Derrida/Derrida) | Déconstruction, différance, critique du logocentrisme |
+| **Gilles Deleuze** | 1925–1995 | [Deleuze/Deleuze](Deleuze/Deleuze) | Rhizome, désir productif, langage comme mot d'ordre |
+
+> **Fiche de courant** : [Philosophie du langage (courant)](Philosophie_du_Langage/Philosophie_du_Langage) — synthèse du tournant linguistique, des deux côtés de la Manche (analytique et structuraliste).
+
 ## IV — La philosophie politique et morale (1950–2000)
 
 > *« La liberté est la plus noble des biens terrestres. »* (Arendt)
@@ -131,11 +143,12 @@ Le XXe siècle invente une **troisième catégorie** du réel à côté de la ma
 - [x] Gilles Deleuze — [Deleuze/Deleuze](Deleuze/Deleuze) (poststructuralisme)
 - [x] Jürgen Habermas — [../C_Philosophes/Habermas](../C_Philosophes/Habermas) (théorie de l'agir communicatif)
 - [x] Jacques Lacan — [Lacan/Lacan](Lacan/Lacan) (psychanalyse, langage)
-- [ ] Lien vers `B_Disciplines/Phenomenologie/` — Husserl, Heidegger, Merleau-Ponty
-- [ ] Lien vers `B_Disciplines/Existentialisme/` — Sartre, Beauvoir, Camus
-- [ ] Lien vers `E_Concepts/Liberte/` — concept central du XXe
-- [ ] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt
-- [ ] Lien vers `E_Concepts/Langage/` — Wittgenstein, Derrida
+- [x] Lien vers [`B_Disciplines/Phenomenologie/`](../B_Disciplines/Phenomenologie/Phenomenologie) — Husserl, Heidegger, Merleau-Ponty
+- [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/Existentialisme) — Sartre, Beauvoir, Camus
+- [x] Lien vers [`E_Concepts/Liberte/`](../E_Concepts/Liberte/Liberte) — concept central du XXe
+- [ ] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt — **concept à créer** (le mot n'est fiché nulle part : dette, cf. PLAN §5)
+- [x] Lien vers [`E_Concepts/Langage/`](../E_Concepts/Langage/Langage) — Wittgenstein, Derrida
+- [x] Fiche de courant `Philosophie_du_Langage/` — [Philosophie du langage](Philosophie_du_Langage/Philosophie_du_Langage) (Russell, Wittgenstein, Lacan, Derrida, Deleuze) + §III
 - [x] Fiche Norbert Wiener (1894-1964) (cybernétique, information, éthique de la technique) — [../C_Philosophes/Norbert_Wiener](../C_Philosophes/Norbert_Wiener) + §V
 
 ---
