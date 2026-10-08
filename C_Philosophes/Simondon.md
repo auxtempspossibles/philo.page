@@ -51,6 +51,7 @@
 - **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** → Stiegler fait de Simondon la source de sa philosophie des techniques : la prothèse, la capture du temps, la tri-individuation (technique, psychique, collective).
 - **Influence · Deleuze (fiche à créer : `Gilles_Deleuze.md`)** → *Logique du sens* : l'individuation sans individu ; la métastabilité devient un concept deleuzien de la différence et de la répétition.
 - **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** → contre la lecture de la technique comme « arraisonnement » et aliénation métaphysique : Simondon refuse l'opposition culture/technique et demande une **culture générale des objets techniques**.
+- **Opposition · [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]]** → il refuse de réduire la machine à un servo-mécanisme à corriger : genèse, concrétisation et milieu associé contre la commande ([[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics]] de Wiener).
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]] (postérité : IA, écologie, STS).

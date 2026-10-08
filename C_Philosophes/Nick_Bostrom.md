@@ -65,6 +65,7 @@
 - **Continuité · [[C_Philosophes/Hume|David Hume]]** → raisonnement inductif, probabilités et épistémologie sous incertitude ; Bostrom formalise le problème de l'induction dans des contextes cosmologiques.
 - **Influence · [[C_Philosophes/Descartes|Descartes]]** → le doute méthodique transporté vers le futur : que sais-je vraiment sur ce que l'IA deviendra ?
 - **Opposition · [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]]** → critique de la « pensée du risque » : la technicité n'est pas seulement menace (pharmakon), elle est condition de l'esprit ; le transhumanisme risque d'abandonner le soin aux systèmes techniques.
+- **Continuité · [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener)]]** → le Golem de 1948 comme origine du problème : une machine qui exécute une consigne mal spécifiée.
 - **Influence · Max Tegmark** → Tegmark prolonge le programme de Bostrom dans une direction cosmologique et mathématique (*Life 3.0*, *Our Mathematical Universe*), en élargissant la question de l'IA à l'échelle de l'univers.
 - **Influence · Ray Kurzweil** → Kurzweil partage avec Bostrom la conviction d'une singularité technologique, mais accentue l'optimisme transhumaniste sur la longévité et l'augmentation cognitive.
 - **Influence · Nick Bate** → scénarios stratégiques, prospective et anticipation des ruptures ; Bostrom s'inscrit dans une lignée de planification sous incertitude radicale.

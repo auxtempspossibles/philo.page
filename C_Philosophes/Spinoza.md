@@ -55,6 +55,7 @@
 - **Filiation · [[C_Philosophes/Hegel|Hegel]]** — « Spinoza est le point de départ de la philosophie moderne. » Pour Hegel, il faut « passer par Spinoza » pour faire de la philosophie.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** — Admire Spinoza comme « l'homme le plus admirable » mais critique son « manque de colère », sa vie passive.
 - **Continuité · [[C_Philosophes/Bruno_Latour|Bruno Latour]]** — L'immanence spinoziste, la substance unique et l'idée que tout est en relation alimentent la théorie de l'acteur-réseau : les actants humains et non-humains partagent un même plan d'existence.
+- **Continuité · [[E_Concepts/Intuition/Intuition|Intuition]]** — La *scientia intuitiva* (troisième genre de connaissance) saisit les choses dans leur dépendance à la substance : antécédent direct de l'intuition bergsonienne.
 - **Continuité · Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
 
 - **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].

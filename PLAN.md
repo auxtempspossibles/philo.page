@@ -10,7 +10,8 @@
 
 ## 0. Où on est — en 6 lignes
 
-- **107 fiches penseurs, toutes ≥ 85 lignes** (lot profondeur terminé le 2026-10-08 : 42 fiches comblées en 8 batches). `E_Concepts/` 69 · `D_Oeuvres/` 19 · `B_Disciplines/` 9. Verify : 249 fichiers, 3039 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
+- **107 fiches penseurs, toutes ≥ 85 lignes** (lot profondeur terminé le 2026-10-08 : 42 fiches comblées en 8 batches). `E_Concepts/` **72** · `D_Oeuvres/` **21** · `B_Disciplines/` 9 · `F_Auteurs_Contemporains/` **7**. Verify : 262 fichiers, 3263 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
+- **Dettes Bergson/Wiener comblées (2026-10-08)** : courants `05_XIXe_Siecle/Spiritualisme/` et `06_Xxe_Siecle/Cybernetique/`, concepts `Duree`/`Elan_vital`/`Intuition`, œuvres `Matiere_et_memoire_Bergson`/`Cybernetics_Wiener` — 7 fiches, retours posés dans 10 fiches existantes.
 - Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
 - **B1 clos** : B1.a commité (`31791cb`) ; B1.b commité (`f3fa1db`, 6 retours discipline→penseur).
 - **P4 clos** (`8a75c73`) : les 12 manquances préexistantes traitées (Kant ×7, Schopenhauer ×2,
@@ -29,9 +30,9 @@
   `06_Xxe_Siecle/Philosophie_du_Langage/` (tournant linguistique, versants analytique et
   structuraliste, figures fichées) ; §III de `06_Xxe_Siecle/periode` complété et checklist soldée ;
   notes de dossier approfondies (Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.) avec leurs retours.
-  **Prochain lot : dettes Bergson/Wiener** — fiches de courant `Spiritualisme` (05) et `Cybernetique` (06), concepts
-  `Duree`/`Elan_vital`/`Intuition`, œuvres `Matiere_et_memoire_Bergson`/`Cybernetics_Wiener` (plus `Pouvoir` et `Nature`).
-  K3 est fait (6 fiches `F_Auteurs_Contemporains/` + Stiegler).
+  **Dettes Bergson/Wiener ✅ FAITES (2026-10-08)**. **Backlog ouvert (hors campagne)** : concepts `Pouvoir` et `Nature` ;
+  **Huelseley** (orthographe à confirmer) ; fiche de tradition `A_Grege_Traditions/Moyen_Orientale/periode.md` ;
+  fiches penseurs du spiritualisme (Maine de Biran, Ravaisson, Lachelier, Boutroux). K3 est fait (6 fiches + Stiegler).
 - **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » fait de bout en bout :
   - **lot 1** (5 fiches ≥ 85 l.) : Simondon 96 (`7aaa15b`, `f7df920`), Thalès 93 (`f7df920`),
     Héraclite 85 (`b6e34c0`), Parménide 85 (`180c078`), Empédocle 85 (`20852d6`).

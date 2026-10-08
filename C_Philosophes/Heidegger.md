@@ -62,6 +62,7 @@
 - **Influence · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Dialogue sur la condition humaine, le politique et le totalitarisme ; la facticité et l'être-au-monde nourrissent sa distinction entre *vita activa* et *vita contemplativa*.
 - **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** : La facticité et le souci deviennent un être-avec-la-technique ; l'existence humaine comme prosthétique et *pharmakon*.
 - **Continuité · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** : l'analytique du Dasein et la question de l'espace, réinvesties dans l'ontologie des *Sphères*.
+- **Continuité · [[E_Concepts/Duree/Duree|Durée]]** : la temporalité du *Dasein* comparée au temps vécu bergsonien ; deux manières de refuser le temps spatialisé des sciences.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

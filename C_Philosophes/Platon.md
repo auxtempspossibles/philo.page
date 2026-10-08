@@ -63,6 +63,7 @@
 - **Continuité · [[C_Philosophes/Plotin|Plotin]]** → Néoplatonisme : réinterprète Platon dans une perspective mystique (l'Un, le Nous, l'Âme) et systématise la hiérarchie des hypostases.
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → Converti au christianisme sous l'influence des livres « des Platoniciens » ; intègre la théorie des Formes dans une théologie de la création et de l'illumination divine.
 - **Continuité · [[C_Philosophes/Descartes|Descartes]]** → Reprend l'opposition entre l'âme pensante et le corps étendu, et l'idée d'une connaissance fondée sur la raison et l'évidence.
+- **Opposition · [[E_Concepts/Intuition/Intuition|Intuition]]** → la vision des essences est une intuition intellectuelle, mais Bergson refuse les Formes séparées et la connaissance par concepts.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Le voit comme le grand ennemi de la vie, responsable de deux mille ans de « décadence » par sa dévalorisation du monde sensible.
 
 - **Discipline · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]**.

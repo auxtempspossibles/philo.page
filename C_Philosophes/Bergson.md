@@ -82,8 +82,9 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe – début XXe]] (*Essai* 1889 → *Les Deux Sources* 1932 ; section « Le spiritualisme et la philosophie de la vie »).
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]], [[B_Disciplines/Esthetique/Esthetique|Esthétique]], [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Contre-courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (la critique de la science comme épuisement du réel ; et le positivisme républicain qu'il fissure).
-- **Courant** → *spiritualisme français / philosophie de la vie* : **pas de fiche** (`05_XIXe_Siecle/Spiritualisme/` à créer) ; à relier plus tard à [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] par la ligne de la technique.
-- **Concepts à créer** : `E_Concepts/Duree`, `E_Concepts/Elan_vital`, `E_Concepts/Intuition` — les trois concepts bergsoniens manquent au dépôt (pas de lien avant création).
+- **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]] (fiche créée) ; à relier à [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] par la ligne de la technique.
+- **Concepts** → [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Intuition/Intuition|Intuition]].
+- **Œuvres** → [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener)]] (chapitre « temps newtonien et bergsonien »).
 
 ## Notes personnelles
 - **Ce que Bergson apporte au corpus** : il est le **chaînon manquant** entre l'évolutionnisme du XIXe et la philosophie française du XXe (Merleau-Ponty, Simondon, Deleuze, Stiegler) ; sans lui, la ligne « vie, durée, virtualité » n'a pas de fiche et les liens vers lui restaient du texte mort (Renouvier, James, Schelling, Leibniz, Simondon, Merleau-Ponty, Sartre).
@@ -91,7 +92,7 @@
 - **La thèse de la mémoire** est peut-être la plus discutable et la plus féconde : elle est en train de devenir un objet de plein droit pour les neurosciences (mémoire procédurale, reconsolidation) et pour la philosophie de l'esprit — c'est un des rares cas où un philosophe « spirituel » du XIXe dialogue encore avec un laboratoire.
 - **La technique avant Stiegler** : « la mécanique appelle la mystique » est un énoncé K1 en 1932. Bergson n'analyse pas le *pharmakon* ni la prolétarisation, mais il **nomme le problème** : l'écart entre la puissance instrumentale et la capacité de conscience.
 - **Réserve de méthode** : deux Bergson coexistent dans la littérature — le penseur de la *durée* (1889-1907) et celui des *Deux Sources* (1932), entre-temps traversé par *Durée et simultanéité* (1922), texte qu'il a lui-même jugé perfectible. La cohérence du corpus bergsonien se construit par la méthode (l'intuition), non par un système.
-- **À relier un jour** : `E_Concepts/Duree` (avec des renvois à [[E_Concepts/Verite/Verite|Vérité]], [[E_Concepts/Connaissance/Connaissance|Connaissance]], [[E_Concepts/Observation/Observation|Observation]]) ; la fiche de courant `Spiritualisme` ; et une fiche d'œuvre (`D_Oeuvres/Matiere_et_memoire_Bergson`).
+- **Dettes comblées (2026-10-08)** : les trois concepts bergsoniens ([[E_Concepts/Duree/Duree|Durée]], [[E_Concepts/Elan_vital/Elan_vital|Élan vital]], [[E_Concepts/Intuition/Intuition|Intuition]]), la fiche de courant [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme]] et l'œuvre [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] existent désormais : le lien mort est devenu un lien vivant.
 
 ---
 *Créée le : 2026-10-05*

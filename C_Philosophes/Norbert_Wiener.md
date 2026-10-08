@@ -89,7 +89,7 @@
 - **Le malentendu à éviter** : Wiener n'annonce pas l'IA triomphante, il en **avertit**. Sa morale est celle d'un conservateur inquiet de la « société automatique » ; le lire comme un technophile serait prendre l'inverse de son propos.
 - **Le point aveugle** : le mot « cybernétique » désigne chez lui une science de la **commande**, non une philosophie de l'esprit ; le glissement du contrôle à la cognition (puis au « capitalisme de surveillance ») est un **effet de postérité**, à ne pas lui imputer.
 - **Réserve de méthode** : l'œuvre de Wiener est double — articles de mathématiques (vérifiables) et essais prophétiques (contestables) ; les biographies (Conway et Siegelman, 2005) rappellent la part d'exagération et de solitude du personnage. La prudence est de mise sur les anecdotes.
-- **À relier un jour** : `E_Concepts/Alignement` (Bostrom, Stiegler, Wiener), `D_Oeuvres/Cybernetics_Wiener`, et la fiche de courant `06_Xxe_Siecle/Cybernetique` — le mot n'est aujourd'hui fiché nulle part.
+- **Dettes comblées (2026-10-08)** : la fiche de courant [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] et l'œuvre [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics]] existent désormais — le mot « cybernétique » est fiché, et l'alignement a sa source.
 
 ---
 *Créée le : 2026-10-05*

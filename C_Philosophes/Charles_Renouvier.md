@@ -58,6 +58,7 @@
 - **Influence · Lequier** → la liberté qui se fait, la foi comme acte.
 - **Continuité · [[C_Philosophes/William_James|William James]]** → le disciple américain inattendu : le droit de croire.
 - **Opposition · [[C_Philosophes/Bergson|Bergson]]** → voisin et rival sur la liberté, le temps et la méthode.
+- **Continuité · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]** → l'aile critique et finitiste du courant espiritualiste (voir la fiche de courant).
 - **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** → refus du monisme : les personnes ne sont pas des modes d'une substance.
 
 ## Hubs

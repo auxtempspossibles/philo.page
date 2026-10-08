@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` ; **K4 fait** — courant `Philosophie_du_Langage` ; **profondeur lot 3 terminée** : 42/42 fiches ≥ 85 l. ; **K3 fait** : 6 fiches `F_Auteurs_Contemporains/` + Stiegler 113 l.)
+> Dernière mise à jour : **2026-10-08** — **campagne d'objectif close** : K1 `2026-10-05`, K2 `dbbe3e0`, K4 (courant `Philosophie_du_Langage`), **profondeur 42/42 fiches ≥ 85 l.**, **K3** (6 fiches `F_Auteurs_Contemporains/` + Stiegler 113 l.), **dettes Bergson/Wiener comblées** (2 courants, 3 concepts, 2 œuvres). **Backlog §5 encore ouvert : K5** (traditions non-occidentales) **et K6** (`D_Oeuvres` 21 → ~24)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -110,8 +110,17 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > **Retours posés dans le même lot** : Morton, Latour, Butler (×2), Foucault (×3), Sartre, Marx, Hegel (×2),
 > Beauvoir (×2), Arendt (×2), Vico, Aristote, Rawls, Mill, Green, Nietzsche, Heidegger, Diogène, Habermas.
 > **Dette signalée** : `A_Grege_Traditions/Moyen_Orientale/` n'a pas de `periode.md` (contrairement à `Africaine/`).
-> **Prochain lot : dettes Bergson/Wiener** (courants `Spiritualisme`/`Cybernetique`, concepts `Duree`/`Elan_vital`/`Intuition`,
-> œuvres `Matiere_et_memoire_Bergson`/`Cybernetics_Wiener`). **Pas de batch de subagents sans accord explicite.**
+> **Prochain lot : dettes Bergson/Wiener** — ✅ **FAIT (2026-10-08, 1 commit)** :
+> fiche de courant [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]] (78 l.),
+> fiche de courant [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] (74 l.),
+> concepts [[E_Concepts/Duree/Duree|Durée]] (42 l.), [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] (49 l.),
+> [[E_Concepts/Intuition/Intuition|Intuition]] (43 l.), œuvres
+> [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] et
+> [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics]]. Retours posés dans Bergson, Wiener,
+> Renouvier, Simondon, Merleau-Ponty, Heidegger, Spinoza, Kant, Bostrom, Platon.
+> **Reste en backlog (non demandé par la campagne)** : concepts `Pouvoir` et `Nature`, **Huelseley** (orthographe à confirmer),
+> fiche de tradition `A_Grege_Traditions/Moyen_Orientale/periode.md`, fiches penseurs du spiritualisme (Maine de Biran, Ravaisson, Boutroux).
+> **Pas de batch de subagents sans accord explicite.**
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >

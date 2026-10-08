@@ -63,6 +63,7 @@
 - **Continuité · [[C_Philosophes/Bergson|Bergson]]** : la durée et la perception, mais relues dans une ontologie charnelle.
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** : le « sentir » précède le cogito ; la vision est une pensée incarnée.
 - **Continuité · [[06_Xxe_Siecle/Lacan/Lacan|Lacan]]** : le miroir, l'imaginaire et le corps morcelé — deux lectures divergentes d'une même expérience.
+- **Continuité · [[E_Concepts/Duree/Duree|Durée]] / [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]]** → la temporalité vécue et la perception incarnée, héritées de Bergson et discutées.
 - **Continuité · [[C_Philosophes/Heidegger|Heidegger]]** : l'être-au-monde et la chair, en dialogue critique.
 
 ## Hubs
