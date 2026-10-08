@@ -72,6 +72,8 @@
 - **Continuité · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]** → l'action politique, la pluralité et l'espace public inspirent sa théorie des assemblages et de la vie politique démocratique.
 - **Influence · Monique Wittig** → critique radicale de la catégorie « femme » comme construit normatif, proche du matérialisme lesbien.
 - **Influence · Gayle Rubin** → distinction système sexe/genre et critique de l'économie politique du sexe.
+- **Continuité · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]** → antinaturalisme du genre et critique des identités fixes, avec un matérialisme plus appuyé chez Haraway.
+- **Continuité · [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]** → la précarité et la vulnérabilité comme conditions politiques : qui compte comme sujet, qui est exposé à la mort.
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/periode|Contemporain]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (critique des natures fixées)]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique (langage, Austin, Wittgenstein)]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (corps, chair, vie)]] · [[06_Xxe_Siecle/periode|Poststructuralisme]].

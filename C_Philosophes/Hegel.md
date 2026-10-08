@@ -64,6 +64,8 @@
 - **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » hégélienne
 - **Continuité · Kojève** → la lecture française de Hegel
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** → l'existentialisme hérite de la critique kierkegaardienne de Hegel
+- **Opposition · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → la dialectique du maître et de l'esclave rejouée du point de vue des colonisés.
+- **Opposition · [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]** → la philosophie de l'histoire européenne relue depuis l'esclavage et la colonisation.
 
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].

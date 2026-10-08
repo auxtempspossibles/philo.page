@@ -75,6 +75,7 @@
 - **Influence · [[C_Philosophes/Foucault|Michel Foucault]]** → héritage de l'analyse des rapports pouvoir/savoir ; Latour prolonge cette analyse dans les laboratoires et les objets techniques. Débat : Foucault reste dans le champ humain du pouvoir, Latour y intègre les non-humains.
 - **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → immanence, une seule substance, tout en relation : l'actant-réseau est une monade spinoziste en acte.
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]] / [[C_Philosophes/Friedrich_Engels|Engels]]** → la nature est « travaillée » par le social et l'histoire ; Latour radicalise ce geste en montrant que les non-humains sont des forces politiques, pas seulement des marchandises ou des instruments.
+- **Continuité · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]** → natureculture, non-humains et composition du monde commun : Haraway est l'une de ses interlocutrices les plus proches.
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]], [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]], [[B_Disciplines/Ethique/Ethique|Éthique]].

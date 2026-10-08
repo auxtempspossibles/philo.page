@@ -64,6 +64,7 @@
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** : le travail et le social ne fondent pas la liberté politique ; l'agir est irréductible à la production.
 - **Continuité · [[C_Philosophes/Judith_Butler|Butler]]** : la vulnérabilité, la précarité et la question de qui compte comme sujet politique.
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** : la solidarité et l'espace public comme lieu de la conversation démocratique.
+- **Opposition · [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]** → il reconnaît son analyse de l'impérialisme mais lui reproche un angle mort sur le racisme colonial.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]] (postérité).

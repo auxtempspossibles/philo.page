@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` + 6 retours concept→penseur ; **K4 fait** — courant `Philosophie_du_Langage` créé, dossier `06` approfondi ; **profondeur lot 3 terminée** : 42/42 fiches penseurs ≥ 85 lignes, avec rectifications factuelles)
+> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` ; **K4 fait** — courant `Philosophie_du_Langage` ; **profondeur lot 3 terminée** : 42/42 fiches ≥ 85 l. ; **K3 en cours** : Haraway, Césaire, Mbembe créés)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -107,6 +107,10 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > (Husserl, Ramée) ; citations fautives (Kuhn, Machiavel, Fichte).
 > **Prochain lot : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum,
 > Sloterdijk), puis les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
+>
+> **K3 — en cours (2026-10-08)** : **Haraway** 85 l., **Césaire** 87 l., **Mbembe** 85 l. créés
+> (retours posés dans Morton, Latour, Butler, Foucault, Sartre, Marx, Hegel, Beauvoir, Arendt).
+> **Restent : Said, Nussbaum, Sloterdijk** + **Stiegler** 77→85 l.
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >

@@ -72,6 +72,8 @@
 - **Continuité · [[C_Philosophes/Judith_Butler|Butler]]** : la critique du sujet et du dispositif de sexualité, prolongée par la théorie de la performativité.
 - **Continuité · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]]** : « Les intellectuels et le pouvoir » (1972) ; le pouvoir comme multiplicité.
 - **Continuité · [[C_Philosophes/Bruno_Latour|Latour]]** : du pouvoir/savoir aux réseaux d'acteurs — déplacement de la sociologie critique.
+- **Continuité · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]** → le biopouvoir étendu aux espèces et aux techniques du vivant, avec un matérialisme plus appuyé.
+- **Continuité · [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]** → du biopouvoir à la **nécropolitique** : le droit de faire mourir, étendu aux colonies et aux mondes de la mort.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]] (postérité).

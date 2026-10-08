@@ -57,6 +57,7 @@
 - **Héritage · [[C_Philosophes/Descartes|Descartes]]** → Sartre critique la substance cartésienne tout en maintenant le cogito comme point de départ de la conscience.
 - **Héritage · [[C_Philosophes/Husserl|Husserl]]** → Sartre critique l'eidétisme husserlien et développe une phénoménologie de la conscience concrète et située.
 - **Pensée · [[E_Concepts/Authenticite/Authenticite|Authenticité]]** → L'authenticité, chez Sartre, suppose d'assumer pleinement sa liberté sans se réfugier dans la mauvaise foi ou les rôles sociaux.
+- **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → *Orphée noir* (1948) : Sartre préface la poésie noire et théorise la négritude comme « moment » dialectique — réduction que Césaire discutera.
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

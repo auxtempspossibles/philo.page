@@ -58,7 +58,7 @@
 - **Continuité · [[C_Philosophes/Bruno_Latour|Bruno Latour]]** → les non-humains comme acteurs politiques à part entière ; l'écologie politique des choses, la critique du Grand Partage nature/culture, le Parlament of Things.
 - **Influence · [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]]** → la déréalisation, l'hyperréalité, la dissolution des frontières entre réel et simulation : les hyperobjets ressemblent à des simulacres qui structurent l'expérience sans être perceptibles.
 - **Influence · Henry David Thoreau** → le rapport à la nature non comme décor idyllique mais comme pratique d'attention et d'étrangeté ; Morton déconstruit le romantisme waldenien tout en l'héritant.
-- **Continuité · Donna Haraway** → critique de l'anthropocentrisme, figures du cyborg, solidarité avec les non-humains, multi-espèces et chthulucène.
+- **Continuité · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]** → critique de l'anthropocentrisme, figures du cyborg, solidarité avec les non-humains, multi-espèces et chthulucène.
 - **Influence · Thich Nhat Hanh** → le concept bouddhiste d'« inter-être » (*interbeing*) : aucun être n'existe séparément, chaque chose est un nœud de relations.
 - **Continuité · Graham Harman** → OOO, réalisme spéculatif, retrait de l'objet ; Morton prolonge Harman vers une écologie des objets massivement distribués.
 - **Continuité · [[C_Philosophes/Judith_Butler|Judith Butler]]** → déconstruction des « natures » (nature humaine, genre, corps) : le corps et le sujet ne sont pas des données fixes mais des devenirs ; l'écologie s'inscrit dans la même critique de l'essence et de la normativité.

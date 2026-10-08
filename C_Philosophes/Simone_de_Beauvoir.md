@@ -61,6 +61,7 @@
 - **Contemporain · [[Merleau-Ponty\|Merleau-Ponty]]** → Collègue et ami au sein de la revue *Les Temps modernes*. Merleau-Ponty, comme Beauvoir, insiste sur le corps et la situation, contre le dualisme sartrien pur de la conscience.
 - **Influence · [[Hegel\|Hegel]]** → La dialectique maître/esclave est réinterprétée par Beauvoir pour l'analyse de la relation hommes/femmes et la distinction transcendance/immanence.
 - **Opposition · [[Judith_Butler\|Judith Butler]]** → Critique Beauvoir pour son essentialisme implicite (elle parle d'une « expérience féminine » universelle). Butler développe l'idée que le genre est performatif, pas seulement construit.
+- **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → la critique du regard qui assigne l'autre et de l'aliénation qu'il produit, dans deux contextes d'oppression.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
