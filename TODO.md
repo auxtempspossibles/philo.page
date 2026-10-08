@@ -95,7 +95,9 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > - `07_Contemporain/Postmodernisme` : lien vers le nouveau courant (réciprocité inter-courants).
 > **Profondeur (plancher 85 l.) — en cours** : **batch 1 (2026-10-08)** — Jameson 45→85,
 > Vattimo 46→85, Rorty 46→85, Baudrillard 52→88 ; **batch 2** — Épicure 49→88, Diogène 50→86,
-> Pyrrhon 50→85, Saint-Simon 49→85, Fourier 50→86, Bodin 50→87. **10/42**, restent **32** fiches courtes.
+> Pyrrhon 50→85, Saint-Simon 49→85, Fourier 50→86, Bodin 50→87 ; **batch 3** — Hobbes 50→90,
+> Locke 52→89, Berkeley 49→90, Rawls 49→87 (œuvres rectifiées), Renouvier 52→91, Green 52→89,
+> Soloviev 52→85. **17/42**, restent **25** fiches courtes.
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >
