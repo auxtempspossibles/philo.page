@@ -31,7 +31,7 @@
 2. **La vertu comme seul bien** — Seule la vertu (*aretê*) est un bien véritable ; la richesse, la gloire, le pouvoir, la beauté, la naissance ne sont que des « choses indifférentes » (*adiaphora*) au mieux, des obstacles au pire. C'est un intellectualisme moral socratique radicalisé.
 3. **Vivre selon la nature (*kata physin*)** — La vie bonne est celle qui suit la nature et non les conventions humaines. Manger, s'habiller, parler, aimer doivent être dépouillés de l'artificiel et du superflu.
 4. **Rejet des conventions (*nomos*)** — Antisthène critique les distinctions sociales fondées sur la naissance, la richesse, la citoyenneté, le protocole. « Ce ne sont pas les dieux qui sont nobles, mais ceux qui vivent vertueusement. » La noblesse est morale, non héréditaire.
-5. **Cosmopolitisme** — Attaché plus à la nature humaine universelle qu'à une cité particulière, le sage est « citoyen du monde » (*kosmopolitês*). Cette formule, traditionnellement attribuée à Diogène, trouve son origine chez Antisthène et sera reprise par les stoïciens.
+5. **Cosmopolitisme** — Attaché plus à la nature humaine universelle qu'à une cité particulière, le sage est « citoyen du monde » (*kosmopolitês*). La tradition attribue la formule à **Diogène** (Diogène Laërce VI, 63) ; certains historiens en situent l'origine chez Antisthène, dont l'hostilité aux hiérarchies de naissance prépare cette idée. Elle sera reprise par les stoïciens.
 6. **Apatheia** — L'indifférence aux passions et aux biens extérieurs est le but de la vie philosophique. Ni plaisir ni douleur ne doivent déranger l'âme du sage ; cette impassibilité sera le *apatheia* stoïcien.
 7. **Critique de la philosophie théorique** — Antisthène se méfie de la spéculation métaphysique, de la physique et de la dialectique abstraite. La philosophie n'est pas une accumulation de savoirs mais un exercice de l'âme (*askêsis*) orienté vers la vertu. On lui attribue la formule : « je vois des chevaux, des taureaux, je ne vois pas de 'Homme universel' » — une critique de l'ontologie platonicienne des Idées.
 8. **Influence sur le stoïcisme et l'épicurisme** — La filiation cynique transmet à Zénon de Kition les concepts d'autarcie, d'apatheia et de vie conforme à la nature. Par ailleurs, le rejet du luxe et la simplicité de vie d'Antisthène nourrissent aussi, indirectement, l'idéal épicurien de *lathe biosas* (« vis caché ») et de modération.
@@ -72,6 +72,13 @@
 - La critique de la philosophie théorique chez Antisthène annonce un débat permanent : que vaut un savoir qui ne transforme pas la vie ? Cette question traverse toute l'histoire de la philosophie, de Sénèque à Montaigne, de Pascal à Wittgenstein.
 - Le cosmopolitisme attribué à la tradition cynique naît précisément dans cette marginalité volontaire : quand la cité ne reconnaît pas la valeur morale, le sage déplace sa citoyenneté vers l'humanité tout entière. C'est une réponse politique à l'exclusion sociale, pas seulement un idéal abstrait.
 - La perte massive de l'œuvre d'Antisthène est une injustice historique : nous le lisons presque exclusivement à travers le prisme de ses successeurs et de ses adversaires, notamment Platon et les doxographes tardifs. Toute interprétation doit donc rester prudente et reconnaître ses limites.
+
+## Repères de lecture
+- Trois mots-clés : **autarcie**, **vertu**, **nature** (*physis*) contre convention (*nomos*).
+- Antisthène est un **socratique radical**, pas encore un cynique provocateur : l'ascèse est discrète, sans le théâtre de Diogène.
+- Ses citations sont presque toutes **attribuées** par des sources tardives : ne jamais les traiter comme des fragments littéraux.
+- La filiation à retenir : Socrate → Antisthène → Diogène → Cratès → Zénon → stoïcisme ; le cynisme est le chaînon pratique du stoïcisme.
+- Son hostilité à la naissance et à la citoyenneté de second rang explique la portée politique de sa critique du *nomos*.
 
 ---
 *Créée le : 2026-09-14*

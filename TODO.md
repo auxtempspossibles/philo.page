@@ -102,8 +102,11 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > Habermas 53→97, Spencer 53→86, Husserl 53→90, Kuhn 53→86 (erreurs factuelles corrigées :
 > dates Habermas, naissance/mort de Russell, œuvres inventées de Kuhn, doublons de Husserl) ;
 > **batch 6** — Bakounine 53→86, William James 53→87, Arendt 55→89, Wittgenstein 55→90,
-> Foucault 56→98 (décès de Bakounine, œuvres inventées d'Arendt/Wittgenstein, dates de Foucault).
-> **31/42**, restent **11** fiches courtes.
+> Foucault 56→98 (décès de Bakounine, œuvres inventées d'Arendt/Wittgenstein, dates de Foucault) ;
+> **batch 7** — Antisthène 78→85, Ramée 78→85, Bacon 80→87, Helvétius 80→87, Machiavel 80→87,
+> Bruni 81→88 (cosmopolitisme d'Antisthène nuancé, chancelier Bruni 1427-1444, œuvres douteuses
+> de Bruni remplacées, More/Machiavel corrigé, citations de Machiavel rétablies).
+> **37/42**, restent **5** fiches courtes.
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >

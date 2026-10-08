@@ -4,7 +4,7 @@
 - **Naissance :** 26 janvier 1715, Paris (royaume de France)
 - **Décès :** 26 décembre 1771, Paris
 - **Contexte historique :** France des Lumières. La génération de l'*Encyclopédie*. La France de Louis XV.
-- **Formation / Parcours :** D'une famille de **financiers** (son père est médecin du roi, mais la famille compte surtout des fermiers généraux). Études au Collège Louis-le-Grand (jésuites). Maîtresse de l'**opulence** à 23 ans (épouse une riche héritière). Achète la charge de **maître d'hôtel** du roi. Vit dans l'opulence. Lecteur d'Helvétius : Rousseau, Diderot, Voltaire, Hume, Buffon. Le scandale de *De l'Esprit* (1758) déclenche la **condamnation de la Sorbonne, du Parlement de Paris, et de la papauté** (en 1759). Helvétius se rétracte publiquement, et écrit alors *De l'Homme* (posth. 1773). Voyages en Angleterre, en Prusse, en Allemagne. Mort à Paris en 1771.
+- **Formation / Parcours :** D'une famille de **financiers** et de médecins (son père est médecin de la reine). Études au Collège Louis-le-Grand (jésuites). À 23 ans, il épouse une riche héritière et achète une charge de **maître d'hôtel** du roi — il vit dans l'opulence tout en écrivant contre les inégalités. Parmi ses lecteurs et correspondants : Rousseau (avant la brouille), Diderot, Voltaire, Hume, Buffon. Le scandale de *De l'Esprit* (1758) déclenche la **condamnation de la Sorbonne, du Parlement de Paris et de la papauté** (1759). Helvétius se rétracte publiquement, puis écrit *De l'Homme* (posth. 1773). Voyages en Angleterre, en Prusse, en Allemagne. Mort à Paris en 1771.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -20,9 +20,9 @@
 2. **L'unique mobile est l'intérêt** — L'**intérêt** (le plaisir et la douleur) est l'unique mobile de l'action humaine. « L'univers, moralement parlant, n'a qu'un ressort, l'intérêt personnel. » C'est l'**utilitarisme** avant Bentham.
 3. **L'éducation est tout** — Si les esprits sont égaux à la naissance, c'est l'**éducation** (formelle et informelle, en famille, à l'école, par la loi) qui fait les différences. Donc on peut **réformer** la société par l'éducation.
 4. **La critique de la religion** — Helvétius critique la religion (surtout catholique) comme un instrument de l'**oppression** des peuples, par les rois. C'est l'un des **textes** de l'athéisme des Lumières.
-5. **La critique de la propriété** — La propriété privée crée des **inégalités** de fait, et donc des intérêts divergents. Le luxe, la vanité, sont liés à l'inégalité des biens.
+5. **La critique de l'inégalité des fortunes** — Helvétius ne condamne pas la propriété comme telle (il est riche), mais l'inégalité extrême des biens, qui produit des intérêts divergents, le luxe et la vanité. Il en tire des propositions de réforme fiscale et d'éducation publique.
 6. **La critique de la monarchie** — Helvétius critique l'**absolutisme** et propose un gouvernement plus démocratique (sans aller jusqu'à la République).
-7. **La physique sociale** — Helvétius propose une **science des mœurs** (Helvétius dit « physique sociale ») — c'est l'**ancêtre** de la sociologie (Comte, Condorcet) et de l'économie politique.
+7. **Une science des mœurs** — Helvétius veut faire de la morale une **science expérimentale** des intérêts et des passions — ancêtre de la sociologie et de l'économie politique (le mot « physique sociale » sera celui de Comte et de Quetelet).
 8. **La sensibilité physique** — Toutes les opérations de l'esprit sont des **transformations de la sensibilité physique** (héritage de Condillac et de Locke).
 
 ## Courant / École philosophique
@@ -74,6 +74,13 @@ Helvétius est **l'égalitariste** des Lumières. Il pense que les hommes sont *
 L'**utilitarisme** d'Helvétius (l'intérêt comme mobile unique) est **plus radical** que celui de Bentham : Helvétius ajoute que l'**intérêt bien compris** est aussi la **vertu** (un peu à la manière de Mandeville). Cette thèse de la convergence entre intérêt personnel et bien commun est l'un des **paradoxes** de la philosophie des Lumières (Mandeville l'avait formulée dans *La Fable des abeilles*).
 
 Helvétius est l'un des **maillons** entre Lumières et Révolution française : ses thèses sur l'égalité, l'éducation, la propriété, le gouvernement éclairé, sont des **ingrédients directs** de l'idéologie des Jacobins (Robespierre lit Helvétius). Mais c'est aussi un **précurseur** du socialisme et du communisme : Marx cite Helvétius comme un matérialiste conséquent.
+
+## Repères de lecture
+- Trois mots-clés : **intérêt**, **éducation**, **sensibilité** — la morale comme physique des passions.
+- Helvétius est un **égalitariste radical** : l'égalité des esprits fonde le droit de tous à l'instruction.
+- Son utilitarisme est **antérieur à Bentham** : l'intérêt bien compris y produit la vertu (filiation Mandeville).
+- Le scandale de 1758-1759 est un **cas d'école** de la censure des Lumières : Sorbonne, Parlement, Index.
+- À lire avec Rousseau (*Émile*) et Diderot : trois réponses à la question « que peut l'éducation ? ».
 
 ---
 *Créée le : 2026-09-06*

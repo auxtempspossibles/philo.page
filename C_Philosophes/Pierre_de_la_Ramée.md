@@ -17,7 +17,7 @@ Son parcours montre bien que la querelle anti-aristotélicienne n'est pas seulem
 | *Aristotelicae animadversiones* | 1543 | Critique systématique et virulente d'Aristote et de la scolastique. Publié la même année que les *Dialecticae partitiones*, il provoque la colère de la Sorbonne. |
 | *Dialectique* | 1555 | Traduction et adaptation en français de la *Dialecticae partitiones* ; Ramus veut rendre la logique accessible au plus grand nombre, y compris en langue vernaculaire. |
 | *Scholae logicae* (ou *Logicae libri VIII*) | 1555–1556 | Cours complets de logique en huit livres, où Ramus expose sa méthode et réfute l'organisation aristotélicienne de la science. |
-| *Scholae rhetoricae* | 1549 | Reformulation de la rhétorique en un art unifié avec la dialectique ; l'éloquence est inseparable du raisonnement. |
+| *Scholae rhetoricae* | 1549 | Reformulation de la rhétorique en un art unifié avec la dialectique ; l'éloquence est inséparable du raisonnement. |
 | *Scholae mathematicae* | 1569 | Cours de mathématiques en 27 livres, où Ramus défend l'idée que les mathématiques doivent devenir le modèle de toute science claire et ordonnée. |
 | *Grammaire* | 1562 | Tentative de réforme de la grammaire latine et française selon les mêmes principes de clarté et d'ordre. |
 | *Scholae physicae* | 1566 | Cours de physique critiquant la physique aristotélicienne et proposant une approche plus empirique et mathématisée. |
@@ -71,6 +71,13 @@ Son **assassinat** lors de la Saint-Barthélemy n'est pas un détail biographiqu
 Le contraste avec **Montaigne** est instructif : tous deux sont des humanistes français nourris d'antiquité, hostiles à la scolastique ; mais l'un cherche la **certitude par la méthode**, tandis que l'autre cultive le **doute par l'essai**. Lire Ramus à côté de Montaigne, c'est voir la Renaissance française se diviser entre deux tempéraments philosophiques : l'architecte et le voyageur.
 
 À relier enfin à la question de la **mémoire philosophique** : Ramus est aujourd'hui moins lu que Montaigne ou Descartes, mais son influence institutionnelle — manuels, universités protestantes, culture de la méthode — en fait un acteur majeur de la longue transition entre la scolastique et la philosophie moderne. Sa figure mérite d'être réhabilitée non comme un grand systématicien, mais comme un **réformateur de l'enseignement** dont les effets se prolongent jusqu'aux Lumières.
+
+## Repères de lecture
+- Trois mots-clés : **invention**, **disposition**, **clarté** — la méthode avant la métaphysique.
+- La thèse de 1536 est un **coup d'éclat institutionnel** plus qu'une doctrine : elle vise la Sorbonne et ses commentateurs, pas Aristote lu directement.
+- Le **ramisme** est un phénomène européen : manuels, tables, dichotomies, diffusion dans les universités protestantes jusqu'à Harvard.
+- La filiation Descartes est **débattue** : Ramus prépare un climat intellectuel de méthode, mais Descartes ne se réclame pas de lui.
+- Contraste utile : Ramus (ordre, certitude, classement) contre Montaigne (mouvement, doute, essai).
 
 ---
 *Créée le : 2026-09-06*

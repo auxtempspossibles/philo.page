@@ -4,7 +4,7 @@
 - **Naissance :** 3 mai 1469, Florence (République florentine — Italie)
 - **Décès :** 21 juin 1527, Florence
 - **Contexte historique :** Italie des cités-États (Florence, Venise, Milan, Rome, Naples) au cœur des guerres d'Italie. Conflits entre papauté, France, Espagne, Saint-Empire. Sac de Rome (1527) par les troupes de Charles Quint.
-- **Formation / Parcours :** Issu d'une famille de la bourgeoisie (propriétaires terriens). Étudie les classiques latins, mais pas le grec. Entre dans l'**administration** de la République florentine en 1498, après l'exécution de Savonarole. Secrétaire de la *Signoria* (Deuxième chancellerie, puis chancellerie des Dix) pendant 14 ans. **Diplomate** : missions à la cour de France, du Saint-Empire, de César Borgia, du pape. Rencontre César Borgia à Imola (1502) — modèle du *Prince* ?. **Révoqué en 1512** quand les Médicis reprennent Florence (avec l'aide des Espagnols), arrêté, torturé (*pendaison simulée*), exilé dans sa propriété de **Sant'Andrea in Percussina** (près de San Casciano), où il écrit la plupart de ses œuvres.
+- **Formation / Parcours :** Issu d'une famille de la bourgeoisie (propriétaires terriens). Étudie les classiques latins, mais pas le grec. Entre dans l'**administration** de la République florentine en 1498, après l'exécution de Savonarole. Secrétaire de la *Signoria* (Deuxième chancellerie, puis chancellerie des Dix) pendant 14 ans. **Diplomate** : missions à la cour de France, du Saint-Empire, de César Borgia, du pape. Rencontre César Borgia à Imola (1502) — modèle du *Prince* ?. **Révoqué en 1512** quand les Médicis reprennent Florence (avec l'aide des Espagnols), arrêté, torturé (*estrapade*), exilé dans sa propriété de **Sant'Andrea in Percussina** (près de San Casciano), où il écrit la plupart de ses œuvres.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -16,12 +16,12 @@
 | *La Mandragola* (La Mandragore) | 1518 | Comédie de mœurs (mascarade 5 actes) |
 | *Belfagor arcidiavolo* | 1515 | Nouvelle — le diable se marie |
 | *Clizia* | 1525 | Comédie (Plautus, *Casina*) |
-| *De principatibus* (texte primitif du *Prince*, en italien, 1513) | manuscrit | Brouillon du Prince |
+| *Vita di Castruccio Castracani da Lucca* | 1520 | Biographie romancée d'un condottiere — figure du prince heureux et de la fortune |
 
 ## Idées clés
 1. **La *verità effettuale della cosa*** — « La vérité effective de la chose ». Machiavel refuse les **fictions** : on regarde l'**histoire** et l'**expérience** comme on regarde un tableau. C'est l'anti-utopisme.
-2. **L'autonomie du politique** — La politique obéit à ses propres lois, qui ne sont **pas celles de la morale chrétienne**. « On demande à un prince d'**être**, non d'**agir** selon la morale » (ch. 15). Mais Machiavel ne dit pas que la morale est inutile : il dit qu'elle est **inopérante au niveau politique**.
-3. **Le prince doit apprendre à « ne pas être bon »** — Distinction célèbre entre la **bête** (le renard, qui reconnaît les pièges) et l'**homme** (le lion, qui repousse les loups). Le prince doit savoir être l'un et l'autre. Le renard prévaut contre la **ruse**, le lion contre la **force**.
+2. **L'autonomie du politique** — La politique obéit à ses propres lois, qui ne sont **pas celles de la morale chrétienne**. Au chapitre 15, Machiavel annonce qu'il suivra « la vérité effective de la chose » plutôt que « l'imagination qu'on s'en fait » : il faut qu'un prince apprenne à **pouvoir n'être pas bon**, et à user ou non de la bonté selon la nécessité. Cela ne signifie pas que la morale est inutile, mais qu'elle est **inopérante comme règle unique** de l'action politique.
+3. **Le prince doit apprendre à « ne pas être bon »** — Distinction célèbre entre la **bête** et l'**homme** : il faut être **renard** pour connaître les pièges et **lion** pour effrayer les loups. Le prince doit savoir être l'un et l'autre, car « celui qui fait toujours profession de bonté court à sa perte parmi tant de gens qui ne sont pas bons ».
 4. **La fortune et la virtù** — La *fortune* est la chance, le sort, l'imprévisible. La *virtù* (latin : *virtus*) est l'**énergie**, la **capacité**, l'intelligence du moment. Il faut l'opposer l'une à l'autre : la virtù peut dompter la fortune (ch. 25).
 5. **L'amour et la crainte** — Le prince doit choisir entre être **craint** ou **aimé**. Mieux vaut être craint si l'on ne peut être les deux (ch. 17). Mais il doit éviter d'être haï.
 6. **La sélection des ministres** — Le prince n'a pas besoin d'être bon, mais ses ministres le sont. Machiavel est un **classique** de la gestion politique.
@@ -42,13 +42,13 @@
 > « Il est plus sûr d'être craint qu'aimé, quand on ne peut être les deux. » — *Le Prince*, ch. 17
 > « On peut juger d'un seigneur par ses ennemis : quand il a de grands ennemis, c'est qu'il a su s'élever. » — *Le Prince*, ch. 19
 > « La fortune est une femme, et il faut, si l'on veut la dompter, la battre et la rudoyer. » — *Le Prince*, ch. 25
-> « Tout ce qui est dans la nature des choses a son origine, et peut être **expliqué par l'observation des choses présentes** (*verità effettuale della cosa*). » — préface du *Prince*
+> « Il m'a paru plus convenable de suivre la vérité effective de la chose que l'imagination qu'on s'en fait. » — *Le Prince*, ch. 15
 
 ## Liens avec d'autres philosophes
 - **Influence · Polybe** → la théorie des trois formes de gouvernement et de leur cycle
 - **Influence · Tite-Live** → l'histoire romaine comme **modèle**
 - **Influence · César Borgia** → l'archétype du Prince, mais qui a échoué (l'imprévisibilité, la fortune)
-- **Opposition · [[C_Philosophes/Thomas_More|Thomas More]]** → contemporain exact (1478–1535 / 1469–1527) ; More et Machiavel s'écrivent, More critique le *Prince*
+- **Opposition · [[C_Philosophes/Thomas_More|Thomas More]]** → contemporains exacts (1478-1535 / 1469-1527), ils **ne se sont jamais écrit** : l'opposition est celle de deux visions politiques — l'utopie humaniste et réformatrice contre le réalisme florentin. Aucune critique de More contre le *Prince* n'est attestée.
 - **Opposition · Érasme** → l'anti-Machiavel (*Institutio principis christiani*)
 - **Continuité · Guichardin** (1483–1540) → collègue florentin, plus sombre (cynisme)
 - **Continuité · Jean Bodin** → théoricien de la souveraineté (Machiavel est plus concret, Bodin plus juridique)
@@ -74,6 +74,13 @@ Machiavel est **le penseur le plus mal lu** de l'histoire de la philosophie. Le 
 Le *Prince* est dédié à **Laurent II de Médicis** — Machiavel espère rentrer en grâce auprès de la dynastie qui l'a exilé. La dédicace est le sommet de l'ironie machiavélienne.
 
 Machiavel est **un précurseur de la science politique moderne** : pour la première fois, on fait de la politique un **objet d'analyse**, comme on ferait de la physique ou de l'astronomie. C'est la **révolution scientifique** appliquée à l'humain.
+
+## Repères de lecture
+- Trois mots-clés : **verità effettuale**, **virtù**, **fortuna** — l'expérience contre la norme.
+- *Le Prince* (1513) et les *Discours* (1513-1519) ne se contredisent pas : l'un traite du cas d'exception, l'autre du régime républicain durable.
+- Le « machiavélisme » est une **invention polémique** (anti-italienne, puis catholique) : Machiavel n'enseigne pas la cruauté, il décrit les moyens du pouvoir.
+- Le chapitre 18 (le renard et le lion) doit être lu avec le chapitre 15 (la vérité effective) : le réalisme est méthodologique, pas moral.
+- Postérité double : la science politique (Bodin, Hobbes, Weber, Gramsci) et la littérature anti-machiavélienne (Érasme, Gentillet).
 
 ---
 *Créée le : 2026-09-06*
