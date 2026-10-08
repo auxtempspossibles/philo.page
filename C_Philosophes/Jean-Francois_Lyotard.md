@@ -69,6 +69,8 @@
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 
 ## Concepts associés
+- **Métarécit** → [[E_Concepts/Metarecit/Metarecit|Métarécit]] — la méfiance envers les récits de légitimation est le diagnostic central de *La Condition postmoderne* (1979).
+- **Différend** → [[E_Concepts/Differend/Differend|Différend]] — l'absence de tribunal supérieur entre régimes de phrases hétérogènes : traduire une phrase dans le registre de l'autre, c'est déjà lui faire tort (*Le Différend*, 1983).
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité comme effet de régimes de discours, non comme adéquation garantie par un grand récit.
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]] — ce que le « soupçon envers la raison systémique » met en question : une raison qui se légitimerait elle-même.
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — le métarécit de l'émancipation dont *La Condition postmoderne* constate la perte de légitimité.

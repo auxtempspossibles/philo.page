@@ -75,6 +75,7 @@
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]]
 - **Genre et critique** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
+- **Communs** → [[E_Concepts/Communs/Communs|Communs]] — les communs immatériels (langages, affects, savoirs, code) produits par la multitude et capturés par le capitalisme cognitif (*Commonwealth*).
 
 ## Notes personnelles
 - *Empire* (2000) a été lu comme un « manifeste du mouvement altermondialiste » : il donne un cadre théorique à la mondialisation vue d'en bas.

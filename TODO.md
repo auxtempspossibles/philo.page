@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-05** (P4, §3, **K1 complet** : lot 1 `f7df920`→`20852d6`, puis Bergson `227fba3`, Wiener `b82a808` et les 7 concepts `eb2d081`→`7e0283d`)
+> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05`, puis **K2 clos** `dbbe3e0` ; **dette de liens K1/K2 corrigée** : 6 retours concept→penseur posés — bidirectionnalité à z dette, hors `Shankara→Plotin` voulue)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -81,12 +81,12 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > **✅ K2 FAIT (2026-10-08, `dbbe3e0`)** — les 9 concepts des 3 courants neufs de `07` sont fichés
 > (`Différend`, `Modernite_liquide`, `Communs`, `Post-verite`, `Hyperobjet`, `Anthropocene`,
 > `Performativite`, `Intersectionnalite`, `Heteronormativite`), chacun avec ses retours hubs.
-> **Prochain lot : K4** (`06_Xxe_Siecle/Philosophie_du_Langage/`) ou combler les 38 fiches penseurs < 85 l.
-> (`Différend`, `Modernite_liquide`, `Communs`, `Hyperobjet`, `Anthropocene`,
-> `Performativite`, `Intersectionnalite`, `Heteronormativite`, `Post_verite`) : 9 fiches,
-> 9 retours, coût quasi nul. **Alternative à trancher** : combler les 38 fiches penseurs
-> sous le plancher de 85 lignes, ou enchaîner K4 (`06_Xxe_Siecle/Philosophie_du_Langage/`).
-> **Pas de batch de subagents sans accord explicite.**
+> **Complément (2026-10-08)** : les 6 retours **concept→penseur** manquants ont été posés
+> (Morton · Hardt & Negri · Lyotard ×2 · Bauman · Baudrillard) — le tour complet de
+> bidirectionnalité ne remonte plus que l'asymétrie voulue `Shankara→Plotin`.
+> **Prochain lot : K4** (`06_Xxe_Siecle/Philosophie_du_Langage/`) ou combler les **42** fiches
+> penseurs < 85 l. (le chiffre de 38 est périmé : Jameson, Vattimo, Rorty, Baudrillard sont
+> arrivés après). **Pas de batch de subagents sans accord explicite.**
 >
 > ### ✅ Phase 6 (backlog clos) : fiches de courant des sous-dossiers vides
 >

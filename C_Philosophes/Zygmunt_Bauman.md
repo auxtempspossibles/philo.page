@@ -70,6 +70,7 @@
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 
 ## Concepts associés
+- **Modernité liquide** → [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]] — le concept éponyme : les structures sociales se liquéfient, les liens deviennent réversibles (*Liquid Modernity*, 2000).
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — la modernité liquide comme fin du progrès linéaire et de la promesse différée.
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — reprise sous l'angle de la précarité choisie et de l'engagement sans durée.
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — la « peur liquide », disposition permanente sans objet identifiable.

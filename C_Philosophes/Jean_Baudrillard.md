@@ -38,9 +38,14 @@
 - **Influence · McLuhan** → le médium est le message poussé jusqu'à la dissolution du réel.
 - **Opposition · Habermas** → l'espace public n'existe plus, il est saturé par la simulation.
 
+## Hubs
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
 - **Œuvre** → [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]].
+
+## Concepts associés
+- **Simulacre** → [[E_Concepts/Simulacre/Simulacre|Simulacre]] — les quatre stades de l'image et la disparition de l'original (*Simulacres et Simulation*, 1981).
+- **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — quand le simulacre est plus vrai que le vrai, la vérité devient un effet de la circulation des signes.
 
 ---
 *Créée le : 2026-10-07*
