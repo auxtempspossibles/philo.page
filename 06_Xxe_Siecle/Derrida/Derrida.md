@@ -19,3 +19,4 @@ La déconstruction nous apprend que la vérité n'est pas un point fixe, mais un
 ## Voir aussi
 
 - Période : [[06_Xxe_Siecle/periode]]
+- Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]

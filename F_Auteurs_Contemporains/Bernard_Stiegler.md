@@ -63,6 +63,7 @@
   machines et des industries de l'esprit.
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] (héritier de Derrida, critique de la déréalisation).
 
 ## Notes personnelles
 - Stiegler est le principal passeur francophone de **Simondon** — dont l'*individuation*

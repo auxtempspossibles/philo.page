@@ -66,6 +66,7 @@
 
 ## Hubs
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
+- **Œuvre** → [[D_Oeuvres/Modernite_liquide_Bauman/Modernite_liquide_Bauman|Modernité liquide]].
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 
 ## Concepts associés

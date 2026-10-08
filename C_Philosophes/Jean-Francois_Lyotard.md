@@ -72,7 +72,7 @@
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité comme effet de régimes de discours, non comme adéquation garantie par un grand récit.
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]] — ce que le « soupçon envers la raison systémique » met en question : une raison qui se légitimerait elle-même.
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — le métarécit de l'émancipation dont *La Condition postmoderne* constate la perte de légitimité.
-- **Œuvre** → [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]].
+- **Œuvre** → [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] · [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]] — l'unitée du *cair* : demande, réponse, obligation, mise en question.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — l'enjeu du différend : qui est admis à parler, et au titre de quoi.
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — le tort (*Schaden*) qui ne trouve pas son langage dans le tribunal commun.

@@ -35,6 +35,10 @@ La fin des « grands récits » (Lyotard, 1979) — progrès, émipation, esprit
 | **Jean-François Lyotard** | La condition postmoderne : fin des grands récits | [C_Philosophes/Jean-Francois_Lyotard.md](../C_Philosophes/Jean-Francois_Lyotard) ✅ |
 | **Zygmunt Bauman** | La « modernité liquide » : relations, identités, institutions qui se délient | [C_Philosophes/Zygmunt_Bauman.md](../C_Philosophes/Zygmunt_Bauman) ✅ |
 | **Michael Hardt & Antonio Negri** | Le « peuple-en-réseau » et les « communs » ; le politique sans État | [C_Philosophes/Hardt_et_Negri.md](../C_Philosophes/Hardt_et_Negri) ✅ |
+| **Richard Rorty** | Pragmatisme, ironie libérale ; la vérité comme solidarité | [[C_Philosophes/Richard_Rorty\|Richard Rorty]] ✅ |
+| **Gianni Vattimo** | « Pensée faible », fin des fondements forts, société transparente | [[C_Philosophes/Gianni_Vattimo\|Gianni Vattimo]] ✅ |
+| **Jean Baudrillard** | Simulacre, hyperréalité, implosion du réel et de l'image | [[C_Philosophes/Jean_Baudrillard\|Jean Baudrillard]] ✅ |
+| **Fredric Jameson** | Le postmodernisme comme logique culturelle du capitalisme tardif | [[C_Philosophes/Fredric_Jameson\|Fredric Jameson]] ✅ |
 
 > **Fiche de courant** : [Postmodernisme (courant)](Postmodernisme/Postmodernisme) ✅ — synthèse avec concepts clés (différend, modernité liquide, communs) et débats internes.
 
@@ -102,7 +106,7 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 - [x] Fiche **Jean-François Lyotard** dans `C_Philosophes/` (postmodernisme, fin des grands récits) ✅
 - [x] Fiches penseurs de l'IA / transhumanisme ✅ — [[C_Philosophes/Nick_Bostrom\|Nick Bostrom]] + courant [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme]]
 - [x] Fiche **Timothy Morton** (écologie profonde, hyperobjets) ✅
-- [ ] Lien vers `E_Concepts/` — Liberté, Pouvoir, Nature, Vérité (post-vérité)
+- [x] Lien vers `E_Concepts/` — Liberté, Pouvoir, Nature, Vérité (post-vérité) ✅ (post-vérité : `E_Concepts/Post-verite/`)
 - [ ] Lien vers `B_Disciplines/` — Éthique (bioéthique), Philosophie_politique, Esthétique
 
 ---

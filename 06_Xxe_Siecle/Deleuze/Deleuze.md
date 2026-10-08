@@ -17,3 +17,4 @@ La philosophie de Deleuze est une invitation à penser le devenir plutôt que l'
 ## Voir aussi
 
 - Période : [[06_Xxe_Siecle/periode]]
+- Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
