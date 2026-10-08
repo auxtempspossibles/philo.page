@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` + 6 retours concept→penseur ; **K4 fait** — courant `Philosophie_du_Langage` créé, dossier `06` approfondi)
+> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` + 6 retours concept→penseur ; **K4 fait** — courant `Philosophie_du_Langage` créé, dossier `06` approfondi ; **profondeur batch 1** : 4 fiches postmodernes ≥ 85 l.)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -93,9 +93,10 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > - **notes de dossier approfondies** : Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.
 >   (œuvres, concepts, débats et postérité ajoutés ; `## Hubs` + concepts associés posés).
 > - `07_Contemporain/Postmodernisme` : lien vers le nouveau courant (réciprocité inter-courants).
-> **Prochain lot : combler les 42 fiches penseurs < 85 l.** (plancher de profondeur), puis **K3**
-> (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk) et les
-> **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
+> **Profondeur (plancher 85 l.) — en cours** : **batch 1 fait (2026-10-08)** — Jameson 45→85,
+> Vattimo 46→85, Rorty 46→85, Baudrillard 52→88 ; **4/42**, restent **38** fiches courtes.
+> **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
+> et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >
 > ### ✅ Phase 6 (backlog clos) : fiches de courant des sous-dossiers vides
 >
