@@ -97,7 +97,8 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > Vattimo 46→85, Rorty 46→85, Baudrillard 52→88 ; **batch 2** — Épicure 49→88, Diogène 50→86,
 > Pyrrhon 50→85, Saint-Simon 49→85, Fourier 50→86, Bodin 50→87 ; **batch 3** — Hobbes 50→90,
 > Locke 52→89, Berkeley 49→90, Rawls 49→87 (œuvres rectifiées), Renouvier 52→91, Green 52→89,
-> Soloviev 52→85. **17/42**, restent **25** fiches courtes.
+> Soloviev 52→85 ; **batch 4** — Peirce 51→85, Renan 51→86, Kierkegaard 51→88,
+> Merleau-Ponty 52→89 (ligne de biographie corrompue rectifiée). **21/42**, restent **21** fiches courtes.
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >
