@@ -71,7 +71,7 @@
 - Le rapport entre cynisme et bouddhisme (renoncement, détachement) est une piste féconde, mais les voies diffèrent : le cynique provoque le monde, le moine s'en retire.
 - Diogène est le premier « philosophe médiatique » : sa pensée n'existe que par des scènes, ce qui la rend indissociable de sa mise en scène — et vulnérable à la légende.
 - Sa postérité politique est ambivalente : modèle de liberté pour les uns, figure de l'irresponsabilité pour les autres. La comparaison avec les vagabonds philosophes modernes et la contre-culture reste à instruire.
-- Le mot « cynique » a changé de sens : de la franchise courageuse des Anciens, il est passé à la fausse lucidité intéressée que dénonce Sloterdijk.
+- Le mot « cynique » a changé de sens : de la franchise courageuse des Anciens, il est passé à la fausse lucidité intéressée que dénonce [[F_Auteurs_Contemporains/Peter_Sloterdijk|Sloterdijk]].
 
 ## Repères de lecture
 - Le cynisme se lit par **scènes**, pas par thèses : la lanterne, le tonneau, le coq plumé sont les arguments.

@@ -66,6 +66,7 @@
 - **Influence · [[C_Philosophes/Foucault|Foucault]]** → La généalogie nietzschéenne inspire directement la méthode de généalogie du pouvoir, du savoir et de la sexualité.
 - **Continuité · [[C_Philosophes/Sartre|Sartre]]** → Sartre reprend l'exigence de créer ses valeurs dans un monde sans Dieu, mais critique la notion de surhomme comme déshumanisante.
 - **Influence · [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → *Pour une morale de l'ambiguïté* dialogue avec l'idée nietzschéenne de transvaluation et de création de soi.
+- **Continuité · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** → l'auto-dépassement, la critique de la morale et la « tension verticale » de l'existence.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]

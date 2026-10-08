@@ -58,6 +58,7 @@
 - **Héritage · [[C_Philosophes/Husserl|Husserl]]** → Sartre critique l'eidétisme husserlien et développe une phénoménologie de la conscience concrète et située.
 - **Pensée · [[E_Concepts/Authenticite/Authenticite|Authenticité]]** → L'authenticité, chez Sartre, suppose d'assumer pleinement sa liberté sans se réfugier dans la mauvaise foi ou les rôles sociaux.
 - **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → *Orphée noir* (1948) : Sartre préface la poésie noire et théorise la négritude comme « moment » dialectique — réduction que Césaire discutera.
+- **Continuité · [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]** → l'engagement anticolonial et la figure de l'intellectuel, malgré les réserves de Said sur l'eurocentrisme sartrien.
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

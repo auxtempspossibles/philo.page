@@ -65,6 +65,7 @@
 - **Continuité · [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → la deuxième vague du féminisme
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → critique de Mill (la morale utilitariste est « l'idéologie du dernier homme »)
 - **Influence · Isaiah Berlin** → la distinction liberté positive / négative
+- **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → l'héritage libéral : droits des femmes, éducation et liberté individuelle réelle.
 - **Filiation · Peter Singer, Derek Parfit** → l'utilitarisme contemporain
 - **Filiation · Cercle de Vienne** → le néopositivisme hérite de la logique de Mill
 - **Continuité · Dewey** → le pragmatisme

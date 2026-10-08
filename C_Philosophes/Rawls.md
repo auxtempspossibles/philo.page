@@ -61,6 +61,7 @@
 - **Opposition · [[C_Philosophes/John_Stuart_Mill|Mill]]** → l'utilitarisme est rejeté au nom de la séparation des personnes.
 - **Opposition · [[C_Philosophes/Richard_Rorty|Rorty]]** → Rorty défend Rawls en pragmatiste et « dé-théorise » la justice, contre le fondationnisme kantien.
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → deux conceptions de la raison publique : procédurale-dialogique contre politique-autonome.
+- **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → la justice comme équité prolongée : des biens premiers aux capabilities, et au-delà des contractants.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]].

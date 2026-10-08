@@ -44,7 +44,7 @@
 ## Portée et limites
 
 - Green est la **clé de voûte** du passage du libéralisme classique (liberté négative, État gendarme) au libéralisme social (liberté réelle, État protecteur).
-- Sa distinction entre liberté négative et liberté positive structure encore les débats contemporains sur la justice sociale et les capabilités (Sen, Nussbaum).
+- Sa distinction entre liberté négative et liberté positive structure encore les débats contemporains sur la justice sociale et les capabilités (Sen, [[F_Auteurs_Contemporains/Martha_Nussbaum|Nussbaum]]).
 - Limite : la métaphysique idéaliste (conscience éternelle) est difficile à soutenir dans un cadre naturaliste, et l'argument éthique en dépend en partie.
 - Limite : la critique de Berlin — qui décide de ce qu'est une « volonté raisonnable » ? — ouvre la porte à un paternalisme que Green n'a pas thématisé.
 - Limite : son influence décline avec l'arrivée de la philosophie analytique (Moore, Russell), qui rejette l'idéalisme britannique.

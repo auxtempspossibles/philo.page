@@ -50,6 +50,7 @@
 - **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → le « Deuxième maître » reprend et refonde la logique de l'Organon ; sa métaphysique de l'Être nécessaire prolonge le moteur immobile.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotélicienne.
+- **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → l'*eudaimonia*, la fragilité du bien et la vertu relues dans l'éthique des capabilities.
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].

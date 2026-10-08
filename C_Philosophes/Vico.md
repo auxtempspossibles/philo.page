@@ -57,6 +57,7 @@
 - **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → le *Siècle de Louis XIV*, l'histoire culturelle
 - **Filiation · Herder** → *Idée d'une philosophie de l'histoire de l'humanité* (1784–91), très vichien
 - **Continuité · [[C_Philosophes/Hegel|Hegel]]** → la philosophie de l'histoire, le ruse de la raison
+- **Continuité · [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]** → la théorie des commencements et la « philologie mondaine » (*Beginnings*, 1975).
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → la philosophie matérialiste de l'histoire
 - **Continuité · Michelet** → la traduction française de la *Scienza Nuova* (1827) — événement
 - **Continuité · Croce** → la philosophie de l'histoire italienne

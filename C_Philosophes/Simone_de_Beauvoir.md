@@ -62,6 +62,7 @@
 - **Influence · [[Hegel\|Hegel]]** → La dialectique maître/esclave est réinterprétée par Beauvoir pour l'analyse de la relation hommes/femmes et la distinction transcendance/immanence.
 - **Opposition · [[Judith_Butler\|Judith Butler]]** → Critique Beauvoir pour son essentialisme implicite (elle parle d'une « expérience féminine » universelle). Butler développe l'idée que le genre est performatif, pas seulement construit.
 - **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → la critique du regard qui assigne l'autre et de l'aliénation qu'il produit, dans deux contextes d'oppression.
+- **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → la situation concrète contre l'abstraction des droits, dans une inspiration libérale.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]

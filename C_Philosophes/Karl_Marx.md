@@ -59,6 +59,7 @@
 - **Héritier · Gramsci** → hégémonie culturelle, philosophie de la praxis et subalternité
 - **Héritier · Lukács** → réification et conscience de classe dans le marxisme occidental
 - **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → la critique du colonialisme prolonge l'analyse de l'exploitation capitaliste à l'échelle mondiale.
+- **Continuité · [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]** → critique de l'idéologie et de l'impérialisme culturel, au-delà de l'analyse économique.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]

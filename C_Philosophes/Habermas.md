@@ -72,6 +72,7 @@
 - **Opposition · [[C_Philosophes/Richard_Rorty|Rorty]]** → la solidarité sans prétention à la validité universelle affaiblit l'exigence de justification.
 - **Opposition · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]** → il refuse le diagnostic de « fin des métarécits » : la modernité est un projet inachevé, non un passé révolu.
 - **Opposition · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] / [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]]** → figure du « rationalisme des Lumières » que critiquent les post-structuralistes.
+- **Opposition · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** → la controverse du « parc humain » (1999) : règles de l'amélioration génétique contre dignité de l'espèce.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]].
