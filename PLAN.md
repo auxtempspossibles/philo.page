@@ -29,8 +29,8 @@
   `06_Xxe_Siecle/Philosophie_du_Langage/` (tournant linguistique, versants analytique et
   structuraliste, figures fichées) ; §III de `06_Xxe_Siecle/periode` complété et checklist soldée ;
   notes de dossier approfondies (Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.) avec leurs retours.
-  **Prochain lot : profondeur des 38 fiches penseurs restantes < 85 l.** (batch 1 fait : Jameson, Vattimo,
-  Rorty, Baudrillard), puis **K3** et les dettes Bergson/Wiener.
+  **Prochain lot : profondeur des 32 fiches penseurs restantes < 85 l.** (batches 1-2 faits : Jameson, Vattimo,
+  Rorty, Baudrillard, Épicure, Diogène, Pyrrhon, Saint-Simon, Fourier, Bodin), puis **K3** et les dettes Bergson/Wiener.
 - **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » fait de bout en bout :
   - **lot 1** (5 fiches ≥ 85 l.) : Simondon 96 (`7aaa15b`, `f7df920`), Thalès 93 (`f7df920`),
     Héraclite 85 (`b6e34c0`), Parménide 85 (`180c078`), Empédocle 85 (`20852d6`).
