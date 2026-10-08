@@ -100,8 +100,10 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > Soloviev 52→85 ; **batch 4** — Peirce 51→85, Renan 51→86, Kierkegaard 51→88,
 > Merleau-Ponty 52→89 (ligne de biographie corrompue rectifiée) ; **batch 5** — Russell 52→93,
 > Habermas 53→97, Spencer 53→86, Husserl 53→90, Kuhn 53→86 (erreurs factuelles corrigées :
-> dates Habermas, naissance/mort de Russell, œuvres inventées de Kuhn, doublons de Husserl).
-> **26/42**, restent **16** fiches courtes.
+> dates Habermas, naissance/mort de Russell, œuvres inventées de Kuhn, doublons de Husserl) ;
+> **batch 6** — Bakounine 53→86, William James 53→87, Arendt 55→89, Wittgenstein 55→90,
+> Foucault 56→98 (décès de Bakounine, œuvres inventées d'Arendt/Wittgenstein, dates de Foucault).
+> **31/42**, restent **11** fiches courtes.
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >
