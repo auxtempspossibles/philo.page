@@ -3,14 +3,14 @@
 ## Biographie
 - **Naissance :** 19 mai 1762, Rammenau (Saxe, électorat de Saxe)
 - **Décès :** 27 janvier 1814, Berlin (Prusse)
-- **Contexte historique :** Période des guerres de la Révolution française et de l'Empire napoléonien. Fichte est un **nationaliste allemand** ; il prononce ses célèbres *Discours à la nation allemande* en 1808, à Berlin, sous occupation napoléonienne.
+- **Contexte historique :** Période des guerres de la Révolution française et de l'Empire napoléonien. Après 1806 (défaite prussienne d'Iéna), Fichte devient le penseur de la **nation allemande** ; il prononce ses célèbres *Discours à la nation allemande* en 1808, à Berlin, sous occupation napoléonienne — lui qui était cosmopolite et jacobin dans les années 1790.
 - **Formation / Parcours :** Issu d'une famille modeste (paysans tisserands). Étudie la théologie et la philosophie à Iéna et Leipzig. Premier grand succès avec l'*Essai d'une critique de toute révélation* (publié en 1792), qui imite si bien le style kantien que Kant est confondu avec l'auteur. Rencontre Kant (1791). Privat-docent à Iéna (1794), puis professeur (1794–1799). Accusé d'**athéisme** (la *Querelle de l'athéisme*, 1798–1799), il doit quitter Iéna. Se retire à Berlin (1799). Prononce les *Discours à la nation allemande* (1808) — un événement national. Recteur de la nouvelle Université de Berlin (1810–1812). Mort en 1814 de la fièvre typhoïde (contractée en soignant les blessés de la guerre de libération).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
 | *Essai d'une critique de toute révélation* | 1792 | Premier ouvrage — Kant en est l'auteur supposé |
-| *Fondement de toute la doctrine de la science* (*Grundlage der gesamten Wissenschaftslehre*) | 1794 (1re éd.) / 1802 (2e éd.) | L'**idéalisme subjectif** |
+| *Fondement de toute la doctrine de la science* (*Grundlage der gesamten Wissenschaftslehre*) | 1794-1795 | L'**idéalisme subjectif** ; premier exposé de la *Wissenschaftslehre* |
 | *Fondement du droit naturel selon les principes de la doctrine de la science* | 1796–1797 | Philosophie du droit ; la liberté comme principe |
 | *Système de la doctrine de la morale selon les principes de la doctrine de la science* | 1798 | Philosophie morale |
 | *La destination de l'homme* | 1800 | Manuel d'initiation à la doctrine de la science |
@@ -43,7 +43,7 @@
 > « Le Moi pose originairement sa propre existence. » — *Fondement de toute la doctrine de la science*
 > « La philosophie est l'histoire de la conscience de soi du Moi. » — *Doctrine de la science*
 > « La liberté est l'unique principe du droit. » — *Fondement du droit naturel*
-> « Le savant a la tête haute, le héros aussi. » — *La destination de l'homme*
+> « Le genre de philosophie que l'on choisit dépend du genre d'homme que l'on est. » — *Première introduction à la doctrine de la science* (1797)
 > « Que l'Allemagne se lève, et qu'elle se présente comme un peuple nouveau et renouvelé. » — *Discours à la nation allemande*
 
 ## Liens avec d'autres philosophes
@@ -56,7 +56,7 @@
 - **Influence · [[C_Philosophes/Hegel|Hegel]]** → la dialectique (le Moi, le Non-Moi, la synthèse) inspire Hegel, qui s'en sépare ensuite
 - **Influence · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → la subjectivité (Fichte inspire la « subjectivité kierkegaardienne »)
 - **Influence · [[C_Philosophes/Karl_Marx|Marx]]** → la praxis (l'action transforme le monde)
-- **Filiation · [[C_Philosophes/Sartre|Sartre]]** → l'existentialisme (Fichte est l'un des ancêtres)
+- **Continuité · [[C_Philosophes/Sartre|Sartre]]** → l'existentialisme (Fichte est l'un des ancêtres)
 - **Continuité · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la métaphysique (Fichte est, avec Hegel, une étape)
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → la volonté de puissance (par réaction à la liberté abstraite fichtéenne)
 - **Influence · Romantiques** (Novalis, Schlegel) → la philosophie de la nation
@@ -77,6 +77,13 @@ La **querelle de l'athéisme** (1798–1799) est l'un des épisodes les plus cé
 Les *Discours à la nation allemande* (1808) sont un événement majeur. Berlin est occupé par les Français ; la Prusse est humiliée après Iéna (1806). Fichte appelle les Allemands à se libérer par la **culture** (Bildung), l'**éducation** (Erziehung), la **liberté intérieure**. C'est l'un des **textes fondateurs** du nationalisme allemand — qui sera dévoyé par les nazis, mais qui reste un moment important de la philosophie de la culture.
 
 Fichte est **l'un des ancêtres** de l'**existentialisme** : la liberté comme acte, la subjectivité, l'angoisse (par la philosophie pratique), la primauté de la praxis sur la theoria. Il est aussi l'un des ancêtres de la **phénoménologie** (Husserl), de la **philosophie de l'existence** (Heidegger), et du **pragmatisme** (James, Dewey).
+
+## Repères de lecture
+- Trois mots-clés : **Moi absolu**, **Tathandlung**, **liberté** — l'acte avant l'être.
+- La *Wissenschaftslehre* a été réécrite une dizaine de fois : il n'y a pas « une » doctrine de la science, mais des exposés successifs.
+- Distinguer l'idéalisme **subjectif** de Fichte de l'idéalisme **absolu** de Hegel et de la philosophie de la **nature** de Schelling.
+- La querelle de l'athéisme (1798-1799) est le tournant politique : de Iéna à Berlin, de la théorie du droit aux *Discours*.
+- Les *Discours à la nation allemande* doivent être lus dans leur contexte (occupation, humiliation de 1806) et non comme un nationalisme racial — le mot « nation » y est d'abord **culturel et pédagogique**.
 
 ---
 *Créée le : 2026-09-06*

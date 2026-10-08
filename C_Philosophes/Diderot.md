@@ -21,7 +21,7 @@
 
 ## Idées clés
 1. **L'Encyclopédie** — Le projet encyclopédique est de rassembler **tout** le savoir humain dans un ordre raisonné. L'Encyclopédie est à la fois un livre et un **manifeste** : le savoir est l'instrument de l'émancipation, contre l'obscurantisme.
-2. **Le matérialisme** — Diderot est un **matérialiste** : la matière est la seule substance. L'âme n'est qu'une propriété de la matière organisée. L'**amitié de la vie** (*Rêve de d'Alembert*) est un cosmos vivant.
+2. **Le matérialisme** — Diderot est un **matérialiste** : la matière est la seule substance. L'âme n'est qu'une propriété de la matière organisée ; dans le *Rêve de d'Alembert*, la sensibilité est une propriété de la matière vivante et le cosmos est un ensemble de transformations.
 3. **La sensibilité comme propriété universelle** — Diderot défend l'idée que la **matière est sensible** (sans la penser — la sensibilité est une propriété matérielle). L'**hiérarchie des êtres** est continue, de la matière inerte à l'homme.
 4. **L'unité du vivant** — Le *Rêve de d'Alembert* imagine la **transformation des espèces** : les espèces dérivent les unes des autres, par transformation lente. C'est une **anticipation** de Lamarck et de Darwin (Diderot est l'un des premiers transformistes).
 5. **L'esthétique matérialiste** — Le *Paradoxe sur le comédien* distingue le « grand comédien » (qui observe et reproduit) du « grand acteur » (qui ressent). L'art est **travail**, pas effusion. Position très moderne.
@@ -37,7 +37,7 @@
 
 ## Influences
 - **À l'influence de :** Locke, Condillac, Buffon (transformation des espèces), Maupertuis, La Mettrie, d'Alembert, Voltaire, Montesquieu
-- **Il a influencé :** **Hegel** (l'*Encyclopédie* inspire la structure de l'*Encyclopédie des sciences philosophiques*), **Marx et Engels** (qui s'en revendiquent), la pensée matérialiste du XIXe, **Michelet**, la **sociologie** (Comte), la **biologie** (Darwin cite Diderot, lamarckisme), la critique d'art, le **structuralisme** (Lévi-Strauss), la critique littéraire moderne (Bakhtine, le « dialogisme » de Diderot est cité par Bakhtine)
+- **Il a influencé :** **Hegel** (l'*Encyclopédie* inspire la structure de l'*Encyclopédie des sciences philosophiques*), **Marx et Engels** (qui s'en revendiquent), la pensée matérialiste du XIXe, **Michelet**, la **sociologie** (Comte), le **transformisme** (précurseur de Lamarck), la critique d'art, le **structuralisme** (Lévi-Strauss), la critique littéraire moderne (Bakhtine, le « dialogisme » de Diderot est cité par Bakhtine)
 
 ## Citations marquantes
 > « L'Encyclopédie est le plus grand effort de la raison. » — Diderot à Catherine II
@@ -58,7 +58,7 @@
 - **Continuité · Buffon** → la transformation des espèces (Diderot la prolonge)
 - **Continuité · Maillet** → *Telliamed* (1748), l'évolution
 - **Continuité · Lamarck** → la transformation des espèces (Diderot est un précurseur)
-- **Continuité · Darwin** → l'*Origine des espèces* (1859) cite Diderot
+- **Continuité · Darwin** → le transformisme et la sélection (filiation indirecte et souvent surestimée : le nom de Diderot n'apparaît pas dans l'*Origine des espèces*)
 - **Continuité · [[C_Philosophes/Hegel|Hegel]]** → l'*Encyclopédie des sciences philosophiques* (1817) cite Diderot
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → la préface de 1888 du *Manifeste communiste* cite l'*Encyclopédie* de Diderot
 - **Influence · Lévi-Strauss** → la structure encyclopédique inspire *Mythologiques*
@@ -77,6 +77,13 @@ L'***Entretien entre d'Alembert et Diderot*** qui précède le *Rêve* est aussi
 Diderot est **l'anti-Rousseau** (sur la nature humaine : bonne chez Rousseau, perfectible mais corrompue chez Diderot ; sur la religion : déiste/matérialiste ; sur la famille : libertine chez Diderot, vertueuse chez Rousseau). C'est l'un des **duels intellectuels** majeurs du XVIIIe siècle.
 
 Diderot a influencé l'**esthétique moderne** (son *Paradoxe sur le comédien* est central pour Brecht), la **critique d'art** (les *Salons* sont l'un des premiers grands textes), la **science politique** (sa *Lettre sur le commerce de la librairie* est fondatrice du droit d'auteur).
+
+## Repères de lecture
+- Trois mots-clés : **matière sensible**, **encyclopédie**, **dialogue** — la philosophie comme genre littéraire.
+- Le matérialisme de Diderot n'est pas mécaniste : la sensibilité et le vivant y sont premiers (d'où l'intérêt de la biologie contemporaine).
+- Sa trilogie matérialiste : *Entretien entre d'Alembert et Diderot*, *Le Rêve de d'Alembert*, *Suite de l'Entretien* — à lire d'un seul tenant.
+- Le *Paradoxe sur le comédien* est le grand texte esthétique : l'acteur joue d'autant mieux qu'il ne ressent pas.
+- Contraste structurant : Diderot contre Rousseau (nature, famille, religion) — le duel intellectuel du siècle.
 
 ---
 *Créée le : 2026-09-06*

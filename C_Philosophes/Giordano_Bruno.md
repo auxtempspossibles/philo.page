@@ -4,7 +4,7 @@
 - **Naissance :** janvier 1548, Nola (royaume de Naples)
 - **Décès :** 17 février 1600, Rome (brûlé vif sur le Campo de' Fiori, place publique)
 - **Contexte historique :** Contre-Réforme catholique, Inquisition romaine, papauté de Clément VIII. L'Europe du XVIe siècle, déchirée entre Réforme et Contre-Réforme. C'est un penseur **traversant** : dominicain, fugitif, exilé, brûlé.
-- **Formation / Parcours :** Entré à 17 ans chez les **Dominicains** (1565), où il prend le nom de Giordano. Dénoncé pour hérésie (1559 — il avait recommandé un ouvrage d'Érasme), il s'enfuit (1576) et commence une vie errante de 16 ans. Études de philosophie à Paris (Henry III, à qui il dédie *De umbris idearum*). Angleterre (Oxford, puis la cour d'Elizabeth Ire — Shakespeare fait ses débuts à la même époque). Wittenberg, Prague, Helmstedt, Francfort, Zurich, Padoue, Venise, Rome. **Arrêté à Venise par la famille Mocenigo** (1592), livré à l'Inquisition romaine, emprisonné 7 ans, jugé, refusé de se rétracter. Brûlé vif le 17 février 1600. La statue de Bruno sur le Campo de' Fiori à Rome (1889) reste un **lieu de mémoire** de la liberté de pensée.
+- **Formation / Parcours :** Entré à 17 ans chez les **Dominicains** (1565), où il prend le nom de Giordano. Dénoncé pour hérésie (notamment pour avoir gardé des ouvrages d'Érasme, mis à l'Index), il s'enfuit en 1576 et commence une vie errante de seize ans. Séjour à Paris (Henri III, à qui il dédie *De umbris idearum*, 1582), puis en Angleterre (Oxford, Londres), à Wittenberg, Prague, Helmstedt, Francfort, Zurich, Padoue, Venise, Rome. **Arrêté à Venise par la famille Mocenigo** (1592), livré à l'Inquisition romaine, emprisonné sept ans, jugé, refusant de se rétracter. Brûlé vif le 17 février 1600. La statue de Bruno sur le Campo de' Fiori à Rome (1889) reste un **lieu de mémoire** de la liberté de pensée.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -15,9 +15,9 @@
 | *La cena de le ceneri* (Le souper des Cendres) | 1584 | Cosmologie copernicienne radicalisée |
 | *De gli eroici furori* (Des fureurs héroïques) | 1585 | Poétique de l'amour et de la connaissance |
 | *Spaccio de la bestia trionfante* (L'expulsion de la bête triomphante) | 1584 | Critique de la religion positive, *ethica* universelle |
-| *De triplici minimo et mensura* | 1591 | Monadologie, atomisme |
-| *De monade, numero et figura* | posth. 1591 | Monadologie, mathématiques |
-| *De immenso et innumerabilibus* | posth. 1591 | Cosmologie, atomes |
+| *De triplici minimo et mensura* | 1591 | Monadologie, atomisme (trilogie de Francfort) |
+| *De monade, numero et figura* | 1591 | Monadologie, mathématiques |
+| *De immenso et innumerabilibus* | 1591 | Cosmologie, atomes |
 | *De magia* (manuscrit) | 1590s | Magie naturelle et divinatoire |
 
 ## Idées clés
@@ -78,6 +78,13 @@ Bruno est un personnage **multiple** :
 L'**encyclopédisme** de Bruno est typique de la Renaissance : il veut **tout savoir** (mémoire, cosmologie, philosophie, poésie, religion, art). Le savoir comme **ruse** contre l'orthodoxie.
 
 Son destin est **l'événement** de la philosophie de la nature. Spinoza a médité sur lui, Leibniz a médité sur lui, Hegel a médité sur lui. Il fait le lien entre **Renaissance et Modernité**.
+
+## Repères de lecture
+- Trois mots-clés : **infini**, **monade**, **fureur héroïque** — la cosmologie comme expérience spirituelle.
+- L'infinité de l'univers n'est pas chez lui une thèse seulement scientifique : elle est la condition d'une **religion naturelle** et d'une éthique de l'élévation.
+- Distinguer le procès de Venise (1592, sur des questions philosophiques et théologiques) du procès romain (1599-1600) : c'est le second qui décide de sa mort.
+- Sa postérité est double : cosmologique (Giordano Bruno lu par les astronomes et Einstein) et philosophique (Spinoza, Leibniz, Schelling, Hegel).
+- Le « martyr de la liberté de pensée » est une figure construite au XIXe siècle (statue de 1889) autant qu'un fait historique : les deux doivent être distingués.
 
 ---
 *Créée le : 2026-09-06*

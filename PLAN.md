@@ -10,7 +10,7 @@
 
 ## 0. Où on est — en 6 lignes
 
-- **107 fiches penseurs** (65 ≥ 85 lignes ; 42 fiches courtes hors lot). `E_Concepts/` 69 · `D_Oeuvres/` 19 · `B_Disciplines/` 9. Verify : 249 fichiers, 2749 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
+- **107 fiches penseurs, toutes ≥ 85 lignes** (lot profondeur terminé le 2026-10-08 : 42 fiches comblées en 8 batches). `E_Concepts/` 69 · `D_Oeuvres/` 19 · `B_Disciplines/` 9. Verify : 249 fichiers, 3039 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
 - Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
 - **B1 clos** : B1.a commité (`31791cb`) ; B1.b commité (`f3fa1db`, 6 retours discipline→penseur).
 - **P4 clos** (`8a75c73`) : les 12 manquances préexistantes traitées (Kant ×7, Schopenhauer ×2,
@@ -29,8 +29,7 @@
   `06_Xxe_Siecle/Philosophie_du_Langage/` (tournant linguistique, versants analytique et
   structuraliste, figures fichées) ; §III de `06_Xxe_Siecle/periode` complété et checklist soldée ;
   notes de dossier approfondies (Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.) avec leurs retours.
-  **Prochain lot : profondeur des 5 dernières fiches < 85 l.** (Aristote, Diderot, Fichte, Anselme, Bruno ; batches 1-7 faits),
-  puis **K3** et les dettes Bergson/Wiener.
+  **Prochain lot : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk), puis les dettes Bergson/Wiener.
 - **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » fait de bout en bout :
   - **lot 1** (5 fiches ≥ 85 l.) : Simondon 96 (`7aaa15b`, `f7df920`), Thalès 93 (`f7df920`),
     Héraclite 85 (`b6e34c0`), Parménide 85 (`180c078`), Empédocle 85 (`20852d6`).

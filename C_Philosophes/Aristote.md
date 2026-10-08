@@ -14,7 +14,8 @@
 | Politique | ~340 av. J.-C. | L'homme est un animal politique (zoon politikon) |
 | Poétique | ~335 av. J.-C. | Tragédie, catharsis, mimesis |
 | Organon (6 traités) | ~340 av. J.-C. | Logique formelle : Catégories, Analytiques, etc. |
-| Métaphysique (livre Lambda) | ~340 av. J.-C. | Moteur immobile, Dieu penseur |
+| *De l'âme* (*Peri psychês*) | ~350 av. J.-C. | Âme, sensation, intellect ; hylémorphisme |
+| *Physique* | ~350 av. J.-C. | Mouvement, lieu, temps, causalité |
 
 ## Idées clés
 1. **La substance (ousia)** — Ce qui existe fondamentalement, ce n'est pas les Formes séparées (contre Platon) mais les individus concrets. Chaque être est un composé de **matière** (hylé) et de **forme** (morphé).
@@ -48,7 +49,7 @@
 - **Continuité · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → « Le Philosophe » pour les théologiens médiévaux. Intègre Aristote dans la pensée chrétienne.
 - **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → le « Deuxième maître » reprend et refonde la logique de l'Organon ; sa métaphysique de l'Être nécessaire prolonge le moteur immobile.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → S'oppose à l'eudémonisme aristotélicien : la morale kantienne est déontologique (devoir), et Kant rejette explicitement l'idée d'une vertu comme « juste milieu ».
-- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotéicienne.
+- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → « Les philosophes n'ont fait qu'interpréter le monde ; l'important, c'est de le transformer. » (11e thèse sur Feuerbach) — réponse à la contemplation aristotélicienne.
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
@@ -76,6 +77,13 @@
 - Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent au XIXe-XXe siècle.
 - La **téléologie** (finalisme) d'Aristote — l'idée que la nature agit en vue d'une fin — a été rejetée par la science moderne (Galilée, Newton), mais est revenue en philosophie de l'écologie et de la biologie.
 - Le **juste milieu** n'est pas une moyenne arithmétique mais un « juste relatif à nous » — il varie selon les situations et les personnes.
+
+## Repères de lecture
+- Trois ruptures avec Platon : les Formes ne sont pas séparées, la connaissance commence par l'expérience, le bien se réalise dans la cité et non dans un au-delà.
+- Les **quatre causes** sont la grille de toute explication aristotélicienne : les oublier, c'est lire Aristote comme un simple empiriste.
+- L'*Organon* n'est pas un traité de logique formelle moderne : c'est un instrument (*organon*) pour bien parler et démontrer.
+- Distinguer l'**eudaimonia** (floraison, activité conforme à la vertu) du bonheur-sensation : le bonheur aristotélicien se mesure à une vie entière.
+- Postérité double : la scolastique chrétienne et islamique (Thomas, Avicenne, Averroès) et la science moderne, qui se construit largement **contre** sa physique.
 
 ---
 *Créée le : 2026-07-25*

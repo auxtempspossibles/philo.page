@@ -79,6 +79,12 @@ Le *Cur Deus homo* est l'œuvre la plus systématique d'Anselme. Sa théorie de 
 
 Enfin, la figure d'Anselme comme archevêque exilé rappelle que la philosophie médiévale n'est pas abstraite : elle se joue dans des conflits politiques concrets, ici la Querelle des Investitures et la résistance de l'Église d'Angleterre face aux rois normands. Sa vie à Aoste, au Bec et à Cantorbéry trace un arc qui va des Alpes lombardes aux rivages de la Manche, porté par une même quête de Dieu par la raison et par l'amour.
 
+## Repères de lecture
+- Trois mots-clés : **fides quaerens intellectum**, *id quo maius cogitari non potest*, **rectitudo**.
+- L'argument du *Proslogion* est **a priori** : il ne part pas du monde mais de la définition de Dieu — d'où la critique de Kant (l'existence n'est pas un prédicat réel).
+- Ne pas séparer le *Proslogion* des *De veritate*, *De libertate arbitrii* et *Cur Deus homo* : c'est un programme théologique complet, pas une preuve isolée.
+- Le débat sur les universaux (réalisme anselmien, *ante rem*) est la clé de sa postérité médiévale.
+
 ---
 *Créée le : 2026-09-06*
 *Source de première ébauche : Wikipedia / SEP / IEP / Universalis / encyclopédiephilosophique.fr*

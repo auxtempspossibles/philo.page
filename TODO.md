@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` + 6 retours concept→penseur ; **K4 fait** — courant `Philosophie_du_Langage` créé, dossier `06` approfondi ; **profondeur batch 1** : 4 fiches postmodernes ≥ 85 l.)
+> Dernière mise à jour : **2026-10-08** (K1 `2026-10-05` ; **K2 clos** `dbbe3e0` + 6 retours concept→penseur ; **K4 fait** — courant `Philosophie_du_Langage` créé, dossier `06` approfondi ; **profondeur lot 3 terminée** : 42/42 fiches penseurs ≥ 85 lignes, avec rectifications factuelles)
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -93,20 +93,20 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > - **notes de dossier approfondies** : Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.
 >   (œuvres, concepts, débats et postérité ajoutés ; `## Hubs` + concepts associés posés).
 > - `07_Contemporain/Postmodernisme` : lien vers le nouveau courant (réciprocité inter-courants).
-> **Profondeur (plancher 85 l.) — en cours** : **batch 1 (2026-10-08)** — Jameson 45→85,
-> Vattimo 46→85, Rorty 46→85, Baudrillard 52→88 ; **batch 2** — Épicure 49→88, Diogène 50→86,
-> Pyrrhon 50→85, Saint-Simon 49→85, Fourier 50→86, Bodin 50→87 ; **batch 3** — Hobbes 50→90,
-> Locke 52→89, Berkeley 49→90, Rawls 49→87 (œuvres rectifiées), Renouvier 52→91, Green 52→89,
-> Soloviev 52→85 ; **batch 4** — Peirce 51→85, Renan 51→86, Kierkegaard 51→88,
-> Merleau-Ponty 52→89 (ligne de biographie corrompue rectifiée) ; **batch 5** — Russell 52→93,
-> Habermas 53→97, Spencer 53→86, Husserl 53→90, Kuhn 53→86 (erreurs factuelles corrigées :
-> dates Habermas, naissance/mort de Russell, œuvres inventées de Kuhn, doublons de Husserl) ;
-> **batch 6** — Bakounine 53→86, William James 53→87, Arendt 55→89, Wittgenstein 55→90,
-> Foucault 56→98 (décès de Bakounine, œuvres inventées d'Arendt/Wittgenstein, dates de Foucault) ;
-> **batch 7** — Antisthène 78→85, Ramée 78→85, Bacon 80→87, Helvétius 80→87, Machiavel 80→87,
-> Bruni 81→88 (cosmopolitisme d'Antisthène nuancé, chancelier Bruni 1427-1444, œuvres douteuses
-> de Bruni remplacées, More/Machiavel corrigé, citations de Machiavel rétablies).
-> **37/42**, restent **5** fiches courtes.
+> **✅ PROFONDEUR TERMINÉE (2026-10-08) — 42/42 fiches ≥ 85 lignes, plus aucune fiche courte** :
+> batch 1 — Jameson 45→85, Vattimo 46→85, Rorty 46→85, Baudrillard 52→88 ;
+> batch 2 — Épicure 49→88, Diogène 50→86, Pyrrhon 50→85, Saint-Simon 49→85, Fourier 50→86, Bodin 50→87 ;
+> batch 3 — Hobbes 50→90, Locke 52→89, Berkeley 49→90, Rawls 49→87, Renouvier 52→91, Green 52→89, Soloviev 52→85 ;
+> batch 4 — Peirce 51→85, Renan 51→86, Kierkegaard 51→88, Merleau-Ponty 52→89 ;
+> batch 5 — Russell 52→93, Habermas 53→97, Spencer 53→86, Husserl 53→90, Kuhn 53→86 ;
+> batch 6 — Bakounine 53→86, William James 53→87, Arendt 55→89, Wittgenstein 55→90, Foucault 56→98 ;
+> batch 7 — Antisthène 78→85, Ramée 78→85, Bacon 80→87, Helvétius 80→87, Machiavel 80→87, Bruni 81→88 ;
+> batch 8 — Aristote 82→90, Fichte 83→90, Diderot 83→90, Anselme 84→90, Bruno 84→91.
+> **Rectifications factuelles au passage** : dates et lieux de Habermas, Russell, Bakounine ;
+> œuvres inventées (Rawls, Arendt, Wittgenstein, Kuhn, Bruni, Machiavel) ; doublons et coquilles
+> (Husserl, Ramée) ; citations fautives (Kuhn, Machiavel, Fichte).
+> **Prochain lot : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum,
+> Sloterdijk), puis les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
 >
