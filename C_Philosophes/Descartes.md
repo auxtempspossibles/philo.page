@@ -63,6 +63,7 @@
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → la vérité habite au-dedans de l'âme ; le cogito cartésien prolonge la quête augustinienne de soi devant Dieu.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Critique le dualisme corps/âme comme « mensonge » métaphysique.
 - **Continuité · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]** → l'« homme volant » (conscience de soi sans perception) annonce le cogito, cinq siècles avant.
+- **Influence · [[C_Philosophes/Levinas|Levinas]]** → l'idée d'infini (Méditation III) : une idée que ma pensée ne peut ni produire ni contenir — Levinas en fait la clé de l'altérité : l'autre est pensé « dans » la pensée sans y être réduit.
 
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].

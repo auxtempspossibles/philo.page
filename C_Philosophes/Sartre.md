@@ -59,6 +59,7 @@
 - **Pensée · [[E_Concepts/Authenticite/Authenticite|Authenticité]]** → L'authenticité, chez Sartre, suppose d'assumer pleinement sa liberté sans se réfugier dans la mauvaise foi ou les rôles sociaux.
 - **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → *Orphée noir* (1948) : Sartre préface la poésie noire et théorise la négritude comme « moment » dialectique — réduction que Césaire discutera.
 - **Continuité · [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]** → l'engagement anticolonial et la figure de l'intellectuel, malgré les réserves de Said sur l'eurocentrisme sartrien.
+- **Continuité · [[C_Philosophes/Levinas|Levinas]]** → le regard d'autrui fonde l'altérité dans *L'Être et le Néant* ; mais Levinas refuse la structure du conflit : le vis-à-vis n'est pas un conflit de libertés, c'est un commandement (le visage ordonne « tu ne tueras point »).
 
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].

@@ -64,6 +64,7 @@
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** : le travail et le social ne fondent pas la liberté politique ; l'agir est irréductible à la production.
 - **Continuité · [[C_Philosophes/Judith_Butler|Butler]]** : la vulnérabilité, la précarité et la question de qui compte comme sujet politique.
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** : la solidarité et l'espace public comme lieu de la conversation démocratique.
+- **Continuité · [[C_Philosophes/Levinas|Levinas]]** → la pluralité arendtienne et le face-à-face levinassien se répondent : la politique commence là où il y a plusieurs ; mais Levinas fonde la justice sur l'asymétrie de la responsabilité, Arendt sur l'égalité des citoyens dans l'espace public.
 - **Opposition · [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]** → il reconnaît son analyse de l'impérialisme mais lui reproche un angle mort sur le racisme colonial.
 - **Opposition · [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]** → son analyse de l'impérialisme est reprise, mais son silence sur la question coloniale et palestinienne est critiqué.
 

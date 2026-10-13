@@ -57,6 +57,7 @@
 - **Continuité · [[C_Philosophes/Bruno_Latour|Bruno Latour]]** — L'immanence spinoziste, la substance unique et l'idée que tout est en relation alimentent la théorie de l'acteur-réseau : les actants humains et non-humains partagent un même plan d'existence.
 - **Continuité · [[E_Concepts/Intuition/Intuition|Intuition]]** — La *scientia intuitiva* (troisième genre de connaissance) saisit les choses dans leur dépendance à la substance : antécédent direct de l'intuition bergsonienne.
 - **Continuité · Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
+- **Opposition · [[C_Philosophes/Levinas|Levinas]]** → le *conatus* retourné : le souci de soi (l'augmentation de puissance) est décentré par le souci-de-l'autre — la félicité spinoziste reste une culture du même, pas l'accueil de l'altérité.
 
 - **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Éthique** → [[B_Disciplines/Ethique/Ethique|Éthique]].

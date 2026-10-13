@@ -14,10 +14,11 @@ contre les hiérarchies médiévales figées.
 ## Figures
 
 - **Renaissance** — [[C_Philosophes/Pic_de_la_Mirandole\|Pic de la Mirandole]] : dans l'*Oratio de hominis dignitate* (1486), l'homme est le « caméléon » libre de se façonner lui-même ; Dieu lui a donné la seule nature indéterminée, capable de monter vers les anges ou de descendre vers la bête. [[C_Philosophes/Erasme\|Érasme]] : la dignité passe par la sagesse et la piété éclairée, l'éducation humaniste (*philosophia Christi*).
+- **XXe siècle** — [[C_Philosophes/Buber\|Buber]] : la valeur de l'autre ne se fonde pas sur une définition de l'homme mais sur la relation de **Tu** — dignité relationnelle, non essentialiste ; [[C_Philosophes/Levinas\|Levinas]] : la dignité de l'homme se joue dans le **visage d'autrui** — l'humain est ce que je suis appelé à respecter sans contrat ni réciprocité.
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Petrarque\|Pétrarque]] · [[C_Philosophes/Montaigne\|Montaigne]]
+- Penseurs : [[C_Philosophes/Petrarque\|Pétrarque]] · [[C_Philosophes/Montaigne\|Montaigne]] · [[C_Philosophes/Buber\|Buber]] · [[C_Philosophes/Levinas\|Levinas]]
 - Période : [[03_Renaissance/Humanisme/Humanisme\|Humanisme (courant)]]
 
 ---

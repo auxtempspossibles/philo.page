@@ -28,6 +28,7 @@ Le projet central est l'« retour aux choses mêmes » : décrire l'expérience 
 * [[C_Philosophes/Heidegger|Heidegger]] : herméneutique, être-au-monde, Dasein.
 * [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]] : *Phénoménologie de la perception*, corps vécu.
 * [[C_Philosophes/Sartre|Sartre]] : phénoménologie existentielle, conscience.
+* [[C_Philosophes/Levinas|Levinas]] : l'intentionnalité retournée en éthique — l'intersubjectivité husserlienne devient le visage, la responsabilité comme philosophie première.
 
 ## Héritage
 

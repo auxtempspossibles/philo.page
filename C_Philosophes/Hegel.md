@@ -60,6 +60,7 @@
 - **Opposition · [[C_Philosophes/Feuerbach|Feuerbach]]** → critique matérialiste de Hegel
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → le « renversement » matérialiste de la dialectique
 - **Opposition · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → critique de Hegel (la volonté contre l'Esprit)
+- **Opposition · [[C_Philosophes/Buber|Buber]]** → *Je et Tu* est une réponse au système : contre la médiation dialectique qui absorbe l'autre dans l'Esprit, l'irréductibilité de la relation immédiate et de la personne.
 - **Continuité · [[C_Philosophes/Husserl|Husserl]]** → la phénoménologie hérite de la *Phénoménologie* hégélienne
 - **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » hégélienne
 - **Continuité · Kojève** → la lecture française de Hegel

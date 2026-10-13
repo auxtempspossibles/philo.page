@@ -55,6 +55,7 @@ L'existentialisme est la philosophie de la **liberté** et de la **responsabilit
 | **Jean-Paul Sartre** | 1905–1980 | [C_Philosophes/Sartre.md](../C_Philosophes/Sartre) | L'Être et le Néant ; liberté, mauvaise foi, pour-soi/en-soi |
 | **Simone de Beauvoir** | 1908–1986 | [C_Philosophes/Simone_de_Beauvoir.md](../C_Philosophes/Simone_de_Beauvoir) | Le Deuxième Sexe ; altérité, situation, éthique de l'ambiguïté |
 | **Albert Camus** | 1913–1960 | [C_Philosophes/Camus.md](../C_Philosophes/Camus) | L'Étranger ; absurde, révolte, solidarité |
+| **Emmanuel Levinas** | 1906–1995 | [C_Philosophes/Levinas.md](../C_Philosophes/Levinas) | Totalité et Infini, Autrement qu'être ; le visage, l'éthique comme philosophie première |
 
 ### Le débat central : liberté vs situation
 

@@ -65,6 +65,8 @@ avec de nouveaux textes.
 
 - Période : [[02_Moyen_Age/periode|Moyen Âge]] (transmission vers l'Europe latine).
 - Disciplines : [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (l'être, la causalité) · [[B_Disciplines/Logique/Logique|Logique]] (Averroès) · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (raison et révélation).
+- Tradition de religion vivante : [[A_Grege_Traditions/Islamique/periode|Tradition
+  Islamique]] (kalām, soufisme, ishrāq, philosophie persane — distincte de cette fiche).
 - Traditions voisines : [[A_Grege_Traditions/Africaine/periode|Philosophie africaine]] · les dossiers `A_Grege_Traditions/Chinoise/` (Confucius, Laozi, Han Feizi) et `A_Grege_Traditions/Indienne/` (Siddhartha Gautama, Mahavira, Shankara) — fiches penseurs sans fiche de tradition.
 
 ---

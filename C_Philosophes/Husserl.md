@@ -62,6 +62,7 @@
 - **Filiation · [[C_Philosophes/Brentano|Brentano]]** : le précurseur qui a introduit le concept d'intentionnalité.
 - **Filiation · [[C_Philosophes/Heidegger|Heidegger]]** : son élève, qui transformera la phénoménologie en ontologie (l'être).
 - **Filiation · [[C_Philosophes/Sartre|Sartre]]** : la phénoménologie devient la méthode de l'existentialisme.
+- **Continuité · [[C_Philosophes/Levinas|Levinas]]** : l'intentionnalité et la réduction réappropriées contre l'idéalisme transcendantal — et l'intersubjectivité (5ᵉ *Méditation cartésienne*) retournée en éthique : autrui n'est pas constitué par moi, il me commande (le visage).
 - **Continuité · [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]]** : la réduction radicalisée par le corps et la chair.
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** : les *Méditations cartésiennes* reprennent le cogito — pour le dépasser en subjectivité transcendantale.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** : le criticisme est jugé constructiviste ; Husserl veut retrouver l'évidence intuitive antérieure à toute synthèse.

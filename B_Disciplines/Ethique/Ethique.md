@@ -26,6 +26,7 @@ règle suivie par habitude ?
 - [[C_Philosophes/John_Stuart_Mill|Mill]] : l'**utilitarisme** — la bonne action celle qui produit le plus de bonheur pour le plus grand nombre ; distinction qualitative des plaisirs (supérieur vs inférieur).
 - [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] : le **stage éthique** de l'existence — se choisir soi-même, assumer sa liberté dans le devoir et le pardon ; avant la foi, l'éthique comme mode de vie.
 - [[C_Philosophes/Nietzsche|Nietzsche]] : critique de la morale — **morale de maîtres** (affirmation) vs **morale de faibles** (ressentiment, culpabilité) ; appel à la « transvaluation des valeurs ».
+- [[C_Philosophes/Levinas|Levinas]] : l'éthique comme **philosophie première** — la rencontre d'autrui (le visage qui commande « tu ne tueras point ») précède l'ontologie et la connaissance ; la responsabilité est **asymétrique**, sans contrat ni réciprocité ; la justice naît avec le tiers. Cf. [[A_Grege_Traditions/Hebraique/periode|Tradition Hébraïque]].
 
 ## Fondements théologiques et sensibles
 

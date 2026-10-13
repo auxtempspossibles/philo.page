@@ -59,6 +59,7 @@
 - **Filiation · Joseph de Maistre** → janséniste politique.
 - **Continuité · [[C_Philosophes/Hume|Hume]]** → le pari pascalien anticipe le **problème de l'induction** : comment justifier un raisonnement sans preuve absolue ?
 - **Continuité · [[C_Philosophes/Camus|Camus]]** → dans *L'Homme révolté*, Camus relit Pascal comme le penseur du **souci de l'absolu** et de la révolte face à l'absurde. L'homme « dépossédé » camusien prolonge la misère pascalienne sans l'issue de la foi.
+- **Influence · [[C_Philosophes/Levinas|Levinas]]** → l'« infini qui est au-dessus de moi », pensée plus grande que sa pensée : Levinas relit cette disjonction pascalienne avec la Méditation III de Descartes pour penser l'altérité.
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]]
