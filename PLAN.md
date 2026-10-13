@@ -4,13 +4,16 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-08** · état vérifié sur le disque (`verify_links.py` : 249 fichiers, 2749 liens, 0 cassé, 0 fuite `wiki/`, bidirectionnalité à z dette — seule `Shankara→Plotin`, asymétrie voulue)
+> Maj : **2026-10-12** · état vérifié sur le disque (`verify_links.py` : 271 fichiers, 3387 liens, 0 cassé, 0 fuite `wiki/`, bidirectionnalité à z dette — seule `Shankara→Plotin`, asymétrie voulue)
 
 ---
 
 ## 0. Où on est — en 6 lignes
 
-- **107 fiches penseurs, toutes ≥ 85 lignes** (lot profondeur terminé le 2026-10-08 : 42 fiches comblées en 8 batches). `E_Concepts/` **72** · `D_Oeuvres/` **21** · `B_Disciplines/` 9 · `F_Auteurs_Contemporains/` **7**. Verify : 262 fichiers, 3263 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
+- **113 fiches penseurs** (42 ≥ 85 l. comblées le 2026-10-08 ; + Julian & Aldous Huxley, + 4
+  spiritualistes le 2026-10-12 — toutes ≥ 85 l.). `E_Concepts/` **74** (Pouvoir, Nature ajoutés) · `D_Oeuvres/` **21** ·
+  `B_Disciplines/` 9 · `F_Auteurs_Contemporains/` **7** · traditions : `Moyen_Orientale` a sa `periode.md`.
+  Verify : 271 fichiers, 3387 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
 - **Dettes Bergson/Wiener comblées (2026-10-08)** : courants `05_XIXe_Siecle/Spiritualisme/` et `06_Xxe_Siecle/Cybernetique/`, concepts `Duree`/`Elan_vital`/`Intuition`, œuvres `Matiere_et_memoire_Bergson`/`Cybernetics_Wiener` — 7 fiches, retours posés dans 10 fiches existantes.
 - Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
 - **B1 clos** : B1.a commité (`31791cb`) ; B1.b commité (`f3fa1db`, 6 retours discipline→penseur).
@@ -30,9 +33,11 @@
   `06_Xxe_Siecle/Philosophie_du_Langage/` (tournant linguistique, versants analytique et
   structuraliste, figures fichées) ; §III de `06_Xxe_Siecle/periode` complété et checklist soldée ;
   notes de dossier approfondies (Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.) avec leurs retours.
-  **Dettes Bergson/Wiener ✅ FAITES (2026-10-08)**. **Backlog ouvert (hors campagne)** : concepts `Pouvoir` et `Nature` ;
-  **Huelseley** (orthographe à confirmer) ; fiche de tradition `A_Grege_Traditions/Moyen_Orientale/periode.md` ;
-  fiches penseurs du spiritualisme (Maine de Biran, Ravaisson, Lachelier, Boutroux). K3 est fait (6 fiches + Stiegler).
+  **Dettes Bergson/Wiener ✅ FAITES (2026-10-08)**. K3 est fait (6 fiches + Stiegler).
+  **Dettes éparses ✅ COMBLÉES (2026-10-12)** : concepts `Pouvoir` et `Nature` ; fiche de tradition
+  `A_Grege_Traditions/Moyen_Orientale/periode.md` (dette Said soldée) ; **Huelseley = Julian + Aldous Huxley**
+  (orthographe confirmée, 2 fiches ≥ 85 l.) ; 4 penseurs du spiritualisme (Maine de Biran, Ravaisson,
+  Lachelier, Boutroux). **Backlog restant : K6 (`D_Oeuvres`) et K5 (traditions).**
 - **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » fait de bout en bout :
   - **lot 1** (5 fiches ≥ 85 l.) : Simondon 96 (`7aaa15b`, `f7df920`), Thalès 93 (`f7df920`),
     Héraclite 85 (`b6e34c0`), Parménide 85 (`180c078`), Empédocle 85 (`20852d6`).
@@ -235,9 +240,9 @@ PY
 
 ## 8. Prochain agent — commence ici
 
-1. `cd ~/Philo && git log --oneline -8 && git status --short` — dépôt propre au 2026-10-08 ; B0/B1/P4/§3 clos, arbitrage §4 tranché (corpus d'abord), **K1 COMPLET** (2 fiches penseurs + 7 concepts, un commit par unité), **K2 clos** (`dbbe3e0`, 9 concepts), dettes de liens K1/K2 corrigées (6 retours concept→penseur).
-2. §5 : **prochain lot = combler les 42 fiches penseurs < 85 l.** (plancher de profondeur ; le chiffre de 38 est périmé : Jameson, Vattimo, Rorty, Baudrillard sont arrivés après), puis **K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk). **K4 est fait** (`06_Xxe_Siecle/Philosophie_du_Langage/` + dossier `06` approfondi). **Pas de batch de subagents sans accord explicite.**
-   - **Dettes ouvertes à traiter un jour** : fiches de courant `Spiritualisme` (05) et `Cybernetique` (06) — les deux manquent et sont nommées dans les fiches Bergson/Wiener ; `E_Concepts/Duree`, `E_Concepts/Elan_vital`, `E_Concepts/Intuition`, `E_Concepts/Pouvoir` et `E_Concepts/Nature` (nommés dans les périodes 06/07, jamais fichés) ; `D_Oeuvres/Matiere_et_memoire_Bergson` et `D_Oeuvres/Cybernetics_Wiener` ; **Huelseley** (orthographe à confirmer) ; **fiche de tradition `A_Grege_Traditions/Moyen_Orientale/periode.md` manquante** (signalée depuis la fiche Said).
+1. `cd ~/Philo && git log --oneline -8 && git status --short` — dépôt propre au 2026-10-12 ; B0/B1/P4/§3 clos, arbitrage §4 tranché (corpus d'abord), **K1 COMPLET**, **K2 clos**, **K3 clos**, **K4 clos**, profondeur 42/42, dettes Bergson/Wiener comblées, **dettes éparses comblées** (Pouvoir, Nature, Moyen_Orientale, Huxley ×2, 4 spiritualistes).
+2. §5 : **prochain lot = K6** (`D_Oeuvres/` : `Second_Sexe_Beauvoir`, `Etre_et_Neant_Sartre`, `La_Societe_du_spectacle_Debord`, `Technique_et_temps_Simondon`, `Capital_Livre_I_Marx`, `L_Avenir_d_une_illusion_Freud` — Freud non fiché ⇒ créer la fiche penseur d'abord), **puis K5** (traditions non-occidentales). **Pas de batch de subagents sans accord explicite.**
+   - **Dettes restantes (mineures)** : Victor Cousin, Théodore Jouffroy, Jules Lequier (figures du spiritualisme sans fiche) ; `A_Grege_Traditions/Chinoise/` et `Indienne/` n'ont pas de `periode.md` (fiches penseurs seulement).
 3. Avant de créer une fiche : `ls C_Philosophes/ E_Concepts/ D_Oeuvres/` — ne jamais lier un nom non listé (`Ficher d'abord, lier ensuite`, §5).
 4. Tenir §0 à jour ; `verify_links.py` vert + tour complet à zéro manquance (hors Shankara→Plotin) avant chaque commit.
 

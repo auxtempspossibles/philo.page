@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-08** — **campagne d'objectif close** : K1 `2026-10-05`, K2 `dbbe3e0`, K4 (courant `Philosophie_du_Langage`), **profondeur 42/42 fiches ≥ 85 l.**, **K3** (6 fiches `F_Auteurs_Contemporains/` + Stiegler 113 l.), **dettes Bergson/Wiener comblées** (2 courants, 3 concepts, 2 œuvres). **Backlog §5 encore ouvert : K5** (traditions non-occidentales) **et K6** (`D_Oeuvres` 21 → ~24)
+> Dernière mise à jour : **2026-10-12** — **campagne d'objectif close** : K1 `2026-10-05`, K2 `dbbe3e0`, K4 (courant `Philosophie_du_Langage`), **profondeur 42/42 fiches ≥ 85 l.**, **K3** (6 fiches `F_Auteurs_Contemporains/` + Stiegler 113 l.), **dettes Bergson/Wiener comblées** (2 courants, 3 concepts, 2 œuvres), **dettes éparses comblées** (2026-10-12 : concepts `Pouvoir`+`Nature`, tradition `Moyen_Orientale/periode.md`, **Huelseley = Julian + Aldous Huxley**, 4 spiritualistes Maine de Biran/Ravaisson/Lachelier/Boutroux). **Backlog §5 ouvert : K6** (`D_Oeuvres` 21 → ~25) **et K5** (traditions non-occidentales).
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -118,8 +118,9 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 > [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] et
 > [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics]]. Retours posés dans Bergson, Wiener,
 > Renouvier, Simondon, Merleau-Ponty, Heidegger, Spinoza, Kant, Bostrom, Platon.
-> **Reste en backlog (non demandé par la campagne)** : concepts `Pouvoir` et `Nature`, **Huelseley** (orthographe à confirmer),
-> fiche de tradition `A_Grege_Traditions/Moyen_Orientale/periode.md`, fiches penseurs du spiritualisme (Maine de Biran, Ravaisson, Boutroux).
+> ~~**Reste en backlog (non demandé par la campagne)** : concepts `Pouvoir` et `Nature`, **Huelseley** (orthographe à confirmer),
+> fiche de tradition `A_Grege_Traditions/Moyen_Orientale/periode.md`, fiches penseurs du spiritualisme (Maine de Biran, Ravaisson, Boutroux).~~
+> ✅ **TOUT FAIT (2026-10-12, 4 commits)** : `Pouvoir` + `Nature` (`2589a92`) · `Moyen_Orientale/periode.md` + dette Said (`3b0b16f`) · **Julian + Aldous Huxley** (Huelseley confirmé, `a0679eb`) · **Maine de Biran, Ravaisson, Lachelier, Boutroux** (`5cd1d55`). **Backlog restant : K6 (`D_Oeuvres`) et K5 (traditions).**
 > **Pas de batch de subagents sans accord explicite.**
 > **Ensuite : K3** (`F_Auteurs_Contemporains/` : Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk)
 > et les **dettes Bergson/Wiener**. **Pas de batch de subagents sans accord explicite.**
