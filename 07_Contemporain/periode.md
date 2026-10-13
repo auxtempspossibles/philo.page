@@ -77,7 +77,7 @@ Le XXIe siècle approfondit la critique du naturalisme sexué héritée de Beauv
 
 > « La Terre n'a pas de remplaçant. »
 
-Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (l'humaine comme force géologique) exige de repenser la relation homme/monde, le statut des non-humains (animaux, écosystèmes, objets), et la justice intergénérationnelle.
+Le XXIe voit l'émergence d'une **philosophie de la [[E_Concepts/Nature/Nature|nature]]** : l'anthropocène (l'humaine comme force géologique) exige de repenser la relation homme/monde, le statut des non-humains (animaux, écosystèmes, objets), et la justice intergénérationnelle.
 
 | Penseur / thème | Apport | Fiche |
 |---|---|---|
@@ -90,7 +90,7 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 
 - **Démocrité délibérative et post-démocratie** : crise des institutions, montée du populisme.
 - **Justice globale** : frontières, migration, justice pour les non-citoyens (héritiers de Rawls critiqués).
-- **Le pouvoir sans état** : réseaux, plateformes, capital-network (Hard & Negri).
+- **Le [[E_Concepts/Pouvoir/Pouvoir|pouvoir]] sans état** : réseaux, plateformes, capital-network (Hard & Negri).
 
 ## Avant / Après
 
@@ -106,7 +106,7 @@ Le XXIe voit l'émergence d'une **philosophie de la nature** : l'anthropocène (
 - [x] Fiche **Jean-François Lyotard** dans `C_Philosophes/` (postmodernisme, fin des grands récits) ✅
 - [x] Fiches penseurs de l'IA / transhumanisme ✅ — [[C_Philosophes/Nick_Bostrom\|Nick Bostrom]] + courant [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme]]
 - [x] Fiche **Timothy Morton** (écologie profonde, hyperobjets) ✅
-- [x] Lien vers `E_Concepts/` — Liberté, Pouvoir, Nature, Vérité (post-vérité) ✅ (post-vérité : `E_Concepts/Post-verite/`)
+- [x] Lien vers `E_Concepts/` — **Pouvoir** (`E_Concepts/Pouvoir/`, 2026-10-12) ; **Vérité** (post-vérité) ; **Nature** — les autres concepts liés le sont depuis les fiches penseurs (Liberté via Arendt, Butler, etc.)
 - [ ] Lien vers `B_Disciplines/` — Éthique (bioéthique), Philosophie_politique, Esthétique
 
 ---

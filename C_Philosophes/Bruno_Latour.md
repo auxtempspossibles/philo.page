@@ -85,14 +85,14 @@
 
 ## Hubs
 - **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
-- **Concepts** → [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]].
+- **Concepts** → [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Nature/Nature|Nature]] (le Grand Partage et Gaïa).
 
 ## Notes personnelles
 - La **« clef de Berlin »** est le paradigme pédagogique de Latour : un objet banal qui, dès qu'on le décrit de près, révèle une épaisseur de morale, de technique, de droit et de société. C'est l'exemple parfait de la **médiation technique** : la clef ne porte pas simplement un sens préexistant, elle l'invente.
 - Latour est **rare** en philosophie française par son **pragmatisme méthodologique** : il ne théorise pas depuis son bureau, mais suit les acteurs dans les laboratoires, les tribunaux, les usines, les forêts amazoniennes, les salles de rédaction.
 - Le **tournant écologique** (après 2004) n'est pas une rupture mais une radicalisation : si les non-humains sont des acteurs politiques, le réchauffement climatique est le moment où la Terre **répond** à l'humanité et où l'on doit quitter le « hors-sol » de la modernité.
 - Son **lien à la théologie** reste sous-estimé : catholique pratiquant, lecteur assidu de la Bible, il a cherché dans l'encyclique *Laudato si'* (2015) un pont entre foi et écologie.
-- **À relier absolument** : `E_Concepts/Nature/` (à créer), `B_Disciplines/Ethique/` (éthique environnementale, justice climatique), `B_Disciplines/Philosophie_Politique/` (démocratie, représentation), `07_Contemporain/` (Anthropocène), et éventuellement `B_Disciplines/Epistemologie/` (sociologie des sciences).
+- **À relier absolument** : ~~`E_Concepts/Nature/`~~ ✅ (fiché le 2026-10-12), `B_Disciplines/Ethique/` (éthique environnementale, justice climatique), `B_Disciplines/Philosophie_Politique/` (démocratie, représentation), `07_Contemporain/` (Anthropocène), et éventuellement `B_Disciplines/Epistemologie/` (sociologie des sciences).
 - **Faute à corriger dans l'ancienne fiche** : la date de naissance était 22 juillet 1940 (faux) ; il est né le 22 juin 1947 à Beaune.
 
 ---

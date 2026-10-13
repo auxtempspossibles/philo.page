@@ -146,7 +146,7 @@ Le XXe siècle invente une **troisième catégorie** du réel à côté de la ma
 - [x] Lien vers [`B_Disciplines/Phenomenologie/`](../B_Disciplines/Phenomenologie/Phenomenologie) — Husserl, Heidegger, Merleau-Ponty
 - [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/Existentialisme) — Sartre, Beauvoir, Camus
 - [x] Lien vers [`E_Concepts/Liberte/`](../E_Concepts/Liberte/Liberte) — concept central du XXe
-- [ ] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt — **concept à créer** (le mot n'est fiché nulle part : dette, cf. PLAN §5)
+- [x] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt ✅ (concept créé 2026-10-12, retours posés)
 - [x] Lien vers [`E_Concepts/Langage/`](../E_Concepts/Langage/Langage) — Wittgenstein, Derrida
 - [x] Fiche de courant `Philosophie_du_Langage/` — [Philosophie du langage](Philosophie_du_Langage/Philosophie_du_Langage) (Russell, Wittgenstein, Lacan, Derrida, Deleuze) + §III
 - [x] Fiche Norbert Wiener (1894-1964) (cybernétique, information, éthique de la technique) — [../C_Philosophes/Norbert_Wiener](../C_Philosophes/Norbert_Wiener) + §V

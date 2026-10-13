@@ -83,6 +83,7 @@
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (archéologie des savoirs) · [[B_Disciplines/Ethique/Ethique|Éthique]] (souci de soi).
 
 ## Concepts associés
+- **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le concept-matrice de Foucault : microphysique des relations de force, pouvoir/savoir, gouvernementalité.
 - **Psychopouvoir** → [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] — l'étage suivant du biopouvoir (Stiegler) : capter l'attention et la vie psychique.
 - **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — le panoptique : voir sans être vu ; de la société disciplinaire à la surveillance liquide.
 - **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] — la gouvernementalité, la police et la statistique comme savoirs de gouvernement.

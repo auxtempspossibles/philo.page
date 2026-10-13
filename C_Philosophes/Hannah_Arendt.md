@@ -73,6 +73,7 @@
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ## Concepts associés
+- **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — distingué de la violence : le pouvoir naît de l'action concertée, jamais de l'instrument.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme capacité d'agir en commun, non comme absence d'entraves.
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — le « droit d'avoir des droits » et la question du monde commun.
 - **Zoon politikon** → [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]] — relu par Arendt : la politique n'est pas une nature mais une condition plural.

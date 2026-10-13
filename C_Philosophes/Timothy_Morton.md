@@ -73,7 +73,7 @@
 
 ## Hubs
 - **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
-- **Concept** → [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]].
+- **Concept** → [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Nature/Nature|Nature]] (l'« écologie sans nature »).
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ## Concepts associés
