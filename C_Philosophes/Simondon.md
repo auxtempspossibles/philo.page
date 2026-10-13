@@ -58,6 +58,7 @@
 - **Courant** → la philosophie de la technique (pas de fiche de courant ; cf. `PLAN.md` §5/K1).
 - **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] (retour de Merleau-Ponty à faire dans sa fiche : « Simondon »).
 - **Auteur contemporain** → [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]] (heritier principal).
+- **Œuvre** → [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|Technique et temps]] (la mémoire objectivée, le schème opératoire).
 
 ## Concepts associés
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — réhabilitée par Simondon : la perte de **sens de l'objet technique** plutôt que la perte de soi dans le travail (Marx).

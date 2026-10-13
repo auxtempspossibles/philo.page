@@ -69,6 +69,7 @@
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme (XXe, courant)]].
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
+- **Œuvre** → [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe]] (« on ne naît pas femme, on le devient », l'Altérité).
 
 ## Concepts associés
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
