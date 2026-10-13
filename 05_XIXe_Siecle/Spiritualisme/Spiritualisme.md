@@ -8,16 +8,16 @@
 
 Le **spiritualisme français** est le courant dominant de la philosophie universitaire française du XIXe siècle : il affirme l'irréductibilité de la pensée, de la personne et de la liberté à la matière, sans revenir à la métaphysique dogmatique de l'âge classique. Contre le positivisme, il refuse que la science épuise le réel ; contre le kantisme, il refuse que la chose en soi reste à jamais inconnaissable. Son geste propre : partir du **fait de conscience** — l'effort, la liberté, la durée — et non des concepts abstraits.
 
-## Les figures (aucune n'a de fiche dans le dépôt, sauf mention)
+## Les figures (fiches dans `C_Philosophes/` sauf mention)
 
 | Penseur | Dates | Apport |
 |---|---|---|
-| **Maine de Biran** | 1766-1824 | L'effort voulu et le fait primitif de conscience ; la connaissance de soi par l'action |
+| **[[C_Philosophes/Maine_de_Biran\|Maine de Biran]]** | 1766-1824 | L'effort voulu et le fait primitif de conscience ; la connaissance de soi par l'action |
 | **Victor Cousin** | 1792-1867 | L'éclectisme et la « philosophie officielle » (Dieu, la liberté, l'immortalité) |
 | **Théodore Jouffroy** | 1796-1842 | Psychologie et destinée humaine, le déclin du dogmatisme |
-| **Félix Ravaisson** | 1813-1900 | *De l'habitude* (1838) : l'habitude comme « seconde nature », la grâce et la liberté |
-| **Jules Lachelier** | 1832-1918 | Induction, finalité, critique du mécanisme |
-| **Émile Boutroux** | 1845-1921 | *De la contingence des lois de la nature* (1874) |
+| **[[C_Philosophes/Ravaisson\|Félix Ravaisson]]** | 1813-1900 | *De l'habitude* (1838) : l'habitude comme « seconde nature », la grâce et la liberté |
+| **[[C_Philosophes/Lachelier\|Jules Lachelier]]** | 1832-1918 | Induction, finalité, critique du mécanisme |
+| **[[C_Philosophes/Boutroux\|Émile Boutroux]]** | 1845-1921 | *De la contingence des lois de la nature* (1874) |
 | **Jules Lequier** | 1814-1862 | La liberté comme acte : « faire la vérité » |
 | **[[C_Philosophes/Charles_Renouvier\|Renouvier]]** | 1815-1903 | Néo-criticisme, finitisme, personne (voir sa fiche) |
 | **[[C_Philosophes/Bergson\|Bergson]]** | 1859-1941 | Durée, intuition, élan vital : le sommet du courant |
@@ -71,7 +71,7 @@ La réponse spiritualiste : le **fait de conscience** est un savoir de plein dro
 - Le spiritualisme est le meilleur exemple français d'un courant **institutionnellement vainqueur et philosophiquement oublié** : il a formé des générations de professeurs avant de disparaître des programmes.
 - Sa question la plus vivante reste la **durée** : elle traverse Proust, Deleuze, la phénoménologie et les neurosciences de la mémoire.
 - La filiation à retenir : Maine de Biran → Ravaisson → Lachelier/Boutroux → Bergson ; Renouvier et Lequier forment l'aile critique et finitiste du courant.
-- Les penseurs de ce courant n'ont pas de fiches dans le dépôt (sauf Renouvier et Bergson) : c'est l'occasion d'un futur lot de fiches.
+- Les 4 penseurs fondateurs (Maine de Biran, Ravaisson, Lachelier, Boutroux) ont désormais leur fiche dans `C_Philosophes/` (2026-10-12). Restent sans fiche : Victor Cousin, Théodore Jouffroy, Jules Lequier.
 - À relire : Ravaisson, *De l'habitude* (1838), texte court et décisif, qui annonce Bergson et Merleau-Ponty.
 
 ---
