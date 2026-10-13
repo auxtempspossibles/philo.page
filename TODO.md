@@ -3,7 +3,8 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-12** — **campagne d'objectif close** : K1 `2026-10-05`, K2 `dbbe3e0`, K4 (courant `Philosophie_du_Langage`), **profondeur 42/42 fiches ≥ 85 l.**, **K3** (6 fiches `F_Auteurs_Contemporains/` + Stiegler 113 l.), **dettes Bergson/Wiener comblées** (2 courants, 3 concepts, 2 œuvres), **dettes éparses comblées** (2026-10-12 : concepts `Pouvoir`+`Nature`, tradition `Moyen_Orientale/periode.md`, **Huelseley = Julian + Aldous Huxley**, 4 spiritualistes Maine de Biran/Ravaisson/Lachelier/Boutroux). **Backlog §5 ouvert : K6** (`D_Oeuvres` 21 → ~25) **et K5** (traditions non-occidentales).
+> Dernière mise à jour : **2026-10-13** — **K5 + K6 avancés** : traditions `Japonaise/`, `Hebraique/`, `Islamique/`, `Prescolombienne/` + `periode.md` Chinoise/Indienne ; fiches `Buber`, `Dogen`, `Freud`, `Debord`, `Levinas`, `Watsuji` ; œuvres `L_Avenir_d_une_illusion_Freud`, `La_Societe_du_spectacle_Debord`.
+> - **K5 en cours** : traditions `Japonaise/`, `Hebraique/`, `Islamique/`, `Prescolombienne/` + `periode.md` pour `Chinoise/` et `Indienne/` créées ; fiches `Buber`, `Dogen`, `Freud`, `Debord`, `Levinas`, `Watsuji` créées.
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -24,8 +25,12 @@
 > - **lot 2** : [[C_Philosophes/Bergson|Bergson]] 98 l. (`227fba3`, + §IX de `05_XIXe_Siecle/periode` et 4 disciplines) · [[C_Philosophes/Norbert_Wiener|Wiener]] 93 l. (`b82a808`, + §V de `06_Xxe_Siecle/periode`, IA/transhumanisme, 3 disciplines).
 > - **lot 3 — les 7 concepts** : [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] (`eb2d081`), [[E_Concepts/Surveillance/Surveillance|Surveillance]] (`d08f2e5`), [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] (`59913ce`), [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] (`7fb1f38`), [[E_Concepts/Alignement/Alignement|Alignement]] (`dc27c8f`), et la paire milésienne [[E_Concepts/Arche/Arche|Archè]] + [[E_Concepts/Apeiron/Apeiron|Apeiron]] (`7e0283d`).
 > - Chaque unité a posé ses **retours bidirectionnels dans le même commit**. `verify_links.py` : 228 fichiers, 2577 liens, 0 lien cassé, 0 fuite ; bidirectionnel : 1 seule manquance (l'asymétrie voulue Shankara→Plotin).
-> - **Non fait** : **Huelseley** (orthographe à confirmer) ; **Haraway** renvoyée en K3. **Dettes ouvertes** : fiches de courant `Spiritualisme` (05) et `Cybernetique` (06), concepts `Duree`/`Elan_vital`/`Intuition`, œuvres `Matiere_et_memoire_Bergson` et `Cybernetics_Wiener`.
-
+> - **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » de bout en bout :
+> - **lot 1** : [[C_Philosophes/Simondon|Simondon]] 96 l., [[C_Philosophes/Thales|Thalès]] 93 l., [[C_Philosophes/Heraclite|Héraclite]] 85 l., [[C_Philosophes/Parmenide|Parménide]] 85 l., [[C_Philosophes/Empedocle|Empédocle]] 85 l. (`f7df920` → `20852d6`).
+> - **lot 2** : [[C_Philosophes/Bergson|Bergson]] 98 l. (`227fba3`, + §IX de `05_XIXe_Siecle/periode` et 4 disciplines) · [[C_Philosophes/Norbert_Wiener|Wiener]] 93 l. (`b82a808`, + §V de `06_Xxe_Siecle/periode`, IA/transhumanisme, 3 disciplines).
+> - **lot 3 — les 7 concepts** : [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] (`eb2d081`), [[E_Concepts/Surveillance/Surveillance|Surveillance]] (`d08f2e5`), [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] (`59913ce`), [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] (`7fb1f38`), [[E_Concepts/Alignement/Alignement|Alignement]] (`dc27c8f`), et la paire milésienne [[E_Concepts/Arche/Arche|Archè]] + [[E_Concepts/Apeiron/Apeiron|Apeiron]] (`7e0283d`).
+> - Chaque unité a posé ses **retours bidirectionnels dans le même commit**. `verify_links.py` : 228 fichiers, 2577 liens, 0 lien cassé, 0 fuite ; bidirectionnel : 1 seule manquance (l'asymétrie voulue Shankara→Plotin).
+> - **Huelseley** now confirmed as **Julian + Aldous Huxley** (2026-10-12, `a0679eb`) — K1 fully complete. **Haraway** renvoyée en K3. **Dettes Bergson/Wiener comblées** (2026-10-08).
 ## 🎯 Objectif du projet
 
 Constituer une base de connaissances philosophique structurée et **liée entre elle**,
