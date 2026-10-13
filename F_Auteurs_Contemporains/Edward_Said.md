@@ -64,7 +64,7 @@
 
 ## Hubs
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Traditions** → pas de fiche de période pour `A_Grege_Traditions/Moyen_Orientale/` (dossier de fiches penseurs : Avicenne, Averroès, Al-Ghazali) — **dette signalée**.
+- **Traditions** → [[A_Grege_Traditions/Moyen_Orientale/periode|Moyen-Orientale (helléno-arabe)]] — fiche de tradition créée le 2026-10-12 (dette signalée ici soldée).
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · études postcoloniales.
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (savoirs coloniaux) · [[B_Disciplines/Esthetique/Esthetique|Esthétique]] (musique, littérature).
 
