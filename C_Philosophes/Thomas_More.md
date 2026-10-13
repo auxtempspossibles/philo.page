@@ -59,7 +59,7 @@
 - **Continuité · [[C_Philosophes/Machiavel|Machiavel]]** → More connaît *Le Prince* et partage l'analyse de la tyrannie, bien qu'il la juge par la loi naturelle.
 - **Filiation · Tommaso Campanella** (*Cité du Soleil*, 1602) → héritier direct de More.
 - **Continuité · Francis Bacon** (*La Nouvelle Atlantide*, 1627) → héritier du genre utopique scientifique.
-- **Continuité · Swift, Orwell, Huxley, Le Guin** → l'anti-utopie et l'utopie critique moderne naissent de l'*Utopia*.
+- **Continuité · Swift, Orwell, [[C_Philosophes/Aldous_Huxley|Aldous Huxley]], Le Guin** → l'anti-utopie et l'utopie critique moderne naissent de l'*Utopia*.
 - **Filiation · [[C_Philosophes/Karl_Marx|Karl Marx]]** → More est cité dans *Le Capital* comme précurseur de la critique de la propriété privée.
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].

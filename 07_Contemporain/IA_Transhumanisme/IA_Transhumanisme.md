@@ -14,6 +14,8 @@ et politiques ces technologies créent-elles ?
 ## Positions et penseurs
 
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] (arrière-plan fondateur) : la **cybernétique** — rétroaction, information, animal et machine ; la « seconde révolution industrielle » qui automatise non le muscle mais la **décision** ; le *Golem* qui obéit à la lettre et trahit — la première formulation de ce que nous appelons le problème de l'**alignement**.
+- [[C_Philosophes/Julian_Huxley|Julian Huxley]] (précurseur, 1887-1975) : le biologiste qui **nomme** le transhumanisme en 1957 — l'espèce qui dirige sa propre évolution par la raison et l'eugénisme éclairé ; le père du mot, avant la lettre du mouvement.
+- [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] (contre-voix, 1894-1963) : *Le Meilleur des mondes* (1932) comme dystopie eugéniste et conditionnée — le soma, l'hypnopédie, le bonheur sans liberté. La face sombre du programme que son frère Julian écrivait en manifeste.
 - [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] : risque existentiel, superintelligence, problème de l'alignement, argument de la simulation ; le transhumanisme comme poursuite rationnelle du projet humain.
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] : la technique comme mémoire tertiaire (*tertiary retention*) ; le *pharmakon* — à la fois poison et remède ; l'« attention » comme bien à préserver face aux industries de l'esprit.
 - [[C_Philosophes/Judith_Butler|Judith Butler]] : le post-humanisme s'inscrit dans la critique des « natures » fixées — genre, corps, espèce ; la performance plutôt que l'essence.
