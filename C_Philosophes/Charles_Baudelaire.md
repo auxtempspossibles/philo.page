@@ -4,7 +4,7 @@
 - **Naissance :** 9 avril 1821, Paris
 - **Décès :** 31 août 1867, Paris
 - **Contexte historique :** France du Second Empire, industrialisation, montée du bourgeoisisme, révolution de 1848
-- **Formation / Parcours :** Études juridiques avortées, vie bohème, voyages aux Indes (1840-1841), condamné aux travaux forcés pour dettes, vie dans la pauvreté et l'alcool
+- **Formation / Parcours :** Études juridiques avortées, vie bohème, voyages aux Indes (1840-1841), condamné à une amende pour « outrage à la morale publique » avec *Les Fleurs du mal* (1857), mise sous tutelle (1851), vie dans la pauvreté et l'alcool
 
 ## Œuvres majeures
 | Titre | Année | Notes |

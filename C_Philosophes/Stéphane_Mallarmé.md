@@ -2,7 +2,7 @@
 
 ## Biographie
 - **Naissance :** 18 mars 1842, Paris
-- **Décès :** 2 septembre 1898, Valvins
+- **Décès :** 9 septembre 1898, Valvins
 - **Contexte historique :** Fin du XIXe siècle, Belle Époque, essor de l'imprimerie et de la presse
 - **Formation / Parcours :** Études classiques, carrière de professeur de anglais, vie littéraire parisienne, cercle des symbolistes
 
