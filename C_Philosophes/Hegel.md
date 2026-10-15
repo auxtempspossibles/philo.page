@@ -51,7 +51,7 @@
 - **Continuité · [[C_Philosophes/Aristote|Aristote]]** → la *Métaphysique*, le *Concept*, la *Physis*
 - **Influence · [[C_Philosophes/Spinoza|Spinoza]]** → la *Substantia*, le monisme
 - **Influence · [[C_Philosophes/Leibniz|Leibniz]]** → la monade, le meilleur des mondes
-- **Filiation · [[C_Philosophes/Kant|Kant]]** → le criticisme (Hegel le prolonge et le dépasse)
+- **Filiation · [[C_Philosophes/Kant|Kant]]** → le criticisme (Hegel le prolonge et le dépasse). En esthétique : la *Critique de la faculté de juger* (1790) est l'horizon de l'*Esthétique* de Hegel — le beau kantien « sans concept » devient chez Hegel la **« manifestation sensible de l'Idée »**, l'art étant le sensible sous le régime du concept ; *SEP, Hegel's Aesthetics* §4 « Kant, Schiller and Hegel on Beauty and Freedom ».
 - **Filiation · [[C_Philosophes/Fichte|Fichte]]** → l'idéalisme subjectif (Hegel le conteste)
 - **Filiation · [[C_Philosophes/Schelling|Schelling]]** → la philosophie de la nature, l'absolu (Hegel s'en sépare)
 - **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la volonté générale, l'État

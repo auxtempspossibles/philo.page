@@ -23,8 +23,8 @@
 - **Esthétisme** — « L'art pour l'art », la beauté comme valeur autonome.
 
 ## Influences
-- **A l'influence de :** Edgar Allan Poe (traducteur), Delacroix (peintre), Nietzsche, Mallarmé, Verlaine, Rimbaud
-- **Il a influencé :** Les symbolistes français, les poètes modernes, la critique d'art moderne
+- **A l'influence de :** Edgar Allan Poe (dont il est le traducteur attitré), Swedenborg, Joseph de Maistre, De Quincey, Delacroix, Gautier, Hugo (*vérifié 2026-10-14* — Baudelaire meurt en 1867 : Nietzsche, Mallarmé, Verlaine et Rimbaud ne peuvent l'avoir influencé ; ils sont ses héritiers)
+- **Il a influencé :** Les symbolistes français (Mallarmé, Verlaine, Rimbaud), les poètes modernes, la critique d'art moderne
 
 ## Citations marquantes
 > « Tu m'as donné ta boue et je t'ai donné mon or. » — *Les Fleurs du mal*
@@ -34,12 +34,14 @@
 > « Il faut être toujours nouveau. » — *Le Peintre de la vie moderne*
 
 ## Liens avec d'autres philosophes
-- **Influence · [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]]** → Baudelaire traducteur et héritier de l'esthétique poétique de Poe.
-- **Filiation · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → le symbolisme naît de la théorie des correspondances baudelairiennes.
-- **Continuité · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]]** → le poète voyant, la dérive des sens, l'exploration des états limites.
+- **Influence · [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]]** → Baudelaire traducteur et héritier de l'esthétique poétique de Poe (il se dit son « frère de génie ») ; Verlaine le proclamera « seul peut-être… à connaître à fond Poe » (*Les Poètes maudits*, 1884).
+- **Filiation · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → le symbolisme naît de la théorie des correspondances baudelairiennes ; Mallarmé marchera « sur les traces de Baudelaire » comme traducteur de Poe.
+- **Postérité · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → mis au premier rang des *Poètes maudits* (1884) ; Baudelaire est la source du vers musical et du spleen verlainien.
+- **Continuité · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]]** → le poète voyant, la dérive des sens, l'exploration des états limites ; « Tu m'as donné ta boue… » travaille chez Rimbaud l'alchimie du verbe.
+- **Admiration · [[C_Philosophes/Jean_Moreas|Moréas]]** → le *Manifeste* de 1886 sacre Baudelaire (avec Mallarmé et Verlaine) comme l'un des trois maîtres du symbolisme.
 
 ## Hubs
-- **Période** → [[04_Modernite/periode|Modernité]]
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
 - **Discipline** → [[B_Disciplines/Littérature/Littérature|Littérature]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
 

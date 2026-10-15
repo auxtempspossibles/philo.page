@@ -9,9 +9,12 @@
 
 Le symbolisme émerge vers 1880-1890 en réaction au naturalisme et au positivisme. Contre la représentation littérale du réel, les symbolistes cherchent à exprimer l'invisible, le mystère, l'idéal par le signe, la métaphore, le rêve. C'est un mouvement profondément philosophique qui touche à l'esthétique, la spiritualité, la psychologie intérieure.
 
+> **Vérifié (2026-10-14)** — la thèse « le symbolisme naît en France » est **exacte dans ses termes** : c'est **Jean Moréas qui forge le terme « symbolisme » comme nom d'école**, dans le *Manifeste* du *Figaro* (18 sept. 1886), et **pour se distinguer des Décadents** ; le *Manifeste* sacre Baudelaire, Mallarmé et Verlaine comme les trois maîtres ([Tate](https://www.tate.org.uk/art/art-terms/symbolism) : « coined in 1886 by Jean Moréas » ; [Wikipedia EN](https://en.wikipedia.org/wiki/Symbolism_(movement)) : le critique Moréas « invented the term to distinguish the Symbolists from the related Decadents » ; *La Vogue*, avril 1886 ; *Le Symboliste*, oct. 1886, avec Kahn et Adam). Le symbolisme **russe (1890-1910), belge et hispano-américain est postérieur** : réception/export du modèle français. Nuance à garder : les **motifs** (correspondances ← Swedenborg/Böhme ; l'esthétique de l'effet ← Poe, 1840s) préexistent à l'étiquette — mais l'étiquette et le manifeste sont français.
+
 ## Thèse et idées clés
 
-- **Le signe comme porte vers l'invisible** — Le symbole n'est pas une simple métaphore ; il est une ouverture vers un au-delà du sensible. « Il faut ne pas dire les choses, mais les暗示er. » (Verlaine)
+- **Le signe comme porte vers l'invisible** — Le symbole n'est pas une simple métaphore ; il est une ouverture vers un au-delà du sensible. « La Nature a pour langue des mots jusqu'alors inconnus » (*Correspondances*, Baudelaire) ; Mallarmé, *Sur Edgar Poe* : « nommer un objet, c'est supprimer les trois quarts de la jouissance du poème… **suggérer, voilà le rêve**. »
+- **La nuance contre la couleur** — Verlaine, *Art poétique* (1882) : « Car nous voulons / La Nuance encore / Non la couleur. »
 - **L'esthétique de l'implicite** — La beauté réside dans ce qui n'est pas dit, dans la suggestion plutôt que dans la description. Le poète est un voyant, un intermédiaire entre le visible et l'invisible.
 - **Le rêve et l'onirisme** — Le rêve n'est pas une évasion mais une forme supérieure de réalité, où se révèlent les vérités profondes de l'âme.
 - **La musique comme idéal** — Baudelaire, Mallarmé, Verlaine cherchent à faire de la poésie une musique pure, où les sons et les rimes évoquent des états d'âme sans référence directe au monde extérieur.
@@ -19,17 +22,17 @@ Le symbolisme émerge vers 1880-1890 en réaction au naturalisme et au positivis
 ## Différents courants du symbolisme
 
 ### 1. Symbolisme français (1880-1900)
-- **Baudelaire** — Précurseur avec *Les Fleurs du mal* (1857). La théorie des « correspondances » : le monde sensible est un forêt de symboles qui renvoient à un monde spirituel.
-- **Mallarmé** — Le poète comme « pur work of words ». L'absolu par le langage. *Un coup de dés jamais n'abolira le hasard*.
-- **Verlaine** — La poésie « sans mots », la musique avant tout. *Art poétique* : « De la musique d'abord... »
-- **Rimbaud** — Le voyant : « Je est un autre ». La dérèglement de tous les sens pour accéder au knowing absolu. *Une saison en enfer*, *Iluminations*.
-- **Huysmans** — *À rebours* (1884) — le roman symboliste par excellence, culte de l'art pour l'art, esthétisme decadent.
+- **Baudelaire** — Précurseur avec *Les Fleurs du mal* (1857). La théorie des « correspondances » : le monde sensible est une forêt de symboles qui renvoient à un monde spirituel.
+- **Mallarmé** — Le poète comme artisan du « travail pur ». L'absolu par le langage. *Un coup de dés jamais n'abolira le hasard* (1897).
+- **Verlaine** — « De la musique avant toute chose » (*Art poétique*, 1882) ; la nuance contre la couleur, le vague et le flou.
+- **Rimbaud** — Le voyant : « Je est un autre » (lettre à Izambard, 13 mai 1871) ; « arriver à l'inconnu par le **dérèglement de tous les sens** » (lettre à Demeny, 15 mai 1871). *Une saison en enfer*, *Illuminations* (posthumes, 1886).
+- **Huysmans** — *À rebours* (1884) : Des Esseintes y hume Mallarmé (Hérodiade, L'Après-midi d'un faune) ; le roman devient l'évangile du mouvement, et Mallarmé en est « subjugué » (musée Mallarmé ; *Correspondance*).
 
 ### 2. Symbolisme russe (1890-1910)
 - **Vladimir Soloviev** — La Sophia, la sagesse divine, inspiration des symbolistes russes.
 - **Alexandre Blok** — « Dame Belle », la poésie mystique et cosmique. *Les Douze*.
-- **Andréï Bely** — *Masque* (1908) — le symbolisme comme philosophie de la forme.
-- **Nikolai Goumilev, Sergueï Gorodetski** — Pétrograd, cercle poétique.
+- **Andreï Biély (Bely)** — les *Symphonies* (1902-1908), dont la *Symphonie dramatique* ; *Le Golfe* (1910). Le symbolisme russe, philosophique et mystique (héritage de Soloviev).
+- **Nikolaï Goumilev, Sergueï Gorodetski** — Pétrograd, atelier/cercle poétique (post-symbolisme, acméisme naissant).
 
 ### 3. Symbolisme belge et flamand
 - **Georges Rodenbach** — *Vies encloses* — le symbolisme de la mélancolie, de la ville morte (Bruges).
@@ -42,13 +45,13 @@ Le symbolisme émerge vers 1880-1890 en réaction au naturalisme et au positivis
 ## Figures et influences
 
 - **Précurseurs** : Baudelaire (correspondances), Poe (esthétique de l'effet), Nerval (rêve, mystère)
-- **Influencés** : Apollinaire (surmodernisme), les surrealists (Rimbaud comme père spirituel), la poésie moderne
+- **Influencés** : Apollinaire (surréalisme, « surmodernisme »), les surréalistes (Rimbaud comme père spirituel), la poésie moderne
 - **Liens avec d'autres courants** : Décadentisme, Parnasse, Symbolisme → Surrealisme, Existentialisme (l'angoisse du vide)
 
 ## Voir aussi
 
 - Auteurs : [[C_Philosophes/Charles_Baudelaire|Baudelaire]] · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]] · [[C_Philosophes/Paul_Verlaine|Verlaine]] · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]] · [[C_Philosophes/Jean_Moreas|Jean Moréas]] (manifeste symboliste, 1886)
-- Période : [[06_Xxe_Siecle/periode|XIXe-XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] (héritier en partie)
+- Période : [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] (héritier en partie)
 - Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] · [[E_Concepts/Symbole/Symbole|Symbole]] · [[E_Concepts/Rêve/Rêve|Rêve]] · [[E_Concepts/Mystère/Mystère|Mystère]]
 - Disciplines : [[B_Disciplines/Littérature/Littérature|Littérature]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
 

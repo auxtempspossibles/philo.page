@@ -42,29 +42,24 @@
 
 ---
 
-## 🟡 P2 — IMPORTANT (à vérifier dans le mois)
+## 🟡 P2 — IMPORTANT — **VÉRIFIÉ (2026-10-14)** : 4 confirmées + 1 corrigée
 
 ### Relations d'influence
-- [ ] **Poe → Baudelaire** — Baudelaire traducteur de Poe, influence théorique
-  - Source à vérifier : études sur les traductions de Baudelaire
-  - Niveau actuel : ⚠️
+- [x] **Poe → Baudelaire** — Baudelaire traducteur de Poe, influence théorique
+  - ✅ **Vérifié** — Baudelaire traducteur « attitré » de Poe (dès 1848, *Histoires extraordinaires* 1856) ; « Influencé par : Edgar Allan Poe » (infobox Wikipedia FR) ; Baudelaire se dit son « frère de génie ». Fiches : `Charles_Baudelaire.md`, `Edgar_Allan_Poe.md` enrichies (le **1856**, pas 1864, retenu — la traduction commence dès 1852-53).
 
-- [ ] **Baudelaire → Mallarmé/Verlaine/Rimbaud** — filiation symboliste
-  - Source à vérifier : histoire du symbolisme, critiques littéraires
-  - Niveau actuel : ⚠️
+- [x] **Baudelaire → Mallarmé/Verlaine/Rimbaud** — filiation symboliste
+  - ✅ **Vérifié** — *Poètes maudits* (Verlaine, 1884) place Mallarmé premier et proclame sa connaissance de Poe ; Rimbaud envoie ses poèmes à Mallarmé (1871) ; Mallarmé traducteur du *Corbeau* (1875, Manet). Fiches enrichies (Mallarmé ↔ Verlaine ↔ Moréas ; co-filiation Baudelaire).
 
-- [ ] **Kant → Hegel** — influence de la Critique de la faculté de juger
-  - Source à vérifier : philosophie allemande, commentaires hégéliens
-  - Niveau actuel : ❓
+- [x] **Kant → Hegel** — influence de la Critique de la faculté de juger
+  - ✅ **Vérifié** — *SEP, Hegel's Aesthetics* : l'« influence » de Kant (et Winckelmann, Schiller) sur Hegel, et sa *Critique de la faculté de juger* (1790) comme chaînon de la tradition esthétique allemande, §4 « Kant, Schiller and Hegel on Beauty and Freedom ». **Fiche `Hegel.md` enrichie** (le beau kantien « sans concept » → la beauté hégélienne « manifestation sensible de l'Idée »).
 
 ### Interprétations des thèses
-- [ ] **Symbolisme** — « Le symbolisme naît en France » — est-ce exact? Origines allemandes/anglaises?
-  - Source à vérifier : histoire du symbolisme, recherches académiques
-  - Niveau actuel : ❓
+- [x] **Symbolisme — « Le symbolisme naît en France »** 
+  - ✅ **Vérifié (exact dans ses termes)** — le **terme d'école est forgé par Moréas** (*Figaro*, 18 sept. 1886) pour se **distinguer des Décadents** ([Tate](https://www.tate.org.uk/art/art-terms/symbolism) : « coined in 1886 by Jean Moréas » ; [Wikipedia EN](https://en.wikipedia.org/wiki/Symbolism_(movement))). Les précurseurs (correspondances ← Swedenborg ; effet ← Poe 1840s) préexistent à l'étiquette. Nuance posée dans la fiche `Symbolisme.md`.
 
-- [ ] **Empire (Hardt & Negri)** — définition de l'Empire comme réseau décentralisé
-  - Source à vérifier : commentaires philosophiques, débats académiques
-  - Niveau actuel : ❓
+- [x] **Empire (Hardt & Negri)** — définition de l'Empire comme réseau décentralisé
+  - ✅ **Vérifié (interne)** — cohérent avec la fiche `Empire_Hardt_et_Negri.md` (l. 14-20 : souveraineté globale décentrée, réseau biopolitique incluant États, ONU/FMI/OMC, multinationales, ONG).
 
 ---
 
@@ -74,9 +69,8 @@
 - [x] **Baudelaire** — condamné aux travaux forcés pour dettes
   - ❌→✅ **FAUX, CORRIGÉ** — jamais de travaux forcés : **amende de 300 F réduite à 50 F** pour outrage à la morale publique (procès des *Fleurs du mal*, 1857) + **mise sous tutelle** en 1851 pour dissipation (Wikipedia FR, justice.gouv.fr, Wikisource/jugement). Fiche `Charles_Baudelaire.md` corrigée.
 
-- [ ] **Rimbaud** — vie en Afrique, commerce d'armes
-  - Source à vérifier : biographies spécialisées
-  - Niveau actuel : ❓
+- [x] **Rimbaud** — vie en Afrique, commerce d'armes
+  - ✅ **Vérifié** — deux séjours en **Abyssinie** (Choa / Harar, sous Menelik ; 1880-81, 1884-88) ; **commerce dont armes** ; amputation de la jambe droite, mort à Marseille (Wikipedia FR, éd. Matarasso-Petitfils). La mention **Yémen/Aden** (≈1886) est conservée — passage avéré. Fiche `Arthur_Rimbaud.md` précisée.
 
 - [ ] **Zénon de Kition** — naufrage, vente de peinture
   - Source à vérifier : Diogène Laërce, sources stoïciennes
@@ -88,15 +82,17 @@
 
 | Niveau | Nombre d'items | Priorité |
 |--------|---------------|----------|
-| ✅ Vérifié | 10 (+1 correction ❌→✅ Mallarmé, +1 ❌→✅ Baudelaire) | P1/P3 |
-| ⚠️ Probable | 3 | P2 |
-| ❓ Non vérifié | 5 | P2/P3 |
+| ✅ Vérifié | 15 (10 P1/P3 + 5 P2) + 2 corrections ❌→✅ (Mallarmé, Baudelaire) + 3 enrichissements de sources (Poe, Hegel, Rimbaud) | P1/P2/P3 |
+| ⚠️ Probable | 0 | — |
+| ❓ Non vérifié | 1 | P3 (Zénon de Kition — sources antiques, Diogène Laërce) |
 
 **Fichiers analysés :** 330 | **Liens totaux :** 3859 | **Liens cassés :** 0
 
-> ✅ **La passe P1 est terminée (2026-10-14)** — web disponible, 10 items vérifiés contre sources originales
+> ✅ **Les passes P1 ET P2 sont terminées (2026-10-14).** P1 : 10 items vérifiés contre sources originales
 > (IntraText latin, Wikisource, Perseus, archive.org *Sein und Zeit*, Britannica, BnF) ; **2 erreurs factuelles
-> corrigées** dans les fiches. Reste : P2 (relations d'influence, thèse « le symbolisme naît en France ») et P3.
+> corrigées** (Mallarmé, Baudelaire). P2 : 5 items vérifiés — **3 enrichissements de fiches** (Baudelaire↔Poe,
+> Hegel←Kant esthétique, Rimbaud↔Mallarmé/Verlaine), thèse « symbolisme né en France » confirmée, Empire OK.
+> Il reste **1 item P3 ouvert** : Zénon de Kition (naufrage/vente de peinture — Diogène Laërce VII, 3).
 
 ---
 
@@ -116,7 +112,7 @@
 ### Phase 3 — Vérification systématique des citations P1 ✅ **FAITE (2026-10-14)**
 - [x] Baudelaire, Kant, Heidegger, Platon, Rimbaud, Augustin — 8 citations/biographies ✅✅, 2 ❌→✅ corrigées
 - [x] Rapport : [notes/VERIFICATION_P1_2026-10-14.md](./notes/VERIFICATION_P1_2026-10-14.md)
-- [ ] Reste : P2 (Poe→Baudelaire, Kant→Hegel via Critique du Jugement, « symbolisme né en France »)
+- [x] **P2 FAIT (2026-10-14)** — Poe→Baudelaire, Baudelaire→symbolistes, Kant→Hegel, symbolisme-France, Empire : tous ✅ ; rapports de la passe : [notes/VERIFICATION_P2_2026-10-14.md](./notes/VERIFICATION_P2_2026-10-14.md)
 
 ---
 

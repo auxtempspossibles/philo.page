@@ -9,31 +9,32 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Le Manifeste du symbolisme* | 1886 | Textefondateur du mouvement symboliste |
-| *Théâtres* | 1897 | Pièces de théâtre |
+| *Le Manifeste du symbolisme* | 1886 | Texte fondateur du mouvement symboliste (*Le Figaro*, 18 sept. 1886) |
+| *Théâtre* | 1899 | Pièces (dont *Iphigénie à Aulis*, avec Valéry) |
 | *Chansons grecques* | 1896 | Poésie inspirée de la Grèce antique |
 
 ## Idées clés
-- **Le Manifeste du symbolisme** — Définition du symbolisme comme mouvement独立ant du parnasse et du naturalisme. Le symbolisme rejette les descriptions littérales au profit de la suggestion, du mystère, de l'idéal.
+- **Le Manifeste du symbolisme** — *Manifeste* publié dans *Le Figaro* du 18 septembre 1886 (et dans *La Vogue*) : la poésie symboliste est « ennemie de l'enseignement, de la déclamation, de la fausse sensibilité, de la description objective » ; elle « cherche à vêtir l'Idée d'une forme sensible » qui n'est pas sa fin propre — le mot-clé est la **suggestion**. Le mouvement s'affirme indépendant du parnasse et du naturalisme (et décline le label « décadent »).
 - **Classicisme tardif** — Après le symbolisme, Moréas revient à un classicisme inspiré de l'Antiquité grecque.
 
 ## Courant / École philosophique
-- **Symbolisme** — Co-fondateur avec Mallarmé, Verlaine, Dumouchel
+- **Symbolisme** — Fondateur nominal du mouvement par le *Manifeste* (1886), autour de *La Vogue* puis du *Mercure de France* ; puis cofondateur de l'**École romane** (classicisme, 1891, avec Charles Maurras)
 - **Classicisme** → retour après le symbolisme
 
 ## Influences
-- **A l'influence de :** Les jeunes poètes symbolistes (Jean Lorrain, etc.)
-- **Il a influencé :** Le mouvement symboliste français
+- **A l'influence de :** Baudelaire, les Parnassiens, Banville ; **démarche autonome** : le *Manifeste* « décline » le décadentisme de 1885-86 et proclame l'autonomie de l'école symboliste (Mallarmé, tenu pour le maître du cercle, désavouera d'ailleurs le document)
+- **Il a influencé :** l'organisation du mouvement symboliste français (l'école de 1886)
 
 ## Citations marquantes
-> « Le Symbolisme naquit en France... » — *Manifeste du symbolisme* (1886)
+> « Ennemie de l'enseignement, de la déclamation, de la fausse sensibilité, de la description objective, la poésie symboliste cherche à vêtir l'Idée d'une forme sensible. » — *Manifeste du symbolisme*, *Le Figaro*, 18 sept. 1886 (repris dans *Les Premières Armes du symbolisme*, 1889)
 
 ## Liens avec d'autres philosophes
-- **Collaboration · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → co-fondateur du symbolisme.
-- **Collaboration · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → figure centrale du même mouvement.
+- **Filiation · [[C_Philosophes/Charles_Baudelaire|Baudelaire]]** → le *Manifeste* (1886) sacre Baudelaire, avec Mallarmé et Verlaine, comme l'un des trois maîtres du mouvement.
+- **Collaboration · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → le *Manifeste* passe sous son autorité, figure centrale du mouvement.
+- **Collaboration · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → figure majeure du même mouvement.
 
 ## Hubs
-- **Période** → [[04_Modernite/periode|Modernité]]
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
 - **Discipline** → [[B_Disciplines/Littérature/Littérature|Littérature]]
 
