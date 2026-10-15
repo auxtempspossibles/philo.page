@@ -88,6 +88,11 @@ L'**État hégélien** a été la cible de Marx (qui veut le dissoudre dans la s
 
 Le **hégélianisme** a connu une **rencontre** décisive avec la France par l'intermédiaire d'**Alexandre Kojève** (années 1930, séminaire sur la *Phénoménologie*) et de **Jean Hyppolite** (*Genèse et structure de la Phénoménologie de l'Esprit* de Hegel, 1946). Toute la philosophie française du XXe siècle (Sartre, Merleau-Ponty, Lacan, Althusser, Foucault, Derrida) est, d'une manière ou d'une autre, **fille de Hegel** via Kojève.
 
+## Concepts associés
+- **Idée absolue** → [[E_Concepts/Idee/Idee|Idée]]
+- **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
+- **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — l'art comme manifestation sensible de l'Idée (esthétique hégélienne).
+
 ---
 *Créée le : 2026-09-06*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*

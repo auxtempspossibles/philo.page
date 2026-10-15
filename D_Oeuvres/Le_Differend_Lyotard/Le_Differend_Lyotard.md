@@ -11,10 +11,15 @@ Après *La Condition postmoderne* (1979), Lyotard cherche à fonder philosophiqu
 
 ## Thèse et idées clés
 
-- **Le différend** — Conflit entre deux phrases (deux régimes de discours) hétérogènes, sans tribunal supérieur pour trancher. À distinguer du **litige**, où un arbitre commun est possible.
-- **La victime comme celle à qui on a volé la phrase** — Le tort le plus radical est d'être empêché de témoigner dans un langage reconnu (exemple : le négationnisme qui exige des preuves impossibles).
-- **La phrase comme événement** — Chaque phrase est un événement unique qu'il faut accueillir ; le politique est l'art de rendre audibles les phrases marginales.
-- **Kant relu** — L'impératif politique : trouver de nouvelles règles pour des phrases qui n'en ont pas encore.
+- **Le différend (*le différend*)** — Un différend se produit quand deux régimes de phrases (énoncés) sont hétérogènes et qu'il n'existe pas de règle commune pour trancher le conflit. Exemple : un scientifique qui exige des preuves empiriques face à un témoin de traumatisme qui ne peut formuler son expérience en termes scientifiques. Le différend n'est pas un simple désaccord (litige) où un tribunal commun existe ; c'est une **injustice fondamentale** : une partie est privée de la possibilité de manifester sa vérité dans un langage reconnu.
+
+- **La victime comme celle à qui on a volé la phrase** — Le tort le plus radical n'est pas de violer un droit, mais d'empêcher quelqu'un de dire ce qu'il vit. Lyotard cite l'exemple du négationnisme : exiger des preuves écrites de l'Holocauste, alors que les victimes n'avaient pas la possibilité d'écrire. C'est un **vol de phrase** — on prive la victime du langage dans lequel elle pourrait témoigner.
+
+- **La phrase comme événement (*phrèseme*)** — Chaque phrase est un événement unique, une occurrence singulière qui ne peut être réduite à un modèle. Le monde n'est pas un système cohérent mais un archipel de phrases hétérogènes. Le travail philosophique consiste à **accueillir** ces événements, non à les soumettre à des catégories préexistantes.
+
+- **Kant et l'impératif politique** — Lyotard relit Kant (*Critique du jugement*) pour trouver des ressources sans métarécit. L'impératif politique postmoderne : « Donnez aux phrases leurs règles, en préservant leur hétérogénéité ». Il s'agit de créer de nouveaux jeux de langage où les voix marginalisées peuvent se faire entendre, sans imposer un tribunal universel.
+
+- **L'impensable et l'inexprimable** — Le différend touche souvent l'horizon de ce qui peut être pensé ou dit. La philosophie doit penser l'impossible, non pour le résoudre, mais pour rendre compte de son existence comme blessure du langage.
 
 ## Structure de l'œuvre
 
@@ -22,14 +27,18 @@ Essai technique en sections numérotées (« apresentarions » du différend, an
 
 ## Postérité
 
-Fondement de la pensée politique postmoderne : les minorités, les sans-voix, les régimes de vérité incompatibles. Dialogue avec Arendt (jugement sans critères), Rancière (la part des sans-part) et les épistémologies situées.
+- **Pensée politique postmoderne** : Le Différend fonde une éthique du témoignage pour les minorités, les victimes silencieuses, les régimes de vérité incompatibles. Il inspire les débats sur la justice après les grands récits.
+- **Dialogue avec Arendt** — Lyotard reprend l'idée du jugement sans critères chez Kant/Arendt : juger sans règle universelle, dans l'singularité des cas.
+- **Rancière et la « part des sans-part »** — Jacques Rancière prolonge Lyotard dans *Mésentente* : le politique est ce qui rend visible ce qui était invisible, ce qui avait voix sans être entendue.
+- **Épistémologies situées** — Haraway, Harding héritent de cette attention aux savoirs marginalisés qui ne s'expriment pas dans les régimes dominants.
+- **Négationnisme et mémoire** — Le livre est une réponse philosophique à la question des témoignages de l'Holocauste et aux débats sur la mémoire, la vérité et la justice.
 
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]
-- Période : [[07_Contemporain/periode|XXIe siècle]]
-- Concepts : [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Verite/Verite|Vérité]]
-- Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
+- Période : [[07_Contemporain/periode|XXIe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
+- Concepts : [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]]
+- Œuvres connexes : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] (Lyotard) · [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]] (Baudrillard)
 
 ---
-*Créée le : 2026-10-07*
+*Créée le : 2026-10-07 · Enrichie le : 2026-10-14 (Lot 4 suite)*

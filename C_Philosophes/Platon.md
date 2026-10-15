@@ -80,6 +80,7 @@
 - **Concept · [[E_Concepts/Verite/Verite|Vérité]]**.
 - **Concept · [[E_Concepts/Etre/Etre|Être]]**.
 - **Concept · [[E_Concepts/Liberte/Liberte|Liberté]]**.
+- **Concept · [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]**.
 
 - **Œuvre · [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]** → Justice, cité idéale, philosophe-roi, allégories de la Caverne et de la Ligne.
 
@@ -99,6 +100,7 @@
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
 - **Apeiron** → [[E_Concepts/Apeiron/Apeiron|Apeiron]] — le *Philèbe* (23c-27c) : tout étant est mélange de **limite** (*peras*) et d'**illimité** (*apeiron*), la juste mesure étant l'œuvre du *nous* — la paire pythagoricienne devient une grille ontologique.
 - **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — le *Phèdre* (274b-275b) : Theuth offre l'écriture comme **remède à la mémoire**, le roi la refuse comme **poison** ; Derrida lit dans cette indécision la structure de tout support de mémoire.
+- **Substance_ousia** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance_ousia]] — contre Platon, Aristote pose les substances premières comme individus concrets (matière + forme).
 
 ## Notes personnelles
 - Le fait que Platon ait écrit sous forme de **dialogues** (et non de traités) est en soi un choix philosophique : la vérité se construit par l'échange dialectique, non par le dogme.

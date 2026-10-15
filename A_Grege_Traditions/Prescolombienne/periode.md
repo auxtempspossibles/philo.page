@@ -30,8 +30,9 @@ exigence critique — comme pour l'Afrique avec Hountondji.
 
 ## Figures fichées dans ce dépôt
 
-Aucune fiche penseur pour l'instant — les candidats naturels sont **Nezahualcoyotl** (poète-roi de
-Texcoco, 1402–1472), les **amautas** incas, et les rédacteurs anonymes du *Popol Vuh* (vers 1550).
+- [[A_Grege_Traditions/Prescolombienne/Nezahualcoyotl|Nezahualcoyotl]] (1397–1472) — roi-poète de Texcoco, métaphysique du *teotl*, poèmes sur la fragilité de l'existence.
+- Les **amautas** incas — sages-philosophes formateurs à Cuzco (fiche à créer).
+- Les rédacteurs du *Popol Vuh* (vers 1550) — anonymes, tradition maya quiché (fiche à créer).
 
 ## Concepts clés
 

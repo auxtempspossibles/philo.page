@@ -14,10 +14,15 @@ son titre), est le premier traité systématique d'éthique de l'Occident.
 
 ## Thèse et idées clés
 
-- **Le bonheur (eudaimonia)** — le souverain bien est l'activité de l'âme conforme à la vertu, dans une vie accomplie ; non un état, mais un exercice.
-- **La vertu comme juste milieu** — chaque vertu est un *meson* (milieu) entre deux excès : le courage entre la témérité et la lâcheté ; le milieu n'est pas médiocrité, il se règle sur la raison.
-- **La phronèsis** — sagesse pratique, vertu intellectuelle qui discerne l'action juste dans la situation singulière ; complémentaire de la sagesse théorique (*sophia*).
-- **L'amicité (philia)** — l'amitié est plus nécessaire que la richesse et l'honneur à la vie heureuse ; trois formes, dont l'amitié fondée sur le bien.
+- **Le bonheur (*eudaimonia*)** — Le souverain bien n'est pas un état passif mais une *activité* (*energeia*) de l'âme conforme à la vertu, dans une vie accomplie. L'*eudaimonia* n'est pas le plaisir (*hêdonè*), ni la richesse, ni l'honneur ; c'est l'exercice vertueux de nos facultés spécifiques (la raison pour l'homme). Aristote distingue trois vies : la vie de plaisir (vulgaire), la vie politique (honorable mais dépendante des autres), et la vie contemplative (*theôria*), la plus haute car elle realize notre nature la plus propre.
+
+- **La vertu comme juste milieu (*mesotès*)** — Chaque vertu éthique est un *milieu* entre deux excès, l'un par défaut, l'autre par excès. Le courage est le milieu entre la témérité (excès) et la lâcheté (défaut). Mais ce milieu n'est pas une médiocrité mathématique : il se règle sur la raison, selon la situation. La vertu est donc une *habitude* (*hexis*) acquise par la pratique, non un don inné.
+
+- **La phronèsis (sagesse pratique)** — Vertu intellectuelle distincte de la *sophia* (sagesse théorique). La *phronèsis* est la capacité à discerner l'action juste dans la situation singulière, là où les règles générales ne suffisent pas. Elle est indispensable à la vertu éthique : sans prudence, la vertu n'est qu'une bonne intention aveugle.
+
+- **L'amicité (*philia*)** — L'amitié n'est pas un simple sentiment mais une relation fondée sur le bien mutuel. Aristote distingue trois formes d'amitié : l'amitié utilitaire (pour ce que l'autre me donne), l'amitié plaisir (pour le plaisir partagé), et l'amitié vertueuse (pour le bien de l'autre en soi). Seule cette dernière est véritable, car elle repose sur la reconnaissance de la valeur morale de l'autre.
+
+- **L'akrasie (incontinence)** — Comment expliquer que l'on agisse contre son propre bien ? L'*akrasie* est ce moment où la raison sait ce qui est bon mais où la passion l'emporte. Aristote rejette Socrate qui identifiait vice et ignorance : on peut savoir le bien et ne pas le faire, par faiblesse de volonté.
 
 ## Structure de l'œuvre
 
@@ -27,15 +32,18 @@ contemplative.
 
 ## Citations marquantes
 
-> « Nous sommes ce que nous répétons de faire : l'excellence n'est donc pas un acte, mais une
-> habitude. » — Livre II
-> « Le bien se dit en autant de manières que l'être. » — Livre I
+> « Nous sommes ce que nous répétons de faire : l'excellence n'est donc pas un acte, mais une habitude. » — Livre II, 4
+>
+> « Le bien se dit en autant de manières que l'être. » — Livre I, 4 (principe de l'analogie de l'être)
+>
+> « L'amitié est l'âme de la cité, le lien de la justice. » — Livre VIII
 
 ## Postérité
 
-Fondement de l'éthique aristotélicienne : reprise par la scolastique (Thomas d'Aquin, qui la
-réconcilie avec la théologie), critique kantienne (morale du devoir contre morale du
-bonheur), renaissance contemporaine dans l'éthique des vertus (Anscombe, MacIntyre).
+- **Scolastique médiévale** : Thomas d'Aquin réconcilie l'éthique aristotélicienne avec la théologie chrétienne dans sa *Summa Theologiae*. La vertu devient un habitus infus par la grâce, l'*eudaimonia* se transforme en béatitude divine.
+- **Critique kantienne** : Kant rejette l'éthique du bonheur au profit de l'éthique du devoir (*impératif catégorique*). Pour lui, la vertu n'est pas une habitude mais un engagement rationnel libre.
+- **Éthique des vertus contemporaine** : G.E.M. Anscombe (*Moralité*, 1958) et Alasdair MacIntyre (*Après la vertu*, 1981) relancent l'intérêt pour Aristote comme alternative aux éthiques déontologiques et utilitaristes.
+- **Politique** : L'éthique aristotélicienne fonde une philosophie politique où le bien individuel et le bien commun sont inséparables — influence sur Tocqueville, Hannah Arendt, et la pensée républicaine.
 
 ## Voir aussi
 

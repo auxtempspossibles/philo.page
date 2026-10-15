@@ -3,8 +3,9 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-13** — **K5 + K6 avancés** : traditions `Japonaise/`, `Hebraique/`, `Islamique/`, `Prescolombienne/` + `periode.md` Chinoise/Indienne ; fiches `Buber`, `Dogen`, `Freud`, `Debord`, `Levinas`, `Watsuji` ; œuvres `L_Avenir_d_une_illusion_Freud`, `La_Societe_du_spectacle_Debord`.
-> - **K5 en cours** : traditions `Japonaise/`, `Hebraique/`, `Islamique/`, `Prescolombienne/` + `periode.md` pour `Chinoise/` et `Indienne/` créées ; fiches `Buber`, `Dogen`, `Freud`, `Debord`, `Levinas`, `Watsuji` créées.
+> Dernière mise à jour : **2026-10-14** — **Lot 4 TERMINÉ** : Beauté/Esthétique ✅, Néant ✅, Substance_ousia enrichie. **Section Symbolisme CRÉÉE** : 5 fiches penseurs (Baudelaire, Mallarmé, Verlaine, Rimbaud, Moréas) + 4 concepts (Symbole, Rêve, Mystère, Musique) + discipline Littérature. **7 œuvres enrichies** : Simulacres Baudrillard, Être et temps Heidegger, Condition postmoderne Lyotard, Critique Jugement Kant, Le Différend Lyotard, Empire Hardt & Negri, Ethique Nicomee Aristote. **Système de vérification mis en place** : VERIFICATION_TODO.md avec grille 3 niveaux.
+> - **K5 TERMINÉ** : 8 traditions non-occidentales complètes (Africaine, Chinoise, Indienne, Moyen_Orientale, Hebraique, Islamique, Japonaise, Prescolombienne) + 4 fiches penseurs (Buber, Dogen, Levinas, Watsuji).
+> - **K6 TERMINÉ** : 26 œuvres dans D_Oeuvres/ dont Second_Sexe_Beauvoir, Etre_et_Neant_Sartre, Capital_Marx enrichies.
 >
 > ### ✅ BLOQUANT CLOS — B0 et B1 faits
 > - **B0** (`6242b6a`, `c314fdb`, `295c1ee`, `b0f11f4`) : 7 fichiers du 30/09 commités, `.worktrees/` et `.pi/` gitignorés.
@@ -270,7 +271,11 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - ~~**[P0] Commiter les 7 fichiers du 30/09**~~ ✅ FAIT (`6242b6a` + `.gitignore` `295c1ee`) — `PLAN.md` §1.
 - ~~**[P1] Refermer le maillage des 3 courants neufs**~~ ✅ FAIT (`31791cb` B1.a + `f3fa1db` B1.b) — Lyotard/Bauman ≥ 85 lignes avec `## Hubs` ; 6 retours discipline→penseur posés.
 - ~~**[P2] Décider l'unification du style de liens**~~ ✅ FAIT (`69ccadd`) — **option (a) : tout en style racine**. 340 wikilinks `[[../..]]` + 153 liens markdown `.md` convertis dans 89 fichiers via `scripts/unify_links_root.py` (conversion sémantique, alias préservés). `PLAN.md` §3 clos.
-- **[P3] Arbitrage stratégie** ✅ TRANCHÉ (`2026-10-05`) — **corpus d'abord**. La roadmap est fusionnée dans `main` (`strategie/`, `737aaf5`), consultable mais non adoptée ; worktree supprimé. Prochain lot : **K1** (`PLAN.md` §5).
+- **[P3] Arbitrage stratégie** ✅ TRANCHÉ (`2026-10-05`) — **corpus d'abord**. La roadmap est fusionnée dans `main` (`strategie/`, `737aaf5`), consultable mais non adoptée ; worktree supprimé.
+- **K5 TERMINÉ** (`2026-10-13`) : 8 traditions non-occidentales complètes + 4 fiches penseurs.
+- **K6 TERMINÉ** (`2026-10-13`) : 26 œuvres dont 3 enrichies (Beauvoir, Sartre, Marx).
+- **E_Concepts/ enrichi** (+7 concepts : Travail, Temps, Conscience, Inconscient, Mémoire, Mort, Refoulement, Idée, Matière, Libre arbitre, Espace, Savoir, Vérité) + 5 fiches penseurs support (Jung, Lacan, Proust, Kierkegaard, Stiegler, Laplace, Arendt).
+- Prochain lot : **Lot 4** — Concepts : Beauté/Esthétique, Néant, Substance.
 - ~~**[P4] 12 manquances préexistantes**~~ ✅ FAIT (`8a75c73`) — retours posés (Kant ×7 dont Critique_Jugement en `**Œuvre**` + Figures fichtéennes en Liens/concepts ; Schopenhauer ×2 ; Beauvoir → courant 06 ; Thomas → E_Concepts/Scolastique) ; `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivés dans `notes/`. `Shankara→Plotin` = asymétrie **voulue**, laissée telle quelle.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).

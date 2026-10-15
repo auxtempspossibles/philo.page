@@ -80,6 +80,7 @@
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
+- **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — l'esthétique comme affirmation de la vie, expression de la force (Wagner, *Naissance de la tragédie*).
 
 ## Notes personnelles
 - La sœur de Nietzsche, **Elisabeth Förster-Nietzsche**, a manipulé les manuscrits posthumes (notamment *La Volonté de Puissance*) pour les adapter à son antisémitisme et à l'idéologie nationaliste. Nietzsche lui-même était violemment hostile à l'antisémitisme de son époque.

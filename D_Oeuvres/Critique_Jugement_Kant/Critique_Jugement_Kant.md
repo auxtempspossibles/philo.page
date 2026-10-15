@@ -14,10 +14,13 @@ téléologique (êtres organisés) — comme l'intermédiaire qui réconcilie na
 
 ## Thèse et idées clés
 
-- **Le jugement de goût** — le beau est « ce qui plaît universellement sans concept » : le plaisir esthétique est désintéressé, et la prétention à l'universalité n'est pas logique mais « subjective » — tout sujet doit en convenir.
-- **Le sublime** — face au gigantesque ou au terrifiant, l'imagination échoue, mais la raison triomphe : le sublime révèle la supériorité de notre destination morale sur toute grandeur sensible.
-- **La finalité sans fin** — l'être organisé (l'arbre, l'animal) est la seule chose naturelle qui se pose comme fin et moyen de soi ; nous le jugeons *comme si* la nature était téléologique — jugement réfléchissant, non constitutif.
-- **La finalité interne** — « il ne peut y avoir aucun être organisé sans être organisé de lui-même » ; l'organisme échappe au mécanisme sans supposer une cause finale réelle.
+- **Le jugement de goût (esthétique réfléchissante)** — le beau est « ce qui plaît universellement sans concept ». Le plaisir esthétique est **désintéressé** : je ne juge pas beau ce qui m'utile, ce qui me satisfait sensuellement, ou ce qui correspond à un concept. Je juge beau *comme si* ma pleasure devait valoir pour tout autre sujet. Cette universalité « subjective » n'est pas une règle logique mais une **prétention** : le jugement de goût demande l'accord de tous, non par preuve, mais par « sens commun » (*sensus communis*).
+
+- **Le sublime (esthétique dynamique et mathématique)** — Le sublime n'est pas dans l'objet (une montagne, un orage) mais dans le sujet. Face à l'immensité ou à la puissance, l'imagination échoue — elle ne peut saisir le tout. Cette failure révèle however la supériorité de la raison : nous sommes capables de penser l'infini, de ressentir l'respect devant ce qui dépasse nos forces. Le sublime est **moral par analogie** — il nous fait sentir notre dignité comme êtres rationnels au-dessus de la nature.
+
+- **La finalité sans fin (téléologie)** — Dans le jugement téléologique, nous jugeons les êtres organisés *comme si* ils étaient conçus pour une fin. Ce n'est pas une connaissance constitutive (nous ne savons pas si la nature a vraiment des fins) mais un **jugement réfléchissant** : la finalité est une règle heuristique qui permet d'étudier l'organisme. L'organisme est « auto-productif » : ses parties sont à la fois causes et effets les unes des autres.
+
+- **Le pont entre nature et liberté** — La troisième Critique comble le « gouffre » entre le monde sensible (nécessité, nature) et le monde intelligible (liberté, morale). Le jugement de goût, par son universalité subjective, préfigure l'accord自由 des sujets moraux. La finalité téléologique prépare l'idée d'une nature qui « vise » la liberté. C'est ainsi que Kant réconcilie science et morale.
 
 ## Structure de l'œuvre
 
@@ -28,21 +31,28 @@ préfaces posent le pont entre raison théorique et pratique.
 
 ## Citations marquantes
 
-> « Le beau est ce qui plaît universellement sans concept. » — § 9
-> « L'organisé est la seule chose qui soit possible seulement comme fin de la nature. » — § 65
+> « Le beau est ce qui plaît universellement sans concept. » — § 9, Analytique du beau
+>
+> « Le sublime n'est pas dans la nature, mais dans notre esprit. » — § 28, Dynamique du sublime
+>
+> « L'organisé est la seule chose qui soit possible seulement comme fin de la nature. » — § 65, Téléologie
+>
+> « La beauté est la forme de la finalité d'un objet, sans représentation d'une fin. » — Introduction, § 43
 
 ## Postérité
 
-Fondation de l'esthétique moderne (Hegel, Schiller, la critique d'art) ; source de la
-philosophie de la vie et de l'organisme (Canguilhem, biologie contemporaine) ; les
-problèmes de la finalité nourrissent la téléologie et la théorie de l'évolution.
+- **Esthétique moderne** : Hegel développe l'esthétique comme philosophie de l'art ; Schiller (*Lettres sur l'éducation esthétique*) fait du beau le pont entre sensualité et raison.
+- **Philosophie de la vie** : Canguilhem, Hans Jonas, et la biologie contemporaine héritent de la question de l'organisme et de la finalité interne.
+- **Théorie de l'évolution** : la téléologie naturelle est réactivée dans les débats sur l'évolutionnisme et le design intelligent.
+- **Esthétique contemporaine** : Adorno (*Esthétique*), Lyotard (*L'Postmoderne*) reprennent le sublime et le beau comme catégories critiques.
 
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Kant|Kant]]
 - Période : [[04_Modernite/periode|Modernité]]
-- Concepts : [[E_Concepts/Teleologie/Teleologie|Téléologie]] · [[E_Concepts/Raison/Raison|Raison]] · [[E_Concepts/Bien/Bien|Bien]]
-- Disciplines : [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+- Concepts : [[E_Concepts/Teleologie/Teleologie|Téléologie]] · [[E_Concepts/Raison/Raison|Raison]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]
+- Disciplines : [[B_Disciplines/Esthetique/Esthetique|Esthétique]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+- Œuvres connexes : [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] · **Critique de la raison pratique** (fiche à créer)
 
 ---
-*Créée le : 2026-09-14*
+*Créée le : 2026-09-14 · Enrichie le : 2026-10-14 (Lot 4 suite)*

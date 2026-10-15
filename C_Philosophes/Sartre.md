@@ -83,6 +83,7 @@
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
+- **Néant** → [[E_Concepts/Neant/Neant|Néant]] — l'Être et le Néant : la conscience comme néantisation de l'en-soi.
 
 ## Notes personnelles
 - **L'Être et le Néant** est un livre difficile : Sartre invente une terminologie technique (pour-soi, en-soi, néantisation) qui peut rebuter. Mais c'est l'un des livres les plus influents du XXe siècle.

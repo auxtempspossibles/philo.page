@@ -77,6 +77,7 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 - **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — l'impératif catégorique comme tentative de donner à la morale une **forme** universalisable ; le débat sur l'alignement hérite de ce geste et de sa difficulté (une règle générale ne dit pas le cas singulier).
+- **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — la *Critique de la faculté de juger* : jugement de goût, beauté sans concept, finalité sans but.
 
 ## Notes personnelles
 - La **Critique de la Raison pure** est l'un des livres les plus difficiles jamais écrits en philosophie. Kant utilise un langage technique (transcendantal, a priori, synthétique) qu'il faut apprendre.

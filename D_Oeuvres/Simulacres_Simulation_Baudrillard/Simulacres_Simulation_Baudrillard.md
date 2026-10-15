@@ -11,10 +11,20 @@ Au début des années 1980, la télévision, les médias de masse et la consomma
 
 ## Thèse et idées clés
 
-- **Le simulacre** — Copie sans original : « la simulation n'est plus celle d'un territoire, d'un être référentiel, d'une substance ». Trois ordres historiques : contrefaçon (Renaissance), production (industrielle), simulation (codée).
-- **L'hyperréalité** — Le simulacre est plus vrai que le vrai. La carte précède le territoire (Borges) : c'est l'image qui produit le réel, non l'inverse. Disneyland, la télévision, la publicité.
-- **L'implosion du réel et de l'imaginaire** — Les frontières entre le réel et sa représentation s'effondrent ; il n'y a plus d'« ailleurs » critique possible.
-- **Les quatre stades de l'image** — (1) reflet d'une réalité profonde, (2) déformation de cette réalité, (3) dissimulation de son absence, (4) plus de rapport à aucune réalité : pur simulacre.
+- **Les trois ordres du simulacre** (histoire de la valeur) — Baudrillard trace une généalogie de la relation entre l'image et le réel :
+  1. **L'ordre de la contrefaçon** (Renaissance à Révolution industrielle) : l'image est un reflet d'une réalité profonde, elle imite mais reconnaît son modèle. C'est l'ère du signe comme **contrefaçon**.
+  2. **L'ordre de la production** (Révolution industrielle) : l'image est produite en série, elle déforme la réalité par la standardisation. C'est l'ère du signe comme **production**.
+  3. **L'ordre de la simulation** (ère codée, numérique, médiatique) : l'image n'a plus aucun rapport avec une réalité originale. Elle circule dans un réseau autoproductif. C'est l'ère du signe comme **simulacre**.
+
+- **La précession des simulacres** — Référence au conte de Borges « La science secrète d'Herbert Quain » : une carte si détaillée qu'elle couvre le territoire lui-même. Baudrillard inverse la relation : ce n'est plus la carte qui représente le territoire, c'est le territoire qui se forme selon la carte. **La carte précède le territoire.** C'est l'hyperréalité : le simulacre est plus vrai que le vrai, car il répond à nos attentes, nos attendus médiatiques.
+
+- **L'implosion** — Dans un monde saturé d'information, les distinctions s'effondrent : réel/imaginaire, public/private, vrai/faux. Les « masses » ne sont pas silencieuses mais implosent dans le bruit des médias. La politique elle-même devient spectacle, simulation d'elle-même.
+
+- **Les quatre stades de l'image** (1981) —
+  1. L'image est le **reflet** d'une réalité profonde (représentation fidèle).
+  2. L'image **déforme** une réalité profonde (propagande, ideology).
+  3. L'image **dissimule l'absence** de toute réalité profonde (le simulacre cache qu'il n'y a plus de modèle).
+  4. L'image n'a **plus aucun rapport** avec la réalité : elle est son propre modèle, pur simulacre.
 
 ## Structure de l'œuvre
 
@@ -33,8 +43,9 @@ Le livre est devenu la référence pour penser la déréalisation contemporaine 
 
 - Auteur : [[C_Philosophes/Jean_Baudrillard|Baudrillard]]
 - Période : [[07_Contemporain/periode|XXIe siècle]]
-- Concepts : [[E_Concepts/Simulacre/Simulacre|Simulacre]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]]
+- Concepts : [[E_Concepts/Simulacre/Simulacre|Simulacre]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] (Stiegler)
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
+- Œuvres connexes : [[D_Oeuvres/La_Societe_du_spectacle_Debord/La_Societe_du_spectacle_Debord|La Société du spectacle]] (Debord) · [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|La Technique et le Temps]] (Simondon)
 
 ---
-*Créée le : 2026-10-07*
+*Créée le : 2026-10-07 · Enrichie le : 2026-10-14 (Lot 4 suite)*
