@@ -86,6 +86,9 @@
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]]
+- **Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Déterminisme]] — la nécessité de la nature, sans téléologie.
+- **Libre arbitre** → [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] — l'illusion du libre arbitre : la liberté comme connaissance de la nécessité.
+
 
 ## Notes personnelles
 

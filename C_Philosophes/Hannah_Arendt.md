@@ -34,6 +34,9 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir comme action concertée, contre la violence.
+- **Responsabilité** → [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] — la responsabilité politique face au banal du mal.
+
 
 ## Notes personnelles
 - Arendt est une penseuse majeure du XXe siècle, particulièrement sur le totalitarisme et la responsabilité.

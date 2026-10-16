@@ -74,6 +74,9 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]]
+- **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — le matérialisme historique : l'infrastructure économique.
+- **Travail** → [[E_Concepts/Travail/Travail|Travail]] — le travail comme essence de l'homme et moteur de l'histoire.
+
 
 
 ## Notes personnelles

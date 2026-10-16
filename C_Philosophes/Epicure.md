@@ -67,6 +67,8 @@
 - **Etre** → [[E_Concepts/Etre/Etre|Être]] — l'être réduit aux atomes et au vide : pas de degrés d'être, pas de transcendance.
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — la sensation comme critère de vérité (canonique).
 - **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]] — refusée : la nature ne poursuit aucune fin.
+- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort n'est rien pour nous : l'athéorie de la mort.
+
 
 ## Notes personnelles
 - L'épicurisme est souvent mal compris : ce n'est pas le plaisir immédiat, mais la tranquillité durable. Le calcul épicurien du plaisir est une forme de rationalité pratique.

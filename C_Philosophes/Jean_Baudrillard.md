@@ -75,6 +75,8 @@
 - **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — quand le simulacre est plus vrai que le vrai, la vérité devient un effet de la circulation des signes.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité n'est plus adéquation mais effet de réel produit par les médias.
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — la consommation aliène moins par la marchandise que par le code des signes.
+- **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — l'esthétique du simulacre : l'art sans original ni référent.
+
 
 ## Notes personnelles
 - Baudrillard est le penseur le plus « citationnable » du corpus : chaque thèse tient en une phrase, ce qui fait sa fortune médiatique et sa fragilité conceptuelle.

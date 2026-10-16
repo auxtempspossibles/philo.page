@@ -74,6 +74,9 @@
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
+- **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — la causalité comme habitude d'association, non comme nécessité.
+- **Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Déterminisme]] — le déterminisme psychologique du sentiment et de l'habitude.
+
 
 ## Notes personnelles
 - Le **problème de l'induction** est l'un des problèmes non résolus les plus importants en épistémologie : comment justifier la science si l'induction n'est pas rationnellement fondée ? Popper tente de contourner le problème par la réfutabilité, mais l'induction reste un nœud gordien.

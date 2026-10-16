@@ -75,6 +75,11 @@
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]]
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — le progrès comme promesse rationaliste que *L'Avenir d'une illusion* met à l'épreuve
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité scientifique contre l'illusion consolatrice
+- **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — la conscience comme surface du psychisme.
+- **Inconscient** → [[E_Concepts/Inconscient/Inconscient|Inconscient]] — le concept-matrice : l'hypothèse de l'inconscient.
+- **Refoulement** → [[E_Concepts/Refoulement/Refoulement|Refoulement]] — le mécanisme fondateur de la psychanalyse.
+- **Rêve** → [[E_Concepts/Reve/Reve|Rêve]] — la voie royale vers l'inconscient.
+
 
 ## Notes personnelles
 - Le triptyque Ricœur (Marx, Nietzsche, Freud — *De l'interprétation*) est le meilleur point d'entrée philosophique : les trois pratiquent une **lecture soupçonneuse** qui déplace la question du sens vers la question des forces.

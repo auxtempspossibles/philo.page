@@ -89,6 +89,8 @@
 - **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] — la gouvernementalité, la police et la statistique comme savoirs de gouvernement.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — les pratiques de liberté et la résistance comme condition interne du pouvoir.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — déplacée : du droit souverain de faire mourir au biopouvoir de faire vivre.
+- **Savoir** → [[E_Concepts/Savoir/Savoir|Savoir]] — le couple pouvoir/savoir : les savoirs comme régimes de vérité.
+
 
 ## Notes personnelles
 - Foucault ne cherche pas la « vérité » absolue, mais à comprendre comment les systèmes de savoir **produisent** des vérités : critique immanente de ce qui nous paraît naturel (folie, crime, sexualité).

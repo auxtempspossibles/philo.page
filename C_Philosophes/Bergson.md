@@ -85,6 +85,9 @@
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]] (fiche créée) ; à relier à [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] par la ligne de la technique.
 - **Concepts** → [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Intuition/Intuition|Intuition]].
 - **Œuvres** → [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener)]] (chapitre « temps newtonien et bergsonien »).
+- **Mémoire** → [[E_Concepts/Memoire/Memoire|Mémoire]] — la mémoire comme conservation du passé dans le présent.
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la durée réelle contre le temps spatialisé.
+
 
 ## Notes personnelles
 - **Ce que Bergson apporte au corpus** : il est le **chaînon manquant** entre l'évolutionnisme du XIXe et la philosophie française du XXe (Merleau-Ponty, Simondon, Deleuze, Stiegler) ; sans lui, la ligne « vie, durée, virtualité » n'a pas de fiche et les liens vers lui restaient du texte mort (Renouvier, James, Schelling, Leibniz, Simondon, Merleau-Ponty, Sartre).

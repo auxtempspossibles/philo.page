@@ -77,6 +77,9 @@
 - **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]] — la suspension du jugement d'existence comme méthode.
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — fondation ultime et critique du psychologisme.
 - **Etre** → [[E_Concepts/Etre/Etre|Être]] — l'être comme corrélat de la conscience constituante (idéalisme transcendantal).
+- **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — l'intentionnalité de la conscience.
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la conscience intime du temps.
+
 
 ## Notes personnelles
 - Husserl cherche à sauver la philosophie de la psychologisation : il ne veut pas étudier « comment l'esprit fonctionne », mais « comment les essences apparaissent ».

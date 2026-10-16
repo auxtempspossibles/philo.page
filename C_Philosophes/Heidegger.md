@@ -82,6 +82,9 @@
 - **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — « là où croît le danger croît aussi ce qui sauve » : l'ambiguïté de l'essence de la technique (danger et salut), pensée comme histoire de l'être là où Stiegler la pense comme **pharmacologie**.
 - **IA et transhumanisme** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
 - **Néant** → [[E_Concepts/Neant/Neant|Néant]] — le néant comme horizon de l'être, révélation dans l'angoisse (*Qu'est-ce que la métaphysique?*).
+- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — l'être-pour-la-mort : la mort comme possibilité suprême.
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la temporalité comme sens du souci.
+
 
 ## Œuvres associées
 - **Œuvre centrale** → [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps]].

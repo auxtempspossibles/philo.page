@@ -32,6 +32,10 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
+- **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] — l'utilitarisme comme morale conséquentialiste.
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté individuelle contre la tyrannie sociale.
+- **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — le progrès comme amélioration des institutions et des personnes.
+
 
 ## Notes personnelles
 - Mill est l'un des philosophes les plus influents du XIXe siècle, particulièrement sur les questions de liberté et de justice.

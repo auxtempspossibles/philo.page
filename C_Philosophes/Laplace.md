@@ -31,6 +31,8 @@
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]] · [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] · [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
+- **Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Déterminisme]] — l'intelligence qui embrasserait toutes les causes : le déterminisme absolu.
+
 
 
 ## Notes personnelles

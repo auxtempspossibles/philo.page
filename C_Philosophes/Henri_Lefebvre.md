@@ -32,6 +32,8 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Espace** → [[E_Concepts/Espace/Espace|Espace]] — la production de l'espace : l'espace social comme produit.
+
 
 ## Notes personnelles
 - Lefebvre est une figure majeure de la philosophie spatiale contemporaine.

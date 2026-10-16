@@ -36,6 +36,9 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|Psychologie moderne]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] (influence sur la description des expériences intérieures).
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
+- **Inconscient** → [[E_Concepts/Inconscient/Inconscient|Inconscient]] — l'inconscient collectif et les archétypes.
+- **Rêve** → [[E_Concepts/Reve/Reve|Rêve]] — le rêve comme langage des archétypes, complément de l'hypothèse freudienne.
+
 
 ## Notes personnelles
 - Jung est une figure controversée : ses idées sur l'alchimie, l'ésotérisme et les « synchronicités » sont rejetées par la science mainstream. Mais son influence sur la culture populaire est immense.

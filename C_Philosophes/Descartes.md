@@ -94,6 +94,8 @@
 - **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]]
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
+- **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — le cogito : la conscience comme première certitude.
+
 
 ## Notes personnelles
 

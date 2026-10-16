@@ -33,6 +33,8 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] (influence sur la description de l'expérience).
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
+- **Inconscient** → [[E_Concepts/Inconscient/Inconscient|Inconscient]] — l'inconscient structuré comme un langage.
+
 
 ## Notes personnelles
 - Lacan est difficile, controversé, parfois obscur. Mais son influence sur la philosophie, la littérature et la culture française est immense.

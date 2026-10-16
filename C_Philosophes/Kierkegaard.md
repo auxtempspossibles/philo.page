@@ -34,6 +34,8 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[05_XIXe_Siecle/Idealisme/Idealisme|Idealisme]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
+- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la pensée de la mort comme épreuve existentielle de la foi.
+
 
 ## Notes personnelles
 - Kierkegaard est le père spirituel de l'existentialisme, mais il se considérait comme un chrétien orthodoxe.

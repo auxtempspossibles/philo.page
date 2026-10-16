@@ -33,6 +33,8 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] (description de l'expérience intérieure).
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
+- **Mémoire** → [[E_Concepts/Memoire/Memoire|Mémoire]] — la mémoire involontaire : la madeleine, le passé retrouvé.
+
 
 ## Notes personnelles
 - Proust n'est pas un philosophe au sens académique, mais sa œuvre est une philosophie de l'expérience vécue.

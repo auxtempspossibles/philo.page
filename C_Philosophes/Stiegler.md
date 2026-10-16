@@ -32,6 +32,8 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA & transhumanisme]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Travail** → [[E_Concepts/Travail/Travail|Travail]] — le travail et la proletarianisation des savoirs.
+
 
 ## Notes personnelles
 - Stiegler est une figure majeure de la philosophie contemporaine française, particulièrement sur les questions du numérique et de la mémoire.

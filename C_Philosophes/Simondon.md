@@ -68,6 +68,8 @@
 - **Psychopouvoir** → [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] — chez Simondon, l'individuation psychique et collective est **première** : toute captation de l'attention est une atteinte à l'individuation, donc au vivant — la politisation de la *métastabilité*.
 - **Milieu associé** → [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] — **le** concept clé : la turbine Guimbal, l'eau à la fois énergie et réfrigérant ; le milieu n'est pas un contenant mais ce que l'individuation produit en même temps qu'elle se produit.
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — lu chez Simondon comme *advenue du nouveau* : l'invention technique est ce qui contredit l'entropie et crée de la structure (contre le progrès linéaire).
+- **Travail** → [[E_Concepts/Travail/Travail|Travail]] — le travail technique comme mode d'individuation.
+
 
 ## Notes personnelles
 - Simondon est longtemps resté un « philosophe de la marge » en France : une thèse mutilée par l'institution (le jury refuse la partie sur l'individuation technique), presque introuvable jusqu'aux éditions du Seuil/Millon (2005). Son retour coïncide avec l'inquiétude technologique contemporaine.

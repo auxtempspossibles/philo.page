@@ -101,6 +101,11 @@
 - **Apeiron** → [[E_Concepts/Apeiron/Apeiron|Apeiron]] — le *Philèbe* (23c-27c) : tout étant est mélange de **limite** (*peras*) et d'**illimité** (*apeiron*), la juste mesure étant l'œuvre du *nous* — la paire pythagoricienne devient une grille ontologique.
 - **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — le *Phèdre* (274b-275b) : Theuth offre l'écriture comme **remède à la mémoire**, le roi la refuse comme **poison** ; Derrida lit dans cette indécision la structure de tout support de mémoire.
 - **Substance_ousia** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance_ousia]] — contre Platon, Aristote pose les substances premières comme individus concrets (matière + forme).
+- **Forme** → [[E_Concepts/Forme/Forme|Forme]] — la théorie des Formes : l'intelligible contre le sensible.
+- **Idée** → [[E_Concepts/Idee/Idee|Idée]] — les Idées comme réalités séparées et modèles de l'être.
+- **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — le réceptacle (khora) du Timée, ancêtre du concept de matière.
+- **Savoir** → [[E_Concepts/Savoir/Savoir|Savoir]] — la connaissance comme réminiscence et vision de l'intelligible.
+
 
 ## Notes personnelles
 - Le fait que Platon ait écrit sous forme de **dialogues** (et non de traités) est en soi un choix philosophique : la vérité se construit par l'échange dialectique, non par le dogme.

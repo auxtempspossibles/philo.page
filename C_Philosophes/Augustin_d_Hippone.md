@@ -88,6 +88,8 @@
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]]
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la triple présence de l'avenir, du passé et du présent dans l'âme.
+
 
 ## Notes personnelles
 Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin dans le cadre chrétien, il offre une réponse durable au problème du mal, à la question du temps et au rapport foi-raison. Son influence traverse toute la scolastique — du côté augustinien d'Anselme et de Bonaventure — et resurgit avec force chez les Réformateurs puis chez Pascal. La phénoménologie moderne, en particulier celle de Heidegger, reprend la question augustinienne du temps comme mode de l'existence subjective.

@@ -32,6 +32,8 @@
 - **Période** → [[04_Modernite/periode|Modernité]] · [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Espace** → [[E_Concepts/Espace/Espace|Espace]] — l'espace absolu de la physique classique.
+
 
 ## Notes personnelles
 - Newton est le père de la physique classique. Son œuvre a dominé la science jusqu'à Einstein.

@@ -73,6 +73,14 @@
 - **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — la *phronesis* (Éthique à Nicomaque, livre VI) est le savoir du **cas particulier** : l'alignement est le rêve inverse, formaliser d'avance ce que la prudence ne peut que décider en situation.
 - **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque]].
 
+## Concepts associés
+
+- **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — les quatre causes.
+- **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] — l'éthique des vertus et l'eudaimonia.
+- **Forme** → [[E_Concepts/Forme/Forme|Forme]] — la forme et l'acte contre le matérialisme pur.
+- **Idée** → [[E_Concepts/Idee/Idee|Idée]] — l'imitation du vivant par la nature (contre les Formes séparées).
+- **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — la matière comme puissance recevant la forme.
+
 ## Notes personnelles
 - Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).
 - Sa **logique formelle** (syllogisme) domine la pensée occidentale pendant 2000 ans, jusqu'à ce que Frege et Russell la révolutionnent au XIXe-XXe siècle.
