@@ -50,7 +50,7 @@
 - **A l'influence de :** Jules Lachelier (son maître), Félix Ravaisson, William James (le
   pragmatisme et l'expérience religieuse), Aristote (la téléologie)
 - **Il a influencé :** [[C_Philosophes/Bergson|Bergson]] (sa thèse, l'élan vital et la liberté),
-  la philosophie religieuse française (Mounier, Lequier), la métaphysique de la contingence,
+  la philosophie religieuse française (Mounier, [[C_Philosophes/Jules_Lequier|Lequier]]), la métaphysique de la contingence,
   le dialogue science/religion
 
 ## Citations marquantes

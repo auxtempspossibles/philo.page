@@ -27,7 +27,7 @@
 2. **La critique littéraire positiviste** — Taine transforme la **critique littéraire** : au lieu de juger, il **explique**. Une œuvre est le produit de la race, du milieu, du moment de l'auteur. C'est la **critique scientifique**, qui prépare **Dumas fils**, **Zola**, **Brunetière**, **Lanson**.
 3. **La philosophie de l'art** — Dans *Philosophie de l'art* et *De l'Idéal dans l'art*, Taine propose une **esthétique positiviste** : l'œuvre d'art est la **reproduction** (avec intensification) d'un **caractère** essentiel. Le but de l'art est de rendre le **significatif**. C'est l'anti-idéalisme esthétique (l'art n'est pas imitation de l'Idée).
 4. **L'histoire matérialiste de la France** — Dans *Les Origines de la France contemporaine*, Taine propose une **histoire** de la France qui explique la Révolution française par les **mœurs** (la centralisation monarchique, l'imitation du modèle gréco-romain, l'esprit classique). Cette thèse est l'une des **plus controversées** de l'historiographie française.
-5. **La critique de l'éclectisme** — Taine critique **Cousin** et l'**éclectisme** de la philosophie française dominante, qu'il accuse de **vide** et de **vague**. Il défend une **philosophie scientifique** (au sens du XIXe siècle).
+5. **La critique de l'éclectisme** — Taine critique **[[C_Philosophes/Victor_Cousin|Cousin]]** et l'**éclectisme** de la philosophie française dominante, qu'il accuse de **vide** et de **vague**. Il défend une **philosophie scientifique** (au sens du XIXe siècle).
 6. **La psychologie de l'intelligence** — Dans *De l'Intelligence* (1870), Taine propose une **psychologie scientifique**, inspirée de Condillac, Helmholtz, Spencer. L'intelligence est l'**ensemble des facultés** d'adaptation au milieu. Cette thèse est l'ancêtre de la **psychologie cognitive** contemporaine.
 7. **La théorie des climats** — Taine prolonge Montesquieu (l'influence des climats) et Buffon : les peuples du Nord sont plus **actifs**, ceux du Sud plus **contemplatifs**. Thèse aujourd'hui critiquée (car elle néglige l'histoire et la culture).
 8. **Le moment** — Taine ajoute la dimension du **moment** (l'époque, la conjoncture historique). Une œuvre ne s'explique pas seulement par la race et le milieu : il faut aussi l'**instant**. C'est l'**histoire** au sens fort.
@@ -55,7 +55,7 @@
 - **Influence · [[C_Philosophes/Comte|Comte]]** → le positivisme
 - **Influence · [[C_Philosophes/Herbert_Spencer|Spencer]]** → l'évolutionnisme
 - **Influence · [[C_Philosophes/John_Stuart_Mill|Mill]]** → la logique inductive
-- **Opposition · Cousin** → l'adversaire (l'éclectisme)
+- **Opposition · [[C_Philosophes/Victor_Cousin|Cousin]]** → l'adversaire (l'éclectisme)
 - **Influence · Cuvier** → l'anatomie comparée
 - **Influence · Buffon** → l'histoire naturelle
 - **Influence · [[C_Philosophes/Hegel|Hegel]]** → l'histoire

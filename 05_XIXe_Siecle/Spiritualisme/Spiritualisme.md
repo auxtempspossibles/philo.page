@@ -13,12 +13,12 @@ Le **spiritualisme français** est le courant dominant de la philosophie univers
 | Penseur | Dates | Apport |
 |---|---|---|
 | **[[C_Philosophes/Maine_de_Biran\|Maine de Biran]]** | 1766-1824 | L'effort voulu et le fait primitif de conscience ; la connaissance de soi par l'action |
-| **Victor Cousin** | 1792-1867 | L'éclectisme et la « philosophie officielle » (Dieu, la liberté, l'immortalité) |
-| **Théodore Jouffroy** | 1796-1842 | Psychologie et destinée humaine, le déclin du dogmatisme |
+| **[[C_Philosophes/Victor_Cousin\|Victor Cousin]]** | 1792-1867 | L'éclectisme et la « philosophie officielle » (Dieu, la liberté, l'immortalité) |
+| **[[C_Philosophes/Theodore_Jouffroy\|Théodore Jouffroy]]** | 1796-1842 | Psychologie et destinée humaine, le déclin du dogmatisme |
 | **[[C_Philosophes/Ravaisson\|Félix Ravaisson]]** | 1813-1900 | *De l'habitude* (1838) : l'habitude comme « seconde nature », la grâce et la liberté |
 | **[[C_Philosophes/Lachelier\|Jules Lachelier]]** | 1832-1918 | Induction, finalité, critique du mécanisme |
 | **[[C_Philosophes/Boutroux\|Émile Boutroux]]** | 1845-1921 | *De la contingence des lois de la nature* (1874) |
-| **Jules Lequier** | 1814-1862 | La liberté comme acte : « faire la vérité » |
+| **[[C_Philosophes/Jules_Lequier\|Jules Lequier]]** | 1814-1862 | La liberté comme acte : « faire la vérité » |
 | **[[C_Philosophes/Charles_Renouvier\|Renouvier]]** | 1815-1903 | Néo-criticisme, finitisme, personne (voir sa fiche) |
 | **[[C_Philosophes/Bergson\|Bergson]]** | 1859-1941 | Durée, intuition, élan vital : le sommet du courant |
 
@@ -71,7 +71,7 @@ La réponse spiritualiste : le **fait de conscience** est un savoir de plein dro
 - Le spiritualisme est le meilleur exemple français d'un courant **institutionnellement vainqueur et philosophiquement oublié** : il a formé des générations de professeurs avant de disparaître des programmes.
 - Sa question la plus vivante reste la **durée** : elle traverse Proust, Deleuze, la phénoménologie et les neurosciences de la mémoire.
 - La filiation à retenir : Maine de Biran → Ravaisson → Lachelier/Boutroux → Bergson ; Renouvier et Lequier forment l'aile critique et finitiste du courant.
-- Les 4 penseurs fondateurs (Maine de Biran, Ravaisson, Lachelier, Boutroux) ont désormais leur fiche dans `C_Philosophes/` (2026-10-12). Restent sans fiche : Victor Cousin, Théodore Jouffroy, Jules Lequier.
+- **Tous les penseurs du tableau ont désormais leur fiche** (2026-10-16 : Victor Cousin, Théodore Jouffroy, Jules Lequier — la dette du 2026-10-12 est soldée).
 - À relire : Ravaisson, *De l'habitude* (1838), texte court et décisif, qui annonce Bergson et Merleau-Ponty.
 
 ---

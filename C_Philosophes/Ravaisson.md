@@ -6,7 +6,7 @@
 - **Contexte historique :** l'âge de la philosophie officielle sous la IIIᵉ République ;
   Ravaisson est à la fois inspecteur général de l'Instruction publique et conservateur des
   manuscrits de la Bibliothèque impériale — un savant d'État autant qu'un métaphysicien
-- **Formation / Parcours :** élève de Victor Cousin puis de Maine de Biran ; agrégé de
+- **Formation / Parcours :** élève de [[C_Philosophes/Victor_Cousin|Victor Cousin]] puis de Maine de Biran ; agrégé de
   philosophie (1834) ; il fonde et dirige l'École des hautes études pratiques qui deviendra
   l'**École du Louvre** (1882) ; son *Rapport sur la philosophie en France au XIXᵉ siècle*
   (1868) est le texte-programme du spiritualisme officiel
@@ -17,7 +17,7 @@
 | *De l'habitude* | 1838 | Le chef-d'œuvre : l'habitude comme « seconde nature », entre liberté et instinct |
 | *La Philosophie en France au XIXᵉ siècle* | 1868 | Le rapport qui définit le spiritualisme contre le matérialisme et le positivisme |
 | *Essai sur la métaphysique d'Aristote* | 1837-1846 | La relecture de l'acte et de la puissance ; source de la métaphysique française |
-| *Notice sur Victor Cousin* | 1864 | Le bilan critique de l'éclectisme |
+| *Notice sur Victor Cousin* | 1864 | Le bilan critique de l'éclectisme (voir [[C_Philosophes/Victor_Cousin|Victor Cousin]]) |
 | *Mémoire sur les tombeaux gaulois* | 1843 | L'archéologue : la seconde vie de Ravaisson |
 
 ## Idées clés
@@ -50,7 +50,7 @@
 
 ## Influences
 - **A l'influence de :** [[C_Philosophes/Maine_de_Biran|Maine de Biran]] (l'effort et le fait de
-  conscience), Victor Cousin (l'éclectisme, qu'il dépasse), Aristote (l'acte et la puissance)
+  conscience), [[C_Philosophes/Victor_Cousin|Victor Cousin]] (l'éclectisme, qu'il dépasse), Aristote (l'acte et la puissance)
 - **Il a influencé :** [[C_Philosophes/Bergson|Bergson]] (la durée vient de l'habitude),
   [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]] (le corps qui sait, l'habitude charnelle —
   *Phénoménologie de la perception* cite *De l'habitude*), Heidegger (*Être et Temps*,

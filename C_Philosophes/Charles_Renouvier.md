@@ -54,8 +54,8 @@
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Kant|Kant]]** → le maître dont on garde la critique sans le noumène.
 - **Opposition · [[C_Philosophes/Comte|Comte]]** → l'adversaire positiviste et le « culte de l'Humanité ».
-- **Opposition · Cousin** → l'éclectisme combattu comme philosophie officielle.
-- **Influence · Lequier** → la liberté qui se fait, la foi comme acte.
+- **Opposition · [[C_Philosophes/Victor_Cousin|Cousin]]** → l'éclectisme combattu comme philosophie officielle.
+- **Influence · [[C_Philosophes/Jules_Lequier|Lequier]]** → la liberté qui se fait, la foi comme acte.
 - **Continuité · [[C_Philosophes/William_James|William James]]** → le disciple américain inattendu : le droit de croire.
 - **Opposition · [[C_Philosophes/Bergson|Bergson]]** → voisin et rival sur la liberté, le temps et la méthode.
 - **Continuité · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]** → l'aile critique et finitiste du courant espiritualiste (voir la fiche de courant).
