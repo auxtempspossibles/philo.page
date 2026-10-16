@@ -56,6 +56,8 @@
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 
+- **Tradition** → [[A_Grege_Traditions/Indienne/periode|Tradition indienne]].
+
 ## Notes personnelles
 - La formule « **Brahman seul est réel, le monde est maya, l'atman est Brahman** » condense tout
   l'Advaita : une métaphysique de l'Un, défendue par une logique rigoureuse.

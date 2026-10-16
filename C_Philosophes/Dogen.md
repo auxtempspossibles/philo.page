@@ -40,7 +40,7 @@
 
 **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
-- **Période** → [[A_Grege_Traditions/Japonaise/periode|Tradition Japonaise]].
+- **Période** → [[A_Grege_Traditions/Japonaise/periode|Tradition Japonaise]] · [[A_Grege_Traditions/Indienne/periode|Tradition indienne]] (la source bouddhique).
 - **Courant** → Zen bouddhique (Soto).
 
 ## Notes personnelles

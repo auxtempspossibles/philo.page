@@ -79,6 +79,8 @@
 
 ## Notes personnelles
 
+- **Retour de tradition** → [[A_Grege_Traditions/Chinoise/periode|Tradition chinoise]] : Leibniz est l'un des premiers philosophes européens à lire Confucius sérieusement (la *Novissima Sinica*, 1697 ; la recherche d'un calcul des caractéristiques proche des hexagrammes du *Yijing*).
+
 Leibniz est **le plus grand intellectuel** de son siècle (avec Newton). Il a fondé (ou co-fondé) :
 
 - le **calcul infinitésimal** (avec Newton, indépendamment, 1676),

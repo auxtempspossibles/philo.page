@@ -49,6 +49,8 @@
 
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 
+- **Tradition** → [[A_Grege_Traditions/Indienne/periode|Tradition indienne]].
+
 ## Notes personnelles
 - L'**ahimsa** jaïna est la non-violence la plus radicale jamais instituée en éthique pratique —
   Gandhi la considérait comme une de ses sources (via le jaïnisme gujarati de son entourage).

@@ -2,7 +2,7 @@
 
 ## Biographie
 - **Naissance :** 551 av. J.-C., Zou (État de Lu, Chine)
-- **Décès :** 479 av. J.-C., State de Lu
+- **Décès :** 479 av. J.-C., État de Lu (Chine)
 - **Contexte historique :** Période des Printemps et Automnes (770-476 av. J.-C.), fragmentation politique, guerres entre États
 - **Formation / Parcours :** Fonctionnaire mineur dans l'État de Lu. Enseigne des disciples (environ 3000, dont 72 « excellents »). Voyage dans plusieurs États pour proposer ses services. Retour à Lu où il enseigne et compile les textes anciens.
 
@@ -39,6 +39,11 @@
 - **Xunzi** → Confucianisme « pessimiste » : la nature humaine est mauvaise, il faut la corriger par l'éducation et les rites.
 - **Laozi / Daoisme** → Opposition fondamentale : Confucius prône l'action et l'ordre social ; Laozi prône le wuwei (non-agir) et la spontanéité.
 - **Machiavel** → Comparaison fréquente : les deux pensent la politique en termes réalistes, mais avec des finalités opposées (vertu vs efficacité).
+
+## Hubs
+
+- **Tradition** → [[A_Grege_Traditions/Chinoise/periode|Tradition chinoise]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 
 ## Notes personnelles
 - Le **Confucianisme** est à la fois une philosophie, une religion et un système politique. Cette triple dimension explique son influence durable en Asie de l'Est.

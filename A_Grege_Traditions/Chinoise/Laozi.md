@@ -39,6 +39,8 @@
 - **Héraclite** — « Je ne trouve pas d'autre maître que Héraclite. » (Nietzsche) — Les deux pensent le devenir, la fluidité, l'unité des contraires.
 - **Heidegger** → S'intéresse à Laozi : le Dao comme « chemin » (Wege), la pensée non-conceptuelle.
 
+- **Tradition** → [[A_Grege_Traditions/Chinoise/periode|Tradition chinoise]].
+
 ## Notes personnelles
 - Le **Daodejing** est un texte poétique et paradoxal, proche de l'aphorisme. Il résiste à toute systématisation.
 - Le **Dao** n'est pas un Dieu créateur mais un principe impersonnel, une « voie » que les choses suivent naturellement.
