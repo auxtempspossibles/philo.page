@@ -15,7 +15,7 @@ Après *La Condition postmoderne* (1979), Lyotard cherche à fonder philosophiqu
 
 - **La victime comme celle à qui on a volé la phrase** — Le tort le plus radical n'est pas de violer un droit, mais d'empêcher quelqu'un de dire ce qu'il vit. Lyotard cite l'exemple du négationnisme : exiger des preuves écrites de l'Holocauste, alors que les victimes n'avaient pas la possibilité d'écrire. C'est un **vol de phrase** — on prive la victime du langage dans lequel elle pourrait témoigner.
 
-- **La phrase comme événement (*phrèseme*)** — Chaque phrase est un événement unique, une occurrence singulière qui ne peut être réduite à un modèle. Le monde n'est pas un système cohérent mais un archipel de phrases hétérogènes. Le travail philosophique consiste à **accueillir** ces événements, non à les soumettre à des catégories préexistantes.
+- **La phrase comme événement** — Chaque phrase est un événement unique, une occurrence singulière qui ne peut être réduite à un modèle. Le monde n'est pas un système cohérent mais un archipel de phrases hétérogènes. Le travail philosophique consiste à **accueillir** ces événements, non à les soumettre à des catégories préexistantes.
 
 - **Kant et l'impératif politique** — Lyotard relit Kant (*Critique du jugement*) pour trouver des ressources sans métarécit. L'impératif politique postmoderne : « Donnez aux phrases leurs règles, en préservant leur hétérogénéité ». Il s'agit de créer de nouveaux jeux de langage où les voix marginalisées peuvent se faire entendre, sans imposer un tribunal universel.
 
@@ -23,22 +23,42 @@ Après *La Condition postmoderne* (1979), Lyotard cherche à fonder philosophiqu
 
 ## Structure de l'œuvre
 
-Essai technique en sections numérotées (« apresentarions » du différend, analytique des phrases, lectures de Kant, de l'histoire, du politique). Texte difficile, plus austère que *La Condition postmoderne*.
+Essai technique en sections numérotées (« présentations » du différend, analytique des
+phrases, lectures de Kant, de l'histoire, du politique). Texte difficile, plus austère que
+*La Condition postmoderne* : la prose y épouse sa thèse — phrase après phrase, sans tribunal
+unificateur au-dessus d'elles.
+
+## Ce que le livre change
+
+Avant Lyotard, la justice suppose un tribunal commun (la raison, l'histoire, une loi). Avec
+le Différend, la tâche devient : **repérer les endroits où aucune règle commune n'existe**
+— et refuser de fabriquer arbitrairement une règle au nom de la paix apparente. Le « litige »
+est préférable au différend : mieux vaut un conflit réglé qu'une injustice masquée. D'où
+l'impératif pratique du livre : donner **des moyens d'exprimer** à ce que le langage courant
+transforme en silence (les témoins, les marginaux, les régimes institutionnels concurrents).
 
 ## Postérité
 
 - **Pensée politique postmoderne** : Le Différend fonde une éthique du témoignage pour les minorités, les victimes silencieuses, les régimes de vérité incompatibles. Il inspire les débats sur la justice après les grands récits.
-- **Dialogue avec Arendt** — Lyotard reprend l'idée du jugement sans critères chez Kant/Arendt : juger sans règle universelle, dans l'singularité des cas.
+- **Dialogue avec Arendt** — Lyotard reprend l'idée du jugement sans critères chez Kant/Arendt : juger sans règle universelle, dans la singularité des cas.
 - **Rancière et la « part des sans-part »** — Jacques Rancière prolonge Lyotard dans *Mésentente* : le politique est ce qui rend visible ce qui était invisible, ce qui avait voix sans être entendue.
 - **Épistémologies situées** — Haraway, Harding héritent de cette attention aux savoirs marginalisés qui ne s'expriment pas dans les régimes dominants.
 - **Négationnisme et mémoire** — Le livre est une réponse philosophique à la question des témoignages de l'Holocauste et aux débats sur la mémoire, la vérité et la justice.
 
+## Ce que le livre change chez nous
+
+Pour ce dépôt, *Le Différend* est l'une des clefs du courant [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] :
+
+- il donne au concept [[E_Concepts/Differend/Differend|Différend]] son texte de référence — au lieu d'un mot de mode, la doctrine complète ;
+- il relie Kant (le sublime, le jugement réfléchissant) à la politique du XXe siècle — l'exemple type d'un livre qui transforme une lecture (celle d'[[C_Philosophes/Hannah_Arendt|Arendt]]) en usine philosophique ;
+- il annonce le problème de la [[E_Concepts/Post-verite/Post-verite|Post-vérité]] : quand les régimes de phrases sont incommensurables, aucune autorité ne règle le conflit de fait — la situation que les plateformes numériques généralisent.
+
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]
-- Période : [[07_Contemporain/periode|XXIe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
+- Période : [[07_Contemporain/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
 - Concepts : [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]]
 - Œuvres connexes : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] (Lyotard) · [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]] (Baudrillard)
 
 ---
-*Créée le : 2026-10-07 · Enrichie le : 2026-10-14 (Lot 4 suite)*
+*Créée le : 2026-10-07 · Enrichie le : 2026-10-14 (Lot 4) · Coquilles corrigées et section « Ce que le livre change » ajoutée le 2026-10-16*

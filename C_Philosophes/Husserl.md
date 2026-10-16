@@ -71,6 +71,7 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] · rationalisme phénoménologique.
 - **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (fondements).
+- **Œuvre** → [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et Temps]] (Heidegger — la délégitimation des significations héritées de Husserl : le souci contre l'intentionnalité).
 
 ## Concepts associés
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] — la structure corrélationnelle de la conscience.

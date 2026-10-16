@@ -36,6 +36,7 @@
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir comme action concertée, contre la violence.
 - **Responsabilité** → [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] — la responsabilité politique face au banal du mal.
+- **Œuvre** → [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]] (Lyotard — le jugement sans critères, relire Kant pour juger sans règle universelle).
 
 
 ## Notes personnelles
