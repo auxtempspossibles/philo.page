@@ -12,8 +12,13 @@
 et le latin *natura* — ce qui **fonde**, la loi, l'essence stable. Dès l'origine, le mot hésite
 entre **processus** et **loi**, entre ce qui pousse et ce qui règle.
 
-- Les Grecs pensent la *physis* comme ce qui se meut par soi : Aristote oppose la *physis* à
-  la *technè* (l'art imite la nature, il ne la refait pas).
+- Les Grecs pensent la *physis* comme ce qui se meut par soi : [[C_Philosophes/Aristote|Aristote]]
+  oppose la *physis* à la *technè* (l'art imite la nature, il ne la refait pas) — l'être de la
+  nature est le mouvement interne de l'acte vers la forme.
+- [[C_Philosophes/Spinoza|Spinoza]] radicalise : *Deus sive Natura* — Dieu **ou** la Nature ;
+  la nature n'est plus une création extérieure au monde mais la substance unique, se déployant
+  comme *natura naturans* (naturante) et *natura naturata* (naturée). Le mot perd son plafond
+  divin : tout ce qui est est en elle, il n'y a rien hors d'elle.
 - Les Modernes inventent un autre usage : la **nature comme « état de nature »** — fiction
   d'un avant de la société (Hobbes, Locke, Rousseau) qui sert à juger la société, non à la
   décrire.
@@ -79,4 +84,4 @@ question écologique.
 
 ---
 *Créée le : 2026-10-12 (dette PLAN §5 — nommée dans `07_Contemporain/periode.md` et « à relier » dans la fiche Latour)*
-*Sources : Aristote, *Physique* ; Rousseau, *Discours sur l'origine de l'inégalité* (1755) ; Latour, *Nous n'avons jamais été modernes* (1991), *Face à Gaïa* (2015) ; Morton, *Hyperobjects* (2013) ; Butler, *Trouble dans le genre* (1990).*
+*Sources : Aristote, *Physique* ; Spinoza, *Éthique* (I : *Deus sive Natura*) ; Rousseau, *Discours sur l'origine de l'inégalité* (1755) ; Latour, *Nous n'avons jamais été modernes* (1991), *Face à Gaïa* (2015) ; Morton, *Hyperobjects* (2013) ; Butler, *Trouble dans le genre* (1990).*

@@ -37,6 +37,8 @@
 - **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir comme action concertée, contre la violence.
 - **Responsabilité** → [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] — la responsabilité politique face au banal du mal.
 - **Œuvre** → [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]] (Lyotard — le jugement sans critères, relire Kant pour juger sans règle universelle).
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]] (le « monde commun » comme ce qui relie les humains au monde — lecture anticipatrice).
+- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]] (la pluralité humaine, *zoè*/*bios* — préparation de la distinction nature/culture).
 
 
 ## Notes personnelles

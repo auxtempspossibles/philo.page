@@ -73,13 +73,16 @@
 - **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — la *phronesis* (Éthique à Nicomaque, livre VI) est le savoir du **cas particulier** : l'alignement est le rêve inverse, formaliser d'avance ce que la prudence ne peut que décider en situation.
 - **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque]].
 
+## Hubs
+- **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] (la *Poétique* : la tragédie comme mimesis, la catharsis).
+
 ## Concepts associés
 
-- **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — les quatre causes.
-- **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] — l'éthique des vertus et l'eudaimonia.
+- **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — les quatre causes.- **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] — l'éthique des vertus et l'eudaimonia.
 - **Forme** → [[E_Concepts/Forme/Forme|Forme]] — la forme et l'acte contre le matérialisme pur.
 - **Idée** → [[E_Concepts/Idee/Idee|Idée]] — l'imitation du vivant par la nature (contre les Formes séparées).
 - **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — la matière comme puissance recevant la forme.
+- **Nature** → [[E_Concepts/Nature/Nature|Nature]] — la *physis* : ce qui se meut par soi, contre la *technè* qui imite.
 
 ## Notes personnelles
 - Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).

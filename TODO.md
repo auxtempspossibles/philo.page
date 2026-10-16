@@ -3,7 +3,22 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-14** — **Lot 4 TERMINÉ** : Beauté/Esthétique ✅, Néant ✅, Substance_ousia enrichie. **Section Symbolisme CRÉÉE** : 5 fiches penseurs (Baudelaire, Mallarmé, Verlaine, Rimbaud, Moréas) + 4 concepts (Symbole, Rêve, Mystère, Musique) + discipline Littérature. **7 œuvres enrichies** : Simulacres Baudrillard, Être et temps Heidegger, Condition postmoderne Lyotard, Critique Jugement Kant, Le Différend Lyotard, Empire Hardt & Negri, Ethique Nicomee Aristote. **Système de vérification mis en place** : VERIFICATION_TODO.md avec grille 3 niveaux.
+> Dernière mise à jour : **2026-10-16** — **FINISONS TOUT : backlog entièrement soldé.**
+> **3 fiches spiritualistes créées** : Victor Cousin (éclectisme, philosophie officielle), Théodore Jouffroy
+> (« Comment les dogmes finissent », 1825), Jules Lequier (« faire la vérité », ami de Renouvier) — ≥ 90 l. chacune,
+> retours du courant + liens thinker→thinker (Ravaisson, Taine, Renouvier, Boutroux). **Traditions soldées** :
+> `periode.md` pour Chinoise et Indienne + retours dans les 6 fiches penseurs (+ Dogen, Leibniz).
+> **Bidirectionnalité complète** : les 58 retours concept→penseur manquants posés (dette des lots E_Concepts enrichi).
+> **Conventions rétablies** : « 0 accent dans noms » — Mystère→Mystere, Littérature→Litterature,
+> Stéphane_Mallarmé/Guillaume_Budé/Pierre_de_la_Ramée renommés ASCII ; doublon Rêve/Reve fusionné dans `Reve`.
+> **Seconde passe œuvres courtes** : Summa Theologiae 72 l. (**citation fausse Socrate retirée**, guide de lecture),
+> Le Différend 64 l., Condition postmoderne 53 l. (coquilles « l'singularité », « apresentarions », *Sprachspiele*).
+> **Pouvoir ↔ Hardt & Negri/Empire** ; **Nature ↔ Aristote/Spinoza**. **P3 clôturé** : Zénon de Kition vérifié
+> contre Diogène Laërce VII — chargement de **pourpre** (non « peinture »), vente de cargaison attestée.
+> **Plus aucune dette, plus aucun item de vérification en suspens** ([VERIFICATION_TODO](./VERIFICATION_TODO)).
+> Verify : **332 fichiers, 4023 liens, 0 cassé, 0 fuite** ; bidirectionnel vert sur les 5 zones (hors `Shankara→Plotin`, voulue).
+>
+> Mise à jour précédente : **2026-10-14** — **Lot 4 TERMINÉ** : Beauté/Esthétique ✅, Néant ✅, Substance_ousia enrichie. **Section Symbolisme CRÉÉE** : 5 fiches penseurs (Baudelaire, Mallarmé, Verlaine, Rimbaud, Moréas) + 4 concepts (Symbole, Rêve, Mystère, Musique) + discipline Littérature. **7 œuvres enrichies** : Simulacres Baudrillard, Être et temps Heidegger, Condition postmoderne Lyotard, Critique Jugement Kant, Le Différend Lyotard, Empire Hardt & Negri, Ethique Nicomee Aristote. **Système de vérification mis en place** : VERIFICATION_TODO.md avec grille 3 niveaux.
 > - **K5 TERMINÉ** : 8 traditions non-occidentales complètes (Africaine, Chinoise, Indienne, Moyen_Orientale, Hebraique, Islamique, Japonaise, Prescolombienne) + 4 fiches penseurs (Buber, Dogen, Levinas, Watsuji).
 > - **K6 TERMINÉ** : 26 œuvres dans D_Oeuvres/ dont Second_Sexe_Beauvoir, Etre_et_Neant_Sartre, Capital_Marx enrichies.
 >

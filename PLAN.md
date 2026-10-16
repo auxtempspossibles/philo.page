@@ -4,16 +4,29 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-12** · état vérifié sur le disque (`verify_links.py` : 271 fichiers, 3387 liens, 0 cassé, 0 fuite `wiki/`, bidirectionnalité à z dette — seule `Shankara→Plotin`, asymétrie voulue)
+> Maj : **2026-10-16** · état vérifié sur le disque (`verify_links.py` : 332 fichiers, 4023 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
 
 ---
 
 ## 0. Où on est — en 6 lignes
 
-- **113 fiches penseurs** (42 ≥ 85 l. comblées le 2026-10-08 ; + Julian & Aldous Huxley, + 4
-  spiritualistes le 2026-10-12 — toutes ≥ 85 l.). `E_Concepts/` **74** (Pouvoir, Nature ajoutés) · `D_Oeuvres/` **21** ·
-  `B_Disciplines/` 9 · `F_Auteurs_Contemporains/` **7** · traditions : `Moyen_Orientale` a sa `periode.md`.
-  Verify : 271 fichiers, 3387 liens, 0 cassé, 0 fuite. Bidirectionnalité : z dette (hors `Shankara→Plotin`, voulue).
+- **136 fiches penseurs** (42 ≥ 85 l. comblées le 2026-10-08). `E_Concepts/` **98** (déchirée du lot
+  enrichi + Mystère, Symbole, Rêve fusionné dans `Reve`) · `D_Oeuvres/` **26** ·
+  `B_Disciplines/` 10 (`Litterature` ajouté, sans accent) · `F_Auteurs_Contemporains/` **7** ·
+  traditions : **toutes** ont leur `periode.md` (Japonaise, Moyen_Orientale, **Chinoise et Indienne le 2026-10-16**).
+  Verify : 332 fichiers, 4023 liens, 0 cassé, 0 fuite. Bidirectionnalité : **z dette**
+  (58 retours concept→penseur posés le 2026-10-16 ; hors `Shankara→Plotin`, voulue).
+- **Dettes éparses entièrement comblées (2026-10-16)** : Victor Cousin, Théodore Jouffroy,
+  Jules Lequier (fiches ≥ 90 l. + retours du courant + liens thinker→thinker Ravaisson/Taine/Renouvier/Boutroux) ;
+  `periode.md` de Chinoise et Indienne + retours dans les 6 fiches penseurs ;
+  seconde passe d'enrichissement (Summa 72 l., Différend 64 l., Condition postmoderne 53 l.,
+  citation fausse de la Summa retirée, coquilles du lot symbolisme corrigées) ;
+  Pouvoir ↔ Hardt & Negri/Empire et Nature ↔ Aristote/Spinoza ;
+  **conventions rétablies** : dossiers/fiches sans accents (Mystere, Litterature, Stephane_Mallarme,
+  Guillaume_Bude, Pierre_de_la_Ramee), doublon Rêve→Reve fusionné.
+- **Vérification factuelle terminée (P1 + P2 + P3)** : dernier item P3 (Zénon de Kition) vérifié
+  contre Diogène Laërce VII (trad. Zévort) — « peinture » corrigée en **pourpre**, vente de la
+  cargaison attestée, citations exactes posées. Voir `VERIFICATION_TODO.md`.
 - **Dettes Bergson/Wiener comblées (2026-10-08)** : courants `05_XIXe_Siecle/Spiritualisme/` et `06_Xxe_Siecle/Cybernetique/`, concepts `Duree`/`Elan_vital`/`Intuition`, œuvres `Matiere_et_memoire_Bergson`/`Cybernetics_Wiener` — 7 fiches, retours posés dans 10 fiches existantes.
 - Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
 - **B1 clos** : B1.a commité (`31791cb`) ; B1.b commité (`f3fa1db`, 6 retours discipline→penseur).
@@ -240,10 +253,17 @@ PY
 
 ## 8. Prochain agent — commence ici
 
-1. `cd ~/Philo && git log --oneline -8 && git status --short` — dépôt propre au 2026-10-12 ; B0/B1/P4/§3 clos, arbitrage §4 tranché (corpus d'abord), **K1 COMPLET**, **K2 clos**, **K3 clos**, **K4 clos**, profondeur 42/42, dettes Bergson/Wiener comblées, **dettes éparses comblées** (Pouvoir, Nature, Moyen_Orientale, Huxley ×2, 4 spiritualistes).
-2. §5 : **prochain lot = K6** (`D_Oeuvres/` : `Second_Sexe_Beauvoir`, `Etre_et_Neant_Sartre`, `La_Societe_du_spectacle_Debord`, `Technique_et_temps_Simondon`, `Capital_Livre_I_Marx`, `L_Avenir_d_une_illusion_Freud` — Freud non fiché ⇒ créer la fiche penseur d'abord), **puis K5** (traditions non-occidentales). **Pas de batch de subagents sans accord explicite.**
-   - **Dettes restantes (mineures)** : Victor Cousin, Théodore Jouffroy, Jules Lequier (figures du spiritualisme sans fiche) ; `A_Grege_Traditions/Chinoise/` et `Indienne/` n'ont pas de `periode.md` (fiches penseurs seulement).
+1. `cd ~/Philo && git log --oneline -10 && git status --short` — dépôt propre au 2026-10-16.
+   **Tout le backlog historique est clos** : B0/B1/P4/§3, K1→K6, profondeur thinker 42/42,
+   dettes éparses (spiritualistes, traditions, œuvres courtes, Pouvoir/Nature), vérification
+   factuelle P1+P2+P3, bidirectionnalité complète (58 retours), conventions sans accents rétablies.
+2. **Il n'y a plus de lot en suspens.** Toute nouvelle tâche doit d'abord passer par ici :
+   la décrire, la chiffrer (fiches, liens, retours), puis la committer lot par lot.
+   Idées de suites possibles (aucune engagée) : fiches manquantes de second rang
+   (Damiron, Paul Janet, Zhuangzi, Nagarjuna…), seconde passe de profondeur sur les œuvres
+   encore < 60 l., relecture croisée des fiches de courant.
+   **Pas de batch de subagents sans accord explicite.**
 3. Avant de créer une fiche : `ls C_Philosophes/ E_Concepts/ D_Oeuvres/` — ne jamais lier un nom non listé (`Ficher d'abord, lier ensuite`, §5).
-4. Tenir §0 à jour ; `verify_links.py` vert + tour complet à zéro manquance (hors Shankara→Plotin) avant chaque commit.
+4. Tenir §0 à jour ; `verify_links.py` vert + `--bidirectional` sur le(s) dossier(s) touché(s) avant chaque commit (les 5 zones principales sont actuellement à 0 manquance, hors `Shankara→Plotin`, voulue).
 
 **Cette section se périmera : tenir §0 et §8 à jour à chaque blockage clos.**

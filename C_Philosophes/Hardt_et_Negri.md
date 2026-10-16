@@ -69,6 +69,8 @@
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]]
 
 ## Concepts associés
+
+- **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir-empire comme biopouvoir globalisé : le prolongement du pouvoir foucaldien à l'échelle du réseau mondial.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]

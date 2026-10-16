@@ -66,6 +66,7 @@
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (substance une, panthéisme, ordre géométrique).
 - **Œuvre** → [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]] (ordre géométrique, Dieu/Nature).
+- **Nature** → [[E_Concepts/Nature/Nature|Nature]] — *Deus sive Natura*, *natura naturans/naturata* : la nature comme substance unique.
 
 - **Concepts** →
   - [[E_Concepts/Liberte/Liberte|Liberté]] — liberté comme compréhension de la nécessité ; démocratie et liberté de penser.

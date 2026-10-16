@@ -72,42 +72,41 @@
 - [x] **Rimbaud** — vie en Afrique, commerce d'armes
   - ✅ **Vérifié** — deux séjours en **Abyssinie** (Choa / Harar, sous Menelik ; 1880-81, 1884-88) ; **commerce dont armes** ; amputation de la jambe droite, mort à Marseille (Wikipedia FR, éd. Matarasso-Petitfils). La mention **Yémen/Aden** (≈1886) est conservée — passage avéré. Fiche `Arthur_Rimbaud.md` précisée.
 
-- [ ] **Zénon de Kition** — naufrage, vente de peinture
-  - Source à vérifier : Diogène Laërce, sources stoïciennes
-  - Niveau actuel : ⚠️ (mentionné dans la fiche)
+- [x] **Zénon de Kition** — naufrage, vente de peinture
+  - ✅ **Vérifié + corrigé (2026-10-16)** — source primaire : Diogène Laërce, VII.2-5 (trad. Zévort, Wikisource ; croisement trad. bratelli). **Naufrage attesté** au Pirée, avec un **chargement de pourpre** (teinture de murex acheminée de Phénicie) — **la « peinture » est une corruption**, corrigée dans `Zenon_de_Kition.md`. Le détail de la **vente de la cargaison** est attesté (VII.5 : « on a prétendu qu'il ne s'était adonné à la philosophie qu'après avoir vendu sa cargaison »). Citation exacte posée : « Bénie soit la fortune qui me pousse à la philosophie ! » (VII.5) + « Le naufrage m'a conduit au port » (VII.6).
 
 ---
 
-## 📊 Statistiques (mise à jour 2026-10-14 — passe P1)
+## 📊 Statistiques (mise à jour 2026-10-16 — passe P3 : Zénon)
 
 | Niveau | Nombre d'items | Priorité |
 |--------|---------------|----------|
-| ✅ Vérifié | 15 (10 P1/P3 + 5 P2) + 2 corrections ❌→✅ (Mallarmé, Baudelaire) + 3 enrichissements de sources (Poe, Hegel, Rimbaud) | P1/P2/P3 |
+| ✅ Vérifié | 16 (10 P1/P3 + 5 P2 + 1 P3) + 3 corrections ❌→✅ (Mallarmé, Baudelaire, Zénon) + 3 enrichissements de sources (Poe, Hegel, Rimbaud) | P1/P2/P3 |
 | ⚠️ Probable | 0 | — |
-| ❓ Non vérifié | 1 | P3 (Zénon de Kition — sources antiques, Diogène Laërce) |
+| ❓ Non vérifié | 0 | — |
 
-**Fichiers analysés :** 330 | **Liens totaux :** 3859 | **Liens cassés :** 0
+**Fichiers analysés :** 332 | **Liens totaux :** 4023 | **Liens cassés :** 0
 
-> ✅ **Les passes P1 ET P2 sont terminées (2026-10-14).** P1 : 10 items vérifiés contre sources originales
-> (IntraText latin, Wikisource, Perseus, archive.org *Sein und Zeit*, Britannica, BnF) ; **2 erreurs factuelles
-> corrigées** (Mallarmé, Baudelaire). P2 : 5 items vérifiés — **3 enrichissements de fiches** (Baudelaire↔Poe,
-> Hegel←Kant esthétique, Rimbaud↔Mallarmé/Verlaine), thèse « symbolisme né en France » confirmée, Empire OK.
-> Il reste **1 item P3 ouvert** : Zénon de Kition (naufrage/vente de peinture — Diogène Laërce VII, 3).
+> ✅ **Les passes P1, P2 ET P3 sont terminées (dernière : 2026-10-16).** P1 : 10 items vérifiés contre sources originales
+> (IntraText latin, Wikisource, Perseus, archive.org *Sein und Zeit*, Britannica, BnF) ; P2 : 5 items (2026-10-14) ;
+> **P3 clôturé (2026-10-16)** : Zénon de Kition vérifié contre Diogène Laërce VII (trad. Zévort) —
+> chargement de **pourpre** (non « peinture »), vente de la cargaison attestée, citations exactes posées.
+> Plus aucun item de vérification en suspens.
 
 ---
 
 ## 🗂️ Plan de continuation — Prochaines phases
 
-### Phase 1 — Finir les œuvres courtes (priorité immédiate)
-- [x] **Confessions d'Augustin** (72 lines) — citation X, 27, 38 vérifiée ✅
-- [ ] **Summa Theologiae** (55 lines) → cinq voies, analogie de l'être, loi naturelle
-- [ ] **Le Différend** (44 l.) et **Condition postmoderne** (43 l.) → les plus courtes du lot
-- [ ] **Etre et Temps** ✅ ENRICHIE (54 lines) — citation § 41 vérifiée ✅
-- [ ] **Empire** ✅ ENRICHIE (41→50+ lines)
+### Phase 1 — Finir les œuvres courtes ✅ **FAITE (2026-10-16, seconde passe)**
+- [x] **Confessions d'Augustin** (72 l.) — citation X, 27, 38 vérifiée ✅
+- [x] **Summa Theologiae** (55→72 l.) — cinq voies, analogie de l'être, loi naturelle ✅ ; **citation fausse retirée** (« je ne sais qu'une chose… » attribuée à Socrate, jamais dans la Summa), guide de lecture ajouté ✅
+- [x] **Le Différend** (44→64 l.) et **Condition postmoderne** (43→53 l.) — coquilles corrigées (« l'singularité », « apresentarions », *langage games* → *Sprachspiele*), section « Ce que le livre change chez nous » ✅
+- [x] **Etre et Temps** ✅ ENRICHIE (54 l.) — citation § 41 vérifiée ✅
+- [x] **Empire** ✅ ENRICHIE (41→50+ l.)
 
-### Phase 2 — Concepts manquants
-- [ ] **Pouvoir** → lien avec Foucault, Hardt & Negri, Empire
-- [ ] **Nature** → lien avec Aristote, Spinoza, critique moderne
+### Phase 2 — Concepts manquants ✅ **FAITE (2026-10-16)**
+- [x] **Pouvoir** → Foucault ✔ (déjà là), **Hardt & Negri + Empire ajoutés** (section « le pouvoir comme Empire ») ; retour posé dans `Hardt_et_Negri.md`
+- [x] **Nature** → **Aristote** (lien + la *physis* contre la *technè*) et **Spinoza** (*Deus sive Natura*, *natura naturans/naturata*) ajoutés ; retours posés dans `Aristote.md` et `Spinoza.md`
 
 ### Phase 3 — Vérification systématique des citations P1 ✅ **FAITE (2026-10-14)**
 - [x] Baudelaire, Kant, Heidegger, Platon, Rimbaud, Augustin — 8 citations/biographies ✅✅, 2 ❌→✅ corrigées
@@ -126,4 +125,4 @@
 
 ---
 
-*Dernière mise à jour : 2026-10-14 — passe P1 terminée, 2 corrections factuelles (Mallarmé, Baudelaire)
+*Dernière mise à jour : 2026-10-16 — passes P1, P2, P3 terminées ; phases 1-2 soldées ; plus aucun item en suspens

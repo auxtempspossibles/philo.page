@@ -5,7 +5,22 @@
 - **Naissance :** ~334 av. J.-C., Kition (Chypre) — cité phénicienne et grecque, port prospère du commerce méditerranéen.
 - **Décès :** ~262 av. J.-C., Athènes (Grèce).
 - **Contexte historique :** Début de la période hellénistique. Après la mort d'Alexandre (323) et d'Aristote (322), la cité-État athénienne perd son autorité politique mais reste le centre intellectuel du monde grec. Les nouvelles écoles cherchent moins à définir l'être qu'à guérir l'âme.
-- **Formation / Parcours :** Zénon arrive à Athènes vers l'âge de 22 ans comme marchand, probablement négociant en pourpre ou en laine. Selon la tradition rapportée par Diogène Laërce (VII.2-4), il fait naufrage au Pirée vers 312 av. J.-C., transportant une cargaison de peinture — ce qui n'est pas sans symbolisme pour un futur penseur de l'ordre cosmique. Débarqué sans fortune, il entre dans une librairie et lit le *Mémorables* (Apophthegmata) de Xénophon, où il découvre la figure de Socrate. Le libraire lui conseille de suivre le philosophe cynique **Cratès de Thèbes**, qui passe justement devant la boutique. Zénon devient son disciple, puis étudie aussi avec les dialecticiens **Philón d'Elis** et **Stilpón de Mégare**. Vers 300 av. J.-C., il commence à enseigner dans la *Stoa Poikilè* (Portique peint), une galerie monumentale du marché d'Athènes décorée de peintures de la bataille de Marathon. De ce lieu vient le nom de **stoïciens**. Il y enseigne gratuitement pendant une quarantaine d'années, attire des disciples de tout le bassin méditerranéen — Cléanthe de Soles, Ariston de Chios, Hégésias de Cyrène — et meurt à Athènes vers 262 av. J.-C., à l'âge d'environ 72 ans. Selon Diogène Laërce, il se serait suicidé en se strangulant après une chute de pied, ou par refus de s'alimenter face à la maladie.
+- **Formation / Parcours :** Zénon arrive à Athènes vers l'âge de 22 ans comme marchand, négociant en
+  pourpre (la teinture de luxe). Selon la tradition rapportée par Diogène Laërce (VII.3), il amenait
+  de Phénicie un **chargement de pourpre** — la teinture de murex, non de la « peinture », avec
+  laquelle les anthologies la confondent parfois — quand il fit naufrage près du Pirée, âgé alors
+  d'une trentaine d'années ; une autre version dit qu'il ne se donna à la philosophie qu'après
+  avoir **vendu sa cargaison** (VII.5). Naufragé et ruiné, il entre dans une librairie et lit le
+  *Mémorables* (Apophthegmata) de Xénophon, où il découvre la figure de Socrate. Le libraire lui
+  conseille de suivre le philosophe cynique **Cratès de Thèbes**, qui passe justement devant la
+  boutique. Zénon devient son disciple, puis étudie aussi avec les dialecticiens **Philón d'Elis**
+  et **Stilpón de Mégare**. Vers 300 av. J.-C., il commence à enseigner dans la *Stoa Poikilè*
+  (Portique peint), une galerie monumentale du marché d'Athènes décorée de peintures de la
+  bataille de Marathon. De ce lieu vient le nom de **stoïciens**. Il y enseigne gratuitement
+  pendant une quarantaine d'années, attire des disciples de tout le bassin méditerranéen —
+  Cléanthe de Soles, Ariston de Chios, Hégésias de Cyrène — et meurt à Athènes vers 262 av.
+  J.-C., à l'âge d'environ 72 ans. Selon Diogène Laërce, il se serait suicidé en se strangulant
+  après une chute de pied, ou par refus de s'alimenter face à la maladie.
 - **Portrait moral :** Vertueux, austère mais non provocateur, Zénon incarne le stoïcisme comme un cynisme « domestiqué » : la même rigueur éthique, sans le scandale. On le décrit comme sobre, patient, d'une grande force physique et d'une modestie telle qu'il refusait d'être appelé philosophe.
 
 ## Œuvres majeures
@@ -93,7 +108,7 @@ Le concept d'**oikeiôsis** est peut-être son apport le plus fécond : il fonde
 
 Dans la filiation cynique **Antisthène → Diogène → Cratès → Zénon → Cléanthe → Chrysippe**, Zénon occupe le point de bascule : il arrache le cynisme de la rue pour le mettre au cœur de la cité, sans pour autant le trahir. Le stoïcisme sera, pendant cinq siècles, la doctrine éthique dominante du monde antique.
 
-L'image du naufrage au Pirée est devenue un mythe fondateur de la philosophie occidentale : la perte matérielle totale devient l'occasion d'une conversion intellectuelle. Zénon ne regrette pas sa fortune engloutie : « Vous faites bien, Fortune, de me pousser à la philosophie », aurait-il dit. La catastrophe comme commencement : c'est le geste inaugural du stoïcisme.
+L'image du naufrage au Pirée est devenue un mythe fondateur de la philosophie occidentale : la perte matérielle totale devient l'occasion d'une conversion intellectuelle. Zénon ne regrette pas sa fortune engloutie — la tradition lui prête la formule : « Bénie soit la fortune qui me pousse à la philosophie ! » (Diogène Laërce, VII.5, trad. Zévort), et son mot sur ses années d'études dispersées : « Le naufrage m'a conduit au port. » La catastrophe comme commencement : c'est le geste inaugural du stoïcisme.
 
 ---
 *Créée le : 2025-07-25*

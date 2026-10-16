@@ -55,6 +55,23 @@ relations de force qui traverse les corps :
 - enfin la **gouvernementalité** : gouverner, c'est diriger des conduites par des savoirs
   (statistique, police, économie) — la raison d'État devient une rationalité avant d'être un droit.
 
+## Hardt & Negri : le pouvoir comme Empire
+
+[[C_Philosophes/Hardt_et_Negri|Hardt et Negri]] prolongent explicitement Foucault : le
+**biopouvoir** passe à l'échelle globale. Non pas un État-monde, mais un **Empire** —
+appareil décentré, sans territoire clairement identifiable, qui combine souverainetés
+économiques (multinationales, marchés), politiques (ONU, traités) et techniques (réseaux,
+contrôle des flux). Voir [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire]].
+
+- le pouvoir-empire est **immanent** à la production elle-même : il ne s'impose pas de
+  l'extérieur, il organise la coopération des corps et des esprits (travail immatériel,
+  communication, affect) ;
+- son contre-pouvoir est la **multitude** : non le peuple-unité du contrat, mais la pluralité
+  des singularités coopérant pour interrompre et contourner l'Empire — le
+  [[E_Concepts/Psychopouvoir/Psychopouvoir|psychopouvoir]] a ici son antithèse ;
+- la grammaire reste arendtienne (le pouvoir comme action concertée) mais à l'échelle du
+  réseau mondial : ni État mondial, ni anarchie — une guerre des relations.
+
 ## Les deux grammaires, aujourd'hui
 
 | | Pouvoir-**chose** | Pouvoir-**relation** |
@@ -78,4 +95,4 @@ grammaire-là.
 
 ---
 *Créée le : 2026-10-12 (dette PLAN §5 — « concept à créer », nommé dans `06_Xxe_Siecle/periode.md`)*
-*Sources : Arendt, *Du mensonge à la violence* (1971) ; Foucault, *Surveiller et punir* (1975), *Histoire de la sexualité I* (1976), cours au Collège de France ; Bodin, *Six Livres de la République* (1576) ; Hobbes, *Léviathan* (1651) ; Montesquieu, *L'Esprit des lois* (1748).*
+*Sources : Arendt, *Du mensonge à la violence* (1971) ; Foucault, *Surveiller et punir* (1975), *Histoire de la sexualité I* (1976), cours au Collège de France ; Hardt & Negri, *Empire* (2000) ; Bodin, *Six Livres de la République* (1576) ; Hobbes, *Léviathan* (1651) ; Montesquieu, *L'Esprit des lois* (1748).*
