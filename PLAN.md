@@ -305,7 +305,7 @@ L'objectif n'est plus de couvrir, c'est de **monter en qualité** sur un cœur d
 **A1 — Les quatre œuvres piliers** (bi / 1)
 - `Republique_Platon` (52 → 85+) : reconstituer le plan argumentatif des Livres I–X, citations (473c-d, 515a, 338c) vérifiées, lecteurs récents (Popper, Castoriadis).
 - `Critique_Raison_Pure_Kant` (50 → 85+) : Esthétique + Analytique + dialectique ; citations édition (tr. Barni / Delbos).
-- `Ethique_Spinoza` (49 → 75+) : l'ordre géométrique, `Deus sive Natura`, parallelisme l'esprit et le corps, les affects.
+- `Ethique_Spinoza` (49 → 75+) : l'ordre géométrique, `Deus sive Natura`, parallélisme l'esprit et le corps, les affects.
 - `Etre_Temps_Heidegger` (55 → 80+) : De la question de l'être → l'analytique existentiale ; care, être-pour-la-mort, temporalité, chap. 29 §37.
 - **Retours :** thinker + période + concepts liés ; citations à confirmer par une passe web si on en ajoute.
 - Gate de sortie : verify_links vert + bidirectionnel sur `D_Oeuvres` pour ces 4.
@@ -345,7 +345,7 @@ L'objectif n'est plus de couvrir, c'est de **monter en qualité** sur un cœur d
 
 - On ne relit pas tout : la section 6 reste la règle — pas de batch massif.
 - On corrige d'abord l'accessibilité plutôt que la couverture des nouveaux courants.
-- On n'ajoute pas de nouvelles fiches thinkes ou oeuvres sauf pour fermer un lien cassé.
+- On n'ajoute pas de nouvelles fiches thinkers ou oeuvres sauf pour fermer un lien cassé.
 - On ne re-monte pas monétisation avant le lancement publié ; sinon la suite devient désordonnée.
 - On garde un **critique de pilotage** : tout item sous seuil est un choix explicite tolérable s'il n'est cité que ≤ 4 fois et non fondamental.
 
