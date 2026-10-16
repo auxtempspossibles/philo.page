@@ -33,12 +33,12 @@
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Charles_Baudelaire|Baudelaire]]** → Baudelaire traducteur et héritier de l'esthétique poétique de Poe (« frère de génie »).
 - **Influence · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → Verlaine apprend l'anglais pour lire Poe dans le texte ; « seul peut-être… à connaître à fond Poe » (*Poètes maudits*, 1884).
-- **Influence · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → traduction du *Corbeau* (1875, illustrée par Manet), « sur les traces de Baudelaire ».
+- **Influence · [[C_Philosophes/Stephane_Mallarme|Mallarmé]]** → traduction du *Corbeau* (1875, illustrée par Manet), « sur les traces de Baudelaire ».
 - **Influence · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]]** → Rimbaud écrit « Nargue aux inconscients, qui ergotent » (*Lettre du voyant*) ; en amont, l'exigence d'un travail conscient du vers et la *Philosophy of Composition* (1846) lui parviennent **via Baudelaire** : héritier de la réception française de Poe, pas sa source.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
-- **Discipline** → [[B_Disciplines/Littérature/Littérature|Littérature]]
+- **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]
 
 ---
 *Créée le : 2026-10-14*

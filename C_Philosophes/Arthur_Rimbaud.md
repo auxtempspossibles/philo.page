@@ -33,19 +33,19 @@
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Charles_Baudelaire|Baudelaire]]** → héritier du poète maudit et des états limites ; l'alchimie du verbe prolonge « Tu m'as donné ta boue… ».
-- **Filiation · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → Rimbaud envoie ses poèmes à Mallarmé (1871) ; Verlaine le révèle plus tard aux *Poètes maudits* (1884) et au cercle symboliste.
+- **Filiation · [[C_Philosophes/Stephane_Mallarme|Mallarmé]]** → Rimbaud envoie ses poèmes à Mallarmé (1871) ; Verlaine le révèle plus tard aux *Poètes maudits* (1884) et au cercle symboliste.
 - **Relation complexe · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → liaison tumultueuse, influence réciproque.
 - **Héritage · [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]]** → le « The Philosophy of Composition » de Poe (1846) nourrit en amont l'exigence d'un travail conscient du vers ; lu **via Baudelaire** — réception française de Poe dont Rimbaud est l'héritier, pas la source.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
-- **Discipline** → [[B_Disciplines/Littérature/Littérature|Littérature]]
+- **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]
 
 ## Concepts associés
 - **Beauté** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]
-- **Rêve** → [[E_Concepts/Rêve/Rêve|Rêve]] (à créer)
-- **Inconscient** → [[E_Concepts/Inconscient/Inconscient|Inconscient]] (à créer)
+- **Rêve** → [[E_Concepts/Reve/Reve|Rêve]]
+- **Inconscient** → [[E_Concepts/Inconscient/Inconscient|Inconscient]]
 
 ---
 *Créée le : 2026-10-14 (Symbolisme)*

@@ -38,7 +38,7 @@
   - ✅ **Vérifié** — 20 oct. 1854 Charleville, 10 nov. 1891 Marseille, 37 ans (Britannica, Wikipedia FR, BnF).
 
 - [x] **Mallarmé** — Naissance 1842, Décès 1898, Valvins
-  - ❌→✅ **CORRIGÉ** — mort le **9** septembre 1898 (non 2) à Valvins (Wikipedia FR, Bpi/BnF). Fiche `Stéphane_Mallarmé.md` corrigée.
+  - ❌→✅ **CORRIGÉ** — mort le **9** septembre 1898 (non 2) à Valvins (Wikipedia FR, Bpi/BnF). Fiche `Stephane_Mallarme.md` corrigée.
 
 ---
 

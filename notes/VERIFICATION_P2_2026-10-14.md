@@ -46,7 +46,7 @@
 ## Actions prises (fiches modifiées ce lot)
 1. `C_Philosophes/Edgar_Allan_Poe.md` — anachronisme Influences corrigé, titres/années exacts, Dupin/« Mise en papier », période XIXe.
 2. `C_Philosophes/Charles_Baudelaire.md` — Influences corrigées (sources réelles), période XIXe, lien Poe enrichi.
-3. `C_Philosophes/Stéphane_Mallarmé.md` — dates *Coup de dés*/*Corbeau*, citation vérifiée *Sur Edgar Poe*, lecteur de Hegel, lien Verlaine/Moréas, période XIXe.
+3. `C_Philosophes/Stephane_Mallarme.md` — dates *Coup de dés*/*Corbeau*, citation vérifiée *Sur Edgar Poe*, lecteur de Hegel, lien Verlaine/Moréas, période XIXe.
 4. `C_Philosophes/Paul_Verlaine.md` — « balle » (pas duel), Commune, *Art poétique* exact, Poe ajouté (source attestée), période XIXe.
 5. `C_Philosophes/Arthur_Rimbaud.md` — *Illuminations* 1886, Abyssinie/Aden, Verhaeren retiré, rock dégradé, voyant 13/15 mai 1871 exact, Mallarmé ajouté, période XIXe.
 6. `C_Philosophes/Jean_Moreas.md` — citation du Manifeste authentifiée, CJK nettoyé, école romane, co-filiation Baudelaire, période XIXe.

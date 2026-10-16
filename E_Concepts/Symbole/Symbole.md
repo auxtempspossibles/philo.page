@@ -11,7 +11,7 @@ Le symbole n'est pas une simple métaphore ou un code convenu. C'est un **pont**
 - **Rimbaud** — le voyant qui accède au knowing par la déraison des sens.
 
 ## Voir aussi
-- Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] · [[E_Concepts/Mystère/Mystère|Mystère]]
+- Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] · [[E_Concepts/Mystere/Mystere|Mystère]]
 - Courant : [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
 
 ---

@@ -30,13 +30,13 @@
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Charles_Baudelaire|Baudelaire]]** → le *Manifeste* (1886) sacre Baudelaire, avec Mallarmé et Verlaine, comme l'un des trois maîtres du mouvement.
-- **Collaboration · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → le *Manifeste* passe sous son autorité, figure centrale du mouvement.
+- **Collaboration · [[C_Philosophes/Stephane_Mallarme|Mallarmé]]** → le *Manifeste* passe sous son autorité, figure centrale du mouvement.
 - **Collaboration · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → figure majeure du même mouvement.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
-- **Discipline** → [[B_Disciplines/Littérature/Littérature|Littérature]]
+- **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]
 
 ## Concepts associés
 - **Symbole** → [[E_Concepts/Symbole/Symbole|Symbole]] (à créer)

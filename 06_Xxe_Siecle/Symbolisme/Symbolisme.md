@@ -50,10 +50,10 @@ Le symbolisme émerge vers 1880-1890 en réaction au naturalisme et au positivis
 
 ## Voir aussi
 
-- Auteurs : [[C_Philosophes/Charles_Baudelaire|Baudelaire]] · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]] · [[C_Philosophes/Paul_Verlaine|Verlaine]] · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]] · [[C_Philosophes/Jean_Moreas|Jean Moréas]] (manifeste symboliste, 1886)
+- Auteurs : [[C_Philosophes/Charles_Baudelaire|Baudelaire]] · [[C_Philosophes/Stephane_Mallarme|Mallarmé]] · [[C_Philosophes/Paul_Verlaine|Verlaine]] · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]] · [[C_Philosophes/Jean_Moreas|Jean Moréas]] (manifeste symboliste, 1886)
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] (héritier en partie)
-- Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] · [[E_Concepts/Symbole/Symbole|Symbole]] · [[E_Concepts/Rêve/Rêve|Rêve]] · [[E_Concepts/Mystère/Mystère|Mystère]]
-- Disciplines : [[B_Disciplines/Littérature/Littérature|Littérature]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+- Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] · [[E_Concepts/Symbole/Symbole|Symbole]] · [[E_Concepts/Reve/Reve|Rêve]] · [[E_Concepts/Mystere/Mystere|Mystère]]
+- Disciplines : [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
 
 ---
 *Créée le : 2026-10-14 (Lot 4 suite — Symbolisme)*

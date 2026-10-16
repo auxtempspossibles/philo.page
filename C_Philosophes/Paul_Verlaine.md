@@ -40,7 +40,7 @@
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
-- **Discipline** → [[B_Disciplines/Littérature/Littérature|Littérature]]
+- **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]
 
 ## Concepts associés
 - **Beauté** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]

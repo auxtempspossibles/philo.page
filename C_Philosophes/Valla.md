@@ -54,8 +54,8 @@
 - **Continuité · [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]]** → Bruni, son maître florentin, a transmis le modèle cicéronien de la prose humaniste et de la traduction philologique.
 - **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin]]** → Valla puise chez Augustin la théologie de la grâce et de la volonté, qu'il articule avec sa propre défense de la liberté.
 - **Continuité · [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole]]** → Pico prolonge l'humanisme vallien vers la synthèse philosophique et la dignité de l'homme ; Valla reste plus philologue et polémiste.
-- **Continuité · [[C_Philosophes/Guillaume_Budé|Guillaume Budé]]** → Budé importe la philologie humaniste en France et reprend le combat vallien pour la pureté du latin et la critique des juristes.
-- **Opposition · [[C_Philosophes/Pierre_de_la_Ramée|Pierre de la Ramée]]** → Ramée prolonge la critique de la logique aristotélicienne, mais avec un souci systématique et pédagogique que Valla, volontiers oratoire et sarcastique, aurait sans doute trouvé trop scolaire.
+- **Continuité · [[C_Philosophes/Guillaume_Bude|Guillaume Budé]]** → Budé importe la philologie humaniste en France et reprend le combat vallien pour la pureté du latin et la critique des juristes.
+- **Opposition · [[C_Philosophes/Pierre_de_la_Ramee|Pierre de la Ramée]]** → Ramée prolonge la critique de la logique aristotélicienne, mais avec un souci systématique et pédagogique que Valla, volontiers oratoire et sarcastique, aurait sans doute trouvé trop scolaire.
 - **Influence · [[C_Philosophes/Epicure|Épicure]]** → Valla est l'un des premiers humanistes chrétiens à réhabiliter le plaisir comme bien souverain, en le réinterprétant dans une perspective chrétienne.
 
 - **Période** → [[03_Renaissance/periode|Renaissance]].

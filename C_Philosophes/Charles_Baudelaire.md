@@ -35,7 +35,7 @@
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]]** → Baudelaire traducteur et héritier de l'esthétique poétique de Poe (il se dit son « frère de génie ») ; Verlaine le proclamera « seul peut-être… à connaître à fond Poe » (*Les Poètes maudits*, 1884).
-- **Filiation · [[C_Philosophes/Stéphane_Mallarmé|Mallarmé]]** → le symbolisme naît de la théorie des correspondances baudelairiennes ; Mallarmé marchera « sur les traces de Baudelaire » comme traducteur de Poe.
+- **Filiation · [[C_Philosophes/Stephane_Mallarme|Mallarmé]]** → le symbolisme naît de la théorie des correspondances baudelairiennes ; Mallarmé marchera « sur les traces de Baudelaire » comme traducteur de Poe.
 - **Postérité · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → mis au premier rang des *Poètes maudits* (1884) ; Baudelaire est la source du vers musical et du spleen verlainien.
 - **Continuité · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]]** → le poète voyant, la dérive des sens, l'exploration des états limites ; « Tu m'as donné ta boue… » travaille chez Rimbaud l'alchimie du verbe.
 - **Admiration · [[C_Philosophes/Jean_Moreas|Moréas]]** → le *Manifeste* de 1886 sacre Baudelaire (avec Mallarmé et Verlaine) comme l'un des trois maîtres du symbolisme.
@@ -43,7 +43,7 @@
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
-- **Discipline** → [[B_Disciplines/Littérature/Littérature|Littérature]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+- **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
 
 ## Concepts associés
 - **Beauté** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]
@@ -52,3 +52,5 @@
 
 ---
 *Créée le : 2026-10-14 (Symbolisme)*
+- **Rêve** → [[E_Concepts/Reve/Reve|Rêve]] — le rêve comme accès à l'idéal et comme évasion.
+

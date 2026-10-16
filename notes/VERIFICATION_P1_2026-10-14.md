@@ -44,6 +44,6 @@ Aucune condamnation aux travaux forcés. Réalité : **amende de 300 F (réduite
 Non rencontré tel quel dans les fiches (la fiche `Symbolisme.md` ancre le mouvement sur le manifeste de Moréas, 1886 — exact). L'antériorité de termes/concepts allemands et américains (Lind, 1886, *Atlantic Monthly*) mérite une note de nuance — à traiter avec le lot P2.
 
 ## Actions prises
-1. `C_Philosophes/Stéphane_Mallarmé.md` : date de décès 2 → **9 septembre 1898**.
+1. `C_Philosophes/Stephane_Mallarme.md` : date de décès 2 → **9 septembre 1898**.
 2. `C_Philosophes/Charles_Baudelaire.md` : « travaux forcés pour dettes » → **amende (1857) + tutelle (1851)**.
 3. `VERIFICATION_TODO.md` : items P1 passés en ✅/❌→✅ avec sources ; item P3 Baudelaire corrigé.
