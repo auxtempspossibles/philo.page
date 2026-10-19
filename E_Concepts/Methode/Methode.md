@@ -16,10 +16,32 @@ scolastiques.
 - **Renaissance** — [[C_Philosophes/Francis_Bacon\|Francis Bacon]] : le *Novum Organum* (1620) propose l'induction — partir des faits, expurger les « idoles » de l'esprit, monter graduellement des expériences aux axiomes. [[C_Philosophes/Pierre_de_la_Ramee\|Pierre de la Ramée]] : méthode comme disposition ordonnée du savoir, contre Aristote.
 - **Modernité** — [[C_Philosophes/Descartes\|Descartes]] : le *Discours de la méthode* (1637) fixe quatre règles — évidence, analyse, synthèse, dénombrement ; le doute méthodique est le chemin vers la certitude première. La méthode est commune à toutes les sciences car « bon sens » est la chose du monde la mieux partagée.
 
+## Les familles de méthode
+
+- **Déduction** — partir de principes premiers et en tirer les conséquences (Aristote, Descartes, Spinoza et sa méthode « géométrique »).
+- **Induction** — partir des faits pour remonter aux lois (Bacon, Mill, les sciences expérimentales).
+- **Hypothético-déduction** — proposer une hypothèse, en tirer des conséquences testables, la confronter à l'expérience (Duhem, Poincaré, Popper).
+- **Dialectique** — suivre le mouvement de la contradiction (Hegel, Marx), non l'ordre linéaire des raisons.
+- **Généalogie** — reconstruire l'origine et la fonction d'une pratique ou d'une valeur (Nietzsche, Foucault).
+- **Phénoménologie** — décrire l'expérience telle qu'elle se donne, après épochè des préjugés (Husserl, Merleau-Ponty).
+
+## Débats
+
+- **Unité ou pluralisme des méthodes ?** — Descartes rêve d'une méthode unique pour toutes les sciences ; Aristote oppose la précision possible selon les objets, et la *phronesis* ne se réduit pas à une règle.
+- **Découverte et justification** — Reichenbach sépare le contexte de la découverte (psychologie, histoire) et le contexte de la justification (logique) ; les études sociales des sciences contestent cette coupure.
+- **Méthode et rupture** — Bachelard parle de « rupture épistémologique » : la science ne prolonge pas le sens commun, elle le corrige. La méthode n'est pas seulement un ensemble de règles, c'est une politique du savoir.
+- **Méthode et machines** — les algorithmes sont des méthodes formalisées ; la question de leur validité (biais, opacité, généralisation) prolonge les débats classiques sur la preuve et l'induction.
+
+## Pourquoi ce concept compte
+
+- **La méthode est une éthique du savoir** — elle impose de rendre ses raisons, de distinguer ce qu'on sait de ce qu'on croit, et de rendre la recherche reproductible.
+- **Méthode et pouvoir** — imposer une méthode, c'est décider de ce qui compte comme preuve ; les controverses scientifiques sont aussi des conflits sur les méthodes légitimes.
+- **Méthode et transmission** — une méthode est ce qui rend une découverte enseignable : elle transforme un résultat singulier en procédure partageable.
+
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Observation/Observation\|Observation]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
-- Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Francis_Bacon\|Francis Bacon]]
+- Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Francis_Bacon\|Francis Bacon]] · [[C_Philosophes/Aristote\|Aristote]]
 - Disciplines : [[B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
 
 ---

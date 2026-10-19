@@ -12,9 +12,30 @@
 - Arrière-plan : Condorcet, le progrès indéfini (via Comte).
 - Doutes internes : [[C_Philosophes/Schopenhauer\|Schopenhauer]] (pessimisme : le pendule souffrance–ennui) ; la dialectique (le progrès par la **lutte**, non linéaire).
 
-## Autres périodes (à compléter)
+## Les Lumières : le progrès comme programme
 
-- **Lumières** — le progrès comme dogme (cf. checklist `04_Modernite`) : à développer.
+- **Turgot, Condorcet** — l'histoire comme marche vers la perfectibilité indéfinie ; Condorcet écrit l'*Esquisse d'un tableau historique des progrès de l'esprit humain* (1795) en pleine Révolution.
+- **Kant** — « Qu'est-ce que les Lumières ? » (1784) : le progrès est celui de la raison publique, non des mœurs ; l'histoire a un plan caché, celui de la liberté.
+- **Hegel** — le progrès est la conscience croissante de la liberté ; il n'est pas linéaire mais dialectique, et il passe par la guerre et le travail.
+
+## Le XXe siècle : le doute
+
+- **Adorno et Horkheimer** — *Dialectique de la raison* (1947) : la raison qui devait libérer produit la domination ; le progrès technique peut être régression morale.
+- **Benjamin** — l'« ange de l'histoire » regarde les ruines du progrès ; la catastrophe est le continuum de l'histoire.
+- **Foucault, Bauman** — le progrès comme discipline, contrôle et précarisation ; la modernité produit ses propres exclus.
+- **Anthropocène et décroissance** — le progrès matériel rencontre les limites planétaires ; la question devient celle d'un progrès soutenable ou d'une sortie du progressisme.
+
+## Généalogie rapide de l'idée
+
+- **Antiquité** — les cycles (Hésiode, Polybe) plutôt que la ligne ; l'idée de progrès indéfini est étrangère à la pensée grecque classique.
+- **Renaissance et XVIIe siècle** — la « querelle des Anciens et des Modernes » (Perrault, Fontenelle) : les modernes peuvent dépasser les anciens.
+- **XVIIIe siècle** — le progrès devient une philosophie de l'histoire (Turgot, Condorcet, Kant) ; il est lié aux Lumières et à la Révolution.
+
+## Pourquoi ce concept compte
+
+- **Un diagnostic du présent** — les débats sur l'IA, le climat et les inégalités sont des débats sur le progrès : qui en bénéficie, à quel coût, et peut-on l'orienter ?
+- **Une catégorie politique** — promettre le progrès, c'est légitimer des sacrifices présents ; le contester, c'est ouvrir d'autres avenirs.
+- **Un piège téléologique** — lire le passé comme une préparation du présent efface les alternatives qui ont été perdues ; l'historien doit rendre visibles les bifurcations.
 
 ## Voir aussi
 

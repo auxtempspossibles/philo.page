@@ -78,7 +78,9 @@
 
 ## Concepts associés
 
-- **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — les quatre causes.- **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] — l'éthique des vertus et l'eudaimonia.
+- **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — les quatre causes.
+- **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] — l'éthique des vertus et l'eudaimonia.
+- **Méthode** → [[E_Concepts/Methode/Methode|Méthode]] — la logique comme *organon* : la méthode démonstrative des *Seconds Analytiques*.
 - **Forme** → [[E_Concepts/Forme/Forme|Forme]] — la forme et l'acte contre le matérialisme pur.
 - **Idée** → [[E_Concepts/Idee/Idee|Idée]] — l'imitation du vivant par la nature (contre les Formes séparées).
 - **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — la matière comme puissance recevant la forme.

@@ -70,6 +70,7 @@
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]] — le visage ne parle pas des mots : il commande ; le dire (l'ouverture) précède le dit (le contenu).
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité ne se mesure pas à la cohérence d'un système mais à la **justice faite à l'autre**.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté n'est pas souveraine : elle est mise en question d'abord par autrui ; la responsabilité précède la liberté.
+- **Bien** → [[E_Concepts/Bien/Bien|Bien]] — le bien au-delà de l'être : la bonté du face-à-face excède l'ontologie et la totalité.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[A_Grege_Traditions/Hebraique/periode|Tradition Hébraïque]].

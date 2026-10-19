@@ -23,6 +23,19 @@ Le XIXe déplace la question de « qu'est-ce que l'homme ? » vers « **qu'est-c
 - **Lumières** — Condorcet, le progrès indéfini (arrière-plan de Comte, pas encore de fiche) : à développer.
 - **XXe siècle** — l'École des Annales (Febvre, Bloch), héritiers critiques de Taine : à développer.
 
+## Le problème
+
+- **Science ou récit ?** — l'histoire explique-t-elle par des causes (structures, intérêts) ou comprend-elle des significations (Verstehen, herméneutique) ?
+- **Historicisme** — tout phénomène humain est-il relatif à son époque ? La question engage la vérité des normes et des droits.
+- **Contingence** — l'histoire est faite de bifurcations, de hasards et de défaites ; la téléologie (progrès, fin de l'histoire) efface cette contingence.
+- **Histoire et présent** — toute histoire est écrite depuis un présent ; le « présentisme » (Hartog) et les usages politiques du passé en font un enjeu de mémoire.
+
+## Débats
+
+- **Le sens de l'histoire** — Hegel et Marx donnent un sens ; Popper et les historiens critiques refusent les lois historiques. Fukuyama a relancé la question de la « fin de l'histoire » après 1989.
+- **Histoire globale et eurocentrisme** — l'histoire mondiale ne peut plus être le récit de l'Europe ; les connexions, les empires et les circulations déplacent le regard.
+- **Histoire et vérité** — négationnisme, fake news et récits concurrents : l'histoire est un savoir faillible, mais elle a des méthodes et des preuves.
+
 ## Voir aussi
 
 - Courants : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]] · [[05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
