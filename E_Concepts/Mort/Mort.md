@@ -13,7 +13,7 @@ La **mort** n'est pas simplement un événement biologique. C'est une catégorie
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Epicure|Épicure]] · [[C_Philosophes/Kierkegaard|Kierkegaard]]
+- Penseurs : [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Epicure|Épicure]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]
 - Concepts : [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Liberte/Liberte|Liberté]]
 
 ---

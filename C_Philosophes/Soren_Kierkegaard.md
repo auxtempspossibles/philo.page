@@ -63,6 +63,7 @@
 - **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → contemporains et miroirs inversés : après la mort de Dieu, quelle réponse ?
 - **Continuité · [[C_Philosophes/Socrate|Socrate]]** → l'ironie et la maïeutique, sources de sa première œuvre.
 - **Continuité · [[C_Philosophes/Heidegger|Heidegger]]** → l'angoisse et l'existence jetée reprennent, en la sécularisant, l'analytique kierkegaardienne du sujet.
+- **Continuité · [[C_Philosophes/Jules_Lequier|Jules Lequier]]** → contemporains sans se connaître : la vérité comme acte et comme risque, deux philosophies de l'existence contre les systèmes.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (postérité).
@@ -74,6 +75,7 @@
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]] — être le soi que l'on est, contre le désespoir et la foule.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme possibilité angoissante et comme choix incessant.
 - **Vérite** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité comme subjectivité : celle que le sujet peut exister.
+- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort comme possibilité la plus propre, à assumer dans l'existence (écho de *Maladie mortelle*).
 
 ## Notes personnelles
 - Kierkegaard est le penseur de l'**existence singulière** : toute sa critique de Hegel tient dans l'idée qu'un système ne peut pas vivre à ma place.

@@ -58,7 +58,7 @@ La *Généalogie* est l'une des matrices de la pensée du soupçon : Foucault en
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]]
 - Concepts : [[E_Concepts/Ethique/Ethique|Éthique]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]]
 - Disciplines : [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
-- Postérité : [[C_Philosophes/Foucault|Foucault]] (généalogie du pouvoir) · [[C_Philosophes/Heidegger|Heidegger]] (lecture de Nietzsche)
+- Postérité : Foucault (généalogie du pouvoir) · Heidegger (lecture de Nietzsche)
 
 ---
 *Créée le : 2026-09-12 · Enrichie le : 2026-10-18 (Lot L3 — citation étrangère retirée, structure et thèses corrigées)*

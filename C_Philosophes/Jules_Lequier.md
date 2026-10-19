@@ -77,7 +77,7 @@
   Renouvier fait de Lequier le précurseur reconnu du néo-criticisme — la foi libre, la
   personne, la liberté comme acte. Sans Renouvier, Lequier n'existerait pas pour la
   postérité ; sans Lequier, le Renouvier de la *Logique* et de la croyance est incompréhensible.
-- **Continuité · [[C_Philosophes/Kierkegaard|Kierkegaard]]** → contemporains l'un de
+- **Continuité · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → contemporains l'un de
   l'autre sans se connaître : la vérité comme acte et comme risque (le saut) se retrouvent
   des deux côtés — deux philosophies de l'existence contre les systèmes.
 - **Continuité · [[C_Philosophes/Bergson|Bergson]]** → la liberté comme création
