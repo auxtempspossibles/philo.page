@@ -20,9 +20,29 @@ La vérité est la propriété d'une proposition, d'une croyance ou d'une connai
 - **XXe siècle** — [[C_Philosophes/Wittgenstein\|Wittgenstein]] : les propositions sont vraies quand elles correspondent aux faits (logique picturale). Plus tard : le sens est l'usage dans un jeu linguistique. [[C_Philosophes/Heidegger\|Heidegger]] : la vérité est l'alétheia, le dévoilement de l'être.
 - **Après la vérité-proposition** — [[C_Philosophes/Levinas\|Levinas]] : la vérité ne se mesure pas à la cohérence d'un système mais à la **justice faite à l'autre** — la pensée juste précède la pensée vraie ; [[C_Philosophes/Buber\|Buber]] : la relation de Tu précède l'attitude de connaissance et son objectivation.
 
+## Les théories, précisées
+
+- **Correspondance** — la vérité est une relation entre une proposition et un fait (Aristote, Moore, Russell). Difficulté : comment vérifier la relation elle-même ?
+- **Cohérence** — une proposition est vraie si elle appartient à un système cohérent (Bradley, Blanshard). Difficulté : un système cohérent peut être entièrement faux.
+- **Pragmatique** — est vrai ce qui réussit pratiquement (James, Dewey). Difficulté : le succès n'est pas la vérité — une croyance fausse peut réussir.
+- **Déflationniste** — « vrai » n'est pas une propriété réelle : dire « p est vrai » revient à dire p (Ramsey, Tarski, Quine). La vérité est un opérateur, non un prédicat substantiel.
+
+## Le problème
+
+- **Vérité et justification** — une croyance justifiée peut être fausse : la vérité n'est pas la justification. Le réalisme affirme que la vérité dépasse nos preuves ; l'anti-réalisme la réduit à la vérifiabilité.
+- **Le paradoxe du menteur** — « cette phrase est fausse » : la vérité produit des paradoxes qui ont conduit Tarski à distinguer langage-objet et métalangage.
+- **Vérité et politique** — Arendt : le mensonge politique n'est pas une simple erreur, il attaque le monde commun ; la vérité factuelle est fragile parce qu'elle n'est pas nécessaire.
+- **Vérité et interprétation** — Nietzsche et les herméneutiques : il n'y a pas de faits, seulement des interprétations ? La formule est de Nietzsche (fragments posthumes), et elle ne signifie pas que tout se vaut.
+
+## Pourquoi ce concept compte
+
+- **Une norme d'enquête** — sans vérité, la science, le droit et le journalisme perdent leur critère de correction.
+- **La post-vérité** — le concept permet de distinguer le mensonge (intention de tromper), l'erreur (croyance fausse) et l'indifférence à la vérité.
+- **Un idéal régulateur** — même faillible, la vérité reste ce à quoi la recherche prétend ; y renoncer, c'est renoncer à corriger les erreurs.
+
 ## Voir aussi
 
-- Concepts : [[E_Concepts/Connaissance/Connaissance\|Connaissance]] · [[E_Concepts/Raison/Raison\|Raison]]
+- Concepts : [[E_Concepts/Connaissance/Connaissance\|Connaissance]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Post-verite/Post-verite\|Post-vérité]]
 - Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Heidegger\|Heidegger]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/Buber\|Buber]]
 
 ---

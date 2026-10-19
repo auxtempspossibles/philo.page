@@ -18,9 +18,28 @@ La connaissance est le rapport entre un sujet cognitif et un objet connu. Elle s
 - **Modernité** — [[C_Philosophes/Descartes\|Descartes]] : la connaissance certaine est fondée sur le « je pense » comme première certitude. Connaissance a priori par la raison pure. [[C_Philosophes/Hume\|Hume]] : la connaissance se réduit aux impressions et aux idées qui en dérivent. Il n'y a pas de connaissance a priori de rapports de choses. [[C_Philosophes/Kant\|Kant]] : la connaissance est la synthèse de l'intuition sensible et des catégories de l'entendement. « Les pensées sans contenu sont vides, les intuitions sans concepts sont aveugles. »
 - **XXe siècle** — [[C_Philosophes/Wittgenstein\|Wittgenstein]] : les limites de ma langue sont les limites de mon monde. La connaissance est jouée dans des jeux linguistiques.
 
+## Le problème de la définition
+
+- **Croyance vraie justifiée (JTB)** — la connaissance est traditionnellement définie comme une croyance vraie et justifiée (Platon, *Théétète*).
+- **Gettier (1963)** — deux contre-exemples montrent que la JTB ne suffit pas : une croyance vraie et justifiée peut être vraie par accident.
+- **Réponses** — ajouter une condition anti-accident, fonder la connaissance sur la fiabilité du processus (reliabilisme, Goldman) ou sur les vertus intellectuelles (Sosa, Zagzebski).
+
+## Les formes de connaissance
+
+- **A priori / a posteriori** — indépendante ou dépendante de l'expérience (Kant).
+- **Analytique / synthétique** — vérité par le sens ou par le monde ; Quine conteste la distinction (« Deux dogmes de l'empirisme », 1951).
+- **Savoir-faire / savoir que** — connaissance pratique (habileté) et connaissance propositionnelle (Ryle, *The Concept of Mind*, 1949).
+
+## Débats
+
+- **Scepticisme** — peut-on répondre au sceptique sans présupposer la connaissance ? Descartes par le cogito, Hume par le scepticisme modéré, Moore par le sens commun.
+- **Internalisme / externalisme** — la justification doit-elle être accessible au sujet ? L'externalisme accepte des facteurs non conscients, comme la fiabilité causale.
+- **Épistémologie sociale** — la connaissance dépend du témoignage, des institutions et des rapports de pouvoir ; l'injustice épistémique (Fricker) désigne le discrédit systématique de certains témoins.
+- **Connaissance et information** — à l'ère des moteurs de recherche et des IA, qu'est-ce qui distingue une information disponible d'une connaissance appropriée ?
+
 ## Voir aussi
 
-- Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Maieutique/Maieutique]]
+- Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Maieutique/Maieutique]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Observation/Observation\|Observation]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Hume\|Hume]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Wittgenstein\|Wittgenstein]]
 
 ---
