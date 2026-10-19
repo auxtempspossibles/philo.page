@@ -67,7 +67,7 @@
 
 ### Anecdotes et détails secondaires
 - [x] **Baudelaire** — condamné aux travaux forcés pour dettes
-  - ❌→✅ **FAUX, CORRIGÉ** — jamais de travaux forcés : **amende de 300 F réduite à 50 F** pour outrage à la morale publique (procès des *Fleurs du mal*, 1857) + **mise sous tutelle** en 1851 pour dissipation (Wikipedia FR, justice.gouv.fr, Wikisource/jugement). Fiche `Charles_Baudelaire.md` corrigée.
+  - ❌→✅ **FAUX, CORRIGÉ** — jamais de travaux forcés : **amende de 300 F réduite à 50 F** pour outrage à la morale publique (procès des *Fleurs du mal*, 1857) + **conseil judiciaire** (et non « mise sous tutelle ») prononcé le **21 septembre 1844** pour dissipation, avec pension de 200 F/mois (Wikipedia FR, justice.gouv.fr, Wikisource/jugement). Fiche `Charles_Baudelaire.md` corrigée le 2026-10-18 (la date de 1851 était erronée).
 
 - [x] **Rimbaud** — vie en Afrique, commerce d'armes
   - ✅ **Vérifié** — deux séjours en **Abyssinie** (Choa / Harar, sous Menelik ; 1880-81, 1884-88) ; **commerce dont armes** ; amputation de la jambe droite, mort à Marseille (Wikipedia FR, éd. Matarasso-Petitfils). La mention **Yémen/Aden** (≈1886) est conservée — passage avéré. Fiche `Arthur_Rimbaud.md` précisée.

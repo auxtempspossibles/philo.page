@@ -97,7 +97,7 @@ Le langage n'est pas seulement l'objet de la philosophie analytique : il devient
 
 ## IV — La philosophie politique et morale (1950–2000)
 
-> *« La liberté est la plus noble des biens terrestres. »* (Arendt)
+> *« La raison d'être de la politique est la liberté, et son champ d'expérience est l'action. »* (Arendt, *Qu'est-ce que la liberté ?*, dans *La Crise de la culture*)
 
 Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confrontée aux totalitarismes, à la guerre froide et aux mouvements de libération.
 

@@ -91,7 +91,7 @@ L'utilitarisme fait du **plaisir** (ou de l'absence de douleur) le critère mora
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **John Stuart Mill** | 1806–1873 | [C_Philosophes/John_Stuart_Mill.md](../C_Philosophes/John_Stuart_Mill) | *Utilitarisme* ; *De la liberté* ; *La servitude des femmes* ; qualité des plaisirs |
+| **John Stuart Mill** | 1806–1873 | [C_Philosophes/John_Stuart_Mill.md](../C_Philosophes/John_Stuart_Mill) | *Utilitarisme* ; *De la liberté* ; *De l'assujettissement des femmes* ; qualité des plaisirs |
 
 ## IV — Le matérialisme et le socialisme (1840–1900)
 

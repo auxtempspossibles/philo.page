@@ -38,12 +38,12 @@ Contexte complet vérifié dans [Wikisource — lettre du 13 mai 1871](https://f
 [Wikipedia FR](https://fr.wikipedia.org/wiki/St%C3%A9phane_Mallarm%C3%A9) · [Bpi/BnF : 09/09/1898 Valvins](https://catalogue.bpi.fr/fr/autorite/ark:/34201/aptfl0000256323). Fiche corrigée.
 
 ### ❌→✅ CORRIGÉ — Baudelaire « condamné aux travaux forcés pour dettes » : **FAUX**
-Aucune condamnation aux travaux forcés. Réalité : **amende de 300 F (réduite à 50 F)** pour *outrage à la morale publique* lors du procès des *Fleurs du mal* (1857), plus **mise sous tutelle** (curatelle) prononcée en 1851 pour dettes/dissipation — [Wikipedia FR](https://fr.wikipedia.org/wiki/Charles_Baudelaire) · [justice.gouv.fr, « Quand les fleurs faillirent faner »](https://www.justice.gouv.fr/actualites/actualite/quand-fleurs-faillirent-faner) · [Wikisource, jugement du procès](https://fr.wikisource.org/wiki/Le_Proc%C3%A8s_des_Fleurs_du_mal/Jugement). Fiche corrigée.
+Aucune condamnation aux travaux forcés. Réalité : **amende de 300 F (réduite à 50 F)** pour *outrage à la morale publique* lors du procès des *Fleurs du mal* (1857), plus **conseil judiciaire** prononcé le **21 septembre 1844** pour dettes/dissipation (la date de 1851 était erronée) — [Wikipedia FR](https://fr.wikipedia.org/wiki/Charles_Baudelaire) · [justice.gouv.fr, « Quand les fleurs faillirent faner »](https://www.justice.gouv.fr/actualites/actualite/quand-fleurs-faillirent-faner) · [Wikisource, jugement du procès](https://fr.wikisource.org/wiki/Le_Proc%C3%A8s_des_Fleurs_du_mal/Jugement). Fiche corrigée.
 
 ### ⚠️ À vérifier (reporté, P2) — « Le symbolisme naît en France »
 Non rencontré tel quel dans les fiches (la fiche `Symbolisme.md` ancre le mouvement sur le manifeste de Moréas, 1886 — exact). L'antériorité de termes/concepts allemands et américains (Lind, 1886, *Atlantic Monthly*) mérite une note de nuance — à traiter avec le lot P2.
 
 ## Actions prises
 1. `C_Philosophes/Stephane_Mallarme.md` : date de décès 2 → **9 septembre 1898**.
-2. `C_Philosophes/Charles_Baudelaire.md` : « travaux forcés pour dettes » → **amende (1857) + tutelle (1851)**.
+2. `C_Philosophes/Charles_Baudelaire.md` : « travaux forcés pour dettes » → **amende (1857) + conseil judiciaire (1844)**.
 3. `VERIFICATION_TODO.md` : items P1 passés en ✅/❌→✅ avec sources ; item P3 Baudelaire corrigé.
