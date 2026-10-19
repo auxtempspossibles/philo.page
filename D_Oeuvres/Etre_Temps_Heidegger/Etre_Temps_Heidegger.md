@@ -4,72 +4,79 @@
 
 ## Contexte et question
 
-Publié prématurément en 1927 (travail inachevé), *Sein und Zeit* repose une question fondamentale : **qu'est-ce que l'être ?** Après l'oubli de l'être et l'imposition de la métaphysique traditionnelle (comme simple question du étant), Heidegger demande qu'est-ce que l'être du étant. La voie exige de commencer par l'analyse du **Dasein** (celui qui est chaque fois le nôtre, être-là), parce qu'il est le étant qui interroge l'être.
+Publié en 1927 dans le *Jahrbuch für Philosophie und phänomenologische Forschung* de Husserl, *Sein und Zeit* est issu des cours de Heidegger à Fribourg et de Marbourg. Après la Première Guerre mondiale et la crise de la métaphysique, Heidegger repose la question de l'**être** (*Seinsfrage*), oubliée depuis Platon au profit de la seule question de l'étant.
+
+La question est : **qu'est-ce que l'être ?** Pour y répondre, il faut interroger l'étant qui comprend l'être — le *Dasein*, l'être-là humain — et montrer que le temps est le horizon de cette compréhension. D'où le titre : l'être se dit dans le temps.
 
 ## Thèse et idées clés
 
-- **La question de l'être et l'oubli** — l'enquête débute par la différence ontologique : être n'est pas étant. La tradition a confondu être (acte ≡ étant) et temps (mesure du étant), primer uniquement l'aspect statique et saisissable.
-- **Dasein et care (Sorge)** — §41. Le soin est la structure ontologique du Dasein : existence est le fait que le Dasein est déjà jeté (*Geworfenheit*) dans un monde, déjà projeté vers les possibles et déjà soucieux.
-- **Être-dans-le-monde** — §13-37. Le Dasein n'est pas un sujet isolé puis un rattachement au monde; il est joué *Mitwelt*, *Umwelt* et *Selbstwelt* (projeté vers le monde).
-- **Malêtre, honnêteté du temporel** — §38. Être-au-monde est être-projeté et déjà tombé (*Verfallen*): le Dasein n'est pas un objet éternel, mais le premier dans les avenues.
-- **Phénoménologie et méthode** — Heidegger suit une question phénoménologique (« la chose même ») sans représentation, ouverture et principe de la notion.
-- **Être-pour-la-mort** — §46 et suivants. La mort propre éclaire le Dasein comme sa possibilité et son mortalité vis-à-vis de tout projet. La résolution (*Entschlossenheit*) est une représentation existentielle authentique.
-- **Temporalité** — §65. L'avenir prime ( anticiper), le déjà-être supporte, le temps projette; le temps n'est pas fond d'horloge, il est la condition du Dasein dans son être.
+- **La différence ontologique** — L'être n'est pas un étant : il n'est pas une chose, pas un objet, pas un genre suprême. La métaphysique traditionnelle a confondu l'être avec l'étant le plus élevé (Dieu, substance, sujet), et a ainsi « oublié » la question.
+- **Le Dasein et l'être-dans-le-monde** — Le *Dasein* n'est pas d'abord un sujet isolé qui aurait ensuite un monde : il est toujours déjà **dans** un monde, avec les autres, auprès des choses. Les existentiaux (être-au-monde, être-avec, être-auprès) remplacent les catégories de la chose.
+- **L'outil et l'être-sous-la-main** — Dans l'usage quotidien, les choses se donnent comme **outils** (*Zuhandenes*), non comme objets présents (*Vorhandenes*). Le monde est d'abord un réseau de renvois pratiques, non un ensemble de substances.
+- **Déchéance et « on »** — Le Dasein est jeté (*Geworfenheit*), projeté (*Entwurf*) et tombé (*Verfallen*) dans le monde du « on » (*das Man*) : il fait ce que font les autres, parle comme on parle, et fuit l'angoisse dans le divertissement.
+- **Le soin (*Sorge*)** — § 41 : l'être du Dasein est le **soin**. Le soin a une structure triple : être-en-avant-de-soi (projet), être-déjà-dans (jeté), être-auprès (occupation). Il unit l'existence, la facticité et la déchéance.
+- **L'angoisse et le néant** — L'angoisse (*Angst*) n'a pas d'objet déterminé : elle révèle la possibilité de l'impossibilité, le fait que le Dasein peut ne plus être. Elle arrache le Dasein au « on » et le met devant son être propre.
+- **L'être-pour-la-mort** — La mort n'est pas un événement extérieur : elle est la possibilité la plus propre, non substituable et indéterminée du Dasein. L'assumer dans la **résolution anticipante** (*Entschlossenheit*) ouvre l'existence authentique.
+- **La temporalité** — La temporalité (*Zeitlichkeit*) est le sens de l'être du Dasein : elle se déploie en extases (avenir, passé, présent). L'avenir est primaire, mais il n'est pas sans la reprise du passé et la présence. C'est le temps existentiel, non le temps de l'horloge.
 
 ## Structure de l'œuvre
 
-- **I. Introduction fondamentale (les questions préalables)**
-- **Première partie** : l'analytique du Dasein
-  - §5-8: méthodologie d'analyse
-  - §§12-38: être au monde (Umwelt / Mitwelt)
-  - §41: structure du care
-  - §46-53: l'angoisse, le retour à la mort;
-- **Deuxième partie** : l'analyse existentiale de 3 temporalités / Grundzusammenhang.
-
-Publié sans la **deuxième partie** (sur la destruction de l'histoire de l'ontologie).
+- **Introduction** (§ 1-8) : exposition de la question de l'être, méthode phénoménologique, plan.
+- **Première partie, division 1** (§ 9-44) : analytique fondamentale du Dasein — être-au-monde, monde, être-avec, « on », angoisse, soin.
+- **Première partie, division 2** (§ 45-83) : Dasein et temporalité — mort, conscience, résolution, temporalité, historicité, temps vulgaire.
+- **Division 3 et seconde partie** : jamais publiées. La seconde partie devait être une « destruction de l'histoire de l'ontologie » ; la division 3 devait traiter du temps et de l'être.
 
 ## Citations marquantes
 
-> « L'être du Dasein est le soin. » — *Sein und Zeit*, § 41 (SZ p. 231; trad. françaises fidèles)
->
-> « L'angoisse découvre le néant dans et sur l'être-du-nous-monde. » — paraphrase autour des §39-40, explicative, volontairement mise à discussion.
->
-> « Être-au-monde c'est entendre le monde par l'activité de l'être et la possibilité. » — résumé libre.
+> « Le Dasein est un étant qui, dans son être, y va de cet être même. » — *Sein und Zeit*, § 4 (SZ p. 12)
 
-## Lecture et réception
+> « L'être du Dasein est le soin. » — *Sein und Zeit*, § 41 (SZ p. 231)
 
-- **Sartre** (*L'Être et le Néant*) — élargit et tourne les thèmes ( pour-soi, en soi); l'existentialisme radicalise l'interprétation.
-- **Levinas** — critique Heidegger de l'oubli de l'altérité, remet le visage de l'autre à la matrice morale.
-- **Habermas / philosophical pragmatism** — correction relationnelle et normativiste.
-- **Critique** — incomplétude (partie II non publiée), sans cesse renvoyée à une herméneutique obscurcissante (souvent accusée de romantisme naît à la guerre et aux vues politiques).
-- **Reprises contemporaines** — thématique politique / écolgiste / technocrate; l/beaucoup de rangement existentielles dans la phénoménologie analytic.
+> « L'angoisse révèle le néant » — formule qui traverse les § 39-40 ; c'est une paraphrase de la thèse heideggérienne, non une citation littérale de *Sein und Zeit*.
 
-## Pourquoi lire lentement ?
+## Réception
 
-- Le vocabulaire est **planifié** (titre « sein », « geworfenheit », « dasein »), non natural.
-- La stratégie retarde la synthèse; patience et temps pour analyser l'avenir/temporalité sont essentiels.
-- Si la première partie est conceptuelle et la seconde manque, ne pas déclarer un échec systématique, mais une œuvre qui mène avec vertige et avec scope immense.
+- **Sartre** (*L'Être et le Néant*, 1943) reprend l'analyse de l'angoisse, de la mauvaise foi et du néant, mais transforme le Dasein en conscience pour-soi et refuse l'ontologie fondamentale.
+- **Levinas** reproche à Heidegger d'oublier l'**autre homme** au profit de l'être ; le visage d'autrui résiste à l'ontologie et commande une éthique première.
+- **Adorno** (*Le Jargon de l'authenticité*, 1964) critique la prose heideggérienne et l'idéologie de l'authenticité comme une esthétisation de l'existence bourgeoise.
+- **L'herméneutique** — Gadamer, Ricœur et Derrida héritent de la question du sens et de la déconstruction de la métaphysique, en en déplaçant les termes.
+- **La philosophie analytique** — Dreyfus, Haugeland et Brandom discutent la lecture de Heidegger comme critique de la représentation et comme philosophie de la pratique.
+- **Le débat politique** — l'engagement nazi de Heidegger (1933) a durablement marqué la réception ; la question de la relation entre l'œuvre et la politique reste ouverte.
 
-## Comment la relire
+## Débats
 
-- **Séquence** : comprendre les méthodes dans les §5-7 avant d'aborder part. II; la temporalité n'est plus inaccessible si être pour la mort a déjà été vécue.
-- **Nominations** : Dasein, Geworfenheit, Verfallen, Entschlossenheit sont terms techniques et retenues dans le mouvement.
-- **Réfusion** : l'werk reste inachevé ; doit finir non comme échec, mais en exercice dont la deuxième partie est une(accès possible).
+- **La « Kehre »** — après *Sein und Zeit*, Heidegger déplace la question : l'être n'est plus analysé à partir du Dasein, mais à partir de l'être lui-même et de son histoire. Le tournant est-il une rupture ou un approfondissement ?
+- **L'inachèvement** — la division 3 et la seconde partie manquent ; certains y voient un échec du projet, d'autres une œuvre ouverte dont les *Contributions à la philosophie* (1936-1938) sont la suite.
+- **Le temps et l'être** — la temporalité du Dasein suffit-elle à penser l'être ? La question reste au centre des interprétations.
+- **Traduction** — traduire *Dasein*, *Sorge*, *Geworfenheit*, *Ereignis* est déjà interpréter ; les traductions françaises (Corbin, Martineau, Vezin) divergent et engagent des choix philosophiques.
+- **Heidegger et la technique** — la critique de la technique comme « arraisonnement » (*Gestell*) prolonge *Sein und Zeit*, mais elle n'y est pas encore thématisée.
 
+## Pourquoi lire lentement
 
-## Approfondissement pragmatique
+- **Un vocabulaire construit** — *Dasein*, *Sorge*, *Geworfenheit*, *Verfallen*, *Entschlossenheit* ne sont pas des ornements : chaque terme déplace une distinction traditionnelle.
+- **Une stratégie de retard** — Heidegger annonce la réponse (le temps) et la diffère pendant 80 paragraphes : l'analyse du quotidien est la condition de la question.
+- **Un texte inachevé** — l'inachèvement n'est pas un accident : il fait partie de la thèse, l'être ne se laisse pas totaliser dans un système.
 
-- **Dasein** comme question posante, non pas accident; l'analyse doit partir du quotidien au possible au lieu attendu.
-- **Le care** prévalence de la structure déjà projetée; le déjà-là (Geworfenheit) y est intégré au tonus existentiel.
-- **La mort propre** éclaire non pas la mourn, mais la résolution et la prise de possession du Dasein dans le Monde.
+## Ce que le texte a changé
+
+- **La phénoménologie devient ontologie** — l'analyse de la conscience husserlienne est reconduite à la question de l'être et de l'existence.
+- **Le quotidien entre en philosophie** — l'outil, le « on », l'angoisse et la mort deviennent des objets philosophiques légitimes.
+- **L'herméneutique et la déconstruction** — Gadamer, Ricœur et Derrida héritent de la thèse selon laquelle l'être se donne dans le langage et l'histoire.
+
+## Notes de lecture
+
+- Lire l'introduction (§ 1-8) et la division 1 avant la division 2 : la question de l'être commande tout le reste.
+- Tenir un lexique des termes allemands (*Dasein*, *Sorge*, *Geworfenheit*, *Verfallen*) : les traductions françaises divergent et masquent parfois les distinctions.
+- Les cours de 1924-1925 (*Prolégomènes à l'histoire du concept de temps*) sont la meilleure introduction génétique à *Sein und Zeit*.
 
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Heidegger|Heidegger]]
 - Période : [[06_Xxe_Siecle/periode|XXe siècle]]
-- Concepts : [[E_Concepts/Neant/Neant|Néant]] · [[E_Concepts/Authenticite/Authenticite|Authenticité]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]]
+- Concepts : [[E_Concepts/Neant/Neant|Néant]] · [[E_Concepts/Authenticite/Authenticite|Authenticité]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Mort/Mort|Mort]]
 - Disciplines : [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
-- Œuvres connexes : (Pas de fiche directe liée; à créer: *Kant et le problème de la métaphysique* (1929))
+- Œuvres connexes : [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] (Descartes) · [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la raison pure]] (Kant)
 
 ---
-*Créée le : 2026-09-12 · Enrichie le : 2026-10-16 (Lot A1 — 4/4)*
+*Créée le : 2026-09-12 · Réécrite le : 2026-10-18 (Lot L8 — coquilles et non-sens du lot A1 corrigés, structure et citations vérifiées)*
+*Sources : Heidegger, *Sein und Zeit* (1927), éd. Niemeyer ; traductions Martineau, Vezin, Corbin ; SEP, *Martin Heidegger* ; textes allemand/anglais (beyng.com).*

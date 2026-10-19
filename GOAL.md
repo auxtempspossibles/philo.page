@@ -1,7 +1,7 @@
 # GOAL — Qualité des points d'entrée du corpus (lots L1→L8)
 
 > **Date :** 2026-10-18
-> **State :** En cours
+> **State :** ✅ **Atteint le 2026-10-18** (hors reste explicitement listé ci-dessous)
 > **Source de vérité :** [PLAN.md](./PLAN.md) §10 · [TODO.md](./TODO.md)
 
 ---
@@ -17,18 +17,18 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 
 ---
 
-## 📋 Lots (un lot = un commit)
+## 📋 Lots (un lot = un commit) — ✅ tous exécutés
 
-| Lot | Contenu | Cible |
-|---|---|---|
-| **L1** | `John_Stuart_Mill` (45) + `Hannah_Arendt` (49) — réparation factuelle + profondeur | ≥ 85 l. |
-| **L2** | `Meditations_Descartes` (58) + `Essai_connaissance_Hume` (50) | 70-78 l. |
-| **L3** | `Organon_Aristote` (51) + `Genealogie_Morale_Nietzsche` (49) | 65-72 l. |
-| **L4** | `Modernite_liquide_Bauman` (50) + `Simulacres_Simulation_Baudrillard` (51) + `Le_Differend_Lyotard` (64) | 65-72 l. |
-| **L5** | Concepts `Liberte`, `Verite`, `Connaissance`, `Etre`, `Justice`, `Raison` | ≥ 45 l. |
-| **L6** | Concepts `Dialectique`, `Bien`, `Methode`, `Progres`, `Histoire`, `Eudaimonia` | ≥ 45 l. |
-| **L7** | `Charles_Baudelaire` (56) + `Buber` (69) + `Kierkegaard` (45) | 70-85 l. |
-| **L8** | Finition A1 (coquilles) + `PLAN.md` §0/§9 + `TODO.md` + `GOAL.md` + checklist `README.md` | — |
+| Lot | Contenu | Cible | Résultat |
+|---|---|---|---|
+| **L1** ✅ | `John_Stuart_Mill` + `Hannah_Arendt` — réparation factuelle + profondeur | ≥ 85 l. | 87 l. · 86 l. |
+| **L2** ✅ | `Meditations_Descartes` + `Essai_connaissance_Hume` | 70-78 l. | 70 l. · 76 l. |
+| **L3** ✅ | `Organon_Aristote` + `Genealogie_Morale_Nietzsche` | 65-72 l. | 67 l. · 65 l. |
+| **L4** ✅ | `Modernite_liquide_Bauman` + `Simulacres_Simulation_Baudrillard` + `Le_Differend_Lyotard` | 65-72 l. | 65 · 70 · 71 l. |
+| **L5** ✅ | Concepts `Liberte`, `Verite`, `Connaissance`, `Etre`, `Justice`, `Raison` | ≥ 45 l. | 48 · 49 · 46 · 45 · 49 · 48 |
+| **L6** ✅ | Concepts `Dialectique`, `Bien`, `Methode`, `Progres`, `Histoire`, `Eudaimonia` | ≥ 45 l. | 45 · 45 · 47 · 46 · 45 · 46 |
+| **L7** ✅ | `Charles_Baudelaire` + `Buber` + doublon `Kierkegaard` fusionné | 70-85 l. | 81 · 80 · 90 l. |
+| **L8** ✅ | Finition A1 (4 piliers réécrits) + `PLAN.md` + `TODO.md` + `GOAL.md` + checklist `README.md` | — | 85 · 85 · 82 · 82 l. |
 
 ---
 
@@ -43,18 +43,23 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 
 ---
 
-## 📊 État de départ (2026-10-18)
+## 📊 État final (2026-10-18)
 
-- **332 fichiers** · **4056 liens** · **0 cassé** · **0 fuite `wiki/`**
+- **331 fichiers** · **4112 liens** · **0 cassé** · **0 fuite `wiki/`**
 - **Bidirectionnalité :** z dette (hors `Shankara→Plotin`, voulue)
-- `depth_metrics.py` : **14 penseurs** sous seuil · **12 œuvres** · **87 concepts**
-- A0 ✅ (métrique) · A1 ✅ commité (`3e8ff7f`) mais **partiel** (72-78 l. contre 80-85) → finition L8
+- `depth_metrics.py` : **89 items sous seuil** (contre 113 au départ) — penseurs **9** (contre 14),
+  œuvres **5** (contre 12), concepts **75** (contre 87)
+- **A1 ✅** : les quatre piliers sont réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82)
 
 ---
 
-## 🔜 Ordre d'exécution
+## 🔜 Reste ouvert (aucun lot engagé)
 
-**L1 d'abord** (les deux hubs les plus cités et les plus fautifs), puis A2 (L2-L4), puis les
-concepts (L5-L6), puis les penseurs restants (L7), puis la finition documentaire (L8).
+1. **5 œuvres < 70 l.** : `Matiere_et_memoire_Bergson` (65), `Cybernetics_Wiener` (65),
+   `La_Condition_postmoderne_Lyotard` (53), `Empire_Hardt_et_Negri` (61), `Structure_Revolutions_Kuhn` (50).
+2. **9 penseurs < 50 l.** : Moréas, Poe, Jung, Lacan, Proust, Lefebvre, Newton, Stiegler, Laplace.
+3. **~75 concepts sous seuil** — commencer par les plus cités : Anthropocene, Differend, Causalite,
+   Determinisme, Ethique, Libre_arbitre, Neant.
+4. **A5/A6/A7** : liens concept→enseignement, décision de publication, checklist de validation publique.
 
 **Chaque lot = un commit.** Vérification `verify_links.py` avant chaque commit.

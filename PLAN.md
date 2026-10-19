@@ -4,20 +4,22 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-18** · état vérifié sur le disque (`verify_links.py` : 332 fichiers, 4056 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+> Maj : **2026-10-18** · état vérifié sur le disque (`verify_links.py` : 331 fichiers, 4112 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
 >
-> **▶ Reprise immédiate : §10 — plan de session, lots L1→L8.** A0 (métrique) et A1 (quatre œuvres piliers) sont livrés ; les cibles de A1 ne sont pas toutes atteintes (72-78 l. contre 80-85 visés), d'où le lot de finition L8.
+> **▶ Session L1→L8 exécutée le 2026-10-18 (voir §10.4).** Prochaine étape possible : A5 (liens concept→enseignement), A6 (publication) ou A7 (checklist de validation) — aucune engagée.
 
 ---
 
 ## 0. Où on est — en 6 lignes
 
-- **136 fiches penseurs** (42 ≥ 85 l. comblées le 2026-10-08). `E_Concepts/` **98** (déchirée du lot
-  enrichi + Mystère, Symbole, Rêve fusionné dans `Reve`) · `D_Oeuvres/` **26** ·
-  `B_Disciplines/` 10 (`Litterature` ajouté, sans accent) · `F_Auteurs_Contemporains/` **7** ·
-  traditions : **toutes** ont leur `periode.md` (Japonaise, Moyen_Orientale, **Chinoise et Indienne le 2026-10-16**).
-  Verify : 332 fichiers, 4023 liens, 0 cassé, 0 fuite. Bidirectionnalité : **z dette**
-  (58 retours concept→penseur posés le 2026-10-16 ; hors `Shankara→Plotin`, voulue).
+- **135 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18). `E_Concepts/` **98** · `D_Oeuvres/` **26** ·
+  `B_Disciplines/` 10 · `F_Auteurs_Contemporains/` **7** · traditions : **toutes** ont leur `periode.md`.
+  Verify : **331 fichiers, 4112 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
+  (hors `Shankara→Plotin`, voulue).
+- **Session d'approfondissement L1→L8 (2026-10-18)** : deux hubs réparés (Mill 87 l., Arendt 86 l.),
+  7 œuvres enrichies (Méditations 70, Hume 76, Organon 67, Généalogie 65, Bauman 65, Baudrillard 70, Différend 71),
+  12 concepts noyaux ≥ 45 l., Baudelaire 81 / Buber 80, quatre piliers A1 réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82) ;
+  `depth_metrics.py` : **sous seuil 113 → 89** (penseurs 14 → 9, œuvres 12 → 5), concepts 87 → 75.
 - **Dettes éparses entièrement comblées (2026-10-16)** : Victor Cousin, Théodore Jouffroy,
   Jules Lequier (fiches ≥ 90 l. + retours du courant + liens thinker→thinker Ravaisson/Taine/Renouvier/Boutroux) ;
   `periode.md` de Chinoise et Indienne + retours dans les 6 fiches penseurs ;
@@ -355,7 +357,7 @@ L'objectif n'est plus de couvrir, c'est de **monter en qualité** sur un cœur d
 
 1. ✅ **A0** : `scripts/depth_metrics.py` écrit et testé.
 2. ✅ **A1 commited** (`3e8ff7f`, 2026-10-16) : République 78 l., Critique raison pure 72 l., Éthique Spinoza 74 l., Être et Temps 75 l. — **cibles 80-85 non atteintes** et coquilles repérées ; finition renvoyée en **L8**.
-3. ▶ **La suite est le §10 ci-dessous**, exécuté lot par lot (un lot = un commit), sans batch de subagents.
+3. ✅ **§10 exécuté** (L1→L8, 2026-10-18). Les suites envisagées sont A5 (concepts → enseignement), A6 (publication) et A7 (checklist `README`) ; aucune n'est engagée.
 
 
 ---
@@ -396,3 +398,22 @@ L'objectif n'est plus de couvrir, c'est de **monter en qualité** sur un cœur d
 - L1→L8 commités (ou arrêt explicite documenté), `verify_links.py` vert, 0 cassé, bidirectionnalité à z dette hors `Shankara→Plotin`.
 - Plus aucune erreur factuelle connue sur les fiches touchées ; les 2 hubs majeurs (Mill, Arendt) ≥ 85 l.
 - `PLAN.md` §0, `TODO.md` et `GOAL.md` reflètent l'état réel du disque.
+
+### 10.4 Bilan de la session (2026-10-18)
+
+**Tous les lots sont commités.** Commits : `6723a04` (plan), `15a1773` (L1), `b8b3159` (L2), `9dc151f` (L3), `f6bcd8a` (L4), `64bf700` (L5), `8fe4eef` (L6), `c945871` (L7), L8 (ce commit).
+
+| Lot | Résultat | Avant → après |
+|---|---|---|
+| **L1** | Mill 87 l. · Arendt 86 l. — erreurs factuelles corrigées (œuvre fantôme d'Arendt, attributions de Mill), citations vérifiées, retours Said/Mbembe/Nussbaum + Travail/Justice/Logique | 45 → 87 · 49 → 86 |
+| **L2** | Méditations 70 l. (structure et citations corrigées) · Enquête Hume 76 l. (confusion Locke/Hume levée) | 58 → 70 · 50 → 76 |
+| **L3** | Organon 67 l. (dix catégories, six traités) · Généalogie 65 l. (citation étrangère retirée, IIIe dissertation corrigée) | 51 → 67 · 49 → 65 |
+| **L4** | Modernité liquide 65 l. (citations inventées retirées, *Liquid Surveillance* 2013) · Simulacres 70 l. (Borges corrigé, épigraphe exacte) · Différend 71 l. (réception) | 50 → 65 · 51 → 70 · 64 → 71 |
+| **L5** | Liberté 48 · Vérité 49 · Connaissance 46 · Être 45 · Justice 49 · Raison 48 | 25-32 → 45-49 |
+| **L6** | Dialectique 45 · Bien 45 · Méthode 47 · Progrès 46 · Histoire 45 · Eudaimonia 46 — sections « à compléter » soldées | 25-32 → 45-47 |
+| **L7** | Baudelaire 81 l. (dates, citations, réception) · Buber 80 l. · doublon Kierkegaard fusionné (90 l.) | 56 → 81 · 69 → 80 |
+| **L8** | Quatre piliers A1 réécrits : République 85 · Kant 85 · Spinoza 82 · Heidegger 82 | 72-78 → 82-85 |
+
+**Métriques finales** (`depth_metrics.py`) : **89 items sous seuil** (contre 113) — penseurs **9** (contre 14), œuvres **5** (contre 12), concepts **75** (contre 87). `verify_links.py` : **331 fichiers, 4112 liens, 0 cassé, 0 fuite** ; bidirectionnalité à **z dette** hors `Shankara→Plotin`.
+
+**Reste ouvert, par rendement** : les 5 œuvres < 70 l. (`Matiere_et_memoire_Bergson` 65, `Cybernetics_Wiener` 65, `La_Condition_postmoderne_Lyotard` 53, `Empire_Hardt_et_Negri` 61, `Structure_Revolutions_Kuhn` 50) ; les 9 penseurs < 50 l. (Moreas, Poe, Jung, Lacan, Proust, Lefebvre, Newton, Stiegler, Laplace) ; les ~75 concepts sous seuil (les plus cités d'abord : Anthropocene, Differend, Causalite, Determinisme, Ethique, Libre_arbitre, Neant).

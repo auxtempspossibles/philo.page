@@ -79,3 +79,19 @@ python3 scripts/verify_links.py --bidirectional 07_Contemporain   # retours, apr
 
 ⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
 relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.
+
+## État de qualité (checklist A7 — 2026-10-18)
+
+| Critère | État |
+|---|---|
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 331 fichiers, 4112 liens |
+| Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
+| Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
+| Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
+| Œuvres fondamentales ≥ 70 lignes | ⚠️ 5 restantes : Bergson 65, Wiener 65, Lyotard 53, Hardt & Negri 61, Kuhn 50 |
+| 12 concepts noyaux ≥ 45 lignes | ✅ (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia) |
+| Penseurs < 50 lignes | ⚠️ 9 restants (Moréas, Poe, Jung, Lacan, Proust, Lefebvre, Newton, Stiegler, Laplace) |
+| Concepts sous seuil | ⚠️ ~75 (les plus cités d'abord : Anthropocene, Differend, Causalite, Determinisme, Ethique, Libre_arbitre, Neant) |
+| Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
+
+> Prochaine cible : les 5 œuvres < 70 l., puis les 7 concepts les plus cités. Détail dans [PLAN](./PLAN) §10.4 et [GOAL](./GOAL).
