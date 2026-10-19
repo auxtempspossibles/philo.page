@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-18** — **Session d'approfondissement L1→L8 : 20 fiches réparées/enrichies, 113 → 89 items sous seuil.**
+> Dernière mise à jour : **2026-10-18** — **Session d'approfondissement L1→L8 : 28 fiches réparées/enrichies, 113 → 89 items sous seuil.**
 > **Hubs réparés** : Mill 45→87 l. (attributions fausses), Arendt 49→86 l. (œuvre « Pensée sans rideau » inexistante).
 > **Œuvres** : Méditations 70, Hume 76 (confusion Locke/Hume), Organon 67, Généalogie 65, Bauman 65, Baudrillard 70, Différend 71.
 > **Concepts** : 12 noyaux ≥ 45 l. (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia).
