@@ -11,7 +11,7 @@ Après *La Condition postmoderne* (1979), Lyotard cherche à fonder philosophiqu
 
 ## Thèse et idées clés
 
-- **Le différend (*le différend*)** — Un différend se produit quand deux régimes de phrases (énoncés) sont hétérogènes et qu'il n'existe pas de règle commune pour trancher le conflit. Exemple : un scientifique qui exige des preuves empiriques face à un témoin de traumatisme qui ne peut formuler son expérience en termes scientifiques. Le différend n'est pas un simple désaccord (litige) où un tribunal commun existe ; c'est une **injustice fondamentale** : une partie est privée de la possibilité de manifester sa vérité dans un langage reconnu.
+- **Le différend** — Un différend se produit quand deux régimes de phrases (énoncés) sont hétérogènes et qu'il n'existe pas de règle commune pour trancher le conflit. Exemple : un scientifique qui exige des preuves empiriques face à un témoin de traumatisme qui ne peut formuler son expérience en termes scientifiques. Le différend n'est pas un simple désaccord (litige) où un tribunal commun existe ; c'est une **injustice fondamentale** : une partie est privée de la possibilité de manifester sa vérité dans un langage reconnu.
 
 - **La victime comme celle à qui on a volé la phrase** — Le tort le plus radical n'est pas de violer un droit, mais d'empêcher quelqu'un de dire ce qu'il vit. Lyotard cite l'exemple du négationnisme : exiger des preuves écrites de l'Holocauste, alors que les victimes n'avaient pas la possibilité d'écrire. C'est un **vol de phrase** — on prive la victime du langage dans lequel elle pourrait témoigner.
 
@@ -42,8 +42,15 @@ transforme en silence (les témoins, les marginaux, les régimes institutionnels
 - **Pensée politique postmoderne** : Le Différend fonde une éthique du témoignage pour les minorités, les victimes silencieuses, les régimes de vérité incompatibles. Il inspire les débats sur la justice après les grands récits.
 - **Dialogue avec Arendt** — Lyotard reprend l'idée du jugement sans critères chez Kant/Arendt : juger sans règle universelle, dans la singularité des cas.
 - **Rancière et la « part des sans-part »** — Jacques Rancière prolonge Lyotard dans *Mésentente* : le politique est ce qui rend visible ce qui était invisible, ce qui avait voix sans être entendue.
-- **Épistémologies situées** — Haraway, Harding héritent de cette attention aux savoirs marginalisés qui ne s'expriment pas dans les régimes dominants.
+- **Épistémologies situées** — Haraway et Harding font écho à cette attention aux savoirs marginalisés qui ne s'expriment pas dans les régimes dominants.
 - **Négationnisme et mémoire** — Le livre est une réponse philosophique à la question des témoignages de l'Holocauste et aux débats sur la mémoire, la vérité et la justice.
+
+## Réception et prolongements
+- **Un livre difficile, longtemps marginal** — *Le Différend* a été reçu comme un texte technique, moins lu que *La Condition postmoderne*, mais il est devenu la référence de la philosophie lyotardienne du politique. Sa lecture de Kant (le jugement réfléchissant, le sublime) est au centre des débats sur le jugement politique.
+- **La critique habermassienne** — Habermas reproche à Lyotard de dissoudre la raison communicationnelle dans l'hétérogénéité des jeux de langage : sans universel procédural, comment distinguer la justice de la simple coexistence des phrases ? Lyotard répond que l'accord n'est pas la finalité du langage.
+- **Usages juridiques et testimoniaux** — Le concept de différend a été mobilisé dans les travaux sur le témoignage (Shoah, crimes de masse), les droits des minorités et les théories de la justice transitionnelle : il nomme l'impossibilité de formuler un tort dans le langage du tribunal.
+- **Limites** — La notion de « victime » et l'idée d'un tort inexprimable ont été critiquées : parler pour la victime risque de la rendre encore une fois muette. Rancière, Spivak et les théories postcoloniales reformulent la question de la voix sans reprendre la métaphysique du différend.
+
 
 ## Ce que le livre change chez nous
 
@@ -56,7 +63,7 @@ Pour ce dépôt, *Le Différend* est l'une des clefs du courant [[07_Contemporai
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]
-- Période : [[07_Contemporain/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
+- Période : [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
 - Concepts : [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]]
 - Œuvres connexes : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] (Lyotard) · [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]] (Baudrillard)
 
