@@ -4,7 +4,9 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-16** · état vérifié sur le disque (`verify_links.py` : 332 fichiers, 4023 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+> Maj : **2026-10-18** · état vérifié sur le disque (`verify_links.py` : 332 fichiers, 4056 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+>
+> **▶ Reprise immédiate : §10 — plan de session, lots L1→L8.** A0 (métrique) et A1 (quatre œuvres piliers) sont livrés ; les cibles de A1 ne sont pas toutes atteintes (72-78 l. contre 80-85 visés), d'où le lot de finition L8.
 
 ---
 
@@ -351,7 +353,46 @@ L'objectif n'est plus de couvrir, c'est de **monter en qualité** sur un cœur d
 
 ### 9.4 Prochain pas immédiat
 
-1. ✅ A0 : `scripts/depth_metrics.py` écrit et testé (`--zone work` = 16 sous seuil, dont 4 piliers + 6 canoniques).
-2. **A1 immédiatement ensuite** ; celui-là ne commande aucune dépendance externe.
-3. À la fin de A1, revue et mise à jour de `TODO.md` + `PLAN.md §0` ; si le gain est perceptible et les liens utiles, on continue A2 ; sinon, on passe aux concepts.
+1. ✅ **A0** : `scripts/depth_metrics.py` écrit et testé.
+2. ✅ **A1 commited** (`3e8ff7f`, 2026-10-16) : République 78 l., Critique raison pure 72 l., Éthique Spinoza 74 l., Être et Temps 75 l. — **cibles 80-85 non atteintes** et coquilles repérées ; finition renvoyée en **L8**.
+3. ▶ **La suite est le §10 ci-dessous**, exécuté lot par lot (un lot = un commit), sans batch de subagents.
 
+
+---
+
+## 10. PLAN DE SESSION — lots L1→L8 (2026-10-18)
+
+### 10.0 Constat de départ (vérifié sur disque)
+
+- Dépôt **propre**, `HEAD = 3e8ff7f` (*A1 : quatre piliers*). `verify_links.py` : **332 fichiers, 4056 liens, 0 cassé, 0 fuite** ; bidirectionnalité à **z dette** (hors `Shankara→Plotin`, voulue).
+- `depth_metrics.py` : **14 penseurs** sous seuil, **12 œuvres**, **87 concepts**.
+- A1 est **partiel** : 72-78 lignes au lieu des 80-85 visés, et plusieurs coquilles de rédaction dans les quatre fiches (dont `Republique_Platon`).
+- **Défauts de fond repérés** (priorité absolue car ce sont les fiches les plus citées) : `Hannah_Arendt` (œuvre « Pensée sans rideau » inexistante) et `John_Stuart_Mill` (attributions fausses, coquilles) ; `Charles_Baudelaire` (citation mal référencée) ; `Buber` (« Tout la vie réelle… »).
+
+### 10.1 Lots — un lot = un commit, dans cet ordre
+
+| Lot | Contenu | Cible | Critère de sortie |
+|---|---|---|---|
+| **L1 — hubs critiques** | `C_Philosophes/John_Stuart_Mill.md` (45 l., cité 19×) et `Hannah_Arendt.md` (49 l., cité 14×) : corriger les erreurs factuelles, compléter bio/œuvres/idées/relations, citations sourcées | ≥ 85 l. chacun | verify vert ; les deux fiches n'ont plus d'œuvre ni d'attribution fantôme |
+| **L2 — A2.a** | `D_Oeuvres/Meditations_Descartes` (58), `Essai_connaissance_Hume` (50) | 70-78 l. | template respecté, 3 citations vérifiées, retour `**Œuvre**` présent chez les auteurs |
+| **L3 — A2.b** | `Organon_Aristote` (51), `Genealogie_Morale_Nietzsche` (49) | 65-72 l. | idem |
+| **L4 — A2.c** | `Modernite_liquide_Bauman` (50), `Simulacres_Simulation_Baudrillard` (51), `Le_Differend_Lyotard` (64) | 65-72 l. | idem |
+| **L5 — A3.a concepts** | `Liberte` (27), `Verite` (29), `Connaissance` (27), `Etre` (26), `Justice` (27), `Raison` (28) | ≥ 45 l. chacun | sections « problème / distinctions / figures / débats / voir aussi », citations vérifiées |
+| **L6 — A3.b concepts** | `Dialectique` (28), `Bien` (27), `Methode` (26), `Progres` (25), `Histoire` (32), `Eudaimonia` (26) | ≥ 45 l. chacun | idem |
+| **L7 — A4.b penseurs** | `Charles_Baudelaire` (56), `Buber` (69), `Kierkegaard` (45) | 70-85 l. | erreurs corrigées, citations exactes |
+| **L8 — finition A1 + docs** | coquilles des 4 fiches A1 ; `PLAN.md` §0/§9 ; `TODO.md` ; `GOAL.md` ; checklist publique `README.md` (A7) | — | `depth_metrics --zone work` ≤ 5 items sous 70 ; doc à jour |
+
+### 10.2 Règles de vérification (non négociables)
+
+1. **Aucune citation inventée.** Toute citation ajoutée est vérifiée contre Wikisource / Perseus / SEP / IEP (≥ 2 sources quand c'est un fait contesté) ; une paraphrase est étiquetée « paraphrase ».
+2. **Ficher d'abord, lier ensuite** : vérifier chaque cible par `ls` avant d'écrire un lien.
+3. **Retours dans le même commit** : `verify_links.py --bidirectional <dossier>` vert sur les zones touchées avant `git add`.
+4. **Un lot = un commit**, message `L<n> — <résumé> (<n> fiches, <lignes>)`.
+5. **Profondeur honnête** : la cible est le niveau d'explication (arguments, limites, postérité), pas le remplissage.
+6. **Pas de batch de subagents** sans accord explicite (§6).
+
+### 10.3 Définition de « session réussie »
+
+- L1→L8 commités (ou arrêt explicite documenté), `verify_links.py` vert, 0 cassé, bidirectionnalité à z dette hors `Shankara→Plotin`.
+- Plus aucune erreur factuelle connue sur les fiches touchées ; les 2 hubs majeurs (Mill, Arendt) ≥ 85 l.
+- `PLAN.md` §0, `TODO.md` et `GOAL.md` reflètent l'état réel du disque.

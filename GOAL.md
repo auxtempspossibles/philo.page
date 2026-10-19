@@ -1,73 +1,60 @@
-# GOAL — Terminer le backlog Philo (K6 + K5)
+# GOAL — Qualité des points d'entrée du corpus (lots L1→L8)
 
-> **Date :** 2026-10-13
+> **Date :** 2026-10-18
 > **State :** En cours
-> **Source de vérité :** [TODO.md](./TODO.md) · [PLAN.md](./PLAN.md)
+> **Source de vérité :** [PLAN.md](./PLAN.md) §10 · [TODO.md](./TODO.md)
 
 ---
 
 ## 🎯 Objectif
 
-**Compléter les deux derniers lots du backlog corpus : K6 (`D_Oeuvres/`) et K5 (traditions non-occidentales).**
+**Rendre fiable et profond ce qui est le plus lu** : les hubs penseurs les plus cités, les œuvres
+canoniques et les concepts noyaux — plutôt que d'ajouter de la couverture.
 
-À l'issue, le graphe sera à z dette (hors `Shankara→Plotin`, asymétrie voulue), tous les dossiers remplis, et la base de connaissances philo structurée et liée sera complète selon le plan initial.
+À l'issue : **Mill et Arendt ≥ 85 lignes** (erreurs factuelles corrigées), les **œuvres A2** à
+≥ 70 lignes, les **12 concepts noyaux** à ≥ 45 lignes, les coquilles d'A1 nettoyées ; `verify_links.py`
+vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaque commit.
 
 ---
 
-## 📋 Tâches restantes
+## 📋 Lots (un lot = un commit)
 
-### K6 — `D_Oeuvres/` (21 → ~25 œuvres)
-
-| Œuvre | Auteur | Prérequis |
+| Lot | Contenu | Cible |
 |---|---|---|
-| `Second_Sexe_Beauvoir` | Simone de Beauvoir | ✅ fiche penseur existante |
-| `Etre_et_Neant_Sartre` | Jean-Paul Sartre | ✅ fiche penseur existante |
-| `La_Societe_du_spectacle_Debord` | Guy Debord | ⚠️ fiche penseur à créer |
-| `Technique_et_temps_Simondon` | Gilbert Simondon | ✅ fiche penseur existante |
-| `Capital_Livre_I_Marx` | Karl Marx | ✅ fiche penseur existante |
-| `L_Avenir_d_une_illusion_Freud` | Sigmund Freud | ⚠️ **fiche penseur à créer d'abord** |
-
-**Règle :** suivre strictement [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE). Chaque fiche + retour bidirectionnel `**Œuvre** →` dans la fiche penseur.
-
-### K5 — Traditions non-occidentales
-
-| Tradition | À créer |
-|---|---|
-| `Japonaise/` | `periode.md` + fiches Watsuji, Dōgen |
-| `Hébraïque/` | `periode.md` + fiches Buber, Levinas |
-| `Islamique/` | `periode.md` (distincte de `Moyen_Orientale/`) |
-| Préscolombienne | fiche de tradition |
-
-**Note :** `Chinoise/` et `Indienne/` ont déjà leurs fiches penseurs mais manquent de `periode.md`.
+| **L1** | `John_Stuart_Mill` (45) + `Hannah_Arendt` (49) — réparation factuelle + profondeur | ≥ 85 l. |
+| **L2** | `Meditations_Descartes` (58) + `Essai_connaissance_Hume` (50) | 70-78 l. |
+| **L3** | `Organon_Aristote` (51) + `Genealogie_Morale_Nietzsche` (49) | 65-72 l. |
+| **L4** | `Modernite_liquide_Bauman` (50) + `Simulacres_Simulation_Baudrillard` (51) + `Le_Differend_Lyotard` (64) | 65-72 l. |
+| **L5** | Concepts `Liberte`, `Verite`, `Connaissance`, `Etre`, `Justice`, `Raison` | ≥ 45 l. |
+| **L6** | Concepts `Dialectique`, `Bien`, `Methode`, `Progres`, `Histoire`, `Eudaimonia` | ≥ 45 l. |
+| **L7** | `Charles_Baudelaire` (56) + `Buber` (69) + `Kierkegaard` (45) | 70-85 l. |
+| **L8** | Finition A1 (coquilles) + `PLAN.md` §0/§9 + `TODO.md` + `GOAL.md` + checklist `README.md` | — |
 
 ---
 
 ## 🛠 Règles transversales (rappel dur)
 
-1. **Ficher d'abord, lier ensuite** — ne jamais lier un nom non listé par `ls`.
-2. **Un lien = réciproque** pour les hubs (concepts, disciplines, périodes, courants).
-3. **Zéro création de fiche isolée** — poser les retours dans le même commit.
-4. **Profondeur plancher : 85 lignes.**
-5. **`verify_links.py` vert avant chaque commit.**
-6. **Pas de batch de subagents sans accord explicite.**
+1. **Aucune citation inventée** — vérifier contre Wikisource / Perseus / SEP / IEP ; étiqueter les paraphrases.
+2. **Ficher d'abord, lier ensuite** — ne jamais lier un nom non listé par `ls`.
+3. **Retours dans le même commit** pour les hubs (concepts, disciplines, périodes, courants).
+4. **Un lot = un commit**, `verify_links.py` vert avant.
+5. **Profondeur honnête**, pas de remplissage : arguments, limites, postérité.
+6. **Pas de batch de subagents** sans accord explicite.
 
 ---
 
-## 📊 État actuel (2026-10-13)
+## 📊 État de départ (2026-10-18)
 
-- **271 fichiers** · **3387 liens** · **0 lien cassé** · **0 fuite `wiki/`**
-- **Bidirectionnalité :** z dette (hors `Shankara→Plotin`, voulu)
-- **Fiches penseurs :** 113 (42 ≥ 85 l.)
-- **Concepts :** 74
-- **Œuvres :** 21
-- **Disciplines :** 9
-- **Traditions :** Africaine ✅, Moyen_Orientale ✅, Chinoise ✅ (sans periode.md), Indienne ✅ (sans periode.md)
+- **332 fichiers** · **4056 liens** · **0 cassé** · **0 fuite `wiki/`**
+- **Bidirectionnalité :** z dette (hors `Shankara→Plotin`, voulue)
+- `depth_metrics.py` : **14 penseurs** sous seuil · **12 œuvres** · **87 concepts**
+- A0 ✅ (métrique) · A1 ✅ commité (`3e8ff7f`) mais **partiel** (72-78 l. contre 80-85) → finition L8
 
 ---
 
-## 🔜 Ordre d'exécution recommandé
+## 🔜 Ordre d'exécution
 
-1. **K6 d'abord** — les œuvres sont le plus direct : suivre le template, créer chaque fiche avec son retour.
-2. **K5 ensuite** — traditions non-occidentales, plus large mais structurellement similaire.
+**L1 d'abord** (les deux hubs les plus cités et les plus fautifs), puis A2 (L2-L4), puis les
+concepts (L5-L6), puis les penseurs restants (L7), puis la finition documentaire (L8).
 
-**Chaque lot = un commit.** Vérification `verify_links.py` avant chaque push.
+**Chaque lot = un commit.** Vérification `verify_links.py` avant chaque commit.
