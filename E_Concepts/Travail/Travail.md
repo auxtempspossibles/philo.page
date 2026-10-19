@@ -24,6 +24,14 @@ Dans *Manuscrits de 1844*, Marx identifie **quatre formes d'aliénation** :
 - Aliénation vis-à-vis de l'**essence humaine** (le travail devrait être libre, il est contraint)
 - Aliénation vis-à-vis des **autres** (la concurrence remplace la solidarité)
 
+## Arendt : travail, œuvre, action
+
+[[C_Philosophes/Hannah_Arendt|Arendt]] distingue trois activités que le mot « travail » confond :
+- le **travail** (*labor*) — activité cyclique de l'*animal laborans*, dont le produit est consommé et qui ne laisse rien derrière lui ;
+- l'**œuvre** (*work*) — fabrication de l'*homo faber*, qui produit un monde durable d'objets et d'institutions ;
+- l'**action** (*action*) — activité politique de la pluralité, où l'on apparaît devant les autres par la parole et l'initiative.
+Sa thèse : la modernité a fait triompher le travail sur l'œuvre et l'action, et la « question sociale » a absorbé la liberté politique. Travailler n'est donc pas encore agir.
+
 ## Postérité
 
 - **Marcuse** (*L'Homme unidimensionnel*) : le travail moderne n'est plus aliéné au sens marxiste, mais **intégré** — le consommateur est aussi le producteur, et la liberté se réduit au choix entre marchandises.
@@ -33,7 +41,7 @@ Dans *Manuscrits de 1844*, Marx identifie **quatre formes d'aliénation** :
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Karl_Marx|Marx]] · [[C_Philosophes/Simondon|Simondon]] · [[C_Philosophes/Stiegler|Stiegler]] · [[C_Philosophes/Hegel|Hegel]]
+- Penseurs : [[C_Philosophes/Karl_Marx|Marx]] · [[C_Philosophes/Hannah_Arendt|Arendt]] · [[C_Philosophes/Simondon|Simondon]] · [[C_Philosophes/Stiegler|Stiegler]] · [[C_Philosophes/Hegel|Hegel]]
 - Concepts : [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Liberte/Liberte|Liberté]]
 - Œuvres : [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]] · [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]]
 
