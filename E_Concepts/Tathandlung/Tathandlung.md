@@ -17,7 +17,14 @@ le sujet est pure activité — et constitue le moteur dynamique de l'idéalisme
 - [[C_Philosophes/Fichte\|Fichte]] : son auteur — le Moi ne se découvre pas, il **se pose** : « le Moi se pose lui-même, c'est la *Tathandlung* ». L'acte est à la fois acte (*Tat*) et action (*Handlung*) ; le *cogito* cartésien devient ainsi action plutôt que pensée.
 - [[C_Philosophes/Kant\|Kant]] : contrepoint. Fichte part du criticisme dont il fut d'abord le disciple, puis s'en écarte : là où la philosophie critique maintient un sujet face à une chose en soi, la *Tathandlung* fait du sujet un acte pur, sans substance préalable.
 
-## Voir aussi
+## Enjeux
+- **Agir et être** — la *Tathandlung* identifie l'être du Moi et son acte : le sujet n'est pas avant son action, il est son action.
+- **Le cogito transformé** — Descartes dit « je pense, donc je suis » ; Fichte répond que le Moi se pose en agissant, et que la pensée est déjà une activité.
+- **Fondement et cercle** — l'auto-position est première, mais elle ne peut être démontrée sans présupposer le Moi ; Fichte assume ce cercle comme structure de la conscience.
+- **La critique de Hegel** — l'acte du Moi reste subjectif ; l'absolu hégélien intégrera la négativité et l'histoire, que la *Tathandlung* ne pense pas encore.
+- **Postérité** — la notion influence la philosophie de l'action, l'existentialisme et les théories de l'individuation.
+
+## Voir aussi## Voir aussi
 
 - Concepts : [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich\|Das_absolute_Ich]] · [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]]
 

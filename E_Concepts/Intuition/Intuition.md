@@ -31,6 +31,8 @@ Chez [[C_Philosophes/Bergson|Bergson]], l'**intuition** est une **méthode**, no
 - Limite : le mot recouvre tout (sentiment, flair, mystique) ; le concept bergsonien exige une discipline, que la vulgarisation a perdue.
 - Limite : l'intuition ne se démontre pas ; elle se vérifie par ses résultats (l'analyse de la durée, des souvenirs, du rire) — critère fragile pour une philosophie.
 - Limite : le refus des concepts rend difficile la discussion rationnelle avec les sciences — d'où le procès en « littérature » fait à Bergson.
+- **Intuition et imagination** : l'intuition n'est pas l'imagination créatrice ; elle vise une coïncidence avec le réel, non la production d'une fiction.
+- **Un mot piégé** : les sciences cognitives nomment « intuition » un traitement rapide et non conscient ; ce n'est pas le sens bergsonien, qui est une méthode philosophique exigeante.
 
 ## Voir aussi
 

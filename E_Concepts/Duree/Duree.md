@@ -31,6 +31,10 @@ En 1922, dans *Durée et simultanéité*, Bergson discute la relativité restrei
 - **Deleuze** : le virtuel et l'actuel, la répétition comme production de différence.
 - **Sciences cognitives** : la reconsolidation de la mémoire et la mémoire procédurale donnent un écho empirique inattendu à la thèse de la survivance du passé.
 
+## Débats
+- **Dire la durée** — comment exprimer une multiplicité qualitative sans la spatialiser ? Bergson recourt aux images et aux métaphores ; c'est le problème de toute philosophie de la durée.
+- **Vérifier l'intuition** — la durée ne se mesure pas, mais elle se décrit ; ses résultats (le rire, la mémoire, l'élan vital) valent-ils comme preuves ?
+
 ## Voir aussi
 
 - Penseur : [[C_Philosophes/Bergson|Bergson]]

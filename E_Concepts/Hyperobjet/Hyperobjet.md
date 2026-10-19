@@ -15,7 +15,14 @@
 - Refonde l'expérience de l'anthropocène : la crise climatique devient une crise de perception.
 - Influence : Latour (les actants), les réalismes spéculatifs, la culture contemporaine (mélancolie écologique, éco-anxiété).
 
-## Voir aussi
+## Enjeux
+- **Une esthétique de l'écologie** — Morton propose de sortir de l'image de la « nature » comme décor : les hyperobjets sont déjà là, dans nos maisons, nos poumons et nos données.
+- **Le réalisme spéculatif** — l'hyperobjet s'inscrit dans un courant qui refuse le corrélationnisme (l'idée que nous n'avons accès qu'à notre représentation du monde).
+- **Le deuil sans fin** — l'hyperobjet produit une mélancolie écologique : on ne peut pas l'embrasser, seulement éprouver ses traces et apprendre à coexister.
+- **Critiques** — la notion est jugée vague, parfois plus poétique que conceptuelle ; d'autres lui reprochent de dépolitiser la crise climatique en la réduisant à une question de perception.
+- **Actualité** — microplastiques, PFAS, réchauffement, pandémies : les hyperobjets sont devenus des objets de politique publique, pas seulement de philosophie.
+
+## Voir aussi## Voir aussi
 
 - Courant : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]]
 - Penseur : [[C_Philosophes/Timothy_Morton|Timothy Morton]]

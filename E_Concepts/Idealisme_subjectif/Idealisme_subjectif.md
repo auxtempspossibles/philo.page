@@ -19,6 +19,11 @@ l'ensemble de sa doctrine de la science.
 - [[C_Philosophes/Fichte\|Fichte]] : son auteur — « c'est l'idéalisme subjectif : toute la réalité est dérivée du Moi ». Exposé dans le *Fondement de toute la doctrine de la science* (1794), il prolonge la doctrine de la science et fait de l'activité posante du sujet l'origine du monde.
 - [[C_Philosophes/Kant\|Kant]] : sa matrice et son repoussoir. Fichte part de la philosophie critique, dont il fut d'abord le disciple, puis la radicalise en supprimant la chose en soi : le sujet n'est plus seulement la condition de la connaissance, il est la source de toute réalité.
 
+## Enjeux
+- **Subjectif, objectif, absolu** — Fichte (le Moi), Schelling (la nature et l'absolu), Hegel (l'Esprit) donnent trois réponses au problème de la chose en soi et du fondement.
+- **Le risque du solipsisme** — si tout dérive du Moi, comment penser les autres et le monde commun ? Fichte répond par la reconnaissance et le droit, non par un moi isolé.
+- **L'héritage romantique** — l'idéalisme subjectif nourrit la philosophie de la liberté et de l'activité créatrice, mais aussi la critique de l'hypertrophie du sujet.
+
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich\|Das_absolute_Ich]] · [[E_Concepts/Tathandlung/Tathandlung\|Tathandlung]]

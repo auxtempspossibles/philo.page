@@ -20,6 +20,9 @@ Freud compare la psychique à un iceberg : la conscience n'est que la pointe. Ma
 - **Sciences cognitives** — les processus inconscients (perception pré-consciente, biais cognitifs) montrent que la conscience n'est qu'une petite partie du traitement informationnel.
 - **Freud** : dans *Interprétation du rêve* (1900), l'inconscient est le lieu où les désirs refoulés se déguisent pour accéder à la conscience sous forme de rêves ([Freud, 1900](https://psychclassics.yorku.ca/Freud/Dreams/dreams.pdf)).
 
+## Débat
+- **Inconscient freudien et inconscient cognitif** — le premier est dynamique et conflictuel (refoulement, désir) ; le second est fonctionnel (traitement non conscient de l'information). Les deux usages du mot ne se recouvrent pas.
+
 ## Voir aussi
 
 - Penseurs : [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Jung|Jung]] · [[C_Philosophes/Lacan|Lacan]]

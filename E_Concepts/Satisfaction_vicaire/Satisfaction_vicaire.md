@@ -18,6 +18,12 @@ est l'une des quatre idées clés d'Anselme.
 
 - [[C_Philosophes/Anselme_de_Cantorbery\|Anselme_de_Cantorbery]] : son auteur (*Cur Deus Homo*, ~1098). Développée sous forme de dialogue avec Boso, la doctrine démontre par la seule raison la nécessité de l'incarnation : la créature finie ne peut offrir une réparation proportionnée à l'offense faite à un être infini.
 
+## Enjeux et critiques
+- **La logique de la réparation** — l'offense faite à un être infini exige une réparation infinie ; l'homme fini ne peut la fournir, d'où la nécessité d'un Dieu-homme.
+- **La critique de la « rançon »** — Anselme déplace la rédemption : il ne s'agit plus d'un rachat au diable, mais d'une satisfaction due à la justice divine.
+- **Réception** — la doctrine est contestée par Abélard (théorie de l'exemple et de l'amour) et par la Réforme (justification par la foi, non par la satisfaction).
+- **Actualité théologique** — les théologies contemporaines discutent encore la violence de la satisfaction : Dieu exige-t-il vraiment le sacrifice de son Fils ?
+
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Argument_ontologique/Argument_ontologique\|Argument ontologique]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum\|Fides quaerens intellectum]] · [[E_Concepts/Nominalisme/Nominalisme\|Nominalisme]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux\|Réalisme des universaux]] · [[E_Concepts/Scolastique/Scolastique\|Scolastique]] · [[E_Concepts/Augustinisme/Augustinisme\|Augustinisme]]

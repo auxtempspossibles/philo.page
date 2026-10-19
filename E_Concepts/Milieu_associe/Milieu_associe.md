@@ -31,6 +31,8 @@ L'exemple canonique, chez Simondon, est la **turbine Guimbal** : plongée dans u
 - **Le milieu avant l'agent** : penser les systèmes d'IA comme des objets techniques **associés** à un milieu (données, écrans, usages, institutions) interdit d'y voir des agents autonomes tombés du ciel — c'est la critique simondonienne des débats sur l'« autonomie » des modèles.
 - **La métastabilité comme régime normal** : un système qui se stabilise complètement devient incapable d'apprendre ; l'équilibre n'est pas la santé d'un système.
 - **Le milieu est politique** : qui construit le milieu associé des techniques contemporaines ? Simondon répondait « le réseau et la culture technique » ; Stiegler, « les institutions de la contribution » — la question reste ouverte.
+- **Un opérateur de méthode** : le milieu associé n'est pas un objet mais un opérateur pour penser la genèse ; il se vérifie dans des études de cas (turbine, réseau, plateforme), non dans une définition générale.
+- **Une limite** : la notion est parfois jugée métaphorique ; Simondon ne donne pas de critère net pour distinguer un milieu associé d'un simple contexte ou d'un environnement subi.
 
 ## Voir aussi
 
