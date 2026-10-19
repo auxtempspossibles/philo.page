@@ -434,3 +434,18 @@ noyaux sont faits ; il reste les items à petit gap (gain rapide) et les concept
 
 Mêmes règles qu'au §10 : un lot = un commit, citations vérifiées, `verify_links.py` vert, z dette.
 Priorité de correction : toute fuite d'anglais/chinois et toute citation inventée rencontrée en route.
+
+### 11.1 Bilan de la relance M1→M4 (2026-10-18)
+
+**Tous les lots commités** : `6226615` (M1), `9074c05` (M2), `92f6781` (M3), `716dafe` (M4).
+
+| Lot | Résultat |
+|---|---|
+| **M1 — œuvres** | Bergson 71 · Wiener 71 · Condition postmoderne 70 · Empire 70 · Kuhn 56 — **0 œuvre sous seuil**. Corrections : fuite de chinois dans *Empire*, citation inventée de Kuhn, citations de Lyotard re-sourcées, dates de Stiegler/Lefebvre/Moréas |
+| **M2 — penseurs** | Moréas 65 · Poe 70 · Jung 66 · Lacan 69 · Proust 70 · Lefebvre 67 · Newton 67 · Stiegler 68 · Laplace 66 — **0 penseur sous seuil**. Dates et œuvres corrigées (Moréas 1856-1910, Lefebvre Hagetmau/Pau, Stiegler 1952-2020, Newton *Principia*, Poe *Tamerlane*, Lacan *Écrits*) |
+| **M3 — concepts petit gap** | 14 concepts complétés (Inconscient, Milieu associé, Intuition, Durée, Idéalisme subjectif, Das absolute Ich, Satisfaction vicaire, Néant, Tabula rasa, Raison d'État, Intersectionnalité, Épochè, Hyperobjet, Tathandlung) |
+| **M4 — concepts très cités** | Aliénation 46 · Langage 45 · Substance/ousia 47 · Téléologie 45 · Souveraineté 45 · Authenticité 45 |
+
+**Métriques finales** : **55 items sous seuil** (contre 89 au début de la relance) — **0 penseur**, **0 œuvre**, 55 concepts. `verify_links.py` : 331 fichiers, 4162 liens, 0 cassé, 0 fuite ; bidirectionnalité à z dette hors `Shankara→Plotin`.
+
+**Reste ouvert** : 55 concepts (les plus cités : `Moteur_immobile` 20/45, `Maieutique` 21/45, `Intellectualisme_moral` 20/45, `Examen_de_vie` 20/45, `Question_socratique` 20/45, `Socratisme` 20/45, `Conscience` 39/45, `Temps` 35/45). Puis A5/A6/A7.

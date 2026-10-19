@@ -84,14 +84,14 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 
 | Critère | État |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 331 fichiers, 4112 liens |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 331 fichiers, 4162 liens |
 | Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
 | Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
-| Œuvres fondamentales ≥ 70 lignes | ⚠️ 5 restantes : Bergson 65, Wiener 65, Lyotard 53, Hardt & Negri 61, Kuhn 50 |
+| Œuvres fondamentales ≥ 70 lignes | ✅ 0 œuvre sous seuil (Kuhn 56, seuil 55) |
 | 12 concepts noyaux ≥ 45 lignes | ✅ (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia) |
-| Penseurs < 50 lignes | ⚠️ 9 restants (Moréas, Poe, Jung, Lacan, Proust, Lefebvre, Newton, Stiegler, Laplace) |
-| Concepts sous seuil | ⚠️ ~75 (les plus cités d'abord : Anthropocene, Differend, Causalite, Determinisme, Ethique, Libre_arbitre, Neant) |
+| Penseurs < 50 lignes | ✅ 0 penseur sous seuil |
+| Concepts sous seuil | ⚠️ 55 (les plus cités d'abord : Moteur_immobile, Maieutique, Intellectualisme_moral, Examen_de_vie, Question_socratique, Socratisme, Conscience, Temps) |
 | Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
 
-> Prochaine cible : les 5 œuvres < 70 l., puis les 7 concepts les plus cités. Détail dans [PLAN](./PLAN) §10.4 et [GOAL](./GOAL).
+> Prochaine cible : les 8 concepts les plus cités sous 45 l. Détail dans [PLAN](./PLAN) §11.1 et [GOAL](./GOAL).

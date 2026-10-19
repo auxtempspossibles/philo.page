@@ -3,7 +3,12 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-18** — **Session d'approfondissement L1→L8 : 28 fiches réparées/enrichies, 113 → 89 items sous seuil.**
+> Dernière mise à jour : **2026-10-18** — **Relance M1→M4 : 19 œuvres/penseurs/concepts supplémentaires, 89 → 55 items sous seuil.**
+> **0 œuvre et 0 penseur sous seuil** ; 5 œuvres et 9 penseurs corrigés (dates, œuvres, attributions : Moréas, Poe, Lefebvre, Stiegler, Newton…).
+> **Concepts** : 14 petits gaps soldés + 6 concepts très cités à 45 l. (Aliénation, Langage, Substance, Téléologie, Souveraineté, Authenticité).
+> Verify : **331 fichiers, 4162 liens, 0 cassé, 0 fuite** ; bidirectionnalité à z dette hors `Shankara→Plotin` (voulue).
+>
+> Mise à jour précédente : **2026-10-18** — **Session d'approfondissement L1→L8 : 28 fiches réparées/enrichies, 113 → 89 items sous seuil.**
 > **Hubs réparés** : Mill 45→87 l. (attributions fausses), Arendt 49→86 l. (œuvre « Pensée sans rideau » inexistante).
 > **Œuvres** : Méditations 70, Hume 76 (confusion Locke/Hume), Organon 67, Généalogie 65, Bauman 65, Baudrillard 70, Différend 71.
 > **Concepts** : 12 noyaux ≥ 45 l. (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia).
