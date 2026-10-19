@@ -62,7 +62,7 @@
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]].
 - **Morale** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 
-- **Œuvre (synthèse)** → [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|L'Essai sur l'entendement humain]] (synthèse de l'*Enquête sur l'entendement humain*).
+- **Œuvre** → [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Enquête sur l'entendement humain]] (1748 — ne pas confondre avec l'*Essai* de Locke, 1690).
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]]
