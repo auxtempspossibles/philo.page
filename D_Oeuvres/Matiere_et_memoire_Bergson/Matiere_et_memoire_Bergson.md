@@ -52,6 +52,12 @@ Publié en 1896, *Matière et mémoire. Essai sur la relation du corps à l'espr
 - Le dualisme bergsonien est méthodologique : âme et corps sont des **aspects** de l'expérience, non deux choses.
 - À comparer avec la **rétention** husserlienne (temps immanent) et avec la mémoire procédurale contemporaine.
 
+## Débats
+
+- **Le statut du souvenir pur** — l'hypothèse d'une mémoire virtuelle qui survit hors du cerveau est-elle testable, ou métaphysique ? Les neurosciences parlent de traces, de reconsolidation et de réseaux ; Bergson répond que le cerveau est un filtre d'action, pas un réservoir d'images.
+- **Le dualisme** — Bergson refuse les deux substances, mais distingue deux ordres (matière et mémoire). Est-ce un dualisme de fait, un monisme de l'expérience, ou une ontologie des images ? La conclusion reste discutée.
+- **Mémoire et temps** — la mémoire bergsonienne est-elle la même chose que la rétention husserlienne ou la mémoire proustienne ? Les trois descriptions ne se recouvrent pas : durée vécue, conscience intentionnelle, résurrection involontaire.
+
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Bergson|Bergson]]

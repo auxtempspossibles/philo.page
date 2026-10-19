@@ -417,3 +417,20 @@ L'objectif n'est plus de couvrir, c'est de **monter en qualité** sur un cœur d
 **Métriques finales** (`depth_metrics.py`) : **89 items sous seuil** (contre 113) — penseurs **9** (contre 14), œuvres **5** (contre 12), concepts **75** (contre 87). `verify_links.py` : **331 fichiers, 4112 liens, 0 cassé, 0 fuite** ; bidirectionnalité à **z dette** hors `Shankara→Plotin`.
 
 **Reste ouvert, par rendement** : les 5 œuvres < 70 l. (`Matiere_et_memoire_Bergson` 65, `Cybernetics_Wiener` 65, `La_Condition_postmoderne_Lyotard` 53, `Empire_Hardt_et_Negri` 61, `Structure_Revolutions_Kuhn` 50) ; les 9 penseurs < 50 l. (Moreas, Poe, Jung, Lacan, Proust, Lefebvre, Newton, Stiegler, Laplace) ; les ~75 concepts sous seuil (les plus cités d'abord : Anthropocene, Differend, Causalite, Determinisme, Ethique, Libre_arbitre, Neant).
+
+---
+
+## 11. RELANCE — lots M1→M4 (2026-10-18, après L1→L8)
+
+**Constat :** 89 items sous seuil — 5 œuvres, 9 penseurs, 75 concepts. Les hubs majeurs et les concepts
+noyaux sont faits ; il reste les items à petit gap (gain rapide) et les concepts très cités encore courts.
+
+| Lot | Contenu | Cible |
+|---|---|---|
+| **M1 — œuvres** | `Matiere_et_memoire_Bergson` (65), `Cybernetics_Wiener` (65), `La_Condition_postmoderne_Lyotard` (53), `Empire_Hardt_et_Negri` (61), `Structure_Revolutions_Kuhn` (50) | 70 l. (Kuhn 55) |
+| **M2 — penseurs** | `Jean_Moreas` (45), `Edgar_Allan_Poe` (44), `Jung` (48), `Lacan` (44), `Proust` (44), `Henri_Lefebvre` (43), `Isaac_Newton` (43), `Stiegler` (43), `Laplace` (42) | ≥ 50 l. |
+| **M3 — concepts à petit gap** | 14 concepts à ≤ 6 lignes du seuil (Inconscient, Milieu_associe, Intuition, Duree, Idealisme_subjectif, Das_absolute_Ich, Satisfaction_vicaire, Neant, Tabula_Rasa, Raison_dEtat, Intersectionnalite, Epoche, Hyperobjet, Tathandlung) | seuil (30 ou 45) |
+| **M4 — concepts très cités** | `Alienation` (25/45), `Langage` (27/45), `Substance_ousia` (24/45), `Teleologie` (26/45), `Souverainete` (26/45), `Authenticite` (25/45) | ≥ 45 l. |
+
+Mêmes règles qu'au §10 : un lot = un commit, citations vérifiées, `verify_links.py` vert, z dette.
+Priorité de correction : toute fuite d'anglais/chinois et toute citation inventée rencontrée en route.

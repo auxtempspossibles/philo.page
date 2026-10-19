@@ -42,6 +42,23 @@ le savoir à l'ère informatique, la pragmatique des récits.
 - C'est le meilleur **point d'ancrage philosophique** des analyses du numérique : la performativité décrit exactement la logique des plateformes, des indicateurs et des gouvernements par la donnée (cf. [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]]).
 - Le couple **récits / jeux de langage** éclaire les autres fiches : Bauman (la modernité liquide comme incapacité à stabiliser les récits), Baudrillard (l'effondrement du référent), Habermas (l'anti-postmodernisme assumé).
 
+## Débats
+
+- **La performativité est-elle une fatalité ?** — Lyotard décrit la légitimation par l'efficacité comme une tendance lourde ; il ne l'accepte pas. La question est de savoir si une résistance est possible, et sur quelles institutions (université, recherche, éducation) elle peut s'appuyer.
+- **Postmoderne ou hypermoderne ?** — certains sociologues (Lipovetsky) préfèrent parler d'hypermodernité : la modernité ne serait pas finie, elle se radicaliserait. Lyotard répond que le postmoderne est un moment de la modernité, non son dépassement.
+- **Le différend et la politique** — l'hétérogénéité des jeux de langage rend-elle la justice impossible ? Lyotard refuse l'idée d'un tribunal universel, mais cherche des règles locales et provisoires ; c'est le point de départ du *Différend* (1983).
+- **La réception critique** — Habermas voit dans le postmodernisme un abandon de la raison communicationnelle ; Rorty s'en réjouit comme d'une fin de la métaphysique ; les théoriciens du numérique en font un prophète de la crise de l'information.
+- **Le relativisme** — la méfiance envers les métarécits n'implique pas que toutes les opinions se valent : Lyotard maintient une exigence de rigueur et de justice locale, mais refuse le critère universel qui la garantirait.
+- **L'héritage empirique** — les études sur la recherche, l'évaluation et la gouvernance universitaire ont confirmé la performativité décrite en 1979, souvent sans se réclamer de Lyotard.
+
+## Pourquoi lire ce texte aujourd'hui
+
+- **Une grille pour le numérique** — la performativité, la légitimation par les indicateurs et la fin du métalangage décrivent les plateformes, les classements et la gouvernance par la donnée.
+- **Un diagnostic de l'université** — le savoir vendu, évalué, indexé : la critique de la marchandisation de la recherche reste actuelle.
+- **Un texte court et risqué** — ses thèses sont parfois datées ou provocatrices, mais il oblige à se demander ce qui légitime encore nos discours.
+- **Un jalon du débat sur la raison** — lire Lyotard avec Habermas, c'est entrer dans la dispute la plus structurante de la philosophie continentale des années 1980.
+- **Une œuvre de circonstance** — le rapport a été commandé par un gouvernement ; sa brièveté et son ton polémique sont aussi des effets de commande.
+
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]

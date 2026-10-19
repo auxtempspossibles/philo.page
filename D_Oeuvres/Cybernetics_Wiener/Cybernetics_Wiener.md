@@ -51,6 +51,12 @@
 - Le mot « cybernétique » désigne chez lui la commande, non une philosophie de l'esprit : le glissement ultérieur vers la cognition est un effet de postérité.
 - À comparer avec le texte de 1943 (« Behavior, Purpose and Teleology »), plus court et plus net sur la finalité.
 
+## Débats
+
+- **Une science ou une métaphore ?** — la cybernétique a-t-elle produit des lois unifiées, ou un vocabulaire (feedback, information, contrôle) exporté vers la biologie, la sociologie et la politique ? Sa dispersion après 1960 suggère la seconde réponse.
+- **Le sens et la machine** — la boucle de rétroaction explique la régulation, non la compréhension : un système peut poursuivre un but sans représenter ce but. La critique de Searle et le débat sur l'intentionnalité en découlent.
+- **L'automation et la politique** — Wiener avertit des effets sociaux de l'automatisation, mais ne propose pas d'institution de contrôle ; la question de la propriété des machines et de la répartition du temps libéré reste ouverte.
+
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Norbert_Wiener|Norbert Wiener]]

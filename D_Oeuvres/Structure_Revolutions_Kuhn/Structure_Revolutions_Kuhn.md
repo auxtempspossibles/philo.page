@@ -28,9 +28,9 @@ crise, la révolution, la dissémination du nouveau paradigme, l'incommensurabil
 
 ## Citations marquantes
 
-> « La science ne progresse pas vers la vérité ; elle s'éloigne du cadre conceptuel d'avant. »
-> — Post-scriptum (1969)
-> « Après une révolution, les scientifiques travaillent dans un monde différent. » — Chapitre X
+> « Nous devons peut-être renoncer à la notion, explicite ou implicite, selon laquelle les changements de paradigme rapprochent les scientifiques, et ceux qui apprennent d'eux, toujours plus près de la vérité. » — Post-scriptum (1969)
+
+> « Après une révolution, les scientifiques travaillent dans un monde différent. » — Chapitre X (paraphrase ; Kuhn écrit que le monde du scientifique change avec le paradigme)
 
 ## Postérité
 
@@ -38,6 +38,13 @@ Révolution en philosophie des sciences : sociologie des sciences (Latour, Bloor
 « tournant historique » de la philosophie des sciences ; reprise par Lakatos, Feyerabend
 (qui radicalise l'incommensurabilité) ; le mot « paradigme » passe dans le vocabulaire
 commun — souvent au prix d'une simplification.
+
+## Réception et débats
+
+- **La sociologie des sciences** — Bloor, Latour et Woolgar s'appuient sur Kuhn pour décrire la science comme pratique sociale ; Kuhn refusera pourtant le relativisme fort qu'on lui prête.
+- **Lakatos et Feyerabend** — Lakatos propose des « programmes de recherche » pour éviter l'irrationalisme de la conversion ; Feyerabend radicalise l'incommensurabilité jusqu'à l'anarchisme méthodologique.
+- **Le mot « paradigme »** — passé dans le langage commun, il désigne souvent un simple « modèle » ou une « mode » : c'est un appauvrissement du concept, qui engage une communauté, des exemplaires et des standards.
+- **La critique réaliste** — si les paradigmes sont incommensurables, comment expliquer le succès prédictif de la science ? Les réalistes (Psillos) y voient une continuité de référence que Kuhn sous-estime.
 
 ## Voir aussi
 
