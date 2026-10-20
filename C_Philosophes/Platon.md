@@ -111,6 +111,7 @@
 - **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]] — la réminiscence comme version platonicienne du savoir nécessaire.
 - **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] — les Formes séparées ne peuvent servir de cause efficiente : l'objection d'Aristote.
 - **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — le refus de s'évader du *Criton* comme fondement de l'exemplarité.
+- **Simulacre** → [[E_Concepts/Simulacre/Simulacre|Simulacre]] — la division de l'image en icône et simulacre dans le *Sophiste*.
 
 
 ## Notes personnelles
