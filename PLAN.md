@@ -4,10 +4,12 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-19** · état vérifié sur le disque (`verify_links.py` : 339 fichiers, 4330 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+> Maj : **2026-10-20** · état vérifié sur le disque (`verify_links.py` : 339 fichiers, 4530 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
 >
-> **▶ Session N1→N3 « Angoisse existentielle » exécutée le 2026-10-19 (voir §12) :** concept séparé, trois fiches stoïciennes, quatre œuvres stoïciennes.
-> Prochaine étape possible : A5 (liens concept→enseignement), A6 (publication) ou A7 (checklist de validation) — aucune engagée.
+> **▶ Session P1→P8 exécutée le 2026-10-20 (voir §13) :** 18 concepts remis au niveau de profondeur, une œuvre complétée ;
+> **55 → 37 concepts sous seuil**.
+> Prochaine étape possible : **P9→P11** (37 concepts restants, du plus cité au moins cité), puis A5 (liens concept→enseignement),
+> A6 (publication) ou A7 (checklist de validation) — aucune engagée.
 
 ---
 
@@ -16,8 +18,14 @@
 - **138 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18 ;
   `Epictete`, `Seneque`, `Marc_Aurele` créées le 2026-10-19). `E_Concepts/` **99** · `D_Oeuvres/` **30** ·
   `B_Disciplines/` 10 · `F_Auteurs_Contemporains/` **7** · traditions : **toutes** ont leur `periode.md`.
-  Verify : **339 fichiers, 4330 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
+  Verify : **339 fichiers, 4530 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
   (hors `Shankara→Plotin`, voulue).
+- **Session P1→P8 — concepts sous seuil (2026-10-20)** : 18 concepts remis au niveau de profondeur
+  (`Angoissee` 75 l., `Conscience` 66, `Temps` 57, `Mort` 55, `Examen_de_vie` 56, `Beauté/Esthétique` 54,
+  `Dignité de l'homme` 53, `Scepticisme` 67, `Observation` 51, `Réalisme des universaux` 56, `Augustinisme` 55,
+  `Argument ontologique` 56, `Post-vérité` 48, `Maieutique` 56, `Utopie` 55, `Métarécit` 47, `Tolérance` 59,
+  `Intellectualisme moral` 47, `Fides quaerens intellectum` 63) + l'œuvre *Critique de la faculté de juger* complétée
+  (58 → 71 l.) ; `depth_metrics.py` : **55 → 37 concepts sous seuil**, 0 penseur, 0 œuvre.
 - **Session N1→N3 « Angoisse existentielle » (2026-10-19)** : `Angoisse` est **séparé** en deux concepts —
   `Angoissee` reste la catégorie technique (vertige kierkegaardien, néant heideggérien, conscience de sa
   propre possibilité), `Angoisse_existentielle` (102 l.) est la **grille appliquée** : huit troubles existentiels,
@@ -272,9 +280,11 @@ PY
    factuelle P1+P2+P3, bidirectionnalité complète (58 retours), conventions sans accents rétablies.
 2. **Il n'y a plus de lot en suspens.** Toute nouvelle tâche doit d'abord passer par ici :
    la décrire, la chiffrer (fiches, liens, retours), puis la committer lot par lot.
-   Idées de suites possibles (aucune engagée) : fiches manquantes de second rang
-   (Damiron, Paul Janet, Zhuangzi, Nagarjuna…), seconde passe de profondeur sur les œuvres
-   encore < 60 l., relecture croisée des fiches de courant.
+   Idées de suites possibles (aucune engagée) : **P9→P11 — les 37 concepts encore sous seuil**
+   (les plus cités : `Theorie_des_Formes` 28/45, `Ignorance_socratique` 20/45, `Moteur_immobile` 20/45,
+   `Scolastique` 27/45, `Intentionnalite` 26/45, `Nominalisme` 26/45, puis 23 concepts à 30 l.) ;
+   fiches manquantes de second rang (Damiron, Paul Janet, Zhuangzi, Nagarjuna…) ; relecture croisée
+   des fiches de courant.
    **Pas de batch de subagents sans accord explicite.**
 3. Avant de créer une fiche : `ls C_Philosophes/ E_Concepts/ D_Oeuvres/` — ne jamais lier un nom non listé (`Ficher d'abord, lier ensuite`, §5).
 4. Tenir §0 à jour ; `verify_links.py` vert + `--bidirectional` sur le(s) dossier(s) touché(s) avant chaque commit (les 5 zones principales sont actuellement à 0 manquance, hors `Shankara→Plotin`, voulue).

@@ -1,7 +1,7 @@
 # GOAL — Qualité des points d'entrée du corpus (lots L1→L8)
 
-> **Date :** 2026-10-19
-> **State :** ✅ **Atteint le 2026-10-19** — session L1→L8, relance M1→M4, puis **session N1→N3 « Angoisse existentielle »** (hors reste explicitement listé ci-dessous)
+> **Date :** 2026-10-20
+> **State :** ✅ **Atteint le 2026-10-20** — session L1→L8, relance M1→M4, **session N1→N3 « Angoisse existentielle »**, puis **session P1→P8 (18 concepts remis au niveau de profondeur)** (hors reste explicitement listé ci-dessous)
 > **Source de vérité :** [PLAN.md](./PLAN.md) §10 · [TODO.md](./TODO.md)
 
 ---
@@ -80,23 +80,25 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 
 ---
 
-## 📊 État final (2026-10-19)
+## 📊 État final (2026-10-20)
 
-- **339 fichiers** · **4330 liens** · **0 cassé** · **0 fuite `wiki/`**
+- **339 fichiers** · **4530 liens** · **0 cassé** · **0 fuite `wiki/`**
 - **Bidirectionnalité :** z dette (hors `Shankara→Plotin`, voulue)
-- `depth_metrics.py` : **55 items sous seuil** (contre 113 au départ) — penseurs **0**, œuvres **0**,
-  concepts **55**
+- `depth_metrics.py` : **37 items sous seuil** (contre 113 au départ) — penseurs **0**, œuvres **0**,
+  concepts **37**
 - **A1 ✅** : les quatre piliers sont réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82)
 - **N1→N3 ✅** : `Angoisse` séparé (catégorie / grille appliquée) ; 138 fiches penseurs, 99 concepts, 30 œuvres
+- **P1→P8 ✅** : 18 concepts remis au niveau de profondeur (55 → 37 sous seuil) + *Critique de la faculté de juger* complétée (71 l.)
 
 ---
 
 ## 🔜 Reste ouvert (aucun lot engagé)
 
-1. **55 concepts sous seuil** — les plus cités : Moteur_immobile (20/45), Maieutique (21/45),
-   Intellectualisme_moral (20/45), Examen_de_vie (20/45), Question_socratique (20/45), Socratisme (20/45),
-   Conscience (39/45), Temps (35/45), Obsolescence programmée des petits gaps.
-   *(La session N a créé `Angoisse_existentielle` au-dessus du seuil : elle ne rentre pas dans ce décompte.)*
+1. **37 concepts sous seuil** — les plus cités : `Theorie_des_Formes` (28/45), `Ignorance_socratique` (20/45),
+   `Moteur_immobile` (20/45), `Scolastique` (27/45), `Intentionnalite` (26/45), `Nominalisme` (26/45),
+   `Idee_innee` (25/45), `Obedissance_a_la_conscience` (20/45), `Les_quatre_causes` (26/45), `Juste_milieu` (24/45),
+   `Causalite` (20/45), `Symbole` (18/45), `Zoon_politikon` (23/45), `Inconscient` (32/45) — puis 23 concepts à 30 l.
+   *(La série P a solder les 18 concepts les plus cités ; le seuil d'un concept cité ≥ 8 fois reste 45 l., 30 l. sinon.)*
 2. **A5/A6/A7** : liens concept→enseignement, décision de publication, checklist de validation publique.
 
 **Chaque lot = un commit.** Vérification `verify_links.py` avant chaque commit.

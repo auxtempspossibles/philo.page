@@ -80,7 +80,7 @@ python3 scripts/verify_links.py --bidirectional 07_Contemporain   # retours, apr
 ⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
 relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.
 
-## État de qualité (checklist A7 — 2026-10-19)
+## État de qualité (checklist A7 — 2026-10-20)
 
 | Critère | État |
 |---|---|
@@ -96,4 +96,4 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 | Stoïciens impériaux | ✅ `Epictete` 85 l. · `Seneque` 93 l. · `Marc_Aurele` 87 l. + 4 œuvres (70-73 l.) |
 | Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
 
-> Prochaine cible : les 8 concepts les plus cités sous 45 l. Détail dans [PLAN](./PLAN) §12 et [GOAL](./GOAL).
+> Prochaine cible : les 37 concepts encore sous le seuil, du plus cité au moins cité. Détail dans [PLAN](./PLAN) §13 et [GOAL](./GOAL).
