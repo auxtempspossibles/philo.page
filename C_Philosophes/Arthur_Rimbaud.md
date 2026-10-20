@@ -46,6 +46,7 @@
 - **Beauté** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]
 - **Rêve** → [[E_Concepts/Reve/Reve|Rêve]]
 - **Inconscient** → [[E_Concepts/Inconscient/Inconscient|Inconscient]]
+- **Symbole** → [[E_Concepts/Symbole/Symbole|Symbole]] — le « voyant » et le poème comme expérience de perception non ordinaire.
 
 ---
 *Créée le : 2026-10-14 (Symbolisme)*

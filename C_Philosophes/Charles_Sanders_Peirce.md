@@ -71,6 +71,7 @@
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité comme point de convergence de l'enquête, non comme correspondance statique.
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]] — les quatre méthodes de fixation de la croyance ; la méthode scientifique.
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] — le doute réel contre le doute verbal : critique du doute cartésien.
+- **Symbole** → [[E_Concepts/Symbole/Symbole|Symbole]] — le symbole est le signe par convention, distinct de l'icône et de l'indice.
 
 ## Notes personnelles
 - Peirce est le fondateur le plus méconnu de la philosophie américaine : trois disciplines, une vie sans poste, une œuvre posthume.
