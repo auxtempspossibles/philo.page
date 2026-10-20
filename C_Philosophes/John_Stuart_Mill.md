@@ -64,6 +64,7 @@
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (au sens méthodologique ; Mill en critique le versant autoritaire).
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Logique/Logique|Logique]].
 - **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] · **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] · **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] · **Justice** → [[E_Concepts/Justice/Justice|Justice]].
+- **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] — l'argument de la stabilité : tolérer une conviction jugée fausse devient risqué pour ceux qui la jugent (De la liberté).
 
 ## Réception et débats
 - **L'utilitarisme en procès** — Bernard Williams lui reproche de détruire l'intégrité personnelle (je serais obligé de tuer un innocent si le calcul l'exige) ; Rawls lui oppose la priorité des libertés et le refus d'agréger les préférences ; Moore dénonce le « sophisme naturaliste » de sa preuve du principe d'utilité.

@@ -67,6 +67,7 @@ L'ironie de sa situation : c'est un esclave devenu le plus célèbre des stoïci
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] — la droiture du jugement comme seul bien.
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — « la mort n'a rien de terrible » : c'est l'opinion sur la mort qui est terrible.
 - **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — l'exercice quotidien de l'examen des jugements (*Manuel*, ch. 5).
+- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — la thèse socratique comme exercice quotidien de l'examen des jugements.
 
 ## Notes personnelles
 

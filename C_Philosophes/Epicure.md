@@ -70,6 +70,7 @@
 - **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]] — refusée : la nature ne poursuit aucune fin.
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort n'est rien pour nous : l'athéorie de la mort.
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — la peur de la mort, premier quart du tétrapharmakon.
+- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — la version utilitaire : la justice est ce qui n'envoie pas de mal, en espérant n'en pas recevoir.
 
 
 ## Notes personnelles

@@ -86,6 +86,7 @@
 - **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — la matière comme puissance recevant la forme.
 - **Nature** → [[E_Concepts/Nature/Nature|Nature]] — la *physis* : ce qui se meut par soi, contre la *technè* qui imite.
 - **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — la *Poétique* : la tragédie comme mimesis, la catharsis ; la beauté comme ordre des parties.
+- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — l'objection d'Aristote : la sagesse pratique et la faiblesse de la volonté (*Éthique à Nicomède*, VI).
 
 ## Notes personnelles
 - Aristote est **le premier grand systématicien** : il a inventé presque toutes les disciplines philosophiques (logique, métaphysique, éthique, politique, esthétique, biologie, physique…).

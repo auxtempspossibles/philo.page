@@ -90,6 +90,7 @@
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la triple présence de l'avenir, du passé et du présent dans l'âme.
+- **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] — le *credo ut intelligam* et la lumière intelligible.
 
 
 ## Notes personnelles

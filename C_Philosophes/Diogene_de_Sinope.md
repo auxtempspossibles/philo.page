@@ -66,6 +66,7 @@
 - **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — hérité de Socrate, mais exercé publiquement et sans école.
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] — le bien comme manière de vivre, sans fondement métaphysique.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme indépendance (autarkeia) et non comme droit.
+- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — la thèse socratique radicalisée : vivre en acte ce que l'on enseigne.
 
 ## Notes personnelles
 - Le rapport entre cynisme et bouddhisme (renoncement, détachement) est une piste féconde, mais les voies diffèrent : le cynique provoque le monde, le moine s'en retire.

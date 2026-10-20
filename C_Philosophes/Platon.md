@@ -106,6 +106,7 @@
 - **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — le réceptacle (khora) du Timée, ancêtre du concept de matière.
 - **Savoir** → [[E_Concepts/Savoir/Savoir|Savoir]] — la connaissance comme réminiscence et vision de l'intelligible.
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — le *Phédon* : l'immortalité de l'âme comme réponse à la mort (thèse, 70 av. J.-C.).
+- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — l'argument de la définition (*Ménon*), l'analogie de l'artisan (*République*) et la thèse du *Gorgias*.
 
 
 ## Notes personnelles
