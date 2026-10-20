@@ -54,6 +54,7 @@ le travail en équipe : chaque maillon peut être repris, contesté, réécrit (
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] · [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaire]] · [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
+- Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Somme théologique]] · [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la raison pure]]
 - Penseurs : [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] · [[C_Philosophes/Abelard|Abélard]] · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] · [[C_Philosophes/Petrarque|Pétrarque]] · [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]]
 - Périodes : [[02_Moyen_Age/periode|Moyen Âge]] · [[02_Moyen_Age/Scolastique/Scolastique|Scolastique (courant)]]
 

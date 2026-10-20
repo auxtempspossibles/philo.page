@@ -10,7 +10,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *La Structure du comportement* | 1942 | Critique du behaviorisme et de la psychologie associationniste |
-| *Phénoménologie de la perception* | 1945 | Chef-d'œuvre : le corps propre, la perception, l'ambiguïté |
+| [[D_Oeuvres/Phenomenologie_perception_Merleau_Ponty/Phenomenologie_perception_Merleau_Ponty|Phénoménologie de la perception]] | 1945 | Chef-d'œuvre : le corps propre, la perception, l'ambiguïté |
 | *Humanisme et terreur* | 1947 | Essai sur le communisme et la violence politique |
 | *Sens et non-sens* | 1948 | Art, langage, histoire |
 | *Éloge de la philosophie* | 1953 | Leçon inaugurale au Collège de France |

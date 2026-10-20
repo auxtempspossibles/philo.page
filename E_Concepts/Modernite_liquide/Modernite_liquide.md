@@ -27,6 +27,35 @@ gouverner — la fragilité des institutions est une condition de leur pouvoir (
 - Taylor et Sennett défendent la valeur de la **durée**, de l'engagement et du travail de soi contre la liquidité.
 - Lyotard formule déjà le diagnostic (fin des grands récits) ; Bauman le traduit en sociologie quotidienne.
 
+## La thèse de Bauman
+
+La « modernité liquide » désigne un régime de transformation permanente :
+plus rien ne dure, les structures se dissolvent, et les formes sociales —
+contrats, relations, hiérarchies, identités — deviennent fluides. La solidité
+n 'est plus un idéal mais un vestige : ce qui paraît stable n 'est que le
+résultat provisoire d 'une perpétuelle refonte (paraphrase).
+
+Le concept est le counterpart exact de la « modernité solide » : là où celle-ci
+avait fait de la société la condition de l 'individu, celle-là rend
+l 'insécurité la condition de la liberté (paraphrase).
+
+## Les quatre traits
+
+- **L 'incertitude** — l 'avenir n 'est plus prévisible, et la planification
+cède la place à l 'improvisation.
+- **La consumation** — on ne consomme plus des objets, mais des expériences et
+des sensations ; le marché de la culture fournit des occasions d 'être.
+- **La déstructuration** — le temps de travail se fragmente, et avec lui les
+relations : le « moi flexible » remplace le sujet stable.
+- **La dépendance** — l 'individu liquide est libre, mais il est aussi
+dépendant du marché, de la consommation et de l ' opinion (paraphrase).
+
+## Les critiques
+
+La thèse a été critiquée pour son optimisme de tonalité et pour sa
+simplification : ces critiques visaient surtout la version sociologique de
+Bauman, plus que ses apports descriptifs (paraphrase).
+
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]

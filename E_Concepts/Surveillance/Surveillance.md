@@ -40,6 +40,7 @@
 - **L'asymétrie est le vrai enjeu** : un dispositif transparent pour tous serait un instrument démocratique ; un dispositif opaque pour quelques-uns est un instrument de domination — la différence n'est pas technique mais **politique**.
 
 ## Voir aussi
+- Œuvres : [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir]]
 
 - Concepts voisins : [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Liberte/Liberte|Liberté]].
 - Courants : [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze (sociétés de contrôle)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].

@@ -41,6 +41,7 @@ philosophie, le point de départ de toute querelle sur l'autorité de la traditi
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Maieutique/Maieutique\|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique\|Ignorance_socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral\|Intellectualisme_moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie\|Examen_de_vie]] · [[E_Concepts/Question_socratique/Question_socratique\|Question_socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience]]
+- Œuvres : [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|Apologie de Socrate]]
 
 ---
 *Créée le : 2026-09-10*

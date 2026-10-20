@@ -11,7 +11,7 @@
 |---|---|---|
 | *Salon de 1845* | 1845 | Première critique d'art, défense de Delacroix |
 | *Salon de 1846* | 1846 | « À quoi bon la critique ? » ; théorie du beau moderne |
-| *Les Fleurs du mal* | 1857 (1861, 1868) | Recueil fondateur : spleen, idéal, correspondances ; 6 pièces condamnées en 1857 |
+| [[D_Oeuvres/Les_Fleurs_du_mal_Baudelaire/Les_Fleurs_du_mal_Baudelaire|Les Fleurs du mal]] | 1857 (1861, 1868) | Recueil fondateur : spleen, idéal, correspondances ; 6 pièces condamnées en 1857 |
 | *Exposition universelle de 1855* | 1855 | Critique du progrès et du « beau bizarre » |
 | *Les Paradis artificiels* | 1860 | Haschisch, opium, illusion et morale |
 | *Le Peintre de la vie moderne* | 1863 | Constantin Guys, la modernité, le dandy, le flâneur |

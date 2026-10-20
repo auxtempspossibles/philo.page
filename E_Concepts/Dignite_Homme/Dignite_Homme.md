@@ -47,6 +47,7 @@ Une dignité que l'on **invoque** pour autrui peut aussi servir à exclure : on 
 
 - Penseurs : [[C_Philosophes/Petrarque|Pétrarque]] · [[C_Philosophes/Montaigne|Montaigne]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Buber|Buber]] · [[C_Philosophes/Levinas|Levinas]] · [[C_Philosophes/Pascal|Pascal]]
 - Concepts : [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]]
+- Œuvres : [[D_Oeuvres/De_dignitate_hominis_Pico/De_dignitate_hominis_Pico|De la dignité de l'homme]]
 - Période : [[03_Renaissance/Humanisme/Humanisme|Humanisme (courant)]]
 
 ---

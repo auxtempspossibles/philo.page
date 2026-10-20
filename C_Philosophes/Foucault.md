@@ -19,7 +19,7 @@
 | *L'Archéologie du savoir* | 1969 | Méthode : énoncés, formations discursives, archive |
 | *L'Ordre du discours* | 1971 | Leçon inaugurale : procédures de contrôle du discours |
 | *Moi, Pierre Rivière, ayant égorgé ma mère, ma sœur et mon frère* | 1973 | Dossier sur un parricide : savoir psychiatrique et justice |
-| *Surveiller et punir* | 1975 | Discipline, panoptisme, corps dociles ; naissance de la prison |
+| [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir]] | 1975 | Discipline, panoptisme, corps dociles ; naissance de la prison |
 | *Histoire de la sexualité I : La Volonté de savoir* | 1976 | Biopouvoir, hypothèse répressive, dispositif de sexualité |
 | *Histoire de la sexualité II : L'Usage des plaisirs* | 1984 | Le souci de soi dans l'Antiquité grecque |
 | *Histoire de la sexualité III : Le Souci de soi* | 1984 | Éthique et techniques de soi gréco-romaines |

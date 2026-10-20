@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Une saison en enfer* | 1873 | Poème en prose, confession mystique |
+| [[D_Oeuvres/Une_saison_en_enfer_Rimbaud/Une_saison_en_enfer_Rimbaud|Une saison en enfer]] | 1873 | Poème en prose, confession mystique |
 | *Les Illuminations* | composées 1872-1875 ; prépubliées *La Vogue* 1886 sous *Iluminations* ; livre Vanier 1914 | Poèmes en prose |
 | *Le Bateau ivre* | 1871 | Poème symboliste fondateur |
 

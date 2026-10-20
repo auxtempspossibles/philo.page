@@ -71,7 +71,7 @@ figure d'un philosophe qui ne se défend pas ? (paraphrase)
 
 - Auteur : [[C_Philosophes/Socrate|Socrate]] · [[C_Philosophes/Platon|Platon]]
 - Période : [[01_Antiquite/Socrate_Platon_Aristote/periode|Socrate, Platon, Aristote]]
-- Concepts : [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience]] · [[E_Concepts/Maieutique/Maieutique|Maieutique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Question_socratique/Question_socratique|Question socratique]]
+- Concepts : [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience]] · [[E_Concepts/Maieutique/Maieutique|Maieutique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[E_Concepts/Socratisme/Socratisme|Socratisme]]
 - Œuvres connexes : [[D_Oeuvres/Criton_Platon/Criton_Platon|Criton]] · [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]
 
 ---

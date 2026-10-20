@@ -42,6 +42,7 @@ dénonce l'exclusion de ceux qui ne participent pas pleinement à la cité (escl
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Eudaimonia/Eudaimonia\|Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu\|Juste_milieu]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes\|Les_quatre_causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile\|Moteur_immobile]] · [[E_Concepts/Substance_ousia/Substance_ousia\|Substance_ousia]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes\|Theorie des_Formes]] · [[E_Concepts/Teleologie/Teleologie\|Teleologie]]
+- Œuvres : [[D_Oeuvres/Politique_Aristote/Politique_Aristote|Politique]]
 
 ---
 *Créée le : 2026-09-10*

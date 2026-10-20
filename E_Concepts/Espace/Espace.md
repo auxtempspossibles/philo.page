@@ -8,7 +8,7 @@
 L'**espace** n'est pas un contenant vide. Il est structuré, social, vécu. Selon Lefebvre, l'espace est un produit social — il n'existe pas d'espace "naturel", toujours l'espace est fabriqué par les relations de production.
 
 - **Newton** : l'espace absolu, conteneur uniforme et infini.
-- **Kant** : l'espace est une forme a priori de la sensibilité — nous ne pouvonsExperiencer que dans l'espace.
+- **Kant** : l'espace est une forme a priori de la sensibilité — nous ne pouvons expérimenter que dans l'espace.
 - **Lefebvre** : l'espace produit (urbain, capitaliste) est un outil de domination — il organise les corps, les mouvements, les flux.
 
 ## Espace et.topologie

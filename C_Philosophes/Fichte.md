@@ -10,7 +10,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Essai d'une critique de toute révélation* | 1792 | Premier ouvrage — Kant en est l'auteur supposé |
-| *Fondement de toute la doctrine de la science* (*Grundlage der gesamten Wissenschaftslehre*) | 1794-1795 | L'**idéalisme subjectif** ; premier exposé de la *Wissenschaftslehre* |
+| [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]] | 1794-1795 | L'**idéalisme subjectif** ; premier exposé de la *Wissenschaftslehre* |
 | *Fondement du droit naturel selon les principes de la doctrine de la science* | 1796–1797 | Philosophie du droit ; la liberté comme principe |
 | *Système de la doctrine de la morale selon les principes de la doctrine de la science* | 1798 | Philosophie morale |
 | *La destination de l'homme* | 1800 | Manuel d'initiation à la doctrine de la science |

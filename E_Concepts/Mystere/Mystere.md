@@ -28,6 +28,7 @@ l'expression, il en est une modalité réussie. Le dire, c'est déjà le réduir
 ## Voir aussi
 - **Plotin** — le mystère de l 'Un : ce qui est au-delà de l 'intellect et ne se laisse pas dire ; le texte fondateur où l 'ineffable devient un thème philosophique (paraphrase).
 - Concepts : [[E_Concepts/Symbole/Symbole|Symbole]] · [[E_Concepts/Reve/Reve|Rêve]]
+- Œuvres : [[D_Oeuvres/Un_coup_de_des_Mallarme/Un_coup_de_des_Mallarme|Un coup de dés]]
 - Penseurs : [[C_Philosophes/Plotin|Plotin]]
 - Courant : [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
 

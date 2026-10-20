@@ -49,6 +49,7 @@ D'où la conclusion de Wiener : si l'on confie une décision à une machine, il 
 - **Il rend visible la question du « nous »** : aligner sur *quelles* valeurs, décidées par *qui*, pour *qui* ? C'est le point où la philosophie politique rejoint la technique (Simondon : le milieu associé ; Stiegler : les institutions de la contribution).
 
 ## Voir aussi
+- Œuvres : [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence]]
 
 - Concepts voisins : [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]].
 - Courants : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].

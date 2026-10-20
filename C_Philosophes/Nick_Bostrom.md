@@ -17,7 +17,7 @@
 | *Anthropic Bias: Observation Selection Effects in Science and Philosophy* | 2002 | Thèse développée en monographie sur les biais de l'observation et le raisonnement anthropique. |
 | *In Defence of Posthuman Dignity* et articles fondateurs du transhumanisme | 2004–2005 | Réponse aux bioconservateurs ; défense éthique de l'augmentation humaine. |
 | *Global Catastrophic Risks* (coédité avec Milan Ćirković) | 2008 | Ouvrage collectif sur les risques globaux : pandémies, changement climatique, IA, nanotechnologie. |
-| *Superintelligence: Paths, Dangers, Strategies* | 2014 | Trajectoires vers une intelligence artificielle supérieure, dangers existentiels, problème de l'alignement. |
+| [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence]] | 2014 | Trajectoires vers une intelligence artificielle supérieure, dangers existentiels, problème de l'alignement. |
 | *Human Enhancement* (coédité avec Julian Savulescu) | 2009 | Anthologie académique sur l'amélioration humaine : éthique, cognition, longévité. |
 | *Deep Utopia: Life and Meaning in a Solved World* | 2024 | Le sens de l'existence dans un monde post-scarcité et post-travail, où les problèmes techniques seraient résolus. |
 | Articles clés : « Are You Living in a Computer Simulation? » (2003) ; « The Future of Humanity » (2008) ; « Existential Risk Prevention as Global Priority » (2013) ; « The Vulnerable World Hypothesis » (2019) | 2003–2019 | Les textes fondateurs du programme de recherche de Bostrom. |

@@ -10,7 +10,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Poèmes en prose* | 1887 | Textes poétiques en prose |
-| *Un coup de dés jamais n'abolira le hasard* | 1897 (revue *Cosmopolis*) ; livre 1914 (posthume) | Poème en vers libres, innovation typographique |
+| [[D_Oeuvres/Un_coup_de_des_Mallarme/Un_coup_de_des_Mallarme|Un coup de dés jamais n'abolira le hasard]] | 1897 (revue *Cosmopolis*) ; livre 1914 (posthume) | Poème en vers libres, innovation typographique |
 | *Divagations* | 1897 | Essais poétiques et critiques |
 
 ## Idées clés

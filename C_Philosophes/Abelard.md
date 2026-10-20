@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre                       | Année      | Notes                                                                                                                                           |
 | --------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| *Logica « Ingredientibus »* | ~1100      | Premiers cours de logique ; critique de la théorie des universaux de Guillaume de Champeaux.                                                    |
+| [[D_Oeuvres/Logica_Ingredientibus_Abelard/Logica_Ingredientibus_Abelard|Logica « Ingredientibus »]] | ~1100      | Premiers cours de logique ; critique de la théorie des universaux de Guillaume de Champeaux.                                                    |
 | *Dialectica*                | ~1110-1116 | Traité complet de logique : signification, propositions, arguments, lieux dialectiques.                                                         |
 | *Sic et Non*                | ~1122      | Recueil de 158 questions théologiques accompagnées d'autorités contradictoires des Pères ; manuel de la méthode dialectique appliquée à la foi. |
 | *Theologia Summi Boni*      | ~1120      | Première formulation de sa théologie rationnelle sur l'unité et la Trinité divine.                                                              |

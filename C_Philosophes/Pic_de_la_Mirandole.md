@@ -11,7 +11,7 @@
 |---|---|---|
 | *Conclusiones nongentae* (900 conclusions) | 1486 | 900 thèses philosophiques et théologiques dans toutes les traditions — défi à quiconque veut les contredire |
 | *Apologia* | 1487 | Défense des *Conclusiones* contre les accusations d'hérésie |
-| *Oratio de hominis dignitate* (Discours sur la dignité de l'homme) | 1486 | Texte fondateur de la Renaissance — « manifeste » de l'humanisme et de la liberté ontologique |
+| [[D_Oeuvres/De_dignitate_hominis_Pico/De_dignitate_hominis_Pico|De la dignité de l'homme]] | 1486 | Texte fondateur de la Renaissance — « manifeste » de l'humanisme et de la liberté ontologique |
 | *Heptaplus* | 1489 | Commentaire des sept jours de la Création (Genèse) à travers 7 sages antiques |
 | *De ente et uno* (De l'être et de l'un) | 1491 | Contre les *antinomies* de Laurent Valla |
 | *Disquisitiones adversus astrologiam divinatricem* (Contre l'astrologie divinatoire) | posth. 1496 | Critique féroce de l'astrologie — Pic retourne aux **sources** et à la **liberté humaine** |

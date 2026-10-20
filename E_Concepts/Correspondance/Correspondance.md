@@ -25,6 +25,7 @@ mais de lui appliquer une grille, celle du symboliste (paraphrase).
 ## Voir aussi
 - Penseurs : [[C_Philosophes/Charles_Baudelaire|Baudelaire]]
 - Concepts : [[E_Concepts/Symbole/Symbole|Symbole]]
+- Œuvres : [[D_Oeuvres/Les_Fleurs_du_mal_Baudelaire/Les_Fleurs_du_mal_Baudelaire|Les Fleurs du mal]]
 
 ---
 *Créée le : 2026-10-14*

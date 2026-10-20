@@ -29,6 +29,7 @@ mentale d'une solution (paraphrase).
 
 - Penseurs : [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Hegel|Hegel]] · [[C_Philosophes/Kant|Kant]]
 - Concepts : [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des formes]] · [[E_Concepts/Dialectique/Dialectique|Dialectique]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Forme/Forme|Forme]] · [[E_Concepts/Idee_innee/Idee_innee|Idée innée]]
+- Œuvres : [[D_Oeuvres/Republique_Platon/Republique_Platon|République]] · [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la raison pure]]
 
 ---
 *Enrichie le : 2026-10-20 (P15 — 21 → 32 l. ; les quatre sens de l'Idée sont présentés comme reconstitutions d'après les fiches de Platon, d'Aristote, de Hegel et de Kant du corpus.)*

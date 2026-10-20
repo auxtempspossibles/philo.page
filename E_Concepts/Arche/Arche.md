@@ -49,6 +49,7 @@ Cette **triple unité** est le premier geste de la philosophie : chercher ce qui
 - **Vocabulaire** — « principes » en éthique, « principes » en droit, « principes » en science : trois héritages du même mot, qu'il vaut la peine de ne pas confondre.
 
 ## Voir aussi
+- Œuvres : [[D_Oeuvres/Physique_Aristote/Physique_Aristote|Physique]]
 
 - Concepts voisins : [[E_Concepts/Apeiron/Apeiron|Apeiron]] · [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]] · [[E_Concepts/Alignement/Alignement|Alignement]].
 - Période : [[01_Antiquite/periode|Antiquité]] (§I — Les Pré-socratiques).

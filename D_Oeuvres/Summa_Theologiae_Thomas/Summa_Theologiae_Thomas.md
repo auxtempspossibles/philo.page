@@ -65,7 +65,7 @@ puis répond (*respondeo*) en distinguant la classification des termes. Trois co
 
 - Auteur : [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]
 - Période : [[02_Moyen_Age/periode|Moyen Âge]] · [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]]
-- Concepts : [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] · [[E_Concepts/Causalite/Causalite|Causalité]] (les cinq voies sont des arguments causaux) · [[E_Concepts/Teleologie/Teleologie|Téléologie]] (la cinquième voie) · [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Scolastique/Scolastique|Scolastique]] · [[E_Concepts/Bien/Bien|Bien]]
+- Concepts : [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] · [[E_Concepts/Causalite/Causalite|Causalité]] (les cinq voies sont des arguments causaux) · [[E_Concepts/Teleologie/Teleologie|Téléologie]] (la cinquième voie) · [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Scolastique/Scolastique|Scolastique]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]]
 - Disciplines : [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
 - Œuvres connexes : [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Confessions]] (Augustin) · [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations]] (Descartes)
 

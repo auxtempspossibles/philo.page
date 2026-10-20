@@ -57,6 +57,7 @@ raisonner.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] · [[E_Concepts/Mystere/Mystere|Mystère]] · [[E_Concepts/Langage/Langage|Langage]] · [[E_Concepts/Simulacre/Simulacre|Simulacre]] · [[E_Concepts/Performativite/Performativite|Performativité]]
+- Œuvres : [[D_Oeuvres/Les_Fleurs_du_mal_Baudelaire/Les_Fleurs_du_mal_Baudelaire|Les Fleurs du mal]] · [[D_Oeuvres/Un_coup_de_des_Mallarme/Un_coup_de_des_Mallarme|Un coup de dés]]
 - Penseurs : [[C_Philosophes/Charles_Baudelaire|Baudelaire]] · [[C_Philosophes/Stephane_Mallarme|Mallarmé]] · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]] · [[C_Philosophes/Charles_Sanders_Peirce|Peirce]] · [[C_Philosophes/Edgar_Allan_Poe|Poe]]
 - Courant : [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
 

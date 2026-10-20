@@ -36,6 +36,7 @@ La généalogie du concept passe par trois étages :
 - **La contre-attaque est pharmacologique** : ni le refus ascétique ni la célébration technophile, mais le **soin** (thérapie, éducation, attention cultivée) — la question posée est celle des **institutions** capables de porter un milieu associé non capté.
 
 ## Voir aussi
+- Œuvres : [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir]]
 
 - Concepts voisins : [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]].
 - Courants : [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze (sociétés de contrôle)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].

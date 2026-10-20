@@ -57,6 +57,7 @@ reprise par la philosophie analytique (paraphrase).
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] · [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaire]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Scolastique/Scolastique|Scolastique]] · [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] · [[E_Concepts/Langage/Langage|Langage]]
+- Œuvres : [[D_Oeuvres/Logica_Ingredientibus_Abelard/Logica_Ingredientibus_Abelard|Logica « Ingredientibus »]]
 - Penseurs : [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] · [[C_Philosophes/Abelard|Abélard]] · [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]
 - Périodes : [[02_Moyen_Age/Scolastique/Scolastique|Scolastique (courant)]]
 

@@ -24,9 +24,43 @@ fichtéen.
 - **Tathandlung** — l'auto-position n'est pas un fait constaté, mais un acte (*Tathandlung*) ; c'est pourquoi Fichte parle d'une philosophie du faire, non de l'être.
 - **Critique** — Schelling et Hegel reprochent à Fichte de rester dans la subjectivité : l'absolu ne peut être seulement le Moi, il doit être substance et sujet.
 
+## La thèse fichtéenne
+
+Le « Moi absolu » est le nom que Fichte donne à la position de la conscience
+qui se pose elle-même avant toute déduction. Il ne s 'agit pas d 'un sujet
+substantiel, mais d 'un **acte** : le « Je pose que je suis » est la position
+fondatrice, et tout le reste — le Non-Moi, le savoir, l 'activité — en dérive
+comme moments d 'une même vie de la conscience (paraphrase).
+
+La formule est.programme : elle refuse l 'hypothèse d 'une chose qui pense
+(Descartes), et lui substitue un fondement comme l 'activité de se poser
+(paraphrase).
+
+## Les trois problèmes
+
+- **La cohérence** — si le Moi absolu est l 'activité de se poser, et si
+l 'activité se distingue de son produit, le Moi doit-il être confondu avec
+la conscience de l 'activité ? La question a été discutée par les
+néokantiens (Natorp, Cohen) et par Heidegger (paraphrase).
+- **La socialité** — si la conscience est originairement active, comment
+passer du Je au Nous ? La réponse fichtéenne — la « marche du Non-Moi »
+— est une reconstruction, non une observation (paraphrase).
+- **La lecture politique** — la thèse a été lue comme un appui pour
+l 'activité, et comme une critique de la theory passive du sujet : c 'est
+la lecture de Marx, et celle de l 'existentialisme de Sartre (paraphrase).
+
+## La postérité
+
+Le concept est au centre de l 'idéalisme allemand : il est discuté par
+Schelling, qui lui oppose le « véhicule » de l 'intuition intellectuelle, et par
+Hegel, qui en fait le premier moment de la Phénoménologie. Il a été repris
+par la psychologie de l 'attention, et il structure le débat contemporain sur
+l 'agentivité (paraphrase).
+
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]] · [[E_Concepts/Tathandlung/Tathandlung\|Tathandlung]]
+- Œuvres : [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]]
 
 ---
 *Créée le : 2026-09-11*

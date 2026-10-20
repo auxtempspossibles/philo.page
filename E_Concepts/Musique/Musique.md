@@ -30,6 +30,7 @@ Schumann (qui en fait un instrument de la vie politique) en fait un lieu classiq
 l'articulation entre esthétique et cité (paraphrase).
 ## Voir aussi
 - Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]
+- Œuvres : [[D_Oeuvres/Republique_Platon/Republique_Platon|République]] · [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]]
 - Penseurs : [[C_Philosophes/Paul_Verlaine|Verlaine]]
 
 ---

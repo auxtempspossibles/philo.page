@@ -17,7 +17,7 @@
 | *Origine de l'œuvre d'art* | 1935-1936 | L'œuvre comme mise en œuvre de la vérité ; monde et terre |
 | *Introduction à la métaphysique* | 1935 | Histoire de l'être, néant grec, question de l'être |
 | *Lettre sur l'humanisme* | 1947 | Réponse à Sartre ; critique de l'humanisme classique ; proximité de l'être et de l'Homme |
-| *Question de la technique* | 1953 | Le *Gestell* : la technique comme mode de dévoilement totalisant |
+| [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]] | 1953 | Le *Gestell* : la technique comme mode de dévoilement totalisant |
 | *Chemins qui ne mènent nulle part* (*Holzwege*) | 1950 | Essais méditatifs sur l'art, la pensée et le langage |
 | *Identité et Différence* / *Approche de Hölderlin* | 1955-1960 | *Ereignis*, appropriation de l'être par l'Homme et de l'Homme par l'être |
 
