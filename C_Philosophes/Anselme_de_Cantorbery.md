@@ -62,6 +62,7 @@
 - **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]].
 - **Satisfaction vicaire** → [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaire]].
 - **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]].
+- **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] — l'héritage augustinien du réalisme *ante rem* et de l'illumination.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
 - **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]].
 - **Métaphysique / Théologie naturelle** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].

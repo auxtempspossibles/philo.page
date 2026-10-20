@@ -62,6 +62,8 @@
 - **Maître · Albert le Grand** → disciple direct, héritier de l'aristotélisme latin à Cologne
 - **Continuité / opposition · Bonaventure** → contemporain franciscain, plus augustinien et mystique ; dialogue sur la place de la raison et de la contemplation
 - **Maître de la scolastique · [[E_Concepts/Scolastique/Scolastique|Scolastique]]** — les cinq voies et l'argument ontologique anselmien reformulés dans la [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|fides quaerens intellectum]].
+- **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] — l'héritage augustinien, tempéré par l'aristotélisme.
+- **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] — l'universal *in re*, dans les choses.
 - **Continuité · Jean Duns Scot** → successeur et critique : dispute sur la primauté de la volonté ou de l'intellect, sur l'univocité de l'être
 - **Opposition · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]]** → opposition radicale (nominalisme vs réalisme thomiste) ; fracture du Moyen Âge tardif sur la foi et la raison
 - **Influence · [[C_Philosophes/Descartes|Descartes]]** → reprend certaines distinctions (substance, causalité), tout en rompant avec la scolastique thomiste

@@ -82,6 +82,7 @@
 
 ## Concepts associés
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
+- **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] — les idées divines comme archétypes de la création.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
