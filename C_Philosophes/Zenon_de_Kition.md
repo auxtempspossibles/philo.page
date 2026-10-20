@@ -56,7 +56,7 @@
 ## Influences
 
 - **À l'influence de :** Cratès de Thèbes (cynisme pratique), Diogène de Sinope (radicalité éthique), Xénophon (figure de Socrate), Philón d'Elis et Stilpón de Mégare (logique et dialectique), Socrate (vertu comme science du bien), Héraclite (logos cosmique).
-- **Il a influencé :** Cléanthe (successeur à la tête du Portique), Chrysippe (systématisateur du stoïcisme), Panétius et Posidonius (stoïcisme moyen), Cicéron (éthique romaine), Sénèque, Épictète, Marc Aurèle (stoïcisme impérial), Spinoza (déterminisme et intellectualisme éthique), les stoïciens contemporains.
+- **Il a influencé :** Cléanthe (successeur à la tête du Portique), Chrysippe (systématisateur du stoïcisme), Panétius et Posidonius (stoïcisme moyen), Cicéron (éthique romaine), [[C_Philosophes/Seneque|Sénèque]], [[C_Philosophes/Epictete|Épictète]], [[C_Philosophes/Marc_Aurele|Marc Aurèle]] (stoïcisme impérial), Spinoza (déterminisme et intellectualisme éthique), les stoïciens contemporains.
 
 ## Citations marquantes
 >
@@ -73,7 +73,7 @@
 - **Continuité · Cléanthe** → disciple et successeur de Zénon à la tête de l'école. Cléanthe accentue la dimension religieuse du stoïcisme (*Hymne à Zeus*).
 - **Continuité · Chrysippe** → héritier et troisième scholarque du Portique. Chrysippe systématise, complète et défend la doctrine zénienne (logique, éthique, physique) contre les attaques d'Arcésilas et de l'Académie.
 - **Opposition · Épicure** → contemporain et rival à Athènes. Même objectif d'ataraxie, mais voies opposées : Épicure cherche le plaisir tranquille et l'évitement de la douleur ; Zénon, la vertu et l'accord avec le logos. Leurs écoles resteront les deux grandes rivales de l'Antiquité.
-- **Continuité · Marc Aurèle** → héritier impérial du stoïcisme. Les *Pensées* prolongent l'idéal zénien : indifférence aux indifférents, devoir cosmique, acceptation du destin.
+- **Continuité · [[C_Philosophes/Marc_Aurele|Marc Aurèle]]** → héritier impérial du stoïcisme. Les *Pensées* prolongent l'idéal zénien : indifférence aux indifférents, devoir cosmique, acceptation du destin.
 - **Continuité · Cicéron** → diffuse le stoïcisme à Rome. Son *De finibus bonorum et malorum* et son *De officiis* s'inspirent directement de Zénon et de Panétius.
 - **Résonance · Spinoza** → reprise moderne du déterminisme rationnel et de l'équation vertu = connaissance.
 

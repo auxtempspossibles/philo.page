@@ -54,6 +54,7 @@
 - **Influence · Sextus / Plutarque** → Montaigne traduit Plutarque (*De la contradiction des Stoïciens* notamment)
 - **Continuité · La Boétie** → ami intime, modèle d'amitié idéale (*De l'amitié*)
 - **Continuité · [[C_Philosophes/Erasme|Érasme]]** → même horizon humaniste, tolérant et ironique
+- **Influence · [[C_Philosophes/Epictete|Épictète]]** → cité dans les *Essais* comme le représentant du stoïcisme austère : Montaigne en retient le précepte et écarte l’impassibilité ; même usage chez [[C_Philosophes/Seneque|Sénèque]], qu’il lit sans cesse.
 - **Influence · [[C_Philosophes/Petrarque|Pétrarque]]** → modèle d'introspection, de retrait studieux et de subjectivité moderne
 - **Continuité · [[C_Philosophes/Descartes|Descartes]]** → héritier (méthode du doute), mais critique (le doute cartésien est « outré », méthodique et constructeur, là où Montaigne reste dans la suspension)
 - **Opposition · [[C_Philosophes/Pascal|Pascal]]** → l'**anti-Montaigne** : Montaigne est le « dangereux » auteur qu'il faut lire et contredire

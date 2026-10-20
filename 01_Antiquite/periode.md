@@ -87,7 +87,7 @@ Avec la conquête d'Alexandre (336–323 av. J.-C.), la cité grecque s'effondre
 | École | Figures | Thèse centrale | Fiche |
 |---|---|---|---|
 | **Épicurisme** | Épicure, Lucrèce | Le **plaisir** (absence de douleur) ; l'**ataraxie** | [../C_Philosophes/Epicure.md](../C_Philosophes/Epicure) |
-| **Stoïcisme** | Zénon, Chrysippe, Sénèque, Marc Aurèle, Épictète | La **vertu** suffit au bonheur ; le *logos* gouverne le monde | [../C_Philosophes/Zenon_de_Kition.md](../C_Philosophes/Zenon_de_Kition) |
+| **Stoïcisme** | Zénon, Chrysippe, [[C_Philosophes/Seneque|Sénèque]], [[C_Philosophes/Marc_Aurele|Marc Aurèle]], [[C_Philosophes/Epictete|Épictète]] | La **vertu** suffit au bonheur ; le *logos* gouverne le monde | [../C_Philosophes/Zenon_de_Kition.md](../C_Philosophes/Zenon_de_Kition) |
 | **Scepticisme** | Pyrrhon, Sextus Empiricus | L'**épochè** (suspension du jugement) | [../C_Philosophes/Pyrrhon.md](../C_Philosophes/Pyrrhon) |
 | **Cynisme** | Diogène, Antisthène, Cratès | Le retour à la **nature** ; l'ascèse | [../C_Philosophes/Diogene_de_Sinope.md](../C_Philosophes/Diogene_de_Sinope), [../C_Philosophes/Antisthene.md](../C_Philosophes/Antisthene) |
 
@@ -156,7 +156,7 @@ Pour la fiche détaillée, voir [Neoplatonisme/periode.md](Neoplatonisme/periode
 - [ ] Fiche Porphyre dans `C_Philosophes/`
 - [ ] Fiche Jamblique dans `C_Philosophes/`
 - [ ] Fiche Proclus dans `C_Philosophes/`
-- [ ] Fiche Sénèque, Épictète, Marc Aurèle (stoïciens romains) dans `C_Philosophes/`
+- [x] Fiche Sénèque, Épictète, Marc Aurèle (stoïciens romains) dans `C_Philosophes/` — [[C_Philosophes/Seneque|Sénèque]], [[C_Philosophes/Epictete|Épictète]], [[C_Philosophes/Marc_Aurele|Marc Aurèle]] (créées le 2026-10-19, lot N2)
 - [ ] Fiche Sextus Empiricus (scepticisme) dans `C_Philosophes/`
 - [ ] Lien vers `B_Disciplines/Metaphysique/` — concept de l'être depuis Parménide jusqu'à Aristote
 - [ ] Lien vers `B_Disciplines/Logique/` — Aristote, l'*Organon*

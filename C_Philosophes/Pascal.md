@@ -51,7 +51,7 @@
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → contemporain, parisien. Pascal critique l'idée d'une raison toute-puissante et le « Dieu des philosophes » démontrable par idées claires et distinctes. Le cartésianisme croit pouvoir prouver Dieu ; Pascal réplique que Dieu se connaît par le cœur, non par la géométrie.
 - **Influence · [[C_Philosophes/Montaigne|Montaigne]]** → modèle pour Pascal. L'*Entretien avec M. de Sacy* oppose Épictète (homme-grand) à Montaigne (homme-petit) pour montrer que seul le christianisme tient ensemble la grandeur et la misère. Le *Moi* pascalien dialogue constamment avec le *Moi* montaignien.
-- **Influence · Épictète** → Pascal l'a lu en détail, voir *De l'art de penser* : le stoïcisme est une **moitié** de la vérité (l'homme-grand), l'épicurisme l'autre (l'homme-petit). La vérité complète est chrétienne.
+- **Influence · [[C_Philosophes/Epictete|Épictète]]** → Pascal l'a lu en détail, voir *De l'art de penser* : le stoïcisme est une **moitié** de la vérité (l'homme-grand, avec [[C_Philosophes/Seneque|Sénèque]] et [[C_Philosophes/Marc_Aurele|Marc Aurèle]]), l'épicurisme l'autre (l'homme-petit). La vérité complète est chrétienne.
 - **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → influence majeure (jansénisme = augustinisme radical).
 - **Continuité · [[C_Philosophes/Malebranche|Malebranche]]** → continuateur de la critique pascalienne de la raison.
 - **Continuité · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → le « saut » (pascalien) est central dans la philosophie kierkegaardienne.

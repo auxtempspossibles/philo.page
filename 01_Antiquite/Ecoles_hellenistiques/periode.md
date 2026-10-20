@@ -20,6 +20,8 @@
 | **Cynisme** | Diogène de Sinope (~412–323) | [C_Philosophes/Diogene_de_Sinope.md](../../C_Philosophes/Diogene_de_Sinope) | Vivre selon la nature, rejeter les conventions ; l'ascèse libère |
 | **Scepticisme** | Pyrrhon d'Élis (~360–270) | [C_Philosophes/Pyrrhon.md](../../C_Philosophes/Pyrrhon) | Suspendre le jugement (épochè) pour atteindre l'ataraxie |
 
+**Continuateurs de l'école stoïcienne (époque impériale)** : [[C_Philosophes/Epictete|Épictète]] (c. 50–135) · [[C_Philosophes/Seneque|Sénèque]] (v. 4 av. J.-C. – 65) · [[C_Philosophes/Marc_Aurele|Marc Aurèle]] (121–180). Ils portent la doctrine du Portique de l'exercice : la dichotomy du contrôle chez Épictète, la gestion du temps chez Sénèque, l'examen de soi chez Marc Aurèle.
+
 ## Tensions et convergences entre écoles
 
 ### Le problème commun : **l'ataraxie**
@@ -49,7 +51,7 @@ Pyrrhon s'oppose à toutes les écoles qui affirment des vérités (Platon, Aris
 
 ## À compléter
 
-- [ ] Fiches de période pour chaque école (stoïcisme, épicurisme, cynisme, scepticisme) avec leurs développements ultérieurs (Chrysippe, Lucrèce, Épictète, Marc Aurèle…)
+- [ ] Fiches de période pour chaque école (stoïcisme, épicurisme, cynisme, scepticisme) avec leurs développements ultérieurs (Chrysippe, Lucrèce ; pour l'époque impériale, [[C_Philosophes/Epictete|Épictète]], [[C_Philosophes/Seneque|Sénèque]] et [[C_Philosophes/Marc_Aurele|Marc Aurèle]] ont désormais leur fiche — 2026-10-19)
 - [ ] Lien vers `B_Disciplines/Ethique/` — les écoles hellénistiques sont le premier grand système éthique
 - [ ] Lien vers `E_Concepts/Ataraxie/` — concept central partagé par stoïciens, épicuriens et sceptiques
 

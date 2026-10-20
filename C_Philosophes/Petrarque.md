@@ -38,7 +38,7 @@
 - Courants associés : stoïcisme antique (Sénèque), augustinisme moral
 
 ## Influences
-- **À l'influence de :** Cicéron (lettres, éloquence), Sénèque (stoïcisme moral), Augustin (interrogation intérieure), Virgile (poésie), Platon (au travers d'Augustin et des traductions partielles)
+- **À l'influence de :** Cicéron (lettres, éloquence), [[C_Philosophes/Seneque|Sénèque]] (stoïcisme moral), Augustin (interrogation intérieure), Virgile (poésie), Platon (au travers d'Augustin et des traductions partielles)
 - **Il a influencé :** Boccace, Coluccio Salutati, [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]], Lorenzo Valla, [[C_Philosophes/Erasme|Érasme]], [[C_Philosophes/Montaigne|Montaigne]] (le « moi » des *Essais*), toute la tradition humaniste européenne
 
 ## Citations marquantes

@@ -53,6 +53,7 @@
 - **Opposition · [[C_Philosophes/Aristote|Aristote]]** → opposition sur la physique (finalité) et l'éthique (vertu contre plaisir)
 - **Opposition · [[C_Philosophes/Pyrrhon|Pyrrhon]]** → contemporains : dogmatisme atomiste contre suspension du jugement.
 - **Continuité · [[C_Philosophes/Diogene_de_Sinope|Diogène]]** → même souci du bonheur, mais le Jardin fonde une communauté là où le cynique vit seul.
+- **Opposition · [[C_Philosophes/Epictete|Épictète]]** → l'ataraxie par la fuite (éviter le trouble) contre l'ataraxie par l'examen du jugement (corriger le trouble) ; même but, chemins opposés.
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → *Différence de la philosophie de la nature chez Démocrite et Épicure* (1841) : Épicure lu comme penseur de la liberté et du matérialisme pratique.
 - **Continuité · [[C_Philosophes/Diderot|Diderot]]** → matérialisme des Lumières, morale du plaisir et critique des religions révélées.
 
