@@ -3,6 +3,24 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-10-19** — **Session N1→N3 « Angoisse existentielle » : 1 concept séparé, 3 penseurs et 4 œuvres stoïciennes créés.**
+> **Concept** : `E_Concepts/Angoisse_existentielle/Angoisse_existentielle.md` (102 l.) — **séparé** de `Angoissee`,
+> qui reste la catégorie technique (vertige kierkegaardien, néant heideggérien, conscience de sa propre possibilité).
+> Grille de huit troubles existentiels, un par philosophe : Épicure (peur de la mort) · Épictète (ce qui ne dépend pas
+> de nous) · Sénèque (le temps qui se perd) · Marc Aurèle (agitation, insatisfaction) · Schopenhauer (le regard des
+> autres) · Kierkegaard (temps perdu, désespoir) · Sartre (solitude, oisivité, ennui) · Camus (absence de sens).
+> **Penseurs** : `Epictete` (85 l.) · `Seneque` (93 l.) · `Marc_Aurele` (87 l.) — les trois stoïciens qui manquaient.
+> **Œuvres** : `Manuel_d_Epictete` · `Entretains_Epictete` · `Lettres_a_Lucilius_Seneque` (70 l. chacune) ·
+> `Pensees_Marc_Aurele` (73 l.).
+> **Citations vérifiées** : Épictète (Manuel ch. 1, 3, 5 — éd. Schenkl 1916 ; Entretiens I.1 — trad. Courdaveaux
+> 1862), Sénèque (Lettres à Lucilius I — trad. Baillard 1914 ; Lettre 103 et De la colère II.10 en note de la trad.
+> Barthélemy-Saint-Hilaire), Marc Aurèle (Pensées II.1, 2.4, 2.6, 2.13, 2.14, 2.16, 2.17 — trad.
+> Barthélemy-Saint-Hilaire 1876) ; paraphrases **signalées** là où le texte français n'est pas disponible.
+> **Retours** : 8 fiches philosophes + `01_Antiquite/periode.md` + `01_Antiquite/Ecoles_hellenistiques/periode.md`
+> + Zénon de Kition, Épicure, Pascal, Montaigne, Pétrarque.
+> Verify : **339 fichiers, 4330 liens, 0 cassé, 0 fuite** ; bidirectionnalité à z dette hors `Shankara→Plotin` (voulue).
+> `depth_metrics.py` : **0 penseur, 0 œuvre sous seuil** ; 55 concepts (inchangé). Détail : [PLAN](./PLAN) §12.
+>
 > Dernière mise à jour : **2026-10-18** — **Relance M1→M4 : 19 œuvres/penseurs/concepts supplémentaires, 89 → 55 items sous seuil.**
 > **0 œuvre et 0 penseur sous seuil** ; 5 œuvres et 9 penseurs corrigés (dates, œuvres, attributions : Moréas, Poe, Lefebvre, Stiegler, Newton…).
 > **Concepts** : 14 petits gaps soldés + 6 concepts très cités à 45 l. (Aliénation, Langage, Substance, Téléologie, Souveraineté, Authenticité).
@@ -295,6 +313,8 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - **[P3] Batch 3** ✅ **FAIT** — 29 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) ; liens cassés corrigés (Kropotkine, Savonarole, Philologie, Rhétorique, Economie_Politique, Epistémologie accent, Plotin ../../) ; `verify_links.py` → 0 lien cassé. Toutes les fiches ≥ 85 lignes.
 
 #### Priorités ouvertes (détaillées et chiffrées dans [PLAN](./PLAN) §2 et §5)
+
+- **[N]** Session « Angoisse existentielle » ✅ FAIT (2026-10-19) — concept `Angoisse_existentielle` créé et séparé de `Angoissee` ; les trois fiches stoïciennes et leurs quatre œuvres comblent une dette ancienne. Voir [PLAN](./PLAN) §12.
 
 - ~~**[P0] Commiter les 7 fichiers du 30/09**~~ ✅ FAIT (`6242b6a` + `.gitignore` `295c1ee`) — `PLAN.md` §1.
 - ~~**[P1] Refermer le maillage des 3 courants neufs**~~ ✅ FAIT (`31791cb` B1.a + `f3fa1db` B1.b) — Lyotard/Bauman ≥ 85 lignes avec `## Hubs` ; 6 retours discipline→penseur posés.

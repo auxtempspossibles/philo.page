@@ -4,18 +4,27 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-18** · état vérifié sur le disque (`verify_links.py` : 331 fichiers, 4112 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+> Maj : **2026-10-19** · état vérifié sur le disque (`verify_links.py` : 339 fichiers, 4330 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
 >
-> **▶ Session L1→L8 exécutée le 2026-10-18 (voir §10.4).** Prochaine étape possible : A5 (liens concept→enseignement), A6 (publication) ou A7 (checklist de validation) — aucune engagée.
+> **▶ Session N1→N3 « Angoisse existentielle » exécutée le 2026-10-19 (voir §12) :** concept séparé, trois fiches stoïciennes, quatre œuvres stoïciennes.
+> Prochaine étape possible : A5 (liens concept→enseignement), A6 (publication) ou A7 (checklist de validation) — aucune engagée.
 
 ---
 
 ## 0. Où on est — en 6 lignes
 
-- **135 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18). `E_Concepts/` **98** · `D_Oeuvres/` **26** ·
+- **138 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18 ;
+  `Epictete`, `Seneque`, `Marc_Aurele` créées le 2026-10-19). `E_Concepts/` **99** · `D_Oeuvres/` **30** ·
   `B_Disciplines/` 10 · `F_Auteurs_Contemporains/` **7** · traditions : **toutes** ont leur `periode.md`.
-  Verify : **331 fichiers, 4112 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
+  Verify : **339 fichiers, 4330 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
   (hors `Shankara→Plotin`, voulue).
+- **Session N1→N3 « Angoisse existentielle » (2026-10-19)** : `Angoisse` est **séparé** en deux concepts —
+  `Angoissee` reste la catégorie technique (vertige kierkegaardien, néant heideggérien, conscience de sa
+  propre possibilité), `Angoisse_existentielle` (102 l.) est la **grille appliquée** : huit troubles existentiels,
+  un par philosophe, avec son remède (Épicure, Épictète, Sénèque, Marc Aurèle, Schopenhauer, Kierkegaard,
+  Sartre, Camus) et les limites de la comparaison. Au passage : **3 fiches stoïciennes** (Épictète 85 l.,
+  Sénèque 93 l., Marc Aurèle 87 l.) et **4 œuvres stoïciennes** (70-73 l.) comblent les manques les plus visibles ;
+  `depth_metrics.py` : **0 penseur, 0 œuvre sous seuil**, 55 concepts (inchangé).
 - **Session d'approfondissement L1→L8 (2026-10-18)** : deux hubs réparés (Mill 87 l., Arendt 86 l.),
   7 œuvres enrichies (Méditations 70, Hume 76, Organon 67, Généalogie 65, Bauman 65, Baudrillard 70, Différend 71),
   12 concepts noyaux ≥ 45 l., Baudelaire 81 / Buber 80, quatre piliers A1 réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82) ;
@@ -449,3 +458,48 @@ Priorité de correction : toute fuite d'anglais/chinois et toute citation invent
 **Métriques finales** : **55 items sous seuil** (contre 89 au début de la relance) — **0 penseur**, **0 œuvre**, 55 concepts. `verify_links.py` : 331 fichiers, 4162 liens, 0 cassé, 0 fuite ; bidirectionnalité à z dette hors `Shankara→Plotin`.
 
 **Reste ouvert** : 55 concepts (les plus cités : `Moteur_immobile` 20/45, `Maieutique` 21/45, `Intellectualisme_moral` 20/45, `Examen_de_vie` 20/45, `Question_socratique` 20/45, `Socratisme` 20/45, `Conscience` 39/45, `Temps` 35/45). Puis A5/A6/A7.
+
+---
+
+## 12. SESSION N1→N3 — « Angoisse existentielle » (2026-10-19)
+
+**Départ :** le concept `E_Concepts/Angoissee/Angoissee.md` (26 l.) portait deux choses distinctes — la
+**catégorie** technique (le vertige de la liberté kierkegaardien, la rencontre du néant heideggérienne, la
+conscience de sa propre possibilité sartrienne) et une **grille appliquée** (quel trouble existentiel
+concret, quel philosophe, quelle réponse). La grille était noyée dans la catégorie, et trois des huit
+philosophes de la grille (Épictète, Sénèque, Marc Aurèle) n'avaient **aucune fiche**.
+
+**Décision (Jean-Christophe, 2026-10-19) :** *séparer*. `Angoissee` est conservé tel quel pour la catégorie ;
+`Angoisse_existentielle` prend la grille. Ficher d'abord, lier ensuite : les fiches manquantes sont créées
+avant d'être liées.
+
+| Lot | Contenu | Cible | Résultat |
+|---|---|---|---|
+| **N1** | `E_Concepts/Angoisse_existentielle/Angoisse_existentielle.md` + 8 réciproques (Épicure, Camus, Schopenhauer, Kierkegaard, Sartre, Pascal, Montaigne, Arendt) | ≥ 45 l. | **102 l.** · 8 entrées, tableau 8 lignes, « Limites de la grille », « Postérité » |
+| **N2** | `C_Philosophes/Epictete` · `Seneque` · `Marc_Aurele` + `D_Oeuvres/{Manuel_d_Epictete, Entretains_Epictete, Lettres_a_Lucilius_Seneque, Pensees_Marc_Aurele}` | ≥ 50 l. (penseurs) · 70 l. (œuvres) | **85 · 93 · 87 l.** (penseurs) · **70 · 70 · 70 · 73 l.** (œuvres) |
+| **N3** | `PLAN.md` · `TODO.md` · `GOAL.md` | — | ce commit |
+
+### 12.1 Citations — sources vérifiées, aucune invention
+
+| Auteur | Passage | Source |
+|---|---|---|
+| Épictète | *Manuel* ch. 1, 3, 5 | éd. **Schenkl** (1916) — Wikisource / epictetus-enchiridion.org |
+| Épictète | *Les Entretiens* I.1 | trad. **V. Courdaveaux**, Didier, 1862 — Wikisource |
+| Sénèque | *Lettres à Lucilius* I | trad. **J. Baillard**, Hachette, 1914 — Wikisource |
+| Sénèque | *De la colère* II.10 · *Lettres* 103 | citées en note de la trad. **Barthélemy-Saint-Hilaire** des *Pensées* (Wikisource) |
+| Marc Aurèle | *Pensées* II.1, II.4, II.6, II.13, II.14, II.16, II.17 | trad. **J. Barthélemy-Saint-Hilaire**, Germer-Baillière, 1876 — Wikisource |
+| Schopenhauer | *Le Monde comme volonté et comme représentation* I § 16 | trad. **A. Burdeau**, Alcan, 1912 — Wikisource |
+| Kierkegaard | « Rotation des récoltes » (*L'Alternative*, 1843) | **paraphrase signalée** — pas de texte français disponible |
+| Schopenhauer | *L'Art d'avoir toujours raison* (1830) | **paraphrase signalée** |
+| Sartre | solitude, oisivité, ennui | **paraphrase signalée** |
+
+### 12.2 Bilan
+
+- **Métriques** : `verify_links.py` — **339 fichiers, 4330 liens, 0 cassé, 0 fuite `wiki/`** ; bidirectionnalité
+  à z dette hors `Shankara→Plotin` (voulue). `depth_metrics.py` — **0 penseur, 0 œuvre sous seuil**, 55 concepts
+  (55 avant la session : le nouveau concept est au-dessus du seuil, les 55 restants sont des concepts anciens).
+- **Dette soldée** : les trois stoïciens qui manquaient au corpus ont désormais une fiche ; les quatre œuvres
+  stoïciennes canoniques aussi.
+- **Reste ouvert** : 55 concepts sous seuil (les plus cités : `Moteur_immobile` 20/45, `Maieutique` 21/45,
+  `Intellectualisme_moral` 20/45, `Examen_de_vie` 20/45, `Question_socratique` 20/45, `Socratisme` 20/45,
+  `Conscience` 39/45, `Temps` 35/45) ; puis A5/A6/A7.

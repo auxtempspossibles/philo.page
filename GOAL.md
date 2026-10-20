@@ -1,7 +1,7 @@
 # GOAL — Qualité des points d'entrée du corpus (lots L1→L8)
 
-> **Date :** 2026-10-18
-> **State :** ✅ **Atteint le 2026-10-18** — session L1→L8 puis **relance M1→M4** (hors reste explicitement listé ci-dessous)
+> **Date :** 2026-10-19
+> **State :** ✅ **Atteint le 2026-10-19** — session L1→L8, relance M1→M4, puis **session N1→N3 « Angoisse existentielle »** (hors reste explicitement listé ci-dessous)
 > **Source de vérité :** [PLAN.md](./PLAN.md) §10 · [TODO.md](./TODO.md)
 
 ---
@@ -16,6 +16,16 @@
 | **M4** ✅ | 6 concepts très cités | Aliénation 46 · Langage 45 · Substance 47 · Téléologie 45 · Souveraineté 45 · Authenticité 45 |
 
 **Métriques :** **55 items sous seuil** (contre 89) — 0 penseur, 0 œuvre, 55 concepts.
+
+## 🔁 Session N1→N3 — « Angoisse existentielle » (2026-10-19)
+
+| Lot | Contenu | Résultat |
+|---|---|---|
+| **N1** ✅ | Concept `Angoisse_existentielle` **séparé** de `Angoissee` (qui reste la catégorie technique) + 8 réciproques | 102 l. · grille de 8 troubles existentiels, limites de la comparaison |
+| **N2** ✅ | Fiches `Epictete` (85 l.) · `Seneque` (93 l.) · `Marc_Aurele` (87 l.) + 4 œuvres stoïciennes (70-73 l.) | 3 penseurs et 4 œuvres de plus ; **0 penseur, 0 œuvre sous seuil** |
+| **N3** ✅ | `PLAN.md` §12 · `TODO.md` · `GOAL.md` | ce commit |
+
+**Métriques :** **339 fichiers · 4330 liens · 0 cassé · 0 fuite `wiki/`** — `depth_metrics.py` : **0 penseur, 0 œuvre, 55 concepts** (inchangé : le nouveau concept est au-dessus du seuil).
 
 ## 🎯 Objectif
 
@@ -54,13 +64,14 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 
 ---
 
-## 📊 État final (2026-10-18)
+## 📊 État final (2026-10-19)
 
-- **331 fichiers** · **4162 liens** · **0 cassé** · **0 fuite `wiki/`**
+- **339 fichiers** · **4330 liens** · **0 cassé** · **0 fuite `wiki/`**
 - **Bidirectionnalité :** z dette (hors `Shankara→Plotin`, voulue)
 - `depth_metrics.py` : **55 items sous seuil** (contre 113 au départ) — penseurs **0**, œuvres **0**,
   concepts **55**
 - **A1 ✅** : les quatre piliers sont réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82)
+- **N1→N3 ✅** : `Angoisse` séparé (catégorie / grille appliquée) ; 138 fiches penseurs, 99 concepts, 30 œuvres
 
 ---
 
@@ -69,6 +80,7 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 1. **55 concepts sous seuil** — les plus cités : Moteur_immobile (20/45), Maieutique (21/45),
    Intellectualisme_moral (20/45), Examen_de_vie (20/45), Question_socratique (20/45), Socratisme (20/45),
    Conscience (39/45), Temps (35/45), Obsolescence programmée des petits gaps.
+   *(La session N a créé `Angoisse_existentielle` au-dessus du seuil : elle ne rentre pas dans ce décompte.)*
 2. **A5/A6/A7** : liens concept→enseignement, décision de publication, checklist de validation publique.
 
 **Chaque lot = un commit.** Vérification `verify_links.py` avant chaque commit.
