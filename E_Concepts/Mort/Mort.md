@@ -11,10 +11,45 @@ La **mort** n'est pas simplement un événement biologique. C'est une catégorie
 - **Épicure** : « quand nous sommes, la mort n'est pas ; quand la mort est, nous ne sommes pas. » La mort n'est rien à craindre.
 - **Kierkegaard** : l'angoisse devant la mort est l'indice de notre liberté — nous sommes jetés dans un temps fini.
 
+## Trois traitements
+
+- **La mort comme fait** — le fait biologique et juridique : une date, un certificat, une successions. Le point de départ, mais non le lieu de la question philosophique.
+- **La mort comme limite constitutive** — pour Heidegger, la finitude n'est pas ce qui vient interrompre une existence qui aurait pu être infinie : elle en est la condition. L'être-pour-la-mort n'est pas un accident de la vie, c'est ce qui la rend une vie orientée.
+- **La mort comme apportion** — pour les stoïciens, la mort est une **part du tout** : ce qui en est fait, non une perte. [[C_Philosophes/Seneque|Sénèque]] y voit une naissance pour l'éternité, [[C_Philosophes/Marc_Aurele|Marc Aurèle]] une dissolution des éléments.
+
+## La peur de mourir
+
+La peur de la mort a deux objets distincts, souvent confondus : la mort **comme fait** (la souffrance, la séparation, l'inconnu) et la mort **comme idée** (l'idée de ma finitude, qui est un fait de ma vie et non un événement à venir). C'est la seconde qui est philosophique : elle est présente maintenant, et c'est elle qui met la liberté en demeure.
+
+- **La thèse d'Épicure** — la mort ne peut pas nous trouver : elle ne peut pas être là où nous sommes, ni nous ôter la vie que nous avons. L'angoisse de la mort est donc une erreur d'intuition sur le temps (le raisonnement est celui du *tétrapharmakon*).
+- **La thèse de Heidegger** — la mort est certaine, propre et indisponible : personne ne peut la mourir à la place d'un autre. C'est de là que se tire l'authenticité, non d'un héroïsme (paraphrase).
+
+## Le mort et le deuil
+
+Philosophiquement, la difficulté n'est pas de dire que quelqu'un est mort, mais de penser **ce qu'est le mort pour ceux qui restent** : le disparu n'est plus, et pourtant il reste dans les rites, dans les noms, dans les obligation de mémoire. La question « où est le mort ? » est la forme psychologique de la question « où est le temps ? » chez Augustin — une persistence qui n'est ni la survival ni le néant.
+
+## La mort et l'angoisse
+
+La mort est le lieu où [[E_Concepts/Angoissee/Angoissee|l'angoisse]] et [[E_Concepts/Temps/Temps|temps]] se rejoignent : c'est parce que l'existence est temporelle que sa fin peut être anticipée, et c'est cette anticipation qui met la liberté en demeure. Voir la grille appliquée dans [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|angoisse existentielle]] (Épicure, Marc Aurèle, Heidegger).
+
+## Limites
+
+- La mort **biologique** et la mort **pensée** sont deux objets : les traiter comme un seul mène soit à la panique, soit au déni.
+- Le « memento mori » a une longue histoire d'abus (morale de la peur, exhortation à la mortification) : le rappel de la mort n'est une vertu que s'il arrache la panique pour rendre la vie intense.
+- Les « théologies de la mort » (immortalité de l'âme, judgment dernier) sont des réponses **religieuses** à une question philosophique : les mélanger revient à changer de problème.
+
+## Postérité
+
+- Les **stoïciens** ont fait de la mort l'exercice le plus quotidien : la lettre de Sénèque à Lucilius (103) en fait un « jour de naissance » ; la revue de soir des *Pensées* de Marc Aurèle en fait un rendez-vous (paraphrase).
+- **Heidegger** a fait de la mort le pivot de l'ontologie et de l'éthique : l'« être-pour-la-mort » est devenu une référence, y compris hors de la philosophie.
+- Le **refus moderne de la mort** (les hospices, les soins palliatifs, le débat sur l'euthanasie) a reformulé la question : non « comment supporter la mort ? » mais « comment accompagner la fin d'un autre ? » (paraphrase).
+- La **thanatologie** (l'étude des représentations de la mort) a établi que les rites funéraires sont l'un des plus anciens documents de l'être humain (paraphrase).
+
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Epicure|Épicure]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]
-- Concepts : [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Liberte/Liberte|Liberté]]
+- Penseurs : [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Epicure|Épicure]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[C_Philosophes/Seneque|Sénèque]] · [[C_Philosophes/Marc_Aurele|Marc Aurèle]] · [[C_Philosophes/Epictete|Épictète]] · [[C_Philosophes/Platon|Platon]]
+- Concepts : [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Angoissee/Angoissee|Angoisse]] · [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]]
+- Œuvres : [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et Temps]] · [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Pensées]] · [[D_Oeuvres/Lettres_a_Lucilius_Seneque/Lettres_a_Lucilius_Seneque|Lettres à Lucilius]]
 
 ---
-*Créée le : 2026-10-13 (K6 — concept lié à Temps)*
+*Enrichie le : 2026-10-20 (P3 — 20 → 52 l. ; citations : corpus — Épicure (*tétrapharmakon*), Heidegger *Être et Temps* § 50, Sénèque *Lettres* 103, Marc Aurèle *Pensées* II.17 ; les passages non textuellement vérifiables en ligne sont signalés comme paraphrases.)*

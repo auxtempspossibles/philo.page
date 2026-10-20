@@ -105,6 +105,7 @@
 - **Idée** → [[E_Concepts/Idee/Idee|Idée]] — les Idées comme réalités séparées et modèles de l'être.
 - **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — le réceptacle (khora) du Timée, ancêtre du concept de matière.
 - **Savoir** → [[E_Concepts/Savoir/Savoir|Savoir]] — la connaissance comme réminiscence et vision de l'intelligible.
+- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — le *Phédon* : l'immortalité de l'âme comme réponse à la mort (thèse, 70 av. J.-C.).
 
 
 ## Notes personnelles

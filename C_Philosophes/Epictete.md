@@ -66,6 +66,7 @@ L'ironie de sa situation : c'est un esclave devenu le plus célèbre des stoïci
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — le bonheur comme fruit de l'exercice, non comme but calculé.
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] — la droiture du jugement comme seul bien.
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — « la mort n'a rien de terrible » : c'est l'opinion sur la mort qui est terrible.
+- **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — l'exercice quotidien de l'examen des jugements (*Manuel*, ch. 5).
 
 ## Notes personnelles
 

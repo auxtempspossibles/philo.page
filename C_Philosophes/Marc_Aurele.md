@@ -67,6 +67,7 @@ Il a été l'un des plus puissants souverains de son temps et, simultanément, l
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] — le bien est ce qui accomplit la nature de l'agent, la conformité à la raison.
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — l'examen intérieur quotidien.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme obéissance à la raison et à son propre rôle.
+- **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — la revue de soi des *Pensées* : « Accable-toi de reproches, ô mon âme » (II.6).
 
 ## Notes personnelles
 

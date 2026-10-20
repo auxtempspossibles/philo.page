@@ -73,6 +73,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — le bonheur redéfini comme calme de l'âme.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme autogestion du jugement et des passions.
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — l'examen de soi quotidien, forme embryonnaire de l'introspection stoïcienne.
+- **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — la lettre à Lucilius comme exercice d'examen de sa propre dissipation.
 
 ## Notes personnelles
 
