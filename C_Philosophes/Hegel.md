@@ -10,7 +10,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Différence des systèmes philosophiques de Fichte et de Schelling* | 1801 | Premier grand ouvrage — déjà critique |
-| *Phénoménologie de l'Esprit* | 1807 | L'**odyssée de la conscience** — de la certitude sensible au savoir absolu |
+| [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l'Esprit]] | 1807 | L'**odyssée de la conscience** — de la certitude sensible au savoir absolu |
 | *Science de la Logique* | 1812–1816 | La logique comme système : être, essence, concept |
 | *Encyclopédie des sciences philosophiques* | 1817 (1re éd.) / 1827 (2e) / 1830 (3e) | Le système en abrégé : logique, nature, esprit |
 | *Principes de la philosophie du droit* | 1820 | L'État, le droit, l'histoire ; la « ruse de la raison » |

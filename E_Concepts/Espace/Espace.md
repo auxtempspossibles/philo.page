@@ -32,6 +32,7 @@ gouvernance (paraphrase).
 
 - Penseurs : [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Isaac_Newton|Isaac Newton]]
 - Concepts : [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Espace/Espace|Espace]]
+- Œuvres : [[D_Oeuvres/Essai_entendement_Locke/Essai_entendement_Locke|Essai sur l entendement humain]]
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveaux concepts)*

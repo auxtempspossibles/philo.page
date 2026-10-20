@@ -43,6 +43,7 @@ La justice est le principe qui organise l'attribution des biens, droits et devoi
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Bien/Bien\|Bien]] · [[E_Concepts/Dignite_Homme/Dignite_Homme\|Dignité de l'homme]] · [[E_Concepts/Responsabilite/Responsabilite\|Responsabilité]]
+- Œuvres : [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]]
 - Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Aristote\|Aristote]] · [[C_Philosophes/Rawls\|Rawls]] · [[C_Philosophes/Jean_Jacques_Rousseau\|Jean-Jacques Rousseau]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/John_Stuart_Mill\|John Stuart Mill]]
 
 ---

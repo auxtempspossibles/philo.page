@@ -19,7 +19,7 @@
 | *Théorie de l'intuition dans la phénoménologie de Husserl* | 1930 | Première introduction française de la phénoménologie husserlienne |
 | *De l'existence à l'existant* | 1947 | Le *il y a* (il y a, il pleut, il n'y a personne) : l'expérience de la nuit, la désubjectivation |
 | *Le Temps et l'Autre* | 1947 | Le rapport à autrui comme structure du temps — la relation amoureuse, la paternité, la mort |
-| *Totalité et Infini. Essai sur l'extériorité* | 1961 | Thèse d'État : le visage, l'éthique comme philosophie première, la critique de la totalité |
+| [[D_Oeuvres/Totalite_et_Infini_Levinas/Totalite_et_Infini_Levinas|Totalité et Infini]] | 1961 | Thèse d'État : le visage, l'éthique comme philosophie première, la critique de la totalité |
 | *Quatre lectures talmudiques* et *Nine Talmudic Readings* | 1968 | L'entreprise talmudique : la pensée juive comme philosophie |
 | *Humanisme de l'autre homme* | 1972 | La subjectivité comme accueil de l'autre, contre la culture du même |
 | *Autrement qu'être ou au-delà de l'essence* | 1974 | Le deuxième grand livre : la substitution, l'otage, la responsabilité contre l'intériorité |
@@ -83,6 +83,7 @@
 - Deux grands livres à ne pas confondre : *Totalité et Infini* (1961, la phénoménologie du visage, encore dans la langue de l'intentionnalité) et *Autrement qu'être* (1974, la responsabilité **avant** toute phénoménologie, la substitution, l'otage). La critique de Derrida porte sur le premier.
 - L'objection classique : une éthique de l'asymétrie radicale peut-elle fonder la **justice** ? Levinas répond par **le tiers** ; ses critiques (comme Ricœur) trouvent la passerelle fragile. C'est exactement le nœud où le face-à-face buberien et le tiers levinassien divergent.
 - **À relier si fiches créées** : `E_Concepts/Autrui` (concept pivot, absent), Ricœur (pas de fiche à ce jour), Blanchot, Rosenzweig ; retour Derrida dans sa fiche note explicitement Levinas à enrichir.
+- **Altérité** → [[E_Concepts/Alterite/Alterite|Altérité]] — le visage et l 'excès de la totalisation, thèse de *Totalité et Infini*.
 
 ---
 *Créée le : 2026-10-13 (K5 — traditions non-occidentales)*

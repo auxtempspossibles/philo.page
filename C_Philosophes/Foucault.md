@@ -15,7 +15,7 @@
 | *Folie et déraison. Histoire de la folie à l'âge classique* | 1961 | Exclusion des fous, naissance de l'asile, critique de la raison |
 | *Naissance de la clinique* | 1963 | La médecine clinique, le regard médical et l'anatomie pathologique |
 | *Raymond Roussel* | 1963 | Littérature, langage et mort |
-| *Les Mots et les Choses* | 1966 | Archéologie des sciences humaines ; les épistémès |
+| [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les Choses]] | 1966 | Archéologie des sciences humaines ; les épistémès |
 | *L'Archéologie du savoir* | 1969 | Méthode : énoncés, formations discursives, archive |
 | *L'Ordre du discours* | 1971 | Leçon inaugurale : procédures de contrôle du discours |
 | *Moi, Pierre Rivière, ayant égorgé ma mère, ma sœur et mon frère* | 1973 | Dossier sur un parricide : savoir psychiatrique et justice |

@@ -30,7 +30,7 @@
 | *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* | 1755 | Deuxième Discours. Genèse de l'inégalité : l'état de nature est pacifique et libre ; la propriété privée, la métallurgie, l'agriculture créent la société civile et le désir de domination. |
 | *Julie ou la Nouvelle Héloïse* | 1761 | Roman épistolaire. Passion amoureuse, vertu, nature, éducation sentimentale : succès de librairie immédiat et immense. |
 | *Émile ou De l'éducation* | 1762 | Traité pédagogique. Éducation progressive, négative, conforme aux étapes naturelles de l'enfant. Le précepteur guide sans contraindre ; *Profession de foi du vicaire savoyard* : religion naturelle, sentiment intérieur contre théologie dogmatique. |
-| *Du contrat social* | 1762 | Philosophie politique. Le peuple est souverain ; la loi exprime la volonté générale. Esquisse d'une république directe et d'une religion civile. |
+| [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]] | 1762 | Philosophie politique. Le peuple est souverain ; la loi exprime la volonté générale. Esquisse d'une république directe et d'une religion civile. |
 | *Les Confessions* | 1764–1770 / 1782 (posthume) | Autobiographie en deux parties. Invention du « moi » moderne : Rousseau se livre sans fard, y compris ses hontes. |
 | *Dialogues (Rousseau juge de Jean-Jacques)* | 1772–1776 / 1782 | Autojustification sous forme de dialogue entre un « Français » et un « Rousseau ». |
 | *Les Rêveries du promeneur solitaire* | 1776–1778 / 1782 | Dernier livre. Méditations dans la retraite : le « sentiment d'exister », la botanique, le renoncement aux hommes. |

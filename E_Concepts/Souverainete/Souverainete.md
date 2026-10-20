@@ -39,6 +39,7 @@ contrat social.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Raison_dEtat/Raison_dEtat\|Raison d'État]] · [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Justice/Justice\|Justice]]
+- Œuvres : [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]]
 - Penseurs : [[C_Philosophes/Jean_Bodin\|Jean Bodin]] · [[C_Philosophes/Machiavel\|Machiavel]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 

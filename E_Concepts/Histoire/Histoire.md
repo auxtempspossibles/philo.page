@@ -40,6 +40,7 @@ Le XIXe déplace la question de « qu'est-ce que l'homme ? » vers « **qu'est-c
 
 - Courants : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]] · [[05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
 - Concepts : [[E_Concepts/Progres/Progres\|Progrès]] · [[E_Concepts/Dialectique/Dialectique\|Dialectique]]
+- Œuvres : [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]]
 - Penseurs : [[C_Philosophes/Ernest_Renan|Renan]] · [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] · [[C_Philosophes/Guillaume_Bude|Guillaume Budé]]
 
 ---

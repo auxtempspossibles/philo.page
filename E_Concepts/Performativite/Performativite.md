@@ -36,6 +36,7 @@ d'autres contextes, et éventuellement parodié, ce qui révèle son caractère 
 - Courant : [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]]
 - Penseurs : [[C_Philosophes/Judith_Butler|Judith Butler]] · J. L. Austin
 - Concepts : [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]] · [[E_Concepts/Langage/Langage|Langage]]
+- Œuvres : [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble]]
 
 ---
 *Enrichie le : 2026-10-20 (P13 — 24 → 37 l. ; la distinction locutionnaire/illocutionnaire d'Austin et l'itérabilité derridienne sont présentées comme reconstitutions d'après la fiche de Butler du corpus.)*

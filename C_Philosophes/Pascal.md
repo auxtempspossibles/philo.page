@@ -16,7 +16,7 @@
 | *Traité du triangle arithmétique* | posth. 1654 | Combinatoire, formule des probabilités |
 | *Entretien avec M. de Sacy* | 1655 (publié posthume, 1728) | Dialogue entre Port-Royal, Épictète et Montaigne sur la conversion |
 | *Les Provinciales* (18 lettres) | 1656–1657 | Pamphlets antijésuites — chef-d'œuvre de prose française |
-| *Pensées* (posthume, 1670) | inachevé | Fragments d'un projet d'*Apologie de la religion chrétienne* |
+| [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|les Pensées]] (posthume, 1670) | inachevé | Fragments d'un projet d'*Apologie de la religion chrétienne* |
 | *Traités de géométrie et de l'arithmétique* | 1657–1658 | Pédagogie mathématique pour les messieurs de Port-Royal |
 
 ## Idées clés

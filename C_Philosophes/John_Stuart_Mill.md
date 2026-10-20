@@ -13,7 +13,7 @@
 | *Principes d'économie politique* | 1848 | Production et distribution ; réformes sociales possibles |
 | *De la liberté* (*On Liberty*) | 1859 | Principe de non-nuisance, liberté d'expression, tyrannie de la majorité |
 | *Considérations sur le gouvernement représentatif* | 1861 | Démocratie représentative, participation, représentation des minorités |
-| *L'Utilitarisme* | 1863 | Le principe du plus grand bonheur et la qualité des plaisirs |
+| [[D_Oeuvres/Utilitarisme_Mill/Utilitarisme_Mill|L'Utilitarisme]] | 1863 | Le principe du plus grand bonheur et la qualité des plaisirs |
 | *Auguste Comte et le positivisme* | 1865 | Critique du système comtien au nom de la liberté individuelle |
 | *De l'assujettissement des femmes* | 1869 | Égalité juridique et sociale des sexes |
 | *Autobiographie* | 1873 | Récit de sa formation et de sa « crise » |

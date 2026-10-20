@@ -43,7 +43,7 @@
 
 - Courant : [[05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
 - Concepts : [[E_Concepts/Histoire/Histoire\|Histoire]]
-- Œuvres : [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|Technique et temps]]
+- Œuvres : [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|Technique et temps]] · [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]]
 - Penseurs : [[C_Philosophes/Julian_Huxley|Julian Huxley]]
 
 ---

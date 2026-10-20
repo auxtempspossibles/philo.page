@@ -39,7 +39,7 @@ Le Bien est le principe suprême, source de l'être et de la connaissance. Il se
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Justice/Justice\|Justice]]
-- Œuvres : [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]]
+- Œuvres : [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]] · [[D_Oeuvres/Utilitarisme_Mill/Utilitarisme_Mill|L Utilitarisme]]
 - Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Aristote\|Aristote]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Levinas\|Levinas]]
 
 ---

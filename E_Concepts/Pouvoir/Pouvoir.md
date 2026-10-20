@@ -88,6 +88,7 @@ plateformes, données — est la première question politique du XXIe siècle po
 grammaire-là.
 
 ## Voir aussi
+- Œuvres : [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les Choses]]
 
 - Concepts voisins : [[E_Concepts/Souverainete/Souverainete|Souveraineté]] · [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]].
 - Courants : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme]] (liberté contre pouvoir).

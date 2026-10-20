@@ -12,7 +12,7 @@
 | *Philosophie de l'arithmétique* | 1891 | Premier livre ; psychologisme naissant, critiqué par Frege |
 | *Recherches logiques* | 1900-1901 | Critique du psychologisme, théorie de l'intentionnalité |
 | « La philosophie comme science rigoureuse » | 1911 | Manifeste de la phénoménologie |
-| *Idées directrices pour une phénoménologie pure et une philosophie phénoménologique* (Ideen I) | 1913 | Épochè, réduction, noèse/noème |
+| [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices]] | 1913 | Épochè, réduction, noèse/noème |
 | *Idées II* et *Idées III* | 1952 (posth.) | Constitution de la nature, de la chair et de l'esprit |
 | *Leçons sur la phénoménologie de la conscience intime du temps* | 1928 | Le temps immanent et la rétention |
 | *Logique formelle et logique transcendantale* | 1929 | Logique et subjectivité constitutive |

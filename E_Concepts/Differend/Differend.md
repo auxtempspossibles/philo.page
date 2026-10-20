@@ -27,6 +27,25 @@ particulier, et non l'arbitre neutre de tous les autres (paraphrase).
 - Explique la fin des grands récits : plus de « langue commune » pour l'émancipation, le progrès ou la raison.
 - Arrière-plan : Kant (les conflits des facultés), Wittgenstein (jeux de langage), Nietzsche.
 
+## Le différend et le litige
+
+Lyotard distingue deux conflict modes (paraphrase) : le **litige**, qui se règle par une
+procédure et une sentence, et le **différend**, qui n 'a pas de solution et ne se laisse
+pas réduire à une procédure. Le différend est cette zone où la langue elle-même est en
+question : les parties ne disposent pas des mêmes règles pour dire ce qu 'elles disent.
+
+C 'est la raison pour laquelle le différend n 'est pas un conflit comme un autre : il
+n 'y a pas de tiers juge, et l 'accord ne peut être que local, par des **mini-récits**
+(voir [[E_Concepts/Metarecit/Metarecit|métarécit]]).
+
+## Conséquences
+
+- **Sur le savoir** : le savoir postmoderne est un jeu de règles locales, non un savoir
+  narratif ; la compétence devient un enjeu de pouvoir.
+- **Sur la politique** : l 'enjeu n 'est plus la prise du pouvoir, mais le droit de
+  l 'imposer à l 'autre ; d 'où la multiplication des « différends » de la mondialisation.
+- **Sur la normativité** : il n 'y a plus de critère commun, seulement des critères
+  contextuels ; c 'est la thèse que l 'on retrouve chez Habermas, qui la conteste.
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]

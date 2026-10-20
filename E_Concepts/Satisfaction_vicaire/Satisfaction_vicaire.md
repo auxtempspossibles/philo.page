@@ -24,9 +24,32 @@ est l'une des quatre idées clés d'Anselme.
 - **Réception** — la doctrine est contestée par Abélard (théorie de l'exemple et de l'amour) et par la Réforme (justification par la foi, non par la satisfaction).
 - **Actualité théologique** — les théologies contemporaines discutent encore la violence de la satisfaction : Dieu exige-t-il vraiment le sacrifice de son Fils ?
 
+## La doctrine
+
+Bentham appelle *satisfaction vicaria* le principe selon lequel l 'intérêt d 'un seul
+individu peut être mis en balance contre l 'intérêt d 'un groupe, à condition que le
+groupe soit bien la/community de cet individu. C 'est le passage du Hedonisme au
+« calcul des felicités » : ce qui compte n 'est pas le plaisir de chacun, mais la somme
+des plaisirs, et la question devient celle de la **comparaison** des plaisirs (paraphrase).
+
+## La question de la mesure
+
+La difficulté est immédiatement posée : comment comparer des plaisirs qui ne sont pas de
+même nature ? Bentham répond par l 'arithmétique des sensations, qui est une fiction
+technique et non une solution ; Mill reprend le problème et lui donne sa forme classique :
+les plaisirs Careers qualité, d 'où sa critique du « contentement » de Bentham, et la
+distinction entre l 'utilitarisme de l 'action et celui de la règle (voir
+[[E_Concepts/Ethique/Ethique|éthique]]) (paraphrase).
+
+## Critiques
+
+- **L 'insensibilité morale** : un calcul agrégé peut justifier des sacrifices arbitrés ; c 'est l 'objection de la justice, de De George et de Rawls (paraphrase).
+- **La measurement** : la quantification du bonheur est contestable, et le risque est de réduire des préférences à des quantités (paraphrase).
+- **Le litigation** : le principe justifie l 'État utilitariste, et c 'est ce que Marx lui reproche dans les *Travailleurs français et allemands* (paraphrase).
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Argument_ontologique/Argument_ontologique\|Argument ontologique]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum\|Fides quaerens intellectum]] · [[E_Concepts/Nominalisme/Nominalisme\|Nominalisme]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux\|Réalisme des universaux]] · [[E_Concepts/Scolastique/Scolastique\|Scolastique]] · [[E_Concepts/Augustinisme/Augustinisme\|Augustinisme]]
+- Œuvres : [[D_Oeuvres/Utilitarisme_Mill/Utilitarisme_Mill|L Utilitarisme]]
 
 ---
 *Créée le : 2026-09-11*

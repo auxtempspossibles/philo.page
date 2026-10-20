@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Cours de philosophie positive* | 1830–1842 (6 vol.) | L'**opus magnum** : la philosophie positive, la sociologie |
+| [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]] | 1830–1842 (6 vol.) | L'**opus magnum** : la philosophie positive, la sociologie |
 | *Discours sur l'esprit positif* | 1844 | Discours inaugural du positivisme |
 | *Traité élémentaire de géométrie sans euclide* | 1843 | Sur la mathématique sans espace |
 | *Système de politique positive, ou Traité de sociologie* | 1851–1854 (4 vol.) | La sociologie, la religion de l'Humanité |

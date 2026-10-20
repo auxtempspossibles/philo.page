@@ -40,6 +40,7 @@ conserve et élève.
 
 - Courants : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]] (le moteur) · [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]]
 - Concepts : [[E_Concepts/Histoire/Histoire\|Histoire]] · [[E_Concepts/Alienation/Alienation\|Aliénation]] · [[E_Concepts/Methode/Methode\|Méthode]]
+- Œuvres : [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l Esprit]]
 
 ---
 *Créée le : 2026-09-07*

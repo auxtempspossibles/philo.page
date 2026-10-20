@@ -14,7 +14,7 @@
 | *Crainte et tremblement* | 1843 | Foi comme paradoxe, sacrifice d'Isaac (Johannes de Silentio) |
 | *La Répétition* | 1843 | Le problème de la reprise (Constantin Constantius) |
 | *Miettes philosophiques* | 1844 | La vérité comme subjectivité (Johannes Climacus) |
-| *Le concept de l'angoisse* | 1844 | Angoisse comme « vertige de la liberté » (Vigilius Haufniensis) |
+| [[D_Oeuvres/Concept_angoisse_Kierkegaard/Concept_angoisse_Kierkegaard|Le concept de l'angoisse]] | 1844 | Angoisse comme « vertige de la liberté » (Vigilius Haufniensis) |
 | *Post-scriptum final et non scientifique* | 1846 | Testament philosophique (Johannes Climacus) |
 | *Maladie mortelle* | 1849 | Désespoir comme maladie du moi (Anti-Climacus) |
 | *L'École du christianisme* | 1850 | Le christianisme comme imitation du Christ |

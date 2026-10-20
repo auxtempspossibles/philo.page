@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Essai sur l'entendement humain* | 1689 (daté 1690) | Épistémologie empiriste, critique de l'inné, tabula rasa |
+| [[D_Oeuvres/Essai_entendement_Locke/Essai_entendement_Locke|Essai sur l'entendement humain]] | 1689 (daté 1690) | Épistémologie empiriste, critique de l'inné, tabula rasa |
 | *Lettre sur la tolérance* | 1689 | Tolérance religieuse, séparation Église/État |
 | *Deux Traités du gouvernement* | 1689 (daté 1690) | Réfutation de Filmer, droits naturels, gouvernement par consentement |
 | *Quelques pensées sur l'éducation* | 1693 | Formation du caractère, empirisme pédagogique |

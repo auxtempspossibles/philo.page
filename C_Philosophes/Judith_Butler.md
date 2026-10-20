@@ -17,7 +17,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Subjects of Desire: Hegelian Reflections in Twentieth-Century France* | 1987 | Thèse remaniée : Hegel, Kojève, Hyppolite, Sartre, Foucault, Derrida et la question du désir dans la philosophie française |
-| *Gender Trouble: Feminism and the Subversion of Identity* | 1990 | Ouvrage fondateur : le genre comme performativité, subversion du binaire et critique de l'identité féminine comme essence |
+| [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble]] | 1990 | Ouvrage fondateur : le genre comme performativité, subversion du binaire et critique de l'identité féminine comme essence |
 | *Bodies That Matter: On the Discursive Limits of "Sex"* | 1993 | Le corps aussi est performatif ; le sexe biologique est un effet matériel des normes de genre, non une donnée première |
 | *Excitable Speech: A Politics of the Performative* | 1997 | Théorie du performatif (Austin, Derrida) appliquée au langage haineux, à la censure et à la violence symbolique |
 | *Antigone's Claim: Kinship Between Life and Death* | 2000 | Lecture d'Antigone : le conflit entre loi de l'État et loi familiale, et les limites de la normalisation du lien social |
@@ -84,6 +84,7 @@
 ## Hubs
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 - **Concepts** → [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]] · [[E_Concepts/Nature/Nature|Nature]] (les « natures » fixées critiquées).
+- **Altérité** → [[E_Concepts/Alterite/Alterite|Altérité]] — l 'identité comme effet de la norme, et l 'irrecevabilité de l 'autre.
 
 ## Notes personnelles
 Judith Butler est une philosophe *politique* au sens fort : sa théorie du genre n'est pas une simple description sociologique mais une **critique des normes** qui vise à ouvrir des espaces de vie viables pour ceux que l'ordre social exclut, méconnaît ou expose à la mort. Sa pensée est toujours située : elle répond aux guerres, aux violences étatiques, aux nationalismes et aux nouvelles formes de fascisme.

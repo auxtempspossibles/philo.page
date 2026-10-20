@@ -88,6 +88,8 @@
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — la conscience comme néant et liberté.
 - **Libre arbitre** → [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] — la liberté comme condamnation.
 - **Responsabilité** → [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] — la responsabilité totale de l'engagé.
+- **Altérité** → [[E_Concepts/Alterite/Alterite|Altérité]] — l 'autrui comme facticité et projet : le regard qui fixe.
+- **Altérité** → [[E_Concepts/Alterite/Alterite|Altérité]] — l 'autrui comme facticité et projet : le regard qui fixe.
 
 
 ## Notes personnelles

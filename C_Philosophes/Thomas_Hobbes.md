@@ -11,7 +11,7 @@
 |---|---|---|
 | *Éléments du droit naturel et politique* | 1640-1641 | Préliminaire au *Léviathan* |
 | *De Cive* (*Du citoyen*) | 1642 | Première formulation du contrat social |
-| *Léviathan* | 1651 | Œuvre majeure : philosophie politique, anthropologie, théologie |
+| [[D_Oeuvres/Leviathan_Hobbes/Leviathan_Hobbes|Léviathan]] | 1651 | Œuvre majeure : philosophie politique, anthropologie, théologie |
 | *De Corpore* | 1655 | Philosophie naturelle, matérialisme mécaniste |
 | *De Homine* | 1658 | L'homme : sensation, passions, langage |
 | *Behemoth* | 1668 | Histoire et analyse de la guerre civile anglaise |
