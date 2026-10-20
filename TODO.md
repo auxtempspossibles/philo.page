@@ -3,6 +3,21 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-10-20** — **Session P9→P21 : la file des concepts sous seuil est vidée. 37 → 0.**
+> Treize lots (P9→P21), 37 concepts remis au niveau de profondeur, du plus cité au moins cité :
+> `Theorie_des_Formes` 81 l. · `Ignorance_socratique` 60 · `Moteur_immobile` 60 · `Scolastique` 61 ·
+> `Intentionnalite` 65 · `Nominalisme` 64 · `Idee_innee` 70 · `Obedissance_a_la_conscience` 59 ·
+> `Les_quatre_causes` 73 · `Anthropocene` 49 · `Differend` 37 · `Simulacre` 52 · `Heteronormativite` 38 ·
+> `Performativite` 41 · `Modernite_liquide` 37 · `Juste_milieu` 63 · `Causalite` 68 · `Symbole` 64 ·
+> `Communs` 48 · `Idee` 34 · `Matiere` 38 · `Determinisme` 35 · `Ethique` 36 · `Memoire` 36 ·
+> `Espace` 37 · `Refoulement` 36 · `Savoir` 44 · `Mystere` 33 · `Musique` 36 · `Correspondance` 30 ·
+> `Zoon_politikon` 47 · `Question_socratique` 45 · `Socratisme` 46 · `Inconscient` 55 · `Forme` 47 ·
+> `Libre_arbitre` 47 · `Responsabilite` 47.
+> **Détail** : [PLAN](./PLAN) §15. **Reste ouvert** : plus aucun item sous le seuil de profondeur ;
+> les pistes suivantes sont qualitatives (A5 liens concept→enseignement, A6 publication, A7 checklist).
+> Verify : **339 fichiers, 4675 liens, 0 cassé, 0 fuite** ; bidirectionnalité à z dette hors `Shankara→Plotin`
+> (voulue). `depth_metrics.py` : **TOTAL sous seuil : 0** (0 penseur, 0 œuvre, 0 concept).
+>
 > Dernière mise à jour : **2026-10-20** — **Session P1→P8 : 18 concepts remis au niveau de profondeur, 55 → 37 concepts sous seuil.**
 > **Un lot = un commit**, trois fiches par lot, du plus cité au moins cité ; aucune fiche ni œuvre créée, seulement
 > de la profondeur là où le graphe cite déjà. **18 concepts sortis du seuil** : `Angoissee` (26 → 75 l.) ·

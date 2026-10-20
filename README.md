@@ -84,16 +84,16 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 
 | Critère | État |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 339 fichiers, 4530 liens |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 339 fichiers, 4675 liens |
 | Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
 | Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
 | Œuvres fondamentales ≥ 70 lignes | ✅ 0 œuvre sous seuil (Kuhn 56, seuil 55) |
 | 12 concepts noyaux ≥ 45 lignes | ✅ (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia) |
 | Penseurs < 50 lignes | ✅ 0 penseur sous seuil |
-| Concepts sous seuil | ⚠️ 37 (les plus cités d'abord : Théorie des formes, Ignorance socratique, Moteur immobile, Scolastique, Intentionnalité, Nominalisme) |
+| Concepts sous seuil | ✅ **0** — la dette de profondeur est soldée (série P1→P21, 2026-10-20) |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles, 102 l.) |
 | Stoïciens impériaux | ✅ `Epictete` 85 l. · `Seneque` 93 l. · `Marc_Aurele` 87 l. + 4 œuvres (70-73 l.) |
 | Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
 
-> Prochaine cible : les 37 concepts encore sous le seuil, du plus cité au moins cité. Détail dans [PLAN](./PLAN) §13 et [GOAL](./GOAL).
+> Plus aucun item sous le seuil de profondeur. Pistes suivantes, qualitatives : A5 (liens concept→enseignement), A6 (publication), A7 (checklist de validation). Détail dans [PLAN](./PLAN) §15 et [GOAL](./GOAL).

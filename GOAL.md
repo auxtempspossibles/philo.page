@@ -43,6 +43,27 @@
 **Métriques :** **339 fichiers · 4530 liens · 0 cassé · 0 fuite `wiki/`** — `depth_metrics.py` : **0 penseur,
 0 œuvre, 37 concepts** (55 avant la série : 18 concepts sortis du seuil). Détail : [PLAN](./PLAN) §13.
 
+## 🔁 Session P9→P21 — la file des concepts sous seuil est vidée (2026-10-20)
+
+| Lot | Fiches | Résultat |
+|---|---|---|
+| **P9** ✅ | `Theorie_des_Formes` · `Ignorance_socratique` · `Moteur_immobile` | 81 l. · 60 l. · 60 l. |
+| **P10** ✅ | `Scolastique` · `Intentionnalite` · `Nominalisme` | 61 l. · 65 l. · 64 l. |
+| **P11** ✅ | `Idee_innee` · `Obedissance_a_la_conscience` · `Les_quatre_causes` | 70 l. · 59 l. · 73 l. |
+| **P12** ✅ | `Anthropocene` · `Differend` · `Simulacre` | 49 l. · 37 l. · 52 l. |
+| **P13** ✅ | `Heteronormativite` · `Performativite` · `Modernite_liquide` | 38 l. · 41 l. · 37 l. |
+| **P14** ✅ | `Juste_milieu` · `Causalite` · `Symbole` | 63 l. · 68 l. · 64 l. |
+| **P15** ✅ | `Communs` · `Idee` · `Matiere` | 48 l. · 34 l. · 38 l. |
+| **P16** ✅ | `Simulacre` · `Anthropocene` · `Communs` | 52 l. · 49 l. · 48 l. — seuil de 45 l. franchi après le basculement des citations |
+| **P17** ✅ | `Determinisme` · `Ethique` · `Memoire` | 35 l. · 36 l. · 36 l. |
+| **P18** ✅ | `Espace` · `Refoulement` · `Savoir` | 37 l. · 36 l. · 44 l. |
+| **P19** ✅ | `Mystere` · `Musique` · `Correspondance` | 33 l. · 36 l. · 30 l. |
+| **P20** ✅ | `Zoon_politikon` · `Question_socratique` · `Socratisme` | 47 l. · 45 l. · 46 l. |
+| **P21** ✅ | `Inconscient` · `Forme` · `Libre_arbitre` · `Responsabilite` | 55 l. · 47 l. · 47 l. · 47 l. |
+
+**Métriques :** **339 fichiers · 4675 liens · 0 cassé · 0 fuite `wiki/`** — `depth_metrics.py` :
+**TOTAL sous seuil : 0** (0 penseur, 0 œuvre, 0 concept). Détail : [PLAN](./PLAN) §15.
+
 ## 🎯 Objectif
 
 **Rendre fiable et profond ce qui est le plus lu** : les hubs penseurs les plus cités, les œuvres
@@ -82,10 +103,10 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 
 ## 📊 État final (2026-10-20)
 
-- **339 fichiers** · **4530 liens** · **0 cassé** · **0 fuite `wiki/`**
+- **339 fichiers** · **4675 liens** · **0 cassé** · **0 fuite `wiki/`**
 - **Bidirectionnalité :** z dette (hors `Shankara→Plotin`, voulue)
-- `depth_metrics.py` : **37 items sous seuil** (contre 113 au départ) — penseurs **0**, œuvres **0**,
-  concepts **37**
+- `depth_metrics.py` : **0 item sous seuil** (contre 113 au départ) — penseurs **0**, œuvres **0**,
+  concepts **0**
 - **A1 ✅** : les quatre piliers sont réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82)
 - **N1→N3 ✅** : `Angoisse` séparé (catégorie / grille appliquée) ; 138 fiches penseurs, 99 concepts, 30 œuvres
 - **P1→P8 ✅** : 18 concepts remis au niveau de profondeur (55 → 37 sous seuil) + *Critique de la faculté de juger* complétée (71 l.)
