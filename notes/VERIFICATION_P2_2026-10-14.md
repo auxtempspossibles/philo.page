@@ -1,7 +1,7 @@
 # Verification Report — P2 (relations d'influence & thèses)
 
 > **Date :** 2026-10-14 · **Périmètre :** items P2 de `VERIFICATION_TODO.md` (+ 1 item P3 Rimbaud)
-> **Méthode :** ≥2 sources indépendantes — Wikisource (textes原始), SEP, Tate, Wikipedia FR/EN, Persée/CAIRN, BnF, musée Mallarmé.
+> **Méthode :** ≥2 sources indépendantes — Wikisource (textes d'origine), SEP, Tate, Wikipedia FR/EN, Persée/CAIRN, BnF, musée Mallarmé.
 > **Voir aussi :** [rapport P1](./VERIFICATION_P1_2026-10-14.md).
 
 ## Summary

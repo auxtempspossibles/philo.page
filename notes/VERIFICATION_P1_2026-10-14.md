@@ -1,7 +1,7 @@
 # Verification Report — P1 (citations & dates)
 
 > **Date :** 2026-10-14 · **Périmètre :** items P1 de `VERIFICATION_TODO.md`
-> **Méthode :** ≥2 sources indépendantes par claim (textes原始 Wikisource, IntraText latin, Georgetown, beyng.com/ archive.org *Sein und Zeit*, Wikipedia FR, BnF, Universalis).
+> **Méthode :** ≥2 sources indépendantes par claim (textes d'origine Wikisource, IntraText latin, Georgetown, beyng.com/ archive.org *Sein und Zeit*, Wikipedia FR, BnF, Universalis).
 
 ## Summary
 
