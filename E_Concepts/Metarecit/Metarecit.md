@@ -10,16 +10,38 @@
 - La « condition postmoderne », c'est la **méfiance envers les métarécits** (*La Condition postmoderne*, 1979) : après Auschwitz, le goulag, la guerre froide et la crise écologique, aucun récit total ne peut plus prétendre à l'unanimité.
 - Remplacement : les **mini-récits** locaux, les jeux de langage, la performance mesurable.
 
+## La généalogie
+
+Les métarécits ne sont pas des additions modernes : ils organisent toute la période — le progrès des Lumières et des sciences, l'émancipation du sujet dans la tradition marxiste, l'accomplissement de l'Esprit chez Hegel. Chacun prétend à plus qu'une validité locale : chacun prétend raconter l'histoire entière, et être l'histoire. La perte de crédit est donc la perte d'un cadre commun de justification, non la disparition des récits (paraphrase).
+
+
+## Le différend
+
+L'alternative de Lyotard au métarécit n'est pas le relativisme, mais le **différend** : une querelle qu'on ne peut résoudre en appelant à un critère, parce que les parties parlent des genres de discours différents. Ce qui est en jeu n'est pas un fait, mais les règles du jeu dans lesquelles les faits se contestent. Sans métarécit, les querelles restent des querelles — la possibilité d'un litige qui ne se termine pas en verdict (paraphrase).
+
 ## Débats
 
-- Habermas répond que renoncer aux métarécits risque de faire sauter toute normativité (dérive nihiliste).
+- Habermas répond que renoncer aux métarécits risque de faire sauter toute normativité (dérive nihiliste) : l'objection classique est que le discours postmoderne, en décrivant, performe déjà une norme (paraphrase).
 - Fraser : méfiance envers le grand récit, oui — mais sans oublier les rapports de classe (redistribution).
+- Rawls répond par un **consensus_rawlsien**: le pluralisme raisonnable n'exige pas un métarécit, mais un cadre de justice (paraphrase).
+
+## Limites
+
+- Le terme est **élégant et glissant** : la « méfiance » appliquée à tout métarécit peut servir à disqualifier une exigence de justification comme si elle était une totalisation (paraphrase).
+- Le **mini-récit** n'est pas plus innocent : un récit local peut être aussi totalitaire qu'un grand, et le postmodernisme a parfois cédé au contraire, en faisant des « petites narratives » une mode (paraphrase).
+- Les **références historiques** — Auschwitz, le goulag — sont des arguments puissants mais non analytiques : elles fondent la critique sans établir ce qui les remplace (paraphrase).
+
+## Postérité
+
+- Les **sciences sociales** ont repris le diagnostic : la fin des paradigmes (Kuhn), l'effacement des « grands récits » de l'histoire, le tournant microsocologique (paraphrase).
+- La **post-vérité** ([[E_Concepts/Post-verite/Post-verite|post-vérité]]) est une conséquence : quand aucun récit global ne peut plus être admis, l'adhésion locale au récit disponible devient le mode normal de la croyance collective (paraphrase).
+- Les **singularités** — l'histoire du singular, la microhistoire, le témoignage — prennent le relais du récit global (paraphrase).
 
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
-- Penseur : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]
-- Concepts : [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Histoire/Histoire|Histoire]]
+- Penseurs : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Habermas|Habermas]] · [[C_Philosophes/Rawls|Rawls]] · [[C_Philosophes/Foucault|Foucault]]
+- Concepts : [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Histoire/Histoire|Histoire]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Simulacre/Simulacre|Simulacre]]
 
 ---
-*Créée le : 2026-10-07*
+*Enrichie le : 2026-10-20 (P7 — 25 → 44 l. ; les développements sur le différend, sur la généalogie des métarécits et sur la post-vérité sont signalés comme paraphrases.)*

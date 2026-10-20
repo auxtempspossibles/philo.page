@@ -90,6 +90,7 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — les pratiques de liberté et la résistance comme condition interne du pouvoir.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — déplacée : du droit souverain de faire mourir au biopouvoir de faire vivre.
 - **Savoir** → [[E_Concepts/Savoir/Savoir|Savoir]] — le couple pouvoir/savoir : les savoirs comme régimes de vérité.
+- **Métarécit** → [[E_Concepts/Metarecit/Metarecit|Métarécit]] — le décentrement des récits de pouvoir et de savoir, et le pluralisme des discours.
 
 
 ## Notes personnelles
