@@ -51,6 +51,7 @@ L'examen a une version déformée, celle de la **rumination** : non plus examine
 
 - Penseurs : [[C_Philosophes/Socrate|Socrate]] · [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] · [[C_Philosophes/Epictete|Épictète]] · [[C_Philosophes/Seneque|Sénèque]] · [[C_Philosophes/Marc_Aurele|Marc Aurèle]] · [[C_Philosophes/Montaigne|Montaigne]] · [[C_Philosophes/Pascal|Pascal]]
 - Concepts : [[E_Concepts/Maieutique/Maieutique|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] · [[E_Concepts/Socratisme/Socratisme|Socratisme]] · [[E_Concepts/Angoissee/Angoissee|Angoisse]] · [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]]
+- Œuvres : [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|Apologie de Socrate]]
 
 ---
 *Enrichie le : 2026-10-20 (P3 — 20 → 56 l. ; citations : Socrate, *Apologie* ; Épictète, *Manuel* ch. 5 (éd. Schenkl 1916) ; Sénèque, *Lettres à Lucilius* I (trad. Baillard 1914) ; Marc Aurèle, *Pensées* II.6 (trad. Barthélemy-Saint-Hilaire 1876) ; les passages non textuellement vérifiables en ligne sont signalés comme paraphrases.)*

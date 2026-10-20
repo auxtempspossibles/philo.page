@@ -42,6 +42,7 @@ L'intellectualisme moral est la thèse socratique selon laquelle la vertu est co
 
 - Penseurs : [[C_Philosophes/Socrate|Socrate]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Antisthene|Antisthène]] · [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] · [[C_Philosophes/Epicure|Épicure]] · [[C_Philosophes/Epictete|Épictète]]
 - Concepts : [[E_Concepts/Maieutique/Maieutique|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance à la conscience]] · [[E_Concepts/Socratisme/Socratisme|Socratisme]] · [[E_Concepts/Bien/Bien|Bien]]
+- Œuvres : [[D_Oeuvres/Criton_Platon/Criton_Platon|Criton]]
 
 ---
 *Enrichie le : 2026-10-20 (P8 — 20 → 50 l. ; citation vérifiée : Épictète, *Manuel* ch. 6 (éd. Schenkl 1916) ; les arguments et objections sont présentés comme reconstitutions d'après les dialogues de Platon et l'*Éthique à Nicomède* d'Aristote, conformément aux fiches du corpus.)*

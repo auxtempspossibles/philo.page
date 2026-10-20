@@ -55,6 +55,7 @@ curiosité (paraphrase de l'*Apologie*).
 
 - Penseurs : [[C_Philosophes/Socrate|Socrate]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Xenophon|Xénophon]] · [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues]] · [[C_Philosophes/Montaigne|Montaigne]] · [[C_Philosophes/Pascal|Pascal]]
 - Concepts : [[E_Concepts/Maieutique/Maieutique|Maieutique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance à la conscience]] · [[E_Concepts/Socratisme/Socratisme|Socratisme]] · [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- Œuvres : [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|Apologie de Socrate]]
 
 ---
 *Enrichie le : 2026-10-20 (P9 — 20 → 47 l. ; le passage de l'*Apologie* (21d et suiv.) et la « docta ignorantia » de Latran IV (1215) sont signalés comme reconstitutions d'après le corpus ; la formule « je sais que je ne sais rien » est explicitement présentée comme un résumé tardif, non comme une citation.)*

@@ -77,6 +77,7 @@
 ## Hubs
 - **Période** → [[01_Antiquite/periode|Antiquité]] (section I — Pré-socratiques : tableau « Le débat central : l'un et le multiple », ligne **Monisme** ; Thalès y est nommé).
 - **Concept** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — Thalès pose **l'eau** comme principe (l'archè comme élément observable) ; l'illimité d'Anaximandre, son cadet, est la première réponse **non élémentaire**.
+- **De l'âme** → [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]] — Aristote attribue aux plantes une âme végétale, ce qui prolonge l'hylozoïsme de Thalès (I, 5, 411a7).
 - **Fiches sœurs** de la même école : [[C_Philosophes/Heraclite|Héraclite]] (Éphèse, fr. 1-130), [[C_Philosophes/Parmenide|Parménide]] (Élée, fr. 1-28), [[C_Philosophes/Empedocle|Empédocle]] (Agrigente, fr. 1-177, les *racines* et les *forces*).
 
 ## Notes personnelles

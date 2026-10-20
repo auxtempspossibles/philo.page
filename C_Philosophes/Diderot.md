@@ -11,7 +11,7 @@
 |---|---|---|
 | *Pensées philosophiques* | 1746 | Premier ouvrage ; le « bon sens » |
 | *Lettre sur les aveugles à l'usage de ceux qui voient* | 1749 | Sur la perception ; introduction de la théorie évolutionniste de Maillet |
-| *Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers* | 1751–1772 | 28 volumes, 71 818 articles, 2 885 contributeurs. Le grand livre des Lumières. |
+| [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]] | 1751–1772 | 28 volumes, 71 818 articles, 2 885 contributeurs. Le grand livre des Lumières. |
 | *Le Neveu de Rameau* | posth. 1805 (écrit vers 1762) | Dialogue satirique — le parasite et le musicien |
 | *Jacques le Fataliste* | posth. 1796 (écrit vers 1765–1780) | Roman expérimental |
 | *Rêve de d'Alembert* | posth. 1830 (écrit 1769) | Dialogue sur la matière vivante |

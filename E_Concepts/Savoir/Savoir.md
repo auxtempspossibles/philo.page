@@ -39,6 +39,7 @@ propositions (paraphrase).
 
 - Penseurs : [[C_Philosophes/Foucault|Foucault]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Kant|Kant]]
 - Concepts : [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]]
+- Œuvres : [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]]
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveaux concepts)*

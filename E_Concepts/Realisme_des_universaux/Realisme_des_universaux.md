@@ -50,7 +50,7 @@ Ce n'est pas le nom médiéval, mais l'appellation moderne : la philosophie anal
 
 - Concepts : [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] · [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaire]] · [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]] · [[E_Concepts/Scolastique/Scolastique|Scolastique]] · [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] · [[E_Concepts/Forme/Forme|Forme]]
 - Penseurs : [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] · [[C_Philosophes/Abelard|Abélard]] · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]
-- Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Summa theologiae]]
+- Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Summa theologiae]] · [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]]
 
 ---
 *Enrichie le : 2026-10-20 (P5 — 26 → 56 l. ; les développements non textuellement vérifiables en ligne sont signalés comme paraphrases.)*

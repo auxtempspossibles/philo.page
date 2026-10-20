@@ -26,6 +26,8 @@ Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, cha
 | Dialogues de Platon | ~399-347 av. J.-C. | Source principale (Apologie, Criton, Phédon, La République…) |
 | Les Nuées d'Aristophane | 423 av. J.-C. | Satire de Socrate (comédie) |
 | Mémorables de Xénophon | ~370–355 av. J.-C. (datation incertaine) | Autre source importante, portrait plus « conventionnel » |
+| [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|Apologie de Socrate]] (Platon) | ~399 av. J.-C. | Défense de Socrate devant le tribunal d'Athènes |
+| [[D_Oeuvres/Criton_Platon/Criton_Platon|Criton]] (Platon) | ~399 av. J.-C. | Socrate refuse l'évasion ; le discours des lois |
 
 ## Idées clés
 1. **L'elenchos (examen réfutatoire)** — Méthode de dialogue par questions et réponses qui contraint l'interlocuteur à reconnaître ses contradictions. L'objectif n'est pas de humilier, mais de purifier l'opinion et de préparer l'âme à la vérité.

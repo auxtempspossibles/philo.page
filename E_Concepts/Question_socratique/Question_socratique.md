@@ -39,7 +39,8 @@ sources une discipline à part entière. C'est en ce sens qu'elle est un **modè
 est la nature du matériau (paraphrase).
 ## Voir aussi
 
-- Concepts : [[E_Concepts/Maieutique/Maieutique\|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique\|Ignorance_socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral\|Intellectualisme_moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie\|Examen_de_vie]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience\|Obedissance_a_la_conscience]] · [[E_Concepts/Socratisme/Socratisme\|Socratisme]]
+- Concepts : [[E_Concepts/Maieutique/Maieutique\|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique\|Ignorance_socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral\|Intellectualisme_moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie\|Examen_de_vie]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience]] · [[E_Concepts/Socratisme/Socratisme\|Socratisme]]
+- Œuvres : [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|Apologie de Socrate]]
 
 ---
 *Créée le : 2026-09-10*

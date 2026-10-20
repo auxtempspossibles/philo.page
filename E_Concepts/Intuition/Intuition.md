@@ -38,6 +38,7 @@ Chez [[C_Philosophes/Bergson|Bergson]], l'**intuition** est une **méthode**, no
 
 - Penseur : [[C_Philosophes/Bergson|Bergson]]
 - Concepts : [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Verite/Verite|Vérité]]
+- Œuvres : [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation]]
 - Courant : [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]
 - Œuvre : [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]]
 

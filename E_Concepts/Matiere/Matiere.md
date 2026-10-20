@@ -29,10 +29,21 @@ une statue ou une épée, selon la forme qui l'organise (paraphrase).
 C'est en ce sens que la matière est « passive » chez Aristote — mais la passivité est celle d'une
 puissance, non d'une absence d'activité (paraphrase).
 
+## Matière et puissance
+
+La matière est ce qui peut recevoir une forme : c 'est donc une **puissance** par rapport à
+l 'espèce, et non un substrat figé. Aristote distingue la matière comme puissance d 'un
+sujet (la statue est matière par rapport à la statue) de la matière comme puissance de la
+matière (paraphrase).
+
+Cette distinction commande la méthode : on ne connaît pas la matière en soi, on ne la
+connaît qu 'à travers les formes qu 'elle reçoit effectivement, et l 'on juge de sa
+puissance par ce qui s 'en est fait (paraphrase).
 ## Voir aussi
 
 - Penseurs : [[C_Philosophes/Karl_Marx|Karl Marx]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Descartes|Descartes]]
 - Concepts : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Forme/Forme|Forme]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Matiere/Matiere|Matière]] · [[E_Concepts/Nature/Nature|Nature]]
+- Œuvres : [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] · [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
 
 ---
 *Enrichie le : 2026-10-20 (P15 — 21 → 33 l. ; le couple hylè/morphè et la caractère de la matière comme puissance d'être sont présentés comme reconstitutions d'après la fiche d'Aristote du corpus.)*

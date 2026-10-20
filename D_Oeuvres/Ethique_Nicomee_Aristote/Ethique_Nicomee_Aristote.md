@@ -45,6 +45,29 @@ contemplative.
 - **Éthique des vertus contemporaine** : G.E.M. Anscombe (*Moralité*, 1958) et Alasdair MacIntyre (*Après la vertu*, 1981) relancent l'intérêt pour Aristote comme alternative aux éthiques déontologiques et utilitaristes.
 - **Politique** : L'éthique aristotélicienne fonde une philosophie politique où le bien individuel et le bien commun sont inséparables — influence sur Tocqueville, Hannah Arendt, et la pensée républicaine.
 
+- **Le lieu du juste milieu** — c 'est dans ce livre que se trouve la doctrine de la vertu comme milieu entre deux excès, et le « relatif à nous » qui la détermine (paraphrase, voir [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]]).
+## Ce que le livre établit
+
+L book's three movements are worth distinguishing (paraphrase) :
+
+- **Le bien et le bonheur** — le bonheur (*eudaimonia*) est une activité de l 'âme selon la vertu, et il est le but de toutes les autres actions, comme la fin d'une archery (paraphrase).
+- **La vertu et le juste milieu** — la doctrine centrale du livre II : la vertu est un milieu entre l 'excès et le défaut, et ce milieu n 'est pas la moyenne arithmétique mais le « relatif à nous » (paraphrase, voir [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]]).
+- **La.contemplation** — le livre X reserves the highest place to the contemplative activity, the only one whose end is itself (paraphrase).
+
+## Un mot sur sa transmission
+
+Le livre est parvenu au Moyen Âge sans le nom de son auteur : il est arrivé en Europe par
+la traduction latine d 'ArRobert Grosseteste, puis par l 'arabe, et c 'est ce parcours
+qui explique la formule latine qui le désigne — *Ethica Nicomachea* (paraphrase).
+
+Ce n 'est pas un détail d 'érudition : l 'attribution aristotélicienne du livre II est un
+enjeu de l 'histoire de la philosophie, et la scolastique en a fait le point de départ de
+la réflexion sur la virtue (paraphrase).
+
+## Portée
+
+Le livre II a fondé la **tradition de la vertu** : par son idée de milieu relatif à nous,
+par l 'insistance sur l 'habitude, et par le lien entre action et personnage (paraphrase).
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Aristote|Aristote]]

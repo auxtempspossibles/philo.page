@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Essais* | 1580 (1re éd.) / 1588 (3e éd.) / 1595 (posthume, augmentée par Marie de Gournay) | 3 livres, puis 107 essais — autoportrait à travers la réflexion ; le mot « essai » est de lui (latin *exagium*, « peser ») |
+| [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]] | 1580 (1re éd.) / 1588 (3e éd.) / 1595 (posthume, augmentée par Marie de Gournay) | 3 livres, puis 107 essais — autoportrait à travers la réflexion ; le mot « essai » est de lui (latin *exagium*, « peser ») |
 | *Journal de voyage en Italie* (par le secrétaire) | 1580–1581 | Témoignage personnel, curiosité médicale, mœurs locales ; souvent drôle |
 | *Lettres* | diverses | Correspondance avec Henri de Mesmes, Henri IV, la mère, sa femme |
 | *Apologie de Raimond de Sebond* | 1576 (Essais II, 12) | Le plus long essai — manifeste sceptique et fidéiste |

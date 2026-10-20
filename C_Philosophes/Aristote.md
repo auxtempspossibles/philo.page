@@ -9,12 +9,12 @@
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
 |---|---|---|
-| Métaphysique | ~340-320 av. J.-C. | Philosophie première : être, substance, cause, Dieu |
-| Éthique à Nicomaque | ~340 av. J.-C. | Vertu, bonheur (eudaimonia), juste milieu |
+| [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] | ~340-320 av. J.-C. | Philosophie première : être, substance, cause, Dieu |
+| [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|Éthique à Nicomaque]] | ~340 av. J.-C. | Vertu, bonheur (eudaimonia), juste milieu |
 | Politique | ~340 av. J.-C. | L'homme est un animal politique (zoon politikon) |
 | Poétique | ~335 av. J.-C. | Tragédie, catharsis, mimesis |
-| Organon (6 traités) | ~340 av. J.-C. | Logique formelle : Catégories, Analytiques, etc. |
-| *De l'âme* (*Peri psychês*) | ~350 av. J.-C. | Âme, sensation, intellect ; hylémorphisme |
+| [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (6 traités) | ~340 av. J.-C. | Logique formelle : Catégories, Analytiques, etc. |
+| [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]] (*Peri psychês*) | ~350 av. J.-C. | Âme, sensation, intellect ; hylémorphisme |
 | *Physique* | ~350 av. J.-C. | Mouvement, lieu, temps, causalité |
 
 ## Idées clés

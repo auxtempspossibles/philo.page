@@ -42,6 +42,7 @@ instrument à couper, et l'une de ces déterminations ne se déduit pas de l'aut
 
 - Penseurs : [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Kant|Kant]]
 - Concepts : [[E_Concepts/Matiere/Matiere|Matière]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance]]
+- Œuvres : [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] · [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept support pour Matiere)*

@@ -40,6 +40,7 @@ La connaissance est le rapport entre un sujet cognitif et un objet connu. Elle s
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Maieutique/Maieutique]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Observation/Observation\|Observation]]
+- Œuvres : [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Hume\|Hume]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Wittgenstein\|Wittgenstein]]
 
 ---

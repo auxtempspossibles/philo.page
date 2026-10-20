@@ -75,7 +75,7 @@ les archétypes des possibles (paraphrase).
 
 - Concepts : [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]] · [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]] · [[E_Concepts/Idee/Idee|Idée]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]]
 - Penseurs : [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Plotin|Plotin]] · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] · [[C_Philosophes/Hegel|Hegel]]
-- Œuvres : [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]
+- Œuvres : [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] · [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]]
 
 ---
 *Enrichie le : 2026-10-20 (P9 — 28 → 62 l. ; les trois objections du *Parménide* et la transformation kantienne sont présentées comme reconstitutions, conformément aux fiches de Platon, d'Aristote et de Kant du corpus.)*

@@ -12,12 +12,12 @@
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
 |---|---|---|
-| Apologie de Socrate | ~399 av. J.-C. | Défense de Socrate lors de son procès ; récit de son engagement philosophique. |
-| Criton | ~399 av. J.-C. | Socrate refuse de s'évader de prison : la justice vaut plus que la vie. |
+| [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|Apologie de Socrate]] | ~399 av. J.-C. | Défense de Socrate lors de son procès ; récit de son engagement philosophique. |
+| [[D_Oeuvres/Criton_Platon/Criton_Platon|Criton]] | ~399 av. J.-C. | Socrate refuse de s'évader de prison : la justice vaut plus que la vie. |
 | Protagoras, Gorgias | ~390-380 av. J.-C. | Critique des sophistes et de leur relativisme. |
 | Ménon | ~385 av. J.-C. | Théorie de la réminiscence et de la connaissance innée. |
 | Le Banquet | ~385 av. J.-C. | Discours sur l'amour (Éros), de la beauté corporelle à la Beauté en soi. |
-| La République | ~375 av. J.-C. | Justice, cité idéale, philosophe-roi, allégories de la Caverne et de la Ligne. |
+| [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] | ~375 av. J.-C. | Justice, cité idéale, philosophe-roi, allégories de la Caverne et de la Ligne. |
 | Phèdre | ~370 av. J.-C. | Amour, rhétorique, critique de l'écriture ; mythe de l'attelage ailé. |
 | Phédon | ~370 av. J.-C. | Immortalité de l'âme, préexistence, retour des âmes au monde intelligible. |
 | Parménide | ~360 av. J.-C. | Examen critique de la théorie des Formes (problème de la participation). |

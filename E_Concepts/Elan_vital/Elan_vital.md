@@ -42,6 +42,7 @@ L'intelligence est la réussite et l'impasse de l'élan : elle fabrique et spati
 
 - Penseur : [[C_Philosophes/Bergson|Bergson]]
 - Concepts : [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Intuition/Intuition|Intuition]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]] (le finalisme refusé) · [[E_Concepts/Progres/Progres|Progrès]] (comme création, non comme programme)
+- Œuvres : [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
 - Courant : [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]
 - Œuvre : [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] (la mémoire comme durée)
 

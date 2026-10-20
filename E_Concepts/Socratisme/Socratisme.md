@@ -40,7 +40,7 @@ les autres courants, qui se transmettent par des écrits — et ce qui le rend, 
 philosophie, le point de départ de toute querelle sur l'autorité de la tradition (paraphrase).
 ## Voir aussi
 
-- Concepts : [[E_Concepts/Maieutique/Maieutique\|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique\|Ignorance_socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral\|Intellectualisme_moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie\|Examen_de_vie]] · [[E_Concepts/Question_socratique/Question_socratique\|Question_socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience\|Obedissance_a_la_conscience]]
+- Concepts : [[E_Concepts/Maieutique/Maieutique\|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique\|Ignorance_socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral\|Intellectualisme_moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie\|Examen_de_vie]] · [[E_Concepts/Question_socratique/Question_socratique\|Question_socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience]]
 
 ---
 *Créée le : 2026-09-10*

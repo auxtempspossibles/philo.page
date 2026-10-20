@@ -53,7 +53,7 @@ la morale socratique à la situation de l'injustice subie (paraphrase, voir
 
 - Penseurs : [[C_Philosophes/Socrate|Socrate]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[C_Philosophes/Epictete|Épictète]]
 - Concepts : [[E_Concepts/Maieutique/Maieutique|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[E_Concepts/Socratisme/Socratisme|Socratisme]] · [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Liberte/Liberte|Liberté]]
-- Œuvres : [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]
+- Œuvres : [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]] · [[D_Oeuvres/Criton_Platon/Criton_Platon|Criton]]
 
 ---
 *Enrichie le : 2026-10-20 (P11 — 20 → 59 l. ; l'argument du *Criton* et la maxime « il vaut mieux subir l'injustice que la commettre » sont présentés comme reconstitutions d'après les fiches de Socrate et de Platon du corpus.)*

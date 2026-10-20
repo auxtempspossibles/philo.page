@@ -23,6 +23,8 @@
 | *Commentaire sur la Physique d'Aristote* | ~1268–1272 | Exégèse détaillée de la nature du mouvement, du temps et de la causalité |
 | *Quaestiones disputatae de veritate* | 1256–1259 | Questions disputées sur la vérité, la connaissance et la volonté |
 | *Somme théologique (Summa Theologiae)* | 1269–1274 (inachevée) | Synthèse monumentale de la foi et de la raison ; œuvre majeure |
+| *Commentaire sur la [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] d'Aristote* | ~1268–1272 | Exégèse des catégories, de la substance et du Premier Moteur |
+| *Commentaire sur le [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]] d'Aristote* | ~1268–1272 | L'âme comme forme ; l'intellect agent et patient |
 
 ## Idées clés
 1. **Les cinq voies** — Cinq preuves rationnelles de l'existence de Dieu, tirées du mouvement, de la cause efficiente, de la contingence, des degrés de perfection et de la finalité de la nature. Ce n'est pas une preuve a priori (contrairement à Anselme), mais une remontée a posteriori des effets à la cause première.

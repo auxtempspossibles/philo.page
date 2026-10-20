@@ -13,11 +13,12 @@
 | --- | --- | --- |
 | Règles pour la direction de l'esprit | ~1628 (inachevé, posthume) | Première esquisse de la méthode ; mathesis universalis, intuition et déduction |
 | Discours de la Méthode | 1637 | Méta-philosophique, expose la méthode du doute et les « préliminaires » en français |
-| Les Méditations Métaphysiques | 1641 | Fondement de la métaphysique, cogito, preuves de Dieu, distinction substance pensante/étendue |
+| [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Les Méditations Métaphysiques]] | 1641 | Fondement de la métaphysique, cogito, preuves de Dieu, distinction substance pensante/étendue |
 | Principes de la philosophie | 1644 | Exposition didactique de la métaphysique et de la physique cartésienne en latin |
 | Les Passions de l'Âme | 1649 | Psychologie, influence du corps sur l'esprit, union de l'âme et du corps |
 | La Recherche de la vérité par la lumière naturelle | (inachevé, posthume) | Dialogue inachevé sur la connaissance, la vérité et la métaphysique |
 | Le Monde et la Lumière | (inachevé, posthume) | Physique cartésienne, cosmologie mécaniste |
+| [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation]] (5ᵉ des *Méditations*) | 1641 | L'idée du durable, l'argument ontologique, la règle de la foi |
 
 ## Idées clés
 
@@ -97,6 +98,7 @@
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — le cogito : la conscience comme première certitude.
 - **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] — la *Cinquième Méditation* en reprend la structure avec l'être parfait.
 - **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — la res extensa comme substance pensante, et le rapport entre étendue et pensée.
+- **De l'âme** → [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]] — la thèse hylomorphique que Descartes renverse en faisant de l'âme une substance distincte du corps.
 
 
 ## Notes personnelles

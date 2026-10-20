@@ -51,6 +51,7 @@ La distinction est importante : la première figure est **ironique** (elle simul
 
 - Penseurs : [[C_Philosophes/Socrate|Socrate]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Xenophon|Xénophon]]
 - Concepts : [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance à la conscience]] · [[E_Concepts/Socratisme/Socratisme|Socratisme]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- Œuvres : [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|Apologie de Socrate]]
 
 ---
 *Enrichie le : 2026-10-20 (P7 — 21 → 49 l. ; la structure de l'elenchos et les deux figures du personnage socratique sont présentées comme reconstitutions d'après les dialogues, conformément aux fiches de Socrate et de Platon du corpus.)*

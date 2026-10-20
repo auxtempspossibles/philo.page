@@ -55,6 +55,9 @@ L'*Organon* a été **la** logique de l'Occident pendant deux millénaires : Bo�
 - **La fécondité du syllogisme** — Mill reproche au syllogisme d'être une pétition de principe ; Lewis Carroll met en scène la régression infinie des prémisses dans « Ce que la tortue dit à Achille ». La logique contemporaine reformule la question en termes de systèmes formels.
 - **La démonstration aristotélicienne** — la science moderne, mathématisée et expérimentale, ne se reconnaît pas dans le modèle de la démonstration par les causes ; c'est l'un des points de rupture avec l'épistémologie contemporaine.
 
+- **Le lieu de la logique** — l 'Organon est le texte où Aristote range les formes de l 'entendement : l 'espèce, le genre, la différence spécifique, la définition (paraphrase).
+- **Les six traités** — *Catégories*, *Sur l 'interprétation*, *Sur les propositions*, *Les Premiers Analytiques*, *Les Seconds Analytiques*, *Sur la réfutation sophistique* (paraphrase).
+- **La place de l 'Organon dans l 'ensemble aristotélicien** — il précède la *Métaphysique* dans l 'ordre de composition : la logique fonde l 'examen de l 'être (paraphrase).
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Aristote|Aristote]]

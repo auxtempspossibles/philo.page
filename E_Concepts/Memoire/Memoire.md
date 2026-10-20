@@ -31,6 +31,7 @@ plus — et ce « plus » n'est accessible que par la trace, elle-même reconstr
 
 - Penseurs : [[C_Philosophes/Bergson|Bergson]] · [[C_Philosophes/Proust|Proust]]
 - Concepts : [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Conscience/Conscience|Conscience]]
+- Œuvres : [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept lié à Temps)*
