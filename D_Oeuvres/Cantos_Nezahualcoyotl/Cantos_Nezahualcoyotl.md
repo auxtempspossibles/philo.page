@@ -7,7 +7,7 @@
 
 ## Contexte et question
 
-Nezahualcoyotl (1402-1472), roi de Texcoco, est un souverain, un warrior et un poète.
+Nezahualcoyotl (1402-1472), roi de Texcoco, est un souverain, un guerrier et un poète.
 La tradition lui attribue un recueil de chants — les *cantos*, transcripts dans les
 codex de Florence et de Naples — qui font de lui le plus grand poète de l 'Amérique
 précolombienne. La question qui se pose est double : que signifie une œuvre poétique

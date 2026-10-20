@@ -32,6 +32,13 @@ def collect(folder):
     return sorted(files)
 
 
+# Documentation racine : catalogues et listes de contrôle. Leurs liens vers le
+# coffre ne comptent PAS comme des citations de fond (un index ne rend pas une
+# fiche plus profonde).
+DOCS_ROOT = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md",
+             "INDEX.md")
+
+
 def inbound_counts():
     cnt = Counter()
     for root, _, names in os.walk(ROOT):
@@ -40,6 +47,8 @@ def inbound_counts():
                 continue
             path = os.path.join(root, name)
             if name.endswith("_TEMPLATE.md"):
+                continue
+            if root == ROOT and name in DOCS_ROOT:
                 continue
             try:
                 with open(path, "r", encoding="utf-8") as f:

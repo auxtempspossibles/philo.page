@@ -51,7 +51,11 @@ BUDGET = {
 }
 
 # Racines du coffre, hors documentation (PLAN/TODO/GOAL/README) et hors wiki/.
-DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md")
+# INDEX.md est un catalogue : ses liens ne doivent pas compter comme des
+# liens de fond (le graphe mesuré est le graphe du contenu, pas de la table
+# des matières).
+DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md",
+        "INDEX.md")
 SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules")
 
 

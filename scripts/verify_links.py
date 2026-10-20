@@ -27,6 +27,9 @@ ROOTS = ["01_Antiquite","02_Moyen_Age","03_Renaissance","04_Modernite","05_XIXe_
 HUB_DIRS = ("C_Philosophes", "B_Disciplines", "E_Concepts", "D_Oeuvres")
 # Fiches de période (ex. 04_Modernite/periode.md) : hubs au même titre.
 PERIOD_RE = re.compile(r'^0\d_[^/]+/periode$')
+# Fichiers de documentation racine également vérifiés (l'index en priorité) :
+# ils portent des liens vers le coffre, donc ils doivent être valides.
+DOCS_VERIFIES = ["INDEX.md"]
 
 
 def link_targets(text):
@@ -123,7 +126,7 @@ def check_bidirectional(edges, scope):
 def main(args):
     do_bidi = "--bidirectional" in args
     targets = [a for a in args if not a.startswith("--")] or ROOTS
-    files = collect_md(targets)
+    files = collect_md(targets) + collect_md(DOCS_VERIFIES)
     edges, broken, leaks, total = build_graph(files)
 
     print(f"Fichiers analysés : {len(files)}")
@@ -141,9 +144,13 @@ def main(args):
     if do_bidi:
         # Le GRAPHE doit couvrir tout le dépôt (sinon les réciproques hors périmètre
         # passeraient pour absentes) ; seul le RAPPORT est restreint au périmètre analysé.
-        all_files = collect_md(ROOTS)
+        all_files = collect_md(ROOTS) + collect_md(DOCS_VERIFIES)
         full_edges, _, _, _ = build_graph(all_files)
-        scope = {os.path.relpath(f, ROOT) for f in files}
+        # La documentation racine (INDEX.md) est un catalogue : elle pointe vers
+        # le coffre sans reciprocité — elle est donc hors du périmètre de la
+        # bidirectionnalité.
+        docs = {os.path.relpath(os.path.join(ROOT, d), ROOT) for d in DOCS_VERIFIES}
+        scope = {os.path.relpath(f, ROOT) for f in files} - docs
         missing = check_bidirectional(full_edges, scope)
         print(f"\nBIDIRECTIONNALITÉ (hubs, périmètre analysé) : "
               f"{'OK ✓' if not missing else f'{len(missing)} manquante(s)'}")
