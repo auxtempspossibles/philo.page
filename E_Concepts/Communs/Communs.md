@@ -8,6 +8,20 @@
 - Ressources partagées (eau, terres, savoirs, code, données) gouvernées collectivement par des communautés, selon des règles d'usage — ni propriété privée, ni monopole d'État.
 - Ostrom (*Governing the Commons*, 1990) montre empiriquement que des communautés peuvent gérer durablement des communs.
 
+## Le commun et le bien public
+
+La distinction est technique et décisive : un **bien public** est non rival et non excluif (la
+lumière du soleil, la défense, une idée — l'usage de l'un n'ôte rien aux autres, et nul n'en est
+exclu) ; un **bien commun** est non excluif mais **rival** (un pâturage, une fishery, une nappe
+phréatique : l'usage de l'un réduit ce qui reste pour les autres). C'est cette rivalité qui pose
+le problème : sans propriétaire, l'usage excessif de l'un dégrade la ressource pour tous (paraphrase,
+d'après la distinction établie par Ostrom).
+
+La réponse d'Ostrom n'est ni l'étatisation ni la privatisation : ce sont des **règles**
+d'usage — des limites dappropriation, des dispositifs de surveillance, des sanctions graduées,
+des procédures de résolution des conflits, une reconnaissance du droit de s'organiser. Leur
+efficacité tient à leur ajustement à un contexte local, et non à leur uniformité (paraphrase).
+
 ## Postmodernisme et tournant numérique
 
 - Hardt & Negri (*Empire*, *Multitude*, *Commonwealth*) : les **communs immatériels** (langages, affects, savoirs, code) sont produits par la multitude et capturés par le capitalisme cognitif.
@@ -16,8 +30,8 @@
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
-- Penseurs : [[C_Philosophes/Hardt_et_Negri|Hardt & Negri]]
-- Concepts : [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Utopie/Utopie|Utopie]]
+- Penseurs : [[C_Philosophes/Hardt_et_Negri|Hardt & Negri]] · Elinor Ostrom
+- Concepts : [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Utopie/Utopie|Utopie]] · [[E_Concepts/Tolerance/Tolerance|Tolérance]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]]
 
 ---
-*Créée le : 2026-10-07*
+*Enrichie le : 2026-10-20 (P15 — 23 → 33 l. ; la distinction bien public / bien commun et les catégories de règles d'Ostrom sont présentées comme reconstitutions d'après la fiche du concept et la synthèse postmoderniste du corpus.)*

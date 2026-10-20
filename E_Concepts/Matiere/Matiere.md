@@ -1,7 +1,8 @@
 # La Matière (concept)
 
 > **Note de concept** — la matière comme substrat des choses, principe passif ou actif.
-> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/) : pas de duplication, seulement des liens.
+> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+> les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
 
 ## La thèse
 
@@ -12,10 +13,26 @@ La **matière** est ce qui reçoit la forme. Mais qu'est-ce que cette "réceptiv
 - **Marx** : la matière est sociale — le travail transforme la nature en "secondes natures" (techniques, institutions, culture).
 - **Idéalisme** (Platon, Hegel) : la matière est l'ombre de l'Idée, le moins réel des réels.
 
+## Matière et forme
+
+Le couple *hylè* / *morphè* est la formulation la plus précise de la matière comme **puissance
+d'être** (*dynamis*) : ce n'est pas une substance déjà là, attendant sa forme, c'est le principe
+de la pura potentialité, ce par quoi une chose peut devenir tel ou tel. La matière n'a donc pas
+de forme à elle, et Aristote refuse l'idée d'une « matière en général » : ce qui n'a aucune
+forme déterminée n'est pas une matière, c'est une abstraction (paraphrase).
+
+Trois conséquences en découlent. La matière est **relative** : elle n'est désignée qu'à partir
+d'une forme qui la détermine. Elle est **individuelle** : chaque chose a sa matière, et la
+matière en général n'existe pas. Elle est **potentiellement génératrice** : le fer peut devenir
+une statue ou une épée, selon la forme qui l'organise (paraphrase).
+
+C'est en ce sens que la matière est « passive » chez Aristote — mais la passivité est celle d'une
+puissance, non d'une absence d'activité (paraphrase).
+
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Karl_Marx|Karl Marx]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Platon|Platon]]
-- Concepts : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Forme/Forme|Forme]] · [[E_Concepts/Matiere/Matiere|Matière]]
+- Penseurs : [[C_Philosophes/Karl_Marx|Karl Marx]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Descartes|Descartes]]
+- Concepts : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Forme/Forme|Forme]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Matiere/Matiere|Matière]] · [[E_Concepts/Nature/Nature|Nature]]
 
 ---
-*Créée le : 2026-10-13 (K6 — nouveaux concepts)*
+*Enrichie le : 2026-10-20 (P15 — 21 → 33 l. ; le couple hylè/morphè et la caractère de la matière comme puissance d'être sont présentés comme reconstitutions d'après la fiche d'Aristote du corpus.)*
