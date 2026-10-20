@@ -60,6 +60,7 @@
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]] (méthode) · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (mathématisation, en un sens large)
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Concepts** → [[E_Concepts/Espace/Espace|Espace]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Causalite/Causalite|Causalité]]
+- **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] — l'explication par la seule cause efficiente, et le « premier moteur » relégué en causes occultes.
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Espace)*

@@ -68,6 +68,7 @@ L'ironie de sa situation : c'est un esclave devenu le plus célèbre des stoïci
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — « la mort n'a rien de terrible » : c'est l'opinion sur la mort qui est terrible.
 - **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — l'exercice quotidien de l'examen des jugements (*Manuel*, ch. 5).
 - **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — la thèse socratique comme exercice quotidien de l'examen des jugements.
+- **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — l'acquiescement à la volonté divine comme forme de la fidélité.
 
 ## Notes personnelles
 

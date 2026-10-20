@@ -108,6 +108,9 @@
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — le *Phédon* : l'immortalité de l'âme comme réponse à la mort (thèse, 70 av. J.-C.).
 - **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — l'argument de la définition (*Ménon*), l'analogie de l'artisan (*République*) et la thèse du *Gorgias*.
 - **Ignorance socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] — la lucidité sur ses limites comme point de départ de l'examen (*Apologie*).
+- **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]] — la réminiscence comme version platonicienne du savoir nécessaire.
+- **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] — les Formes séparées ne peuvent servir de cause efficiente : l'objection d'Aristote.
+- **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — le refus de s'évader du *Criton* comme fondement de l'exemplarité.
 
 
 ## Notes personnelles

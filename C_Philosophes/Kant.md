@@ -88,6 +88,7 @@
 - **Savoir** → [[E_Concepts/Savoir/Savoir|Savoir]] — les conditions a priori de la connaissance.
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — le *Gewissen* de la *Critique de la raison pratique* : un jugement intérieur qui ne peut se taire ni se prouver.
 - **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] — l'existence n'est pas un prédicat réel : l'argument anselmien est invalide (*Critique de la raison pure*).
+- **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] — la finalité comme principe régulateur de la réflexion sur la nature.
 
 
 ## Notes personnelles
