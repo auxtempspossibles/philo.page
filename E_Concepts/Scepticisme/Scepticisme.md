@@ -61,7 +61,7 @@ Le malentendu le plus fréquent consiste à croire que le scepticisme autorise l
 
 - Concepts : [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Epoche/Epoche|Epoché]] · [[E_Concepts/Tolerance/Tolerance|Tolérance]] · [[E_Concepts/Maieutique/Maieutique|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[E_Concepts/Inconscient/Inconscient|Inconscient]]
 - Penseurs : [[C_Philosophes/Pyrrhon|Pyrrhon]] · [[C_Philosophes/Montaigne|Montaigne]] · [[C_Philosophes/Descartes|Descartes]] · [[C_Philosophes/Hume|Hume]] · [[C_Philosophes/Pascal|Pascal]] · [[C_Philosophes/Charles_Sanders_Peirce|Peirce]]
-- Œuvres : [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] · [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]]
+- Œuvres : [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] · [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]] · [[D_Oeuvres/Lettres_philosophiques_Voltaire/Lettres_philosophiques_Voltaire|Lettres philosophiques]]
 
 ---
 *Enrichie le : 2026-10-20 (P4 — 25 → 67 l. ; références : Sextus Empiricus, tropes de l'*Manuel des sceptiques* (structure et contenu résumés, sans traduction intégrale) ; Hume, *Essai sur la connaissance humaine* ; les passages non textuellement vérifiables en ligne sont signalés comme paraphrases.)*

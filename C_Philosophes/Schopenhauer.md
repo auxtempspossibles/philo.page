@@ -13,7 +13,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Über die vierfache Wurzel des Satzes vom zureichenden Grunde* | 1813 (révisé en 1847) | Thèse de doctorat : les quatre racines du principe de raison — causalité, logique, géométrie, morale |
-| *Le Monde comme volonté et comme représentation* (*Die Welt als Wille und Vorstellung*) | 1819 (1re éd., parue fin 1818) | Œuvre centrale : métaphysique de la volonté, esthétique, éthique, critique du kantisme |
+| [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation]] | 1819 (1re éd., parue fin 1818) | Œuvre centrale : métaphysique de la volonté, esthétique, éthique, critique du kantisme |
 | *Le Monde comme volonté et comme représentation* | 1844 (2e éd., vol. II) | Suppléments et développements, avec une réponse systématique aux critiques |
 | *Sur la liberté de la volonté* (*Über die Freiheit des menschlichen Willens*) | 1839 | Essai prix de l'Académie norvégienne : déterminisme radical, liberté comme illusion subjective |
 | *Sur le fondement de la morale* (*Über die Grundlage der Moral*) | 1840 | Réponse à une question de l'Académie royale danoise ; éthique de la compassion |

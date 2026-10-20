@@ -43,7 +43,7 @@ mouvements altermondialistes (Bollier, Linebaugh, Federici).
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
 - Penseurs : [[C_Philosophes/Hardt_et_Negri|Hardt & Negri]] · Elinor Ostrom
 - Concepts : [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Utopie/Utopie|Utopie]] · [[E_Concepts/Tolerance/Tolerance|Tolérance]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]]
-- Œuvres : [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire]]
+- Œuvres : [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire]] · [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice]]
 
 ---
 *Enrichie le : 2026-10-20 (P15 — 23 → 33 l. ; la distinction bien public / bien commun et les catégories de règles d'Ostrom sont présentées comme reconstitutions d'après la fiche du concept et la synthèse postmoderniste du corpus.)*

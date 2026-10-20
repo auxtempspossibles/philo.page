@@ -43,7 +43,7 @@ Sa thèse : la modernité a fait triompher le travail sur l'œuvre et l'action, 
 
 - Penseurs : [[C_Philosophes/Karl_Marx|Marx]] · [[C_Philosophes/Hannah_Arendt|Arendt]] · [[C_Philosophes/Simondon|Simondon]] · [[C_Philosophes/Stiegler|Stiegler]] · [[C_Philosophes/Hegel|Hegel]]
 - Concepts : [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Liberte/Liberte|Liberté]]
-- Œuvres : [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]] · [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]]
+- Œuvres : [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]] · [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]]
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveaux concepts)*

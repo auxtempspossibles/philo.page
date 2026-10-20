@@ -44,6 +44,7 @@ responsabilité devient désignable et l'action politique reprend prise (paraphr
 - Courant : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]]
 - Penseurs : [[C_Philosophes/Bruno_Latour|Latour]] · [[C_Philosophes/Timothy_Morton|Morton]]
 - Concepts : [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]] · [[E_Concepts/Communs/Communs|Communs]]
+- Œuvres : [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature]]
 
 ---
 *Enrichie le : 2026-10-20 (P12 — 24 → 34 l. ; le débat de datation est présenté comme paraphrase, conformément à la fiche du concept et à la synthèse d'écologie politique du corpus.)*

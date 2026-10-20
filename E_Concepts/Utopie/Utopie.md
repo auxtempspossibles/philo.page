@@ -48,6 +48,7 @@ est un genre de fiction et de conte, non de traité (paraphrase).
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Communs/Communs|Communs]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Tolerance/Tolerance|Tolérance]]
+- Œuvres : [[D_Oeuvres/Eloge_Folie_Erasme/Eloge_Folie_Erasme|Éloge de la Folie]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]] · [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince]]
 - Penseurs : [[C_Philosophes/Thomas_More|Thomas More]] · [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] · [[C_Philosophes/Charles_Fourier|Charles Fourier]] · [[C_Philosophes/Robert_Owen|Robert Owen]] · [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] · [[C_Philosophes/Fredric_Jameson|Fredric Jameson]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 

@@ -10,7 +10,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Ecology without Nature: Rethinking Environmental Aesthetics* | 2007 | Critique de la notion de « Nature » comme arrière-plan esthétique figé et romantique |
+| [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature]] | 2007 | Critique de la notion de « Nature » comme arrière-plan esthétique figé et romantique |
 | *The Ecological Thought* | 2010 | « L'écologique » comme pensée de l'interdépendance radicale de tous les êtres |
 | *Hyperobjects: Philosophy and Ecology after the End of the World* | 2013 | Objets si vastes qu'ils dépassent la perception humaine : réchauffement, plastique, radioactivité |
 | *The Ecological Thought* (édition revisitée) | 2010 / 2012 | Mise en forme du *mesh* : tout est relié, mais cette connexion n'est pas harmonieuse |

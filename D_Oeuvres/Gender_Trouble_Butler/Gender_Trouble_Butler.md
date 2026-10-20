@@ -62,7 +62,7 @@ l 'économie du vécu et desstedifferences de pouvoir matériel.
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Judith_Butler|Judith Butler]]
-- Période : [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genref et critique]] · [[07_Contemporain/periode|XXIe siècle]]
+- Période : [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]] · [[07_Contemporain/periode|XXIe siècle]]
 - Concepts : [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Langage/Langage|Langage]]
 - Disciplines : [[B_Disciplines/Ethique/Ethique|Éthique]]
 

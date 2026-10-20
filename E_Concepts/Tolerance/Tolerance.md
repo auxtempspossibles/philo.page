@@ -52,6 +52,7 @@ accord sur le contenu des convictions, seulement sur les termes de la coexistenc
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Souverainete/Souverainete|Souveraineté]] · [[E_Concepts/Utopie/Utopie|Utopie]] · [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Communs/Communs|Communs]]
+- Œuvres : [[D_Oeuvres/Lettres_philosophiques_Voltaire/Lettres_philosophiques_Voltaire|Lettres philosophiques]]
 - Penseurs : [[C_Philosophes/Voltaire|Voltaire]] · [[C_Philosophes/John_Locke|Locke]] · [[C_Philosophes/Montesquieu|Montesquieu]] · [[C_Philosophes/Montaigne|Montaigne]] · [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] · [[C_Philosophes/Rawls|Rawls]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 

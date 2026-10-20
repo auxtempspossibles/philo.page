@@ -52,7 +52,7 @@ Heidegger, dans *Être et Temps*, fait du **temps** la structure même de l'exis
 
 - Penseurs : [[C_Philosophes/Bergson|Bergson]] · [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Husserl|Husserl]] · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Isaac_Newton|Newton]] · [[A_Grege_Traditions/Japonaise/Dogen|Dōgen]]
 - Concepts : [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Memoire/Memoire|Mémoire]] · [[E_Concepts/Mort/Mort|Mort]] · [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] · [[E_Concepts/Travail/Travail|Travail]]
-- Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]] · [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Confessions]] · [[D_Oeuvres/Leviathan_Hobbes/Leviathan_Hobbes|Léviathan]]
+- Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]] · [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Confessions]] · [[D_Oeuvres/Leviathan_Hobbes/Leviathan_Hobbes|Léviathan]] · [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation]]
 
 ---
 *Enrichie le : 2026-10-20 (P2 — 35 → 58 l. ; passages non textuellement vérifiables en ligne signalés comme paraphrases ; « Rotation des récoltes » et l'instant comme catégorie de l'éternité : paraphrase de *L'Alternative* (1843).)*

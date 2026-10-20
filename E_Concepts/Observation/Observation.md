@@ -44,7 +44,7 @@ Mais l'observation reste « chargée de théorie » : ce qui compte comme donné
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des formes]] · [[E_Concepts/Causalite/Causalite|Causalité]]
-- Œuvres : [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|Structure des révolutions scientifiques]]
+- Œuvres : [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|Structure des révolutions scientifiques]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]]
 - Penseurs : [[C_Philosophes/Francis_Bacon|Francis Bacon]] · [[C_Philosophes/Galilee|Galilée]] · [[C_Philosophes/Hume|Hume]] · [[C_Philosophes/Kuhn|Kuhn]]
 - Disciplines : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Logique/Logique|Logique]]
 

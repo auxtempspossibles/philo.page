@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Lettres philosophiques* (ou *Lettres anglaises*) | 1734 | Séjour en Angleterre, comparaison avec la France
+| [[D_Oeuvres/Lettres_philosophiques_Voltaire/Lettres_philosophiques_Voltaire|Lettres philosophiques]] | 1734 | Séjour en Angleterre, comparaison avec la France
 | *Éléments de la philosophie de Newton* | 1738 | Vulgarisation des *Principia*
 | *Zadig* | 1747 | Conte philosophique
 | *Micromégas* | 1752 | Conte cosmologique, relativisme

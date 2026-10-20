@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Il Principe* (Le Prince) | 1513 (publié posthume, 1532) | Petit traité de 26 chapitres sur l'art de gouverner |
+| [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince]] | 1513 (publié posthume, 1532) | Petit traité de 26 chapitres sur l'art de gouverner |
 | *Discorsi sopra la prima deca di Tito Livio* (Discours sur la première décade de Tite-Live) | 1513–1519 (publié 1531) | Commentaire politique de Tite-Live — défense du républicanisme |
 | *Dell'arte della guerra* (L'art de la guerre) | 1519–1520 | Sept livres — la guerre moderne |
 | *Istorie fiorentine* (Histoires florentines) | 1520–1525 | 8 livres d'histoire de Florence (pour les Médicis, qui ne l'aiment pas) |

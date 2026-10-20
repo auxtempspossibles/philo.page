@@ -35,6 +35,7 @@ L'exemple canonique, chez Simondon, est la **turbine Guimbal** : plongée dans u
 - **Une limite** : la notion est parfois jugée métaphorique ; Simondon ne donne pas de critère net pour distinguer un milieu associé d'un simple contexte ou d'un environnement subi.
 
 ## Voir aussi
+- Œuvres : [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature]]
 
 - Concepts voisins : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] (l'individu comme substance, contre quoi le concept se construit) · [[E_Concepts/Alienation/Alienation|Aliénation]] (la perte de sens de l'objet technique) · [[E_Concepts/Progres/Progres|Progrès]] (l'invention comme création de structure).
 - Courants : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]].

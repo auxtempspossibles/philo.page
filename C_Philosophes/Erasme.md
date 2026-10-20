@@ -11,7 +11,7 @@
 |---|---|---|
 | *Adagia* (Adages) | 1500 (1re éd.) / 1508 (éd. augmentée) | Recueil de proverbes et sentences antiques (3 000+) — manifeste humaniste ; la *copia* des exempla |
 | *Enchiridion militis christiani* (Manuel du chevalier chrétien) | 1503 | Guide de piété évangélique : l'**imitation** du Christ, pas la scolastique ; la philosophie du Christ en poche |
-| *Éloge de la Folie* (*Moriae Encomium*) | 1511 | Satire du monde chrétien (théologiens, moines, princes), écrite à l'occasion d'un séjour chez Thomas More |
+| [[D_Oeuvres/Eloge_Folie_Erasme/Eloge_Folie_Erasme|Éloge de la Folie]] | 1511 | Satire du monde chrétien (théologiens, moines, princes), écrite à l'occasion d'un séjour chez Thomas More |
 | *Novum Instrumentum* (Nouveau Testament grec) | 1516 | Édition critique du NT grec avec traduction latine — l'**humanisme au service** de la Bible |
 | *Institutio principis christiani* (L'éducation du prince chrétien) | 1516 | Miroir du prince chrétien, contre Machiavel ; éthique du pouvoir |
 | *Colloquia familiaria* (Colloques familiers) | 1518 | Dialogues vivants sur la vie quotidienne, la piété, l'éducation et les mœurs |

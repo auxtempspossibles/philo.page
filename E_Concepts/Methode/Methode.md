@@ -41,7 +41,7 @@ scolastiques.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Observation/Observation\|Observation]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
-- Œuvres : [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]] · [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]] · [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]]
+- Œuvres : [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]] · [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]] · [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]] · [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation]] · [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractatus logico-philosophicus]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Francis_Bacon\|Francis Bacon]] · [[C_Philosophes/Aristote\|Aristote]] · [[C_Philosophes/Lachelier|Lachelier]]
 - Disciplines : [[B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
 

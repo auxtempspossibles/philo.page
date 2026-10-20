@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *A Theory of Justice* (*Théorie de la justice*) | 1971 | Position originelle, voile d'ignorance, deux principes de justice |
+| [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice]] | 1971 | Position originelle, voile d'ignorance, deux principes de justice |
 | *Political Liberalism* (*Libéralisme politique*) | 1993 | Pluralisme, consensus par recoupement, raison publique |
 | *The Law of Peoples* (*Le Droit des gens*) | 1999 | Justice internationale, peuples « accablés », utopie réaliste |
 | *Justice as Fairness: A Restatement* | 2001 | Reformulation systématique de la théorie |

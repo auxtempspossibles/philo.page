@@ -11,7 +11,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Strukturwandel der Öffentlichkeit* (*L'Espace public*) | 1962 | Émergence et déclin de l'espace public bourgeois |
+| [[D_Oeuvres/Espace_public_Habermas/Espace_public_Habermas|L'Espace public]] | 1962 | Émergence et déclin de l'espace public bourgeois |
 | *Zur Logik der Sozialwissenschaften* | 1967 | Querelle du positivisme ; logique des sciences sociales |
 | *Technik und Wissenschaft als « Ideologie »* | 1968 | Technique, science et rationalité instrumentale |
 | *Erkenntnis und Interesse* (*Connaissance et intérêt*) | 1968 | Trois intérêts directeurs : technique, pratique, émancipatoire |

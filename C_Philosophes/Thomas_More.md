@@ -10,7 +10,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Utopia* (L'Utopie) | 1516, publié à Louvain chez Thierry Martens | Récit d'une île idéale ; le mot « utopie » en grec signifie « nulle part ». Fondation du genre littéraire et politique. |
+| [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]] | 1516, publié à Louvain chez Thierry Martens | Récit d'une île idéale ; le mot « utopie » en grec signifie « nulle part ». Fondation du genre littéraire et politique. |
 | *The History of King Richard III* | 1513–1518 | Réécriture de la tyrannie, modèle du miroir du prince, source directe de Shakespeare. |
 | *Epigrammata* | 1518 | Recueil d'épigrammes latines, témoignage de son humanisme et de son humour mordant. |
 | *Correspondance* | 1499–1535 | Lettres à Érasme, Colet, Fisher, ses enfants ; document essentiel de la vie intellectuelle européenne. |

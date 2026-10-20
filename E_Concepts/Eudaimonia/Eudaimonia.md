@@ -41,6 +41,7 @@ téléologie aristotélicienne.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Juste_milieu/Juste_milieu\|Juste_milieu]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes\|Les_quatre_causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile\|Moteur_immobile]] · [[E_Concepts/Substance_ousia/Substance_ousia\|Substance_ousia]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes\|Theorie des_Formes]] · [[E_Concepts/Teleologie/Teleologie\|Teleologie]] · [[E_Concepts/Zoon_politikon/Zoon_politikon\|Zoon_politikon]]
+- Œuvres : [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée]]
 
 ---
 *Créée le : 2026-09-10*

@@ -11,7 +11,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Tractatus Logico-Philosophicus* | 1921 (all.) / 1922 (bilingue) | Sept propositions : langage, logique, limites, mystique |
+| [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractatus logico-philosophicus]] | 1921 (all.) / 1922 (bilingue) | Sept propositions : langage, logique, limites, mystique |
 | *Wörterbuch für Volksschulen* | 1926 | Dictionnaire pour l'école primaire, écrit pendant ses années d'instituteur |
 | *Remarques philosophiques* | 1964 (posth.) | Retour à la philosophie, transition vers les *Recherches* |
 | *Le Cahier bleu et le Cahier brun* | 1958 (posth.) | Cours dictés : jeux de langage, règles, critères |

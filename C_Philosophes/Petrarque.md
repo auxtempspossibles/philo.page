@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Canzoniere* (Chansonnier / Rime) | ~1350–1374 | 366 poèmes en italien (sonnets, ballades, sextines) dédiés à Laure ; fondement de la poésie lyrique européenne ; langue vulgaire élevée au rang de langue philosophique |
+| [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Canzoniere]] | ~1350–1374 | 366 poèmes en italien (sonnets, ballades, sextines) dédiés à Laure ; fondement de la poésie lyrique européenne ; langue vulgaire élevée au rang de langue philosophique |
 | *Secretum* (Mon secret) | 1342–1343 | Dialogue allégorique avec saint Augustin et la Vérité sur la concupiscence, la gloire et le bonheur |
 | *Africa* | 1338–1341 | Épopée latine en hexamètres sur la deuxième guerre punique (Scipion l'Africain) ; valut le laurier du Capitole |
 | *De viris illustribus* (Des hommes illustres) | ~1338–1374 | Biographies de grands Romains (Scipion, César, Pompée) ; manifeste de la *renommée vertueuse* ; éloge de la gloire au service de la vertu |

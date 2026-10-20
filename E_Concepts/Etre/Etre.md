@@ -40,7 +40,7 @@ relie à l'Idée, la scolastique en fait l'attribut divin, et Heidegger la réac
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Substance_ousia/Substance_ousia\|Substance (ousia)]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes\|Théorie des Formes]] · [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Neant/Neant\|Néant]] · [[E_Concepts/Temps/Temps\|Temps]]
-- Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]]
+- Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]] · [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]]
 - Disciplines : [[B_Disciplines/Metaphysique/Metaphysique\|Métaphysique]]
 
 ---

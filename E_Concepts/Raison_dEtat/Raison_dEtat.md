@@ -45,6 +45,7 @@ règle au nom de la règle (voir [[E_Concepts/Souverainete/Souverainete|Souverai
 ## Voir aussi## Voir aussi
 
 - Concepts : [[E_Concepts/Souverainete/Souverainete\|Souveraineté]] · [[E_Concepts/Justice/Justice\|Justice]]
+- Œuvres : [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]]
 - Penseurs : [[C_Philosophes/Machiavel\|Machiavel]] · [[C_Philosophes/Jean_Bodin\|Jean Bodin]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 

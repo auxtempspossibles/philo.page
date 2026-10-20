@@ -10,7 +10,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *De la Nature* (sur les atomes) | ~300 av. J.-C. | 37 livres, traité de physique atomiste (seuls des fragments subsistent) |
-| *Lettre à Ménécée* | ~300 av. J.-C. | Synthèse de l'éthique épicurienne |
+| [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée]] | ~300 av. J.-C. | Synthèse de l'éthique épicurienne |
 | *Lettre à Hérodore* | ~300 av. J.-C. | Traité de physique (les principes) |
 | *Lettre à Pythoclès* | ~300 av. J.-C. | Traité de cosmologie (météorologie) |
 | *Sentences vaticanes* et *Maximes capitales* | ~300 av. J.-C. | Recueils de maximes pour la pratique quotidienne |

@@ -15,7 +15,7 @@
 | *Discours de métaphysique* | 1686 (publié 1846) | Thèses sur la substance, la finalité, la justification de Dieu |
 | *Nouveaux essais sur l'entendement humain* | 1704 (publié 1765) | Réponse à Locke, livre contre livre |
 | *Essais de théodicée* | 1710 | « Dieu est parfait, le monde est le meilleur des mondes possibles » — réponse à Bayle |
-| *Monadologie* | 1714 (publié 1721) | 90 paragraphes, son testament philosophique |
+| [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]] | 1714 (publié 1721) | 90 paragraphes, son testament philosophique |
 | *Principes de la nature et de la grâce fondés en raison* | 1714 | Résumé de la *Monadologie* |
 | *Nova methodus discendae docendaeque iurisprudentiae* | 1667 | La logique comme droit universel |
 | *Système nouveau de la nature* | 1695 | Première exposition de l'harmonie préétablie |

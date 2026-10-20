@@ -57,7 +57,7 @@ L book's three movements are worth distinguishing (paraphrase) :
 ## Un mot sur sa transmission
 
 Le livre est parvenu au Moyen Âge sans le nom de son auteur : il est arrivé en Europe par
-la traduction latine d 'ArRobert Grosseteste, puis par l 'arabe, et c 'est ce parcours
+la traduction latine d 'Aristote, puis par Robert Grosseteste, puis par l 'arabe, et c 'est ce parcours
 qui explique la formule latine qui le désigne — *Ethica Nicomachea* (paraphrase).
 
 Ce n 'est pas un détail d 'érudition : l 'attribution aristotélicienne du livre II est un

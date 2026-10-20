@@ -30,7 +30,7 @@ sans cesser de dire quelque chose ? (paraphrase)
 
 - **Livre I (1580)** — la Knock et la méthode : « De l'inconstance de nos actions », « De l'instruction des enfants », « De la physionomie », « De l.modules de la conversation ».
 - **Livre II (1581)** — les questions de l 'amitié, de la vie, de la folie, de l 'amour ; et l '*Apologie de Raimond de Sebond* enappendice (le texte de la mort de Socrate y est au premier plan) (paraphrase).
-- **Livre III (1588)** — la '*De la physionomie* et les chapitres de la vie quotidienne : la：『solitude』, la « Consideration » sur les Philippines de la connaissance, l 'inconstance, la *De l 'experiance*.
+- **Livre III (1588)** — la '*De la physionomie* et les chapitres de la vie quotidienne : la « solitude », la « Consideration » sur les Philippines de la connaissance, l 'inconstance, la *De l 'experiance*.
 - **Les strata de l 'édition de 1588** — Montaigne a inséré entre 1580 et 1588 des passages entiers : les lecteurs suivent l 'écriture, et le livre porte la trace de son temps (paraphrase).
 - **L 'appendice de 1588** — les Essais de deux auteurs, et la présence posthume de la *Vie de Montaigne* de son filleul (paraphrase).
 

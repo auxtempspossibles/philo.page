@@ -23,7 +23,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Laboratory Life: The Social Construction of Scientific Facts* | 1979 (trad. fr. *La Vie de laboratoire*, 1988) | Ethnographie du laboratoire de Roger Guillemin au Salk Institute ; coécrit avec Steve Woolgar. Faits scientifiques = faits construits dans des réseaux matériels et sociaux. |
-| *La Science en action* (*Science in Action*) | 1987 | Manuel méthodologique de la sociologie des sciences : suivre les scientifiques et les ingénieurs dans la société ; règles de méthode, inscriptions, controverses, centres de calcul. |
+| [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]] | 1987 | Manuel méthodologique de la sociologie des sciences : suivre les scientifiques et les ingénieurs dans la société ; règles de méthode, inscriptions, controverses, centres de calcul. |
 | *Nous n'avons jamais été modernes* | 1991 | Manifeste de l'« anthropologie symétrique » : la modernité est une croyance en un Grand Partage nature/culture que la pratique moderne viole constamment. |
 | *La Clef de Berlin et autres leçons d'un amateur de sciences* | 1993 | Recueil d'articles (réédité sous le titre *Petites leçons de sociologie des sciences* en 1996). Médiation technique, script, prescription, délégation, clef de Berlin comme objet-philosophe. |
 | *Les Microbes : guerre et paix* (*The Pasteurization of France*) | 1984 (trad. angl. 1988) | Biographie politique de Louis Pasteur et des microbes ; microbes comme acteurs de l'histoire. |

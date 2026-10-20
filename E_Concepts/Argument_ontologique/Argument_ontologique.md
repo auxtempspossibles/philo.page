@@ -50,7 +50,7 @@ Trois moments, qu'il faut tenir séparés pour juger de la validité :
 
 - Concepts : [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] · [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaire]] · [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Scolastique/Scolastique|Scolastique]] · [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
 - Penseurs : [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Descartes|Descartes]] · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]
-- Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Summa theologiae]] · [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]]
+- Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Summa theologiae]] · [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] · [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]]
 
 ---
 *Enrichie le : 2026-10-20 (P6 — 25 → 55 l. ; la critique kantienne est présentée en paraphrase, conformément à la formulation retenue dans la fiche d'Anselme ; la reformulation modale de Gödel et Plantinga est signalée comme paraphrase.)*
