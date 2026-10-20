@@ -9,6 +9,23 @@
 - Origine linguistique : Austin (*How to Do Things with Words*) — certains énoncés font ce qu'ils disent (« je vous déclare mariés »). Derrida : la citation itérable.
 - Conséquence politique : si le genre est performé, il est **subversible** — les performances parodiques (drag) révèlent sa construction.
 
+## De l'acte de langage à l'acte genré
+
+Le déplacement est double. D'abord, Austin distingue l'**acte locutionnaire** (dire) de l'**acte
+illocutionnaire** (faire en disant) : promettre, nommer, déclarer, c'est faire quelque chose
+par les mots. Ensuite, Butler transporte cette distinction du langage au corps : le genre serait
+constitué par des actes au sens d'Austin — des gestes, des postures, des ways de parler qui
+produisent l'effet qu'ils énoncent (paraphrase).
+
+D'où la formulation paradoxale du concept : le genre n'est ni *exprimé* par un corps qui le
+précède, ni *choisi* par un sujet qui le commande, mais **constitué** par la répétition d'actes
+dont l'effet est de faire apparaître un genre comme stable, alors qu'il ne l'est pas (paraphrase).
+
+La notion de **répétition** est ici décisive, et elle est empruntée à Derrida : un énoncé ne
+produit son effet que parce qu'il est *itérable* — c'est-à-dire parce qu'il peut être redit dans
+d'autres contextes, et éventuellement parodié, ce qui révèle son caractère conventionnel
+(paraphrase).
+
 ## Extension
 
 - Austin → Searle → la théorie des actes de langage appliquée aux institutions, à la loi, aux identités.
@@ -17,8 +34,8 @@
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]]
-- Penseur : [[C_Philosophes/Judith_Butler|Judith Butler]]
-- Concepts : [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]]
+- Penseurs : [[C_Philosophes/Judith_Butler|Judith Butler]] · J. L. Austin
+- Concepts : [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]] · [[E_Concepts/Langage/Langage|Langage]]
 
 ---
-*Créée le : 2026-10-08*
+*Enrichie le : 2026-10-20 (P13 — 24 → 37 l. ; la distinction locutionnaire/illocutionnaire d'Austin et l'itérabilité derridienne sont présentées comme reconstitutions d'après la fiche de Butler du corpus.)*

@@ -9,6 +9,20 @@
 - Terme forgé par Michael Warner (1991), développé dans la théorie queer ; Butler l'intègre à sa réflexion sur la matrice hétérosexuelle (genre ↔ sexe ↔ désir alignés).
 - Elle opère comme norme invisible : on ne la questionne pas, elle structure la loi, la famille, l'école, la médecine.
 
+## Une norme, non une nature
+
+La notion d'hétéronormativité a précisément l'avantage de nommer une **norme** et non un fait
+de nature : elle décrit un régime de discours, un ensemble d'attentes tacites, plutôt qu'une
+réalité-biologique. L'hétéronormativité n'est donc pas « l'hétérosexualité » — un fait, un
+comportement, une orientation — mais le **régime qui en fait la norme** : lidea que la
+non-conformité est un accident, une erreur, une maladie à corriger, un retard à rattraper
+(paraphrase).
+
+C'est pourquoi la question posée par la théorie queer n'est pas « l'hétérosexualité est-elle
+naturelle ? » — à laquelle aucune réponse n'est philosophiquement décisive — mais « qui produit
+la naturalité ? » : par quels dispositifs (le mariage, l'acte de naissance, l'école, le
+vocabulaire, la blague) la norme en vient à passer pour un ordre des choses (paraphrase).
+
 ## Critique
 
 - La « matrice hétérosexuelle » lie sexe, genre et désir en un tout supposé naturel — construction que la performativité défait.
@@ -17,8 +31,8 @@
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]]
-- Penseur : [[C_Philosophes/Judith_Butler|Judith Butler]]
+- Penseurs : [[C_Philosophes/Judith_Butler|Judith Butler]]
 - Concepts : [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]]
 
 ---
-*Créée le : 2026-10-08*
+*Enrichie le : 2026-10-20 (P13 — 24 → 35 l. ; la distinction norme/fait et la reformulation de la question queer sont présentées comme reconstitutions d'après la fiche de Butler du corpus.)*
