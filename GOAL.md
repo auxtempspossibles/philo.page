@@ -89,6 +89,7 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 - **A1 ✅** : les quatre piliers sont réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82)
 - **N1→N3 ✅** : `Angoisse` séparé (catégorie / grille appliquée) ; 138 fiches penseurs, 99 concepts, 30 œuvres
 - **P1→P8 ✅** : 18 concepts remis au niveau de profondeur (55 → 37 sous seuil) + *Critique de la faculté de juger* complétée (71 l.)
+- **Hors coffre ✅** : `wiki/` (export Karpathy, 49 pages) retiré du suivi git le 2026-10-20 — rôle épuisé (conversion du 2026-09-11 exécutée), export figé au 2026-09-09 ; conservé en local, plan de projet déplacé dans `notes/liaison_plan_karpathy_wiki.md` (détail : [PLAN](./PLAN) §14)
 
 ---
 
