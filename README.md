@@ -84,14 +84,14 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 
 | Critère | État |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 339 fichiers, 4330 liens |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 339 fichiers, 4530 liens |
 | Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
 | Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
 | Œuvres fondamentales ≥ 70 lignes | ✅ 0 œuvre sous seuil (Kuhn 56, seuil 55) |
 | 12 concepts noyaux ≥ 45 lignes | ✅ (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia) |
 | Penseurs < 50 lignes | ✅ 0 penseur sous seuil |
-| Concepts sous seuil | ⚠️ 55 (les plus cités d'abord : Moteur_immobile, Maieutique, Intellectualisme_moral, Examen_de_vie, Question_socratique, Socratisme, Conscience, Temps) |
+| Concepts sous seuil | ⚠️ 37 (les plus cités d'abord : Théorie des formes, Ignorance socratique, Moteur immobile, Scolastique, Intentionnalité, Nominalisme) |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles, 102 l.) |
 | Stoïciens impériaux | ✅ `Epictete` 85 l. · `Seneque` 93 l. · `Marc_Aurele` 87 l. + 4 œuvres (70-73 l.) |
 | Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |

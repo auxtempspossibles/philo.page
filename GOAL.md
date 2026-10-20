@@ -27,6 +27,22 @@
 
 **Métriques :** **339 fichiers · 4330 liens · 0 cassé · 0 fuite `wiki/`** — `depth_metrics.py` : **0 penseur, 0 œuvre, 55 concepts** (inchangé : le nouveau concept est au-dessus du seuil).
 
+## 🔁 Session P1→P8 — concepts sous seuil (2026-10-20)
+
+| Lot | Contenu | Résultat |
+|---|---|---|
+| **P1** ✅ | `Angoissee` — la catégorie,Complétée à 75 l. | le mot et ses voisins, les trois figures, les trois dérives, les limites |
+| **P2** ✅ | `Conscience` · `Temps` | 66 l. · 57 l. — l'intersubjectivité, la temporalité, l'instant |
+| **P3** ✅ | `Mort` · `Examen_de_vie` | 55 l. · 56 l. — la mort comme limite et comme apportion, l'examen quotidien |
+| **P4** ✅ | `Beaute_Esthetique` · `Dignite_Homme` · `Scepticisme` | 54 l. · 53 l. · 67 l. — le goût, la dignité, les tropes |
+| **P5** ✅ | `Observation` · `Realisme_des_universaux` · `Augustinisme` | 51 l. · 56 l. · 55 l. — l'instrument, l'universal, la foi |
+| **P6** ✅ | `Argument_ontologique` · `Post-verite` · *Critique du jugement* | 56 l. · 48 l. · 71 l. — la preuve, le récit, l'œuvre complétée |
+| **P7** ✅ | `Maieutique` · `Utopie` · `Metarecit` | 56 l. · 55 l. · 47 l. — l'examen, la cité, le différend |
+| **P8** ✅ | `Tolerance` · `Intellectualisme_moral` · `Fides_quaerens_intellectum` | 59 l. · 47 l. · 63 l. — la renoncement, la vertu, la formule |
+
+**Métriques :** **339 fichiers · 4530 liens · 0 cassé · 0 fuite `wiki/`** — `depth_metrics.py` : **0 penseur,
+0 œuvre, 37 concepts** (55 avant la série : 18 concepts sortis du seuil). Détail : [PLAN](./PLAN) §13.
+
 ## 🎯 Objectif
 
 **Rendre fiable et profond ce qui est le plus lu** : les hubs penseurs les plus cités, les œuvres

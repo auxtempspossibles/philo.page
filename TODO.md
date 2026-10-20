@@ -3,6 +3,25 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-10-20** — **Session P1→P8 : 18 concepts remis au niveau de profondeur, 55 → 37 concepts sous seuil.**
+> **Un lot = un commit**, trois fiches par lot, du plus cité au moins cité ; aucune fiche ni œuvre créée, seulement
+> de la profondeur là où le graphe cite déjà. **18 concepts sortis du seuil** : `Angoissee` (26 → 75 l.) ·
+> `Conscience` (39 → 66) · `Temps` (35 → 57) · `Mort` (20 → 55) · `Examen_de_vie` (20 → 56) ·
+> `Beaute_Esthetique` (28 → 54) · `Dignite_Homme` (25 → 53) · `Scepticisme` (25 → 67) · `Observation` (26 → 51) ·
+> `Realisme_des_universaux` (26 → 56) · `Augustinisme` (26 → 55) · `Argument_ontologique` (25 → 56) ·
+> `Post-verite` (23 → 48) · `Maieutique` (21 → 56) · `Utopie` (25 → 55) · `Metarecit` (25 → 47) ·
+> `Tolerance` (25 → 59) · `Intellectualisme_moral` (20 → 47) · `Fides_quaerens_intellectum` (26 → 63).
+> **Œuvre complétée** : `Critique_Jugement_Kant` (58 → 71 l.) — elle repassait sous le seuil de 70 l., une œuvre
+> citée ≥ 3 fois relevant de 70 et non de 55 ; trois Anglicismes de l'ancienne version corrigés.
+> **Citations** : reprise exclusive du corpus (donc déjà vérifiées) ou **paraphrase signalée** ; aucun texte
+> français disponible n'a été présenté comme citation.
+> **Réciproques** : posées dans le même commit (31 fiches penseurs) — Anselme, Thomas d'Aquin, Augustin, Platon,
+> Aristote, Diogène, Épicure, Épictète, Kant, Descartes, Mill, Rawls, Habermas, Foucault, Lyotard, Nietzsche,
+> Baudrillard, Socrate, Xénophon, Montaigne, Locke, Voltaire, Montesquieu, etc.
+> Verify : **339 fichiers, 4530 liens, 0 cassé, 0 fuite** ; bidirectionnalité à z dette hors `Shankara→Plotin`
+> (voulue). `depth_metrics.py` : **0 penseur, 0 œuvre sous seuil** ; **37 concepts** (contre 55).
+> Détail : [PLAN](./PLAN) §13.
+>
 > Dernière mise à jour : **2026-10-19** — **Session N1→N3 « Angoisse existentielle » : 1 concept séparé, 3 penseurs et 4 œuvres stoïciennes créés.**
 > **Concept** : `E_Concepts/Angoisse_existentielle/Angoisse_existentielle.md` (102 l.) — **séparé** de `Angoissee`,
 > qui reste la catégorie technique (vertige kierkegaardien, néant heideggérien, conscience de sa propre possibilité).
