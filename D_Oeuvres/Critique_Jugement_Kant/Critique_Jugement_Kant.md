@@ -20,7 +20,7 @@ téléologique (êtres organisés) — comme l'intermédiaire qui réconcilie na
 
 - **La finalité sans fin (téléologie)** — Dans le jugement téléologique, nous jugeons les êtres organisés *comme si* ils étaient conçus pour une fin. Ce n'est pas une connaissance constitutive (nous ne savons pas si la nature a vraiment des fins) mais un **jugement réfléchissant** : la finalité est une règle heuristique qui permet d'étudier l'organisme. L'organisme est « auto-productif » : ses parties sont à la fois causes et effets les unes des autres.
 
-- **Le pont entre nature et liberté** — La troisième Critique comble le « gouffre » entre le monde sensible (nécessité, nature) et le monde intelligible (liberté, morale). Le jugement de goût, par son universalité subjective, préfigure l'accord自由 des sujets moraux. La finalité téléologique prépare l'idée d'une nature qui « vise » la liberté. C'est ainsi que Kant réconcilie science et morale.
+- **Le pont entre nature et liberté** — La troisième Critique comble le « gouffre » entre le monde sensible (nécessité, nature) et le monde intelligible (liberté, morale). Le jugement de goût, par son universalité subjective, préfigure l'accord libre des sujets moraux. La finalité téléologique prépare l'idée d'une nature qui « vise » la liberté. C'est ainsi que Kant réconcilie science et morale.
 
 ## Structure de l'œuvre
 

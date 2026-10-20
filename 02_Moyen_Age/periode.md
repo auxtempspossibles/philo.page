@@ -71,7 +71,7 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 
 | Position | Représentant | Thèse |
 |---|---|---|
-| **Raison subordonnée à la foi** | Augustin (Patristique) | La foi先去 (*crede ut intelligas*) ; la raison éclaire la foi |
+| **Raison subordonnée à la foi** | Augustin (Patristique) | La foi précède (*crede ut intelligas*) ; la raison éclaire la foi |
 | **Raison autonome** | Thomas d'Aquin | La vérité de foi et la vérité de raison ne peuvent se contredire ; la philosophie peut démontrer naturellement |
 | **Raison au service de la foi** | Anselme, Scot | La raison est un outil mais ne remplace pas la révélation |
 
