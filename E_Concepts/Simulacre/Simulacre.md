@@ -26,6 +26,21 @@ il n'a plus besoin d'un original pour être vrai (paraphrase).
 - Explique la crise de la vérité, la post-vérité, l'hyperréalité des réseaux sociaux et des IA génératives.
 - Débat : si tout est simulacre, toute critique devient impossible (réponse : Stiegler, la pharmacologie de la technique).
 
+## Les quatre stades
+
+La séquence de Baudrillard est une **histoire de l'image** en quatre moments (paraphrase de
+l'introduction de *Simulacres et Simulation*, et de la présentation qu'en fait la fiche de
+l'œuvre) :
+
+1. **Le reflet** — l'image est le reflet d'un réel, et le signe est une garantie de vérité.
+2. **La déformation** — l'image masque et déforme le réel, mais un subsiste et le signe ment.
+3. **Le masque** — l'image ne masque plus rien : le réel a disparu, et c'est sa disparition qui
+   est masquée.
+4. **Le simulacre** — il n'y a plus de réel ni d'irréel, plus de message ni de référent : le
+   simulacre se substitue à lui-même.
+
+Chaque stade renverse le rapport au signe : le signe vérifie, puis ment, puis fait écran, puis
+n'a plus rien à vérifier (paraphrase).
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]

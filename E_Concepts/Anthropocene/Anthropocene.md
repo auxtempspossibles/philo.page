@@ -27,6 +27,18 @@ globale — et c'est pourquoi le nom est devenu un objet de dispute autant qu'un
 - **Il est trop tard** (Morton, Hamilton) : vivre dans la mélancolie, l'écologie sombre.
 - **Capitalocène / Plantationocène** (Haraway, Moore) : ce n'est pas « l'humain » mais le capitalisme qui change la Terre.
 
+## Qui est l'anthropos ?
+
+La question « l'humain a-t-il une époque géologique ? » est une question d'**attribution**, et
+les réponses divergent sur l'agent responsible (paraphrase) : l'espèce humaine dans son
+ensemble, l'humanité qui brûle des hydrocarbures depuis deux siècles ; ou l'humanité
+occidentale et industrielle, seule responsable de l'essentiel des émissions ; ou le capitalisme
+comme système productif — c'est la thèse du capitalocène, qui ne nie pas l'anthropocène mais
+en déplace la cause.
+
+C'est cette question qui décide de tout le reste : si l'agent est l'espèce, la responsabilité
+est diffuse et l'action collective ne se justifie pas ; si l'agent est un système, la
+responsabilité devient désignable et l'action politique reprend prise (paraphrase).
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]]

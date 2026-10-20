@@ -27,6 +27,17 @@ efficacité tient à leur ajustement à un contexte local, et non à leur unifor
 - Hardt & Negri (*Empire*, *Multitude*, *Commonwealth*) : les **communs immatériels** (langages, affects, savoirs, code) sont produits par la multitude et capturés par le capitalisme cognitif.
 - Bollier, Linebaugh : récupération historique des *commons* anglais ; Silvia Federici : les communs comme alternative féministe et anticapitaliste.
 
+## Du commun aux communs
+
+L'expression a changé de nombre, et c'est significatif : le **commun** désigne une ressource
+partagée,-governée par des règles ; les **communs** désignent un mouvement politique qui
+revendique la gestion collective de ce qui est aujourd'hui approprié — le savoir, le code, les
+données, la langue (paraphrase).
+
+Le passage du singulier au pluriel opère trois déplacements (paraphrase) : de la ressource au
+processus, de l'économie à la politique, et de l'Occident à la mondialisation — ce qui explique
+que la notion ait été reprise aussi bien par les institutionnalistes (Ostrom) que par les
+mouvements altermondialistes (Bollier, Linebaugh, Federici).
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
