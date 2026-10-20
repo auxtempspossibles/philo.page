@@ -65,6 +65,7 @@
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] — l'héritage augustinien du réalisme *ante rem* et de l'illumination.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
 - **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]].
+- **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]] — le contrepoint du réalisme *ante rem* des idées divines.
 - **Métaphysique / Théologie naturelle** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
 - **Courant** → [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]].

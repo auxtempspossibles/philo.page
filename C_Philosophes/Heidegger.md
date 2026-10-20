@@ -84,6 +84,7 @@
 - **Néant** → [[E_Concepts/Neant/Neant|Néant]] — le néant comme horizon de l'être, révélation dans l'angoisse (*Qu'est-ce que la métaphysique?*).
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — l'être-pour-la-mort : la mort comme possibilité suprême.
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la temporalité comme sens du souci.
+- **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] — le comprendre et l'éclosion déplacent l'accent de la visée sur l'ouverture.
 
 
 ## Œuvres associées

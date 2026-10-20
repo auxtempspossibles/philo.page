@@ -74,6 +74,7 @@
 - **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]]
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]] — la logique des *Sententiae* et la dispute universitaire ; l'inversion abélardienne du rapport foi/raison.
 
 ## Notes personnelles
 - Abélard est le penseur le plus « moderne » du Moyen Âge central : son inversion critique de la formule anselmienne marque un tournant dans l'histoire du rapport foi-raison.

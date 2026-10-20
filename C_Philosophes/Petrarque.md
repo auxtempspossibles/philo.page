@@ -69,6 +69,7 @@
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]]
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
+- **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]] — la lecture humaniste de l'appareil scolastique et l'usage scriptural du doute.
 
 ## Notes personnelles
 Pétrarque est à la fois **le dernier homme médiéval** (il est chrétien sincère, parle d'Augustin, dialogue avec les Pères) et **le premier moderne** (il invente la subjectivité, le rapport vivant aux classiques, l'érudition laïque). Sa *montée du Mont Ventoux* (1336) — où il médite en lisant les *Confessions* d'Augustin — est un moment fondateur de la Renaissance : le paysage devient lieu d'expérience intérieure.

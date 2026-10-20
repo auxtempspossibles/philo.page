@@ -81,6 +81,7 @@
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]]
 - **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]]
+- **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]] — l'appareil de la *quaestio* et de la *disputatio* qu'il met en œuvre dans ses questions quodlibétiques.
 
 ## Notes personnelles
 Ockham est le « destructeur » de la synthèse scolastique mais aussi le « père » de la philosophie moderne. Son nominalisme prépare la science expérimentale en éliminant les entités métaphysiques inutiles. Le rasoir d'Ockham est l'un des principes méthodologiques les plus cités de l'histoire de la pensée — il dépasse largement le Moyen Âge.
