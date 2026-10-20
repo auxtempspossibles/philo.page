@@ -23,6 +23,29 @@ Freud compare la psychique à un iceberg : la conscience n'est que la pointe. Ma
 ## Débat
 - **Inconscient freudien et inconscient cognitif** — le premier est dynamique et conflictuel (refoulement, désir) ; le second est fonctionnel (traitement non conscient de l'information). Les deux usages du mot ne se recouvrent pas.
 
+## Le point de bascule
+
+La découverte freudienne n'est pas que l'inconscient existe, mais qu'il est **structuré** :
+l'inconscient n'est pas un simple manque de savoir, c'est un lieu de production, articulé,
+doté d'une logique propre — celle du déplace, de la condensation, du travail (paraphrase).
+
+C'est pourquoi les deux thèses s'opposent frontalement (paraphrase) :
+
+- **L'inconscient personnel** (Freud) est **dynamique** : il y a un conflit, un refoulement, un desir refoulé qui fait retour.
+- **L'inconscient collectif** (Jung) est **héréditaire** : il y a des archétypes, des formes de l'expérience humaine partagées, que l'individu ne se constitue pas mais retrouve.
+
+La seconde thèse a été refusée par la psychanalyse — et c'est ce refus qui fait du freudien et
+du jungien deux thèses du même mot (paraphrase).
+
+## Le renouveau du concept
+
+Le mot a repris de la force en philosophie de l'esprit : l'**inconscient cognitif** désigne
+l'ensemble des traitements de l'information qui ne sont pas accessibles au rapport
+conscient — la perception pré-consciente, l'attention, les biais, la mémoire implicite. Ce
+n'est pas le même inconscient que celui de Freud : il n'y a ni conflict, ni desir, ni
+refoulement — seulement des processus fonctionnels (paraphrase).
+
+La question devient alors celle de l'**articulation** : le conscient est-il un sommet différencié du traitement inconscient, ou un type d'activité parmi d'autres ? (paraphrase)
 ## Voir aussi
 
 - Penseurs : [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Jung|Jung]] · [[C_Philosophes/Lacan|Lacan]]
