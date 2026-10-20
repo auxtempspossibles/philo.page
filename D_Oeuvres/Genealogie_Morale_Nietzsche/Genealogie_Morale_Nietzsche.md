@@ -37,7 +37,7 @@ Trois dissertations, chacune avec une préface et un appareil d'aphorismes :
 
 > « La révolte des esclaves dans la morale commence lorsque le ressentiment lui-même devient créateur et enfante des valeurs. » — Dissertation I, § 10
 
-> « Il n'y a pas d'être derrière le faire, l'agir, le devenir ; “l'agent” n'est qu'une fiction ajoutée à l'action — l'action est tout. » — Dissertation I, § 13
+> « Il n'y a pas d'être derrière le faire, l'agir, le devenir ; « l'agent » n'est qu'une fiction ajoutée à l'action — l'action est tout. » — Dissertation I, § 13
 
 > « L'homme est l'animal qui peut promettre. » — Dissertation II, § 1
 
@@ -52,6 +52,17 @@ La *Généalogie* est l'une des matrices de la pensée du soupçon : Foucault en
 - **La « bête blonde »** — La figure de la dissertation I, § 11 est une image de la noblesse guerrière, non une catégorie raciale ; sa récupération nazie est un contresens documenté, qu'il faut nommer sans l'utiliser pour disculper le texte de sa violence rhétorique.
 - **La critique de la morale** — Nietzsche ne propose pas une nouvelle table des valeurs : il demande ce que vaut une morale pour la vie. Cette absence de norme positive est le point le plus discuté de l'œuvre.
 
+## Ce que l book's projet change
+
+La généalogie est une **méthode** autant qu'un contenu : elle ne demande pas « qu'est-ce que
+la morale ? » mais « de quelles forces, de quels intérêts, de quelles passions cette morale
+est-elle faite ? ». La réponse Nietzsche est Always matérialiste — la morale est un produit
+historique, et chaque grand moraliste a écrit d 'abord la critique d 'un autre (paraphrase).
+
+Le déplacement est double : il porte sur la **valeur** (l 'évaluation des valeurs, la
+« dévaluation de toutes les valeurs ») et sur la **méthode** (l 'histoire au lieu de la
+démonstration). C 'est ce second déplacement qui rend l 'ouvrage un précurseur de Nietzsche
+de la pensée contemporaine (paraphrase).
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Nietzsche|Nietzsche]]

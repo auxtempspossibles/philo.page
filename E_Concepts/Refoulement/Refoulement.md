@@ -31,6 +31,7 @@ historique » dont parlent les analyses postcoloniales et les études de genre (
 
 - Penseurs : [[C_Philosophes/Freud|Freud]]
 - Concepts : [[E_Concepts/Inconscient/Inconscient|Inconscient]] · [[E_Concepts/Conscience/Conscience|Conscience]]
+- Œuvres : [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept lié à Inconscient)*

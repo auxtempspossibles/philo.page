@@ -42,6 +42,7 @@ ce qu'elle engage — et non seulement par ce qu'elle permet (paraphrase).
 
 - Penseurs : [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]
 - Concepts : [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Ethique/Ethique|Éthique]]
+- Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept support pour Libre arbitre)*

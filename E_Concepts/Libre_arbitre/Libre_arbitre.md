@@ -42,6 +42,7 @@ déterminisme (paraphrase).
 
 - Penseurs : [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Kant|Kant]]
 - Concepts : [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Determinisme/Determinisme|Déterminisme]] · [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]]
+- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]]
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveaux concepts)*

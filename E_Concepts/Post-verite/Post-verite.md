@@ -43,6 +43,7 @@ Ce que les études contemporaines décrivent comme mécanismes récurrents, sans
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
 - Penseurs : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Jean_Baudrillard|Baudrillard]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Rawls|Rawls]] · [[C_Philosophes/Habermas|Habermas]]
 - Concepts : [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Simulacre/Simulacre|Simulacre]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]]
+- Œuvres : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] · [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]]
 
 ---
 *Enrichie le : 2026-10-20 (P6 — 23 → 49 l. ; citation vérifiée : Nietzsche, *Par-delà bien et mal* (1886), § 10 — formule déjà retenue dans la fiche de Nietzsche ; les autres développements sont signalés comme paraphrases.)*

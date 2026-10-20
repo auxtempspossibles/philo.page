@@ -32,6 +32,7 @@ gouverner — la fragilité des institutions est une condition de leur pouvoir (
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
 - Penseurs : [[C_Philosophes/Zygmunt_Bauman|Bauman]] · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]
 - Concepts : [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Communs/Communs|Communs]]
+- Œuvres : [[D_Oeuvres/Modernite_liquide_Bauman/Modernite_liquide_Bauman|Modernité liquide]] · [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]]
 
 ---
 *Enrichie le : 2026-10-20 (P13 — 24 → 36 l. ; les tests de la métaphore et la « fluidité comme forme de domination » sont présentés comme reconstitutions d'après la fiche de Bauman du corpus.)*

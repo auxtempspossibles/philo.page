@@ -30,6 +30,7 @@ discutée (paraphrase).
 
 - Penseurs : [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Laplace|Laplace]] · [[C_Philosophes/Hume|Hume]]
 - Concepts : [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Causalite/Causalite|Causalité]]
+- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept support pour Libre arbitre)*

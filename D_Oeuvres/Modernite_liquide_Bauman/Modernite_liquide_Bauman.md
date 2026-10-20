@@ -27,7 +27,7 @@ Une introduction, cinq chapitres et une postface : *Émancipation*, *Individuali
 
 ## Citations marquantes
 
-> « Une société “liquide-moderne” est une société dans laquelle les conditions dans lesquelles ses membres agissent changent plus vite qu'il ne faut aux manières d'agir pour se consolider en habitudes et routines. » — *La Vie liquide* (*Liquid Life*, 2005), qui reprend la définition de *Modernité liquide*
+> « Une société « liquide-moderne » est une société dans laquelle les conditions dans lesquelles ses membres agissent changent plus vite qu'il ne faut aux manières d'agir pour se consolider en habitudes et routines. » — *La Vie liquide* (*Liquid Life*, 2005), qui reprend la définition de *Modernité liquide*
 
 > Le propre de la modernité liquide est que « les solides ne fondent plus pour être remplacés par d'autres solides » : la dissolution des cadres n'aboutit à aucune forme stable nouvelle. — paraphrase de la thèse centrale de l'ouvrage
 
@@ -52,6 +52,17 @@ Une introduction, cinq chapitres et une postface : *Émancipation*, *Individuali
 - **Un point de départ, pas un système** — le concept de liquidité fonctionne comme une hypothèse de lecture : il faut le confronter à des enquêtes locales, aux institutions qui résistent et aux formes de solidarité qui se réinventent.
 - **Un classique du débat public** — Bauman est l'un des rares sociologues cités à la fois dans les universités et dans la presse ; cette diffusion est une force et un risque, celui de réduire sa pensée à la formule « tout est liquide ».
 
+## Les trois faces de la thèse
+
+La « modernité liquide » désigne trois transformations solidaires (paraphrase) :
+
+- **Un devenir-flux** — rien ne dure, les formes sont instables et mobiles ; la melting Pot est l 'image du capitalisme tardif.
+- **Un temps sans structure** — l 'instantané remplace le projet, et la norma (le Corpus, ou encore le corps comme lieu de la consumation) remplace l 'État-providence.
+- **Une individualisation** — l 'identité devient une tâche que l 'on doit accomplir sans cesse, et non un héritage ; l '« individualisme » décrit cette dissolution du collectif en responsibilities individuels (paraphrase).
+
+La thèse est donc autant **politique** que descriptive : enyrate la liquidité, c 'est
+constater que les protections.calls se sont dissoutes, et que l 'on est seul face à des
+risques que personne ne governs plus (paraphrase).
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Zygmunt_Bauman|Bauman]]

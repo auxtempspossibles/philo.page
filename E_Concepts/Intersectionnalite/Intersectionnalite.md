@@ -18,6 +18,7 @@
 ## Enjeux
 - **Une méthode, pas seulement une identité** — l'intersectionnalité analyse la production conjointe des rapports de pouvoir (race, genre, classe, sexualité, handicap), non une simple addition de cases.
 - **Les origines** — Crenshaw (1989, 1991) part de cas juridiques ; le black feminism (Hill Collins, hooks) en fait une critique globale de la matrice de domination.
+- **Beauvoir** — *Le Deuxième Sexe* (1949) : l 'oppression est décrite comme produite par la norme qui fait un « second » à partir d 'un sujet, et non comme un fait de nature — le point de départ que l 'intersectionnalité prolongera en croisant les axes (paraphrase).
 - **Critiques** — le féminisme matérialiste et les universalistes reprochent à l'intersectionnalité de fragmenter le sujet politique ; certains y voient une essentialisation des identités.
 - **Réception française** — le terme a été au centre de polémiques politiques et médiatiques, souvent avant d'être lu ; il est aujourd'hui un cadre d'analyse académique courant.
 - **Usages** — l'intersectionnalité sert aussi à analyser les politiques publiques, les discriminations systémiques et les inégalités d'accès.

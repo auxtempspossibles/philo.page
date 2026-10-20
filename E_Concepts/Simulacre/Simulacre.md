@@ -22,6 +22,7 @@ s'efface. Le simulacre n'est plus une falsification, il est ce qui vient à la p
 il n'a plus besoin d'un original pour être vrai (paraphrase).
 
 ## Portée
+- **Debord** — *La Société du spectacle* (1967) : le spectacle n 'est pas une collection d 'images, c 'est la société elle-même, rapportée à l 'image ; le regard se substitutes à l 'action (paraphrase).
 
 - Explique la crise de la vérité, la post-vérité, l'hyperréalité des réseaux sociaux et des IA génératives.
 - Débat : si tout est simulacre, toute critique devient impossible (réponse : Stiegler, la pharmacologie de la technique).

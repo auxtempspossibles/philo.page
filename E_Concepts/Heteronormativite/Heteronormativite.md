@@ -24,6 +24,7 @@ la naturalité ? » : par quels dispositifs (le mariage, l'acte de naissance, l'
 vocabulaire, la blague) la norme en vient à passer pour un ordre des choses (paraphrase).
 
 ## Critique
+- **Beauvoir** — « On ne naît pas femme, on le devient » (*Le Deuxième Sexe*, 1949) : la norme ne décrit pas un corps, elle le produit ; c 'est la formulation qui fonde la critique du « second sexe » comme construction (paraphrase).
 
 - La « matrice hétérosexuelle » lie sexe, genre et désir en un tout supposé naturel — construction que la performativité défait.
 - Débat politique : mariage pour tous, droits des personnes trans, éducation — jusqu'où déconstruire la norme ?

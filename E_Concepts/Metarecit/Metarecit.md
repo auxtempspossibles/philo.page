@@ -42,7 +42,7 @@ L'alternative de Lyotard au métarécit n'est pas le relativisme, mais le **diff
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
 - Penseurs : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Habermas|Habermas]] · [[C_Philosophes/Rawls|Rawls]] · [[C_Philosophes/Foucault|Foucault]]
 - Concepts : [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Histoire/Histoire|Histoire]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Simulacre/Simulacre|Simulacre]]
-- Œuvres : [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]]
+- Œuvres : [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]] · [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|Structure des révolutions scientifiques]] · [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] · [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]]
 
 ---
 *Enrichie le : 2026-10-20 (P7 — 25 → 44 l. ; les développements sur le différend, sur la généalogie des métarécits et sur la post-vérité sont signalés comme paraphrases.)*

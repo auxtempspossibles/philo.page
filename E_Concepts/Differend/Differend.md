@@ -32,6 +32,7 @@ particulier, et non l'arbitre neutre de tous les autres (paraphrase).
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
 - Penseurs : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]
 - Concepts : [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Langage/Langage|Langage]] · [[E_Concepts/Communs/Communs|Communs]]
+- Œuvres : [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]] · [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]]
 
 ---
 *Enrichie le : 2026-10-20 (P12 — 24 → 34 l. ; l'énumération des genres de phrases et l'enjeu politique du différend sont présentés comme reconstitutions d'après la fiche de Lyotard du corpus.)*
