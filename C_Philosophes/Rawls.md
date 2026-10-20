@@ -74,6 +74,7 @@
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] — le pluralisme raisonnable et la coexistence des doctrines compréhensives.
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] — le juste est prioritaire sur le bien : on ne sacrifie pas les droits au bonheur collectif.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — question de la légitimité du pouvoir et de l'obéissance dans une société pluraliste.
+- **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — la primauté des faits publics et du raisonnement dans l'espace public.
 
 ## Notes personnelles
 - Rawls a rendu la philosophie politique **rigoureuse et normative** : elle ne décrit plus seulement les régimes, elle propose des principes de justice testables.

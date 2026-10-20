@@ -78,6 +78,7 @@
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]] — l'unitée du *cair* : demande, réponse, obligation, mise en question.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — l'enjeu du différend : qui est admis à parler, et au titre de quoi.
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — le tort (*Schaden*) qui ne trouve pas son langage dans le tribunal commun.
+- **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — la fin des métarécits et le différend comme conditions du régime post-vérité.
 
 ## Notes personnelles
 - Lyotard est le penseur de la *fragmentation* : après les catastrophes du XXe siècle (Holocauste, guerre froide), il refuse toute promesse de rédemption historique. La philosophie doit accepter l'indicible et le multiple.

@@ -84,6 +84,7 @@
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]] — la rationalité communicationnelle, substitut post-métaphysique de la raison.
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — la légitimité des normes par le consentement des concernés.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — co-originalité de l'autonomie privée et de l'autonomie publique.
+- **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — la rationalité communicationnelle et l'exigence de faits vérifiables dans le débat public.
 
 ## Notes personnelles
 - Habermas est le grand **reconstructionniste** du XXe siècle : après la crise des grands systèmes, il sauve une raison **sans** métaphysique — dans le langage et le débat.

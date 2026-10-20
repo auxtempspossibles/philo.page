@@ -14,9 +14,9 @@ téléologique (êtres organisés) — comme l'intermédiaire qui réconcilie na
 
 ## Thèse et idées clés
 
-- **Le jugement de goût (esthétique réfléchissante)** — le beau est « ce qui plaît universellement sans concept ». Le plaisir esthétique est **désintéressé** : je ne juge pas beau ce qui m'utile, ce qui me satisfait sensuellement, ou ce qui correspond à un concept. Je juge beau *comme si* ma pleasure devait valoir pour tout autre sujet. Cette universalité « subjective » n'est pas une règle logique mais une **prétention** : le jugement de goût demande l'accord de tous, non par preuve, mais par « sens commun » (*sensus communis*).
+- **Le jugement de goût (esthétique réfléchissante)** — le beau est « ce qui plaît universellement sans concept ». Le plaisir esthétique est **désintéressé** : je ne juge pas beau ce qui m'utile, ce qui me satisfait sensuellement, ou ce qui correspond à un concept. Je juge beau *comme si* mon plaisir devait valoir pour tout autre sujet. Cette universalité « subjective » n'est pas une règle logique mais une **prétention** : le jugement de goût demande l'accord de tous, non par preuve, mais par « sens commun » (*sensus communis*).
 
-- **Le sublime (esthétique dynamique et mathématique)** — Le sublime n'est pas dans l'objet (une montagne, un orage) mais dans le sujet. Face à l'immensité ou à la puissance, l'imagination échoue — elle ne peut saisir le tout. Cette failure révèle however la supériorité de la raison : nous sommes capables de penser l'infini, de ressentir l'respect devant ce qui dépasse nos forces. Le sublime est **moral par analogie** — il nous fait sentir notre dignité comme êtres rationnels au-dessus de la nature.
+- **Le sublime (esthétique dynamique et mathématique)** — Le sublime n'est pas dans l'objet (une montagne, un orage) mais dans le sujet. Face à l'immensité ou à la puissance, l'imagination échoue — elle ne peut saisir le tout. Cet échec révèle cependant la supériorité de la raison : nous sommes capables de penser l'infini, de ressentir le respect devant ce qui dépasse nos forces. Le sublime est **moral par analogie** — il nous fait sentir notre dignité comme êtres rationnels au-dessus de la nature.
 
 - **La finalité sans fin (téléologie)** — Dans le jugement téléologique, nous jugeons les êtres organisés *comme si* ils étaient conçus pour une fin. Ce n'est pas une connaissance constitutive (nous ne savons pas si la nature a vraiment des fins) mais un **jugement réfléchissant** : la finalité est une règle heuristique qui permet d'étudier l'organisme. L'organisme est « auto-productif » : ses parties sont à la fois causes et effets les unes des autres.
 
@@ -46,6 +46,19 @@ préfaces posent le pont entre raison théorique et pratique.
 - **Théorie de l'évolution** : la téléologie naturelle est réactivée dans les débats sur l'évolutionnisme et le design intelligent.
 - **Esthétique contemporaine** : Adorno (*Esthétique*), Lyotard (*L'Postmoderne*) reprennent le sublime et le beau comme catégories critiques.
 
+## Repères de lecture
+
+- Édition originale : *Kritik der Urteilskraft*, Königsberg, 1790 ; la seconde partie, sur la téléologie, paraît en 1791.
+- L'unité de lecture est le paragraphe (§), numéroté dans l'original : § 9 pour la formule du beau, § 28 pour le sublime dynamique, § 65 pour l'organisé comme fin de la nature.
+- Ordre de lecture : introduction (les deux préfaces et le « gouffre »), puis partie I (§§ 1-22, le goût), puis le sublime (§§ 23-25 et analytique), enfin la partie II, qui suppose la notion de finalité acquise.
+- La « dialectique de l'esthétique » (§§ 21-22 et 26-28) est le passage le plus difficile de l'ouvrage : elle y traite de l'idéalisme transcendantal comme principe de l'esthétique.
+
+## Sources et traductions
+
+- Français : trad. M. Otis, *Critique de la faculté de juger*, GF Flammarion ; et J. Gibelin dans la « Nouvelle Édition » des Œuvres philosophiques (Hachette) — références d'édition à confirmer.
+- Les citations de la fiche renvoient aux paragraphes de l'original ; la numérotation varie selon les éditions françaises.
+- Le texte latin de la formule du § 9 est *iudicium aestheticum de pulchritudine* ; les expressions latines de la téléologie (§ 65) sont *nexus finalis* et *nexus meromorphicus*.
+
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Kant|Kant]]
@@ -55,4 +68,4 @@ préfaces posent le pont entre raison théorique et pratique.
 - Œuvres connexes : [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] · **Critique de la raison pratique** (fiche à créer)
 
 ---
-*Créée le : 2026-09-14 · Enrichie le : 2026-10-14 (Lot 4 suite)*
+*Créée le : 2026-09-14 · Enrichie le : 2026-10-14 (Lot 4 suite) · Enrichie le : 2026-10-20 (P6 — 58 → 75 l. ; trois Anglicismes de l'ancienne version corrigés au passage : « pleasure », « however », « l'respect ».)*
