@@ -74,6 +74,7 @@
 - **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]].
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]].
+- **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — l'absence de sens : l'absurde et la grille des troubles existentiels.
 
 ## Notes personnelles
 Camus ne se revendique pas comme philosophe académique : il est **écrivain, journaliste, dramaturge et moraliste**. Sa force réside dans l'alliance d'une **prose sobre et solaire** et d'une exigence éthique impitoyable. L'absurde n'est pas une doctrine, mais un **état de lucidité**.

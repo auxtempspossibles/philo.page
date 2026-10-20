@@ -74,6 +74,7 @@
 - **Compassion** — fondement de toute morale : identification spontanée avec l'autre.
 - **Ascétisme** — le renoncement comme négation de la volonté, libération finale (nirvâna).
 - **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — l'art comme contemplation désintéressée des Idées, libération de la volonté.
+- **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — le regard et le jugement des autres ; la dispute et l'envie démasquées.
 
 ## Notes personnelles
 Schopenhauer est le **philosophe pessimiste par excellence**, mais aussi l'un des premiers penseurs européens à prendre au sérieux les traditions indiennes. Sa lecture du *Bhagavad-Gîtâ* et des Upanishads, dès les années 1810, est une révélation : il place sur sa table de travail une statue de Bouddha et parle sans cesse du « nirvâna ».
