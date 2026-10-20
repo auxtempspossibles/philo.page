@@ -56,13 +56,13 @@ L'empereur s'écrit à lui-même, et son premier geste est une **prudence matina
 
 Le malaise n'est pas la solitude mais l'**exposé** : le jugement d'autrui, la moquerie, l'envie. Schopenhauer en fait un objet technique dans *L'Art d'avoir toujours raison* (1830), manuel de stratagèmes pour la dispute — parce que la dispute est la forme sociale de l'envie, et que l'envie est une attention malveillante à la valeur d'autrui (lecture d'ensemble, sans citation littérale). Il critique au passage le remède stoïcien, dont l'idéal lui paraît invivable : « son idéal, le sage stoïcien, n'est jamais un être vivant » (*Le Monde comme volonté et comme représentation*, livre I, § 16). Sa sortie : l'art, qui arrache au monde de la volonté, et la compassion, qui passe des jugements sur autrui à la reconnaissance de sa souffrance.
 
-→ [[C_Philosophes/Schopenhauer|Schopenhauer]] · [[D_Oeuvres/Manuel_d_Epictete/Manuel_d_Epictete|Manuel d'Épictète]]
+→ [[C_Philosophes/Schopenhauer|Schopenhauer]] · [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]
 
 ### Kierkegaard — le temps perdu et le désespoir
 
 Le fil kierkegaardien est le **désespoir** : « désespérer, c'est refuser d'être le soi que l'on est » (*La Maladie mortelle*, 1849). Le temps perdu en est la forme esthétique : l'essai « Rotation des récoltes » (*L'Alternative*, première partie, 1843) décrit le désespoir de la répétition — recommencer indéfiniment le même cycle des saisons en ayant conscience que rien n'y avance (paraphrase ; l'inception de l'essai affirme que tous les hommes sont ennuyeux). À l'inverse de l'optimisme, le saut kierkegaardien ne console pas : il choisit, au prix de l'angoisse, entre l'aesthétique et l'éthique.
 
-→ [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[D_Oeuvres/Entretains_Epictete/Entretains_Epictete|Entretiens d'Épictète]]
+→ [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[E_Concepts/Temps/Temps|Temps]]
 
 ### Sartre — la solitude, l'oisivité, l'ennui
 
@@ -74,7 +74,7 @@ Sartre radicalise l'angoisse jusqu'à en faire la structure de la conscience : l
 
 Camus ne décrit pas une faute mais un **fait** : « l'absurde naît de cette confrontation entre l'appel humain et le silence déraisonnable du monde » (*Le Mythe de Sisyphe*). La fuite est nommée et refusée : le « suicide philosophique » (saut hors de la tension absurde, vers la foi, l'espérance ou l'idéologie) supprime un des termes et donc la trahit. La réponse est la **révolte** lucidement acceptée, et la mesure : « Il faut imaginer Sisyphe heureux. »
 
-→ [[C_Philosophes/Camus|Camus]] · [[E_Concepts/Liberte/Liberte|Liberté]]
+→ [[C_Philosophes/Camus|Camus]] · [[E_Concepts/Authenticite/Authenticite|Authenticité]]
 
 ## Limites de la grille
 
