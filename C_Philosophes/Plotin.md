@@ -70,6 +70,7 @@
 - **Courant :** [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]]
 - **Discipline :** [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Concepts :** [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Dialectique/Dialectique|Dialectique]] · [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]]
+- **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] — la Forme devient l'Un, source des Ames : procession et retour.
 
 ## Notes personnelles
 

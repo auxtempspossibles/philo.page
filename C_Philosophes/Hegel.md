@@ -97,4 +97,5 @@ Le **hégélianisme** a connu une **rencontre** décisive avec la France par l'i
 *Créée le : 2026-09-06*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
 - **Travail** → [[E_Concepts/Travail/Travail|Travail]] — le travail comme médiation universelle de l'esprit (dialectique maître/serviteur).
+- **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] — l'Idée historicisée : le concret qui se détermine, contre le modèle séparé.
 

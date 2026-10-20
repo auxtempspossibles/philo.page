@@ -89,6 +89,7 @@
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]]
 - **Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Déterminisme]] — la nécessité de la nature, sans téléologie.
 - **Libre arbitre** → [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] — l'illusion du libre arbitre : la liberté comme connaissance de la nécessité.
+- **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — la naturalisation : le premier principe est l'ordre des lois de la nature, non un sujet (*Deus sive Natura*).
 
 
 ## Notes personnelles

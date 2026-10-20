@@ -78,6 +78,7 @@
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]]
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — l'inquiétude comme climat à habiter, non comme problème à résoudre.
+- **Ignorance socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] — « Que sais-je ? » : le scepticisme vivant plutôt que l'humbleur.
 
 ## Notes personnelles
 Montaigne est **le père de l'essai moderne** (le mot est de lui, du latin *exagium*, « peser »). L'*Essai* est **le genre littéraire inventé** pour penser l'incertitude. Loin de l'austère traité scolastique, l'essai est un **livre de bord** d'un sujet qui doute.

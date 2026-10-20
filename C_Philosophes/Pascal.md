@@ -76,6 +76,7 @@
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — la misère de l'homme et le divertissement comme fuite devant soi.
 - **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — les *Pensées* comme projet d'examen de soi, et le risque de l'examen sans horizon.
+- **Ignorance socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] — la « démence » : l'homme ne se connaît pas lui-même.
 
 ## Notes personnelles
 Pascal est **l'unique génie universel** français : mathématicien de génie (calcul des probabilités, calcul infinitésimal en concurrence avec Newton, machines à calculer), physicien (vidée, pression atmosphérique, équilibre des liqueurs), polémiste (les *Provinciales* sont le modèle du pamphlet français), théologien, moraliste, écrivain.

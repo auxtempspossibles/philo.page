@@ -91,6 +91,7 @@
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la triple présence de l'avenir, du passé et du présent dans l'âme.
 - **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] — le *credo ut intelligam* et la lumière intelligible.
+- **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] — les idées divines comme archétypes de la création.
 
 
 ## Notes personnelles

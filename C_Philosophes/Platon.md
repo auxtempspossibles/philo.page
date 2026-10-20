@@ -107,6 +107,7 @@
 - **Savoir** → [[E_Concepts/Savoir/Savoir|Savoir]] — la connaissance comme réminiscence et vision de l'intelligible.
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — le *Phédon* : l'immortalité de l'âme comme réponse à la mort (thèse, 70 av. J.-C.).
 - **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — l'argument de la définition (*Ménon*), l'analogie de l'artisan (*République*) et la thèse du *Gorgias*.
+- **Ignorance socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] — la lucidité sur ses limites comme point de départ de l'examen (*Apologie*).
 
 
 ## Notes personnelles

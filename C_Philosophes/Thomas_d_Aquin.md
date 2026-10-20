@@ -65,6 +65,7 @@
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] — l'héritage augustinien, tempéré par l'aristotélisme.
 - **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] — l'universal *in re*, dans les choses.
 - **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] — les cinq voies comme alternative *a posteriori* à la preuve par définition.
+- **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — le premier principe d'Aristote identifié au Dieu des Écritures, au fondement des « cinq voies ».
 - **Continuité · Jean Duns Scot** → successeur et critique : dispute sur la primauté de la volonté ou de l'intellect, sur l'univocité de l'être
 - **Opposition · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]]** → opposition radicale (nominalisme vs réalisme thomiste) ; fracture du Moyen Âge tardif sur la foi et la raison
 - **Influence · [[C_Philosophes/Descartes|Descartes]]** → reprend certaines distinctions (substance, causalité), tout en rompant avec la scolastique thomiste
