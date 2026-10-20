@@ -47,6 +47,9 @@ Le livre I est le plus célèbre (le bien commun, l 'homme comme animal politiqu
 livre III le plus technique (les constitutions, la souveraineté, la délibération), et le
 livre VIII le plus/Duration (la cité universelle et la colonisation) (paraphrase).
 
+- **Les critiques** — le livre VIII, sur la colonisation, a été l 'un des textes les plus discutés du XXe siècle : ce qu 'il dit de la guerre et de l 'esclavage a nourri les debates sur l 'ethnocentrisme grec (paraphrase).
+- **Les usages** — l 'éthique de la vertu, l 'économie politique et la sociologie comparative ont toutes utilisé ce livre, chacune en écartant ce qui l 'empêchait de faire (paraphrase).
+
 ## Postérité
 
 La *Politique* a fondé la science politique et l 'éthique politique

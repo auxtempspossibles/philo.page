@@ -38,6 +38,10 @@ système de croyances ethniques ou une réflexion critique autonome ?
 - **Philosophie professionnelle / critique** (Hountondji, Wiredu) — rigueur conceptuelle, dialogue
   avec la philosophie universelle.
 
+## Figures
+
+- [[A_Grege_Traditions/Africaine/Mogobe_Ramose|Mogobe Ramose]] — la philosophie botswanaise : l 'ubuntu comme système moral et métaphysique rigorous, et non comme folklore ; la personne se constitue dans la relation.
+
 ## Voir aussi
 
 - Disciplines : [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (l'être comme force) · [[B_Disciplines/Ethique/Ethique|Éthique]] (ubuntu)

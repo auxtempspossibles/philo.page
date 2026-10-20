@@ -47,7 +47,7 @@ S 'y ajoutent les éthiques du soin, de l 'environnement et de la
 responsabilité collective, qui ne se rangent pas dans ces trois familles (paraphrase).
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]]
+- Penseurs : [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] · [[A_Grege_Traditions/Chinoise/Confucius|Confucius]] · [[A_Grege_Traditions/Indienne/Mahavira|Mahavira]]
 - Concepts : [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] · [[E_Concepts/Liberte/Liberte|Liberté]]
 - Œuvres : [[D_Oeuvres/Utilitarisme_Mill/Utilitarisme_Mill|L Utilitarisme]]
 

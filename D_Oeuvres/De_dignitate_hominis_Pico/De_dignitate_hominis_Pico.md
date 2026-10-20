@@ -43,8 +43,12 @@ presque au sermon : chaque thèse est une proposition brève, appuyée sur une i
 
 Les thèses 4 à 7 portent le cœur de l 'argument : l 'indétermination, la liberté, la
 dignité. Le texte se lit comme un discours, et sa conclusion a la forme d 'une
-invitation : c 'est un écrit de la jeunesse de Pico, et sonenthousiasme est palpable
+invitation : c 'est un écrit de la jeunesse de Pico, et son enthousiasme est palpable
 (paraphrase).
+
+- **La filiation** — le discours a été Printed par Pico dans ses *Conclusions* (1486) et repris par ses amis humanistes : il est le point de départ de la réflexion européenne sur la dignité et sur la perfectibilité (paraphrase).
+- **La portée** — la thèse de l 'indétermination a été reprise par les théologiens et par les juristes, et elle est au fondement des déclarations modernes des droits de l 'homme (paraphrase).
+- **Le style** — le discours est une prosopopée de la dignité elle-même : il parle, et c 'est sa voix qui porte la thèse (paraphrase).
 
 ## Postérité
 

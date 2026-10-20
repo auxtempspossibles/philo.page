@@ -43,7 +43,7 @@ déterminisme (paraphrase).
 
 - Penseurs : [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]]
 - Concepts : [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Determinisme/Determinisme|Déterminisme]] · [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]]
-- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]]
+- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/De_dignitate_hominis_Pico/De_dignitate_hominis_Pico|De la dignité de l'homme]]
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveaux concepts)*

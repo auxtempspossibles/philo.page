@@ -9,7 +9,7 @@
 ## Œuvres majeures
 | Titre | Nature | Notes |
 |---|---|---|
-| *Poèmes nahuatls* | Poésie philosophique | Recueillis après sa mort ; thèmes : la fragilité de l'existence, la recherche du secret divin, la mélancolie devant l'éphémère. |
+| [[D_Oeuvres/Cantos_Nezahualcoyotl/Cantos_Nezahualcoyotl|Poèmes nahuatls (cantos)]] | Poésie philosophique | Recueillis après sa mort ; thèmes : la fragilité de l'existence, la recherche du secret divin, la mélancolie devant l'éphémère. |
 | *Législations de Texcoco* | Droit | Code juridique réputé pour sa justice — punition des crimes selon leur gravité, éducation gratuite, protection des pauvres. |
 
 ## Idées clés
@@ -36,6 +36,7 @@
 
 ## Concepts associés
 - **Teotl** → [[E_Concepts/Etre/Etre|Être]] — force sacrée, énergie processuelle (dette : métaphysique du teotl).
+- **Teotl** → [[E_Concepts/Teotl/Teotl|Teotl]] — la divinité comme force vitale : le cadre conceptuel de la poésie de l 'amérique.
 - **Éphémère** → [[E_Concepts/Etre/Etre|Être]] — la nature fugace de l'existence (dette : concept "Temps" à créer).
 
 ## Hubs

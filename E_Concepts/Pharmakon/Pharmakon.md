@@ -43,6 +43,7 @@
 - **Il nomme la structure du soin** : prendre soin d'un pharmakon suppose des institutions (école, recherche, santé, droit), donc une **politique** de la technique — la ligne directe entre Platon, Derrida, Stiegler et les questions d'alignement.
 
 ## Voir aussi
+- Penseurs : [[C_Philosophes/Stiegler|Bernard Stiegler]]
 - Œuvres : [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]]
 
 - Concepts voisins : [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] · [[E_Concepts/Alienation/Alienation|Aliénation]].

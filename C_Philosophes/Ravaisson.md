@@ -81,6 +81,7 @@
 - **Durée** → [[E_Concepts/Duree/Duree|Durée]] — l'habitude se déploie dans le temps vécu, contre le temps mesuré.
 - **Intuition** → [[E_Concepts/Intuition/Intuition|Intuition]] — saisir l'habitude de l'intérieur, non par l'analyse.
 - **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]] — la nature tend vers la grâce : l'habitude comme finalité.
+- **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — la conscience comme continuité du psychique et de l 'intuition.
 
 ## Notes personnelles
 - *De l'habitude* (1838) est un texte court (une centaine de pages) et décisif : il annonce

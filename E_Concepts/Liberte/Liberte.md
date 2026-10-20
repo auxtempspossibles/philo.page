@@ -42,7 +42,7 @@ La liberté est la capacité d'un être rationnel à se déterminer par lui-mêm
 
 - Concepts : [[E_Concepts/Justice/Justice\|Justice]] · [[E_Concepts/Bien/Bien\|Bien]]
 - Œuvres : [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]] · [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]] · [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince]] · [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Canzoniere]]
-- Penseurs : [[C_Philosophes/Jean_Jacques_Rousseau\|Jean-Jacques Rousseau]] · [[C_Philosophes/Karl_Marx\|Karl Marx]] · [[C_Philosophes/Rawls\|Rawls]] · [[C_Philosophes/John_Stuart_Mill\|John Stuart Mill]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/Buber\|Buber]]
+- Penseurs : [[C_Philosophes/Jean_Jacques_Rousseau\|Jean-Jacques Rousseau]] · [[C_Philosophes/Karl_Marx\|Karl Marx]] · [[C_Philosophes/Rawls\|Rawls]] · [[C_Philosophes/John_Stuart_Mill\|John Stuart Mill]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/Buber\|Buber]] · [[A_Grege_Traditions/Indienne/Mahavira|Mahavira]] · [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]]
 - Concepts voisins : [[E_Concepts/Libre_arbitre/Libre_arbitre\|Libre arbitre]] · [[E_Concepts/Responsabilite/Responsabilite\|Responsabilité]]
 
 ---

@@ -50,7 +50,7 @@ La question devient alors celle de l'**articulation** : le conscient est-il un s
 
 - Penseurs : [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Jung|Jung]] · [[C_Philosophes/Lacan|Lacan]]
 - Concepts : [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Reve/Reve|Rêve]] · [[E_Concepts/Refoulement/Refoulement|Refoulement]]
-- Œuvres : [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]]
+- Œuvres : [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]] · [[D_Oeuvres/Une_saison_en_enfer_Rimbaud/Une_saison_en_enfer_Rimbaud|Une saison en enfer]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept lié à Conscience)*

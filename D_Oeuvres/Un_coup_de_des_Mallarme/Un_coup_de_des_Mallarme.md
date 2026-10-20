@@ -66,7 +66,7 @@ la question de l 'original : le cahier a été recomposé à plusieurs reprises,
 
 >- Auteur : [[C_Philosophes/Stephane_Mallarme|Mallarmé]]
 - Période : [[03_Renaissance/periode|Renaissance]] · [[05_XIXe_Siecle/periode|XIXe siècle]]
-- Concepts : [[E_Concepts/Symbole/Symbole|Symbole]] · [[E_Concepts/Mystere/Mystere|Mystère]] · [[E_Concepts/Causalite/Causalite|Causalité]]
+- Concepts : [[E_Concepts/Correspondance/Correspondance|Correspondance]] · [[E_Concepts/Symbole/Symbole|Symbole]] · [[E_Concepts/Mystere/Mystere|Mystère]] · [[E_Concepts/Causalite/Causalite|Causalité]]
 
 ---
 *Créée le : 2026-10-20 (R4 — couche œuvres : chaque concept sans œuvre reçoit l 'ouvrage qu 'il invoque.)*

@@ -50,6 +50,9 @@ l 'incohérence fait partie de l 'expérience. Les « vv. » (formes brèves, en
 fin sont la parties la plus rebattues, parce qu 'elles portent la « reasoned » du livre
 (paraphrase).
 
+- **La version définitive** — Rimbaud a réécrit le booklet en 1872 pour l 'édition de 1873 : les suppressions et les réécritures font partie de l 'histoire du texte, et c 'est cette version qui est aujourd 'hui lue (paraphrase).
+- **La lecture clinique** — le livre est aujourd 'hui lu comme un écrit de la folie et de la remise en jeu de la volonté, et non seulement comme un écrit poétique (paraphrase).
+
 ## Postérité
 
 Le booklet est l 'une des sources majeures de la poésie moderne : il a

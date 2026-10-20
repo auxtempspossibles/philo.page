@@ -49,6 +49,8 @@ La conférence se lit d 'un trait. Les passages sur le geviert et sur l 'entire 
 demeure sont les plus difficiles et les plus discutés ; la fin, sur la dangerosité, est la
 plus célèbre. Le texte est court, et sa brièveté fait partie de sa force (paraphrase).
 
+- **La controverse** — la thèse de la « dangerosité » a été discutée par Anders, qui y a vu une lecture réactionnaire de la technique, et par les commentateurs de l 'éthique de l 'environnement, qui y ont lu un appel à la prudence (paraphrase).
+
 ## Postérité
 
 La conférence a été le texte fondateur de la philosophie

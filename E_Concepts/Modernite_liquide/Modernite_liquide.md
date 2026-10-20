@@ -59,7 +59,7 @@ Bauman, plus que ses apports descriptifs (paraphrase).
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
-- Penseurs : [[C_Philosophes/Zygmunt_Bauman|Bauman]] · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]
+- Penseurs : [[C_Philosophes/Zygmunt_Bauman|Bauman]] · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] · [[C_Philosophes/Stiegler|Bernard Stiegler]]
 - Concepts : [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Communs/Communs|Communs]]
 - Œuvres : [[D_Oeuvres/Modernite_liquide_Bauman/Modernite_liquide_Bauman|Modernité liquide]] · [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]]
 

@@ -58,7 +58,7 @@ voyant et le visible se rejoignent avant toute dualité sujet-objet (paraphrase)
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Langage/Langage|Langage]] · [[E_Concepts/Conscience/Conscience|Conscience]]
-- Œuvres : [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]]
+- Œuvres : [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]] · [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence]]
 - Penseurs : [[C_Philosophes/Husserl|Husserl]] · [[C_Philosophes/Brentano|Brentano]] · [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]] · [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Abelard|Abélard]]
 - Disciplines : [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 

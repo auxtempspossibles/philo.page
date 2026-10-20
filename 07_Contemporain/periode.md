@@ -92,6 +92,16 @@ Le XXIe voit l'émergence d'une **philosophie de la [[E_Concepts/Nature/Nature|n
 - **Justice globale** : frontières, migration, justice pour les non-citoyens (héritiers de Rawls critiqués).
 - **Le [[E_Concepts/Pouvoir/Pouvoir|pouvoir]] sans état** : réseaux, plateformes, capital-network (Hard & Negri).
 
+## Figures contemporaines
+
+| Figure | Thèse | Fiche |
+|---|---|---|
+| **Achille Mbembe** | l 'Afropeu : la condition postcoloniale du sujet, la souveraineté et la publication de l 'image | [Mbembe](../F_Auteurs_Contemporains/Achille_Mbembe) |
+| **Aimé Césaire** | la Négritude : le cri contre l 'enfermement colonial, et l 'éducation comme tâche | [Césaire](../F_Auteurs_Contemporains/Aime_Cesaire) |
+| **Donna Haraway** | le cyborg, le perspectivisme et la critique de l 'anthropocentrisme ; l 'attention à la multiplicité | [Haraway](../F_Auteurs_Contemporains/Donna_Haraway) |
+| **Martha Nussbaum** | les capabilités, l 'empathie et la dignité de l 'intellect : la philosophie normative de la justice | [Nussbaum](../F_Auteurs_Contemporains/Martha_Nussbaum) |
+| **Peter Sloterdijk** | les « sphères » : la condition humaine comme vie en cocons, la traversée de l 'épreuve et de l 'air | [Sloterdijk](../F_Auteurs_Contemporains/Peter_Sloterdijk) |
+
 ## Avant / Après
 
 - **Avant :** XXe siècle — [../06_Xxe_Siecle/periode](../06_Xxe_Siecle/periode). Le XXIe hérite de la phénoménologie, de l'existentialisme, de l'analytique, du structuralisme et de la critique du pouvoir — mais les met à l'épreuve des données, de l'IA et de la crise écologique.

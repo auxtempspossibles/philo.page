@@ -60,6 +60,7 @@
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
 - **Concepts** → [[E_Concepts/Espace/Espace|Espace]] · [[E_Concepts/Travail/Travail|Travail]] · [[E_Concepts/Authenticite/Authenticite|Authenticité]]
+- **Modernité liquide** → [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]] — la production de l 'espace et la dissolution des référentiels, à l 'inverse de Bauman.
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Espace)*

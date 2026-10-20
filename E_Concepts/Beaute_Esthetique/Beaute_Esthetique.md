@@ -46,9 +46,9 @@ Le déplacement contemporain ne porte plus sur la beauté mais sur la **représe
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Hegel|Hegel]] · [[C_Philosophes/Schopenhauer|Schopenhauer]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Jean_Baudrillard|Baudrillard]]
+- Penseurs : [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Hegel|Hegel]] · [[C_Philosophes/Schopenhauer|Schopenhauer]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Jean_Baudrillard|Baudrillard]] · [[A_Grege_Traditions/Prescolombienne/Nezahualcoyotl|Nezahualcoyotl]]
 - Concepts : [[E_Concepts/Forme/Forme|Forme]] · [[E_Concepts/Idee/Idee|Idée]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Symbole/Symbole|Symbole]] · [[E_Concepts/Musique/Musique|Musique]] · [[E_Concepts/Simulacre/Simulacre|Simulacre]]
-- Œuvres : [[D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant|Critique de la faculté de juger]] · [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et simulation]] · [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Canzoniere]]
+- Œuvres : [[D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant|Critique de la faculté de juger]] · [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et simulation]] · [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Canzoniere]] · [[D_Oeuvres/Cantos_Nezahualcoyotl/Cantos_Nezahualcoyotl|Cantos de Nezahualcoyotl]]
 
 ---
 *Enrichie le : 2026-10-20 (P4 — 28 → 54 l. ; citations : Platon, *Banquet* ; Kant, *Critique de la faculté de juger* (formules déjà retenues dans le corpus) ; les développements non textuellement vérifiables en ligne sont signalés comme paraphrases.)*

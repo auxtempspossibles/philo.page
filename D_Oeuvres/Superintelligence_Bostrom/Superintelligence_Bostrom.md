@@ -48,6 +48,8 @@ les deux chemins. Les chapitres 5 à 9 exposent les méthodes de sélection et d
 développement, et les chapitres 10 à 12 les scénarios de risque. Le chapitre 14, sur les
 stratégies de prudence, est la partie la plus directement actionnable (paraphrase).
 
+- **La réception** — l 'ouvrage a été discuté par les critiques de l 'IA (Yudkowsky, Bostrom lui-même dans *The Precipice*, 2012) et par les biologistes de la sécurité, qui contestent la primauté de l 'alignement sur les autres risques (paraphrase).
+
 ## Postérité
 
 L 'ouvrage a fait date dans le débat sur l 'alignement, et ses trois

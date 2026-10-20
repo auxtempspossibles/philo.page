@@ -47,7 +47,7 @@ La mort est le lieu où [[E_Concepts/Angoissee/Angoissee|l'angoisse]] et [[E_Con
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Epicure|Épicure]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[C_Philosophes/Seneque|Sénèque]] · [[C_Philosophes/Marc_Aurele|Marc Aurèle]] · [[C_Philosophes/Epictete|Épictète]] · [[C_Philosophes/Platon|Platon]]
+- Penseurs : [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Epicure|Épicure]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[C_Philosophes/Seneque|Sénèque]] · [[C_Philosophes/Marc_Aurele|Marc Aurèle]] · [[C_Philosophes/Epictete|Épictète]] · [[C_Philosophes/Platon|Platon]] · [[E_Concepts/Teotl/Teotl|Teotl]] · [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]]
 - Concepts : [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Angoissee/Angoissee|Angoisse]] · [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]]
 - Œuvres : [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et Temps]] · [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Pensées]] · [[D_Oeuvres/Lettres_a_Lucilius_Seneque/Lettres_a_Lucilius_Seneque|Lettres à Lucilius]] · [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|les Pensées]] · [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée]]
 

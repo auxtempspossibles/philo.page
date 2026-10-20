@@ -95,6 +95,7 @@
 - **Croyance** — objet de sa théorie du déclin : les dogmes meurent de la cessation de la croyance, non de la réfutation.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la destinée humaine comme accomplissement intérieur, non comme ordre reçu.
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] — les croyances ont une histoire psychologique : le premier geste d'une histoire des mentalités avant la lettre.
+- **Justice** → [[E_Concepts/Justice/Justice|Justice]] — le droit et le devoir, et la genèse de l 'obligation morale.
 
 ## Notes personnelles
 - Jouffroy est l'**anti-Cousin** du courant : même méthode, même école, destin opposé.

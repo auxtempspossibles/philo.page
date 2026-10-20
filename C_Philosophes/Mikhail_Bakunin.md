@@ -72,6 +72,7 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — liberté réciproque : on n'est libre que parmi des libres.
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — justice sociale par la fédération, non par la loi centralisée.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — refusée sous toutes ses formes, y compris populaire et étatique.
+- **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — la critique du pouvoir d 'État et l 'autogestion.
 
 ## Notes personnelles
 - Bakounine est la figure de l'**anarchisme** du XIXe siècle, rival juré de Marx ; leur conflit oppose l'abolition immédiate de l'État à la dictature du prolétariat comme phase transitoire.

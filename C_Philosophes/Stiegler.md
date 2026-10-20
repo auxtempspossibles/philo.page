@@ -61,6 +61,8 @@
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] (critique de la modernité)
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
 - **Concepts** → [[E_Concepts/Travail/Travail|Travail]] · [[E_Concepts/Memoire/Memoire|Mémoire]] · [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] · [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]]
+- **Modernité liquide** → [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]] — l 'attention comme bien rare : le diagnostic critique de Bauman repris et inversé.
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la mémoire tertiaire : le temps comme constitutive de la technique.
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Travail)*

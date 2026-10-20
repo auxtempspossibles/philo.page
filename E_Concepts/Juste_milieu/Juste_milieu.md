@@ -56,7 +56,7 @@ d'après la *Summa theologiae*, I-II q. 63 a. 3).
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]] · [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]] · [[E_Concepts/Bien/Bien|Bien]]
-- Penseurs : [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]
+- Penseurs : [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] · [[A_Grege_Traditions/Chinoise/Confucius|Confucius]]
 - Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Summa theologiae]]
 
 ---

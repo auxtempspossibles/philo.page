@@ -39,7 +39,7 @@ n'est plus « qu'est-ce que le monde ? », mais « comment parle-t-on du monde ?
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]]
-- Œuvres : [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractatus logico-philosophicus]]
+- Œuvres : [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractatus logico-philosophicus]] · [[D_Oeuvres/Logica_Ingredientibus_Abelard/Logica_Ingredientibus_Abelard|Logica « Ingredientibus »]]
 - Penseurs : [[C_Philosophes/Wittgenstein\|Wittgenstein]] · [[C_Philosophes/Russell\|Russell]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/Buber\|Buber]]
 - Disciplines : [[B_Disciplines/Logique/Logique\|Logique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit\|Philosophie de l'esprit]]
 

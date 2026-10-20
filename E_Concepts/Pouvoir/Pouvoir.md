@@ -88,6 +88,7 @@ plateformes, données — est la première question politique du XXIe siècle po
 grammaire-là.
 
 ## Voir aussi
+- Penseurs : [[A_Grege_Traditions/Chinoise/Han_Feizi|Han Feizi]] · [[C_Philosophes/Mikhail_Bakunin|Mikhaïl Bakounine]]
 - Œuvres : [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les Choses]] · [[D_Oeuvres/Espace_public_Habermas/Espace_public_Habermas|L'Espace public]]
 
 - Concepts voisins : [[E_Concepts/Souverainete/Souverainete|Souveraineté]] · [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]].
