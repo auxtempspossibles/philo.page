@@ -31,7 +31,7 @@ aurait à dire si elle pouvait parler (paraphrase).
 - **La première objection de Socrate (48e-49b)** — la question « faut-il obéir à la raison ? » et la place du sage et du sophiste.
 - **La deuxième objection (49b-50c)** — l 'autorité des lois et de la cité ; le reproche fait aux Athéniens d 'avoir, à la guerre, reconnu la suprématie des autres cités.
 - **Le discours des lois (50c-54d)** — les trois traités : la **loi de la cité** (l 'accord, la formation, la promesse de stabilité), la **loi des parents** (l 'enfant doit imiter le modèle parental) et la **loi du sage** (la raison).
-- **La conclusion (54d-56b)** — la conclusion de l 'ordre des Salomon, la最大化 de la happiness; le « scrutin » de l 'obéissance.
+- **La conclusion (54d-56b)** — la conclusion de l 'ordre des sages, la maximisation du bonheur ; le « scrutin » de l 'obéissance.
 
 ## Citations marquantes
 

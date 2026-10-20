@@ -33,20 +33,20 @@ doute ? (paraphrase)
 - **Le cogito et la troisième personne (méditation 3)** — la première personne, et le problème de la substantialité : la pensée est « une chose qui pense », et le corps est écarté comme le peut être le diable.
 - **La quatrième méditation** — les passions, la volonté, la différence entre l'entendement et la volonté, et le « fire-storm » moral (paraphrase).
 - **La cinquième méditation** — l'idée du durable, l'idée de Dieu, l'argument ontologique, la règle de la foi, la conservation.
-- **La sixième méditation** — le corps, les sens, les passions, le « vrai Moi » et la promesse de la.Union avec le vrai, où la\notre**(paraphrase).
+- **La sixième méditation** — le corps, les sens, les passions, le « vrai Moi » et la promesse de l'union avec le vrai.
 
 ## Citations marquantes
 
 > « Je pense, donc je suis. » — *Discours de la méthode* (IIᵉ partie) ; la *Méditation* 2 énonce la même certitude sous la forme : « je pense, donc je suis »
 >
-> « L'idée de Dieu est, de toutes celles que ma pensée peutrecevoir, la plus AIMANTE » hmm — (référence à confirmer) ; le texte affirme la supériorité de l'idée de Dieu sur toutes les autres (paraphrase)
+> Sur la supériorité de l'idée de Dieu sur toutes les autres idées : la cinquième méditation (paraphrase)
 
 ## Postérité
 
-- **L 'Arnauld et lesobjections** de 1642 : le premier grand débat sur la preuve de Dieu, et la formulation du « principe de la vérité » (paraphrase).
+- **L 'Arnauld et les objections** de 1642 : le premier grand débat sur la preuve de Dieu, et la formulation du « principe de la vérité » (paraphrase).
 - **Kant** reprend l 'argument des *Cinqième Méditation* dans la *Critique de la raison pure* et le soumet à un examen de sa validité (paraphrase).
-- **Hume** l 'avait déjàétabli dans les *Dialogues* : c 'est de cette objection que l 'argument est resté (paraphrase).
-- **Nietzsche** y voit l 'origine du « vrai Dieu » comme moyen de，全球، le « grand-style » de la métaphysique (paraphrase).
+- **Hume** l 'avait déjà établi dans les *Dialogues* : c 'est de cette objection que l 'argument est resté (paraphrase).
+- **Nietzsche** y voit l 'origine du « vrai Dieu » comme moyen de s 'assurer, et le « grand-style » de la métaphysique (paraphrase).
 - **L 'époque contemporaine** en a fait un cas d 'école de la philosophie de la religion, et l 'argument est toujours débattu (paraphrase).
 
 ## Repères de lecture

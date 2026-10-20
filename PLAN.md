@@ -687,3 +687,52 @@ la couche « œuvres » et l 'index étaient squelettiques.
   restent à ≤ 2 liens entrants : elles gagneraient à être liées à leur page de tradition et
   à un concept.
 - L 'asymétrie `Shankara→Plotin` reste la seule réciproque manquante — voulue.
+
+## 17. SESSION R1→R7 — l'ossature : couche œuvres, index, validation (2026-10-20)
+
+**Départ :** après Q1→Q4, le coffre est sain (349 fichiers, 4 933 liens, 0 cassé, 0 sous
+seuil de profondeur) mais l 'analyse de graphe montre que la dette restante n 'est plus de
+profondeur, elle est **structurelle** : la couche des œuvres est squelettique et le coffre
+n 'a pas de table des matières.
+
+| Mesure (2026-10-20) | Avant R | Objectif |
+|---|---|---|
+| Fiches d 'œuvres | 37 | **~61** (R2 : +12, R3 : +12) |
+| Fiches de penseur avec ≥ 1 œuvre liée | 36 / 159 (23 %) | **≥ 47 / 159** |
+| Concepts reliés à une œuvre | 71 / 99 (72 %) | **99 / 99** (R4) |
+| Penseurs invisibles (index) | 6 | **2** (R5) |
+| Orphelins (0 lien entrant) | 1 | **0** (R5) |
+| Table des matières | absente | **`INDEX.md`** (R6) |
+| Métriques reproductibles | non (scripts `/tmp`) | **3 scripts du dépôt** (R1) |
+
+### 17.1 Les lots
+
+| Lot | Objet | Contenu | Critère de fin |
+|---|---|---|---|
+| **R1** | L'instrument | `scripts/coverage_report.py`, `scripts/citation_check.py`, `scripts/artifact_check.py` — les mesures deviennent reproductibles et les défauts reproductibles | 3 scripts verts, documentés ; les défauts qu'ils révèlent sont corrigés dans le même lot |
+| **R2** | Œuvres, tranche 1 | 12 fiches pour les titres les plus annoncés (*Physique* d'Aristote, *Sic et Non*, les opuscules de Pétrarque, *Correspondance avec Héloïse*, *Logica « Ingredientibus »*…) | +12 fiches ≥ 70 l., chacune à ≥ 3 liens entrants |
+| **R3** | Œuvres, tranche 2 | 12 fiches pour les penseurs les plus cités sans œuvre (Érasme, Thomas More, Machiavel, Hobbes, Hegel, Kierkegaard, Nietzsche, Cicéron, Épicure, Abélard, Anselme, Valla) | « penseurs sans œuvre liée » : 123 → ≤ 111 |
+| **R4** | Les 28 concepts sans œuvre | Créer les œuvres qu'ils invoquent (Butler, Latour, Heidegger, Nietzsche…) et lier chaque concept | couverture concept→œuvre : 72 % → **100 %** |
+| **R5** | Concepts manquants, traditions faibles | `E_Concepts/Alterite` (Levinas), `E_Concepts/Teotl` (Mesoamérique) ; ancrage des 5 figures de tradition faibles | 0 orphelin ; 0 invisible hors les figures japonaises |
+| **R6** | La table des matières | `INDEX.md` — 7 périodes, 8 traditions, 10 disciplines, fiches de penseur, œuvres, concepts ; le README cesse d'être le seul point d'entrée | chaque racine accessible en un clic |
+| **R7** | Validation avant publication | Audit de citation sur toutes les fiches (74 avertissements : citations en prose à attribuer) ; checklist A7 | 0 erreur, 0 avertissement, aucun artefact |
+
+### 17.2 Ce que R1 a déjà|Appris
+
+- **Un instrument manque à un dépôt** : les trois scripts sont écrits en quatre minutes de
+  lecture, et le premier passage de `artifact_check.py` a trouvé **11 défauts dans les
+  fiches créées en Q1** (fragments CJK, jointures `mot.mot`, gras jamais refermé) que le
+  contrôle ad hoc de la session n'avait pas vus. L'instrument remplace la vigilance.
+- **La détection des mots anglais n'est pas fiable** : elle produit 500 faux positifs
+  (titres d'œuvres, citations en anglais, références académiques). Elle a été remplacée par
+  la détection des **tics de génération** (`hmm`, `lorem`, `???`), qui ne produit aucun
+  faux positif.
+- **Les seuils de citation** : un bloc de citations est cohérent si l 'attribution est dans
+  le bloc, pas nécessairement sur la première ligne — le contrôle compare le bloc entier.
+
+### 17.3 Garde-fous
+
+Un lot = un commit · `verify_links.py --bidirectional` vert · `depth_metrics.py` à 0 ·
+`citation_check.py` et `artifact_check.py` à 0 erreur avant chaque commit · aucune citation
+inventée · paraphrases étiquetées · « ficher d'abord, lier ensuite » · pas de batch de
+subagents sans accord explicite · l 'asymétrie voulue `Shankara→Plotin` n 'est jamais cassée.

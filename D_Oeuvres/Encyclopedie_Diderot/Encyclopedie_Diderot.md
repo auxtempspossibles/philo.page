@@ -18,20 +18,20 @@ travail de l'artisan, et non distillé d'un livre (paraphrase).
 
 ## Thèse et idées clés
 
-- **L'« encyclopédie » est un mot de*Diderot : non pas une somme de connaissances, mais un *système des connaissances*, où chaque article renvoie aux autres et où les renvois sont lifeste (paraphrase de l'article « Encyclopédie » et du *Discours préliminaire*).
+- **L'« encyclopédie » est un mot de Diderot** : non pas une somme de connaissances, mais un *système des connaissances*, où chaque article renvoie aux autres et où les renvois sont lifeste (paraphrase de l'article « Encyclopédie » et du *Discours préliminaire*).
 - **L'article comme forme** — l'article encyclopédique n'est ni un traité ni un sermon : c'est une pièce courte, exacte, ordonnée, qui renvoie (paraphrase).
 - **Le *Discours préliminaire* de d'Alembert** — l 'Encyclopédie est présentée comme le fait d'un seul auteur, et l 'ordre alphabétique y est justifié par une image : celle d 'un corps humain dont les membres se répondent (paraphrase).
 - **Le philosophe défini** — l 'article « Philosophe » donne au philosophe sa fonction : savoir, et refuser l 'esprit de parti et l 'esprit de cabale (paraphrase).
 - **L 'art et l 'artisan** — l 'attention portée aux métiers, aux techniques, aux savoir-faire, fait de l 'Encyclopédie un lieu de pensée du travail, et non seulement du savoir savant (paraphrase).
-- **LaQuerelle** — la publication est interrompue, les privilèges révoqués en 1757, la suite paraît clandestinement : l 'ouvrage est aussi l 'histoire d 'un conflit entre la raison et ses interdits (paraphrase).
+- **La Querelle** — la publication est interrompue, les privilèges révoqués en 1757, la suite paraît clandestinement : l 'ouvrage est aussi l 'histoire d 'un conflit entre la raison et ses interdits (paraphrase).
 
 ## Structure de l'œuvre
 
 - **Le *Discours préliminaire* de d'Alembert (1751)** — le plan de l'ouvrage, la définition de la chaîne des connaissances, l'image du corps, la prétention à la vérité comme but de l'entreprise.
-- **Les articles (1751-1757, 17 volumes publiés)** — les lettres A à Z : arts mécaniques, sciences, métier de lprinted.
+- **Les articles (1751-1757, 17 volumes publiés)** — les lettres A à Z : arts mécaniques, sciences, métier de l'imprimeur.
 - **Les planches (11 volumes, 1762-1772)** — les dessins et les descriptions d'ateliers, d'outils et de machines, qui donnent à l 'ouvrage sa dimension documentaire.
-- **La suite clandestine (1770-1772, 11 volumes)** — les volumes interdits, publiés hors du-commerce avec de fauxadre imprints.
-- **Les articles de fond** — « Philosophe », « Athée », « Génie », « Esprit », «存 Bachelier » hmm, « Métaphysique » : les entrées où se décide la définition d'un mot (paraphrase).
+- **La suite clandestine (1770-1772, 11 volumes)** — les volumes interdits, publiés hors du commerce avec de fausses adresses.
+- **Les articles de fond** — « Philosophe », « Athée », « Génie », « Esprit », « Bachelier », « Métaphysique » : les entrées où se décide la définition d'un mot (paraphrase).
 
 ## Citations marquantes
 
@@ -43,8 +43,8 @@ travail de l'artisan, et non distillé d'un livre (paraphrase).
 
 - **La Révolution française** en hérite : le langage des droits, des métiers et de l 'instruction publique est directement celui de l 'Encyclopédie (paraphrase).
 - **Kant** la prend pour cible dans son écrit de 1798, *Sur le Sapere aude* : il lui reproche d 'avoir instruit la raison à ne pas oser (paraphrase).
-- **Le*xVIII* siècle tardif** voit l 'ouvrage devenir un objet de.Descriptor critique : l 'article de d 'Alembert sur les contributed, la question de la signature (paraphrase).
-- **Aujourd 'hui** l 'Encyclopédie reste l 'objet d 'une histoire des savoirs : elle est le premier tentativa d 'un savoir exhaustif et méthodiquement classé, et sa réussite comme son échec sont objets de discussion (paraphrase).
+- **Le XVIIIe siècle tardif** voit l 'ouvrage devenir un objet de critique : l 'article de d 'Alembert sur les contributed, la question de la signature (paraphrase).
+- **Aujourd 'hui** l 'Encyclopédie reste l 'objet d 'une histoire des savoirs : elle est la première tentative d 'un savoir exhaustif et méthodiquement classé, et sa réussite comme son échec sont objets de discussion (paraphrase).
 - Les **dictionnaires** qui la prolongent (Littré, Larousse) en conservent la forme (paraphrase).
 
 ## Repères de lecture
@@ -57,7 +57,7 @@ travail de l'artisan, et non distillé d'un livre (paraphrase).
 ## Sources et traductions
 
 - Édition de référence : l '*Encyclopédie* de Diderot et d'Alembert, 28 volumes de texte et 11 volumes de planches (Paris, 1751-1772) ; les éditions(Function1765 et 1780-1789 ont.setup des modifications (paraphrase).
-- La|numérisation intégrale est en ligne sur le site de l ' inter: les « Philosophical Society of America » et le projet Encyclopédie de l 'university de Chicago (référence à confirmer).
+- La numérisation intégrale est en ligne : le projet *Encyclopédie* de l 'university of Chicago et l 'édition Leibniz de la « Philosophical Society of America » (référence à confirmer).
 - Pour l 'index des collaborateurs : le *Index des auteurs* de l 'édition de l 'University de Chicago (référence à confirmer).
 
 ## Voir aussi

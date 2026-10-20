@@ -19,10 +19,10 @@ sans cesser de dire quelque chose ? (paraphrase)
 ## Thèse et idées clés
 
 - **L'essai comme méthode** — Montaigne ne veut pas transmettre une doctrine : il veut montrer la démarche elle-même, avec ses faux pas, ses contradictions et ses reprises (paraphrase).
-- **Le scepticisme** — « Que sais-je ? » est la devise qui summarise l book's position : non pas le nihilisme, mais la reconnaissance de l'ignorance comme état常态 de l'esprit, et la nécessité de l'examiner plutôt que de la masquer (paraphrase).
+- **Le scepticisme** — « Que sais-je ? » est la devise qui résume la position du livre : non pas le nihilisme, mais la reconnaissance de l'ignorance comme état constant de l'esprit, et la nécessité de l'examiner plutôt que de la masquer (paraphrase).
 - **La appointments de l'homme** — « L'homme n'est rien d'autre que ses façons, et rien n'est bon pour lui que par leur usage. » : l'évaluation se fait sur les pratiques, non sur les doctrines (I, 31).
 - **L 'ignorance comme méthode** — « Le sot projet que de faire un homme de soi par la raison seule, et l'homme est un sujet mou et versatile. » (l' *Apologie de Raimond de Sebond*) : la raison seule ne fait pas un homme (paraphrase).
-- **L 'apprentissage de la mort** — « J'ai une perdrix pour six liards ; je me donne un tour de bras pour l'attraper. » (III, 13) : l'ironie comme instrument de-Maîtrise de l'angoisse (paraphrase).
+- **L 'apprentissage de la mort** — « J'ai une perdrix pour six liards ; je me donne un tour de bras pour l'attraper. » (III, 13) : l'ironie comme instrument de maîtrise de l'angoisse (paraphrase).
 - **La liberté** — « La vraie liberté, c'est pouvoir faire ce que l'on veut de soi. » (II, 8) : la liberté comme gouvernement de soi, non comme licence (paraphrase).
 - **Le projet de parler** — « Je veux qu'on m'écoute, c'est-à-dire qu'on me laisse parler, et non qu'on se taise pour moi. » : l'écriture comme parole, et le lecteur comme interlocuteur (paraphrase).
 
@@ -50,7 +50,7 @@ sans cesser de dire quelque chose ? (paraphrase)
 - **Descartes** en tire une leçon de méthode : le doute est une étape, non un résultat (paraphrase).
 - **Sartre** y lit l 'exigence d 'engagement, et la critique du «.setup » de la bonne foi (paraphrase).
 - **Shaftesbury** puis tout le XVIIIe siècle en font le livre de la tolérance (paraphrase).
-- **Freud** en fait une préfiguration de la «了一块 » infantile, et le structuralisme un texte à déchiffrer (paraphrase).
+- **Freud** en fait une préfiguration de la « pulsion » infantile, et le structuralisme un texte à déchiffrer (paraphrase).
 
 ## Repères de lecture
 

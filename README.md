@@ -69,12 +69,20 @@ Chaque dossier peut contenir :
 | [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE) | Modèle de fiche penseur + taxonomie des 4 relations (Filiation · Influence · Opposition · Continuité). |
 | [D_Oeuvres/_TEMPLATE](./D_Oeuvres/_TEMPLATE) | Modèle de fiche œuvre — à suivre à la lettre. |
 | [`scripts/verify_links.py`](./scripts/verify_links.py) | Gate avant tout commit. `--bidirectional <dossier>` vérifie les retours des hubs. |
+| [`scripts/depth_metrics.py`](./scripts/depth_metrics.py) | Profondeur : signale les fiches sous le seuil (penseur 50/80 l., œuvre 55/70 l., concept 30/45 l.). |
+| [`scripts/coverage_report.py`](./scripts/coverage_report.py) | **Structure** : couverture œuvre↔penseur, concept↔œuvre, invisibilité dans l'index, forces faibles, orphelins, densité. `--json`, `--strict` (garde-fou à budget). |
+| [`scripts/citation_check.py`](./scripts/citation_check.py) | Discipline des citations : bloc sans attribution, source vide, URL non-HTTPS, citation en prose. |
+| [`scripts/artifact_check.py`](./scripts/artifact_check.py) | Artefacts de génération : fragments non latins, jointures `mot.mot`, gras impairs, tableaux à colonnes variables, tics de rédaction. |
 
 **Vérification systématique** :
 
 ```bash
 python3 scripts/verify_links.py                                   # « LIENS CASSÉS : AUCUN ✓ »
 python3 scripts/verify_links.py --bidirectional 07_Contemporain   # retours, après création d'une fiche
+python3 scripts/depth_metrics.py                                  # « TOTAL sous seuil : 0 »
+python3 scripts/citation_check.py                                 # « Erreurs : 0 »
+python3 scripts/artifact_check.py                                 # « OK ✓ — aucun artefact détecté »
+python3 scripts/coverage_report.py --strict                       # budget de structure respecté ?
 ```
 
 ⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
@@ -84,7 +92,7 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 
 | Critère | État |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 349 fichiers, 4 933 liens |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 349 fichiers, 4 932 liens |
 | Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
 | Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
@@ -96,4 +104,7 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 | Stoïciens impériaux | ✅ `Epictete` 85 l. · `Seneque` 93 l. · `Marc_Aurele` 87 l. + 4 œuvres (70-73 l.) |
 | Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
 
-> Plus aucun item sous le seuil de profondeur (série P1→P21) ni sous la dette de structure (série Q1→Q4 : couche œuvres, index des périodes, traditions). Reste ouvert : 116 fiches de penseur sur 152 sans œuvre liée. Détail dans [PLAN](./PLAN) §15-§16 et [GOAL](./GOAL).
+| `citation_check.py` : 0 erreur | ✅ 0 erreur (74 avertissements : citations en prose à attribuer — série R7) |
+| `artifact_check.py` : 0 artefact | ✅ 0 artefact |
+
+> Plus aucun item sous le seuil de profondeur (série P1→P21) ni sous la dette de structure (série Q1→Q4 : couche œuvres, index des périodes, traditions). **Reste ouvert (série R)** : 123 fiches de penseur sur 159 sans œuvre liée, 28 concepts sur 99 sans œuvre liée, pas de table des matières. Détail dans [PLAN](./PLAN) §15-§17 et [GOAL](./GOAL).

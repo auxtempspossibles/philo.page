@@ -20,14 +20,14 @@ Le mot recouvre des notions distinctes qu'il faut départager (paraphrase) :
 - **La responsabilité causale** — être la cause d'un dommage, indépendamment de toute faute. Elle est le fondement de la responsabilité civile et de la solidarité entre générations.
 - **La responsabilité politique** — celle des institutions et des communautés : elle porte sur des choix collectifs dont personne n'est l'unique auteur (paraphrase).
 
-## Le problème de la Borgo**
+## Le problème de l'attribution
 
 La difficulté philosophique tient à l'articulation de ces quatre formes, et à deux exceptions
 majeures (paraphrase) : l'**absence de contrôle** (on ne peut pas imputer ce qu'on ne pouvait
 éviter) et le **déficit de compréhension** (on n'est pleinement responsable que de ce qu'on a
-compris). Entre la latitude de l'agent et la portée des conséquences, la responsabilité se déploie — et c'est ce déploiement que les doctrines de la responsabilité collective, chez [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] et Hans Jonas, cherchent à penser (paraphrase).
-[[C_Philosophes/Hannah_Arendt|Hannah Arendt]] et Hans Jonas,
-cherchent à penser (paraphrase).
+compris). Entre la latitude de l'agent et la portée des conséquences, la responsabilité se
+déploie — et c'est ce déploiement que les doctrines de la responsabilité collective, chez
+[[C_Philosophes/Hannah_Arendt|Hannah Arendt]] et Hans Jonas, cherchent à penser (paraphrase).
 
 ## Portée contemporaine
 

@@ -43,7 +43,7 @@
 - **Il a influencé :** le mouvement **effective altruism** (et le longtermism de William MacAskill), la recherche en **alignment de l'IA** (OpenAI, Anthropic, DeepMind), le débat public sur les risques globaux, la Silicon Valley, les penseurs du futur comme **Max Tegmark** et **Ray Kurzweil**
 
 ## Citations marquantes
-> « La plupart des gens sous-estiment ce qui peut être fait en dix ans, mais surestiment ce qui peut être fait en un an. »
+> « La plupart des gens sous-estiment ce qui peut être fait en dix ans, mais surestiment ce qui peut être fait en un an. » — (formule attribuée à Bostrom, source exacte non vérifiée)
 
 > « Les risques existentiels sont le plus important des défis de notre siècle. Nous ne devons pas être sages après coup. » — *Superintelligence*
 
@@ -55,7 +55,7 @@
 
 > « Un désastre existentiel est un événement qui détruit le potentiel futur de l'humanité ; ce qui est perdu, ce ne sont pas seulement les vies actuelles, mais toutes les vies qui aurait pu vivre. » — *Existential Risk Prevention as Global Priority*
 
-> « Le futur n'est pas un lieu où l'on va : c'est un lieu que l'on construit, et la philosophie doit en dessiner les plans. »
+> « Le futur n'est pas un lieu où l'on va : c'est un lieu que l'on construit, et la philosophie doit en dessiner les plans. » — (paraphrase)
 
 > « La survie n'est pas suffisante ; il faut aussi éviter les pièges du conformisme technologique et des dystopies verrouillées. » — *Deep Utopia*
 

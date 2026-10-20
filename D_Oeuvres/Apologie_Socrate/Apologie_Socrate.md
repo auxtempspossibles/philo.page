@@ -18,7 +18,7 @@ figure d'un philosophe qui ne se défend pas ? (paraphrase)
 
 ## Thèse et idées clés
 
-- **L'examen de vie** — « Une vie sans examen ne vaut pas la peine d'être vécue. » : l'appel au *elenchos* n'est pas une méthode d'enseignement, c'est une condition d'existence, et c'est pour cela qu'il est requis de l City's委托 (paraphrase de 38a).
+- **L'examen de vie** — « Une vie sans examen ne vaut pas la peine d'être vécue. » : l'appel au *elenchos* n'est pas une méthode d'enseignement, c'est une condition d'existence, et c'est pour cela qu'il est requis à la cité de l'appeler (paraphrase de 38a).
 - **L'ignorance comme position** — « Je sais que je ne sais rien. » : la formule est un résumé de 21d-22a, où Socrate décrit son examen des experts (rhéteurs, poètes, artisans, politiques) comme le moyen d'établir qu'il ne sait rien qui vaille, et que son seule supériorité est de le savoir (paraphrase).
 - **Le daemonion** — « Je suis le taon d'Athènes, que Dieu a attaché à la cité pour la réveiller. » : la mission est un thème religieux, non politique — Socrate ne se présente pas comme un réformateur, mais comme un instrument (paraphrase).
 - **L'indifférence aux biens** — la seule chose qu'il ne peut pas perdre est la vie bonne ; sa richesse, son statut et sa vie même sont « rien » devant l'injustice (paraphrase).
@@ -28,12 +28,12 @@ figure d'un philosophe qui ne se défend pas ? (paraphrase)
 ## Structure de l'œuvre
 
 - **Prologue (17a-26b)** — l'accusation de Melète, son anonymat, la.différence entre Socrate et leslife Smart prometteurs de sagesse ; Socrate interroge ceux qui se disent sages.
-- **Premier牵连 (26c-29b)** — le « taon d'Athènes » et sa mission.
+- **La mission (26c-29b)** — le « taon d'Athènes » et sa mission.
 - **Sur l'accusation d'impiété (29c-31b)** — l'incompatibilité entre l enquiries des phenomena et l 'affirmation des phenomena ; les « démons » comme signes.
 - **Sur la corruption de la jeunesse (31b-33c)** — l 'éloge de l 'ignorance comme état constant, la recherche de la vérité comme service public.
 - **Sur le « mensonge » (32a-33c)** — pourquoi Socrate ne manufie pas sa vie, alors qu'il le devrait.
 - **Le serment et l'ironie (33c-38a)** — l 'ironie comme méthode : la fausse modestie feinte pour mettre à l'épreuve les faux savants.
-- **L'appel à l'examen (38a-42a)** — « une vie sans examen », le bonheur, la vertu comme savoir, la、ひcare; l 'examen de la vie est un devoir.
+- **L'appel à l'examen (38a-42a)** — « une vie sans examen », le bonheur, la vertu comme savoir, la précarité de la condition humaine ; l 'examen de la vie est un devoir.
 - **La mort et le silence de Delphes (42a-54b)** — l 'oracle de Delphes, l 'accusation de corruption de la jeunesse portée par Anytos et Melète, l 'annonce de la mort.
 - **Le réquisitoire final (54b-60c)** — la comparution de Melète et de ses témoins, l 'accusation contre les accusateurs, le refus de s 'échapper.
 - **La mort (60c-63e)** — l 'apaisement, les pleurs de Crito, la demande faite à la cité d 'envoyer un homme comme sacrifice rituel, l 'arrivée de la ciguë (paraphrase).

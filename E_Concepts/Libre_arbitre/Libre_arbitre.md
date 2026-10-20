@@ -18,7 +18,7 @@ incompatibles du **compatibilisme** (paraphrase).
 
 - **Le compatibilisme des alternatives** : un agent est libre si, dans les mêmes conditions, il aurait pu agir autrement. Cette version a un problème : l'**alternative possible** (un choix fait dans le passé ne peut plus être modifié), et l'**impossibilité de la libre alternative** (comment savoir que j'aurais pu agir autrement ?). C'est la critique de van Inwagen.
 - **Le compatibilisme de la reasons** (Frankfurt) : la liberté tient à ce que l'agent agit pour une raison qui lui est propre, et non sous la contrainte d'une raison étrangère.
-- **Le libertarisme** : la liberté exige une **indétermination** réelle — un moment où l'agent aurait pu faire autre chose, et où aucune causalité antérieure ne le détermine. Ses deux versions sont la **liberté.Locke** (la freedom de la volonté) et la **liberté de l'arbitre** (libertas arbitrii).
+- **Le libertarisme** : la liberté exige une **indétermination** réelle — un moment où l'agent aurait pu faire autre chose, et où aucune causalité antérieure ne le détermine. Ses deux versions sont la **liberté de la volonté** (Locke) et la **liberté de l'arbitre** (libertas arbitrii).
 
 ## Les trois questions pratiques
 
