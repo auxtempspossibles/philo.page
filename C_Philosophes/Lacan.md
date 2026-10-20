@@ -67,3 +67,4 @@
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Inconscient)*
 *Corrigée et enrichie le : 2026-10-18 (Lot M2 — titre *Écrits*, dates et concepts vérifiés)*
 *Sources : Lacan, *Écrits* (1966), *Le Séminaire* (1953-1981) ; Wikipedia FR/EN ; SEP, *Jacques Lacan* ; Roudinesco, *Histoire de la psychanalyse en France*.*
+- **Courant** → [[06_Xxe_Siecle/Lacan/Lacan|Psychanalyse]].

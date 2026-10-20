@@ -76,7 +76,9 @@ Le mot n'a donc jamais cessé de faire : de la science, de la morale, de la poli
 soin. C'est précisément parce qu'il fait tout cela à la fois qu'il reste le nom de la
 question écologique.
 
+- **Watsuji Tetsurō** — la philosophie du climat (*Kitakyū'shū*) : le milieu naturel n 'est pas un décor, c 'est la condition de l 'existence humaine, et non un objet de maîtrise (paraphrase).
 ## Voir aussi
+- Penseurs : [[C_Philosophes/Boutroux|Boutroux]] · [[C_Philosophes/Watsuji|Watsuji Tetsurō]]
 
 - Concepts voisins : [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]].
 - Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]] · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme]] (les lois contingentes).

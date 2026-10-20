@@ -66,3 +66,4 @@
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Espace)*
 *Corrigée et enrichie le : 2026-10-18 (Lot M2 — titre des Principia, dates et citations vérifiées)*
 *Sources : Newton, *Principia* (1687), *Opticks* (1704) ; Wikisource ; SEP, *Newton's Philosophy* ; Westfall, *Never at Rest* (1980).*
+- **Courant** → [[03_Renaissance/Science/Science|La révolution scientifique]].

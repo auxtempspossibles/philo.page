@@ -64,6 +64,7 @@
 - **Eudaimonia** — le bonheur suprême plotinien dépasse la vertu pratique aristotélicienne pour atteindre la contemplation de l'Un : cf. [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
 - **Métaphysique** — la question de l'être, de la cause première et de la procession des hypostases constitue le cœur de l'œuvre : cf. [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Contemplation** — l'acte fondamental de toute réalité, de l'Intellect jusqu'à la nature, est une théorie plus ou moins consciente du principe.
+- **le mystère de l 'Un et l 'ineffable** → [[E_Concepts/Mystere/Mystere|Mystere.md]].
 
 ## Hubs thématiques
 - **Période :** [[01_Antiquite/Neoplatonisme/periode|Antiquité tardive — Néoplatonisme]]

@@ -86,3 +86,4 @@
 ---
 *Créée le : 2026-10-13*
 *Source de première ébauche : Maitron (notices Debord) / Wikipedia (FR) / textes de Debord (thèses 1-42, II)*
+- **le spectacle comme société rapportée à l 'image** → [[E_Concepts/Simulacre/Simulacre|Simulacre.md]].

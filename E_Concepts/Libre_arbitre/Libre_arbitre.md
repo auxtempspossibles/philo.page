@@ -39,8 +39,9 @@ peut désigner l'état de celui qui n'est pas contraint — d'où la confusion f
 les deux, et l'impossibilité de traiter le second comme le simple contraire du
 déterminisme (paraphrase).
 ## Voir aussi
+- **Pomponazzi** — *De l'immortalité de l 'âme* (1516) : la thèse aristotélicienne de l 'intellect passif et de l 'âme individuelle périssable ; l 'affaire qui opposa la philosophie naturelle au décret pontifical (paraphrase).
 
-- Penseurs : [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Kant|Kant]]
+- Penseurs : [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]]
 - Concepts : [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Determinisme/Determinisme|Déterminisme]] · [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]]
 - Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]]
 

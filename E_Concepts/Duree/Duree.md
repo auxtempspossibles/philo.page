@@ -39,6 +39,7 @@ En 1922, dans *Durée et simultanéité*, Bergson discute la relativité restrei
 
 - Penseur : [[C_Philosophes/Bergson|Bergson]]
 - Concepts : [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Intuition/Intuition|Intuition]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Observation/Observation|Observation]]
+- Penseurs : [[C_Philosophes/Proust|Proust]]
 - Courant : [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]
 - Œuvre : [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]]
 

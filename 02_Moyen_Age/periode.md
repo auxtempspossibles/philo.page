@@ -50,7 +50,7 @@ La scolastique systématise la pensée chrétienne en utilisant la raison aristo
 |---|---|---|---|
 | **Scot Érigène** (Johannes Scotus Eriugena) | ~815–877 | — | Premier grand philosophe scolastique ; néoplatonisme irlandais ; *De Praedestinatione* |
 | **Anselme de Cantorbéry** | 1033–1109 | [C_Philosophes/Anselme_de_Cantorbery](../C_Philosophes/Anselme_de_Cantorbery) | Preuve ontologique de l'existence de Dieu ; *Proslogion* |
-| **Abélard** | 1079–1142 | — | Logique, universaux, *Dialectique* ; « je ne puis comprendre pour croire » |
+| **Abélard** | 1079–1142 | [C_Philosophes/Abelard.md](../C_Philosophes/Abelard) | Logique, universaux, *Dialectique* ; « je ne puis comprendre pour croire » |
 | **Pierre Lombard** | ~1100–1160 | — | *Sententiarum libri IV*, manuel de théologie du Moyen Âge |
 
 ### 2. Scolastique haute (XIIe–XIIIe siècle)

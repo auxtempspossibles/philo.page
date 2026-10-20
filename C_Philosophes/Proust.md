@@ -68,3 +68,8 @@
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Memoire)*
 *Corrigée et enrichie le : 2026-10-18 (Lot M2 — titres des volumes, dates et liens vérifiés)*
 *Sources : Proust, *À la recherche du temps perdu* (1913-1927) ; Wikipedia FR/EN ; Beckett, *Proust* (1931) ; Deleuze, *Proust et les signes* (1964).*
+- **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]].
+## Concepts associés
+
+- **la durée vécue et la mémoire involontaire** → [[E_Concepts/Duree/Duree|Duree]].
+

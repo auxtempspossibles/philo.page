@@ -44,7 +44,7 @@ La vérité est la propriété d'une proposition, d'une croyance ou d'une connai
 
 - Concepts : [[E_Concepts/Connaissance/Connaissance\|Connaissance]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Post-verite/Post-verite\|Post-vérité]]
 - Œuvres : [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]]
-- Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Heidegger\|Heidegger]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/Buber\|Buber]]
+- Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Heidegger\|Heidegger]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/Buber\|Buber]] · [[C_Philosophes/Ernest_Renan|Renan]]
 
 ---
 *Créée le : 2026-09-14*

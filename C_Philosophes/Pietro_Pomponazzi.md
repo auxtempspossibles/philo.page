@@ -65,6 +65,7 @@
 - **École** → Aristotélisme padouan / Averroïsme de la Renaissance
 - **Concept central** — mortalité naturelle de l'âme, double vérité, naturalisme intégral
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]], [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique de la Renaissance]].
 
 ## Concepts associés
 
@@ -72,6 +73,7 @@
 - **Mortalité de l'âme** — conséquence naturelle de la physique aristotélicienne ; seule la foi garantit l'immortalité.
 - **Averroïsme** — intellect agent unique, âme individuelle périssable.
 - **Naturalisme** → miracles et magie expliqués par imagination, tempérament et influences célestes.
+- **Libre arbitre** → [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] — la thèse de l 'âme individuelle périssable et la querelle de 1516 sur l 'immortalité.
 
 ## Notes personnelles
 Pomponazzi est le **philosophe du paradoxe renaissant** : profondément chrétien dans sa foi, il pousse la raison aristotélicienne jusqu'à des conclusions que l'Église juge **hétérodoxes**. Son courage intellectuel vient de ce refus de tricher : il ne dit pas « la raison prouve ce que la foi veut », mais « la raison proube autre chose, et la foi est un ordre différent de vérité ».

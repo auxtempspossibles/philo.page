@@ -76,6 +76,10 @@
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 - **Dignité de l’homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l’homme]].
 
+## Concepts associés
+
+- **la critique des sources et l 'histoire du droit** → [[E_Concepts/Histoire/Histoire|Histoire]].
+
 ## Notes personnelles
 Guillaume Budé est le **grand organisateur intellectuel** de l’humanisme français, celui qui transforme l’amour des lettres antiques en un programme d’État. Où Montaigne cultivait le moi et le doute, Budé bâtit des institutions : bibliothèque royale, Chambre des comptes, et surtout le Collège des Lecteurs Royaux qui deviendra le Collège de France. Son érudition est d’une autre nature que celle du moraliste : elle est instrumentale, critique, méticuleuse, orientée vers l’utilité publique.
 

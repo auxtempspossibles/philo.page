@@ -38,10 +38,12 @@
 - **Une catégorie politique** — promettre le progrès, c'est légitimer des sacrifices présents ; le contester, c'est ouvrir d'autres avenirs.
 - **Un piège téléologique** — lire le passé comme une préparation du présent efface les alternatives qui ont été perdues ; l'historien doit rendre visibles les bifurcations.
 
+- **Julian Huxley** — la synthèse moderne et l 'idée d 'une orientation du progrès biologique ; mais aussi le visage sombre du terme, dont l 'usage eugénique est documenté (paraphrase).
 ## Voir aussi
 
 - Courant : [[05_XIXe_Siecle/Positivisme/Positivisme\|Positivisme]]
 - Concepts : [[E_Concepts/Histoire/Histoire\|Histoire]]
+- Penseurs : [[C_Philosophes/Julian_Huxley|Julian Huxley]]
 
 ---
 *Créée le : 2026-09-07*

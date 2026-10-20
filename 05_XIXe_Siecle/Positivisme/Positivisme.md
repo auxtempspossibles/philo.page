@@ -27,6 +27,8 @@ Pendant que l'Allemagne systématise l'Esprit, la France et l'Angleterre changen
 - **L'altruisme** : mot inventé par Comte ; « vivre pour autrui » — l'instinct social prime l'égoïsme.
 
 ## Le fil du mouvement : de la philosophie aux sciences humaines
+- [[C_Philosophes/Laplace|Laplace]] : le déterminisme physique et le calcul des probabilités — l 'univers pensé comme un système clos, et le principe de l 'indéterminisme (paraphrase).
+
 
 | Année | Moment | Déplacement décisif |
 |---|---|---|

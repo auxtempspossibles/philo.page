@@ -64,3 +64,4 @@
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Inconscient)*
 *Corrigée et enrichie le : 2026-10-18 (Lot M2 — Burghölzli, œuvres et postérité vérifiées)*
 *Sources : Jung, *Types psychologiques* (1921), *L'Homme et ses symboles* (1964) ; Wikipedia FR/EN ; SEP, *Carl Gustav Jung* ; correspondance Freud-Jung.*
+- **Courant** → [[06_Xxe_Siecle/Lacan/Lacan|Psychanalyse]].

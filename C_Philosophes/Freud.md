@@ -69,6 +69,7 @@
 - **Œuvre** → [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]] (la religion comme illusion, critique naturaliste du religieux).
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique (anti-)]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Courant** → [[06_Xxe_Siecle/Lacan/Lacan|Psychanalyse]].
 
 ## Concepts associés
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]]

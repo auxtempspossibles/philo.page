@@ -25,6 +25,12 @@ La réalité humaine est traversée par trois ordres qui s'entremêlent :
 
 Pour Lacan, le sujet n'est pas la cause du langage : il est son **effet**. La cure n'est donc pas une prise de conscience d'un moi souverain, mais un travail sur la structure signifiante — « la vérité a structure de fiction ». Cela explique la controverse avec la philosophie du sujet (Descartes, Husserl) et le débat avec Derrida sur la lecture de « La lettre volée » d'Edgar Poe.
 
+## Figures
+
+* [[C_Philosophes/Lacan|Jacques Lacan]] : reprise et déplacement de Freud — le symbolique, l 'imaginaire et le réel ; l 'inconscient structuré comme un langage ; l 'objet *a*.
+* [[C_Philosophes/Freud|Sigmund Freud]] : fondateur de la psychanalyse — l 'inconscient, le refoulement, l 'interprétation ; la topologie où Lacan l 'inscrit.
+* [[C_Philosophes/Jung|Carl Gustav Jung]] : l 'inconscient collectif et les archétypes — l 'autre voie, que Lacan récuse au nom de l 'histoire du sujet.
+
 ## Débats et postérité
 
 - **Rupture de 1963** : « excommunication » de la Société psychanalytique de Paris ; il fonde en 1964 l'École freudienne de Paris, dissoute en 1980.

@@ -46,6 +46,10 @@
 - **Période** → [[A_Grege_Traditions/Japonaise/periode|Tradition Japonaise]].
 - **Courant** → École de Kyoto.
 
+## Concepts associés
+
+- **la philosophie du climat et le milieu naturel** → [[E_Concepts/Nature/Nature|Nature]].
+
 ## Notes personnelles
 - La **double structure** de *ningen* est un outil remarquable pour penser ce que les éthiques occidentales peinent à articuler : comment l'individu et la communauté **s'engendrent mutuellement** au lieu de s'opposer. À rapprocher de [[C_Philosophes/Heidegger|Heidegger]] (Mitsein) mais aussi de [[C_Philosophes/Simondon|Simondon]] (l'individuation comme processus relationnel) — convergences non documentées, à creuser.
 - *Fudo* est le texte le plus discutable : la typologie climatique (mousson/désert/pâture) a des accents essentialistes gênants. Mais la **méthode** (le milieu comme structure de l'existence, pas comme cause) reste féconde — c'est une phénoménologie de l'environnement avant l'heure.

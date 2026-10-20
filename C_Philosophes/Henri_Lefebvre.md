@@ -65,3 +65,4 @@
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Espace)*
 *Corrigée et enrichie le : 2026-10-18 (Lot M2 — dates et lieux vérifiés, influences et concepts corrigés)*
 *Sources : Lefebvre, *Le Droit à la ville* (1968), *La Production de l'espace* (1974) ; Wikipedia FR ; BnF ; Harvey, *The Condition of Postmodernity* (1989).*
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]].

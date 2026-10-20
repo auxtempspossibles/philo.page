@@ -45,6 +45,7 @@ Le symbolisme émerge vers 1880-1890 en réaction au naturalisme et au positivis
 ## Figures et influences
 
 - **Précurseurs** : Baudelaire (correspondances), Poe (esthétique de l'effet), Nerval (rêve, mystère)
+- [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] : « le cygne et le vivant », l 'idéalisme de l 'inconnue — la théorie baudelairienne des correspondances vient de lui.
 - **Influencés** : Apollinaire (surréalisme, « surmodernisme »), les surréalistes (Rimbaud comme père spirituel), la poésie moderne
 - **Liens avec d'autres courants** : Décadentisme, Parnasse, Symbolisme → Surrealisme, Existentialisme (l'angoisse du vide)
 

@@ -43,6 +43,10 @@
 - **Période** → [[A_Grege_Traditions/Japonaise/periode|Tradition Japonaise]] · [[A_Grege_Traditions/Indienne/periode|Tradition indienne]] (la source bouddhique).
 - **Courant** → Zen bouddhique (Soto).
 
+## Concepts associés
+
+- **le temps « actualisé » et le corps-esprit** → [[E_Concepts/Temps/Temps|Temps]].
+
 ## Notes personnelles
 - Le **Shobogenzo** est d'une difficulté extrême : japonais archaïque, jeux de mots sino-japonais, ruptures de logique délibérées. C'est pourtant **le premier grand texte philosophique écrit en japonais** (et non en kanbun).
 - L'idée la plus vertigineuse : **l'impermanence est la nature de Bouddha**. Toute la métaphysique bouddhique de l'éveil comme sortie du devenir est renversée — l'éveil est l'assomption du devenir.

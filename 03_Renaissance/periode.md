@@ -41,7 +41,7 @@ Avec l'effritement de l'autorité pontificale (Grand Schisme, Réforme) et l'ém
 |---|---|---|
 | **Nicolas Machiavel** | *Le Prince* (1513) | La politique obéit à ses propres lois (la « verità effettuale della cosa »), distinctes de la morale chrétienne. |
 | [[C_Philosophes/Jean_Bodin|Jean Bodin]] | *Les Six Livres de la République* (1576) | Théorie de la souveraineté ; absolutisme monarchique tempéré. |
-| **Thomas More** | *Utopie* (1516) | Fiction d'une île idéale — critique indirecte de l'Europe. |
+| **Thomas More** | [C_Philosophes/Thomas_More.md](../C_Philosophes/Thomas_More) | *Utopie* (1516) | Fiction d'une île idéale — critique indirecte de l'Europe. |
 | **Althusius** | *Politica methodice digesta* (1603) | Contre-pouvoir, fédéralisme. |
 
 > ⚠️ Machiavel est mal lu quand on le réduit à un « Prince fourbe » : il est un **observateur lucide** de la *raison d'État*, et un républicain dans ses *Discours sur Tite-Live*.

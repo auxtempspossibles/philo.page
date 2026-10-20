@@ -45,7 +45,7 @@ n'a plus rien à vérifier (paraphrase).
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
-- Penseurs : [[C_Philosophes/Jean_Baudrillard|Baudrillard]] · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Platon|Platon]]
+- Penseurs : [[C_Philosophes/Jean_Baudrillard|Baudrillard]] · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Guy_Debord|Guy Debord]]
 - Œuvre : [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]]
 - Concepts : [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Symbole/Symbole|Symbole]]
 

@@ -17,6 +17,7 @@ Comment repenser la relation de l'humain à la nature (et aux non-humains) à l'
 - (Arrière-plan) [[C_Philosophes/Heidegger|Martin Heidegger]] : la technique comme « Gestell » — le « cadre » qui met en réserve tout étant, y compris la nature ; habiter la Terre plutôt que l'exploiter.
 - (Anticipation) [[C_Philosophes/Karl_Marx|Karl Marx]] : la **fracture métabolique** entre l'humain et la nature, et la question de l'exploitation des ressources.
 - (Anticipation) [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] : le **monde commun** comme ce qui relie les humains entre eux et au monde.
+- [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] : la production de l 'espace (1939-1940) et la *révolution urbaine* — l 'espace comme produit et comme instrument de domination ; le droit à la ville.
 
 ## Débats internes
 

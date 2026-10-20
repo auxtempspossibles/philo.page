@@ -26,6 +26,7 @@ Le projet central est la clarification : la philosophie doit être une activité
 
 * [[C_Philosophes/Russell|Russell]] : *Mystère de la philosophie*, logique, théorie des descriptions.
 * [[C_Philosophes/Wittgenstein|Wittgenstein]] : *Tractatus*, *Investigations philosophiques*, limites du langage.
+* [[C_Philosophes/Kuhn|Thomas Kuhn]] : *Structure des révolutions scientifiques* (1962) — les paradigmes et les crises ; la philosophie des sciences au contact de l 'histoire.
 
 ## Héritage
 

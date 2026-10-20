@@ -42,7 +42,7 @@ scolastiques.
 
 - Concepts : [[E_Concepts/Observation/Observation\|Observation]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
 - Œuvres : [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]] · [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]]
-- Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Francis_Bacon\|Francis Bacon]] · [[C_Philosophes/Aristote\|Aristote]]
+- Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Francis_Bacon\|Francis Bacon]] · [[C_Philosophes/Aristote\|Aristote]] · [[C_Philosophes/Lachelier|Lachelier]]
 - Disciplines : [[B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
 
 ---

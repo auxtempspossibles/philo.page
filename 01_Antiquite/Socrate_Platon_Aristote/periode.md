@@ -18,6 +18,7 @@
 | **Socrate** (v. 470–399) | [C_Philosophes/Socrate.md](../../C_Philosophes/Socrate) | Méthode maïeutique, « je sais que je ne sais rien », éthique de l'examen |
 | **Platon** (v. 428–347) | [C_Philosophes/Platon.md](../../C_Philosophes/Platon) | Théorie des Formes, mythe de la Caverne, l'Académie (v. 387) |
 | **Aristote** (384–322) | [C_Philosophes/Aristote.md](../../C_Philosophes/Aristote) | Logique formelle, substance (matière/forme), éthique du juste milieu, le Lycée |
+| **Xénophon** (v. 430–355) | [C_Philosophes/Xenophon.md](../../C_Philosophes/Xenophon) | Témoin de Socrate (*Mémorables*, *Apologie*) ; le portrait le plus « conventional » du maître |
 
 ## Enchaînement interne (maître → disciple)
 

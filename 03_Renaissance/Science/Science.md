@@ -28,6 +28,7 @@ Le projet central est la rupture avec l'autorité : voir, mesurer, expérimenter
 * [[C_Philosophes/Giordano_Bruno|Giordano Bruno]] : univers infini, pluralité des mondes.
 * [[C_Philosophes/Galilee|Galilée]] : méthode expérimentale, héliocentrisme.
 * Francis Bacon : *Novum Organum*, induction.
+* [[C_Philosophes/Isaac_Newton|Isaac Newton]] : *Principia mathematica* (1687) — les lois du mouvement et l 'attraction universelle ; la méthode de l 'analyse.
 
 ## Héritage
 
