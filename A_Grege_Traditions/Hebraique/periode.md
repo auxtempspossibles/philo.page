@@ -56,6 +56,12 @@ La question structurante est double :
 
 ## Figures fichées dans ce dépôt
 
+- [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon d'Alexandrie]] (c. 20 av. – c. 50 apr.
+  J.-C.) — l'allégorisation grecque de la Torah, le Logos divin, la montée de l'âme et les
+  Thérapeutes ; le premier philosophe juif de langue grecque.
+- [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide]] (1138-1204) — le *Guide des égarés* : la
+  conciliation de la raison et de la révélation, la théologie négative, la double lecture du texte
+  et la contemplation comme fin de l'intellect.
 - [[C_Philosophes/Buber|Martin Buber]] (1878-1965) — la philosophie du dialogue (*Je et Tu*), les
   récits hassidiques, l'*entre* (Zwischen) comme lieu de l'humain.
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] (1906-1995) — l'éthique comme philosophie première, le

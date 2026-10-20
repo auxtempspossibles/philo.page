@@ -112,6 +112,7 @@
 - **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] — les Formes séparées ne peuvent servir de cause efficiente : l'objection d'Aristote.
 - **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — le refus de s'évader du *Criton* comme fondement de l'exemplarité.
 - **Simulacre** → [[E_Concepts/Simulacre/Simulacre|Simulacre]] — la division de l'image en icône et simulacre dans le *Sophiste*.
+- **la montée de l 'âme et les Formes, lues dans la Torah** → [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon_Alexandrie.md]].
 
 
 ## Notes personnelles

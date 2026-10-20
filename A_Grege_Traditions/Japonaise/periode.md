@@ -15,8 +15,8 @@ La philosophie japonaise se construit largement par importation et réappropriat
 
 ## Figures fichées dans ce dépôt
 
-- [[C_Philosophes/Dogen|Dogen]] — fondateur du zen Soto au Japon, *shikantaza* (méditation « seulement s'asseoir »), traité du *Shobogenzo*.
-- [[C_Philosophes/Watsuji|Watsuji Tetsuro]] — école de Kyoto, éthique des relations (*ningen*), critique de l'individualisme occidental, climatologie philosophique (*fudo*).
+- [[A_Grege_Traditions/Japonaise/Dogen|Dogen]] — fondateur du zen Soto au Japon, *shikantaza* (méditation « seulement s'asseoir »), traité du *Shobogenzo*.
+- [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji Tetsuro]] — école de Kyoto, éthique des relations (*ningen*), critique de l'individualisme occidental, climatologie philosophique (*fudo*).
 
 ## Concepts clés
 

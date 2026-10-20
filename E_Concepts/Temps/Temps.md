@@ -50,7 +50,7 @@ Heidegger, dans *Être et Temps*, fait du **temps** la structure même de l'exis
 - **Dōgen** — le temps n 'est pas un container où l 'on place des événements : il est « actualisé » par le corps et l 'esprit, et chaque moment est le temps d 'une possibilité qui s 'accomplit (paraphrase).
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Bergson|Bergson]] · [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Husserl|Husserl]] · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Isaac_Newton|Newton]] · [[C_Philosophes/Dogen|Dōgen]]
+- Penseurs : [[C_Philosophes/Bergson|Bergson]] · [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Husserl|Husserl]] · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Isaac_Newton|Newton]] · [[A_Grege_Traditions/Japonaise/Dogen|Dōgen]]
 - Concepts : [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Memoire/Memoire|Mémoire]] · [[E_Concepts/Mort/Mort|Mort]] · [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] · [[E_Concepts/Travail/Travail|Travail]]
 - Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]] · [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Confessions]]
 

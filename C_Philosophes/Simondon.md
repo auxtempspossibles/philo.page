@@ -88,6 +88,7 @@
 - **Concepts à créer** : `Individuation`, `Milieu_associé`, `Transduction` — Simondon en est l'auteur de référence ; ils rejoindront ce hub.
 - **Penseurs à créer** : **Deleuze** (réception : *Logique du sens*, l'individuation sans individu). Filiation posée : [[C_Philosophes/Bergson|Bergson]] (durée, virtualité, élan vital) — K1.
 - **Gammes techniques** : la notion de **gamme** (outil → machine → automate → réseau → modèle) est l'armature de la fiche [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] ; elle relie directement `07_Contemporain/IA_Transhumanisme`.
+- **l 'individuation et le milieu, prolongement de la philosophie du climat** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
 - **Merleau-Ponty** : ajouter dans sa fiche une ligne `- **Continuité · Gilbert Simondon** → le milieu associé prolonge le corps propre comme milieu` (asymétrie penseur↔penseur assumée — ne pas forcer).
 - **Stiegler** : le hub `F_Auteurs_Contemporains` — le retour penseur↔penseur est posé dans les deux fiches (l'influence de Simondon sur Stiegler est documentée).
 

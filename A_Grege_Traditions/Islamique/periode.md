@@ -34,6 +34,10 @@ la philosophie islamique ne meurt pas : elle se **déplace** — vers l'illumina
 - **Philosophie persane post-ghazalienne** — Mīr Dāmād, puis **Mullā Ṣadrā** (XVIIᵉ
   siècle) : l'existence comme acte pluriel et graduel (*wujud*), synthèse kalām /
   ishrāq / aristotélisme qui organise encore l'école philosophique d'Ispahan.
+- **Philosophie de l 'histoire et de la cité** — **Ibn Khaldoun** (XIVᵉ siècle) : la
+  « science nouvelle » de l 'histoire, l 'ʿasabiyya et le cycle des dynasties, la
+  sociologie du travail et de la guerre. La tradition ne se contente plus de
+  commenter le Coran : elle pense l 'histoire et l 'État comme objets propres.
 
 ## Figures fichées dans ce dépôt
 
@@ -44,6 +48,9 @@ la philosophie islamique ne meurt pas : elle se **déplace** — vers l'illumina
   lecture démonstrative des textes révélés (le pôle rationaliste de la tradition islamique).
 - [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]] — l'Être nécessaire et
   l'émanation néoplatonicienne, matrice de toute la métaphysique islamique postérieure.
+- [[A_Grege_Traditions/Islamique/Ibn_Khaldoun|Ibn Khaldoun]] (1332-1406) — la *Muqaddima* :
+  l'histoire comme science autonome, l 'ʿasabiyya et le cycle des dynasties, la
+  sociologie du travail et de la guerre.
 
 ## Concepts clés
 

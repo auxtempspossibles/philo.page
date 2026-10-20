@@ -84,6 +84,7 @@
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — le retour éternel : l'instant ne passe pas, il revient.
 - **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — le perspectivisme : « Il n'y a pas de faits, seulement des interprétations » (*Par-delà bien et mal*, 1886).
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — la mort du premier moteur et la fin de l'ordre hiérarchique des valeurs.
+- **la philosophie du climat, lue contre l 'avatar du temps présent** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
 
 ## Notes personnelles
 - La sœur de Nietzsche, **Elisabeth Förster-Nietzsche**, a manipulé les manuscrits posthumes (notamment *La Volonté de Puissance*) pour les adapter à son antisémitisme et à l'idéologie nationaliste. Nietzsche lui-même était violemment hostile à l'antisémitisme de son époque.

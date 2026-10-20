@@ -85,6 +85,8 @@
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — l'être-pour-la-mort : la mort comme possibilité suprême.
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la temporalité comme sens du souci.
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] — le comprendre et l'éclosion déplacent l'accent de la visée sur l'ouverture.
+- **le « climat » et l 'être-au-monde, interlocuteur et critique de Watsuji** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
+- **la question du temps et de l 'être, telle que Dōgen la reprend et la déplace** → [[A_Grege_Traditions/Japonaise/Dogen|Dogen.md]].
 
 
 ## Œuvres associées

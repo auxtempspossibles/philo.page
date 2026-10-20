@@ -70,6 +70,7 @@
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — le premier principe d'Aristote identifié au Dieu des Écritures, au fondement des « cinq voies ».
 - **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]] — l'adversaire du réalisme *ante rem* dans la querelle des universaux.
 - **Juste milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] — les vertus théologiques n'ont pas de milieu (Summa theologiae, I-II q. 63 a. 3).
+- **la scolastique : même exigence d 'articulation entre foi et raison** → [[A_Grege_Traditions/Hebraique/Maimonide|Maimonide.md]].
 - **Continuité · Jean Duns Scot** → successeur et critique : dispute sur la primauté de la volonté ou de l'intellect, sur l'univocité de l'être
 - **Opposition · [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]]** → opposition radicale (nominalisme vs réalisme thomiste) ; fracture du Moyen Âge tardif sur la foi et la raison
 - **Influence · [[C_Philosophes/Descartes|Descartes]]** → reprend certaines distinctions (substance, causalité), tout en rompant avec la scolastique thomiste

@@ -55,7 +55,7 @@ la rejouant autrement.
 
 Le bouddhisme quitte l'Inde pour devenir la **première philosophie asiatique** : Chine (chan),
 Japon (zen — voir [[A_Grege_Traditions/Japonaise/periode|Tradition Japonaise]]) —
-[[C_Philosophes/Dogen|Dogen]] est l'un de ses sommets ; le jaïnisme survit comme minorité
+[[A_Grege_Traditions/Japonaise/Dogen|Dogen]] est l'un de ses sommets ; le jaïnisme survit comme minorité
 rigoureuse qui a transmis l'ahimsa ; l'Advaita domine la philosophie indienne classique et
  nourrit la réception moderne (Vivekananda, la pensée de Gandhi). La réception occidentale est
 massive et en grande partie **maladroite** : Schopenhauer (qui lit les Upanishads et y voit
