@@ -77,6 +77,7 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme possibilité angoissante et comme choix incessant.
 - **Vérite** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité comme subjectivité : celle que le sujet peut exister.
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort comme possibilité la plus propre, à assumer dans l'existence (écho de *Maladie mortelle*).
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — l'instant comme catégorie de l'éternité ; le « temps perdu » de « Rotation des récoltes » (1843).
 
 ## Notes personnelles
 - Kierkegaard est le penseur de l'**existence singulière** : toute sa critique de Hegel tient dans l'idée qu'un système ne peut pas vivre à ma place.

@@ -76,6 +76,7 @@
 - **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]]
 - **Matière** → [[E_Concepts/Matiere/Matiere|Matière]] — le matérialisme historique : l'infrastructure économique.
 - **Travail** → [[E_Concepts/Travail/Travail|Travail]] — le travail comme essence de l'homme et moteur de l'histoire.
+- **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — la conscience n'est jamais séparée du social : *Thèses sur Feuerbach* (1845), thèse IV.
 
 
 
