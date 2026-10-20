@@ -80,11 +80,11 @@ python3 scripts/verify_links.py --bidirectional 07_Contemporain   # retours, apr
 ⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
 relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.
 
-## État de qualité (checklist A7 — 2026-10-18)
+## État de qualité (checklist A7 — 2026-10-19)
 
 | Critère | État |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 331 fichiers, 4162 liens |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 339 fichiers, 4330 liens |
 | Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
 | Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
@@ -92,6 +92,8 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 | 12 concepts noyaux ≥ 45 lignes | ✅ (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia) |
 | Penseurs < 50 lignes | ✅ 0 penseur sous seuil |
 | Concepts sous seuil | ⚠️ 55 (les plus cités d'abord : Moteur_immobile, Maieutique, Intellectualisme_moral, Examen_de_vie, Question_socratique, Socratisme, Conscience, Temps) |
+| Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles, 102 l.) |
+| Stoïciens impériaux | ✅ `Epictete` 85 l. · `Seneque` 93 l. · `Marc_Aurele` 87 l. + 4 œuvres (70-73 l.) |
 | Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
 
-> Prochaine cible : les 8 concepts les plus cités sous 45 l. Détail dans [PLAN](./PLAN) §11.1 et [GOAL](./GOAL).
+> Prochaine cible : les 8 concepts les plus cités sous 45 l. Détail dans [PLAN](./PLAN) §12 et [GOAL](./GOAL).
