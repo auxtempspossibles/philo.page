@@ -34,6 +34,7 @@ vocabulaire, la blague) la norme en vient à passer pour un ordre des choses (pa
 - Courant : [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]]
 - Penseurs : [[C_Philosophes/Judith_Butler|Judith Butler]]
 - Concepts : [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]]
+- Œuvres : [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe]]
 
 ---
 *Enrichie le : 2026-10-20 (P13 — 24 → 35 l. ; la distinction norme/fait et la reformulation de la question queer sont présentées comme reconstitutions d'après la fiche de Butler du corpus.)*

@@ -28,6 +28,7 @@
 - Courant : [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]]
 - Penseur : [[C_Philosophes/Judith_Butler|Judith Butler]] (croisement théorie queer / critique sociale)
 - Concepts : [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]]
+- Œuvres : [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe]]
 
 ---
 *Créée le : 2026-10-08*

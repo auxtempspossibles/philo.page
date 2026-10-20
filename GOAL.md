@@ -64,6 +64,19 @@
 **Métriques :** **339 fichiers · 4675 liens · 0 cassé · 0 fuite `wiki/`** — `depth_metrics.py` :
 **TOTAL sous seuil : 0** (0 penseur, 0 œuvre, 0 concept). Détail : [PLAN](./PLAN) §15.
 
+## 🧱 Session Q1→Q4 — la structure du coffre (2026-10-20)
+
+| Lot | Objet | Résultat |
+|---|---|---|
+| **Q1** ✅ | Couche œuvres : création | 7 fiches d 'œuvres créées (Métaphysique, Apologie, Criton, Encyclopédie, Essais, Cinquième Méditation, De l 'âme) + 42 liens de maillage |
+| **Q2** ✅ | Couche œuvres : maillage | 11 œuvres canoniques ancrées (30 liens justifiés) ; 4 mentions ajoutées ; 3 œuvres rééquilibrées |
+| **Q3** ✅ | Index | 19 → 2 penseurs invisibles depuis les pages de période ; 16 → 9 penseurs à ≤ 2 liens ; 2 micro-dettes soldées |
+| **Q4** ✅ | Traditions | Philon, Maïmonide, Ibn Khaldoun créés ; Dōgen et Watsuji rattachés à leur tradition |
+
+**Métriques :** 349 fichiers · **4 933 liens** · 0 cassé · 0 fuite `wiki/` · `depth_metrics.py` :
+**TOTAL sous seuil 0**. Concepts reliés à une œuvre : **71/99**. Œuvres à ≤ 2 liens : **0**.
+Fiches de penseur : **152**. Détail : [PLAN](./PLAN) §16.
+
 ## 🎯 Objectif
 
 **Rendre fiable et profond ce qui est le plus lu** : les hubs penseurs les plus cités, les œuvres
@@ -103,7 +116,7 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 
 ## 📊 État final (2026-10-20)
 
-- **339 fichiers** · **4675 liens** · **0 cassé** · **0 fuite `wiki/`**
+- **349 fichiers** · **4 933 liens** · **0 cassé** · **0 fuite `wiki/`**
 - **Bidirectionnalité :** z dette (hors `Shankara→Plotin`, voulue)
 - `depth_metrics.py` : **0 item sous seuil** (contre 113 au départ) — penseurs **0**, œuvres **0**,
   concepts **0**

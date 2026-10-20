@@ -84,7 +84,7 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 
 | Critère | État |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 339 fichiers, 4675 liens |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 349 fichiers, 4 933 liens |
 | Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
 | Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
@@ -96,4 +96,4 @@ relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Ob
 | Stoïciens impériaux | ✅ `Epictete` 85 l. · `Seneque` 93 l. · `Marc_Aurele` 87 l. + 4 œuvres (70-73 l.) |
 | Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
 
-> Plus aucun item sous le seuil de profondeur. Pistes suivantes, qualitatives : A5 (liens concept→enseignement), A6 (publication), A7 (checklist de validation). Détail dans [PLAN](./PLAN) §15 et [GOAL](./GOAL).
+> Plus aucun item sous le seuil de profondeur (série P1→P21) ni sous la dette de structure (série Q1→Q4 : couche œuvres, index des périodes, traditions). Reste ouvert : 116 fiches de penseur sur 152 sans œuvre liée. Détail dans [PLAN](./PLAN) §15-§16 et [GOAL](./GOAL).

@@ -3,6 +3,17 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-10-20** — **Session Q1→Q4 : la structure du coffre est réparée.**
+> Quatre lots, un commit chacun : **Q1** création de 7 fiches d 'œuvres manquantes (Métaphysique
+> d 'Aristote, Apologie de Socrate, Criton, Encyclopédie, Essais, Cinquième Méditation, De l 'âme)
+> + maillage ; **Q2** ancrage des 11 œuvres canoniques à ≤ 2 liens ; **Q3** index des pages de
+> période (19 → 2 penseurs invisibles) et 2 micro-dettes ; **Q4** traditions (Philon, Maïmonide,
+> Ibn Khaldoun créés ; Dōgen et Watsuji rattachés à la tradition japonaise).
+> **Résultat** : 37 fiches d 'œuvres, 71/99 concepts reliés à une œuvre (20 % → 72 %), 0 œuvre
+> à ≤ 2 liens, 152 fiches de penseur, 4 933 liens, 0 cassé. **Détail** : [PLAN](./PLAN) §16.
+> **Reste ouvert** : 116 fiches de penseur sur 152 n 'ont aucune œuvre liée (limite structurelle :
+> 37 œuvres pour 152 penseurs) ; 5 figures de tradition à ≤ 2 liens.
+>
 > Dernière mise à jour : **2026-10-20** — **Session P9→P21 : la file des concepts sous seuil est vidée. 37 → 0.**
 > Treize lots (P9→P21), 37 concepts remis au niveau de profondeur, du plus cité au moins cité :
 > `Theorie_des_Formes` 81 l. · `Ignorance_socratique` 60 · `Moteur_immobile` 60 · `Scolastique` 61 ·

@@ -4,7 +4,7 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-20** · état vérifié sur le disque (`verify_links.py` : 339 fichiers, 4530 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+> Maj : **2026-10-20** · état vérifié sur le disque (`verify_links.py` : 349 fichiers, 4 933 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
 >
 > **▶ Session P1→P8 exécutée le 2026-10-20 (voir §13) :** 18 concepts remis au niveau de profondeur, une œuvre complétée ;
 > **55 → 37 concepts sous seuil**.
@@ -18,7 +18,7 @@
 - **138 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18 ;
   `Epictete`, `Seneque`, `Marc_Aurele` créées le 2026-10-19). `E_Concepts/` **99** · `D_Oeuvres/` **30** ·
   `B_Disciplines/` 10 · `F_Auteurs_Contemporains/` **7** · traditions : **toutes** ont leur `periode.md`.
-  Verify : **339 fichiers, 4530 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
+  Verify : **349 fichiers, 4 933 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
   (hors `Shankara→Plotin`, voulue).
 - **Session P1→P8 — concepts sous seuil (2026-10-20)** : 18 concepts remis au niveau de profondeur
   (`Angoissee` 75 l., `Conscience` 66, `Temps` 57, `Mort` 55, `Examen_de_vie` 56, `Beauté/Esthétique` 54,
@@ -636,3 +636,54 @@ paraphrase, toute réciproque posée dans le même commit.
 - **Reste ouvert** : les seuils de profondeur ne sont plus une dette ; les pistes qui restent sont
   désormais **qualitatives** (A5 : liens concept→enseignement ; A6 : publication ; A7 : checklist
   de validation publique) et une relecture croisée des fiches de courant.
+
+## 16. SESSION Q1→Q4 — la structure du coffre (2026-10-20)
+
+**Départ :** la série P1→P21 avait soldé la dette de profondeur (`depth_metrics.py` : 0 sous
+seuil), mais l 'analyse de graphe montrait que le coffre avait une **autre** dette, structurelle :
+la couche « œuvres » et l 'index étaient squelettiques.
+
+| Mesure (2026-10-20) | Avant Q | Après Q |
+|---|---|---|
+| Fiches d 'œuvres | 30 | **37** |
+| Concepts reliés à au moins une œuvre | 20 / 99 (20 %) | **71 / 99 (72 %)** |
+| Penseurs sans lien entrant depuis une page de période | 19 | **2** (Dōgen et Watsuji, désormais dans leur tradition) |
+| Penseurs à ≤ 2 liens entrants | 16 | **9** (dont 5 figures de tradition à faible densité) |
+| Œuvres canoniques à ≤ 2 liens entrants | 11 | **0** |
+| Fiches de penseur (toutes traditions) | 138 | **152** (136 + 16) |
+| Liens / fichiers (périmètre du coffre) | 4 675 liens / 339 fichiers | **4 933 liens / 349 fichiers** |
+
+### 16.1 Les quatre lots
+
+| Lot | Objet | Contenu |
+|---|---|---|
+| **Q1** | Couche œuvres — création | 7 fiches d 'œuvres pour les textes les plus cités du corpus : `Metaphysique_Aristote` (80 l.), `Apologie_Socrate` (78 l.), `Essais_Montaigne` (76 l.), `Cinquieme_Meditation_Descartes` (73 l.), `Criton_Platon` (71 l.), `Encyclopedie_Diderot` (71 l.), `De_Anima_Aristote` (70 l.) — plus le maillage : 7 tableaux « Œuvres majeures » convertis en liens, 5 lignes ajoutées (Socrate, Thomas d 'Aquin, Descartes), 30 liens concept → œuvre, 3 réciproques |
+| **Q2** | Couche œuvres — maillage | Les 11 œuvres canoniques à ≤ 2 liens sont ancrées par les fiches qui les citent (30 liens, chacun justifié par une mention réelle dans la fiche cible) ; 4 mentions justifiées ajoutées là où l 'auteur était absent (Beauvoir, Simondon, Debord) ; rééquilibrage de profondeur de 3 œuvres et de la Matière |
+| **Q3** | Index | 19 penseurs invisibles → 2 : figures inscrites dans les pages de période (Xénophon, Bruni, Budé, La Ramée, Pomponazzi, Newton, Poe, Lacan, Freud, Jung, Kuhn, Proust, Laplace, Debord, Stiegler, Lefebvre), 3 lignes de tableau complétées, 14 liens d 'ancrage concept → penseur, les 2 micro-dettes soldées (Mystere → Plotin, Libre arbitre → Pomponazzi), 13 réciproques |
+| **Q4** | Traditions | 3 fiches créées (Philon d 'Alexandrie, Maïmonide, Ibn Khaldoun) ; Dōgen et Watsuji déplacés vers `A_Grege_Traditions/Japonaise/` (5 liens entrants corrigés) ; pages Hébraïque, Islamique et Japonaise mises à jour ; 10 réciproques |
+
+### 16.2 Ce que la série a appris
+
+- **Le seuil de profondeur est un movable, pas un plancher** : ajouter des liens fait remonter
+  la catégorie d 'une fiche (45 l. au-delà de 8 citations, 30 l. en deçà). Six fiches ont dû
+  être complétées une seconde fois (Simulacre, Anthropocène, Communs, Matière, De l 'âme,
+  Organon, Éthique à Nicomède, Généalogie de la morale, Structure des révolutions
+  scientifiques, Modernité liquide).
+- **L 'index était un trou plus grave que la profondeur** : une page de période est la porte
+  d 'entrée du coffre, et 19 penseurs y étaient invisibles.
+- **Les traditions sont une question de classement autant que de contenu** : Dōgen et Watsuji
+  étaient des « philosophes occidentaux » du point de vue du dossier. Leur déplacement, avec
+  correction de tous les liens entrants, a rendu la page japonaise cohérente.
+- **La vérification des liens a un coût réel** : chaque lot a produit des liens cassés
+  (noms de fichiers inexistants, cibles absentes) et des réciproques manquantes — d 'où le
+  contrôle systématique avant chaque commit.
+
+### 16.3 Reste ouvert
+
+- **116 fiches de penseur sur 152 n 'ont toujours aucune œuvre liée** : c 'est la limite
+  structurelle d 'un corpus de 37 œuvres pour 152 penseurs. Le rattrapage suppose des
+  fiches d 'œuvres, pas du maillage — c 'est le chantier suivant, s 'il y en a un.
+- 5 figures de tradition (Confucius, Han Feizi, Mahavira, Nezahualcoyotl, Mogobe Ramose)
+  restent à ≤ 2 liens entrants : elles gagneraient à être liées à leur page de tradition et
+  à un concept.
+- L 'asymétrie `Shankara→Plotin` reste la seule réciproque manquante — voulue.
