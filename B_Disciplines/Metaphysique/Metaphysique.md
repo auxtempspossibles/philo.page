@@ -10,6 +10,39 @@ Qu'est-ce qui existe réellement, au-delà de l'apparence ? Qu'est-ce que l'êtr
 seulement les choses qui sont ? Pourquoi y a-t-il quelque chose plutôt que rien, et comment les êtres
 sont-ils reliés par la cause et la fin ?
 
+## L'ontologie : l'étant en tant qu'étant
+
+L'ontologie est le noyau de la métaphysique : non l'étude de tel ou tel étant — l'âme, le monde,
+Dieu — mais de l'**étant en tant qu'étant** (*on hê on*), de ses sens et de ses structures les plus
+générales : substance, relation, existence, unité, modalité. C'est pourquoi la métaphysique
+« générale » se distingue des métaphysiques « spéciales » que sont la théologie naturelle, la
+cosmologie et la psychologie rationnelle.
+
+- [[C_Philosophes/Aristote|Aristote]] — la « philosophie première » est la science de l'être en
+  tant qu'être et de ses principes ; l'être se dit en plusieurs sens — les catégories, la puissance
+  et l'acte, l'être par accident, l'être comme vrai — et la substance (*ousia*) en est le sens
+  premier (*Métaphysique*, Γ, Δ, Θ et Z). L'ontologie naît de cette enquête sur les sens de l'être,
+  non d'un catalogue des choses.
+- **Le mot et la discipline** — *ontologia* apparaît au début du XVIIe siècle (Lorhard, Goclenius) ;
+  Christian Wolff en fait une science démonstrative, *philosophia prima* placée à la tête de la
+  métaphysique, avant la théologie naturelle, la cosmologie et la psychologie rationnelle
+  (*Ontologia*, 1730).
+- [[C_Philosophes/Kant|Kant]] — l'ontologie ne peut plus être une science de l'être en soi : elle
+  devient l'analyse des concepts purs de l'entendement qui rendent l'expérience possible ; l'être
+  n'est pas un prédicat réel, et l'argument ontologique échoue, car cent thalers réels ne
+  contiennent rien de plus que cent thalers possibles (*Critique de la raison pure*, Dialectique
+  transcendantale).
+- [[C_Philosophes/Heidegger|Heidegger]] — l'**ontologie fondamentale** : l'analytique du *Dasein*
+  doit précéder toute ontologie régionale, parce que la question de l'être a été oubliée depuis
+  Platon ; la **différence ontologique** entre être et étants commande la « destruction » de
+  l'histoire de l'ontologie (*Être et temps*, § 1-8).
+- **L'ontologie analytique** — Quine : l'engagement ontologique d'une théorie se lit dans ses
+  quantificateurs — être, c'est être la valeur d'une variable (paraphrase de *On What There Is*,
+  1948) ; Carnap : les questions d'existence sont relatives à un cadre linguistique, d'où la
+  distinction entre questions internes et externes (*Empiricism, Semantics, and Ontology*, 1950).
+  Le débat méta-ontologique — naturalisme, fondement (*grounding*), ontologie sociale — prolonge
+  aujourd'hui cette querelle.
+
 ## L'Antiquité : être, Formes, substance
 
 - [[C_Philosophes/Platon|Platon]] : le vrai est ailleurs que le sensible — les **Formes/Idées**, dans le monde intelligible ; l'âme se tournant vers le Vrai (*République*, allégorie de la caverne).
@@ -45,7 +78,7 @@ sont-ils reliés par la cause et la fin ?
 ## Voir aussi
 
 - Périodes : [[01_Antiquite/Socrate_Platon_Aristote/periode]] · [[02_Moyen_Age/periode]] · [[04_Modernite/periode]] · [[06_Xxe_Siecle/periode]]
-- Concepts : [[E_Concepts/Substance_ousia/Substance_ousia]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes]] · [[E_Concepts/Teleologie/Teleologie]]
+- Concepts : [[E_Concepts/Substance_ousia/Substance_ousia]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes]] · [[E_Concepts/Teleologie/Teleologie]] · [[E_Concepts/Etre/Etre]] · [[E_Concepts/Argument_ontologique/Argument_ontologique]]
 
 ---
 *Créée le : 2026-09-12*
