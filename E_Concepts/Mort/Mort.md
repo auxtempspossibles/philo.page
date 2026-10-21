@@ -52,4 +52,16 @@ La mort est le lieu où [[E_Concepts/Angoissee/Angoissee|l'angoisse]] et [[E_Con
 - Œuvres : [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et Temps]] · [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Pensées]] · [[D_Oeuvres/Lettres_a_Lucilius_Seneque/Lettres_a_Lucilius_Seneque|Lettres à Lucilius]] · [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|les Pensées]] · [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée]]
 
 ---
+
+## Enseignement : ce que la Mort nous apprend
+
+La mort n'est pas un sujet à éviter — c'est une **companion** qui structure toute existence. Son enseignement se déploie en trois directions :
+
+1. **La mort comme libération de l'angoisse** — Épicure montre que la peur de la mort est irrationnelle : quand nous sommes, elle n'est pas ; quand elle est, nous ne sommes plus. L'enseignement épicurien est que la sagesse commence par comprendre que la mort n'est rien pour nous. Ce n'est pas un déni, c'est une libération : en cessant de craindre la fin, nous pouvons vivre pleinement le présent.
+
+2. **La mort comme authenticité** — Heidegger radicalise : la mort n'est pas un événement extérieur, c'est la possibilité la plus propre de notre existence. Savoir que je mourrai, c'est comprendre que ma vie m'appartient et ne peut être remplacée. L'enseignement heideggérien est que l'authenticité ne consiste pas à ignorer la mort, mais à l'assumer comme ce qui donne son sens à chaque choix. Une vie sans conscience de sa finitude est une vie dépossédée.
+
+3. **La mort comme apportion** — les stoïciens enseignent que la mort n'est pas une perte, mais une transformation. Sénèque et Marc Aurèle voient dans la mort une dissolution des éléments, un retour à ce dont nous étions faits. L'enseignement stoïcien est que la peur de la mort vient d'une mauvaise compréhension : nous ne sommes pas des êtres séparés du monde, mais des parties d'un tout plus grand. Mourir, c'est redevenir ce que nous étions avant de naître — non dans le néant, mais dans l'éternité du cosmos.
+
+Ces trois enseignements — libération, authenticité, apportion — transforment la mort d'une fin terrifiante en une clé pour vivre mieux.
 *Enrichie le : 2026-10-20 (P3 — 20 → 52 l. ; citations : corpus — Épicure (*tétrapharmakon*), Heidegger *Être et Temps* § 50, Sénèque *Lettres* 103, Marc Aurèle *Pensées* II.17 ; les passages non textuellement vérifiables en ligne sont signalés comme paraphrases.)*

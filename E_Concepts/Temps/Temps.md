@@ -55,4 +55,16 @@ Heidegger, dans *Être et Temps*, fait du **temps** la structure même de l'exis
 - Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]] · [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Confessions]] · [[D_Oeuvres/Leviathan_Hobbes/Leviathan_Hobbes|Léviathan]] · [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation]]
 
 ---
+
+## Enseignement : ce que le Temps nous apprend
+
+Le temps n'est pas une abstraction — c'est la **condition de toute expérience**. Son enseignement se déploie en trois directions :
+
+1. **Le temps comme structure de l'existence** — Heidegger montre que le temps n'est pas un cadre extérieur, mais la structure même de notre être. Nous ne sommes pas des êtres qui existent dans le temps ; nous sommes du temps. Notre existence est toujours projetée vers l'avenir, enracinée dans le passé, et vécue dans l'instant. L'enseignement heideggérien est que comprendre le temps, c'est comprendre ce qu'être signifie — et cette compréhension commence par la conscience de notre finitude.
+
+2. **Le temps comme durée vécue** — Bergson distingue le temps mesurable (espace temporel) du temps vécu (durée). Dans la durée, les moments ne se succèdent pas comme des points sur une ligne ; ils s'imbriquent, se mémorisent, se projettent. L'enseignement bergsonien est que la science du temps (physique, horloges) ne capture pas l'essentiel : le temps véritable est celui de la conscience, de la mémoire, de l'attente. Vivre, c'est durer.
+
+3. **Le temps comme mémoire et attente** — Augustine montre que le temps n'existe pas dans le monde, mais dans l'âme : dans la mémoire (passé), l'attention (présent) et l'attente (futur). L'enseignement augustinien est que le temps est une extension de l'âme — un « distentio animi ». Ce qui nous fait perdre le temps, ce n'est pas sa fuite, c'est notre inattention : nous vivons dans la dispersion, pas dans le présent.
+
+Ces trois enseignements — structure existentielle, durée vécue, extension de l'âme — transforment le temps d'une simple mesure en une question fondamentale sur ce que signifie vivre.
 *Enrichie le : 2026-10-20 (P2 — 35 → 58 l. ; passages non textuellement vérifiables en ligne signalés comme paraphrases ; « Rotation des récoltes » et l'instant comme catégorie de l'éternité : paraphrase de *L'Alternative* (1843).)*
