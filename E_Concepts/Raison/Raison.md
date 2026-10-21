@@ -33,6 +33,18 @@ La raison est la faculté humaine de penser, juger et raisonner. Elle se déclin
 - **Critique de la raison** — Foucault : la raison se construit par l'exclusion de la déraison ; les critiques postcoloniales et féministes montrent une raison située, pas universelle.
 - **Rationalité limitée** — Simon, Kahneman : les agents réels ne maximisent pas, ils satisfont ; la raison est bornée par le temps, l'information et les biais.
 
+
+## Enseignement : ce que la raison nous apprend
+
+La raison n'est pas un don naturel — c'est une **discipline** qui se construit. Son enseignement se déploie en trois directions :
+
+1. **La raison comme universalité** — Descartes affirme que la raison est « la chose la mieux partagée au monde ». Cet enseignement est fondamental pour les démocraties : si la raison est universelle, alors tous les citoyens ont capacité de juger, de discuter, de participer. La raison fonde l'égalité politique. Mais cette universalité est aussi un défi — elle exige que chacun conduise sa raison avec soin, sans préjugés ni passions aveugles.
+
+2. **La raison comme limite** — Kant montre que la raison dépasse toujours l'expérience et vise l'inconditionné (âme, monde, Dieu). Mais elle ne peut pas connaître ces objets. L'enseignement kantien est une humility : la raison doit reconnaître ses limites pour éviter les illusions métaphysiques. Connaître pour savoir ce qu'on ne peut pas connaître — c'est la sagesse de la critique.
+
+3. **La raison comme pouvoir** — Horkheimer et Adorno montrent que la raison calculatrice, celle qui cherche à maîtriser le monde, devient une forme de domination. L'enseignement critical est que la raison n'est jamais neutre : elle peut être au service de l'émancipation (raison communicationnelle, Habermas) ou de l'oppression (raison instrumentale, technologie sans humanité).
+
+Ces trois enseignements — universalité, humility, pouvoir — structurent le débat sur ce que signifie « penser » dans un monde où la raison est à la fois notre plus grand outil et notre plus grand risque.
 ## Pourquoi ce concept compte
 
 - **Une norme de critique** — sans raison, pas de critique des pouvoirs ; mais l'universalité de la raison est contestée par les pensées de la situation (féminisme, postcolonialisme).

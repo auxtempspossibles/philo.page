@@ -37,6 +37,18 @@ La connaissance est le rapport entre un sujet cognitif et un objet connu. Elle s
 - **Épistémologie sociale** — la connaissance dépend du témoignage, des institutions et des rapports de pouvoir ; l'injustice épistémique (Fricker) désigne le discrédit systématique de certains témoins.
 - **Connaissance et information** — à l'ère des moteurs de recherche et des IA, qu'est-ce qui distingue une information disponible d'une connaissance appropriée ?
 
+
+## Enseignement : ce que la connaissance nous apprend
+
+La connaissance n'est pas un simple fait — c'est une **structure de relation** entre un sujet et le monde. Son enseignement se déploie en trois directions :
+
+1. **La connaissance comme synthèse** — Kant résout le débat empirisme/rationalisme en montrant que toute connaissance nécessite deux éléments : l'intuition sensible (ce qui nous est donné) et les catégories de l'entendement (ce que l'esprit organise). L'enseignement kantien est que nous ne connaissons pas les choses en soi, mais les phénomènes tels qu'ils se laissent organiser par notre esprit. Cela fonde une humility épistémique : la connaissance est une co-construction, pas un miroir de la nature.
+
+2. **La connaissance comme pratique** — Ryle distingue le « savoir que » (connaissance propositionnelle) du « savoir-faire » (connaissance pratique). Un champion d'échecs ne peut pas toujours expliquer ses coups — il sait faire sans savoir que. L'enseignement ryleen est que la connaissance n'est pas seulement théorique ; elle s'incarne dans des corps, des gestes, des habitudes. Apprendre, c'est transformer ce qu'on sait en ce qu'on fait.
+
+3. **La connaissance comme affaire collective** — l'épistémologie sociale montre que savoir, c'est aussi témoigner, croire, douter ensemble. Fricker identifie l'injustice épistémique : certains êtres sont systématiquement discrédités comme sources de connaissance (parce qu'ils sont femmes, colonisés, pauvres). L'enseignement est que la connaissance n'est pas un acte solitaire — elle dépend de la justice de nos institutions et de notre capacité à écouter toutes les voix.
+
+Ces trois enseignements — synthèse, pratique, collectivité — transforment la connaissance d'un simple « avoir des informations » en une discipline de vie.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Maieutique/Maieutique]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Observation/Observation\|Observation]]

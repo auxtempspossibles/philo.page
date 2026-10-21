@@ -36,6 +36,18 @@ Le Bien est le principe suprême, source de l'être et de la connaissance. Il se
 - **Bien commun et biens premiers** — Rawls nomme « biens premiers » les conditions de toute vie bonne (libertés, revenus, estime de soi) ; la question du bien commun reste ouverte entre libéraux et républicains.
 - **Bien et valeur** — l'axiologie distingue le bien intrinsèque (ce qui vaut en soi) et le bien instrumental (ce qui vaut comme moyen) ; cette distinction structure les débats sur l'argent, l'art et la nature.
 
+
+## Enseignement : ce que le Bien nous apprend
+
+Le Bien n'est pas un objet — c'est une **boussole** pour l'action et la pensée. Son enseignement se déploie en trois directions :
+
+1. **Le Bien comme fin de l'action** — Aristote montre que tout acte vise un bien. Même le méchant agit pour un bien (ce qu'il désire). L'enseignement aristotélicien est que la question du « pourquoi » mène toujours à une finalité. Cela ne signifie pas que tout est déterminé, mais que l'action humaine est structurée par des buts. Le défi n'est pas de trouver le Bien absolu, mais de choisir les bons biens pour une vie bonne (eudaimonia).
+
+2. **Le Bien comme devoir** — Kant renverse la perspective : ce n'est pas le bien qui guide l'action, c'est le devoir. L'imperatif catégorique demande d'agir selon des maximes universalisables, indépendamment des conséquences. L'enseignement kantien est que la valeur morale réside dans l'intention, non dans le résultat. Un acte bon par hasard n'a pas de valeur morale ; seul l'acte fait par devoir en a.
+
+3. **Le Bien comme visage d'autrui** — Levinas radicalise : le Bien n'est pas un concept abstrait, c'est la rencontre avec autrui. Le visage de l'autre m'impose une responsabilité infinie, avant même que je ne choisisse. L'enseignement lévinassien est que l'éthique précède la métaphysique — le premier philosophème n'est pas « je pense », c'est « je suis responsable ».
+
+Ces trois enseignements — finalité de l'action, devoir moral, responsabilité vis-à-vis d'autrui — forment les trois grandes voies par lesquelles le Bien éclaire notre existence.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Justice/Justice\|Justice]]
