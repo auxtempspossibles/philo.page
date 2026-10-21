@@ -26,7 +26,7 @@
 
 ## Idées clés — développement
 
-- **La définition de la République** : « droit gouvernement de plusieurs ménages et de ce qui leur est commun, avec puissance souveraine » — l'État est pensé à partir de la famille, et le pouvoir est un *droit*, non une force.
+- **La définition de la République** : « droit gouvernement de plusieurs ménages et de ce qui leur est commun, avec puissance souveraine » (*Les Six Livres de la République*, I) — l'État est pensé à partir de la famille, et le pouvoir est un *droit*, non une force.
 - **Souveraineté absolue mais limitée** : le souverain n'est pas lié par ses propres lois (il peut les modifier), mais il est lié par la **loi naturelle et divine**, par les contrats qu'il a passés et par les lois fondamentales du royaume.
 - **État et gouvernement** : Bodin distingue la **forme de l'État** (monarchie, aristocratie, démocratie) et le **mode de gouvernement** — un État monarchique peut être administré démocratiquement, ce qui ouvre la voie à l'analyse des régimes mixtes.
 - **Le problème de l'obéissance** : la souveraineté exclut le droit de résistance des sujets (contre les monarchomaques) ; seule une tyrannie manifeste et la violation de la loi divine autorisent la désobéissance, et la question reste prudente.

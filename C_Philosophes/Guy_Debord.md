@@ -21,7 +21,7 @@
 | *Cette mauvaise réputation* | 1993 | Dossiers judiciaires et polémiques, ultime riposte contre ses détracteurs |
 
 ## Idées clés
-1. **Le spectacle** — Capital accumulé en images : « le spectacle est le moment où la marchandise est parvenue à l'occupation totale de la vie sociale ». Non pas un ensemble d'images mais un **rapport social** médiatisé par les images ; l'avoir s'efface derrière le **paraître**.
+1. **Le spectacle** — Capital accumulé en images : « le spectacle est le moment où la marchandise est parvenue à l'occupation totale de la vie sociale » (*La Société du spectacle*, ch. 34). Non pas un ensemble d'images mais un **rapport social** médiatisé par les images ; l'avoir s'efface derrière le **paraître**.
 2. **La séparation** — Le spectacle est l'inverse du direct : ce qui était vécu directement se retire dans une **représentation**. L'ouvrier ne produit pas il contemple ; le spectateur est séparé du produit, de l'autre, de soi.
 3. **Le détournement** — Récupérer un élément culturel (image, phrase, film) en le déplaçant dans un autre contexte pour lui imposer une portée révolutionnaire ; le spectacle s'épuise par ses propres matériaux.
 4. **La dérive** — Pratique de passage ininterrompu dans des ambiances variées : déplacement ludique et critique de l'**urbanisme** pensé comme décor spectaculaire ; le **psychogéographisme** cartographie les émotions des lieux (le terme retenu par Debord est **psychogéographie**).

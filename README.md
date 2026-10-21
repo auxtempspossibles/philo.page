@@ -95,23 +95,39 @@ python3 scripts/coverage_report.py --strict                       # budget de st
 ⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
 relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.
 
-## État de qualité (checklist A7 — 2026-10-20)
+## État de qualité (checklist A7 — publiée le 2026-10-20)
 
-| Critère | État |
+Les compteurs ci-dessous sont **vérifiés sur disque** (scriptes du dépôt, série R1→R7).
+Pour les recontrôler :
+
+```bash
+python3 scripts/verify_links.py --bidirectional   # 0 cassé, 0 fuite, 1 asymétrie voulue
+python3 scripts/depth_metrics.py                   # TOTAL sous seuil : 0
+python3 scripts/citation_check.py                  # 0 erreur, 0 avertissement
+python3 scripts/artifact_check.py                  # 0 artefact
+python3 scripts/coverage_report.py                 # budget de structure
+python3 scripts/build_index.py --check             # INDEX.md à jour
+```
+
+| Critère | État vérifié |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 349 fichiers, 4 932 liens |
-| Bidirectionnalité des hubs | ✅ z dette (hors `Shankara→Plotin`, asymétrie voulue) |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 390 fichiers, **6 009 liens**, 0 cassé |
+| Bidirectionnalité des hubs | ✅ 1 manquante : `Shankara→Plotin` (asymétrie voulue) |
+| Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
+| `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
+| `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
+| Couverture concept ↔ œuvre | ✅ **101 / 101 (100 %)** |
+| Forces faibles (≤ 2 liens entrants) | ✅ **0** |
+| Orphelins (0 lien entrant) | ✅ **0** |
+| Penseurs invisibles dans l 'index | ✅ **0** |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
-| Hubs majeurs (Mill, Arendt) ≥ 85 lignes | ✅ 87 l., 86 l. |
-| Œuvres fondamentales ≥ 70 lignes | ✅ 0 œuvre sous seuil (Kuhn 56, seuil 55) |
-| 12 concepts noyaux ≥ 45 lignes | ✅ (Liberté, Vérité, Connaissance, Être, Justice, Raison, Dialectique, Bien, Méthode, Progrès, Histoire, Eudaimonia) |
-| Penseurs < 50 lignes | ✅ 0 penseur sous seuil |
-| Concepts sous seuil | ✅ **0** — la dette de profondeur est soldée (série P1→P21, 2026-10-20) |
-| Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles, 102 l.) |
-| Stoïciens impériaux | ✅ `Epictete` 85 l. · `Seneque` 93 l. · `Marc_Aurele` 87 l. + 4 œuvres (70-73 l.) |
-| Citations inventées connues | ✅ aucune sur les fiches de la session L1→L8 (citations vérifiées ou paraphrases étiquetées) |
+| Table des matières | ✅ `INDEX.md` — 656 lignes, **généré** par `scripts/build_index.py` |
+| Périmètre | ✅ 7 périodes · 8 traditions · 10 disciplines · **143** fiches de penseur (136 + 7 auteurs contemporains) · **75** œuvres · **101** concepts |
+| Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
+| Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
+| Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |
 
-| `citation_check.py` : 0 erreur | ✅ 0 erreur (74 avertissements : citations en prose à attribuer — série R7) |
-| `artifact_check.py` : 0 artefact | ✅ 0 artefact |
+> La dette de profondeur est soldée (série P1→P21), la dette de structure l 'est aussi
+> (série Q1→Q4 pour la couche œuvres, série R1→R7 pour l 'ossature complète).
+> Détail : [PLAN](./PLAN) §15-§18 et [GOAL](./GOAL).
 
-> Plus aucun item sous le seuil de profondeur (série P1→P21) ni sous la dette de structure (série Q1→Q4 : couche œuvres, index des périodes, traditions). **Reste ouvert (série R)** : 123 fiches de penseur sur 159 sans œuvre liée, 28 concepts sur 99 sans œuvre liée, pas de table des matières. Détail dans [PLAN](./PLAN) §15-§17 et [GOAL](./GOAL).

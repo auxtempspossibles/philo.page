@@ -13,7 +13,7 @@ Le symbolisme émerge vers 1880-1890 en réaction au naturalisme et au positivis
 
 ## Thèse et idées clés
 
-- **Le signe comme porte vers l'invisible** — Le symbole n'est pas une simple métaphore ; il est une ouverture vers un au-delà du sensible. « La Nature a pour langue des mots jusqu'alors inconnus » (*Correspondances*, Baudelaire) ; Mallarmé, *Sur Edgar Poe* : « nommer un objet, c'est supprimer les trois quarts de la jouissance du poème… **suggérer, voilà le rêve**. »
+- **Le signe comme porte vers l'invisible** — Le symbole n'est pas une simple métaphore ; il est une ouverture vers un au-delà du sensible. « La Nature a pour langue des mots jusqu'alors inconnus » (*Correspondances*, Baudelaire) ; Mallarmé, *Sur Edgar Poe* : « nommer un objet, c'est supprimer les trois quarts de la jouissance du poème… **suggérer, voilà le rêve**. » (*Sur Edgar Poe*, 1876)
 - **La nuance contre la couleur** — Verlaine, *Art poétique* (1882) : « Car nous voulons / La Nuance encore / Non la couleur. »
 - **L'esthétique de l'implicite** — La beauté réside dans ce qui n'est pas dit, dans la suggestion plutôt que dans la description. Le poète est un voyant, un intermédiaire entre le visible et l'invisible.
 - **Le rêve et l'onirisme** — Le rêve n'est pas une évasion mais une forme supérieure de réalité, où se révèlent les vérités profondes de l'âme.

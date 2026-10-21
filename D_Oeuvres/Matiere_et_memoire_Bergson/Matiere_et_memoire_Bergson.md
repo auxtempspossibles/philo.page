@@ -11,7 +11,7 @@ Publié en 1896, *Matière et mémoire. Essai sur la relation du corps à l'espr
 
 ## Thèse et idées clés
 
-- **La perception est une action virtuelle** — Percevoir, ce n'est pas contempler : c'est sélectionner, dans l'ensemble des images du monde, ce qui intéresse l'action possible de mon corps. « La perception dispose de l'espace dans l'exacte proportion où l'action dispose du temps. »
+- **La perception est une action virtuelle** — Percevoir, ce n'est pas contempler : c'est sélectionner, dans l'ensemble des images du monde, ce qui intéresse l'action possible de mon corps. « La perception dispose de l'espace dans l'exacte proportion où l'action dispose du temps. » (*Matière et mémoire*, 1896)
 - **Le corps est un instrument d'action, non de représentation** — Le cerveau ne fabrique pas les souvenirs : il relie les souvenirs aux mouvements présents, il est un organe de **communication** entre mémoire et action.
 - **Deux mémoires** — La **mémoire-habitude** (mécanisme moteur, apprise par répétition, logée dans le corps) et la **mémoire-souvenir** (reconnaissance spontanée, image-souvenir), distinctes et complémentaires.
 - **Le passé se conserve en soi** — Le souvenir pur ne s'entrepose pas dans le cerveau : il **survit** à l'état virtuel ; le cerveau ne fait qu'en rendre utilisable une partie. Le passé ne cesse pas d'être, il cesse seulement d'agir.

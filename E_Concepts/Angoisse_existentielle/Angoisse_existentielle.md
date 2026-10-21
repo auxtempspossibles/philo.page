@@ -42,7 +42,7 @@ Le *Manuel* s'ouvre sur un partage qui commande tout le reste : « Parmi les cho
 
 ### Sénèque — le temps qui se perd
 
-La première des *Lettres à Lucilius* est un réquisitoire contre la dissipation : « Suis ton plan, cher Lucilius ; reprends possession de toi-même : le temps qui jusqu'ici t'était ravi, ou dérobé, ou que tu laissais perdre, recueille et ménage-le. » Le diagnostic est chiffré : « la plus grande part de la vie se passe à mal faire, une grande à ne rien faire, le tout à faire autre chose que ce qu'on devrait ». Et la conclusion est économique : « tout le reste est d'emprunt, le temps seul est notre bien ». L'inquiétude de Sénèque n'est pas métaphysique : c'est une dissipation dont on est soi-même responsable.
+La première des *Lettres à Lucilius* est un réquisitoire contre la dissipation : « Suis ton plan, cher Lucilius ; reprends possession de toi-même : le temps qui jusqu'ici t'était ravi, ou dérobé, ou que tu laissais perdre, recueille et ménage-le. » (*Lettres à Lucilius*, I) Le diagnostic est chiffré : « la plus grande part de la vie se passe à mal faire, une grande à ne rien faire, le tout à faire autre chose que ce qu'on devrait » (*Lettres à Lucilius*, I). Et la conclusion est économique : « tout le reste est d'emprunt, le temps seul est notre bien » (*Lettres à Lucilius*, I). L'inquiétude de Sénèque n'est pas métaphysique : c'est une dissipation dont on est soi-même responsable.
 
 → [[C_Philosophes/Seneque|Sénèque]] · [[D_Oeuvres/Lettres_a_Lucilius_Seneque/Lettres_a_Lucilius_Seneque|Lettres à Lucilius]]
 

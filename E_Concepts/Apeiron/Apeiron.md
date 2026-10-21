@@ -19,7 +19,7 @@ Sa réponse à la question de l'[[E_Concepts/Arche/Arche|archè]] rompt avec ses
 
 C'est dans le témoignage de Simplicius (DK 12 A 9 / B 1) que se lit la phrase la plus célèbre :
 
-> « ... d'où les choses naissent, là aussi elles disparaissent, selon la nécessité ; car elles se paient l'une à l'autre châtiment et réparation de leur injustice, selon l'ordre du temps. »
+> « ... d'où les choses naissent, là aussi elles disparaissent, selon la nécessité ; car elles se paient l'une à l'autre châtiment et réparation de leur injustice, selon l'ordre du temps. » (Anaximandre, fr. 4)
 
 - Les **contraires** (chaud et froid, sec et humide) se font **injustice** en empiétant l'un sur l'autre, et se paient mutuellement la réparation dans le temps : la nature a une **justice** (*dikè*) et une **mesure**.
 - C'est le premier énoncé d'une **loi** immanente au cosmos : ni caprice divin, ni chaos, mais un ordre qui se rétablit. Il ouvre directement sur [[C_Philosophes/Heraclite|Héraclite]] : « le soleil ne dépassera pas ses mesures » (*DK 22 B 94*) — la même *dikè* comme gardienne des limites.

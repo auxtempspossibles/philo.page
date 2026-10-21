@@ -41,8 +41,7 @@ la justice (utilitarisme et maximalisation) et les conceptions de l 'égalité.
 > Sur le principe de différence, et l 'utilité des plus défavorisés — deuxième
   partie (paraphrase)
 >
-> Sur le voile d 'ignorance et l 'impartialité de la sélection des principes —
-  troisième partie (paraphrase)
+> Sur le voile d 'ignorance et l 'impartialité de la sélection des principes — troisième partie (paraphrase)
 
 ## Repères de lecture
 

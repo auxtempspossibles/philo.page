@@ -14,7 +14,7 @@ et fait de l'éducation le principal agent de la formation de l'esprit.
 
 - **Antiquité** — Aristote déjà compare l'âme à une tablette sur laquelle rien n'est « écrit en acte » ; les Stoïciens parlent de représentations (*phantasiai*) reçues du dehors.
 - **Modernité** — [[C_Philosophes/John_Locke\|Locke]] : l'*Essai sur l'entendement humain* (1690) défend que l'esprit est « du papier blanc, sans caractères » ; toutes nos idées viennent de la sensation et de la réflexion. [[C_Philosophes/Condillac\|Condillac]] : la *statue* que l'on anime sens par sens (Traité des sensations, 1754) déduit toutes les facultés d'une seule — l'odeur de la rose.
-- **Opposition** — [[C_Philosophes/Leibniz\|Leibniz]] : « rien n'est jamais dans l'entendement qui n'ait été d'abord dans les sens, excepté l'entendement lui-même » — les vérités nécessaires supposent des dispositions innées.
+- **Opposition** — [[C_Philosophes/Leibniz\|Leibniz]] : « rien n'est jamais dans l'entendement qui n'ait été d'abord dans les sens, excepté l'entendement lui-même » (*Nouveaux Essais*, I, 1) — les vérités nécessaires supposent des dispositions innées.
 
 ## Enjeux
 - **Innéisme et empirisme** — la tabula rasa s'oppose aux idées innées (Descartes, Leibniz) ; le débat porte sur l'origine des vérités nécessaires et des catégories.

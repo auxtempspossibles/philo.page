@@ -17,7 +17,7 @@
 | *L'argument négligé pour la réalité de Dieu* | 1908 | La religion comme instinct rationnel |
 
 ## Idées clés
-1. **La maxime pragmatiste** — « Considérer quels effets pratiques nous pensons que l'objet de notre conception peut produire : la conception de tous ces effets est la conception complète de l'objet » (1878).
+1. **La maxime pragmatiste** — « Considérer quels effets pratiques nous pensons que l'objet de notre conception peut produire : la conception de tous ces effets est la conception complète de l'objet » (*How to Make Our Ideas Clear*, 1878) (1878).
 2. **Pragmaticisme contre pragmatisme** — En 1905, Peirce se démarque de James : pas de vérité-utile, mais clarification logique des concepts et **faillibilisme** assumé.
 3. **La sémiotique** — Tout signe unit *representamen*, objet et *interprétant* ; trois sortes : icône (ressemblance), indice (connexion causale), symbole (convention).
 4. **Les trois catégories** — Priméité (qualité, possibilité), secondéité (résistance, fait, existence), tiercéité (loi, médiation, signification) : grammaire de toute expérience.

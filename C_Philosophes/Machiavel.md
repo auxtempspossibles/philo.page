@@ -21,7 +21,7 @@
 ## Idées clés
 1. **La *verità effettuale della cosa*** — « La vérité effective de la chose ». Machiavel refuse les **fictions** : on regarde l'**histoire** et l'**expérience** comme on regarde un tableau. C'est l'anti-utopisme.
 2. **L'autonomie du politique** — La politique obéit à ses propres lois, qui ne sont **pas celles de la morale chrétienne**. Au chapitre 15, Machiavel annonce qu'il suivra « la vérité effective de la chose » plutôt que « l'imagination qu'on s'en fait » : il faut qu'un prince apprenne à **pouvoir n'être pas bon**, et à user ou non de la bonté selon la nécessité. Cela ne signifie pas que la morale est inutile, mais qu'elle est **inopérante comme règle unique** de l'action politique.
-3. **Le prince doit apprendre à « ne pas être bon »** — Distinction célèbre entre la **bête** et l'**homme** : il faut être **renard** pour connaître les pièges et **lion** pour effrayer les loups. Le prince doit savoir être l'un et l'autre, car « celui qui fait toujours profession de bonté court à sa perte parmi tant de gens qui ne sont pas bons ».
+3. **Le prince doit apprendre à « ne pas être bon »** — Distinction célèbre entre la **bête** et l'**homme** : il faut être **renard** pour connaître les pièges et **lion** pour effrayer les loups. Le prince doit savoir être l'un et l'autre, car « celui qui fait toujours profession de bonté court à sa perte parmi tant de gens qui ne sont pas bons » (*Le Prince*, ch. 18).
 4. **La fortune et la virtù** — La *fortune* est la chance, le sort, l'imprévisible. La *virtù* (latin : *virtus*) est l'**énergie**, la **capacité**, l'intelligence du moment. Il faut l'opposer l'une à l'autre : la virtù peut dompter la fortune (ch. 25).
 5. **L'amour et la crainte** — Le prince doit choisir entre être **craint** ou **aimé**. Mieux vaut être craint si l'on ne peut être les deux (ch. 17). Mais il doit éviter d'être haï.
 6. **La sélection des ministres** — Le prince n'a pas besoin d'être bon, mais ses ministres le sont. Machiavel est un **classique** de la gestion politique.
@@ -36,7 +36,7 @@
 
 ## Influences
 - **À l'influence de :** Tite-Live, Polybe, Plutarque, César Borgia (modèle du Prince), Savonarole (le condottiere inversé), Aristote (sans le dire), les Romains
-- **Il a influencé :** Bacon (« *We are much beholden to Machiavel and others, that write what men do, and not what they ought to do* »), Hobbes, Hume, Rousseau (jugement critique), Tocqueville, Weber (le *charisme* et la bureaucratie), Gramsci (*Prince moderne*), Lévi-Strauss, toute la science politique moderne
+- **Il a influencé :** Bacon (« *We are much beholden to Machiavel and others, that write what men do, and not what they ought to do* » (Bacon, *The Advancement of Learning*, 1605)), Hobbes, Hume, Rousseau (jugement critique), Tocqueville, Weber (le *charisme* et la bureaucratie), Gramsci (*Prince moderne*), Lévi-Strauss, toute la science politique moderne
 
 ## Citations marquantes
 > « Il est plus sûr d'être craint qu'aimé, quand on ne peut être les deux. » — *Le Prince*, ch. 17

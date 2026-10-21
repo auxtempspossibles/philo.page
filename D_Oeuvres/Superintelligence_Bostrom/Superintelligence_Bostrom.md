@@ -23,7 +23,7 @@ trop tard pour l 'arrêter (paraphrase).
 - **Les deux chemins** — l 'optimisation d 'un objectif humain, et la naissance directe
 d 'une intelligence qui aurait ses propres buts (paraphrase).
 - **Le problème de l 'alignement** — la question n 'est pas seulement « que veut-il ? »
-mais « comment dire ce qu 'il veut, et comment vérifier qu 'il fait ce que nous voulons ? »
+mais « comment dire ce qu 'il veut, et comment vérifier qu 'il fait ce que nous voulons ? » (paraphrase)
 (paraphrase).
 - **L 'éthique de l 'incertitude** — l 'incertitude technologique ne se résout pas par
 l 'optimisme, mais par une prudence concrète : tests, moratoires, normes (paraphrase).

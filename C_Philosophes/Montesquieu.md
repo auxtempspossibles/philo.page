@@ -24,7 +24,7 @@
 6. **Le commerce adoucit les mœurs** — « Là où il y a du commerce, il y a des mœurs douces » (Esprit des lois, XX, 1). C'est l'**internationalisme** du XVIIIe siècle : le commerce est un facteur de paix et de civilisation.
 7. **Le climat, la géographie et les mœurs** — Montesquieu défend l'idée que le **climat** et la **géographie** influent sur les mœurs (les peuples du Nord plus robustes, ceux du Sud plus sensibles). Thèse aujourd'hui critiquée, mais caractéristique d'une anthropologie des Lumières qui cherche des causes naturelles aux comportements collectifs.
 8. **L'Angleterre modèle** — L'Angleterre est le modèle du **gouvernement modéré**. La comparaison entre la France monarchique et l'Angleterre parlementaire est constante dans *L'Esprit des lois*.
-9. **La critique de l'esclavage** — Montesquieu est un critique féroce de l'esclavage (*Esprit des lois*, XV, 5) : « Le sucre serait trop cher si l'on ne faisait travailler l'homme que dans le pays du sucre. » C'est l'une des premières critiques sérieuses de l'esclavage en Europe.
+9. **La critique de l'esclavage** — Montesquieu est un critique féroce de l'esclavage : « Le sucre serait trop cher si l 'on ne faisait travailler l 'homme que dans le pays du sucre. » (*De l'esprit des lois*, XV, 5) C'est l 'une des premières critiques sérieuses de l 'esclavage en Europe.
 
 ## Courant / École philosophique
 - **Libéralisme politique** (précurseur avec Locke)

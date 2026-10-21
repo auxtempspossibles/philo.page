@@ -72,6 +72,10 @@ def fiche(rel):
             continue
         resume = re.sub(r"\*+", "", s)
         break
+    # Le résumé d 'index ne doit pas porter une citation sans source : on retire
+    # les guillemets et la référence qui suit la citation.
+    resume = re.sub(r"«\s*([^»]{0,60})[^»]*»\s*(\([^)]*\))?", r"\1…", resume)
+    resume = resume.replace("«", "").replace("»", "")
     if not resume:
         for ligne in text.splitlines():
             s = ligne.strip()

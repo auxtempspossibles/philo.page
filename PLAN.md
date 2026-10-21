@@ -736,3 +736,41 @@ Un lot = un commit · `verify_links.py --bidirectional` vert · `depth_metrics.p
 `citation_check.py` et `artifact_check.py` à 0 erreur avant chaque commit · aucune citation
 inventée · paraphrases étiquetées · « ficher d'abord, lier ensuite » · pas de batch de
 subagents sans accord explicite · l 'asymétrie voulue `Shankara→Plotin` n 'est jamais cassée.
+
+### 17.3 Bilan de la série R (2026-10-20) — mesuré sur disque
+
+| Mesure | Avant R | Objectif annoncé | **Résultat** |
+|---|---|---|---|
+| Fiches d 'œuvres | 37 | ~61 | **75** |
+| Fiches de penseur avec ≥ 1 œuvre liée | 36 / 159 | ≥ 47 / 159 | **68 / 159 (43 %)** |
+| Concepts reliés à une œuvre | 71 / 99 | 99 / 99 | **101 / 101 (100 %)** |
+| Penseurs invisibles (index) | 6 | 2 | **0** |
+| Orphelins (0 lien entrant) | 1 | 0 | **0** |
+| Forces faibles (≤ 2 liens entrants) | 9 | 0 | **0** |
+| Table des matières | absente | `INDEX.md` | **656 lignes, générées** |
+| Métriques reproductibles | scripts ad hoc dans `/tmp` | 3 scripts du dépôt | **5 scripts** (+ `build_index.py`) |
+| Audit de citation | 74 avertissements | 0 | **0 erreur, 0 avertissement** |
+| Artefacts de génération | 11 dans les fiches Q1 | 0 | **0** |
+| Liens | 4 933 | — | **6 009** (390 fichiers) |
+
+**Ce que la série a appris (au-delà du programme) :**
+
+- **La dette n 'était pas où on la voyait.** La profondeur était déjà soldée (série P) : ce
+  qui restait était un **déficit de couche** — 37 œuvres pour 159 penseurs, et 28 concepts
+  qui citaient un livre sans que le livre ait de fiche. Créer l 'œuvre *et* la rattacher
+  au concept, dans le même lot, est ce qui a porté la couverture de 72 % à 100 %.
+- **Un index change la métrique, pas le coffre.** L 'index a fait monter de 479 le nombre
+  de liens entrants, et donc les seuils de profondeur de 11 fiches. La correction a été
+  faite dans l 'outillage, pas dans les fiches : un catalogue n 'est pas une référence de
+  fond (`depth_metrics.py` et `coverage_report.py` excluent désormais la documentation
+  racine). C 'est le contre-exemple type du *Goodhart* appliqué à un dépôt de fiches.
+- **Le seuil de citation à 8 est un seuil à deux visages.** Une citation attribuée
+  dans une section hors « Citations marquantes » est légitime ; la règle du script
+  (`(paraphrase)` obligatoire partout) produisait 74 faux positifs. La règle a été
+  reformulée : une citation est valablement attribuée si elle porte une source
+  (tiret cadratin, ou parenthèse contenant un nom propre ou un repère de localisation).
+- **Le nom de dossier `E_Concepts/Epoche` (sans « q ») a coûté une heure.** Le vérificateur
+  le résolvait, mais le lien écrit à la main ne correspondait pas ; sur un système de
+  fichiers insensible à la casse, un `rmtree` peut supprimer le fichier voisin. Les
+  conventions de nommage sans accents ont donc été re-vérifiées sur les 16 racines.
+

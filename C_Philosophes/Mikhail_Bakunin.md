@@ -26,7 +26,7 @@
 4. **Le collectivisme libertaire** — Socialisation des moyens de production et de l'héritage, mais distribution selon le travail accompli — contre le communisme d'État qui prétend répartir selon les besoins.
 5. **La critique de la « bourgeoisie rouge »** — Le danger n'est pas seulement la bourgeoisie capitaliste : l'intelligentsia révolutionnaire qui prend le pouvoir devient une **nouvelle classe** de savants et de bureaucrates. C'est la prophétie la plus souvent citée de Bakounine.
 6. **L'athéisme radical** — La religion est un instrument du pouvoir ; l'État a besoin d'un Dieu pour légitimer l'autorité : « Si Dieu existait réellement, il faudrait le supprimer. »
-7. **La liberté comme réciprocité** — On n'est libre que parmi des êtres libres : « Je ne suis vraiment libre que lorsque tous les êtres humains qui m'entourent sont également libres. »
+7. **La liberté comme réciprocité** — On n'est libre que parmi des êtres libres : « Je ne suis vraiment libre que lorsque tous les êtres humains qui m'entourent sont également libres. » (formule de Bakounine)
 
 ## Idées clés — développement
 

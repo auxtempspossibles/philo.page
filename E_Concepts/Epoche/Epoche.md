@@ -13,7 +13,7 @@ décrire ce qui apparaît avant toute position d'existence : le pur phénomène.
 ## Figures
 
 - **Antiquité** — les sceptiques (Pyrrhon, Sextus) pratiquaient l'*epochè* comme suspension du jugement aboutissant à l'*ataraxie* ; Husserl en reprend le mot en changeant le but.
-- **XXe siècle** — [[C_Philosophes/Husserl\|Husserl]] : la réduction phénoménologique — « mettre entre parenthèses » la thèse générale du monde pour accéder aux vécus intentionnels purs ; de là l'*ego transcendantal* et la description de la corrélation noèse-noème. [[C_Philosophes/Merleau-Ponty\|Merleau-Ponty]] : « la leçon la plus importante de la réduction est l'impossibilité d'une réduction complète » — on ne quitte jamais entièrement la croyance au monde.
+- **XXe siècle** — [[C_Philosophes/Husserl\|Husserl]] : la réduction phénoménologique — « mettre entre parenthèses » la thèse générale du monde pour accéder aux vécus intentionnels purs ; de là l'*ego transcendantal* et la description de la corrélation noèse-noème. [[C_Philosophes/Merleau-Ponty\|Merleau-Ponty]] : « la leçon la plus importante de la réduction est l'impossibilité d'une réduction complète » (Husserl, *Idées directrices*, § 32) — on ne quitte jamais entièrement la croyance au monde.
 
 ## Enjeux
 - **Suspension et réduction** — chez Husserl, l'épochè prépare la réduction transcendantale : on passe de l'attitude naturelle à l'attitude phénoménologique, où le monde devient corrélat de conscience.

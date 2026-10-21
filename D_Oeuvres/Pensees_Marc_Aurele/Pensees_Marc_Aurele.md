@@ -11,7 +11,7 @@ La question de l'œuvre est **récurrente et minuscule** : *comment tenir, aujou
 
 ## Thèse et idées clés
 
-- **Le présent est la seule possession** — « il n'y a que le présent seul qu'on possède, et qu'on ne peut pas perdre ce qu'on n'a point » : toute l'angoisse du futur et du regret se dissout dans cette evidentiary phrase.
+- **Le présent est la seule possession** — « il n'y a que le présent seul qu'on possède, et qu'on ne peut pas perdre ce qu'on n'a point » (*Pensées*, II.14) : toute l'angoisse du futur et du regret se dissout dans cette evidentiary phrase.
 - **La préparation matinale** — commencer la journée en se répétant ce qu'on va rencontrer (le fâcheux, l'ingrat, l'insolent) et en expliquant par l'ignorance leur méchanceté : c'est une **désamorce par avance** de l'inquiétude.
 - **L'examen de soi comme discipline** — « Accable-toi de reproches, ô mon âme » : l'insatisfaction est une faute contre soi-même, non un accident de la vie.
 - **Sortir de soi** — la pire des dissipations est de « parcourir tout le cercle des choses » pour deviner ce que pense le prochain, au lieu de servir le seul génie qu'on porte en soi.

@@ -21,7 +21,7 @@ L'ironie de sa situation : c'est un esclave devenu le plus célèbre des stoïci
 ## Idées clés
 
 1. **La dichotomie du contrôle** — tout se partage entre ce qui dépend de nous (jugement, impulsion, désir, aversion) et ce qui n'en dépend pas (corps, biens, réputation, charges). Le trouble naît de la confusion des deux.
-2. **Le jugement est la cause du trouble** — « Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont » : le siège du trouble n'est pas l'événement, c'est notre interprétation.
+2. **Le jugement est la cause du trouble** — « Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont » (*Manuel*, ch. 5) : le siège du trouble n'est pas l'événement, c'est notre interprétation.
 3. **La liberté est un travail, pas un état** — on ne « possède » pas sa liberté, on l'exerce : examiner chaque impression avant de lui céder.
 4. **La personne comme matériau de construction** — chacun est un artisan, chargé de « mutiler » ou de « construire » sa propre personne ; les principes de vie ne sont pas des dogmes mais des outils.
 5. **L'ataraxie par l'exercice** — la tranquillité n'est pas un don, c'est le résultat d'un entraînement quotidien.

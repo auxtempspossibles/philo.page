@@ -23,7 +23,7 @@ Ce n'est pas un traité : c'est un **ordre de préoccupation**, plus qu'un plan.
 
 - **Lettre I** — le **temps** : le plan, la dissipation, le « on n'a qu'une vie » ; c'est la porte d'entrée du livre ;
 - **Lettre II et suivantes** — les thèmes de la vie publique, de la fortune, de l'amitié ;
-- **Lettre 103** — la **mort** : « le jour que vous appréhendez comme le dernier de votre vie est celui de votre naissance pour l'éternité » ;
+- **Lettre 103** — la **mort** : « le jour que vous appréhendez comme le dernier de votre vie est celui de votre naissance pour l'éternité » (*Lettres à Lucilius*, 103) ;
 - **Lettre XI et suivantes** — les « lectures » stoïciennes (les grands noms : Épicure, Zénon, Chrysippe), qui font de ce recueil aussi une histoire de la doctrine.
 
 ## Citations marquantes

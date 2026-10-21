@@ -12,7 +12,7 @@ La question du livre est simple et redoutable : **que dépend-il de moi ?** Tout
 ## Thèse et idées clés
 
 - **La dichotomy** — tout se partage entre ce qui dépend de nous (jugement, impulsion, désir, aversion) et ce qui n'en dépend pas (corps, biens, réputation, charges). Le trouble naît de la confusion des deux.
-- **Le jugement est le siège de la cause** — « Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont » : on peut examiner un jugement, donc corriger un trouble.
+- **Le jugement est le siège de la cause** — « Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont » (*Manuel*, ch. 5) : on peut examiner un jugement, donc corriger un trouble.
 - **La personne comme matériau** — chacun construit ou mutile sa propre personne ; les maximes sont des outils, pas des dogmes.
 - **L'ataraxie comme produit d'un entraînement** — la tranquillité n'est pas un don : elle s'obtient par des exercices répétés, sur des impressions précises, dans des situations concrètes.
 

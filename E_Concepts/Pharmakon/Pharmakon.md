@@ -39,7 +39,7 @@
 ## Pourquoi ce concept compte (axe technique / IA)
 
 - **Il interdit les deux naïvetés** : le « c'était mieux avant » (technophobie) et le « la technique résoudra tout » (solutionnisme). Les deux sont des refus de penser le dosage.
-- **Il donne un critère d'évaluation** : non pas « utile ou nuisible ? » mais « quelles capacités humaines cette technique renforce-t-elle ou atrophie-t-elle ? » — un critère **pharmacologique**, aujourd'hui au cœur des débats sur l'IA et l'attention.
+- **Il donne un critère d'évaluation** : non pas « utile ou nuisible ? » mais « quelles capacités humaines cette technique renforce-t-elle ou atrophie-t-elle ? » (Stiegler, *Ce qui fait que la vie vaut la peine d'être vécue*, 2010) — un critère **pharmacologique**, aujourd'hui au cœur des débats sur l'IA et l'attention.
 - **Il nomme la structure du soin** : prendre soin d'un pharmakon suppose des institutions (école, recherche, santé, droit), donc une **politique** de la technique — la ligne directe entre Platon, Derrida, Stiegler et les questions d'alignement.
 
 ## Voir aussi

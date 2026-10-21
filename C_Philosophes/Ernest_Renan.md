@@ -24,7 +24,7 @@
 1. **Le positivisme spiritualiste** — La science explique tout, sauf l'idéal : garder la religion comme poésie et morale, sans le dogme.
 2. **Le Jésus historique** — Démythiser sans détruire : Jésus, « homme incomparable », génie religieux dont l'Église a trahi puis porté le message.
 3. **La nation volontariste** — « Une nation est une âme, un principe spirituel » : héritage commun plus « plébiscite de tous les jours » — contre les définitions ethniques (débat avec les historiens allemands).
-4. **L'oubli fondateur** — « L'oubli, et je dirai même l'erreur historique, sont un facteur essentiel de la création d'une nation » : toute nation repose sur une mémoire sélective.
+4. **L'oubli fondateur** — « L'oubli, et je dirai même l'erreur historique, sont un facteur essentiel de la création d'une nation » (*Qu'est-ce qu'une nation ?*, 1882) : toute nation repose sur une mémoire sélective.
 5. **L'aristocratie de l'esprit** — Après 1870 : la démocratie égalitaire menace la culture ; gouverner par la science et l'élite éclairée.
 6. **La philologie comme science** — Les langues révèlent les « esprits » des peuples : fondation française de l'histoire des religions.
 

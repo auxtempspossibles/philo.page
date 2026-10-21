@@ -41,8 +41,7 @@ technique de vente, la spectacularisation de la politique, la crise de la légit
 
 ## Citations marquantes
 
-> Sur la publicité comme catégorie, et non comme simple technique de diffusion —
-  première partie (paraphrase)
+> Sur la publicité comme catégorie, et non comme simple technique de diffusion — première partie (paraphrase)
 >
 > Sur la degeneration de la raison en commerce — deuxième partie (paraphrase)
 

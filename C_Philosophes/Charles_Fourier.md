@@ -29,7 +29,7 @@
 - **L'analogie newtonienne** : Fourier transpose l'attraction universelle aux passions humaines ; les « attractions » sont la loi du monde social comme la gravitation est celle du monde physique.
 - **Les phases de l'histoire** : après l'édenisme, la sauvagerie, le patriarcat, la barbarie et la civilisation viennent le garantisme, le sociantisme et l'harmonie. La « civilisation » n'est donc qu'une étape, la plus hypocrite selon lui.
 - **La critique du commerce** : le commerçant est un parasite qui vit de l'écart entre prix d'achat et prix de vente ; l'agiotage, l'accaparement et la spéculation sont dénoncés avant Marx, dans un vocabulaire moral.
-- **L'émancipation des femmes** : « l'extension des privilèges de la femme est le principe général de tous les progrès sociaux » — formule reprise par les féministes du XXe siècle.
+- **L'émancipation des femmes** : « l'extension des privilèges de la femme est le principe général de tous les progrès sociaux » (*Théorie des quatre mouvements*, 1822) — formule reprise par les féministes du XXe siècle.
 - **L'utopie amoureuse** : dans *Le Nouveau Monde amoureux*, il propose une liberté sexuelle organisée, qui fit scandale et ne fut publiée qu'en 1967.
 
 ## Positions et débats

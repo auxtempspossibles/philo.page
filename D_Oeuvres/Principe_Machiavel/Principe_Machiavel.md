@@ -40,8 +40,7 @@ chapitre XV est un excursus sur la façon de lire le livre lui-même.
 
 > Sur le prince nouveau et l 'acquisition du pouvoir — chapitre II (paraphrase)
 >
-> Sur la nécessité de ne pas tenir sa parole quand la loi ne l 'y oblige pas —
-  chapitre XVIII (paraphrase)
+> Sur la nécessité de ne pas tenir sa parole quand la loi ne l 'y oblige pas — chapitre XVIII (paraphrase)
 
 ## Repères de lecture
 

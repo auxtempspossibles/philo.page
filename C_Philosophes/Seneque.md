@@ -25,7 +25,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 1. **La *tranquillitas*** — le but de la vie n'est pas le bonheur mais le **calme de l'âme** : un état stable, obtenu non pas par l'absence de troubles mais par un examen constant de ses propres passions.
 2. **Le temps est le seul bien** — tout le reste est emprunté. L'inquiétude de Sénèque n'est pas métaphysique : c'est la conscience de ne pas savoir employer le temps qui passe.
 3. **L'oisiveté (*otium*) contre l'agitation (*negotium*)** — la vie publique et ses honneurs sont une agitation qui ruine ; le vrai otium est l'activité de l'esprit, non l'inaction.
-4. **La mort comme apportion** — elle n'est pas un mal à craindre mais une condition à regarder en face ; la lettre 103 montre l'inversion : « le jour que vous appréhendez comme le dernier de votre vie est celui de votre naissance pour l'éternité ».
+4. **La mort comme apportion** — elle n'est pas un mal à craindre mais une condition à regarder en face ; la lettre 103 montre l'inversion : « le jour que vous appréhendez comme le dernier de votre vie est celui de votre naissance pour l'éternité » (*Lettres à Lucilius*, 103).
 5. **La raison cosmique et la Providence** — l'homme est un fragment de la nature rationnelle ; mais l'utilité pratique du stoïcisme est ici mise au service d'une consolation, non d'une spéculation.
 
 ## Courant / École philosophique

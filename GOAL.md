@@ -137,3 +137,30 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 2. **A5/A6/A7** : liens concept→enseignement, décision de publication, checklist de validation publique.
 
 **Chaque lot = un commit.** Vérification `verify_links.py` avant chaque commit.
+
+## 🧱 Session R1→R7 — l'ossature du coffre (2026-10-20)
+
+> **Objectif** : consolider la couche « œuvres », produire l'index du coffre, et le valider
+> avant publication. **État : ✅ atteint le 2026-10-20** (7 lots, 7 commits).
+
+| Lot | Contenu | Résultat vérifié |
+|---|---|---|
+| **R1** | L'instrument : `scripts/coverage_report.py`, `scripts/citation_check.py`, `scripts/artifact_check.py` | 3 scripts verts ; 11 défauts latents trouvés dans les fiches de Q1 et corrigés |
+| **R2** | Œuvres tranche 1 : 12 fiches pour les 12 penseurs les plus cités | 12 fiches ≥ 70 l. ; « penseurs sans œuvre » 111 → 98 |
+| **R3** | Œuvres tranche 2 : 13 fiches pour les 13 suivants | 13 fiches ≥ 70 l. ; 98 → 92 (objectif ≤ 104 ✅) |
+| **R4** | Les 28 concepts sans œuvre : 13 œuvres créées et rattachées | couverture concept↔œuvre **100 %** (101/101) |
+| **R5** | `E_Concepts/Teotl` créé ; ancrage des 5 figures de tradition faibles et des 7 penseurs isolés | forces faibles **0** ; orphelins **0** ; invisibles **0** |
+| **R6** | `INDEX.md` + `scripts/build_index.py` (index généré, déterministe, `--check`) | 656 lignes ; 6 009 liens vérifiés |
+| **R7** | Audit de citation (74 → 0), checklist A7, PLAN/TODO/GOAL/README à jour | **0 erreur, 0 avertissement, 0 artefact** |
+
+### 📊 État final vérifié (2026-10-20)
+
+- **390 fichiers** dans le périmètre, **6 009 liens**, 0 cassé, 0 fuite `wiki/`.
+- 1 seule asymétrie de bidirectionnalité : `Shankara→Plotin`, voulue et documentée.
+- **Profondeur** : `depth_metrics.py` → TOTAL sous seuil **0** (penseurs, œuvres, concepts).
+- **Citations** : `citation_check.py` → **0 erreur, 0 avertissement** (chaque citation porte
+  sa source ou la mention « (paraphrase) »).
+- **Artefacts** : `artifact_check.py` → **0**.
+- **Structure** : 7 périodes · 8 traditions · 10 disciplines · 143 fiches de penseur ·
+  75 œuvres · 101 concepts ; couverture concept↔œuvre 100 %, forces faibles 0, orphelins 0.
+- **Index** : `INDEX.md`, généré par `scripts/build_index.py`, recontrôlable par `--check`.

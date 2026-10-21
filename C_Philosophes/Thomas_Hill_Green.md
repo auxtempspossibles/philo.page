@@ -16,7 +16,7 @@
 | *Works* (3 vol.) | 1885-1888 | Œuvres complètes éditées par R. L. Nettleship (*Prolegomena* exceptés) |
 
 ## Idées clés
-1. **La liberté positive** — Contre la définition négative (la liberté = absence d'obstacles extérieurs), Green défend la liberté comme « possession de la puissance et de l'opportunité de faire et de jouir de ce que l'on veut raisonnablement ». Être libre, ce n'est pas seulement n'être pas empêché : c'est être **doté des moyens** de réaliser son potentiel.
+1. **La liberté positive** — Contre la définition négative (la liberté = absence d'obstacles extérieurs), Green défend la liberté comme « possession de la puissance et de l'opportunité de faire et de jouir de ce que l'on veut raisonnablement » (*Principles of Political Obligation*, 1881). Être libre, ce n'est pas seulement n'être pas empêché : c'est être **doté des moyens** de réaliser son potentiel.
 2. **Le bien commun** — Les libertés ne sont réelles que si elles sont partagées par tous ; le bien de chacun est lié au bien commun. La liberté d'un suppose la liberté de tous, ce qui fonde un rôle positif de l'État.
 3. **La réalisation de soi (*self-realization*)** — L'homme se réalise en tant qu'être raisonnable et moral ; le bonheur n'est pas la somme des plaisirs mais la jouissance d'un bien réellement nôtre, présupposant une conscience morale.
 4. **Critique de l'utilitarisme** — Contre Hutcheson et Bentham, Green montre que le bonheur humain est la jouissance d'un **bien**, non un agrégat de sensations : l'utilitarisme part d'une conception atomiste et appauvrie de l'homme.

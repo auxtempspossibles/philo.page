@@ -18,7 +18,7 @@
 | *Commento sopra una canzone d'amore di Girolamo Benivieni* | posth. | Commentaire d'un poème mystique — son projet philosophique inachevé |
 
 ## Idées clés
-1. **La dignité de l'homme** — L'homme n'a pas de nature fixe ; il est l'être qui **se choisit** lui-même. Dieu a dit à Adam : « Je ne t'ai fait ni céleste ni terrestre, ni mortel ni immortel, afin que tu sois ton propre créateur. » L'homme est **plasticité radicale**.
+1. **La dignité de l'homme** — L'homme n'a pas de nature fixe ; il est l'être qui **se choisit** lui-même. Dieu a dit à Adam : « Je ne t'ai fait ni céleste ni terrestre, ni mortel ni immortel, afin que tu sois ton propre créateur. » (*De la dignité de l'homme*, thèse 4) L'homme est **plasticité radicale**.
 2. **L'union de toutes les traditions** — Pic veut **concilier** Platon et Aristote, le christianisme et l'islam (Averroès), le judaïsme et l'hermétisme, Pythagore et la Kabbale, l'école d'Alexandrie et les Latins. Le projet est celui de la **prisca theologia** (« théologie ancienne »).
 3. **La Cabale chrétienne** — Pic est l'un des premiers à intégrer la Kabbale dans une théologie chrétienne. La kabbale confirme la Trinité. Sensationnel — la Kabbale devient **un argument** pour la théologie chrétienne.
 4. **L'homme, lien de l'univers** — L'homme est un « microcosme » : il contient en lui toutes les formes de l'être. Par sa pensée, il touche l'ange ; par son corps, la bête. L'**intelligence artificielle** d'une certaine manière.

@@ -23,7 +23,7 @@ catégories de l intelligible ? (paraphrase)
 - **Les quatre causes** — la question « pourquoi ? » se démultiplie en quatre : la matière (de quoi ?), la forme (quelle forme ?), le moteur (par qui ?), la fin (à quoi sert ?) (II, 2). Voir [[E_Concepts/Les_quatre_causes/Les_quatre_causes|les quatre causes]].
 - **La substance** — la question « qu'est-ce que la substance ? » est la question centrale des livres IV et VI : ce qui est accidents et sujet, la *ousia* (paraphrase).
 - **La puissance et l'acte** — ce qui est en puissance de devenir tel peut aussi ne pas le devenir : la différence entre *dynamis* et *energeia* est le nerf du livre (IV, 8 ; III, 8) (paraphrase).
-- **Le premier moteur immobile** — « Il est nécessaire d'admettre un premier moteur immobile, et cela, tout le monde l'appelle Dieu. » — la formule est de Thomas d'Aquin (I, q. 2, a. 3), qui lit le livre Λ ; le texte aristotélicien expose au livre Λ (6) les trois attributs : immobile, incorruptible, éternel (paraphrase, voir [[E_Concepts/Moteur_immobile/Moteur_immobile|moteur immobile]]).
+- **Le premier moteur immobile** — « Il est nécessaire d'admettre un premier moteur immobile, et cela, tout le monde l'appelle Dieu. » (Thomas d'Aquin, I, q. 2, a. 3) — la formule est de Thomas d'Aquin (I, q. 2, a. 3), qui lit le livre Λ ; le texte aristotélicien expose au livre Λ (6) les trois attributs : immobile, incorruptible, éternel (paraphrase, voir [[E_Concepts/Moteur_immobile/Moteur_immobile|moteur immobile]]).
 - **La pensée de pensée** — le livre Λ décrit l'*intellect* divin comme pensée qui pense en se pensant (paraphrase).
 - **Le syllogisme** — les livres IX à XI exposent la logique des propositions et la figure du « moyen » (A, 23) (paraphrase).
 

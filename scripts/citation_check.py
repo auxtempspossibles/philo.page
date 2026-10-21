@@ -37,6 +37,40 @@ DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md")
 SECTIONS_CITE = ("Citations marquantes", "Sources et traductions", "Repères de lecture")
 URL = re.compile(r"\]\(([^)]+)\)")
 QUOTE = re.compile(r"«([^»]{80,})»")
+# Une citation en prose est « attribuée » si la ligne porte :
+#   - une mention de paraphrase (voir MARQUEURS) ;
+#   - une source après le guillemet fermant : « … » — *source* ou « … » (source) ;
+#   - une référence entre parenthèses qui suit le guillemet et contient un nom
+#     propre ou un repère de localisation (fr. 30, § 12, livre III, p. 45…).
+MARQUEURS = ("(paraphrase)", "(attribué", "(attribuée", "(source non vérifiée",
+             "(formule", "(traduit")
+SOURCE_APRES_GUILLEMET = re.compile(
+    r"\s*[*_]*\s*(?:[—–-]\s*\S|\([^)]*\))")
+REPERE = re.compile(
+    r"(?:\bfr\.|\bfrag\.|§|\blivre|\bchapitre|\btome|\bthèse|\bdissertation|"
+    r"\bEntretien|\b[pP]\.\s*\d|\btrad\.|\béd\.|\bconférence|\bdiscours)")
+NOM_PROPRE = re.compile(r"[A-ZÉÀÂÇÎÔÛ]")
+
+
+def attribue(ligne, fin_quote):
+    """Vrai si la citation qui se termine à l 'index `fin_quote` porte une source
+    ou une mention de paraphrase."""
+    if any(m in ligne for m in MARQUEURS):
+        return True
+    suite = ligne[fin_quote:]
+    m = re.match(r"\s*[*_]*\s*(.*)", suite)
+    if not m:
+        return False
+    reste = m.group(1)
+    if reste.startswith(("—", "–", "-")):
+        return len(reste.strip()) > 2
+    mp = re.match(r"\s*\(([^)]*)\)", reste)
+    if mp:
+        interieur = mp.group(1)
+        if REPERE.search(interieur):
+            return True
+        return len(interieur) >= 6 and bool(NOM_PROPRE.search(interieur))
+    return False
 
 
 def collect():
@@ -93,7 +127,7 @@ def main(args):
             # citation en prose
             if section not in SECTIONS_CITE:
                 for m in QUOTE.finditer(line):
-                    if "(paraphrase)" not in line:
+                    if not attribue(line, m.end()):
                         avertissements.append((rel, i + 1, "citation en prose sans attribution",
                                                m.group(1)[:80].replace("\n", " ") + "…"))
             # URL

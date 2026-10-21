@@ -3,6 +3,22 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-10-20** — **Session R1→R7 : l'ossature du coffre est complète.**
+> Sept lots, un commit chacun : **R1** l'instrument (`coverage_report.py`, `citation_check.py`,
+> `artifact_check.py` — les mesures deviennent reproductibles, et les défauts qu'elles révèlent
+> sont corrigés dans le même lot) ; **R2** et **R3** la couche œuvres (25 fiches créées pour les
+> 25 penseurs les plus cités, une œuvre centrale chacun) ; **R4** les 28 concepts sans œuvre
+> (13 œuvres créées, couverture 85 % → 100 %) ; **R5** les concepts manquants (`Teotl`) et
+> l'ancrage des figures de tradition faibles ; **R6** `INDEX.md`, la table des matières, générée
+> par `scripts/build_index.py` ; **R7** l'audit de citation (74 avertissements → 0) et la
+> checklist A7 publiée.
+> **Résultat** : 75 fiches d'œuvres, 101 concepts, 143 fiches de penseur, 6 009 liens, 0 cassé,
+> 0 sous le seuil de profondeur, 0 erreur de citation, 0 artefact, couverture concept↔œuvre
+> 100 %, forces faibles 0, orphelins 0, penseurs invisibles 0. **Détail** : [PLAN](./PLAN) §17.
+> **Reste ouvert** : 91 fiches de penseur sur 159 n'ont aucune œuvre liée — c'est désormais un
+> choix d'arbitrage (une œuvre par thinker cité, dans l'ordre des citations) et non une dette
+> bloquante ; la suite possible est une série S1→S5 sur les penseurs de rang 25 à 60.
+>
 > Dernière mise à jour : **2026-10-20** — **Session Q1→Q4 : la structure du coffre est réparée.**
 > Quatre lots, un commit chacun : **Q1** création de 7 fiches d 'œuvres manquantes (Métaphysique
 > d 'Aristote, Apologie de Socrate, Criton, Encyclopédie, Essais, Cinquième Méditation, De l 'âme)
