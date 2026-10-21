@@ -710,8 +710,8 @@ n 'a pas de table des matières.
 | Lot | Objet | Contenu | Critère de fin |
 |---|---|---|---|
 | **R1** | L'instrument | `scripts/coverage_report.py`, `scripts/citation_check.py`, `scripts/artifact_check.py` — les mesures deviennent reproductibles et les défauts reproductibles | 3 scripts verts, documentés ; les défauts qu'ils révèlent sont corrigés dans le même lot |
-| **R2** | Œuvres, tranche 1 | 12 fiches pour les titres les plus annoncés (*Physique* d'Aristote, *Sic et Non*, les opuscules de Pétrarque, *Correspondance avec Héloïse*, *Logica « Ingredientibus »*…) | +12 fiches ≥ 70 l., chacune à ≥ 3 liens entrants |
-| **R3** | Œuvres, tranche 2 | 12 fiches pour les penseurs les plus cités sans œuvre (Érasme, Thomas More, Machiavel, Hobbes, Hegel, Kierkegaard, Nietzsche, Cicéron, Épicure, Abélard, Anselme, Valla) | « penseurs sans œuvre liée » : 123 → ≤ 111 |
+| **R2** | Œuvres, tranche 1 | 12 fiches — **un ouvrage central par penseur**, penseurs classés par nombre de liens entrants : Hegel, Rousseau, Foucault, Comte, Kierkegaard, Levinas, Mill, Butler, Pascal, Hobbes, Husserl, Locke | +12 fiches ≥ 70 l., chacune à ≥ 3 liens entrants ; « penseurs sans œuvre liée » 111 → 98 |
+| **R3** | Œuvres, tranche 2 | 13 fiches — même méthode, rangs 13 à 25 : Habermas, Leibniz, Wittgenstein, Schopenhauer, Épicure, Pétrarque, Machiavel, Voltaire, Thomas More, Érasme, Rawls, Latour, Morton | « penseurs sans œuvre liée » 98 → **92** (objectif ≤ 104 ✅) |
 | **R4** | Les 28 concepts sans œuvre | Créer les œuvres qu'ils invoquent (Butler, Latour, Heidegger, Nietzsche…) et lier chaque concept | couverture concept→œuvre : 72 % → **100 %** |
 | **R5** | Concepts manquants, traditions faibles | `E_Concepts/Alterite` (Levinas), `E_Concepts/Teotl` (Mesoamérique) ; ancrage des 5 figures de tradition faibles | 0 orphelin ; 0 invisible hors les figures japonaises |
 | **R6** | La table des matières | `INDEX.md` — 7 périodes, 8 traditions, 10 disciplines, fiches de penseur, œuvres, concepts ; le README cesse d'être le seul point d'entrée | chaque racine accessible en un clic |
@@ -764,6 +764,24 @@ subagents sans accord explicite · l 'asymétrie voulue `Shankara→Plotin` n 'e
   faite dans l 'outillage, pas dans les fiches : un catalogue n 'est pas une référence de
   fond (`depth_metrics.py` et `coverage_report.py` excluent désormais la documentation
   racine). C 'est le contre-exemple type du *Goodhart* appliqué à un dépôt de fiches.
+- **Le critère de choix a changé en cours de route, et il fallait l 'écrire.** R2 et R3
+  étaient planifiés sur les « titres les plus annoncés » — c 'est-à-dire sur le décompte
+  brut des titres cités dans les tableaux « Œuvres majeures ». Ce décompte hissait six
+  opuscules de Pétrarque (*Canzoniere*, *Trionfi*, *De remediis*, *De viris illustribus*,
+  *De vita solitaria*, *De otio religioso*) et écartait des penseurs très cités. Le critère
+  retenu est finalement **un ouvrage central par penseur, les penseurs étant classés par
+  nombre de liens entrants** : chaque fiche sert donc l 'œuvre *et* le penseur qui n 'en
+  avait aucune, et la série avance dans l 'ordre de l 'importance réelle. Le tableau des
+  lots ci-dessus décrit l 'exécution, pas le plan initial.
+- **Un `rmtree` sur un système de fichiers insensible à la casse a supprimé la fiche
+  voisine.** En R4, la fiche `Critique_raison_pure_Kant` créée par erreur a été effacée
+  avec un `shutil.rmtree` — qui, sous macOS, a pris pour cible la fiche **déjà
+  existante** `Critique_Raison_Pure_Kant` (mêmes lettres, casse différente). Elle a été
+  restaurée immédiatement par `git checkout --` (85 lignes, intacte) et le doublon a été
+  supprimé au bon endroit. Règle qui en découle : **toute suppression d 'un dossier passe
+  par `git rm -r`, jamais par un `rmtree` calculé** ; et le nom de dossier doit être relu
+  caractère par caractère (`E_Concepts/Epoche`, sans « q », a coûté le même genre
+  d 'erreur).
 - **Le seuil de citation à 8 est un seuil à deux visages.** Une citation attribuée
   dans une section hors « Citations marquantes » est légitime ; la règle du script
   (`(paraphrase)` obligatoire partout) produisait 74 faux positifs. La règle a été
@@ -774,3 +792,23 @@ subagents sans accord explicite · l 'asymétrie voulue `Shankara→Plotin` n 'e
   fichiers insensible à la casse, un `rmtree` peut supprimer le fichier voisin. Les
   conventions de nommage sans accents ont donc été re-vérifiées sur les 16 racines.
 
+### 17.4 Ce qui reste ouvert (et pourquoi ce n 'est pas une dette)
+
+**91 fiches de penseur sur 159 n 'ont aucune œuvre liée.** C 'est un **arbitrage de
+priorisation**, pas une casse : la série R a traité les 25 penseurs les plus cités, et la
+suite naturelle est une série S1→S5 qui traiterait les rangs 26 à 60, dans le même ordre
+(classement par nombre de liens entrants), à raison d 'une œuvre centrale par penseur et
+par lot de 12.
+
+Ce qui reste **fermé** après la série R :
+
+| Dette | État |
+|---|---|
+| Profondeur des fiches | **soldée** (série P1→P21) — 0 sous le seuil |
+| Couverture concept ↔ œuvre | **soldée** (R4) — 101 / 101 |
+| Concepts cités sans fiche | **soldés** (R2, R5) — `Altérité`, `Teotl` |
+| Figures de tradition isolées | **soldées** (R5) — 0 à ≤ 2 liens entrants |
+| Table des matières | **faite** (R6) — `INDEX.md`, générée |
+| Reproductibilité des mesures | **faite** (R1, R6) — 5 scripts dans le dépôt |
+| Traçabilité des citations | **faite** (R7) — 0 erreur, 0 avertissement |
+| Œuvre pour les 91 penseurs restants | **ouvert** — arbitrage, série S envisagée |

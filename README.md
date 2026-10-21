@@ -129,5 +129,8 @@ python3 scripts/build_index.py --check             # INDEX.md à jour
 
 > La dette de profondeur est soldée (série P1→P21), la dette de structure l 'est aussi
 > (série Q1→Q4 pour la couche œuvres, série R1→R7 pour l 'ossature complète).
+> **Reste ouvert** : 91 fiches de penseur sur 159 n 'ont aucune œuvre liée — c 'est un
+> arbitrage de priorisation (la série R a traité les 25 penseurs les plus cites), et non
+> une dette bloquante ; la suite possible est une série S1→S5 sur les rangs 26 à 60.
 > Détail : [PLAN](./PLAN) §15-§18 et [GOAL](./GOAL).
 
