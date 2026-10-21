@@ -1,7 +1,7 @@
 # Philo — Arborescence
 
 > **Point d'entrée** : la table des matières complète du coffre est dans
-> [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 10 disciplines,
+> [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 11 disciplines,
 > 143 fiches de penseur, 75 œuvres et 101 concepts, tous liens vérifiés.
 > `INDEX.md` est **généré** par [`scripts/build_index.py`](./scripts/build_index.py) :
 > après toute création de fiche, relancer `python3 scripts/build_index.py`.
@@ -31,6 +31,7 @@
 | Dossier | Contenu |
 |---|---|
 | `B_Disciplines/Metaphysique/` | Être, réalité, causalité… |
+| `B_Disciplines/Ontologie/` | Être, essence, existence, universaux… |
 | `B_Disciplines/Epistemologie/` | Connaissance, vérité, croyance… |
 | `B_Disciplines/Ethique/` | Morale, bien, vertu… |
 | `B_Disciplines/Logique/` | Raisonnement, validité… |
@@ -77,7 +78,7 @@ Chaque dossier peut contenir :
 | [`scripts/verify_links.py`](./scripts/verify_links.py) | Gate avant tout commit. `--bidirectional <dossier>` vérifie les retours des hubs. |
 | [`scripts/depth_metrics.py`](./scripts/depth_metrics.py) | Profondeur : signale les fiches sous le seuil (penseur 50/80 l., œuvre 55/70 l., concept 30/45 l.). |
 | [`scripts/coverage_report.py`](./scripts/coverage_report.py) | **Structure** : couverture œuvre↔penseur, concept↔œuvre, invisibilité dans l'index, forces faibles, orphelins, densité. `--json`, `--strict` (garde-fou à budget). |
-| [`scripts/build_index.py`](./scripts/build_index.py) | **Index** : génère `INDEX.md`, la table des matières du coffre (7 périodes, 8 traditions, 10 disciplines, penseurs, œuvres, concepts) ; `--check` vérifie que l'index est à jour |
+| [`scripts/build_index.py`](./scripts/build_index.py) | **Index** : génère `INDEX.md`, la table des matières du coffre (7 périodes, 8 traditions, 11 disciplines, penseurs, œuvres, concepts) ; `--check` vérifie que l'index est à jour |
 | [`scripts/citation_check.py`](./scripts/citation_check.py) | Discipline des citations : bloc sans attribution, source vide, URL non-HTTPS, citation en prose. |
 | [`scripts/artifact_check.py`](./scripts/artifact_check.py) | Artefacts de génération : fragments non latins, jointures `mot.mot`, gras impairs, tableaux à colonnes variables, tics de rédaction. |
 
@@ -111,7 +112,7 @@ python3 scripts/build_index.py --check             # INDEX.md à jour
 
 | Critère | État vérifié |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 390 fichiers, **6 009 liens**, 0 cassé |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 391 fichiers, **6 096 liens**, 0 cassé |
 | Bidirectionnalité des hubs | ✅ 1 manquante : `Shankara→Plotin` (asymétrie voulue) |
 | Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
 | `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
@@ -121,8 +122,8 @@ python3 scripts/build_index.py --check             # INDEX.md à jour
 | Orphelins (0 lien entrant) | ✅ **0** |
 | Penseurs invisibles dans l 'index | ✅ **0** |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
-| Table des matières | ✅ `INDEX.md` — 656 lignes, **généré** par `scripts/build_index.py` |
-| Périmètre | ✅ 7 périodes · 8 traditions · 10 disciplines · **143** fiches de penseur (136 + 7 auteurs contemporains) · **75** œuvres · **101** concepts |
+| Table des matières | ✅ `INDEX.md` — 661 lignes, **généré** par `scripts/build_index.py` |
+| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **143** fiches de penseur (136 + 7 auteurs contemporains) · **75** œuvres · **101** concepts |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
 | Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
 | Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |

@@ -60,6 +60,7 @@
 - **Opposition · [[C_Philosophes/Levinas|Levinas]]** → le *conatus* retourné : le souci de soi (l'augmentation de puissance) est décentré par le souci-de-l'autre — la félicité spinoziste reste une culture du même, pas l'accueil de l'altérité.
 
 - **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 - **Éthique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Philosophie politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 - **Philosophie de l'Esprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].

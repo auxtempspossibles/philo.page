@@ -63,6 +63,7 @@
 - **Œuvre centrale** → [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] (conditions de la connaissance)
 - **Œuvre** → [[D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant|Critique de la faculté de juger]] (jugement réfléchissant, finalité sans but)
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Litterature/Litterature|Littérature]] (le jugement esthétique, la *Poétique* d'Aristote en vis-à-vis).
 

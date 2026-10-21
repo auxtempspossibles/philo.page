@@ -80,7 +80,7 @@
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe – début XXe]] (*Essai* 1889 → *Les Deux Sources* 1932 ; section « Le spiritualisme et la philosophie de la vie »).
-- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]], [[B_Disciplines/Esthetique/Esthetique|Esthétique]], [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
+- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]], [[B_Disciplines/Ontologie/Ontologie|Ontologie]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]], [[B_Disciplines/Esthetique/Esthetique|Esthétique]], [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Contre-courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (la critique de la science comme épuisement du réel ; et le positivisme républicain qu'il fissure).
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]] (fiche créée) ; à relier à [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] par la ligne de la technique.
 - **Concepts** → [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Intuition/Intuition|Intuition]].

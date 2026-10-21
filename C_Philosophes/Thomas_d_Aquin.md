@@ -78,6 +78,7 @@
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
 - **Courant** → [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]].
 - **Métaphysique / Théologie naturelle** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 - **Ethique** → [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Œuvre** → [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|La Somme théologique]].
 

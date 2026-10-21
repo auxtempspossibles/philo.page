@@ -28,7 +28,8 @@ TRADITIONS = ["A_Grege_Traditions/Africaine", "A_Grege_Traditions/Chinoise",
 DISCIPLINES = ["B_Disciplines/Epistemologie", "B_Disciplines/Esthetique",
                "B_Disciplines/Ethique", "B_Disciplines/Existentialisme",
                "B_Disciplines/Litterature", "B_Disciplines/Logique",
-               "B_Disciplines/Metaphysique", "B_Disciplines/Phenomenologie",
+               "B_Disciplines/Metaphysique", "B_Disciplines/Ontologie",
+               "B_Disciplines/Phenomenologie",
                "B_Disciplines/Philosophie_Politique",
                "B_Disciplines/Philosophie_de_lEsprit"]
 TITRES_PERIODE = {
@@ -181,7 +182,7 @@ def construire():
     A("# Index du coffre")
     A("")
     A("> **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,")
-    A(f"> 10 disciplines, {len(penseurs) + len(auteurs)} fiches de penseur, {len(oeuvres)} œuvres et {len(concepts)} concepts.")
+    A(f"> {len(DISCIPLINES)} disciplines, {len(penseurs) + len(auteurs)} fiches de penseur, {len(oeuvres)} œuvres et {len(concepts)} concepts.")
     A("> Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,")
     A("> mais relancer le script après toute création de fiche.")
     A("")
@@ -247,7 +248,7 @@ def construire():
         A("")
 
     # --- disciplines ---
-    A("## Les dix disciplines")
+    A("## Les onze disciplines")
     A("")
     for d in DISCIPLINES:
         nom = d.split("/")[-1]

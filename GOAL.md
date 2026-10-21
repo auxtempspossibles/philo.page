@@ -161,6 +161,6 @@ vert et bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) à chaq
 - **Citations** : `citation_check.py` → **0 erreur, 0 avertissement** (chaque citation porte
   sa source ou la mention « (paraphrase) »).
 - **Artefacts** : `artifact_check.py` → **0**.
-- **Structure** : 7 périodes · 8 traditions · 10 disciplines · 143 fiches de penseur ·
+- **Structure** : 7 périodes · 8 traditions · 11 disciplines · 143 fiches de penseur ·
   75 œuvres · 101 concepts ; couverture concept↔œuvre 100 %, forces faibles 0, orphelins 0.
 - **Index** : `INDEX.md`, généré par `scripts/build_index.py`, recontrôlable par `--check`.

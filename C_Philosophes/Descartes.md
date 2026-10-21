@@ -69,6 +69,7 @@
 - **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Philosophie_de_lEsprit** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]].
 - **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 - **Œuvre** → [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]] (cogito, doute méthodique).
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (cogito, doute méthodique, idées innées).

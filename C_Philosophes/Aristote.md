@@ -53,6 +53,7 @@
 - **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → l'*eudaimonia*, la fragilité du bien et la vertu relues dans l'éthique des capabilities.
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
 - **Juste_milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste_milieu]].

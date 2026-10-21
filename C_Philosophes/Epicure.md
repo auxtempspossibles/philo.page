@@ -69,6 +69,7 @@
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — la sensation comme critère de vérité (canonique).
 - **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]] — refusée : la nature ne poursuit aucune fin.
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort n'est rien pour nous : l'athéorie de la mort.
+- **Néant** → [[E_Concepts/Neant/Neant|Néant]] — la mort comme non-être : rien à craindre, rien à vivre.
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — la peur de la mort, premier quart du tétrapharmakon.
 - **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — la version utilitaire : la justice est ce qui n'envoie pas de mal, en espérant n'en pas recevoir.
 

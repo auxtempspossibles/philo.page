@@ -68,6 +68,7 @@
 
 - **Discipline · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]**.
 - **Discipline · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]**.
+- **Discipline · [[B_Disciplines/Ontologie/Ontologie|Ontologie]]**.
 - **Discipline · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]**.
 
 - **Concept · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]]**.
@@ -92,6 +93,7 @@
 ## Concepts associés
 - **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]]
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
+- **Néant** → [[E_Concepts/Neant/Neant|Néant]] — le non-être relatif du *Sophiste* : l'Autre, non le pur rien.
 - **Maïeutique** → [[E_Concepts/Maieutique/Maieutique|Maïeutique]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]

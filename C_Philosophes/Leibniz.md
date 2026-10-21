@@ -70,6 +70,7 @@
 - **Filiation · Whitehead** → la *process philosophy* est une forme de néo-leibnizianisme
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 - **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (monades, harmonie préétablie, raison suffisante).

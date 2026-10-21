@@ -59,6 +59,7 @@
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]].
 - **Métaphysique / Théologie naturelle** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
 - **Courant** → [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]].
 

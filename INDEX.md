@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 10 disciplines, 143 fiches de penseur, 75 œuvres et 101 concepts.
+> 11 disciplines, 143 fiches de penseur, 75 œuvres et 101 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -38,6 +38,7 @@
 | `B_Disciplines/Litterature/` | Litterature — [[B_Disciplines/Litterature/Litterature|fiche]] |
 | `B_Disciplines/Logique/` | Logique — [[B_Disciplines/Logique/Logique|fiche]] |
 | `B_Disciplines/Metaphysique/` | Metaphysique — [[B_Disciplines/Metaphysique/Metaphysique|fiche]] |
+| `B_Disciplines/Ontologie/` | Ontologie — [[B_Disciplines/Ontologie/Ontologie|fiche]] |
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
@@ -272,7 +273,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 - [[A_Grege_Traditions/Prescolombienne/Nezahualcoyotl|Nezahualcoyotl]] — Naissance : 1397, Texcoco (Empire aztèque)
 
-## Les dix disciplines
+## Les onze disciplines
 
 ### Epistemologie — `B_Disciplines/Epistemologie/`
 
@@ -301,6 +302,10 @@ Fiches de penseur sans rattachement explicite à une page de période :
 ### Metaphysique — `B_Disciplines/Metaphysique/`
 
 [[B_Disciplines/Metaphysique/Metaphysique|fiche de la discipline]]
+
+### Ontologie — `B_Disciplines/Ontologie/`
+
+[[B_Disciplines/Ontologie/Ontologie|fiche de la discipline]]
 
 ### Phenomenologie — `B_Disciplines/Phenomenologie/`
 
