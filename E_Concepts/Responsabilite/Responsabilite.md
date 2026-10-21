@@ -1,14 +1,14 @@
 # La Responsabilité (concept)
 
-> **Note de concept** — l'obligation moralie de répondre de ses actes.
+> **Note de concept** — l'obligation morale de répondre de ses actes.
 > Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/) : pas de duplication, seulement des liens.
 
 ## La thèse
 
-La **responsabilité** suppose la liberté : on n'est responsable que si l'on a pu choisir autrement. Mais jusqu'où s'étend la responsabilité ? Aux actes individuels, ou aux conséquences collectives (climate change, guerres) ?
+La **responsabilité** suppose la liberté : on n'est responsable que si l'on a pu choisir autrement. Mais jusqu'où s'étend la responsabilité ? Aux actes individuels, ou aux conséquences collectives (changement climatique, guerres) ?
 
 - **Kant** : la responsabilité morale fondée sur l'autonomie — l'agent est loi pour lui-même.
-- **Sartre** : responsabilité totale — "l'homme est condamné à être responsable" de tout ce qu'il fait, même de ce qu'il ne fait pas.
+- **Sartre** : responsabilité totale — l'homme est **condamné à être responsable** de tout ce qu'il fait, même de ce qu'il ne fait pas (paraphrase de *L'Être et le Néant*, 1943).
 - **Responsabilité collective** : les philosophes contemporains (Arendt, Jonas) étendent la responsabilité aux actes collectifs et aux générations futures.
 
 ## Quatre formes de responsabilité
@@ -37,6 +37,18 @@ générations futures (climat, biotechnologies), la responsabilité des entrepri
 médias et de procédures structurées (paraphrase).
 C'est une notion à la fois individuelle et institutionnelle : elle se laisse définir par
 ce qu'elle engage — et non seulement par ce qu'elle permet (paraphrase).
+
+## Enseignement : ce que la responsabilité nous apprend
+
+La responsabilité n'est pas un simple jugement — c'est le **lien qui tisse la vie en commun**. Son enseignement se déploie en trois directions :
+
+1. **La responsabilité comme fondement de la société** — sans responsabilité, il n'y a plus de justice, plus de droit, plus de morale. L'enseignement kantien est que la responsabilité repose sur l'autonomie : je ne suis responsable que si je suis libre de choisir. Mais cette liberté n'est pas un don du ciel, c'est une condition de toute vie sociale — sans elle, aucun contrat, aucune promesse, aucun engagement n'a de sens.
+
+2. **La responsabilité comme extension** — Arendt et Jonas montrent que la responsabilité s'étend au-delà de l'individu. Dans un monde interconnecté, mes actes ont des conséquences que je ne peux pas contrôler ni même prévoir. L'enseignement d'Arendt et de Jonas est que la responsabilité doit s'étendre aux générations futures, à la planète, aux institutions — car la puissance technologique moderne dépasse la capacité de contrôle individuelle.
+
+3. **La responsabilité comme humilité** — le problème de l'attribution rappelle que la responsabilité n'est pas absolue. Si je ne pouvais pas éviter un dommage, ou si je ne comprenais pas ses conséquences, ma responsabilité est limitée. L'enseignement est que la justice exige de distinguer ce qui est imputable de ce qui ne l'est pas — et cette distinction est souvent difficile, parfois impossible.
+
+Ces trois enseignements — fondement social, extension, humilité — structurent le débat sur la responsabilité dans un monde complexe.
 
 ## Voir aussi
 
