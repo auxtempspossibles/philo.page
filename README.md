@@ -134,3 +134,18 @@ python3 scripts/build_index.py --check             # INDEX.md à jour
 > une dette bloquante ; la suite possible est une série S1→S5 sur les rangs 26 à 60.
 > Détail : [PLAN](./PLAN) §15-§18 et [GOAL](./GOAL).
 
+
+## ✅ Checklist A7 — Validation publique
+
+> **Objectif** : remonter tous les items en vert avant de déclarer « à jour » le corpus.
+
+- [ ] 100 % des penseurs fondamentaux ≥ 85 lignes
+- [ ] 90 % des concepts centraux ≥ 40 lignes
+- [ ] 90 % des œuvres fondamentales ≥ 70 lignes
+- [ ] `verify_links.py` : **0 lien cassé**, 0 fuite `wiki/`
+- [ ] Bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue)
+- [ ] `citation_check.py` : **0 erreur, 0 avertissement**
+- [ ] `artifact_check.py` : **0 artefact**
+
+---
+*Créée le : 2026-10-20 (A7)*
