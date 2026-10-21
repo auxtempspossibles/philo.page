@@ -41,7 +41,10 @@ DOCS_ROOT = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md
 
 def inbound_counts():
     cnt = Counter()
-    for root, _, names in os.walk(ROOT):
+    for root, dirs, names in os.walk(ROOT):
+        # Les copies de travail (`.worktrees/`) et les dossiers techniques ne
+        # sont pas des citations de fond : ils dupliquent le coffre.
+        dirs[:] = [d for d in dirs if not d.startswith(".")]
         for name in names:
             if not name.endswith(".md"):
                 continue
