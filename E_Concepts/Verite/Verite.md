@@ -40,6 +40,18 @@ La vérité est la propriété d'une proposition, d'une croyance ou d'une connai
 - **La post-vérité** — le concept permet de distinguer le mensonge (intention de tromper), l'erreur (croyance fausse) et l'indifférence à la vérité.
 - **Un idéal régulateur** — même faillible, la vérité reste ce à quoi la recherche prétend ; y renoncer, c'est renoncer à corriger les erreurs.
 
+
+## Enseignement : ce que la vérité nous apprend
+
+La vérité n'est pas seulement une propriété logique — c'est une **norme de vie intellectuelle**. Son enseignement se déploie en trois directions fondamentales :
+
+1. **La vérité comme norme d'enquête** — sans le principe de vérité, aucune discipline ne peut fonctionner. La science postule que les faits existent indépendamment de nos croyances ; le droit postule que les témoignages doivent correspondre à la réalité ; le journalisme postule que l'information doit être vérifiable. L'enseignement de la vérité est d'abord un enseignement sur **comment savoir** : vérifier, croiser les sources, distinguer fait et opinion. Sans cette discipline, toute communauté se disloque.
+
+2. **La vérité comme résistance au mensonge politique** — Arendt montre que le mensonge politique n'est pas une simple erreur, c'est une attaque contre le **monde commun** qui nous relie. Contraire à la fausse information (qui peut être corrigée par des faits), le mensonge politique vise à détruire le partage du réel entre les citoyens. L'enseignement arendtien est que défendre la vérité, c'est défendre la possibilité même de vivre ensemble dans une cité.
+
+3. **La vérité comme humility épistémique** — Tarski et les déflationnistes rappellent que « vrai » n'est pas une propriété mystérieuse mais un opérateur linguistique simple. Cet enseignement modeste est libérateur : il nous épargne les métaphysiques de la vérité au profit d'une pratique concrète — dire ce qui est, quand c'est vrai, et reconnaître quand on ne sait pas. La vérité n'est pas un trésor à posséder, c'est une attitude envers le réel.
+
+Ces trois enseignements — norme d'enquête, résistance au mensonge, humility épistémique — forment le socle d'une culture intellectuelle honnête, dans la science comme dans la vie publique.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Connaissance/Connaissance\|Connaissance]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Post-verite/Post-verite\|Post-vérité]]

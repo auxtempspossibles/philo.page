@@ -38,6 +38,18 @@ La liberté est la capacité d'un être rationnel à se déterminer par lui-mêm
 - **Surveillance et liberté** — la liberté négative est mise à l'épreuve par la surveillance numérique : l'absence d'intervention visible n'équivaut pas à l'absence de contrôle.
 - **Liberté et aliénation** — Marx et les critiques sociales rappellent qu'on peut être « libre » juridiquement et contraint économiquement ; la liberté formelle n'est pas la liberté réelle.
 
+
+## Enseignement : ce que la liberté nous apprend
+
+La liberté n'est pas seulement un concept abstrait — c'est un **outil d'analyse** pour comprendre les structures politiques, morales et sociales. Son enseignement se déploie en trois directions :
+
+1. **La liberté comme limite du pouvoir** — le principe de non-nuisance de Mill (1859) pose une règle simple mais radicale : le pouvoir social n'est légitime que pour empêcher le dommage à autrui. Tout ce qui ne nuit pas aux autres relève de l'individu. Cet enseignement fonde les démocraties libérales modernes et continue d'éclairer les débats sur la liberté d'expression, la vie privée et l'autonomie corporelle.
+
+2. **La liberté comme autonomie** — Kant transforme la liberté d'un simple "faire ce qu'on veut" en une **loi que la raison se donne à elle-même**. L'enseignement kantien est que la véritable liberté n'est pas l'absence de contrainte, mais l'obéissance à une loi que l'agent s'est donné par sa propre raison. Cela fonde l'idée de dignité : un être libre est un être qui peut se donner ses propres lois, et non un sujet passif des déterminismes.
+
+3. **La liberté mise en question par autrui** — Levinas renverse la perspective : la liberté n'est pas souveraine, elle est d'abord **mise en cause par le visage d'autrui**. L'enseignement lévinassien est que ma liberté s'arrête là où commence la responsabilité envers l'autre. Ce n'est pas un limitation de la liberté, c'est sa condition de sens — une liberté qui ignore autrui n'est plus une liberté humaine, mais une tyrannie.
+
+Ces trois enseignements — limite du pouvoir, autonomie rationnelle, responsabilité vis-à-vis d'autrui — forment un triptyque qui structure la pensée politique et morale depuis deux siècles.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Justice/Justice\|Justice]] · [[E_Concepts/Bien/Bien\|Bien]]

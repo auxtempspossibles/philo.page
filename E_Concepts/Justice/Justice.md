@@ -40,6 +40,18 @@ La justice est le principe qui organise l'attribution des biens, droits et devoi
 - **Justice intergénérationnelle** — les générations futures n'ont pas de voix ; la justice climatique oblige à penser des droits sans sujet présent.
 - **Reconnaissance** — Honneth, Taylor : la justice n'est pas seulement une distribution, elle est aussi la reconnaissance des identités et des différences.
 
+
+## Enseignement : ce que la justice nous apprend
+
+La justice n'est pas un principe abstrait — c'est un **cadre d'action** pour organiser les sociétés. Son enseignement se déploie en trois directions fondamentales :
+
+1. **La justice comme équilibre** — Aristote distingue la justice distributive (répartir selon le mérite) de la justice corrective (rétablir l'équilibre après un tort). Cet enseignement fonde tout le droit occidental : un système juste doit à la fois récompenser ce qui est mérité et réparer ce qui a été blessé. Sans cette double structure, aucune société ne peut fonctionner durablement.
+
+2. **La justice comme voile d'ignorance** — Rawls propose une méthode radicale : pour déterminer ce qui est juste, imaginez que vous ne savez pas qui vous serez dans la société — riche ou pauvre, talentueux ou non, favorisé ou défavorisé. Dans cette position, quel système choisiriez-vous ? L'enseignement rawlsien est que la justice exige des institutions qui profitent d'abord aux plus défavorisés, car c'est ce qu'un être rationnel choisirerait sans connaître sa place.
+
+3. **La justice comme réponse au tiers** — Levinas montre que la justice naît quand un **troisième** intervient dans la relation entre deux personnes. Dès lors, il faut comparer, mesurer, instituer. L'enseignement lévinassien est que la justice n'est pas un idéal lointain, mais une obligation immédiate : dès qu'il y a plusieurs personnes, il faut juger, répartir, décider. La justice est la traduction institutionnelle de l'éthique.
+
+Ces trois enseignements — équilibre, choix rationnel sous incertitude, réponse au tiers — forment les piliers de la pensée justice depuis l'Antiquité jusqu'aux débats contemporains sur la justice climatique et globale.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Bien/Bien\|Bien]] · [[E_Concepts/Dignite_Homme/Dignite_Homme\|Dignité de l'homme]] · [[E_Concepts/Responsabilite/Responsabilite\|Responsabilité]]
