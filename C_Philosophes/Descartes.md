@@ -20,8 +20,8 @@
 - **Fiche détaillée :** [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
 
 ## Idées clés
-1. **Le doute méthodique** — Doute systématique de toutes les croyances pour trouver un point d'appui certain. Trois niveaux : doute sensoriel, rêve, «.gen malin. Ce n'est pas un scepticisme final mais un instrument pour atteindre l'évidence (*Discours de la méthode*, IVe partie).
-2. **Le cogito** (« Je pense, donc je suis ») — Premier principe indubitable découvert par le doute hyperbolique. Même si un «.gen malin me trompe, je ne puis douter que je doute → donc je suis, en tant que chose pensante (*res cogitans*). Ce n'est pas un syllogisme (« je pense → je suis ») mais une intuition immédiate (*Discours*, IV, AT VI, 32 ; *Meditations*, AT VII, 25).
+1. **Le doute méthodique** — Doute systématique de toutes les croyances pour trouver un point d'appui certain. Trois niveaux : doute sensoriel, rêve, le génie malin. Ce n'est pas un scepticisme final mais un instrument pour atteindre l'évidence (*Discours de la méthode*, IVe partie).
+2. **Le cogito** (« Je pense, donc je suis ») — Premier principe indubitable découvert par le doute hyperbolique. Même si un génie malin me trompe, je ne puis douter que je doute → donc je suis, en tant que chose pensante (*res cogitans*). Ce n'est pas un syllogisme (« je pense → je suis ») mais une intuition immédiate (*Discours*, IV, AT VI, 32 ; *Meditations*, AT VII, 25).
 3. **L'idée claire et distincte** — Criterion de vérité : est vrai ce qui se présente « si clairement et si distinctement » à l'esprit qu'il ne peut être mis en doute (*Discours*, IV). Ce criterion sera problématisé par le doute sur la fiabilité de la mémoire.
 4. **Les idées innées** — L'âme possède nativement des idées (Dieu, substance, infini, vérité éternelle) qui ne proviennent ni des sens ni de l'imagination. Elles sont le fondement de la connaissance vraie (*Meditations*, III).
 5. **Dieu garant de vérité** — L'existence d'un Dieu parfait et non trompeur garantit que les idées claires et distinctes sont vraies. Dieu fonde la science et la fiabilité de la raison (*Meditations*, III-V).

@@ -55,7 +55,7 @@
 - **Friedrich Nietzsche** : il lit Taine et reprend l'idée d'une psychologie historique, mais attaque la théorie du milieu et la réduction du génie à des conditions extérieures [(Sorosina)](https://doi.org/10.3390/genealogy5030073).
 - **Gustave Flaubert** : dans sa correspondance, Flaubert objecte à l'explication de l'œuvre par le seul milieu et insiste sur l'art, la composition et la singularité ; cette objection limite la lecture exclusivement causale de Taine [(Centre Flaubert)](https://flaubert.univ-rouen.fr/correspondance/correspondance/5-novembre-1866-de-gustave-flaubert-%C3%A0-hippolyte-taine/).
 - **Annales** : Taine appartient à la préhistoire de l'historiographie française, mais l'École des Annales se construit en réaction contre les grands systèmes déterministes ; il est un précurseur critique, non un maître direct de Febvre ou Bloch [(Monod)](https://obtic.huma-num.fr/obvil-web/corpus/critique/monod_maitres-histoire).
-- **Réception coloniale et raciologie** : la formule tainienne a été mobilisée par des écrivains naturalistes et coloniaux, notamment dans les justifications de la « mission civilisatrice » ; cela ne permet pas d'attribuer à Taine un programme eugéniste explicite. La distinction entre influence, réception et appropriation est essentielle [(Greenshields, 2009)](http://hdl.handle.net/10388/etd-12042009-151903) [(Douglas, 2008)](https://doi.org/10.22459/fb.11.2008.02).
+- **Réception coloniale et raciologie** : la formule tainienne a été mobilisée par des écrivains naturalistes et coloniaux, notamment dans les justifications de la « mission civilisatrice » ; cela ne permet pas d'attribuer à Taine un programme eugéniste explicite. La distinction entre influence, réception et appropriation est essentielle [(Greenshields, 2009)](https://hdl.handle.net/10388/etd-12042009-151903) [(Douglas, 2008)](https://doi.org/10.22459/fb.11.2008.02).
 - **Postérité politique** : *Les Origines* a nourri des débats sur la Révolution et la centralisation, mais sa « scientificité » et ses thèses sur les peuples restent contestées par les historiens et par la recherche contemporaine sur la race [(Persée)](https://www.persee.fr/doc/mcm_1146-1225_1996_num_14_1_1153).
 
 ## Influences
@@ -107,7 +107,7 @@
 ## Notes personnelles
 - Taine reste une pièce maîtresse de l'histoire intellectuelle du XIXe siècle : il relie littérature, psychologie, art et histoire par une même ambition explicative.
 - Lire sa méthode avec ses documents et ses historiens, tout en refusant de transformer ses types sociaux en espèces humaines.
-- La question féconde n'est pas « la triade explique-t-elle tout ? », mais « quelles conditions rend-elle visibles, et quelles formes d'action efface-t-elle ? ».
+- La question féconde n'est pas de savoir si la triade explique tout, mais quelles conditions elle rend visibles et quelles formes d'action elle efface.
 
 ---
 *Créée le : 2026-09-06*

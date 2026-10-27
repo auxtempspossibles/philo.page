@@ -30,7 +30,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules")
+SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules",
+             "copilot", ".copilot")
 DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md")
 
 # Sections où une citation en prose est légitime (référence, traduction, repère).
@@ -52,25 +53,45 @@ REPERE = re.compile(
 NOM_PROPRE = re.compile(r"[A-ZÉÀÂÇÎÔÛ]")
 
 
-def attribue(ligne, fin_quote):
-    """Vrai si la citation qui se termine à l 'index `fin_quote` porte une source
-    ou une mention de paraphrase."""
+def _attribution_avant(prefixe):
+    """Vrai si la phrase qui précède la citation porte déjà sa source : titre
+    d'œuvre en italique, parenthèse avec repère (chapitre, §, p., éd., trad.)
+    ou nom propre, mention de paraphrase. C'est le style dominant du coffre
+    (« *Le Mythe de Sisyphe*, ch. I — « … » »)."""
+    phrase = prefixe
+    if any(m in phrase for m in MARQUEURS):
+        return True
+    if re.search(r"\*[^*]{3,}\*", phrase):
+        return True
+    for mp in re.finditer(r"\(([^)]*)\)", phrase):
+        interieur = mp.group(1)
+        if REPERE.search(interieur):
+            return True
+        if len(interieur) >= 6 and NOM_PROPRE.search(interieur):
+            return True
+    return False
+
+
+def attribue(ligne, debut_quote, fin_quote):
+    """Vrai si la citation porte une source ou une mention de paraphrase,
+    avant (même phrase) ou après (même ligne) le guillemet fermant."""
     if any(m in ligne for m in MARQUEURS):
         return True
     suite = ligne[fin_quote:]
     m = re.match(r"\s*[*_]*\s*(.*)", suite)
-    if not m:
-        return False
-    reste = m.group(1)
-    if reste.startswith(("—", "–", "-")):
-        return len(reste.strip()) > 2
-    mp = re.match(r"\s*\(([^)]*)\)", reste)
-    if mp:
-        interieur = mp.group(1)
-        if REPERE.search(interieur):
-            return True
-        return len(interieur) >= 6 and bool(NOM_PROPRE.search(interieur))
-    return False
+    if m:
+        reste = m.group(1)
+        if reste.startswith(("—", "–", "-")):
+            if len(reste.strip()) > 2:
+                return True
+        mp = re.match(r"\s*\(([^)]*)\)", reste)
+        if mp:
+            interieur = mp.group(1)
+            if REPERE.search(interieur):
+                return True
+            if len(interieur) >= 6 and NOM_PROPRE.search(interieur):
+                return True
+    return _attribution_avant(ligne[:debut_quote])
 
 
 def collect():
@@ -127,7 +148,7 @@ def main(args):
             # citation en prose
             if section not in SECTIONS_CITE:
                 for m in QUOTE.finditer(line):
-                    if not attribue(line, m.end()):
+                    if not attribue(line, m.start(), m.end()):
                         avertissements.append((rel, i + 1, "citation en prose sans attribution",
                                                m.group(1)[:80].replace("\n", " ") + "…"))
             # URL
