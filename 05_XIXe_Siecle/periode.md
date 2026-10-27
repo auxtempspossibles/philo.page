@@ -163,6 +163,16 @@ Contre le **positivisme** qui achève le siècle, une ligne **spiritualiste** tr
 |---|---|---|---|
 | **Henri Bergson** | 1859–1941 | [C_Philosophes/Bergson.md](../C_Philosophes/Bergson) | **Durée** contre temps spatialisé ; mémoire et cerveau (*Matière et mémoire*) ; **élan vital** (*L'Évolution créatrice*, 1907) ; intuition ; morale close / ouverte (*Les Deux Sources*, 1932) ; « la mécanique appelle la mystique » — la ligne K1 de la philosophie de la technique |
 
+## X — Christianisme russe, non-résistance et anarchisme chrétien (1880–1910)
+
+> *« Le royaume de Dieu est au-dedans de vous »* (Luc 17, 21) — titre du livre de Tolstoï (1894).
+
+À la fin du siècle, face au positivisme et au marxisme, une ligne **religieuse radicale** refuse de séparer la foi de la politique : pour Tolstoï, le Sermon sur la montagne est la seule autorité, la non-résistance au mal par la force la seule politique chrétienne, et l'État comme l'Église reposent sur la violence. Son influence dépasse la Russie : Gandhi lit *Le Royaume de Dieu est en vous* et engage avec lui une correspondance en 1909-1910. L'Église orthodoxe l'excommunie en 1901 ; sa critique de la modernité, de l'art de caste et de la propriété en fait un précurseur de l'anarchisme chrétien et de la non-violence du XXe siècle.
+
+| Penseur | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Léon Tolstoï** | 1828–1910 | [C_Philosophes/Leon_Tolstoi.md](../C_Philosophes/Leon_Tolstoi) | Non-résistance au mal, anarchisme chrétien, critique de l'État, de la propriété et de l'art ; *Guerre et Paix* (1869), *Anna Karénine* (1877), *Le Royaume de Dieu est en vous* (1894) |
+
 ## Avant / Après
 
 - **Avant :** Modernité ([../04_Modernite/periode](../04_Modernite/periode)). Le XIXe siècle hérite de Kant (subjectivité), de la Révolution française (liberté, égalité), de la révolution industrielle (technique), de Darwin (évolution).
@@ -192,6 +202,7 @@ Contre le **positivisme** qui achève le siècle, une ligne **spiritualiste** tr
 - [x] Fiche Ernest Renan (1823-1892) — [C_Philosophes/Ernest_Renan](../C_Philosophes/Ernest_Renan)
 - [x] Fiche Charles Renouvier (1815-1903) (philosophie française) — [C_Philosophes/Charles_Renouvier](../C_Philosophes/Charles_Renouvier)
 - [x] Fiche Vladimir Soloviev (1853-1900) (philosophie russe) — [C_Philosophes/Vladimir_Soloviev](../C_Philosophes/Vladimir_Soloviev)
+- [x] Fiche Léon Tolstoï (1828-1910) (roman, non-résistance, anarchisme chrétien) — [C_Philosophes/Leon_Tolstoi](../C_Philosophes/Leon_Tolstoi) + §X
 - [x] Lien vers [`B_Disciplines/Philosophie_Politique/`](../B_Disciplines/Philosophie_Politique/) — Marx, Tocqueville
 - [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/) — Kierkegaard
 - [x] Lien vers [`E_Concepts/Histoire/`](../E_Concepts/Histoire/) — concept central du XIXe

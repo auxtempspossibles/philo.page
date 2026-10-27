@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 143 fiches de penseur, 75 œuvres et 101 concepts.
+> 11 disciplines, 144 fiches de penseur, 75 œuvres et 101 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 136 |
+| Fiches de penseur (`C_Philosophes/`) | 137 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
 | Œuvres (`D_Oeuvres/`) | 75 |
 | Concepts (`E_Concepts/`) | 101 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 136 fiches de penseur |
+| `C_Philosophes/` | 137 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
 | `D_Oeuvres/` | 75 œuvres |
 | `E_Concepts/` | 101 concepts |
@@ -134,6 +134,7 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 - [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
 - [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre)
 - [[C_Philosophes/Karl_Marx|Karl Marx]] — Le matérialisme historique de Marx reste l'une des tentatives les plus ambitieuses pour penser ensemble économ
+- [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
 - [[C_Philosophes/Mikhail_Bakunin|Mikhail Bakounine]] — Naissance : 30 mai 1814 (19 mai au calendrier julien), Prutnevo (gouvernement de Tver, Russie)
 - [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Proudhon est l'un des pères de l'anarchisme et du socialisme libertaire. Sa formule la propriété, c'est le vol
 - [[C_Philosophes/Robert_Owen|Robert Owen]] — Owen est le prototype du capitaliste philanthrope converti au socialisme. Son originalité n'est pas théorique 
@@ -321,7 +322,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-136 fiches, classées alphabétiquement.
+137 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — y sert à 17 ans, aveuglé partiellement par le gaz), la montée des totalitarismes, puis la
@@ -396,6 +397,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Lachelier|Jules Lachelier]] — République cherche une philosophie officielle capable de fonder la morale laïque sans
 - [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
 - [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Leibniz est le plus grand intellectuel de son siècle (avec Newton). Il a fondé (ou co-fondé) :
+- [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
 - [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Leonardo Bruni est le pont entre Pétrarque et Érasme : il prend l'humanisme naissant de Pétrarque (solitaire, 
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906, Kaunas (Kovno, Lituanie)
 - [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Machiavel est le penseur le plus mal lu de l'histoire de la philosophie. Le machiavélisme … est une invention 

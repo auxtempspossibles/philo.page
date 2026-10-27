@@ -2,7 +2,7 @@
 
 > **Point d'entrée** : la table des matières complète du coffre est dans
 > [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 11 disciplines,
-> 143 fiches de penseur, 75 œuvres et 101 concepts, tous liens vérifiés.
+> 144 fiches de penseur, 75 œuvres et 101 concepts, tous liens vérifiés.
 > `INDEX.md` est **généré** par [`scripts/build_index.py`](./scripts/build_index.py) :
 > après toute création de fiche, relancer `python3 scripts/build_index.py`.
 
@@ -122,8 +122,8 @@ python3 scripts/build_index.py --check             # INDEX.md à jour
 | Orphelins (0 lien entrant) | ✅ **0** |
 | Penseurs invisibles dans l 'index | ✅ **0** |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
-| Table des matières | ✅ `INDEX.md` — 661 lignes, **généré** par `scripts/build_index.py` |
-| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **143** fiches de penseur (136 + 7 auteurs contemporains) · **75** œuvres · **101** concepts |
+| Table des matières | ✅ `INDEX.md` — 663 lignes, **généré** par `scripts/build_index.py` |
+| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **144** fiches de penseur (137 + 7 auteurs contemporains) · **75** œuvres · **101** concepts |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
 | Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
 | Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |

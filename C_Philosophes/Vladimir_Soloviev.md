@@ -38,7 +38,7 @@
 ## Positions et débats
 
 - **Contre le positivisme de Comte** : le « culte de l'Humanité » est une religion sans Dieu, un humanitarisme qui prépare l'Antéchrist.
-- **Contre Tolstoi** : Soloviev refuse la non-résistance au mal et le christianisme purement rationnel de Tolstoi ; le mal doit être combattu, y compris par la force légitime.
+- **Contre [[C_Philosophes/Leon_Tolstoi|Tolstoï]]** : Soloviev refuse la non-résistance au mal et le christianisme purement rationnel de Tolstoï ; le mal doit être combattu, y compris par la force légitime.
 - **Contre Nietzsche** : l'Antéchrist de 1900 est aussi une réponse au surhomme — un humanisme sans Dieu produit un maître, non un libérateur.
 - **Avec les slavophiles et les occidentalistes** : il refuse les deux camps — la Russie doit réconcilier l'Orient et l'Occident (« l'idée russe »), non choisir un camp.
 - **Avec Schelling et Hegel** : admiration pour le système, puis dépassement par la Sophia et la liberté ; il retient de Schopenhauer le pessimisme pour mieux le convertir.
