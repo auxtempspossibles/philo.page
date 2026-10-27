@@ -424,6 +424,25 @@ distants** (séries Profondeur, R1–R7, œuvres, concepts, index, outillage). F
 - Trois liens cassés par le mélange des nommages ont été corrigés (`Pierre_de_la_Ramee`,
   `Guillaume_Bude`).
 - **Mesures après fusion** : 397 fichiers, **6 887 liens**, **0 cassé**, **0 fuite `wiki/`**.
-- ⚠️ **Dette nouvelle** : `verify_links.py --bidirectional` signale **148 retours manquants**
-  (contre 39 avant la fusion) — les 34 fiches locales conservées ne pointent pas vers les hubs et
-  œuvres créés en octobre. Chantier de cleanup à ouvrir ; ne pas l'imputer à une revue.
+
+### Nettoyage consécutif (2026-10-27, même session)
+
+Les dettes constatées après la fusion ont été **soldées** :
+
+| Dette | Avant | Après | Commit |
+|---|---|---|---|
+| Retours bidirectionnels manquants | 148 | **0** | `6932b84` (36 fiches, +148 liens) |
+| Artefacts non latins / jointures | 33 | **0** | `cc51377` (28 fragments réparés) |
+| Concepts sous le seuil de profondeur | 3 | **0** | `c4ae50d` (Épochè 53 l., Idéalisme subjectif 53 l., Tathandlung 51 l.) |
+| Avertissements de citation | 50 | **0** | `ba78bd8` (attribution avant citation reconnue + 3 corrections) |
+
+- Les artefacts étaient de vrais défauts de contenu : fragments chinois, russes et anglais
+  hallucinés dans les fiches creusées en septembre (« 才会有 », « 稳固 », « философия »,
+  « 社会中 », « 科学 », « secretary », « friendship »…), plus « .gen malin » pour « génie malin »
+  chez Descartes.
+- `citation_check.py` reconnaît désormais l'attribution placée **avant** la citation (style
+  dominant du coffre) ; deux autres corrections de fond : citation écartée d'Engels marquée
+  « non retrouvée », et URL `hdl.handle.net` passée en HTTPS chez Taine.
+- **Reste ouvert** : couverture œuvre ↔ penseur **42 %** (68/160 ; 92 penseurs sans fiche-œuvre) —
+  programme éditorial de long terme, non bloquant. `depth_metrics` et `citation_check` sortent
+  désormais **0** ; `verify_links.py` : 397 fichiers, 7 035 liens, 0 cassé, bidirectionnalité OK.
