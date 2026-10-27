@@ -19,6 +19,8 @@
 | *Esthétique* (Leçons) | posth. 1835–1838 | L'art : symbole, classique, romantique ; la « fin de l'art » |
 | *Leçons sur la philosophie de la religion* | posth. 1832 | Religion et philosophie ; la religion absolue comme savoir de l'Esprit |
 
+- **Fiche détaillée :** [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l'esprit]]
+
 ## Idées clés
 1. **L'Esprit absolu** — La réalité, c'est l'**Esprit** (*Geist*) qui se déploie et se connaît lui-même. Le monde est l'histoire de l'Esprit se réalisant. C'est l'**idéalisme absolu** : toute la réalité est pensée pensante. « Ce qui est rationnel est réel ; ce qui est réel est rationnel. » (*Grundlinien der Philosophie des Rechts*, Vorrede, HW 7:24) [(attesté)](https://hegel-system.de/de/va1wirklich.htm). → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[E_Concepts/Raison/Raison|Raison]]
 2. **La substance devenue sujet** — Hegel renouvelle la catégorie de substance héritée de Spinoza et Aristote : « Il faut saisir et exprimer le vrai non comme substance, mais tout autant comme sujet. » (*Phänomenologie des Geistes*, Vorrede §17). La substance n'est pas un substrat passif mais le mouvement même par lequel l'Esprit se pose et se reconnaît. « La substance vivante est en vérité le sujet » (§18). [(attesté)](https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm) → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
@@ -98,12 +100,19 @@
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
 - **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|L'ontologie]]
+- **Auteur** → [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]
+- **Auteur** → [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]
 
 ## Concepts associés
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Beauté / Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté / Esthétique]]
+- **L'Idée** → [[E_Concepts/Idee/Idee|L'Idée]]
+- **Theorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie des Formes]]
+- **Le Travail** → [[E_Concepts/Travail/Travail|Le Travail]]
 
 ## Notes personnelles
 - Hegel est **le plus grand philosophe systématique** de la modernité. Il a tenté de penser **tout** : la logique, la nature, l'histoire, le droit, l'art, la religion. Son système a une cohérence interne qui force l'admiration, même en désaccord.

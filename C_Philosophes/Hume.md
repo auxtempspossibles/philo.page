@@ -16,6 +16,8 @@
 | *Histoire d'Angleterre* (6 vol.) | 1754-62 | Succès commercial majeur — plus lu de son vivant que ses œuvres philosophiques. Retrace l'histoire de l'Angleterre de Jules César à 1688. |
 | *Dialogues sur la religion naturelle* | 1779 (posthume) | Dialogue entre trois personnages (Cléanthe, Philon, Déméa) sur l'existence de Dieu, le dessein, le mal. Texte anticlérical majeur. |
 
+- **Fiche détaillée :** [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|L'Enquête sur l'entendement humain]]
+
 ## Idées clés
 1. **Principe de copie** *(Copy Principle)* — Toute perception se divise en **impression** (vive : sensation, émotion) et **idée** (image affaiblie de l'impression). Toute idée simple dérive d'une impression simple correspondante : « Toutes nos idées simples, lors de leur première apparition, sont dérivées d'impressions simples qui leur correspondent et qu'elles représentent exactement. » (T 1.1.1.7, SBN 4). Sans impression correspondante, pas d'idée — c'est le critère empiriste du sens. → [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 2. **La fourche de Hume** *(Hume's Fork)* — Deux genres de raisonnement irréductibles : les **relations d'idées** (démonstratives, nécessaires — mathématique, logique) et les **questions de fait** (probables, Contingentes —'expérience). La métaphysique traditionnelle mélangé ces deux genres, d'où ses pseudo-problèmes. → [[B_Disciplines/Logique/Logique|Logique]] · [[E_Concepts/Methode/Methode|Méthode]]
@@ -81,6 +83,8 @@
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Últique]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|L'Épicurisme (307 av. J.-C. → Ier s. apr. J.-C.)]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 
 ## Concepts associés
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
@@ -90,6 +94,8 @@
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]]
 - **Induction** — Problème de l'induction : aucun fondement rationnel à la généralisation inductive ; instinct naturel, non démonstration.
+- **La Causalité** → [[E_Concepts/Causalite/Causalite|La Causalité]]
+- **Le Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Le Déterminisme]]
 ## Notes personnelles
 - Le **problème de l'induction** est l'un des problèmes non résolus les plus importants en épistémologie : comment justifier la science si l'induction n'est pas rationnellement fondée ? Popper tente de contourner le problème par la falsificationnisme, mais l'induction reste un nœud gordien.
 - La **distinction fait/valeur** (is/ought, T 3.1.1.27) est fondamentale en éthique et en philosophie politique : on ne peut pas déduire des valeurs de simples faits. Elle sépare la description des sciences naturelles de la prescription morale.

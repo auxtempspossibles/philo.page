@@ -91,6 +91,10 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]]
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique et anthropocène (courant)]]
+- **Auteur** → [[A_Grege_Traditions/Islamique/Ibn_Khaldoun|Ibn Khaldoun (ʿIbn Ḫaldūn, 1332-1406)]]
+- **Auteur** → [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]
+- **Auteur** → [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]
 
 ## Concepts associés
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]]
@@ -99,6 +103,9 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]]
+- **La Conscience** → [[E_Concepts/Conscience/Conscience|La Conscience]]
+- **La Matière** → [[E_Concepts/Matiere/Matiere|La Matière]]
+- **Le Travail** → [[E_Concepts/Travail/Travail|Le Travail]]
 
 ## Notes personnelles
 - Le matérialisme historique de Marx reste l'une des tentatives les plus ambitieuses pour penser ensemble économie, histoire et politique. Il faut en maintenir la pertinence critique tout en dépassant les déterminismes qui ont été prêtés au marxisme.

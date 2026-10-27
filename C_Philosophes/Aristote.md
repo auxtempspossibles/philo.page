@@ -24,6 +24,11 @@
 | Poétique | ~335 av. J.-C. | Mimèsis, catharsis, structure de la tragédie |
 | Histoire des animaux / Parties des animaux | ~340 av. J.-C. | Zoologie, classification, finalisme naturel |
 
+- **Fiche détaillée :** [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
+- **Fiche détaillée :** [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|La Métaphysique]]
+- **Fiche détaillée :** [[D_Oeuvres/Physique_Aristote/Physique_Aristote|Physique]]
+- **Fiche détaillée :** [[D_Oeuvres/Politique_Aristote/Politique_Aristote|La Politique]]
+
 ## Idées clés
 1. **La substance (ousia) et l'hylémorphisme** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]] — Ce qui existe fondamentalement, ce ne sont pas les Formes séparées mais les individus concrets (le « ceci déterminé », tode ti), composés de **matière** (hylē) et de **forme** (morphē). La forme est l'essence immanente de la chose, non un modèle séparé : c'est la réponse d'Aristote au *chorismos* (séparation) de [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]].
 2. **Les quatre causes et la téléologie** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]] — Expliquer un être, c'est répondre à quatre questions : cause matérielle (de quoi ?), formelle (qu'est-ce ?), motrice (par quoi ?), finale (en vue de quoi ?). La cause finale fait de la nature un ordre finalisé : « la nature ne fait rien en vain ».
@@ -104,6 +109,10 @@
 - **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
+- **Auteur** → [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide (Mūsā ibn Maymūn, 1138-1204)]]
+- **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|L'ontologie]]
+- **Auteur** → [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]
 
 ## Concepts associés
 - **Substance (ousia)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]]
@@ -125,6 +134,17 @@
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
+- **L'alignement** → [[E_Concepts/Alignement/Alignement|L'alignement]]
+- **L'archè** → [[E_Concepts/Arche/Arche|L'archè]]
+- **Beauté / Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté / Esthétique]]
+- **La Causalité** → [[E_Concepts/Causalite/Causalite|La Causalité]]
+- **L'Éthique** → [[E_Concepts/Ethique/Ethique|L'Éthique]]
+- **La Forme** → [[E_Concepts/Forme/Forme|La Forme]]
+- **L'Idée** → [[E_Concepts/Idee/Idee|L'Idée]]
+- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]]
+- **La Matière** → [[E_Concepts/Matiere/Matiere|La Matière]]
+- **La méthode** → [[E_Concepts/Methode/Methode|La méthode]]
+- **La nature** → [[E_Concepts/Nature/Nature|La nature]]
 
 ## Notes personnelles
 - Aristote est **le premier grand systématicien** : logique, métaphysique, physique, biologie, psychologie, éthique, politique, rhétorique, poétique — presque toutes les disciplines savantes descendent de ses traités, qui ont servi de manuels pendant deux millénaires.

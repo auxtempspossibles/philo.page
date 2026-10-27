@@ -108,11 +108,14 @@
 ## Hubs
 - **Période et courant** → [[01_Antiquite/Neoplatonisme/periode|Antiquité tardive — Néoplatonisme]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+- **Auteur** → [[A_Grege_Traditions/Indienne/Shankara|Shankara (Adi Shankaracharya)]]
 
 ## Concepts associés
 - **Un, Intellect, Âme** ; **procession, conversion, union** ; **intuition et dialectique**.
 - **Corps, sensible et passages successifs** ; **matière et privation** ; **vertu, purification, bonheur**.
 - **Contemplation** ; **beauté** ; **logos et providence** ; **retour à la patrie intelligible**.
+- **Mystère** → [[E_Concepts/Mystere/Mystere|Mystère]]
+- **Theorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie des Formes]]
 
 ## Notes critiques
 - **Un / être :** « au-delà de l'Être » ne signifie pas que l'Un est une entité distincte du monde. Il n'est pas non plus un néant.

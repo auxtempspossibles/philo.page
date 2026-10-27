@@ -25,6 +25,8 @@
 | Les Mots | 1964 | Autobiographie ; retrace la conversion littéraire de l'enfance. |
 | L'Idiot de la famille | 1971-1972 | Sartre-Flaubert, monstre de 2 200 pages sur Gustave Flaubert. |
 
+- **Fiche détaillée :** [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant (Sartre, 1943)]]
+
 ## Idées clés
 1. **L'existence précède l'essence** → [[E_Concepts/Authenticite/Authenticite|Authenticité]] — L'homme n'a pas de nature prédéfinie ; il est d'abord, puis se définit par ses choix. Formulation canonique : conférence *L'Existentialisme est un humanisme* (1945, publiée 1946), réponse aux critiques marxistes et chrétiennes — l'homme « se fait » et « n'est rien d'autre que ce qu'il se fait » (Gallimard, 1996, p. 22-23).
 2. **Liberté « condamnée »** — L'homme est libre *même dans* la contrainte ; pas absence de limites mais capacité de choisir son rapport aux limites. « L'homme est condamné à être libre. » *L'Être et le Néant* (1943), conclusion de la quatrième partie. → [[E_Concepts/Liberte/Liberte|Liberté]]
@@ -92,6 +94,10 @@
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|L'ontologie]]
+- **Auteur** → [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]
+- **Auteur** → [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]
 
 ## Concepts associés
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
@@ -104,6 +110,12 @@
 - **Phénoménologie** (rapport) → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]]
 - **Existentialisme** (rapport) → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
 - **Engagement** (intellectuel) → [[E_Concepts/Authenticite/Authenticite|Authenticité]]
+- **L'Altérité** → [[E_Concepts/Alterite/Alterite|L'Altérité]]
+- **L'angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle]]
+- **La Conscience** → [[E_Concepts/Conscience/Conscience|La Conscience]]
+- **Le Libre arbitre** → [[E_Concepts/Libre_arbitre/Libre_arbitre|Le Libre arbitre]]
+- **Néant** → [[E_Concepts/Neant/Neant|Néant]]
+- **La Responsabilité** → [[E_Concepts/Responsabilite/Responsabilite|La Responsabilité]]
 
 ## Notes personnelles
 - Sartre est **le philosophe français du XXe siècle le plus célèbre de son vivant** : 50 000 à 100 000 personnes à son enterrement (15 avril 1980). Le philosophe que de Gaulle refusait de faire arrêter en 1960 (« On n'arrête pas Voltaire »).

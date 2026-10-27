@@ -23,6 +23,8 @@
 | *Somme théologique* (*Summa Theologiae*) | 1269–1274 (inachevée) | Synthèse monumentale foi/raison |
 | *Commentaire sur la Physique d'Aristote* | ~1268–1272 | Exégèse du mouvement, du temps et de la causalité |
 
+- **Fiche détaillée :** [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
+
 ## Idées clés
 1. **Les cinq voies** — Cinq preuves rationnelles de l'existence de Dieu (*ST* I, q.2, a.3) : mouvement, cause efficiente, contingence, degrés de perfection, finalité. Démarche *a posteriori*, non a priori (contrairement à Anselme).
 2. **Analogie de l'être** — L'être (*ens*) n'est pas dit de manière univoque (identique) ni équivoque (pure homonymie) entre Dieu et les créatures, mais par analogie : les créatures participent de l'être divin selon un mode fini.
@@ -85,6 +87,20 @@ Thomas est le **synthétiseur par excellence** de la philosophie aristotélicien
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Ethique]]
 - **Courant** → [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]]
+- **Auteur** → [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide (Mūsā ibn Maymūn, 1138-1204)]]
+- **Auteur** → [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne (Ibn Sina)]]
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|L'ontologie]]
+
+## Concepts associés
+
+- **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]]
+- **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
+- **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]]
+- **Juste milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]]
+- **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]]
+- **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]]
+- **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]]
+- **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]]
 
 ## Notes personnelles
 - La distinction essence/existence (*De ente et essentia*) est la clé de voûte de la métaphysique thomiste : les créatures existent réellement mais leur existence est reçue, finie, participer ; seul Dieu est son existence. Cette structure métaphysique a traversé tout l'aristotélisme moderne.

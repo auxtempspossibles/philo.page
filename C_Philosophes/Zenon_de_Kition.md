@@ -86,6 +86,8 @@
 - **École** → Stoïcisme (fondateur)
 - **Concept central** → Logos cosmique, Apatheia, Cosmopolitisme
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]
 
 ## Concepts associés
 
@@ -97,6 +99,7 @@
 - **Apatheia** — impassibilité intérieure atteinte par la raison et la compréhension du réel.
 - **Oikeiôsis** — mouvement naturel d'appropriation qui fonde l'éthique sur l'instinct de conservation élargi à tous les êtres raisonnables.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (autonomie intérieure face au destin).
+- **L'ataraxie** → [[E_Concepts/Ataraxie/Ataraxie|L'ataraxie]]
 
 ## Notes personnelles
 

@@ -26,6 +26,8 @@
 
 > **Éditions modernes de référence :** Villey-Saulnier (PUF, 1922-1923, révisée 1965) ; Strowski (Hachette, 1912, reproduction phototypique de l'exemplaire de Bordeaux) ; Pléiade (Balsamo, Magnien-Simonin, Magnien, 2007, texte de 1595).
 
+- **Fiche détaillée :** [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Les Essais (Michel de Montaigne, 1580-1588)]]
+
 ## Idées clés
 1. **Le « moi » comme matière philosophique** — Montaigne ne décrit pas seulement ses goûts ou ses maladies : il fait de l'**auto-examen** la matière même de la pensée. Le sujet de l'essai, c'est le **lecteur lui-même** : Montaigne se peint, mais c'est pour inviter chacun à se peindre. « *Je suis moi-même la matière de mon livre* » (Au lecteur). L'invention du mot « essai » (latin *exagium*, « peser ») est emblématique : peser le moi sans le figer. → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]]
 2. **Le pyrrhonisme tempéré** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] — Reprise du **scepticisme** antique ([[C_Philosophes/Pyrrhon|Pyrrhon]], Sextus Empiricus). On ne peut rien saisir avec certitude ; il faut **suspendre** le jugement (*epochê*). Mais ce doute n'est pas une paralysie : c'est une **libération** des dogmatismes et une sagesse pratique. Sur sa médaille personnelle (vers 1576), Montaigne fait graver, à côté de son âge, la devise grecque *Epecho* (« je m'abstiens ») et la devise française « Que sais-je ? ».
@@ -90,6 +92,7 @@
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (prudence, tolérance, conservatisme civique)
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (méthode du doute, expérience, critique de la scolastique)
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 
 ## Concepts associés
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
@@ -103,6 +106,8 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Conscience** (en lien avec *De la liberté de conscience*, I.19) — pas de fiche conceptuelle dédiée.
+- **L'angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle]]
+- **Ignorance socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]]
 
 ## Notes personnelles
 - Montaigne est **le père de l'essai moderne** (le mot est de lui, du latin *exagium*, « peser »). L'*Essai* est **le genre littéraire inventé** pour penser l'incertitude. Loin de l'austère traité scolastique, l'essai est un **livre de bord** d'un sujet qui doute.

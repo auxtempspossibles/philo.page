@@ -23,6 +23,8 @@
 | *Traités de géométrie et de l'arithmétique* | 1657–1658 | Pédagogie mathématique pour les messieurs de Port-Royal |
 | *Pensées* | inachevées, **posth. 1670** | Fragments d'un projet d'*Apologie de la religion chrétienne* |
 
+- **Fiche détaillée :** [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|Les Pensées]]
+
 ## Idées clés
 1. **Misère et grandeur de l'homme** — L'homme est un **roseau pensant**, « le plus faible de la nature » mais noble par la pensée (*Pensées*, Laf. 200 / Br. 347). Il est « un néant à l'égard de l'infini, un tout à l'égard du néant, un **milieu entre rien et tout** » (Laf. 199 / Br. 72). Toutes ces misères « prouvent sa grandeur » (Br. 397-398, 416) : c'est le drame anthropologique pascalien, ni ange ni bête. → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 2. **Le divertissement** — L'homme fuit son vide intérieur par les passions, les affaires, le jeu, la cour. Le divertissement n'est pas un plaisir, c'est une **évasion de soi** : « Tout le malheur des hommes […] [vient] de ne savoir pas demeurer en repos dans une chambre » (Laf. 136 / Br. 139). Toute notre vie consiste à chercher ce qui nous distraira de notre condition. → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
@@ -99,6 +101,9 @@
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
+- **L'angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle]]
+- **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]]
+- **Ignorance socratique** → [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]]
 
 ## Notes personnelles
 Pascal est **l'unique génie universel** français : mathématicien (probabilités, machines à calcul), physicien (vide, pression atmosphérique), polémiste (*Provinciales*), théologien, moraliste, écrivain.

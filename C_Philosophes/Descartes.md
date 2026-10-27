@@ -16,6 +16,9 @@
 | Les Passions de l'Âme | 1649 | Glande pinéale, passions, maîtrise des émotions par la volonté |
 | La Recherche de la vérité par la lumière naturelle | (inachevé, posthume) | Dialogue inachevé avec Polandre ; « cogito, ergo sum » y apparaît en latin |
 
+- **Fiche détaillée :** [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation (Descartes, 1641)]]
+- **Fiche détaillée :** [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]]
+
 ## Idées clés
 1. **Le doute méthodique** — Doute systématique de toutes les croyances pour trouver un point d'appui certain. Trois niveaux : doute sensoriel, rêve, «.gen malin. Ce n'est pas un scepticisme final mais un instrument pour atteindre l'évidence (*Discours de la méthode*, IVe partie).
 2. **Le cogito** (« Je pense, donc je suis ») — Premier principe indubitable découvert par le doute hyperbolique. Même si un «.gen malin me trompe, je ne puis douter que je doute → donc je suis, en tant que chose pensante (*res cogitans*). Ce n'est pas un syllogisme (« je pense → je suis ») mais une intuition immédiate (*Discours*, IV, AT VI, 32 ; *Meditations*, AT VII, 25).
@@ -75,6 +78,8 @@
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'Esprit]]
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|L'ontologie]]
 
 ## Concepts associés
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
@@ -85,6 +90,9 @@
 - **Substance** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance]]
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]
+- **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]]
+- **La Conscience** → [[E_Concepts/Conscience/Conscience|La Conscience]]
+- **La Matière** → [[E_Concepts/Matiere/Matiere|La Matière]]
 
 ## Notes personnelles
 - Le **Discours de la méthode** est écrit en français — choix politique et philosophique pour rompre avec la scolastique latine et s'adresser au public lettré.

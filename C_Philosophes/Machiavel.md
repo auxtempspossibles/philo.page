@@ -19,6 +19,8 @@
 | *Istorie fiorentine* (*Histoires florentines*) | commandée en 1520, achevée en 1525 | posthume, 1532 | Huit livres allant des origines de Florence à 1492 ; histoire officielle commandée par le cardinal Giulio de' Medici, mais critique de la division partisane et des Médicis. |
 | *La Mandragola* (*La Mandragore*) | après 1512 ; datation usuelle vers 1518, encore discutée | éditions anonymes dans les années 1520 | Comédie en cinq actes, en prose avec prologue en vers ; satire du mariage, de la superstition et de la crédulité cléricale, et non « mascarade ». |
 
+- **Fiche détaillée :** [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince]]
+
 ## Idées clés
 1. **La *verità effettuale della cosa* (vérité effective de la chose)** — *Prince*, XV : l'analyse repose sur les contraintes, les intérêts et les résultats observables plutôt que sur des républiques imaginaires ; c'est une méthode d'examen politique, non un positivisme scientifique ni un simple « réalisme ».
 2. **Apprendre à ne pas être toujours bon** — *Prince*, XV-XVIII : un prince doit pouvoir agir contre les conventions morales ordinaires pour préserver son État. Cela ne légalise pas toute violence : les chapitres XVI-X XIX maintiennent encore des exigences de prudence, de réputation et une nécessité d'éviter la haine.
@@ -89,6 +91,7 @@ Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présente
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 - **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique de la Renaissance]].
 - **Concept de réception** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]].
+- **Auteur** → [[A_Grege_Traditions/Islamique/Ibn_Khaldoun|Ibn Khaldoun (ʿIbn Ḫaldūn, 1332-1406)]]
 
 ## Concepts associés
 - **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] : catégorie postérieure, utile pour lire les réceptions, mais expression absente de Machiavel.

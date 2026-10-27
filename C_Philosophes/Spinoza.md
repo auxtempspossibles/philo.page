@@ -80,6 +80,7 @@
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Œuvre centrale** → [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]
 
 ## Concepts associés
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]

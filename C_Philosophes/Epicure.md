@@ -18,6 +18,8 @@
 | *Maximes capitales* (*Kuriai Doxai*) | ~300 av. J.-C. | 40 maximes de morale et de politique, texte de référence |
 | *Sentences Vaticanes* (*Sententiae Vaticanae*) | ~300 av. J.-C. | 80 sentences tirées d'un manuscrit Vatican, sur l'amitié et la sagesse |
 
+- **Fiche détaillée :** [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée]]
+
 ## Idées clés
 1. **Le tétrapharmakos (quadruple remède)** — Les quatre maximes qui libèrent de la peur : (a) les dieux sont bienheureux et ne s'occupent pas de nous ; (b) la mort n'est rien pour nous ; (c) la douleur intense est facile à supporter (elle est brève) ; (d) le vrai plaisir est à notre portée par la prudence. Forme catechétique de la doctrine, destinée à la mémorisation.
 2. **L'atomisme et le clinamen** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Etre/Etre|Être]] — Reprenant Démocrite (atomisme), Épicure pose que tout est atomes et vide. Innovation cruciale : le *clinamen* (déclinaison/κλίνειν) — les atomes ne tombent pas en ligne droite mais dévient légèrement, créant des collisions et donc un monde. Ce swerve est la condition de la liberté du individu et de la contingence du monde, sans quoi tout serait déterminé.
@@ -86,6 +88,10 @@
 - **Substance (atomes)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance]]
 - **Être (atomes et vide)** → [[E_Concepts/Etre/Etre|Être]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] (le plaisir comme souverain bien)
+- **L'angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle]]
+- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]]
+- **La Mort** → [[E_Concepts/Mort/Mort|La Mort]]
+- **Néant** → [[E_Concepts/Neant/Neant|Néant]]
 
 ## Notes personnelles
 - L'épicurisme est souvent réduit à la Gourmandise et à la débauche — c'est un contresens historique. Le Jardin prône la simplicité, l'amitié et l'absence de trouble. La « fête » épicurienne est sobre.

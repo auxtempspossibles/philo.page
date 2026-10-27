@@ -26,6 +26,8 @@
 | *Histoire officielle de la maison de Brunswick* | Projet inachevé (années 1690-1716) | Recherche historique et généalogique ; occupation principale à Hanovre |
 | *Opera omnia* | 1768 (éd. Dutens) | Première édition complète, en 6 volumes |
 
+- **Fiche détaillée :** [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|La Monadologie]]
+
 ## Idées clés
 
 1. **La monade** → [[E_Concepts/Etre/Etre|Être]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] — La substance est l'unité simple (*monas*, du grec *monos* : seul, unique). Les monades sont des « atomes de substance » : des **forces douées de perception et d'appétit**, sans parties, donc indestructibles. Elles n'ont pas de « fenêtres » : aucune monade n'agit sur une autre par influence directe. Chaque monade est un miroir vivant de l'univers, « sans portes ni fenêtres » (*Monadologie*, §7). Leibniz synthétise ici la tradition idéaliste (Platon, les Idées) et la tradition matérialiste (atomisme de Démocrite, Lucrèce, Gassendi).
@@ -99,6 +101,8 @@
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
+- **Tradition** → [[A_Grege_Traditions/Chinoise/periode|Tradition Chinoise]]
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|L'ontologie]]
 
 ## Concepts associés
 

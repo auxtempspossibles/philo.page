@@ -28,6 +28,8 @@
 | *De ignorantia sua et aliorum* | 1367–1371 | Défense de son humanisme contre quatre jeunes averroïstes ; autocritique du *Quod nihil scitur* de jeunesse |
 | *Epistola ad posteros* (Lettre à la postérité) | après 1370 | Autoportrait moral inachevé — source première de sa biographie |
 
+- **Fiche détaillée :** [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Le Canzonier]]
+
 ## Idées clés
 1. **Premier humanisme et l'homme mesure de soi** — Pétrarque incarne le *homo studiosus* laïc : un chrétien qui lit les Anciens non comme un clerc mais comme un guide de vie, et qui fait de l'individu la mesure de son expérience (autoportrait de la *Lettre à la postérité*). Il invente la figure de l'**humaniste** autant qu'une méthode. → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] · [[E_Concepts/Authenticite/Authenticite|Authenticité]]
 2. **Le retour aux antiques** — Il « ressuscite » Cicéron (découverte des *Lettres à Atticus* à Vérone en juin 1345, suivie de sa *Lettre à Cicéron*), Virgile, Sénèque, Tite-Live, lus jusque-là à travers les gloses scolastiques. Ce retour n'est pas d'érudition mais de **modèle de vie** : lire les Anciens pour mieux vivre et mourir. Il imagine même une *Lettre à Homère* (*Lettres familières* XXIV, 12). → [[E_Concepts/Histoire/Histoire|Histoire]]

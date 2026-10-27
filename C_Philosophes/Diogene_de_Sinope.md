@@ -60,6 +60,9 @@
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 - **Courant** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité]] (contexte) · cynisme.
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (cosmopolitisme).
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|L'Épicurisme (307 av. J.-C. → Ier s. apr. J.-C.)]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]
 
 ## Concepts associés
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — le bonheur par la réduction des besoins, non par la possession.
@@ -68,6 +71,7 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme indépendance (autarkeia) et non comme droit.
 - **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — la thèse socratique radicalisée : vivre en acte ce que l'on enseigne.
 - **l 'ascèse et la liberté, figures de la vie contemplative** → [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon_Alexandrie.md]].
+- **L'ataraxie** → [[E_Concepts/Ataraxie/Ataraxie|L'ataraxie]]
 
 ## Notes personnelles
 - Le rapport entre cynisme et bouddhisme (renoncement, détachement) est une piste féconde, mais les voies diffèrent : le cynique provoque le monde, le moine s'en retire.

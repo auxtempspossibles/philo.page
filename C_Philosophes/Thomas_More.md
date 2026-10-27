@@ -28,6 +28,8 @@
 | *De Tristitia Christi* (Sur la tristesse du Christ) | 1534–1535, inachevé | Méditation sur la Passion, rédigée à la Tour. |
 | *Correspondance* | 1499–1535 | Lettres à Érasme, Budé, Colet, sa fille Margaret ; document majeur de l'humanisme européen. |
 
+- **Fiche détaillée :** [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]]
+
 ## Idées clés
 1. **Le genre utopique : critique par contraste** → [[E_Concepts/Utopie/Utopie|Utopie]] — Le livre I attaque l'Europe (enclosures, mauvais gouvernement), le livre II décrit l'île idéale. More, par la voix de « Morus », conclut qu'il trouve « plusieurs institutions absurdes » et n'en souhaite voir suivre que « quelques-unes » (fin du livre II) : le texte **ne signe jamais** l'adhésion à la cité qu'il décrit — la fiction reste un miroir et un exercice dialectique.
 2. **Propriété et argent, source d'injustice** — « Tant qu'il y a propriété, et tant que l'argent demeurera la mesure de toutes choses, je ne pense pas qu'une nation puisse être gouvernée ni justement ni heureusement » (*Utopia*, livre I, trad. d'après le texte anglais attesté). Le gouvernement des autres cités est « une conspiration des riches, qui, sous prétexte de gouverner le public, ne poursuivent que leurs fins particulières » (*Utopia*, livre II, fin). → [[E_Concepts/Justice/Justice|Justice]]

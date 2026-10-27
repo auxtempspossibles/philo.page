@@ -28,6 +28,9 @@
 | La Prose du monde | 1969 *(posthume)* | Gallimard ; texte établi et présenté par Claude Lefort ; rédigé en 1950-1951. |
 | Cours de philosophie (1958-1959 et 1960-1961) | 1996 *(posthume)* | Gallimard ; texte établi par Stéphanie Ménasé, préface de Claude Lefort. |
 
+- **Fiche détaillée :** [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire (Bergson, 1896)]]
+- **Fiche détaillée :** [[D_Oeuvres/Phenomenologie_perception_Merleau_Ponty/Phenomenologie_perception_Merleau_Ponty|Phénoménologie de la perception]]
+
 ## Idées clés
 1. **Le corps propre** — Le corps n'est pas un objet que l'on possède mais la condition de toute perception : « le "corps propre" se dérobe dans la science même, au traitement qu'on veut lui imposer ». Il est sujet et objet à la fois, et sa perception est permanente alors qu'on ne peut en percevoir qu'une part. → [[E_Concepts/Etre/Etre|Être]] · [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] *(PP, I, p. 100 et p. 111, éd. « Tel »)*
 2. **L'« être-au-monde »** — « Le corps est le véhicule de l'« être-au-monde », et avoir un corps c'est pour un vivant se joindre à un milieu défini, se confondre avec certains projets et s'y engager continuellement. » Le corps n'est ni « pour soi » ni « en soi » : Merleau-Ponty y voit un « troisième genre d'être », entre le sujet pur et l'objet, ce qui ouvre l'accès pathique à autrui. → [[E_Concepts/Etre/Etre|Être]] · [[C_Philosophes/Heidegger|Heidegger]] *(PP, I, p. 111 et III, p. 407)*
@@ -118,6 +121,8 @@
 - **Tathandlung** → [[E_Concepts/Tathandlung/Tathandlung|Tathandlung / action]] (l'agir incarné, la motricité, le « comportement »)
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]] (« hyperdialectic » contre la négation et ses thèses figées)
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (*Les Aventures de la dialectique*, 1955 : le sens historique sans déterminisme)
+- **La durée** → [[E_Concepts/Duree/Duree|La durée]]
+- **Le milieu associé** → [[E_Concepts/Milieu_associe/Milieu_associe|Le milieu associé]]
 
 ## Notes personnelles
 - Le point de bascule de l'ouvrage est *Le Visible et l'invisible* : Merleau-Ponty y renonce à la distinction conscience / objet qui commandait *la Phénoménologie de la perception* (notes de travail, p. 253). Lire les deux livres en diachronie, c'est lire une auto-critique, pas un simple complément.

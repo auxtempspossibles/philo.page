@@ -23,6 +23,8 @@
 | *Appel aux conservateurs* | 1855 | Programme de ralliement des élites traditionalistes au positivisme. |
 | *Synthèse subjective, ou Système universel des conceptions propres à l'état normal de l'Humanité* | 1856 | **Appréciation sommaire** de la vie et du savoir — la dernière œuvre publiée du vivant de Comte. |
 
+- **Fiche détaillée :** [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]]
+
 ## Idées clés
 1. **La loi des trois états** — L'esprit humain (individuel et collectif) passe par trois états dans son développement : **théologique** (les phénomènes sont expliqués par des agents surnaturels), **métaphysique** (par des entités abstraites, des forces), **positif** (par des lois scientifiques). C'est l'**évolution intellectuelle** de l'humanité [(attesté)](https://plato.stanford.edu/entries/comte/) [(SEP §4.1)](https://plato.stanford.edu/entries/comte/). → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[E_Concepts/Histoire/Histoire|Histoire]]
 2. **Le positivisme** — Seule la **connaissance positive** (empirique, vérifiable, mathématisable, relative) a valeur. La métaphysique est **dépassée**, la théologie **infantile** ; mais le positivisme n'est pas un « culte de la science » — c'est une **philosophie politique** qui subordonne la science à la réorganisation sociale [(SEP §1)](https://plato.stanford.edu/entries/comte/). → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]

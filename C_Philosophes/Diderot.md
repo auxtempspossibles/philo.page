@@ -32,6 +32,8 @@
 | *Observations sur le Nakaz* | 1774 | Égalité, souveraineté nationale ; offert à Catherine |
 | *Essai sur la peinture* (titre complet : *…pour faire suite au Salon de 1765*) | écrit 1765/66, pub. an IV (1795-1796) | Dessin, couleur, clair-obscur ; admiré de Goethe |
 
+- **Fiche détaillée :** [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie (Diderot et d'Alembert, 1751-1772)]]
+
 ## Idées clés
 1. **L'Encyclopédie comme raison en mouvement** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Methode/Methode|Méthode]] — Le but : « changer la façon commune de penser » (article « Encyclopédie », t. V, 1755). Rassembler les connaissances éparses « pour que nos neveux, devenant plus instruits, deviennent en même temps plus vertueux » (article « Encyclopédie »). Le *Prospectus* (nov. 1750) transforme une traduction de Chambers en œuvre originale ; le renvoi et l'article-gage font du dictionnaire un organisme, pas un catalogue.
 2. **L'éclectisme contre le syncrétisme** → [[E_Concepts/Methode/Methode|Méthode]] — Article « Éclectisme » (Enc., t. V, 1755, p. 270 sq.) : « L'éclectique est un philosophe qui, foulant aux pieds le préjugé, la tradition, l'ancienneté… **ose penser de lui-même**. » Contre le syncrétique qui greffe des morceaux sur un système préexistant ; modèle : Descartes. Méthode de l'histoire philosophique autant que programme.

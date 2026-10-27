@@ -58,12 +58,14 @@
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 - **Courant** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité]] (contexte) · scepticisme pyrrhonien.
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (critiquée).
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 
 ## Concepts associés
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] — le concept même, dont Pyrrhon est l'origine.
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — les limites de la connaissance et l'impossibilité du critère.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — ni vraie ni fausse : la suspension porte sur la valeur de vérité des impressions.
 - **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]] — le mot, repris par Husserl en un sens méthodologique très différent (mise entre parenthèses de la thèse du monde).
+- **L'ataraxie** → [[E_Concepts/Ataraxie/Ataraxie|L'ataraxie]]
 
 ## Notes personnelles
 - Le scepticisme pyrrhonien n'est pas un nihilisme : c'est une pratique de libération. En cessant d'affirmer des choses qu'on ne peut pas savoir, on atteint la tranquillité (ataraxie).

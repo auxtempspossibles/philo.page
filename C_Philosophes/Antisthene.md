@@ -65,6 +65,11 @@
 - **Courant** → [[E_Concepts/Socratisme/Socratisme|Socratisme]].
 - **Intellectualisme_moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]].
 
+## Hubs
+
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]
+
 ## Notes personnelles
 - Antisthène est le maillon inaugural d'une des filiations les plus puissantes de la philosophie antique : **Socrate → Antisthène → Diogène → Cratès → Zénon → stoïcisme**. Sans lui, le cynisme n'aurait probablement pas pris la forme d'une école de vie radicale, et le stoïcisme aurait perdu une part essentielle de son inspiration pratique.
 - Sa position sociale d'« in-between » — Athénien par son père, Thracien par sa mère, citoyen de second rang — explique peut-être son hostilité aux préjugés de naissance et sa conviction que la vertu seule fonde la vraie noblesse.

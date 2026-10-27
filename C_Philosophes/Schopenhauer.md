@@ -22,6 +22,8 @@
 | *Parerga et Paralipomena* | 1851 | Recueil d'aphorismes et d'essais (*Essais et Aphorismes*, *Sur la sagesse de la vie*) ; le livre qui le rend célèbre |
 | *Le Monde comme volonté et comme représentation* | 1859 (3e éd. augmentée) | Dernière édition revue, publiée l'année avant sa mort |
 
+- **Fiche détaillée :** [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation]]
+
 ## Idées clés
 1. **Le monde comme représentation** — Toute réalité accessible au sujet est une *représentation* structurée par les formes kantiennes (espace, temps, causalité) et par le couple sujet/objet. Ouverture du livre I : « Die Welt ist meine Vorstellung » — « **Le monde est ma représentation** » (§1, attesté). → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 2. **La volonté comme chose-en-soi** — Par le corps, l'individu accède à l'intérieur des choses : « **le mot de l'énigme, c'est la volonté** » (livre II, §18). Étendu par analogie à toute la nature : « **la chose en soi n'est rien d'autre que la volonté** » (§21, attesté : « Ding an sich aber ist allein der Wille »). Volonté aveugle, impersonnelle, identique derrière la pluralité des phénomènes. → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[E_Concepts/Etre/Etre|Être]]
@@ -96,6 +98,8 @@
 - **Œuvre centrale** → *Le Monde comme volonté et comme représentation* (pas de fiche-œuvre dans `D_Oeuvres/`)
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]], [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
 - **Concept central** → volonté de vivre, souffrance constitutive, compassion, négation du vouloir (pas de fiches `E_Concepts/` correspondantes)
+- **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Le pessimisme et l'existentialisme naissant (1819–1855)]]
+- **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|L'existentialisme]]
 
 ## Concepts associés
 - **Volonté de vivre** — force aveugle et insatiable animant tous les êtres, du minéral à l'humain.
@@ -104,6 +108,8 @@
 - **Ascétisme** — le renoncement comme négation de la volonté, libération finale (*nirvâna*).
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — « illusion subjective » (essai de 1839).
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — la raison subordonnée au vouloir, organe secondaire de la représentation.
+- **L'angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle]]
+- **Beauté / Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté / Esthétique]]
 
 ## Notes personnelles
 Schopenhauer est le **philosophe pessimiste par excellence**, mais aussi l'un des premiers penseurs européens à prendre au sérieux les traditions indiennes. Sa lecture du *Bhagavad-Gîtâ* et des Upanishads, dès les années 1810, est une révélation : il place sur sa table de travail une statue de Bouddha et parle sans cesse du « nirvâna ».

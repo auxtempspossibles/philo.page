@@ -89,6 +89,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **Œuvre centrale** → [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la Morale]] (ressentiment, morale des faibles)
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 - **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
 
 ## Concepts associés
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]

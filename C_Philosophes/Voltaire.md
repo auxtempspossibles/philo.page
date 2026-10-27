@@ -23,6 +23,8 @@
 | *Siècle de Louis XIV* | 1751 | Histoire culturelle et politique du Grand Siècle |
 | *La Princesse de Babylone* | 1768 | Conte philosophique et anti-théologique |
 
+- **Fiche détaillée :** [[D_Oeuvres/Lettres_philosophiques_Voltaire/Lettres_philosophiques_Voltaire|Lettres philosophiques]]
+
 ## Idées clés
 1. **La tolérance et l'affaire Calas** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] — Le *Traité sur la tolérance* (1763) est rédigé après l'**affaire Calas** (1762-1765) : Jean Calas, marchand protestant de Toulouse, est roué et brûlé sous la torture pour un prétendu meurtre de son fils converti au catholicisme. Voltaire finance la bataille juridique, fait réviser le procès, obtient la réhabilitation de Calas en 1765 — acte fondateur de la défense des droits humains modernes. Pour Voltaire, la tolérance n'est pas l'indifférence mais la condition de la liberté.
 2. **Critique de l'Église et de la superstition** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] — Voltaire poursuit trois siècles de controverses : il combat le catholicisme comme superstition organisée, l'Inquisition, les « crimes du clergé » et le fanatisme religieux au nom de la [[E_Concepts/Raison/Raison|raison]]. L'expression « Écrasez l'infâme » (écrasez la superstition) condense son programme.

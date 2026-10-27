@@ -28,6 +28,8 @@
 | *Les Caractéristiques de l'époque actuelle* ; *La voie vers la vie bienheureuse* | 1806 (attesté) | Philosophie de l'histoire et religion populaire, distinctes de la technicalité de l'appareil d'Iéna. |
 | *Discours à la nation allemande* (*Reden an die deutsche Nation*) | 1808 (attesté) | Quatorze discours sur la nation, la langue, l'éducation et la liberté sous l'Empire napoléonien. |
 
+- **Fiche détaillée :** [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Principe de toute la science]]
+
 ## Idées clés
 1. **La *Wissenschaftslehre*** — Ce n'est ni le titre d'un livre unique ni la « science » au sens moderne : c'est la « doctrine de la science », projet de second ordre qui établit la possibilité et les principes des sciences, notamment de la logique et de la géométrie. [(attesté)](https://plato.stanford.edu/entries/johann-fichte/#FichPhilProj)
 2. **Le *Ich* qui se pose lui-même** — Premier principe : « le *Ich* se pose comme *Ich* ». *Setzen* signifie prendre conscience ou poser pour soi, non fabriquer un objet empirique depuis un esprit cosmique. [(attesté)](https://plato.stanford.edu/entries/johann-fichte/#Foun)

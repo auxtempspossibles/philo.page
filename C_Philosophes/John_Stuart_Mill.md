@@ -25,6 +25,8 @@
 
 > Toutes les références de la fiche sont données dans l'édition **Robson** (*The Collected Works of John Stuart Mill*, Toronto: University of Toronto Press / Routledge, 1963–1991, 33 vol.), par volume et page.
 
+- **Fiche détaillée :** [[D_Oeuvres/Utilitarisme_Mill/Utilitarisme_Mill|L'Utilitarisme]]
+
 ## Idées clés
 
 1. **L'utilitarisme qualitatif** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — Mill prolonge Bentham mais **corrige** son hédonisme quantitatif. Tous les plaisirs ne se valent pas : « Il vaut mieux être un homme insatisfait qu'un porc satisfait » (*Utilitarianism*, ch. 2, Robson **X:210-211**). Le plaisir de l'intellect, de l'imagination, du sentiment est **supérieur** en dignité à la simple sensation. La qualité d'un plaisir se juge par la préférence des **personnes compétentes** ayant goûté les deux.
@@ -113,6 +115,7 @@
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (libéralisme, harm principle)
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]] (induction, canons, syllogistique)
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (empirisme naturaliste, anti-*a priorisme*)
+- **Auteur** → [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]
 
 ## Concepts associés
 
@@ -128,6 +131,7 @@
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]] — anti-*a priorisme*, empirisme.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — limites au pouvoir social, vote plural.
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — critique de l'assujettissement des femmes et du prolétariat.
+- **L'Éthique** → [[E_Concepts/Ethique/Ethique|L'Éthique]]
 
 ## Notes personnelles
 

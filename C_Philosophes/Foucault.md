@@ -22,7 +22,10 @@
 | Histoire de la sexualité, t. 1 : La Volonté de savoir | 1976 | Hypothèse répressive mise à mal, pouvoir/savoir, biopouvoir |
 | Histoire de la sexualité, t. 2-3 (L'Usage des plaisirs / Le Souci de soi) | 1984 | Éthique antique, technologies de soi, subjectivation (t. 4 inachevé, publié en 1984) |
 
-> Aucune fiche-œuvre n'existe dans `D_Oeuvres/` pour Foucault (vérifié par `ls`, 2026-09-22) : titres laissés nus.
+> Deux fiches-œuvres existent désormais dans `D_Oeuvres/` : *Les Mots et les choses* et *Surveiller et punir* (ajoutées en octobre, fusion du 2026-10-27) ; les autres titres restent nus.
+
+- **Fiche détaillée :** [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les choses]]
+- **Fiche détaillée :** [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir]]
 
 ## Idées clés
 1. **Épistémè et archéologie** — *Les Mots et les choses* (1966) et *L'Archéologie du savoir* (1969) : chaque époque repose sur une matrice invisible de règles — l'**épistémè** — qui détermine ce qui peut se dire, se penser, se connaître. L'archéologie foucaldienne est l'analyse de ces formations discursives en deçà des conscience individuelles. → [[E_Concepts/Connaissance/Connaissance|Connaissance]], [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
@@ -85,6 +88,13 @@
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique et anthropocène (courant)]]
+- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]]
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
+- **Auteur** → [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]
+- **Auteur** → [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]
+- **Auteur** → [[F_Auteurs_Contemporains/Edward_Said|Edward Said]]
+- **Auteur** → [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]
 
 ## Concepts associés
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] (méthodes archéologique et généalogique : histoires spécifiques des systèmes de pensée)
@@ -93,6 +103,11 @@
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]] (formation discursive, fonction-auteur, retour du langage dans les Mots et les choses)
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (résistance immanente, critique, technologies de soi comme pratiques de liberté)
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]] (archéologie et généalogie)
+- **Le métarécit** → [[E_Concepts/Metarecit/Metarecit|Le métarécit]]
+- **Le pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Le pouvoir]]
+- **Le psychopouvoir** → [[E_Concepts/Psychopouvoir/Psychopouvoir|Le psychopouvoir]]
+- **Le Savoir** → [[E_Concepts/Savoir/Savoir|Le Savoir]]
+- **La surveillance** → [[E_Concepts/Surveillance/Surveillance|La surveillance]]
 
 ## Notes personnelles
 - Foucault ne cherche pas la « vérité » absolue, mais à comprendre comment les systèmes de savoir **produisent** des vérités. Sa méthode est une critique immanente : ce qui nous paraît naturel (la folie, le crime, la sexualité) est historiquement construit.

@@ -31,6 +31,8 @@
 | *Geheime Tagebücher* (Secret Diaries) | 1991 | Journaux intimes de la période 1914-1916 ; lecture de Tolstoi, conversion morale |
 | *Big Typescript* (TS 213) | 2000 | Manuscrit des années 1930, préfiguration des *Investigations* |
 
+- **Fiche détaillée :** [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractacus logico-philosophicus]]
+
 ## Idées clés
 1. **L'image logique du monde (Bildtheorie)** (*TLP* 1, 1.1, 2.12) → [[B_Disciplines/Logique/Logique|Logique]] — Le monde est la totalité des faits, non des choses (*TLP* 1.1). Une proposition est une image (*Bild*) d'un état de choses : ses éléments représentent des objets combinés comme les éléments de l'image. L'image « saisit la réalité » par la forme de représentation (Form der Abbildung), partagée entre l'image et le représenté (*TLP* 2.1511 : « *That is how a picture is attached to reality; it reaches right out to it* »). Cette théorie conditionne toute la première philosophie.
 2. **L'atomisme logique et la proposition élémentaire** (*TLP* 2.02, 2.0201, 3.25) — « Les objets sont simples » (*TLP* 2.02). Les propositions complexes s'analysent en propositions élémentaires (vraies ou fausses en vertu d'un seul état de choses), elles-mêmes fonctions de vérité des noms. La forme logique de la proposition est isomorphe à la forme du fait représenté : d'où l'idée que la logique montre la structure du monde (« la logique est une image du monde », *TLP* 4.121). La distinction *senseless* (tautologies) / *nonsensical* (métaphysique) en découle.
@@ -101,6 +103,7 @@
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
 - **Discipline (philosophie du langage)** → [[E_Concepts/Langage/Langage|Langage]] *(proxy : pas de fiche `B_Disciplines/Philosophie_du_langage/`)*
+- **Courant** → [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|La philosophie du langage (XXe siècle)]]
 
 ## Concepts associés
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]] — limite du langage (*Tractatus*), jeu de langage et usage (*Investigations*)

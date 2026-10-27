@@ -27,6 +27,9 @@ Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, cha
 | Les Nuées d'Aristophane | 423 av. J.-C. | Satire de Socrate (comédie ; auteur non fiché) |
 | Mémorables de Xénophon | ~390 av. J.-C. (datation discutée) | Autre source importante, portrait plus « conventionnel » ; œuvre non ficheée dans `D_Oeuvres` (texte) |
 
+- **Fiche détaillée :** [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]]
+- **Fiche détaillée :** [[D_Oeuvres/Criton_Platon/Criton_Platon|Le Criton (Platon, ~390 av. J.-C.)]]
+
 ## Idées clés
 1. **L'elenchos (examen réfutatoire)** — Méthode de dialogue par questions et réponses qui contraint l'interlocuteur à reconnaître ses contradictions. L'objectif n'est pas d'humilier, mais de purifier l'opinion et de préparer l'âme à la vérité. Xénophon résume la pratique : Socrate « examinait avec soin » ce que chacun croyait savoir (*Mémorables* IV, 7, 1). → [[E_Concepts/Dialectique/Dialectique|Dialectique]] · [[E_Concepts/Methode/Methode|Méthode]]
 2. **L'ironie socratique (*eirôneia*)** — Socrate feint l'ignorance, se déclare ne rien connaître (*Apologie* 21d), demande à apprendre de ses interlocuteurs. Cette ironie n'est pas moquerie : c'est une distance critique qui déstabilise les savoirs présumés et ouvre l'espace de l'interrogation. → [[E_Concepts/Question_socratique/Question_socratique|Question socratique]]

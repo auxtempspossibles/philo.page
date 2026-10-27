@@ -37,6 +37,8 @@
 | *Auch eine Geschichte der Philosophie* (2 Bd.) | 2019 | *Die okzidentale Konstellation von Glauben und Wissen* ; *Vernünftige Freiheit*. |
 | *Ein neuer Strukturwandel der Öffentlichkeit und die deliberative Politik* | 2022 | Actualisation du concept d'espace public à l'ère numérique. |
 
+- **Fiche détaillée :** [[D_Oeuvres/Espace_public_Habermas/Espace_public_Habermas|L'Espace public]]
+
 ## Idées clés
 1. **L'espace public** (*Strukturwandel der Öffentlichkeit*, 1962) → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] — Ni l'État, ni le marché, ni la famille : le lieu où des individus **privés** se réunissent pour traiter des affaires **publiques**, séparées idéologiquement des deux autres domaines (p. 30 de la trad. 1989). Sphère « représentative » du Moyen Âge (p. 7-10), sphère bourgeoise née dans les salons, les cafés et la presse littéraire des XVIIe-XVIIIe siècles (p. 20-6, 31-6), puis « refeudalisation » sous l'État social (p. 200-1, 208). La sphère est à la fois **idéal et idéologie** (p. 112).
 2. **L'agir communicationnel** (*Theorie des kommunikativen Handelns*, 1981, t. II) → [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]] — À côté de l'agir téléologique (viser le succès), il existe un agir par lequel les acteurs **s'entendent** sur quelque chose. Le langage n'est pas un instrument de la pensée : il constitue les relations sociales — la « thèse de l'incontournabilité » (SEP, § 2.2.1).
@@ -98,6 +100,8 @@
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode| Contemporain]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (démocratie délibérative, théorie du droit).
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (les trois intérêts de connaissance) · [[B_Disciplines/Ethique/Ethique|Éthique]] (éthique de discussion) · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (pensée postmétaphysique).
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]]
+- **Auteur** → [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]
 
 ## Concepts associés
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]] (rationalité communicationnelle contre rationalité instrumentale).
@@ -109,6 +113,8 @@
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]] (monde vécu contre système) · [[E_Concepts/Alienation/Alienation|Aliénation]] (réification).
 - **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]] (projet émancipateur inachevé) · [[E_Concepts/Progres/Progres|Progrès]].
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]] (action) · [[E_Concepts/Bien/Bien|Bien]] (morale/éthos).
+- **Le métarécit** → [[E_Concepts/Metarecit/Metarecit|Le métarécit]]
+- **La post-vérité** → [[E_Concepts/Post-verite/Post-verite|La post-vérité]]
 
 ## Notes personnelles
 - Habermas est le grand « reconstructionniste » du XXe : sauver le projet émancipateur des Lumières sans métaphysique, en le cherchant dans la communication. Sa méthode (reconstruction rationnelle) vise les conditions de possibilité d'une pratique, non la prescription d'un contenu.

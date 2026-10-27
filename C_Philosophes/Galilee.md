@@ -94,6 +94,10 @@
 
 > “We conclude that God is known first through Nature, and then again, more particularly, by doctrine; by Nature in His works, and by doctrine in His revealed word.” — *Letter to the Grand Duchess Christina* (1615), *Opere di Galileo Galilei*, éd. Favaro, vol. V, pp. 309–348 ; trad. Stillman Drake. **Statut : attesté ; la citation est donnée dans la traduction savante publiée.**
 
+## Concepts associés
+
+- **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]]
+
 ## Notes critiques
 - **Tour de Pise :** la démonstration de corps de poids différents est rapportée par son premier biographe, Vincenzo Viviani, sans protocole contemporain ; elle est **rapportée**, non un détail biographique attesté avec cette précision.
 - **Ficin et Cues :** l’IEP situe Ficin dans la tradition platonicienne florentine et documente une transmission indirecte ; elle ne documente pas de filiation directe de Galilée à Ficin, pas plus qu’une filiation à l’infinité de Cues. L’ancienne influence de Ficin est donc retirée.
