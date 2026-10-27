@@ -24,7 +24,25 @@ le sujet est pure activité — et constitue le moteur dynamique de l'idéalisme
 - **La critique de Hegel** — l'acte du Moi reste subjectif ; l'absolu hégélien intégrera la négativité et l'histoire, que la *Tathandlung* ne pense pas encore.
 - **Postérité** — la notion influence la philosophie de l'action, l'existentialisme et les théories de l'individuation.
 
-## Voir aussi## Voir aussi
+## Les trois principes (Doctrine de la science, 1794)
+
+- **§1 — Position du Moi** : « le Moi pose originairement et absolument son propre être » ; c'est la *Tathandlung* fondatrice, identité de l'acte et du fait.
+- **§2 — Opposition du non-Moi** : « un non-Moi est absolument opposé au Moi » ; la conscience suppose une limite, donc un autre.
+- **§3 — Limitation réciproque** : « dans le Moi, j'oppose au Moi divisible un non-Moi divisible » ; le Moi fini et le monde se déterminent mutuellement.
+
+## Réception
+
+- **Hegel** — la *Tathandlung* reste une subjectivité abstraite ; la substance et l'histoire manquent (*Différence des systèmes philosophiques de Fichte et de Schelling*, 1801).
+- **Heidegger** — dans ses cours sur l'idéalisme allemand (GA 28, 1929), il lit la *Tathandlung* comme une étape de la métaphysique de la subjectivité.
+- **Postérité** — la philosophie de l'action et l'existentialisme retiennent l'idée d'un sujet qui se fait en agissant.
+
+## Références
+
+- Fichte, *Fondement de toute la doctrine de la science*, §§1-3 (1794).
+- Hegel, *Différence des systèmes philosophiques de Fichte et de Schelling* (1801).
+- Heidegger, *Der deutsche Idealismus (Fichte, Schelling, Hegel)*, GA 28 (1929).
+
+## Voir aussi
 
 - Concepts : [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich\|Das_absolute_Ich]] · [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]]
 - Œuvres : [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices]] · [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]]

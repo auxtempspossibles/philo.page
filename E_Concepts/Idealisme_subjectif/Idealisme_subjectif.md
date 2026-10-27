@@ -24,6 +24,26 @@ l'ensemble de sa doctrine de la science.
 - **Le risque du solipsisme** — si tout dérive du Moi, comment penser les autres et le monde commun ? Fichte répond par la reconnaissance et le droit, non par un moi isolé.
 - **L'héritage romantique** — l'idéalisme subjectif nourrit la philosophie de la liberté et de l'activité créatrice, mais aussi la critique de l'hypertrophie du sujet.
 
+## Généalogie
+
+- **Descartes** — le *cogito* fait du sujet le point de départ ; mais la chose étendue reste indépendante.
+- **Kant** — le sujet transcendantal est la condition de la connaissance, non la source de l'être : la chose en soi limite le savoir.
+- **Fichte** — supprime la chose en soi et fait du Moi l'acte absolu de position (*Fondement de toute la doctrine de la science*, 1794) ; l'idéalisme devient « subjectif » au sens où le sujet est le principe.
+- **Schelling puis Hegel** — reprochent à Fichte de rester dans la subjectivité : la nature (Schelling) et l'Esprit (Hegel) dépassent le Moi.
+
+## Critiques
+
+- **Le reproche de solipsisme** — si tout est posé par le Moi, comment rendre raison du monde commun et des autres ? Fichte répond par le droit et la reconnaissance (*Fondement du droit naturel*, 1796).
+- **Hegel** — la subjectivité fichtéenne est un « mauvais infini » qui ne pense ni la substance ni l'histoire (*Phénoménologie de l'Esprit*, Préface, 1807).
+- **Feuerbach et Marx** — l'idéalisme inverse le rapport réel : « ce n'est pas la conscience des hommes qui détermine leur être ; c'est inversement leur être social qui détermine leur conscience » (Marx, *Critique de l'économie politique*, Préface, 1859).
+
+## Références
+
+- Fichte, *Fondement de toute la doctrine de la science* (1794).
+- Fichte, *Fondement du droit naturel* (1796).
+- Schelling, *Système de l'idéalisme transcendantal* (1800).
+- Hegel, *Phénoménologie de l'Esprit*, Préface (1807).
+
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich\|Das_absolute_Ich]] · [[E_Concepts/Tathandlung/Tathandlung\|Tathandlung]]
