@@ -443,6 +443,9 @@ Les dettes constatées après la fusion ont été **soldées** :
 - `citation_check.py` reconnaît désormais l'attribution placée **avant** la citation (style
   dominant du coffre) ; deux autres corrections de fond : citation écartée d'Engels marquée
   « non retrouvée », et URL `hdl.handle.net` passée en HTTPS chez Taine.
-- **Reste ouvert** : couverture œuvre ↔ penseur **42 %** (68/160 ; 92 penseurs sans fiche-œuvre) —
-  programme éditorial de long terme, non bloquant. `depth_metrics` et `citation_check` sortent
-  désormais **0** ; `verify_links.py` : 397 fichiers, 7 035 liens, 0 cassé, bidirectionnalité OK.
+- **Reste ouvert** : couverture œuvre ↔ penseur — programme éditorial de long terme, non bloquant.
+  **Premier lot livré** (`e16f4ee`, 2026-10-27) : 5 fiches d'œuvres pour les penseurs les plus
+  cités qui n'en avaient aucune — *De l'esprit des lois* (Montesquieu), *Le Mythe de Sisyphe*
+  (Camus), *Ennéades* (Plotin), *Novum Organum* (Bacon), *Somme de logique* (Ockham) —
+  **68/160 → 73/160 (42 % → 45 %)**, 80 fiches d'œuvres. `depth_metrics` et `citation_check`
+  sortent **0** ; `verify_links.py` : 402 fichiers, 7 088 liens, 0 cassé, bidirectionnalité OK.
