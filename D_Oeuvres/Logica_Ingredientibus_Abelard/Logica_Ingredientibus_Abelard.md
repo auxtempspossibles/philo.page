@@ -15,8 +15,8 @@ argumenter sans le sophisme ?
 
 ## Thèse et idées clés
 
-- **Les trois parties** — l 'ouvrage distingue la logique antique (les.Topiques
-d 'Aristote), la logique moderne (les trois objets de la dialectique : la phrase
+- **Les trois parties** — l 'ouvrage distingue la logique antique (les *Topiques*
+d'Aristote), la logique moderne (les trois objets de la dialectique : la phrase
 propositionnelle, l 'argumentation, la discussion) et la logique nouvelle (l 'examen des
 arguments, qui exclut sophistes, dialecticiens et paresseux) (paraphrase).
 - **La dialectique** — la dialectique est la science de la discussion raisonnée :

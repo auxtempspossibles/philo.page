@@ -47,7 +47,7 @@ cités (paraphrase).
 
 *Au lecteur* est la clef : il annonce le plan, les trois appels et la méthode. Le cycle du
 *Spleen* et les pièces de la *Beauté* sont les plus commentés. Le *Spleen de Paris* (1857)
-en prose donne la même處 en prose. La préface de Gautier vaut pour la défense du
+en prose donne la même matière en prose. La préface de Gautier vaut pour la défense du
 recueil (paraphrase).
 
 ## Postérité

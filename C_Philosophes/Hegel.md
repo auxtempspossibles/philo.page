@@ -39,7 +39,7 @@
 - **Dialectique** (terme popularisé par Hegel, mais la triade thèse/antithèse/synthèse est une simplification)
 - **Philosophie de l'histoire**
 - **Hégélianisme** — l'école de Berlin (Erdmann, Michelet, K. Fischer), puis dissidents : gauche hégélienne (Marx, Feuerbach, Bauer), droite hégélienne (Gabler, Hinrichs), hégélianisme français (Kojève, Hyppolite)
-- **Idéalisme allemand** — tradition理性的 post-Kant
+- **Idéalisme allemand** — tradition rationaliste post-Kant
 
 ## Postérité / Héritage
 - **Gauche hégélienne (Marx, Feuerbach, Bauer)** — Marx retourne la dialectique hégélienne : ce n'est pas l'idée qui se déploie mais le prolétariat. « La mystique spéculative » devient la critique de l'idéologie. L'*Aufhebung* de Hegel est reprise comme aliénation matérielle.
@@ -74,10 +74,10 @@
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/Platon|Platon]]** — Idée, dialectique ascendante, Cité-État ; mais Hegel reproche à Platon d'avoir figé les Idées dans un monde séparé.
 - **Continuité · [[C_Philosophes/Aristote|Aristote]]** — *Métaphysique*, substance et accident, la catégorie comme détermination ; mais Hegel reproche à Aristote d'avoir stops à la substantialité sans penser la négativité.
-- **Influence · [[C_Philosophes/Spinoza|Spinoza]]** — La *Substantia*, le monisme, la nécessité ; mais Hegel reproche à Spinoza la缺少主体性 (manque de subjectivité) — « panthéisme » encore abstrait.
+- **Influence · [[C_Philosophes/Spinoza|Spinoza]]** — La *Substantia*, le monisme, la nécessité ; mais Hegel reproche à Spinoza l'absence de subjectivité — « panthéisme » encore abstrait.
 - **Filiation · [[C_Philosophes/Kant|Kant]]** — Le criticisme, les catégories, l'idéalisme transcendantal ; Hegel le prolonge et le dépasse : les catégories kantiennes sont finies, Hegel les pense comme moments de l'Absolu.
 - **Filiation · [[C_Philosophes/Fichte|Fichte]]** — L'idéalisme subjectif (Je = Je), l'autoposition ; Hegel le conteste : le sujet ne se pose qu'en se niant dans l'objet.
-- **Filiation · [[C_Philosophes/Schelling|Schelling]]** — La *Philosophie der Natur*, l'absolu ; Hegel s'en sépare : la философия тождества (philosophie de l'identité) de Schelling manque de concept.
+- **Filiation · [[C_Philosophes/Schelling|Schelling]]** — La *Philosophie der Natur*, l'absolu ; Hegel s'en sépare : la philosophie de l'identité de Schelling manque de concept.
 - **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** — La volonté générale, le contrat ; Hegel reprend mais dépasse : la volonté abstraite de Rousseau est dépassée par la volonté éthique de l'État.
 - **Continuité · Hölderlin** — Ami du Tübinger ; l'idéal esthétique et la beauté comme manifestation de l'Absolu.
 - **Opposition · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** — Critique de la subjectivité : l'existence précède le système, la foi est saut qualitatif.

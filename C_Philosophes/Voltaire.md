@@ -63,7 +63,7 @@
 ## Citations marquantes
 > « Le fanatisme est à la superstition ce que le transport est à la fièvre. » — *Dictionnaire philosophique*, article « Fanatisme »
 > « Il faut cultiver notre jardin. » — *Candide ou l'Optimisme*, chap. XXX (1759) — dernière ligne du roman ; conclusion pratique après la critique de l'optimisme
-> « Tout est pour le mieux dans le meilleur des mondes possibles. » — *Candide*, chap. I (1759) — формулировка optimiste de Pangloss, aussitôt turning en objet de satire
+> « Tout est pour le mieux dans le meilleur des mondes possibles. » — *Candide*, chap. I (1759) — formulation optimiste de Pangloss, aussitôt tournée en objet de satire
 > « Si Dieu n'existait pas, il faudrait l'inventer. » — *Épître à l'auteur du livre des trois imposteurs* (1768)
 > « Écrasez l'infâme ! » — formule récurrente dans la correspondance (années 1760) ; l'« infâme » = la superstition, le fanatisme, l'intolérance — (non vérifié : source primaire exacte à contrôler sur Wikisource)
 > « Le mieux est l'ennemi du bien. » — *Dictionnaire philosophique*, article « Bien » (1764)

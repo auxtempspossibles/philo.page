@@ -45,7 +45,7 @@
 ## Postérité / Héritage
 - **Marxisme orthodoxe** (IIe Internationale : Kautsky, Plekhanov) — Lecture déterministe et evolutionniste de Marx ; le prolétariat comme sujet historique.
 - **Lénine** (*Qu'est-ce que les « Amis du peuple » ?, Matérialisme et empiriocriticisme*) — Critique de lidéalisme kantien ; construction du parti d'avant-garde.
-- **Rosa Luxemburg** (*Accumulation du capital*, 1913) — Critique de l'impérialisme et de l'accumulation扩展到全球 ; contradiction du capitalisme.
+- **Rosa Luxemburg** (*Accumulation du capital*, 1913) — Critique de l'impérialisme et de l'accumulation à l'échelle mondiale ; contradiction du capitalisme.
 - **Lukács** (*Histoire et conscience de classe*, 1923) — Réification (*Verdinglichung*) et conscience de classe ; premier texte du « marxisme occidental ».
 - **Karl Korsch** (*Marxisme et philosophie*, 1923) — Critique de la separation entre théorie et pratique ; le marxisme comme critique radicale de tout ce qui est.
 - **Antonio Gramsci** (*Cahiers de prison*, 1929-1935) — Hégémonie culturelle, philosophie de la praxis, subalternité ; distinction société civile/société politique.

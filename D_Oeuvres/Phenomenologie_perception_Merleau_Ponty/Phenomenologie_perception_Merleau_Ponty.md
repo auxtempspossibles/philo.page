@@ -46,7 +46,7 @@ perçu », est la plus discutée (paraphrase).
 
 Le chapitre IV (la chair) et la dernière section (le monde perçu) sont les plus cités ;
 le chapitre I (la perception) est la porte d 'entrée. Le livre a été écrit dans les
-années de guerre, et la dernière section, sur le monde perçu, est un备战 de la paix
+années de guerre, et la dernière section, sur le monde perçu, est un appel à la paix
 (paraphrase).
 
 ## Postérité

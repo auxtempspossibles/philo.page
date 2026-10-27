@@ -45,9 +45,9 @@ passage du disciplinaire au biopouvoir (paraphrase).
 
 ## Repères de lecture
 
-Le premier chapitre (le corps, la-docile) et la troisième partie (le biopouvoir) sont le
+Le premier chapitre (le corps docile) et la troisième partie (le biopouvoir) sont le
 noyau. La deuxième partie, sur la prison, est la plus discutée pour son empiricité.
-L 'ouvrage se lit comme une histoire, et lesPbПонятия du panoptique et de la
+L 'ouvrage se lit comme une histoire, et les concepts du panoptique et de la
 normalisation sont ceux qui ont circulé (paraphrase).
 
 ## Postérité

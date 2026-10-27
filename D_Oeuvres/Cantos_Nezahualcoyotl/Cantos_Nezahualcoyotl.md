@@ -50,7 +50,7 @@ poétique (paraphrase).
 ## Repères de lecture
 
 Le chant de la mort du roi Tizoc est le plus cité ; le chant de la destruction de
-Tenochtitlan est le plus政治的 ; l 'anthologie de Florence (1804-1821) est l 'édition de
+Tenochtitlan est le plus politique ; l 'anthologie de Florence (1804-1821) est l 'édition de
 référence pour le texte nahuatl (paraphrase).
 
 ## Postérité

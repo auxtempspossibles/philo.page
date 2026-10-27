@@ -35,7 +35,7 @@
 9. **Participation** — Les créatures existent parce qu'elles participent à l'être divin (*esse commune*). La distinction ontologique être/essence est la clé de voûte de cette métaphysique de la participation.
 10. **Causalité instrumentale** (*ST* I, q.45, a.5) — Les créatures causes secondes instrumentales de l'activité divine : Dieu est cause première qui utilise les créatures comme instruments. La causalité naturelle n'est pas abolie par la causalité divine.
 11. **Volonté et libre arbitre** — La volonté est mue par l'objet présenté par l'intellect, mais peut suspendre son consentement face aux biens finis : c'est le libre arbitre (*ST* I, q.83, a.3).
-12. **Théorie de la connaissance** — L'intellect agent abstrait les formes intelligibles à partir des images sensibles (*phantasmes*) ; l'intellect possible reçoit ces formes. La connaissance humaine est foncièrement联接地 par les sens (*ST* I, q.84, a.6–8).
+12. **Théorie de la connaissance** — L'intellect agent abstrait les formes intelligibles à partir des images sensibles (*phantasmes*) ; l'intellect possible reçoit ces formes. La connaissance humaine est foncièrement liée aux sens (*ST* I, q.84, a.6–8).
 
 ## Courant / École philosophique
 - **Thomisme** (fondateur)
@@ -43,7 +43,7 @@
 - Courants associés : aristotélisme médiéval, métaphysique chrétienne, théologie naturelle
 
 ## Influences
-- **À l'influence de :** Aristote (« le Philosophe »), Augustin, Albert le Grand, Avicenne (distinction essence/existence, Être nécessaire), Averroès (exégèse, mais polé然que sur l'unité de l'intellect), Maïmonide, Denys le Pseudo-Aréopagite, Boèce
+- **À l'influence de :** Aristote (« le Philosophe »), Augustin, Albert le Grand, Avicenne (distinction essence/existence, Être nécessaire), Averroès (exégèse, mais polémique sur l'unité de l'intellect), Maïmonide, Denys le Pseudo-Aréopagite, Boèce
 - **Il a influencé :** Cajetan, Francisco de Vitoria, Domingo de Soto, Francisco Suárez, Jacques Maritain, Étienne Gilson, Karol Wojtyła/Jean-Paul II, la pensée sociale de l'Église, le Thomismeanalytic (Brian Davies, Eleonore Stump)
 
 ## Citations marquantes
@@ -66,7 +66,7 @@ Thomas est le **synthétiseur par excellence** de la philosophie aristotélicien
 - **Opposition · [[C_Philosophes/Anselme_de_Cantorbery|Anselme]]** → l'argument ontologique (monde Gaunilon) est rejeté par Thomas comme démonstration a priori de Dieu ; les cinq voies sont*a posteriori*.
 - **Opposition · Duns Scot** → le *Doctor Subtilis* inverse le rapport intellect/volonté (la volonté est primat), et propose l'univocité de l'être contre l'analogie thomiste.
 - **Opposition · [[C_Philosophes/Guillaume_d_Ockham|Ockham]]** → nominalisme : les universaux sont des noms ; la foi et la raison se séparent ; le volontarisme divin mine la loi naturelle. Fracture du Moyen Âge tardif.
-- **Continuité · Suárez** → la scolastique espagnole (XVIe) perfectionne le thomisme ; le « Suárezianisme »影响了le droit naturel moderne (Grotius, Pufendorf).
+- **Continuité · Suárez** → la scolastique espagnole (XVIe) perfectionne le thomisme ; le « Suárezianisme » a influencé le droit naturel moderne (Grotius, Pufendorf).
 - **Continuité · Gilson / Maritain** → néothomisme (XXe) : Gilson (*Le Thomisme*, 1913) et Maritain restaurent Thomas contre le néokantisme ; Maritain (*Humanisme intégral*) fait le lien avec la démocratie.
 - **Continuité · Jean-Paul II** → *Fides et ratio* (1998) fait de Thomas le « Philosophe » patron de la philosophie catholique ; le pape Wojtyła s'inspire aussi de la personnalisme thomiste.
 

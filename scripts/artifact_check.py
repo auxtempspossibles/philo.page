@@ -29,7 +29,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules")
+SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules",
+             "copilot", ".copilot")
 DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md")
 
 # Termes non latins employés à bon escient (fiches de tradition, symbolisme).
