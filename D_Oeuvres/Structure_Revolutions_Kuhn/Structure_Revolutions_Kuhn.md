@@ -28,9 +28,9 @@ crise, la révolution, la dissémination du nouveau paradigme, l'incommensurabil
 
 ## Citations marquantes
 
-> « La science ne progresse pas vers la vérité ; elle s'éloigne du cadre conceptuel d'avant. »
-> — Post-scriptum (1969)
-> « Après une révolution, les scientifiques travaillent dans un monde différent. » — Chapitre X
+> « Nous devons peut-être renoncer à la notion, explicite ou implicite, selon laquelle les changements de paradigme rapprochent les scientifiques, et ceux qui apprennent d'eux, toujours plus près de la vérité. » — Post-scriptum (1969)
+
+> « Après une révolution, les scientifiques travaillent dans un monde différent. » — Chapitre X (paraphrase ; Kuhn écrit que le monde du scientifique change avec le paradigme)
 
 ## Postérité
 
@@ -39,6 +39,38 @@ Révolution en philosophie des sciences : sociologie des sciences (Latour, Bloor
 (qui radicalise l'incommensurabilité) ; le mot « paradigme » passe dans le vocabulaire
 commun — souvent au prix d'une simplification.
 
+## Réception et débats
+
+- **La sociologie des sciences** — Bloor, Latour et Woolgar s'appuient sur Kuhn pour décrire la science comme pratique sociale ; Kuhn refusera pourtant le relativisme fort qu'on lui prête.
+- **Lakatos et Feyerabend** — Lakatos propose des « programmes de recherche » pour éviter l'irrationalisme de la conversion ; Feyerabend radicalise l'incommensurabilité jusqu'à l'anarchisme méthodologique.
+- **Le mot « paradigme »** — passé dans le langage commun, il désigne souvent un simple « modèle » ou une « mode » : c'est un appauvrissement du concept, qui engage une communauté, des exemplaires et des standards.
+- **La critique réaliste** — si les paradigmes sont incommensurables, comment expliquer le succès prédictif de la science ? Les réalistes (Psillos) y voient une continuité de référence que Kuhn sous-estime.
+
+## L 'argument
+
+L 'ouvrage tient en une thèse : la science normale avance par **paradigmes**, et son
+progrès réel a lieu par des **ruptures** irrémédiables, non par l 'accumulation de
+vérités. Le changement de paradigme est une conversion, comparable à un changement de
+religion (paraphrase).
+
+Trois notions portent l 'argument (paraphrase) :
+
+- Le **paradigme** — un ensemble d 'exemples, de problèmes, de méthodes, de valeurs, qui définit ce qu 'est un problème soluble.
+- La **crise** — l 'accumulation d 'anomalies contre un paradigme, qui le met en défaut sans le renversant.
+- La **conversion** — le remplacement du paradigme, non par accumulation, mais par changement de ce qui compte comme solution.
+
+## Portée et critiques
+
+L 'ouvrage a été lu par les philosophes des sciences (Lakatos, Feyerabend) et par les
+contemporains du savoir (Latour, le *Vivre avec les objets* de Desrosières) : il a fourni
+le vocabulaire de la « révolution scientifique » et il a généralisé la notion de
+paradigme au-delà des sciences dures (paraphrase).
+
+Deux critiques principales lui ont été adressées (paraphrase) : l 'unilateralité de la
+rupture (les cherchettes peuvent être cumulatives, et Popper a montré qu 'un paradigme
+faux est plus fécond qu 'une absence de paradigme), et le risque politique du relativisme
+(qu 'est-ce qu 'il reste du fait scientifique si les Théories se succèdent ?). Le
+débat sur l 'objectivité reste ouvert (paraphrase).
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Kuhn|Kuhn]]

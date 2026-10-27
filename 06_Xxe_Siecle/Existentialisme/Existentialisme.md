@@ -29,6 +29,7 @@ Le projet central est la liberté, l'angoisse, la responsabilité et la recherch
 * [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] : *Pour une morale de l'ambiguïté*, liberté, féminisme.
 * [[C_Philosophes/Sartre|Sartre]] : *L'Être et le Néant*, existence précède essence.
 * [[C_Philosophes/Heidegger|Heidegger]] : *Être et Temps*, être-pour-la-mort, existence authentique.
+* **Figures religieuses du dialogue** — [[C_Philosophes/Buber|Buber]] (*Je et Tu*, l'entre-deux, le Tu éternel) et [[C_Philosophes/Levinas|Levinas]] (le visage, la responsabilité asymétrique comme philosophie première) : l'existence devant autrui, pas seulement devant soi.
 
 ## Héritage
 

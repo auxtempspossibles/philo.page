@@ -32,9 +32,9 @@ La phénoménologie est le mouvement fondamental du XXe siècle : elle refuse de
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Edmund Husserl** | 1859–1938 | [C_Philosophes/Husserl.md](../C_Philosophes/Husserl.md) | Fondateur ; intentionnalité, réduction phénoménologique, monde vécu |
-| **Martin Heidegger** | 1889–1976 | [C_Philosophes/Heidegger.md](../C_Philosophes/Heidegger.md) | Être et Temps ; Dasein, temporalité, question de l'Être |
-| **Maurice Merleau-Ponty** | 1908–1961 | [C_Philosophes/Merleau-Ponty.md](../C_Philosophes/Merleau-Ponty.md) | Phénoménologie de la perception ; corps vécu, chair du monde |
+| **Edmund Husserl** | 1859–1938 | [C_Philosophes/Husserl.md](../C_Philosophes/Husserl) | Fondateur ; intentionnalité, réduction phénoménologique, monde vécu |
+| **Martin Heidegger** | 1889–1976 | [C_Philosophes/Heidegger.md](../C_Philosophes/Heidegger) | Être et Temps ; Dasein, temporalité, question de l'Être |
+| **Maurice Merleau-Ponty** | 1908–1961 | [C_Philosophes/Merleau-Ponty.md](../C_Philosophes/Merleau-Ponty) | Phénoménologie de la perception ; corps vécu, chair du monde |
 
 ### Le débat central : conscience vs Être
 
@@ -52,9 +52,10 @@ L'existentialisme est la philosophie de la **liberté** et de la **responsabilit
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Jean-Paul Sartre** | 1905–1980 | [C_Philosophes/Sartre.md](../C_Philosophes/Sartre.md) | L'Être et le Néant ; liberté, mauvaise foi, pour-soi/en-soi |
-| **Simone de Beauvoir** | 1908–1986 | [C_Philosophes/Simone_de_Beauvoir.md](../C_Philosophes/Simone_de_Beauvoir.md) | Le Deuxième Sexe ; altérité, situation, éthique de l'ambiguïté |
-| **Albert Camus** | 1913–1960 | [C_Philosophes/Camus.md](../C_Philosophes/Camus.md) | L'Étranger ; absurde, révolte, solidarité |
+| **Jean-Paul Sartre** | 1905–1980 | [C_Philosophes/Sartre.md](../C_Philosophes/Sartre) | L'Être et le Néant ; liberté, mauvaise foi, pour-soi/en-soi |
+| **Simone de Beauvoir** | 1908–1986 | [C_Philosophes/Simone_de_Beauvoir.md](../C_Philosophes/Simone_de_Beauvoir) | Le Deuxième Sexe ; altérité, situation, éthique de l'ambiguïté |
+| **Albert Camus** | 1913–1960 | [C_Philosophes/Camus.md](../C_Philosophes/Camus) | L'Étranger ; absurde, révolte, solidarité |
+| **Emmanuel Levinas** | 1906–1995 | [C_Philosophes/Levinas.md](../C_Philosophes/Levinas) | Totalité et Infini, Autrement qu'être ; le visage, l'éthique comme philosophie première |
 
 ### Le débat central : liberté vs situation
 
@@ -71,9 +72,9 @@ La philosophie analytique est dominante dans le monde anglo-saxon. Elle se conce
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Ludwig Wittgenstein** | 1889–1951 | [C_Philosophes/Wittgenstein.md](../C_Philosophes/Wittgenstein.md) | Tractatus ; jeux de langage, limites du langage |
-| **Bertrand Russell** | 1872–1970 | [C_Philosophes/Russell.md](../C_Philosophes/Russell.md) | Théorie des descriptions, logique, pacifisme |
-| **John Rawls** | 1921–2002 | [C_Philosophes/Rawls.md](../C_Philosophes/Rawls.md) | Théorie de la justice ; voile d'ignorance, justice comme équité |
+| **Ludwig Wittgenstein** | 1889–1951 | [C_Philosophes/Wittgenstein.md](../C_Philosophes/Wittgenstein) | Tractatus ; jeux de langage, limites du langage |
+| **Bertrand Russell** | 1872–1970 | [C_Philosophes/Russell.md](../C_Philosophes/Russell) | Théorie des descriptions, logique, pacifisme |
+| **John Rawls** | 1921–2002 | [C_Philosophes/Rawls.md](../C_Philosophes/Rawls) | Théorie de la justice ; voile d'ignorance, justice comme équité |
 
 ### Le débat central : langage vs expérience
 
@@ -82,16 +83,28 @@ La philosophie analytique est dominante dans le monde anglo-saxon. Elle se conce
 | **Wittgenstein** | Comment le langage structure-t-il notre pensée ? |
 | **Rawls** | Quelles institutions sont justes dans une société pluraliste ? |
 
+### Le tournant linguistique et son versant français
+
+Le langage n'est pas seulement l'objet de la philosophie analytique : il devient, en France, le lieu où se reformulent l'inconscient, l'écriture et le pouvoir.
+
+| Penseur | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Jacques Lacan** | 1901–1981 | [Lacan/Lacan](Lacan/Lacan) | L'inconscient structuré comme un langage ; signifiant, sujet divisé |
+| **Jacques Derrida** | 1930–2004 | [Derrida/Derrida](Derrida/Derrida) | Déconstruction, différance, critique du logocentrisme |
+| **Gilles Deleuze** | 1925–1995 | [Deleuze/Deleuze](Deleuze/Deleuze) | Rhizome, désir productif, langage comme mot d'ordre |
+
+> **Fiche de courant** : [Philosophie du langage (courant)](Philosophie_du_Langage/Philosophie_du_Langage) — synthèse du tournant linguistique, des deux côtés de la Manche (analytique et structuraliste).
+
 ## IV — La philosophie politique et morale (1950–2000)
 
-> *« La liberté est la plus noble des biens terrestres. »* (Arendt)
+> *« La raison d'être de la politique est la liberté, et son champ d'expérience est l'action. »* (Arendt, *Qu'est-ce que la liberté ?*, dans *La Crise de la culture*)
 
 Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confrontée aux totalitarismes, à la guerre froide et aux mouvements de libération.
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Hannah Arendt** | 1906–1975 | [C_Philosophes/Hannah_Arendt.md](../C_Philosophes/Hannah_Arendt.md) | Banalité du mal, espace public, pluralité |
-| **Michel Foucault** | 1926–1984 | [C_Philosophes/Foucault.md](../C_Philosophes/Foucault.md) | Pouvoir/savoir, biopolitique, dispositifs |
+| **Hannah Arendt** | 1906–1975 | [C_Philosophes/Hannah_Arendt.md](../C_Philosophes/Hannah_Arendt) | Banalité du mal, espace public, pluralité |
+| **Michel Foucault** | 1926–1984 | [C_Philosophes/Foucault.md](../C_Philosophes/Foucault) | Pouvoir/savoir, biopolitique, dispositifs |
 
 ### Le débat central : pouvoir vs liberté
 
@@ -100,9 +113,19 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 | **Arendt** | Comment préserver l'espace public face au totalitarisme ? |
 | **Foucault** | Comment le pouvoir produit-il des sujets et du savoir ? |
 
+## V — Sciences, technique, information (1930–1970)
+
+> *« Nous avons modifié notre environnement si radicalement que nous devons maintenant nous modifier nous-mêmes pour exister dans ce nouvel environnement »* (Wiener).
+
+Le XXe siècle invente une **troisième catégorie** du réel à côté de la matière et de l'énergie : l'**information**. Wiener en tire une science du contrôle et de la communication (la cybernétique), une théorie de la machine qui apprend, et un avertissement sur l'automatisation des décisions. C'est la charnière entre la technique industrielle et la question contemporaine de l'IA.
+
+| Penseur | Période | Fiche | Apport principal |
+|---|---|---|---|
+| **Norbert Wiener** | 1894–1964 | [C_Philosophes/Norbert_Wiener.md](../C_Philosophes/Norbert_Wiener) | **Cybernétique** (*Cybernetics*, 1948) : rétroaction, information, animal et machine ; la « seconde révolution industrielle » (*The Human Use of Human Beings*, 1950) ; le **Golem** et l'alignement (*God and Golem, Inc.*, 1964) ; le refus de 1947 (« A Scientist Rebels ») |
+
 ## Avant / Après
 
-- **Avant :** XIXe siècle ([`../05_XIXe_Siecle/periode.md`](../05_XIXe_Siecle/periode.md)). Le XXe hérite de Marx (critique), Nietzsche (décadence), Kierkegaard (angoisse), Brentano (intentionnalité).
+- **Avant :** XIXe siècle ([../05_XIXe_Siecle/periode](../05_XIXe_Siecle/periode)). Le XXe hérite de Marx (critique), Nietzsche (décadence), Kierkegaard (angoisse), Brentano (intentionnalité).
 - **Après :** XXIe siècle — Postmodernisme, bioéthique, philosophie de l'information ([`../07_Contemporain/`](../07_Contemporain/)). Le XXe fournit le matériau critique (phénoménologie, existentialisme, analytique) et les questions ouvertes (pouvoir, liberté, langage).
 
 ## Les grandes ruptures
@@ -117,15 +140,17 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 
 ## À compléter (Prochaines étapes)
 
-- [x] Jacques Derrida — [`Derrida/Derrida.md`](Derrida/Derrida.md) (déconstruction)
-- [x] Gilles Deleuze — [`Deleuze/Deleuze.md`](Deleuze/Deleuze.md) (poststructuralisme)
-- [x] Jürgen Habermas — [`../C_Philosophes/Habermas.md`](../C_Philosophes/Habermas.md) (théorie de l'agir communicatif)
-- [x] Jacques Lacan — [`Lacan/Lacan.md`](Lacan/Lacan.md) (psychanalyse, langage)
-- [ ] Lien vers `B_Disciplines/Phenomenologie/` — Husserl, Heidegger, Merleau-Ponty
-- [ ] Lien vers `B_Disciplines/Existentialisme/` — Sartre, Beauvoir, Camus
-- [ ] Lien vers `E_Concepts/Liberte/` — concept central du XXe
-- [ ] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt
-- [ ] Lien vers `E_Concepts/Langage/` — Wittgenstein, Derrida
+- [x] Jacques Derrida — [Derrida/Derrida](Derrida/Derrida) (déconstruction)
+- [x] Gilles Deleuze — [Deleuze/Deleuze](Deleuze/Deleuze) (poststructuralisme)
+- [x] Jürgen Habermas — [../C_Philosophes/Habermas](../C_Philosophes/Habermas) (théorie de l'agir communicatif)
+- [x] Jacques Lacan — [Lacan/Lacan](Lacan/Lacan) (psychanalyse, langage)
+- [x] Lien vers [`B_Disciplines/Phenomenologie/`](../B_Disciplines/Phenomenologie/Phenomenologie) — Husserl, Heidegger, Merleau-Ponty
+- [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/Existentialisme) — Sartre, Beauvoir, Camus
+- [x] Lien vers [`E_Concepts/Liberte/`](../E_Concepts/Liberte/Liberte) — concept central du XXe
+- [x] Lien vers `E_Concepts/Pouvoir/` — Foucault, Arendt ✅ (concept créé 2026-10-12, retours posés)
+- [x] Lien vers [`E_Concepts/Langage/`](../E_Concepts/Langage/Langage) — Wittgenstein, Derrida
+- [x] Fiche de courant `Philosophie_du_Langage/` — [Philosophie du langage](Philosophie_du_Langage/Philosophie_du_Langage) (Russell, Wittgenstein, Lacan, Derrida, Deleuze) + §III
+- [x] Fiche Norbert Wiener (1894-1964) (cybernétique, information, éthique de la technique) — [../C_Philosophes/Norbert_Wiener](../C_Philosophes/Norbert_Wiener) + §V
 
 ---
 *Créée le : 2026-09-06*

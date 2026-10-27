@@ -55,6 +55,9 @@
   (asymétrie assumée : Plotin ne connaît pas Shankara).
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
+
+- **Tradition** → [[A_Grege_Traditions/Indienne/periode|Tradition indienne]].
 
 ## Notes personnelles
 - La formule « **Brahman seul est réel, le monde est maya, l'atman est Brahman** » condense tout

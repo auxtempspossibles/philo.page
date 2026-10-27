@@ -17,7 +17,7 @@
 | *Origine de l'œuvre d'art* | 1935-1936 | L'œuvre comme mise en œuvre de la vérité ; monde et terre |
 | *Introduction à la métaphysique* | 1935 | Histoire de l'être, néant grec, question de l'être |
 | *Lettre sur l'humanisme* | 1947 | Réponse à Sartre ; critique de l'humanisme classique ; proximité de l'être et de l'Homme |
-| *Question de la technique* | 1953 | Le *Gestell* : la technique comme mode de dévoilement totalisant |
+| [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]] | 1953 | Le *Gestell* : la technique comme mode de dévoilement totalisant |
 | *Chemins qui ne mènent nulle part* (*Holzwege*) | 1950 | Essais méditatifs sur l'art, la pensée et le langage |
 | *Identité et Différence* / *Approche de Hölderlin* | 1955-1960 | *Ereignis*, appropriation de l'être par l'Homme et de l'Homme par l'être |
 
@@ -74,14 +74,18 @@ Heidegger a été l'une des influences les plus durables de la philosophie du XX
 - **Continuité / dépassement · [[C_Philosophes/Sartre|Sartre]]** : Sartre s'approprie le *Dasein*, l'authenticité et l'angoisse, mais les radicalise en anthropologie de la liberté absolue ; Heidegger se démarquera de cette filiation dans *Lettre sur l'humanisme*.
 - **Continuité / interprétation · [[C_Philosophes/Nietzsche|Nietzsche]]** : Heidegger lit Nietzsche comme le « dernier métaphysicien » et comme le point de crise où la métaphysique de la volonté de puissance révèle son essence technique.
 - **Influence · [[C_Philosophes/Hannah_Arendt|Arendt]]** : Dialogue sur la condition humaine, le politique et le totalitarisme ; la facticité et l'être-au-monde nourrissent sa distinction entre *vita activa* et *vita contemplativa*.
+- **Opposition · [[C_Philosophes/Levinas|Levinas]]** : *Être et Temps* est l'événement de sa jeunesse, puis la cible — le Dasein sans autrui, la mort sans deuil sont dépassés par l'éthique : le visage d'autrui commande avant la question de l'être (philosophie première contre ontologie fondamentale).
 - **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** : La facticité et le souci deviennent un être-avec-la-technique ; l'existence humaine comme prosthétique et *pharmakon*.
+- **Continuité · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** : l'analytique du Dasein et la question de l'espace, réinvesties dans l'ontologie des *Sphères*.
+- **Continuité · [[E_Concepts/Duree/Duree|Durée]]** : la temporalité du *Dasein* comparée au temps vécu bergsonien ; deux manières de refuser le temps spatialisé des sciences.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (courant)]].
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (courant)]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
 - **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Discipline** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 
 ## Concepts associés
 - **Être** → [[E_Concepts/Etre/Etre|Être]].
@@ -90,6 +94,15 @@ Heidegger a été l'une des influences les plus durables de la philosophie du XX
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]].
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
+- **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — « là où croît le danger croît aussi ce qui sauve » : l'ambiguïté de l'essence de la technique (danger et salut), pensée comme histoire de l'être là où Stiegler la pense comme **pharmacologie**.
+- **IA et transhumanisme** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+- **Néant** → [[E_Concepts/Neant/Neant|Néant]] — le néant comme horizon de l'être, révélation dans l'angoisse (*Qu'est-ce que la métaphysique?*).
+- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — l'être-pour-la-mort : la mort comme possibilité suprême.
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la temporalité comme sens du souci.
+- **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] — le comprendre et l'éclosion déplacent l'accent de la visée sur l'ouverture.
+- **le « climat » et l 'être-au-monde, interlocuteur et critique de Watsuji** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
+- **la question du temps et de l 'être, telle que Dōgen la reprend et la déplace** → [[A_Grege_Traditions/Japonaise/Dogen|Dogen.md]].
+
 
 ## Œuvres associées
 - **Œuvre centrale** → [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps]].

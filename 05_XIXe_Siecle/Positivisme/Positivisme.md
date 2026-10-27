@@ -27,6 +27,8 @@ Pendant que l'Allemagne systématise l'Esprit, la France et l'Angleterre changen
 - **L'altruisme** : mot inventé par Comte ; « vivre pour autrui » — l'instinct social prime l'égoïsme.
 
 ## Le fil du mouvement : de la philosophie aux sciences humaines
+- [[C_Philosophes/Laplace|Laplace]] : le déterminisme physique et le calcul des probabilités — l 'univers pensé comme un système clos, et le principe de l 'indéterminisme (paraphrase).
+
 
 | Année | Moment | Déplacement décisif |
 |---|---|---|
@@ -64,8 +66,8 @@ Le positivisme accomplit le **transfert de sacralité** du XIXe siècle : de Die
 ## Voir aussi
 
 - Fiches penseurs : [[C_Philosophes/Comte\|Comte]] · [[C_Philosophes/Taine\|Taine]] · [[C_Philosophes/John_Stuart_Mill\|Mill]]
-- Période : [[../periode\|période XIXe]] (sections II et III)
-- Courants voisins : [[../Idealisme/Idealisme\|Idéalisme allemand]] (le système rejeté) · [[../Marxisme/Marxisme\|Matérialisme et socialisme]] (l'autre matérialisme)
+- Période : [[05_XIXe_Siecle/periode\|période XIXe]] (sections II et III)
+- Courants voisins : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]] (le système rejeté) · [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]] (l'autre matérialisme)
 
 ---
 *Créée le : 2026-09-07*

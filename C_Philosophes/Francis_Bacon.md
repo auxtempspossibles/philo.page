@@ -12,7 +12,7 @@
 | *Essays* (1ʳᵉ édition : 10 essais) | 1597 | Maximes morales et politiques, dans la veine du moraliste. La collection sera augmentée : 38 essais en 1612, 58 en 1625. |
 | *The Advancement of Learning* | 1605 | Manifeste de la réforme du savoir : critique de la scolastique, catalogue des sciences, programme d'une science empirique et coopérative. Publié en latin en 1623 sous le titre *De Dignitate et Augmentis Scientiarum*. |
 | *Novum Organum* | 1620 | Nouvelle logique de l'invention scientifique : tables d'observation, induction par élimination, description des **idoles** qui faussent l'entendement. |
-| *Instauratio Magna* (Partis) | 1620 | Programme encyclopédique de « restauration » ou de « refondation » du savoir. Seule une partie réalisée de son vivant : *Novum Organum* en constitue le livre II. |
+| *Instauratio Magna* (Partis) | 1620 | Programme encyclopédique de « restauration » ou de « refondation » du savoir, en six parties ; seule une partie fut réalisée de son vivant, le *Novum Organum* en constituant la **deuxième partie**. |
 | *New Atlantis* | 1627, posthume | Utopie scientifique : l'île de Bensalem abrite la **Maison de Salomon**, où savants et techniciens organisent l'enquête collective sur la nature. |
 | *Sylva Sylvarum* | 1627, posthume | Recueil d'expériences et observations sur l'histoire naturelle, compilées comme matériau brut pour l'induction. |
 | *Valerius Terminus of the Interpretation of Nature* | v. 1603 (posthume, inachevé) | Première esquisse du projet baconien : la connaissance de la nature doit servir la charité humaine. |
@@ -74,6 +74,13 @@ Point de vigilance : Bacon n'est pas un « simple » précurseur de Locke et de 
 Question de lecture : comment articuler la confiance baconienne dans l'induction avec la critique humienne de l'induction ? Bacon croit que la méthode suffit à garantir la vérité ; Hume montrera que la répétition des faits n'établit jamais une nécessité. Le dialogue entre les deux est un des grands axes de l'épistémologie anglaise.
 
 Lien à creuser : le rapport entre les *Essays* de Bacon et ceux de Montaigne. Bacon emprunte le mot et la forme brève, mais il moralise, politise et dépersonnalise le genre : chez lui, l'essai n'est pas autoportrait, mais maxime d'action.
+
+## Repères de lecture
+- Trois mots-clés : **induction**, **idoles**, **puissance** (*scientia potentia est*).
+- Bacon est un **réformateur du savoir**, non un expérimentateur de génie : ses propres essais scientifiques sont restés sans résultat.
+- Les quatre **idoles** forment une typologie des préjugés : tribu, caverne, marché, théâtre — à connaître avant toute lecture du *Novum Organum*.
+- Sa postérité est **institutionnelle** : Royal Society, science coopérative, laboratoire d'État (*New Atlantis*).
+- Le dialogue avec Hume sur l'induction est la clé de son actualité épistémologique.
 
 ---
 *Créée le : 2026-09-14*

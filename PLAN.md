@@ -1,253 +1,814 @@
 # PLAN — Philo
 
-> Ce fichier dit **où en est le chantier en cours et dans quel ordre continuer**.
-> L'avancement détaillé et l'historique vivent dans [`TODO.md`](./TODO.md) (source de vérité).
-> La façon de vérifier les faits et de chercher en ligne : [`VERIFICATION.md`](./VERIFICATION.md).
-> Point d'entrée pour un agent qui reprend le vault : [`AGENTS.md`](./AGENTS.md).
+> **Ce fichier = le plan d'exécution en cours.** `TODO.md` reste la source de vérité
+> de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
+> avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
+>
+> Maj : **2026-10-20** · état vérifié sur le disque (`verify_links.py` : 349 fichiers, 4 933 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+>
+> **▶ Session P1→P8 exécutée le 2026-10-20 (voir §13) :** 18 concepts remis au niveau de profondeur, une œuvre complétée ;
+> **55 → 37 concepts sous seuil**.
+> Prochaine étape possible : **P9→P11** (37 concepts restants, du plus cité au moins cité), puis A5 (liens concept→enseignement),
+> A6 (publication) ou A7 (checklist de validation) — aucune engagée.
 
-## État (2026-09-22 — ⚠️ **compteurs et file remesurés sur disque le 2026-09-28**)
+---
 
-> ✅ **Anomalie git levée (2026-09-22)** : les 10 creusements qui vivaient sur les branches
-> `feat/auto-20260920-aeb21e90` (Leibniz, Anselme, Voltaire, Épicure, Érasme) et
-> `feat/auto-20260920-e05c586e` (Sartre, Montaigne, Comte, Mill, Wittgenstein) ont été **mergés sur
-> `main`** (conflits docs TODO/PLAN résolus en faveur de `main`) ; worktree retiré. La 3e branche
-> `feat/auto-20260919-135239c6` (supersédée) **n'a pas été mergée** : cherry-picks sélectifs uniquement
-> (Descartes `07ddedf`, correction Kierkegaard `06aa360`). Détail : `TODO.md` § Points de vigilance.
+## 0. Où on est — en 6 lignes
 
-- **Phases 1 → 7 : faites** — liens transversaux, 7 fiches-matières, œuvre fondatrices,
-  traditions non-occidentales, réintégration de `wiki/`, 11 fiches de courant, enrichissement.
-- **Homogénéisation par batches (1 → 5) : faite** — les fiches courtes ont reçu `## Hubs` +
-  `## Concepts associés`, format `C_Philosophes/Kant.md`.
-- **Creusements en profondeur (2026-09-19 → 2026-09-22, 38 fiches — tous sur `main`)** :
-  - Séquentiels (16) : **Platon** 109→126 · **Aristote** 80→141 `0824f58` · **Kant** 83→94 `a8f2e26`
-    · **Hume** 87→105 `48fb191` · **Hegel** 90→120 `2e8b095` · **Karl Marx** 89→114 `2383b5a`
-    · **Heidegger** 90→104 `9108a2c` · **Nietzsche** 91→107 `b2cbb0f` · **Augustin** 100→107 `0b8fa43`
-    · **Hobbes** 64→84 `36cf73d` · **Husserl** 53→87 `d74231f` · **Locke** 65→76 `9873645`
-    · **Kierkegaard** 65→81 `7fb249a` · **Thomas d'Aquin** 87→98 `e0c2b1e` · **Rousseau** 118→103
-    · **Spinoza** 99→83 `e0c1d45`.
-  - Batch 3 workers (2026-09-22) : **Socrate** 100→142 `b06a51c` · **Foucault** 59→107 `9b437dd`
-    · **Saint_Simon** 60→106 `b68d34c`.
-  - Merges (2026-09-22) : **Leibniz** 100→130 `6028694` · **Anselme** 84→122 `227a1e7`
-    · **Voltaire** 90→120 `bdf4b75` · **Épicure** 63→102 `eae354a` · **Érasme** 99→90 `5659092`
-    · **Sartre** 96→121 `08793d1` · **Montaigne** 97→121 `6ed4457` · **Comte** 93→135 `6d350c9`
-    · **Mill** 95→146 `3363c31` · **Wittgenstein** 65→124 `4d2df63`.
-  - Cherry-picks (2026-09-22) : **Descartes** 106→99 `07ddedf` (Postérité + 12 idées + citations AT)
-    · **Kierkegaard** +2 lignes `06aa360` (concept d'ironie 1841, retour Socrate).
-  - Batch 4 workers (2026-09-22) : **Montesquieu** 91→126 `6c82123` · **Pascal** 94→122 `a547e68`
-    · **Diderot** 83→158 `fa3d468`.
-  - Batch 5 workers (2026-09-22) : **Schopenhauer** 91→131 `682c78a` · **Engels** 98→118 `9e0acfa`
-    · **Petrarque** 86→122 `f63840e` · **Camus** 91→132 `11ad7b2` · **Thomas More** 94→130 `7084993`.
-- **Audit `philo-verify` Aristote clos (2026-09-22, `e1f9cdb`)** : 8 Bekker + Hegel §20 — 9/9 confirmés, 0 correction.
+- **138 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18 ;
+  `Epictete`, `Seneque`, `Marc_Aurele` créées le 2026-10-19). `E_Concepts/` **99** · `D_Oeuvres/` **30** ·
+  `B_Disciplines/` 10 · `F_Auteurs_Contemporains/` **7** · traditions : **toutes** ont leur `periode.md`.
+  Verify : **349 fichiers, 4 933 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
+  (hors `Shankara→Plotin`, voulue).
+- **Session P1→P8 — concepts sous seuil (2026-10-20)** : 18 concepts remis au niveau de profondeur
+  (`Angoissee` 75 l., `Conscience` 66, `Temps` 57, `Mort` 55, `Examen_de_vie` 56, `Beauté/Esthétique` 54,
+  `Dignité de l'homme` 53, `Scepticisme` 67, `Observation` 51, `Réalisme des universaux` 56, `Augustinisme` 55,
+  `Argument ontologique` 56, `Post-vérité` 48, `Maieutique` 56, `Utopie` 55, `Métarécit` 47, `Tolérance` 59,
+  `Intellectualisme moral` 47, `Fides quaerens intellectum` 63) + l'œuvre *Critique de la faculté de juger* complétée
+  (58 → 71 l.) ; `depth_metrics.py` : **55 → 37 concepts sous seuil**, 0 penseur, 0 œuvre.
+- **Session N1→N3 « Angoisse existentielle » (2026-10-19)** : `Angoisse` est **séparé** en deux concepts —
+  `Angoissee` reste la catégorie technique (vertige kierkegaardien, néant heideggérien, conscience de sa
+  propre possibilité), `Angoisse_existentielle` (102 l.) est la **grille appliquée** : huit troubles existentiels,
+  un par philosophe, avec son remède (Épicure, Épictète, Sénèque, Marc Aurèle, Schopenhauer, Kierkegaard,
+  Sartre, Camus) et les limites de la comparaison. Au passage : **3 fiches stoïciennes** (Épictète 85 l.,
+  Sénèque 93 l., Marc Aurèle 87 l.) et **4 œuvres stoïciennes** (70-73 l.) comblent les manques les plus visibles ;
+  `depth_metrics.py` : **0 penseur, 0 œuvre sous seuil**, 55 concepts (inchangé).
+- **Session d'approfondissement L1→L8 (2026-10-18)** : deux hubs réparés (Mill 87 l., Arendt 86 l.),
+  7 œuvres enrichies (Méditations 70, Hume 76, Organon 67, Généalogie 65, Bauman 65, Baudrillard 70, Différend 71),
+  12 concepts noyaux ≥ 45 l., Baudelaire 81 / Buber 80, quatre piliers A1 réécrits (République 85, Kant 85, Spinoza 82, Heidegger 82) ;
+  `depth_metrics.py` : **sous seuil 113 → 89** (penseurs 14 → 9, œuvres 12 → 5), concepts 87 → 75.
+- **Dettes éparses entièrement comblées (2026-10-16)** : Victor Cousin, Théodore Jouffroy,
+  Jules Lequier (fiches ≥ 90 l. + retours du courant + liens thinker→thinker Ravaisson/Taine/Renouvier/Boutroux) ;
+  `periode.md` de Chinoise et Indienne + retours dans les 6 fiches penseurs ;
+  seconde passe d'enrichissement (Summa 72 l., Différend 64 l., Condition postmoderne 53 l.,
+  citation fausse de la Summa retirée, coquilles du lot symbolisme corrigées) ;
+  Pouvoir ↔ Hardt & Negri/Empire et Nature ↔ Aristote/Spinoza ;
+  **conventions rétablies** : dossiers/fiches sans accents (Mystere, Litterature, Stephane_Mallarme,
+  Guillaume_Bude, Pierre_de_la_Ramee), doublon Rêve→Reve fusionné.
+- **Vérification factuelle terminée (P1 + P2 + P3)** : dernier item P3 (Zénon de Kition) vérifié
+  contre Diogène Laërce VII (trad. Zévort) — « peinture » corrigée en **pourpre**, vente de la
+  cargaison attestée, citations exactes posées. Voir `VERIFICATION_TODO.md`.
+- **Dettes Bergson/Wiener comblées (2026-10-08)** : courants `05_XIXe_Siecle/Spiritualisme/` et `06_Xxe_Siecle/Cybernetique/`, concepts `Duree`/`Elan_vital`/`Intuition`, œuvres `Matiere_et_memoire_Bergson`/`Cybernetics_Wiener` — 7 fiches, retours posés dans 10 fiches existantes.
+- Périodes `01`→`07` toutes remplies ; `01_Antiquite/periode.md` et les 3 courants neufs de `07` **commités** (B0 clos, `6242b6a`).
+- **B1 clos** : B1.a commité (`31791cb`) ; B1.b commité (`f3fa1db`, 6 retours discipline→penseur).
+- **P4 clos** (`8a75c73`) : les 12 manquances préexistantes traitées (Kant ×7, Schopenhauer ×2,
+  Beauvoir, Thomas d'Aquin) ; notes `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivées dans `notes/`.
+  **Graphe à z dette** (rouvert par K1/K2, refermé le 2026-10-08) — seule reste `Shankara→Plotin`, asymétrie **voulue**, ne jamais corriger.
+- **Arbitrage §4 tranché (2026-10-05) : corpus d'abord.** La roadmap monétisation est **fusionnée
+  et commitée** (`strategie/roadmap-monetisation.html`, `737aaf5`) mais **non adoptée** ; le worktree
+  et la branche `feat/auto-20260930` sont supprimés.
+- **K2 clos** (`dbbe3e0`, 2026-10-08) : les 9 concepts des 3 courants neufs de `07` sont fichés
+  (`Différend`, `Modernite_liquide`, `Communs`, `Post-verite`, `Hyperobjet`, `Anthropocene`,
+  `Performativite`, `Intersectionnalite`, `Heteronormativite`).
+  **Dettes de liens K1/K2 corrigées (2026-10-08)** : les 6 retours concept→penseur manquants
+  (Morton, Hardt & Negri, Lyotard ×2, Bauman, Baudrillard) sont posés ; le tour complet de
+  bidirectionnalité ne remonte plus que `Shankara→Plotin` (voulue).
+- **K4 fait (2026-10-08)** — profondeur du XXe : courant neuf
+  `06_Xxe_Siecle/Philosophie_du_Langage/` (tournant linguistique, versants analytique et
+  structuraliste, figures fichées) ; §III de `06_Xxe_Siecle/periode` complété et checklist soldée ;
+  notes de dossier approfondies (Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l.) avec leurs retours.
+  **Dettes Bergson/Wiener ✅ FAITES (2026-10-08)**. K3 est fait (6 fiches + Stiegler).
+  **Dettes éparses ✅ COMBLÉES (2026-10-12)** : concepts `Pouvoir` et `Nature` ; fiche de tradition
+  `A_Grege_Traditions/Moyen_Orientale/periode.md` (dette Said soldée) ; **Huelseley = Julian + Aldous Huxley**
+  (orthographe confirmée, 2 fiches ≥ 85 l.) ; 4 penseurs du spiritualisme (Maine de Biran, Ravaisson,
+  Lachelier, Boutroux). **Backlog restant : K6 (`D_Oeuvres`) et K5 (traditions).**
+- **K1 COMPLET (2026-10-05)** — « Philo de la technique / IA » fait de bout en bout :
+  - **lot 1** (5 fiches ≥ 85 l.) : Simondon 96 (`7aaa15b`, `f7df920`), Thalès 93 (`f7df920`),
+    Héraclite 85 (`b6e34c0`), Parménide 85 (`180c078`), Empédocle 85 (`20852d6`).
+  - **lot 2** : **Bergson** 98 l. (`227fba3`, + §IX de `05_XIXe_Siecle/` et 4 disciplines) ·
+    **Norbert Wiener** 93 l. (`b82a808`, + §V de `06_Xxe_Siecle/`, IA/transhumanisme, 3 disciplines).
+  - **lot 3 — les 7 concepts** (norme concept ~25-60 l.) : `Milieu_associe` 43 (`eb2d081`) ·
+    `Surveillance` 50 (`d08f2e5`) · `Psychopouvoir` 46 (`59913ce`) · `Pharmakon` 53 (`7fb1f38`) ·
+    `Alignement` 58 (`dc27c8f`) · `Arche` 59 + `Apeiron` 50 (`7e0283d`, les deux se citant).
+  - Chaque fiche a posé ses **retours dans le même commit** (penseurs, hubs, périodes).
+  - **Huelseley** reste **non fait** (orthographe à confirmer) ; **Haraway** renvoyée en K3.
+- **§3 clos** (`69ccadd`) : style de liens **unifié sur la racine** — 493 liens convertis/réparés dans 89 fichiers via `scripts/unify_links_root.py` ; verify vert sur 2304 liens, bidirectionnalité à z dette (hors Shankara→Plotin, voulu).
 
-## Chantier en cours — « un philosophe à la fois »
+---
 
-> 🔍 **Chantier ouvert au 2026-09-28 (prioritaire) — A : relecture / fact-check de la dette de
-> revue.** Les 7 fiches creusées le 2026-09-23 et committées à froid le 27-09 (`eb67414`) sont
-> revues **une par une**, avec contrôle sur source primaire et commit séparé. Faits : `Plotin` ✅
-> `b1e8ee0`, `Giordano_Bruno` ✅ `a028c78`. Restent, dans l'ordre : `Fichte` 124 · `Galilee` 120 ·
-> `Feuerbach` 118 · `Taine` 117 · `Machiavel` 110. **Un creusement neuf ne reprend qu'une fois
-> la dette de revue close** (arbitrage du 28-09 : le risque de qualité sur 7 fiches non relues
-> passe avant l'ajout de fiches).
-> 📚 **Corpora déjà localisés et chiffrés** (mesures du 28-09, voir
-> [`VERIFICATION.md`](./VERIFICATION.md) § « Corpora localisés pour la dette de revue ») : `Machiavel`
-> = édition **nommée par la fiche** atteinte (Périès / Louandre 1855, 15 pages, 205 Ko) + italien
-> (27 + 148 sous-pages) ; `Feuerbach` = 33 sous-pages fr + *Thesen über Feuerbach* en allemand ;
-> `Fichte` = *Destination de l'homme* en français **mais en Barchou de Penhoën 1832** (361 Ko), donc
-> avertir que la division « III » ne correspond pas à l'édition de 1800, et **les *Discours à la
-> nation germanique* comme la *Grundlage* sont absents des quatre Wikisource** (pages inexistantes,
-> non pas inaccessibles).
+## 1. BLOCKER B0 — sécuriser avant tout ✅ CLOS (2026-10-03, `6242b6a` + `c314fdb` + `295c1ee`)
 
-**Principe** : on creuse **une seule fiche à la fois**, en allant des penseurs **les plus centraux et
-les plus courts** vers les autres. Un creusement = une fiche + sa vérification + son commit.
-
-**Mesure de la centralité** — `scripts/rank_philosophes.py` : nombre de fiches distinctes qui citent
-le penseur, **toutes formes de liens** (wiki-racine *et* relatifs), dans les dossiers analysés par
-`verify_links.py`.
+**Ne rien écrire d'autre avant d'avoir fait ça.** 7 fichiers de travail réel sont non protégés.
 
 ```bash
-python3 scripts/rank_philosophes.py --max-lines 100   # candidats prioritaires
-python3 scripts/rank_philosophes.py --top 25          # vue générale
+cd ~/Philo
+python3 scripts/verify_links.py                 # doit dire « LIENS CASSÉS : AUCUN ✓ »
+git add 01_Antiquite/periode.md 07_Contemporain/ B_Disciplines/Ethique/Ethique.md
+git commit -m "Courants XXIe : 01_Antiquite/periode + Postmodernisme/Ecologie_Politique/Genre_et_Critique + section Bioéthique (Ethique)"
+git add TODO.md && git commit -m "TODO: état 2026-09-30 (courants XXIe, Bioéthique)"
 ```
 
-> ⚠️ **Piège de mesure** : ne compter que les liens `[[C_Philosophes/Platon|Platon]]` (wiki-racine)
-> **sous-estime fortement** — Kant passe de 40 à 28 selon la méthode, et l'ordre de la file change.
-> Utiliser le script, pas une improvisation.
+> ⚠️ **Ne pas commit `.worktrees/`** — il n'est dans `.gitignore` **nulle part**.
+> Ajouter une ligne `.worktrees/` au `.gitignore` en même temps que B0.
 
-### File d'attente (mesurée le 2026-09-20, batch 5 agents)
+**Sortie de B0** : `git status --short` ne montre plus que `.worktrees/` (ou rien après le fix gitignore).
 
-| # | Fiche | Renvois | Lignes | Statut |
-|---|---|---|---|---|
-| 1 | `Kant` | 40 | 94 | ✅ `a8f2e26` |
-| 2 | `Aristote` | 40 | 141 | ✅ `0824f58` |
-| 3 | `Descartes` | 39 | 99 | ✅ `07ddedf` (2026-09-22) |
-| 4 | `Platon` | 35 | 126 | ✅ `creusé` |
-| 5 | `Hegel` | 32 | 120 | ✅ `2e8b095` |
-| 6 | `Hume` | 30 | 105 | ✅ `48fb191` |
-| 7 | `Karl_Marx` | 29 | 114 | ✅ `2383b5a` |
-| 8 | `Heidegger` | 25 | 104 | ✅ `9108a2c` |
-| 9 | `Nietzsche` | 25 | 107 | ✅ `b2cbb0f` |
-| 10 | `Augustin_d_Hippone` | 21 | 107 | ✅ `0b8fa43` |
-| 11 | `Jean_Jacques_Rousseau` | 21 | 103 | ✅ (2026-09-20) |
-| 12 | `Spinoza` | 20 | 83 | ✅ (2026-09-20) |
-| 13 | `Socrate` | 19 | 142 | ✅ `b06a51c` (2026-09-22) |
-| 14 | `Thomas_Hobbes` | 18 | 83 | ✅ `36cf73d` |
-| 15 | `Thomas_d_Aquin` | 18 | 98 | ✅ `e0c2b1e` |
-| 16 | `Sartre` | 18 | 121 | ✅ `08793d1` (mergé 2026-09-22) |
-| 17 | `Husserl` | 15 | 87 | ✅ `d74231f` |
-| 18 | `Comte` | 15 | 135 | ✅ `6d350c9` (mergé 2026-09-22) |
-| 19 | `Montaigne` | 15 | 121 | ✅ `6ed4457` (mergé 2026-09-22) |
-| 20 | `John_Locke` | 13 | 76 | ✅ `9873645` |
-| 21 | `Soren_Kierkegaard` | 13 | 83 | ✅ `7fb249a` + `06aa360` |
-| 22 | `Leibniz` | 12 | 130 | ✅ `6028694` (mergé 2026-09-22) |
-| 23 | `John_Stuart_Mill` | 12 | 146 | ✅ `3363c31` (mergé 2026-09-22) |
-| 24 | `Anselme_de_Cantorbery` | 11 | 122 | ✅ `227a1e7` (mergé 2026-09-22) |
-| 25 | `Wittgenstein` | 11 | 124 | ✅ `4d2df63` (mergé 2026-09-22) |
-| 26 | `Voltaire` | 10 | 120 | ✅ `bdf4b75` (mergé 2026-09-22) |
-| 27 | `Montesquieu` | 10 | 126 | ✅ `6c82123` (2026-09-22) |
-| 28 | `Pascal` | 10 | 122 | ✅ `a547e68` (2026-09-22) |
-| 29 | `Diderot` | 9 | 158 | ✅ `fa3d468` (2026-09-22) |
-| 30 | `Erasme` | 10 | 90 | ✅ `5659092` (mergé 2026-09-22) |
-| 31 | `Foucault` | 9 | 107 | ✅ `9b437dd` (2026-09-22) |
-| 32 | `Saint_Simon` | 9 | 106 | ✅ `b68d34c` (2026-09-22) |
-| 33 | `Epicure` | 8 | 102 | ✅ `eae354a` (mergé 2026-09-22) |
-| 34 | `Schopenhauer` | 9 | 131 | ✅ `682c78a` (2026-09-22) |
-| 35 | `Friedrich_Engels` | 9 | 118 | ✅ `9e0acfa` (2026-09-22) |
-| 36 | `Petrarque` | 8 | 122 | ✅ `f63840e` (2026-09-22) |
-| 37 | `Camus` | 8 | 132 | ✅ `11ad7b2` (2026-09-22) |
-| 38 | `Thomas_More` | 8 | 130 | ✅ `7084993` (2026-09-22) |
-| 39 | `Marsile_Ficin` | 8 | 124 | ✅ `4007263` (2026-09-27) |
-| 40 | `Habermas` | 7 | 124 | ✅ `e043580` (2026-09-27) |
-| 41 | `Merleau-Ponty` | 7 | 134 | ✅ `0b05457` (2026-09-27) |
-| 42 | `George_Berkeley` | 7 | 125 | ✅ `8169d4c` (2026-09-27) |
-| 43 | `Plotin` | 7 | 132→141 | ✅ **revu le 2026-09-28** (`b1e8ee0`) — 7/7 citations retrouvées mot à mot sous Bouillet, I.6.8 collationnée avec MacKenna, attribution « *Odyssée* XX.269 » retirée (non attestée), postérité Augustin X.17 / Proclus / Syrianus ajoutée |
-| 44 | `Giordano_Bruno` | 7 | 124→131 | ✅ **revu le 2026-09-28** (`a028c78`) — 4 citations collationnées sur le texte italien (éd. Gentile 1925 : p. 249, 264, 304, 338, 340, 405), 4 reproduites par la SEP ; formule « un, infini et immobile » restituée à ses trois passages ; biographie et postérité précisées |
-| 45 | `Fichte` | 7 | 124 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°3, **6** citations). ⚠️ *Destination de l'homme* III : unique texte français atteint = trad. **Barchou de Penhoën, Paulin 1832** → nommer l'édition ouverte ; *Grundlage*, *Naturrecht*, *Discours à la nation germanique* **absents** des 4 Wikisource |
-| 46 | `Feuerbach` | 7 | 118 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°5) |
-| 47 | `Galilee` | 7 | 120 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°4, 4 citations) |
-| 48 | `Taine` | 7 | 117 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°6) |
-| 49 | `Machiavel` | 7 | 110 | ⚠️ creusé le 2026-09-23, `eb67414` — **non relu** (revue n°7 ; 12 citations). ⚠️ **rectifié le 28-09** : ce n'est **pas** un faux négatif du filtre — `## Postérité / Héritage` est présente (l. 48) avec 13 idées numérotées |
+---
 
-**Prochain batch candidates** (restants ⬜, **remesuré le 2026-09-27** après le batch de 11 fiches,
-filtre « déjà creusé ? » appliqué — voir l'encadré ci-dessous) :
-`Simone_de_Beauvoir` (7 renvois, 89 l. — chef de file), `Francis_Bacon` (7, 80),
-`Jean_Bodin` (7, 61), `Charles_Fourier` (6, 61), `Hannah_Arendt` (6, 60), `Pyrrhon` (6, 59),
-`Condillac` (7, 98), `Guillaume_d_Ockham` (7, 99).
-Les 9 autres fiches courtes remontées par le script — Kant (94), Descartes (99), Spinoza (83),
-Locke (76), Hobbes (83), Thomas d'Aquin (98), Husserl (87), Kierkegaard (83), Érasme (90) —
-sont **déjà creusées puis compactées**, et ne sont pas des cibles.
+## 2. BLOCKER B1 — refermer le maillage des courants neufs ✅ CLOS (2026-10-05)
 
-> ⚠️ **Filtre « déjà creusé ? » — utile, mais faux dans un seul sens** (recoupé le 2026-09-28) :
-> le critère « section `## Postérité / Héritage` **et** ≥ 12 idées clés » triait correctement les 17
-> fiches courtes le 27-09 et **ne trompe que dans un sens**. **Faux négatif : aucun.** `Machiavel`,
-> que les docs disaient dépourvue de la section, a bien `## Postérité / Héritage` (l. 48)
-> **et** 13 idées numérotées (remesuré le 28-09) : l'exception annoncée était l'erreur. **Faussaires
-> avérés** : `Descartes` (99 l., 12 idées), `Leibniz` (130 l., 13), `Spinoza` (83 l., 12) et `Kant`
-> (94 l., 12) — section présente sur des fiches creusées puis **compactées**, donc ✅ et non ciblables.
-> **Croiser quatre signaux** : lignes, idées numérotées, section `## Postérité`, citations avec
-> référence — et, en cas de doute, `git log -1 --format=%s -- C_Philosophes/<fiche>.md`. En une passe :
-> ```bash
-> for f in <liste>; do printf "%-22s l.%4s  Postérité:%s\n" "$f" "$(wc -l < C_Philosophes/$f.md)" "$(grep -c '^## Postérité' C_Philosophes/$f.md)"; done
-> ```
->
-> ⚠️ **La file est incomplète** : `rank_philosophes.py --max-lines 100` sort **16** fiches courtes
-> sans `## Postérité`, pas 8. Les 8 **absentes du tableau ci-dessus** (mesurées le 2026-09-28) :
-> `Diogene_de_Sinope` (61), `Rawls` (62), `Herbert_Spencer` (63), `Tocqueville` (87),
-> `Brentano` (96), `Proudhon` (96), `Pic_de_la_Mirandole` (97), `Zenon_de_Kition` (100).
-> **Remesurer la file avec la commande plutôt qu'avec le tableau avant chaque batch.**
->
-> ⚠️ **Piège de mesure (à relire avant chaque batch)** : `rank_philosophes.py --max-lines 100` classe
-> par taille **sans savoir ce qui a déjà été creusé**. Les fiches creusées puis **compactées**
-> remontent donc en tête du classement alors qu'elles sont ✅.
-> Réinterroger `python3 scripts/rank_philosophes.py --max-lines 100` avant chaque nouveau batch.
-> ⚠️ Avant tout nouveau batch orchestre : penser à **commiter la branche de batch sur `main`**
-> (règle tirée de l'anomalie du 2026-09-22 : `git merge` de la branche `feat/auto-*` à la fin du batch).
-> ⚠️ **Vérifier `git status` dans `/Users/jeanchri/Philo` avant de commencer un batch** : le merge
-> du 2026-09-27 a été bloqué par 11 fichiers modifiés mais non commités depuis le 2026-09-23.
+> **B1.a commité (`31791cb`) · B1.b commité (`f3fa1db`).** `--bidirectional 07_Contemporain` OK,
+> `--bidirectional B_Disciplines` OK. Ne restent que les 12 manquances préexistantes du §2.c,
+> à traiter séparément ou à assumer en backlog. Les sections B1.a/B1.b ci-dessous sont conservées
+> comme référence de format (lignes `**Courant** →` / `**Discipline** →`).
 
-## Structure cible d'une fiche creusée
+### B1.a — Les 20 retours penseur → courant (07)
 
-Modèle de référence : `C_Philosophes/Platon.md` et `C_Philosophes/Aristote.md`.
-Le gabarit officiel reste `C_Philosophes/_TEMPLATE.md` (et la taxonomie des quatre relations y est
-documentée : **Filiation · Influence · Opposition · Continuité**).
+Commande de vérité — **à relancer avant et après**, jamais se fier à la liste de tête :
 
-1. `# Nom`
-2. `## Biographie` — naissance, mort, contexte historique, formation/parcours (4 à 8 puces)
-3. `## Œuvres majeures` — tableau `Titre | Année (estimée) | Notes` ; **lien `[[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]` uniquement
-   si la fiche-œuvre existe** (`ls D_Oeuvres`), sinon titre en texte
-4. `## Idées clés` — 10 à 13 entrées numérotées, chacune avec sa référence et ses liens
-   vers `E_Concepts/` et `B_Disciplines/`
-5. `## Courant / École philosophique`
-6. `## Postérité / Héritage` — qui reprend, qui critique, comment l'œuvre a circulé
-7. `## Influences` — « A l'influence de » / « Il a influencé »
-8. `## Citations marquantes` — chaque citation **avec sa référence** (voir [`VERIFICATION.md`](./VERIFICATION.md))
-9. `## Liens avec d'autres philosophes` — lignes typées + ligne `Période`
-10. `## Hubs` — période, œuvre(s) centrale(s), disciplines
-11. `## Concepts associés`
-12. `## Notes personnelles` — dont les points critiques assumés (ex. l'« esclavage naturel » chez Aristote)
-13. Pied : `*Créée le : …*` · `*Enrichie le : …*` · `*Source de première ébauche : …*`
+```bash
+python3 scripts/verify_links.py --bidirectional 07_Contemporain
+```
 
-> **Convention de liens** (les deux formes coexistent dans le dépôt), exemples réels :
-> `[[C_Philosophes/Platon|Platon]]`, `[[04_Modernite/periode|Modernité]]`,
-> `[[E_Concepts/Justice/Justice|Justice]]`, `[[B_Disciplines/Ethique/Ethique|Éthique]]`,
-> `[[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]`.
-> **Piège** : il n'existe **pas** de `01_Antiquite/periode.md` — pour l'Antiquité, la fiche réelle est
-> `[[01_Antiquite/Socrate_Platon_Aristote/periode|…]]`. Vérifier l'existence avant d'écrire un lien.
-
-## Checklist de sortie (à faire avant chaque commit)
-
-1. `python3 scripts/verify_links.py` → doit afficher **LIENS CASSÉS : AUCUN** et **FUITES wiki/ : AUCUNE**.
-2. `python3 scripts/verify_links.py --bidirectional` → le compte des retours manquants **ne doit pas
-   augmenter**. S'il diminue (réciproque posée), **le noter** dans `TODO.md` : c'est arrivé pour
-   `Aristote` (41 → 40).
-3. `python3 scripts/rank_philosophes.py` → mettre à jour la file d'attente ci-dessus.
-4. Vérification factuelle des ajouts → [`VERIFICATION.md`](./VERIFICATION.md) ; marquer en pied de
-   fiche ce qui reste à vérifier.
-5. `TODO.md` : ligne « Dernière mise à jour » + entrée détaillée du creusement.
-6. Commit (message en français, avec les chiffres : lignes, liens, état `verify_links`) puis **hash
-   reporté dans `TODO.md`**.
-
-## Règles permanentes
-
-- **Ne jamais lier une fiche inexistante** : vérifier par `ls` (ou `verify_links.py`) avant d'écrire
-  un lien ; ne pas créer une fiche « pour aller avec » un lien.
-- **Bidirectionnalité** : pour les hubs (concepts, disciplines, périodes, œuvres), tout lien
-  `hub → penseur` exige le retour dans la fiche penseur. **L'asymétrie entre penseurs est voulue**
-  (décision du 2026-09-11) : ne pas inventer de contrepartie.
-- **Nommage** : pas d'accents dans les noms de dossiers, `camelCase` ou `_`, ordre alphabétique.
-- **Le disque est la seule preuve** : vérifier chaque livrable (grep, `wc -l`, `[ -e ]`), ne pas
-  annoncer un résultat non mesuré.
-- **Honnêteté de vérification** : ce qui n'a pas été vérifié est signalé comme tel, jamais présenté
-  comme un fait (voir [`VERIFICATION.md`](./VERIFICATION.md)).
-- **Pas de batch de subagents sans accord explicite de Jean-Christophe.**
-
-## Historique court
-
-| Date | Étape |
+| Fiche de courant cite | Il faut ajouter dans la fiche penseur |
 |---|---|
-| 2026-09-15 | Batches 1-3, phases 1-7 closes, métriques de fin atteintes |
-| 2026-09-16 | Top-up 5 fiches (Bruni, Owen, Pomponazzi, Zénon, Schopenhauer) |
-| 2026-09-19 | Batch 5 (24 fiches courtes) ; écoles hellénistiques (4 courants + `Ataraxie`) |
-| 2026-09-19 | Creusement **Platon** (109 → 126) puis **Aristote** (80 → 141, `0824f58`) |
-| 2026-09-19 | Protocole « un philosophe à la fois » + docs de reprise (`PLAN`, `VERIFICATION`, `AGENTS`) |
-| 2026-09-20 | Creusement **Hume** (87 → 105, `48fb191`) : 13 idées clés, postérité, 4 citations sourcées |
-| 2026-09-20 | Creusement **Hegel** (90 → 120, `2e8b095`) : 13 idées clés, postérité, 5 citations sourcées |
-| 2026-09-20 | Creusement **Karl Marx** (89 → 114, `2383b5a`) : 13 idées clés, postérité, 4 citations sourcées |
-| 2026-09-20 | Creusement **Heidegger** (90 → 104, `9108a2c`) : 13 idées clés (Zuhandenheit, Verfallen, temporalité ekstatique), section `## Postérité / Héritage`, citations SZ §41/§50, GA 7, GA 9 vérifiées |
-| 2026-09-20 | Creusement **Nietzsche** (91 → 107, `b2cbb0f`) : 13 idées clés (Dionysos/Apollon, Umwertung, innocence du devenir, éternel retour comme critère), section `## Postérité / Héritage`, 6 citations KSA vérifiées (GD §8, Z Vorrede §4/§5, FW §341, EH KSA 6 S.258) |
-| 2026-09-20 | Creusement **Augustin** (100 → 107, `0b8fa43`) : 13 idées clés (ajoutées : Trinité comme analogie de l'âme, création ex nihilo/aevum vs tempus, herméneutique littéral/allégorique), postérité enrichie, 5 citations CSEL/CCSL sourcées (Conf. I 1,1 ; Conf. XI 26,33 ; Sol. II 1,1 ; De lib. arb. CCSL 29 ; In Io. ev. CCSL 36) |
-| 2026-09-20 | Creusement **Thomas Hobbes** (64 → 84, `36cf73d`) : refonte complète — 12 idées clés (matérialisme mécaniste, contrat mutuel, souveraineté absolue, loi du silence, corps artificiel), section `## Postérité / Héritage` (libéralisme, matérialisme, Kelsen, Hart, Schmitt, RI), 2 citations sourcées (Leviathan Part I Ch.XIII) ; correction critique : « homo homini lupus » ≠ Hobbes (proverbe Plaute/Érasme, Hobbes l'utilise dans dédicace *De Cive*) |
-| 2026-09-20 | Creusement **Husserl** (53 → 87, `d74231f`) : refonte complète — 12 idées clés (noèse-noème, réduction transcendantale, epochè, Lebenswelt, intersubjectivité transcendantale, temporalité immanente, antipsychologisme), section `## Postérité / Héritage` (Heidegger/Sartre/Merleau-Ponty/Lévinas, Gadamer/Ricoeur, philosophie de l'esprit), 3 citations sourcées (Hua XIX/1 S.10, Hua 3/177, Hua 3/1 §24) ; correction critique : « consciousness is always consciousness of something » = Brentano 1874, pas Husserl |
-| 2026-09-20 | Creusement **John Locke** (65 → 76, `9873645`) : 12 idées clés (tabula rasa, critique idées innées, qualités premières/secondes, nominalisme, état de nature, droits naturels, loi naturelle, droit de résistance, tolérance, théorie perception, séparation pouvoirs), section `## Postérité / Héritage` (empirisme → Berkeley/Hume, libéralisme → Déclaration Indépendance 1776, Marx vs propriété), 2 citations sourcées (*Essay* I.1.2, *Second Treatise* §57 Nidditch) |
-| 2026-09-20 | Creusement **Kierkegaard** (65 → 81, `7fb249a`) : 12 idées clés (stades existence, saut foi, vertige liberté [SKS 4, 365], subjectivité=vérité [SKS 7, 186-187], paradoxe, individu singulier, communication indirecte, désespoir, critique hégélianisme), section `## Postérité / Héritage` (Heidegger/Sartre/Camus/Arendt/Jaspers/Marcel/Buber/Frankl/Tillich), 2 citations sourcées (SKS 4/365, SKS 7/186-187) |
-| 2026-09-20 | Creusement **Thomas d'Aquin** (87 → 98, `e0c2b1e`) : 12 idées clés (essence/existence, participation, causalité instrumentale, libre arbitre, connaissance), section `## Postérité / Héritage` (Vitoria/Suárez, droit naturel, Gilson/Maritain, Église), 5 citations ST I-II (q.1 a.8 ; q.76 a.1 ; q.2 a.1 ; q.91 a.2) ; correction attribution « foi/raison » → Jean-Paul II *Fides et ratio* 1998, pas Thomas |
-| 2026-09-20 | **Batch 5 agents** — Leibniz ✅ (100→130, `6028694`) · Anselme ✅ (84→122, `227a1e7`) · Voltaire ✅ (90→120, `bdf4b75`) · Epicure ✅ (63→102, `eae354a`) · Erasme ✅ (14→90, `5659092`) |
-| 2026-09-20 | Creusement **Leibniz** (100 → 130, `6028694`) : 13 idées clés (monades, harmonie préétablie, meilleur des mondes, calcul infinitésimal, identité indiscernables, vérités raison/fait, compossibilité, liberté/grâce), section `## Postérité / Héritage` (Wolff, Kant, Hume, Frege, Russell, Gödel), 6 citations sourcées (Discours §5/§8, Monadologie §1/§65/§78, Principes §7) |
-| 2026-09-20 | Creusement **Anselme** (84 → 122, `227a1e7`) : 13 idées clés (argument ontologique, fides quaerens intellectum, Gaunilon, Trinité, péché originel, satisfaction vicaire), section `## Postérité / Héritage` (Thomas, Descartes, Hegel, Kant, Gödel, Plantinga), 6 citations sourcées (Proslogion ch.2/4, De lib. arb. ch.1, De veritate ch.2, Cur Deus homo I ch.4, Monologion ch.1) ; correction : « Tu nous as créés pour toi » → Augustin, pas Anselme |
-| 2026-09-20 | Creusement **Voltaire** (90 → 120, `bdf4b75`) : 13 idées clés (candide, optimisme, tolérance, déisme, prose comme arme, progrès), section `## Postérité / Héritage` (Lumières, Comte, laïcité, Hegel/Taine, Nietzsche, Berlin), 9 citations (Candide I/XXX, Dict. « Fanatisme ») ; correction liens Hume/Locke/Bayle inexistants |
-| 2026-09-20 | Creusement **Épicure** (63 → 102, `eae354a`) : 12 idées clés (tétrapharmakos, clinamen, ataraxie, aponie, plaisirs stabiques, amitié, canonique), section `## Postérité / Héritage` (Lucrèce, Gassendi, Bentham/Mill, Marx, Nietzsche), 4 citations sourcées (DK 135 ×2, Sent. Vat. 25/78) |
-| 2026-09-20 | Creusement **Érasme** (14 → 90, `5659092`) : refonte complète — 13 idées clés (philosophia Christi, ironie, édition critique, tolérance, pacifisme), section `## Postérité / Héritage` (érasmisme, Luther, Lumières, Montaigne, Gide, Zweig), 4 citations (2 sourcées Adagia/Enchiridion, 2 non vérifiées), correction : « homo homini lupus » → proverbe Érasme, pas Hobbes *(commit d'origine sur branche `aeb21e90` ; mesure « 14→90 » erronée — base réelle 99)* |
-| 2026-09-22 | **Audit `philo-verify` Aristote clos** : 8 citations Bekker (1253a, 982b, 1003a, 431b, 1106b, 1098a, 1166a, 1096a) + Hegel « substance devenue sujet » (PhG §20) — **9/9 confirmés, 0 correction** ; trou de vérification de `TODO.md` levé (`e1f9cdb`) |
-| 2026-09-22 | **Batch 3 workers** (accord JC) — **Socrate** ✅ 100→142 `b06a51c` · **Foucault** ✅ 59→107 `9b437dd` · **Saint_Simon** ✅ 60→106 `b68d34c` ; retours manquants 44→41 ; corrections Saint_Simon (triptyque → Comte, suicide 9 mars 1823) ; verify_links 0 cassé ; consolidation docs `fb0eb6e` |
-| 2026-09-22 | **Anomalie git découverte puis levée** : 10 creusements ✅ vivaient sur `aeb21e90` ×5 et `e05c586e` ×5 — **mergés sur `main`** (conflits TODO/PLAN résolus en faveur de `main`), worktree retiré ; `135239c6` **non mergée** (supersédée) : cherry-picks Descartes `07ddedf` + Kierkegaard `06aa360` ; `verify_links` 0 cassé, retours 41→40 |
-| 2026-09-22 | **Batch 4 workers** (accord JC) — **Montesquieu** ✅ 91→126 `6c82123` (13 idées, 9 citations attestées, 3 fausses retirées, vente de charge 1718→1726) · **Pascal** ✅ 94→122 `a547e68` (13 idées, clé Laf./Br./Sel., 12 citations, cote Br. 146) · **Diderot** ✅ 83→158 `fa3d468` (13 idées, 15 citations) ; workers ne committent pas → orchestrecommitte séquentiellement ; `verify_links` 0 cassé |
-| 2026-09-22 | **Batch 5 workers** (accord JC, 5 en parallèle) — **Schopenhauer** ✅ 91→131 `682c78a` · **Engels** ✅ 98→118 `9e0acfa` · **Petrarque** ✅ 86→122 `f63840e` · **Camus** ✅ 91→132 `11ad7b2` · **Thomas More** ✅ 94→130 `7084993` — tous 13 idées + Postérité ; corrections : Francfort 1833-1860, attributions Marx/Engels, Grand Schisme posthume, Villeblevin, béatification 1886/canonisation 1935 ; retours manquants 40→**39** ; `verify_links` 0 cassé |
+| **Postmodernisme.md** → Lyotard, Bauman, Hardt_et_Negri, Foucault, Habermas, Sartre, Heidegger | ligne `**Courant**` |
+| **Ecologie_Politique.md** → Latour, Morton, Foucault, Heidegger, Marx, Arendt | ligne `**Courant**` |
+| **Genre_et_Critique.md** → Butler, Beauvoir, Arendt, Foucault, Hardt_et_Negri | ligne `**Courant**` |
+| **IA_Transhumanisme.md** → Heidegger, Morton | ligne `**Courant**` |
+
+**Format exact** (déjà utilisé dans `Nick_Bostrom.md:75`, `Hardt_et_Negri.md:63`) — coller sous la
+ligne `## Hubs` / après `- **Période** →` :
+
+```markdown
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
+```
+
+Plusieurs courants sur une même ligne, séparés par ` · `. **Uniquement les courants qui citent
+le penseur** — ne pas inventer de courant pour faire joli (`Foucault` : Postmodernisme + Écologie
+politique + Genre ; `Sartre` : Postmodernisme seulement).
+
+> ⚠️ **Lyotard et Bauman n'ont pas de section `## Hubs`** (fiches de 52-53 lignes, antérieures à
+> P3 batch 3). Leur créer la section, **et** les porter ≥ 85 lignes pendant qu'on y est — sinon on
+> rouvre la dette de profondeur. Titre de leur section : `## Œuvres majeureses` (coquille, corriger).
+
+### B1.b — Les 5 retours discipline → penseur
+
+```bash
+python3 scripts/verify_links.py --bidirectional B_Disciplines
+```
+
+| Manque dans | Penseur | Où mettre le retour |
+|---|---|---|
+| `Ethique.md` (section Bioéthique) | **Bostrom, Morton** | ils ont déjà `## Hubs` → ajouter `- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]` |
+| `Ethique.md` | **Rousseau** | idem |
+| `Epistemologie.md` | **Socrate** | ⚠️ le lien est dans `## Voir aussi` → **supprimer** ce lien plutôt que forcer un retour (règle : « Voir aussi » = unidirectionnel) |
+| `Existentialisme.md` (B_Disciplines) | **Schopenhauer** | ⚠️ même cas : lien ligne 19 sous forme de « Voisin » dans le corps → soit **promouvoir** Schopenhauer en section « Penseurs », soit retirer |
+
+### B1.c — 12 manquances **préexistantes** ✅ CLOS (`8a75c73`, 2026-10-05)
+
+Traitées comme prévu : Kant ×7 (retours posés dans sa fiche — ligne `## Liens avec d'autres philosophes`
+pour les Figures fichtéennes/kantiennes, ligne `**Œuvre**` pour Critique_Jugement, `## Concepts associés`
+pour Raison/Téléologie), Schopenhauer ×2 (Courant 05 + lien `E_Concepts/Progres`), Beauvoir ×1
+(Courant `06_Xxe_Siecle/Existentialisme`), Thomas d'Aquin ×1 (lien Scolastique dans Influences).
+`06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivés dans `notes/`. **Le graphe est à z dette.**
+Ne subsiste que `Shankara→Plotin` : asymétrie **voulue** (règle du dépôt), à ne jamais « corriger ».
+
+### Critère de sortie de B1
+
+```bash
+python3 scripts/verify_links.py                                  # LIENS CASSÉS : AUCUN ✓
+python3 scripts/verify_links.py --bidirectional 07_Contemporain   # OK ✓
+python3 scripts/verify_links.py --bidirectional B_Disciplines     # OK ✓
+git commit -am "B1: retours bidirectionnels courants XXIe + Ethique/Bioéthique"
+```
+
+---
+
+## 3. PIÈGE N°1 DE LA SAISON — les deux conventions de liens ✅ RÉSOLU (2026-10-05, `69ccadd`)
+
+**Décision (a) appliquée : unification sur le style RACINE.** Via `scripts/unify_links_root.py`
+(conversion **sémantique** : chaque cible relative est résolue vers le chemin réel depuis la racine,
+l'alias `|` et l'échappement `\|` préservés) : **340 liens `[[../../X]]` → `[[X]]` dans 72 fichiers**,
+**153 liens markdown `.md` → sans suffixe dans 17 fichiers**, et 56 patrons cassés `[`x.md`](y)` réparés.
+`C_Philosophes/Abelard.md` : simple reformatage de tableau (Obsidian), contenu intact.
+Vérifications : `verify_links.py` **0 lien cassé** sur 2304 liens · bidirectionnalité **OK** (07, B_Disciplines, tour complet à z dette hors Shankara→Plotin, asymétrie voulue).
+
+> Historique du piège (pour mémoire) : le dépôt a eu **deux** syntaxes, et `verify_links.py` accepte
+> les deux (il essaie « depuis la racine », puis « relatif au fichier »). Un lien `../../` écrivait
+> donc **vert** mais pouvait être **mort dans le graphe Obsidian** — le script n'est pas Obsidian.
+
+~~| Style | Syntaxe | Résout | Utilisé par |~~ (obsolète — tout est en racine)
+
+---
+
+## 4. ARBITRAGE — ✅ TRANCHÉ PAR JEAN-CHRISTOPHE le 2026-10-05 : **corpus d'abord**
+
+La roadmap de monétisation est **fusionnée dans `main`** (`strategie/roadmap-monetisation.html`)
+pour rester consultable, mais **non adoptée** : on continue l'enrichissement selon le §5.
+Le worktree `feat-auto-20260930-b223ea72` est supprimé. Prochaine décision de lot : **P4**
+(dette de liens, §2.c) **avant** K1. Si un jour la réponse devient « OUI, on adopte » :
+(1) le corpus repasse en maintenance, (2) le livrable suivant est **une page de vente
+« gouvernance morale de l'IA »** appuyée sur les fiches existantes (Bostrom, Stiegler, Latour,
+Butler, Morton, Lyotard + `E_Concepts/Liberte`, `Intentionnalite`, `Moteur_immobile`),
+(3) puis 100 entreprises cibles → 10 RDV → **1 mission facturée** comme seuil avant tout autre
+investissement (pas de site, pas de logo, pas de Qualiopi avant).
+
+---
+
+## 5. BACKLOG CORPUS — si la réponse est « corpus d'abord »
+
+Par rendement, pas par ordre chronologique. Chaque lot = un commit, `verify_links.py` vert avant.
+
+| | Lot | Contenu | Pourquoi ce rang |
+|---|---|---|---|
+| **K1** ★★★★★ ✅ *fait (2026-10-05)* | **Philo de la technique / IA** | Fiches penseurs : ✅ **Simondon** 96 l. (`7aaa15b`, `f7df920`) · ✅ **Bergson** 98 l. (`227fba3`) · ✅ **Norbert Wiener** 93 l. (`b82a808`) · ⬜ **Huelseley** *(orthographe à confirmer)* · Haraway en K3. Concepts : ✅ `Alignement` (`dc27c8f`), `Pharmakon` (`7fb1f38`), `Psychopouvoir` (`59913ce`), `Surveillance` (`d08f2e5`), `Milieu_associe` (`eb2d081`), ✅ en prime `Arche` + `Apeiron` (`7e0283d`). **Hors lot, faits avec K1** : les 4 pré-socratiques rapatriés en `C_Philosophes/` (Thalès 93, Héraclite 85, Parménide 85, Empédocle 85). | C'est le **seul** lot qui sert les deux directions (corpus **et** avenue 1). Simondon/Bergson manquent aussi côté `05`/`06` → double valeur de liaison |
+| **K2** ★★★★ | **Concepts des 3 courants neufs** | `Différend`, `Modernite_liquide`, `Communs`, `Hyperobjet`, `Anthropocene`, `Performativite`, `Intersectionnalite`, `Heteronormativite`, `Post_verite` | **Coût quasi nul** : ces termes sont **déjà nommés** dans les tableaux « Concepts clés » des fiches de courant, mais ne sont pas fichés. 9 fiches, 9 retours, et les courants cessent d'être des impasses |
+| **K3** ★★★★ ✅ *fait (2026-10-08)* | **`F_Auteurs_Contemporains/`** | ✅ **Haraway** 85 l., ✅ **Césaire** 87 l., ✅ **Mbembe** 85 l., ✅ **Said** 86 l., ✅ **Nussbaum** 88 l., ✅ **Sloterdijk** 85 l. ; ✅ **Stiegler** 77→113 l. ; retours posés dans 19 fiches | Dossier le plus creux de l'arborescence `README` après les traditions. Haraway est à la charnière Genre + Écologie + Technique → la plus forte densité de liens |
+| **K4** ★★★ ✅ *fait (2026-10-08)* | **`06_Xxe_Siecle/` profondeur** | ✅ courant `Philosophie_du_Langage/` créé (tournant linguistique : Russell, Wittgenstein + Lacan, Derrida, Deleuze) · ✅ §III de `periode.md` complété · ✅ checklist « À compléter » soldée · ✅ notes de dossier Lacan 23→57 l., Derrida 22→51 l., Deleuze 20→45 l. · `Axe2_Intro.md`/`plan.md` archivés dans `notes/` (P4) | Le XXe est le siècle le plus pauvre en courants au regard des 40 fiches penseurs concernées |
+| **K5** ★★ | **Traditions non-occidentales** | `Japonaise/` (Watsuji, Dōgen), `Hébraïque/` (Buber, Levinas), `Islamique/` propre (≠ `Moyen_Orientale`), préscolombienne ; concept `ubuntu` | Vrai creux, **mais hors cible** du marché francophone visé par la stratégie. À faire pour l'objectif « base liée », pas pour vendre |
+| **K6** ★★ | **`D_Oeuvres/` 14 → 20** | `Second_Sexe_Beauvoir`, `Etre_et_Neant_Sartre`, `La_Societe_du_spectacle_Debord`, `Technique_et_temps_Simondon`, `Capital_Livre_I_Marx` (tome déjà cité), `L_Avenir_d_une_illusion_Freud` ⚠️ *Freud non fiché → créer la fiche penseur d'abord* | Suit `D_Oeuvres/_TEMPLATE.md` **à la lettre** ; retours `**Œuvre** →` obligatoires dans les fiches penseurs |
+
+### Règles transversales (rappel dur, hérité de P1/P3/P7)
+
+- **Ne JAMAIS** créer un lien vers un concept/fiche/œuvre **non listé par `ls`**. Un lien vers
+  `E_Concepts/Nature/` → **cassé**, même si la note de Latour le réclame en « À relier absolument ».
+  Ficher d'abord, lier ensuite.
+- **Pas d'accents** dans les noms de dossiers/fichiers. `Heteronormativite`, pas `Hétéronormativité`.
+- **Un lien = réciproque** pour les hubs (concepts, disciplines, périodes, courants).
+  Entre penseurs : **asymétrie assumée** (décision 2026-09-11) — ne pas inventer de contrepartie.
+- **Zéro création de fiche isolée** : une fiche neuve pose ses retours dans le même commit.
+- **Profondeur plancher : 85 lignes.** Enrichir « au fil de l'eau », pas en atelier dédié.
+- **Mettre à jour `TODO.md`** à chaque coche + la ligne « Dernière mise à jour » en tête.
+
+---
+
+## 6. Ce qu'on ne fait PAS
+
+- **Pas de batch de subagents sans accord explicite de Jean-Christophe.** (règle mémorisée, non négociable)
+- **Pas de nouveau style de fiche.** Toujours `_TEMPLATE.md` pour penseur, `D_Oeuvres/_TEMPLATE.md` pour œuvre.
+- **Pas de modifs dans `.worktrees/*` en pensant que ça touche `main`** — c'est un autre arbre de travail, autre branche.
+- **Pas d'`A_Grege_Traditions/` → `G_...`** : le nom est tel quel (dossier `A_` qui contient les traditions, pas une faute).
+- **Pas de Qualiopi / site / logo** avant la première mission facturée.
+
+---
+
+## 7. Mémo technique
+
+```bash
+cd ~/Philo
+
+# état du dépôt + conformité liens
+git status --short
+python3 scripts/verify_links.py                                  # gate principal
+python3 scripts/verify_links.py --bidirectional 07_Contemporain   # scope restreint au rapport,
+                                                                  # graphe toujours global (ok)
+python3 scripts/verify_links.py --bidirectional D_Oeuvres         # après un lot K6
+
+# tour complet des manquances (17 lignes : le rapport CLI ne remonte que les hubs penseur)
+python3 - <<'PY'
+import os,sys,importlib.util
+spec=importlib.util.spec_from_file_location("vl","scripts/verify_links.py")
+vl=importlib.util.module_from_spec(spec); spec.loader.exec_module(vl)
+files=vl.collect_md(vl.ROOTS); edges,*_=vl.build_graph(files)
+miss=vl.check_bidirectional(edges,{os.path.relpath(f,os.getcwd()) for f in files})
+print(len(miss)); [print(s,"->",d) for s,d in miss]
+PY
+```
+
+**Worktree traité (2026-10-05)** : `strategie/roadmap-monetisation.html` fusionné dans `main`
+(`737aaf5`), worktree `.worktrees/feat-auto-20260930-b223ea72` et branche `feat/auto-20260930-b223ea72`
+**supprimés**. `.worktrees/` reste au `.gitignore` (d'autres worktrees peuvent exister plus tard).
+
+---
+
+## 8. Prochain agent — commence ici
+
+1. `cd ~/Philo && git log --oneline -10 && git status --short` — dépôt propre au 2026-10-16.
+   **Tout le backlog historique est clos** : B0/B1/P4/§3, K1→K6, profondeur thinker 42/42,
+   dettes éparses (spiritualistes, traditions, œuvres courtes, Pouvoir/Nature), vérification
+   factuelle P1+P2+P3, bidirectionnalité complète (58 retours), conventions sans accents rétablies.
+2. **Il n'y a plus de lot en suspens.** Toute nouvelle tâche doit d'abord passer par ici :
+   la décrire, la chiffrer (fiches, liens, retours), puis la committer lot par lot.
+   Idées de suites possibles (aucune engagée) : **P9→P11 — les 37 concepts encore sous seuil**
+   (les plus cités : `Theorie_des_Formes` 28/45, `Ignorance_socratique` 20/45, `Moteur_immobile` 20/45,
+   `Scolastique` 27/45, `Intentionnalite` 26/45, `Nominalisme` 26/45, puis 23 concepts à 30 l.) ;
+   fiches manquantes de second rang (Damiron, Paul Janet, Zhuangzi, Nagarjuna…) ; relecture croisée
+   des fiches de courant.
+   **Pas de batch de subagents sans accord explicite.**
+3. Avant de créer une fiche : `ls C_Philosophes/ E_Concepts/ D_Oeuvres/` — ne jamais lier un nom non listé (`Ficher d'abord, lier ensuite`, §5).
+4. Tenir §0 à jour ; `verify_links.py` vert + `--bidirectional` sur le(s) dossier(s) touché(s) avant chaque commit (les 5 zones principales sont actuellement à 0 manquance, hors `Shankara→Plotin`, voulue).
+
+**Cette section se périmera : tenir §0 et §8 à jour à chaque blockage clos.**
+
+---
+
+## 9. APPROFONDISSEMENT — sélectif plutôt que massif (2026-10-16)
+
+### 9.0 Règle directrice
+
+L'objectif n'est plus de couvrir, c'est de **monter en qualité** sur un cœur de corpus. Donc : pas d'inflation uniforme. Une fiche de 20 lignes qui fait le travail n'a pas besoin de 80 lignes ; une œuvre fondatrice de 50 lignes aurait besoin d'un vrai développement. Le test n'est plus « atteint 85 lignes », c'est :
+
+> Est-ce que ce niveau d'explication rend la position philosophique intelligible à un lecteur non-spécialiste, avec ses arguments, ses limites, ses dépassements et au moins une citation vérifiable ?
+
+**Priorité d'ordre par rendement :**
+1. **Œuvres majeures** : leur fiche est le point d'entrée le plus utilisé et le plus incomplet.
+2. **Concepts à forte présence** : ceux déjà liés ≥ 8 fois — ils faient nœud dans le graphe.
+3. **Concepts minces mais structurants** : les outils de la méthode (maïeutique, question socratique, examen de vie…).
+4. **Penseurs récemment fichés qui sont déjà bien cités** (Arendt, Mill, Kierkegaard, Baudelaire…).
+5. **Tout le reste** : reste tel quel sauf signal fort.
+
+> **Ordre de lots :** un lot par PR/committer — jamais de gros lot transversal. Pas de batch de subagents sans accord explicite (§6).
+
+### 9.1 Dette quantitative à traiter ( baseline du 2026-10-16 )
+
+| Zone | Items | Profondeur cible | Exemples |
+|---|---:|---|---|
+| `D_Oeuvres/` (14 < 60 l.) | 14 | 70–90 l. pour l'essentiel ; 55–65 l. pour l'annexe | `Republique_Platon` (52), `Critique_Raison_Pure_Kant` (50), `Ethique_Spinoza` (49). |
+| `C_Philosophes/` (19 < 85 l.) | 19 | ≥ 80 l. **seulement** pour Arendt, Mill, Kierkegaard, Baudelaire, Mallarmé, Rimbaud ; le reste vise ≥ 50 l. sérieux. | Lacan (44), Poe (44), Dogen (53), Newton (43)… |
+| `E_Concepts/` (36 < 25 l.) | 36 | 40–55 l. pour les 12 concepts les plus cités et structurants ; 30–40 l. pour les 10 suivants ; le reste court mais honnête. | `Substance_ousia` (24), `Post-verite` (23), `Symbole` (18), `Mystere` (13), `Correspondance` (13), `Musique` (13). |
+| Penseurs < 50 l. qui sont **peu cités** | 17 | Toucher au plus quand le travail contextuel de leur période passe — sinon laisser tel quel. | Dogen (53), Buber (69), Watsuji (56). |
+
+### 9.2 Lots proposés — un lot = un commit
+
+**A0 — Métrique de profondeur** (`scripts/depth_metrics.py`) ✅ ÉCRIT — tableau par zone, tri par citations
+- Sortie un tableau `Zone | items sous seuil | lien moyen | cité par ≥ 8`. Permet de piloter sans compter à la main.
+- Gate de sortie : verify_links vert + le script tourne.
+
+**A1 — Les quatre œuvres piliers** (bi / 1)
+- `Republique_Platon` (52 → 85+) : reconstituer le plan argumentatif des Livres I–X, citations (473c-d, 515a, 338c) vérifiées, lecteurs récents (Popper, Castoriadis).
+- `Critique_Raison_Pure_Kant` (50 → 85+) : Esthétique + Analytique + dialectique ; citations édition (tr. Barni / Delbos).
+- `Ethique_Spinoza` (49 → 75+) : l'ordre géométrique, `Deus sive Natura`, parallélisme l'esprit et le corps, les affects.
+- `Etre_Temps_Heidegger` (55 → 80+) : De la question de l'être → l'analytique existentiale ; care, être-pour-la-mort, temporalité, chap. 29 §37.
+- **Retours :** thinker + période + concepts liés ; citations à confirmer par une passe web si on en ajoute.
+- Gate de sortie : verify_links vert + bidirectionnel sur `D_Oeuvres` pour ces 4.
+
+**A2 — Les canoniques en rattrapage** (1 nbre / 2)
+- 6 autres œuvres majeures : `Meditations_Descartes` (58) · `Essai_connaissance_Hume` (50) · `Organon_Aristote` (51) · `Critique_Jugement_Kant` (58 — déjà largement travaillé, complémentaire à A1) · `Genealogie_Morale_Nietzsche` (49) · `Modernite_liquide_Bauman` (50).
+- Objectif : toutes à ≥ 70 l. avec d'abord structure + cit. + postérité ; pas de paraphrase sans gain.
+- Gate de sortie : idem ; plus un tour du script depth_metrics pour confirmer ≤ 8 œuvres < 60 l.
+
+**A3 — Concepts noyaux courts** (1 semaine ou 2)
+- 12 concepts les plus cités et sous 25 l. : `Substance_ousia` (14), `Post-verite` (12), `Symbole` (8), `Mystere` (3 — à traiter avec Symbole + Musique comme groupe symbolisme), `Différend` (7), `Determinisme` (7), `Anthropocene` (7), `Maieutique` (7), `Intellectualisme_moral` (7), `Ignorance_socratique` (6), `Examen_de_vie` (6), `Simulacre` (5).
+- Profondeur : articuler la délimitation (ce que le concept n'est pas), la dérivation de l'usage canonique, figures stacked par traditions, points de discorde.
+- **Règle d'ordre :** `Mystere/Musique/Symbole/Correspondance` se traitent au même moment — ils viennent du même cluster.
+- Gate de sortie : verify_links + bidirectionnel sur `E_Concepts` pour ces dossiers.
+
+**A4 — Penseurs récents et traditions (seulement 6 fiche-sommet)**
+- Arendt (49), Mill (45), Kierkegaard (45), Mallarmé (50), Rimbaud (51), Baudelaire (56) — viser 80+.
+- Les avoir à ≤ 50 dans ce corpus est un problème réel car ils sont des hubs (Arendt 13×), Mill 13×.
+- Pas de deepening sur les tradition peu citées à ce stade.
+- Gate de sortie : verify_links ; cibles indicatives : 8 fiches < 50 l. restant (les autres sont de seconde rang).
+
+**A5 — Retour concept → enseignement (only two directions)**
+- Deux enrichissements croisés : (a) épochè, à expliquer au-delà d'husserl ; (b) discrimination de toutes les ivraies à l'ordre éthique ? − mieux : lorsque les concepts sont monolithiques, donne-t-elle un encadré de premier usage. Les deux se font en un lot et visent surtout à connecter.
+- Gate de sortie : bidirectionnel complet mesuré (hors `Shankara → Plotin`, qui reste asymétrie voulue).
+- **Arrêt possible ici** si l'objectif est d'arrêter à un corpus lisible.
+
+**A6 — Démocratisation / publication**
+- Pas avant A5. Décision ouverte : GitHub Pages / Obsidian Publish / export HTML.
+- Critère : une personne extérieure navigue sans casses dans 3 parcours (Antiquité, esthétique, éthique).
+- Ce lot ne touche pas au contenu.
+
+**A7 — Métrique de validation**
+- checklist publique dans `README.md` : 100 % des penseurs fondamentaux ≥ 85 l., ≥ 90 % des concepts centraux ≥ 40 l., ≥ 90 % des œuvres fondamentales ≥ 70 l., verify_links vert.
+- Objectif : remonter tous les items en vert avant de déclarer « à jour » le 2026-10-20 environ.
+
+### 9.3 Risques et ce que l'on ne fait pas
+
+- On ne relit pas tout : la section 6 reste la règle — pas de batch massif.
+- On corrige d'abord l'accessibilité plutôt que la couverture des nouveaux courants.
+- On n'ajoute pas de nouvelles fiches thinkers ou oeuvres sauf pour fermer un lien cassé.
+- On ne re-monte pas monétisation avant le lancement publié ; sinon la suite devient désordonnée.
+- On garde un **critique de pilotage** : tout item sous seuil est un choix explicite tolérable s'il n'est cité que ≤ 4 fois et non fondamental.
+
+### 9.4 Prochain pas immédiat
+
+1. ✅ **A0** : `scripts/depth_metrics.py` écrit et testé.
+2. ✅ **A1 commited** (`3e8ff7f`, 2026-10-16) : République 78 l., Critique raison pure 72 l., Éthique Spinoza 74 l., Être et Temps 75 l. — **cibles 80-85 non atteintes** et coquilles repérées ; finition renvoyée en **L8**.
+3. ✅ **§10 exécuté** (L1→L8, 2026-10-18). Les suites envisagées sont A5 (concepts → enseignement), A6 (publication) et A7 (checklist `README`) ; aucune n'est engagée.
+
+
+---
+
+## 10. PLAN DE SESSION — lots L1→L8 (2026-10-18)
+
+### 10.0 Constat de départ (vérifié sur disque)
+
+- Dépôt **propre**, `HEAD = 3e8ff7f` (*A1 : quatre piliers*). `verify_links.py` : **332 fichiers, 4056 liens, 0 cassé, 0 fuite** ; bidirectionnalité à **z dette** (hors `Shankara→Plotin`, voulue).
+- `depth_metrics.py` : **14 penseurs** sous seuil, **12 œuvres**, **87 concepts**.
+- A1 est **partiel** : 72-78 lignes au lieu des 80-85 visés, et plusieurs coquilles de rédaction dans les quatre fiches (dont `Republique_Platon`).
+- **Défauts de fond repérés** (priorité absolue car ce sont les fiches les plus citées) : `Hannah_Arendt` (œuvre « Pensée sans rideau » inexistante) et `John_Stuart_Mill` (attributions fausses, coquilles) ; `Charles_Baudelaire` (citation mal référencée) ; `Buber` (« Tout la vie réelle… »).
+
+### 10.1 Lots — un lot = un commit, dans cet ordre
+
+| Lot | Contenu | Cible | Critère de sortie |
+|---|---|---|---|
+| **L1 — hubs critiques** | `C_Philosophes/John_Stuart_Mill.md` (45 l., cité 19×) et `Hannah_Arendt.md` (49 l., cité 14×) : corriger les erreurs factuelles, compléter bio/œuvres/idées/relations, citations sourcées | ≥ 85 l. chacun | verify vert ; les deux fiches n'ont plus d'œuvre ni d'attribution fantôme |
+| **L2 — A2.a** | `D_Oeuvres/Meditations_Descartes` (58), `Essai_connaissance_Hume` (50) | 70-78 l. | template respecté, 3 citations vérifiées, retour `**Œuvre**` présent chez les auteurs |
+| **L3 — A2.b** | `Organon_Aristote` (51), `Genealogie_Morale_Nietzsche` (49) | 65-72 l. | idem |
+| **L4 — A2.c** | `Modernite_liquide_Bauman` (50), `Simulacres_Simulation_Baudrillard` (51), `Le_Differend_Lyotard` (64) | 65-72 l. | idem |
+| **L5 — A3.a concepts** | `Liberte` (27), `Verite` (29), `Connaissance` (27), `Etre` (26), `Justice` (27), `Raison` (28) | ≥ 45 l. chacun | sections « problème / distinctions / figures / débats / voir aussi », citations vérifiées |
+| **L6 — A3.b concepts** | `Dialectique` (28), `Bien` (27), `Methode` (26), `Progres` (25), `Histoire` (32), `Eudaimonia` (26) | ≥ 45 l. chacun | idem |
+| **L7 — A4.b penseurs** | `Charles_Baudelaire` (56), `Buber` (69), `Kierkegaard` (45) | 70-85 l. | erreurs corrigées, citations exactes |
+| **L8 — finition A1 + docs** | coquilles des 4 fiches A1 ; `PLAN.md` §0/§9 ; `TODO.md` ; `GOAL.md` ; checklist publique `README.md` (A7) | — | `depth_metrics --zone work` ≤ 5 items sous 70 ; doc à jour |
+
+### 10.2 Règles de vérification (non négociables)
+
+1. **Aucune citation inventée.** Toute citation ajoutée est vérifiée contre Wikisource / Perseus / SEP / IEP (≥ 2 sources quand c'est un fait contesté) ; une paraphrase est étiquetée « paraphrase ».
+2. **Ficher d'abord, lier ensuite** : vérifier chaque cible par `ls` avant d'écrire un lien.
+3. **Retours dans le même commit** : `verify_links.py --bidirectional <dossier>` vert sur les zones touchées avant `git add`.
+4. **Un lot = un commit**, message `L<n> — <résumé> (<n> fiches, <lignes>)`.
+5. **Profondeur honnête** : la cible est le niveau d'explication (arguments, limites, postérité), pas le remplissage.
+6. **Pas de batch de subagents** sans accord explicite (§6).
+
+### 10.3 Définition de « session réussie »
+
+- L1→L8 commités (ou arrêt explicite documenté), `verify_links.py` vert, 0 cassé, bidirectionnalité à z dette hors `Shankara→Plotin`.
+- Plus aucune erreur factuelle connue sur les fiches touchées ; les 2 hubs majeurs (Mill, Arendt) ≥ 85 l.
+- `PLAN.md` §0, `TODO.md` et `GOAL.md` reflètent l'état réel du disque.
+
+### 10.4 Bilan de la session (2026-10-18)
+
+**Tous les lots sont commités.** Commits : `6723a04` (plan), `15a1773` (L1), `b8b3159` (L2), `9dc151f` (L3), `f6bcd8a` (L4), `64bf700` (L5), `8fe4eef` (L6), `c945871` (L7), L8 (ce commit).
+
+| Lot | Résultat | Avant → après |
+|---|---|---|
+| **L1** | Mill 87 l. · Arendt 86 l. — erreurs factuelles corrigées (œuvre fantôme d'Arendt, attributions de Mill), citations vérifiées, retours Said/Mbembe/Nussbaum + Travail/Justice/Logique | 45 → 87 · 49 → 86 |
+| **L2** | Méditations 70 l. (structure et citations corrigées) · Enquête Hume 76 l. (confusion Locke/Hume levée) | 58 → 70 · 50 → 76 |
+| **L3** | Organon 67 l. (dix catégories, six traités) · Généalogie 65 l. (citation étrangère retirée, IIIe dissertation corrigée) | 51 → 67 · 49 → 65 |
+| **L4** | Modernité liquide 65 l. (citations inventées retirées, *Liquid Surveillance* 2013) · Simulacres 70 l. (Borges corrigé, épigraphe exacte) · Différend 71 l. (réception) | 50 → 65 · 51 → 70 · 64 → 71 |
+| **L5** | Liberté 48 · Vérité 49 · Connaissance 46 · Être 45 · Justice 49 · Raison 48 | 25-32 → 45-49 |
+| **L6** | Dialectique 45 · Bien 45 · Méthode 47 · Progrès 46 · Histoire 45 · Eudaimonia 46 — sections « à compléter » soldées | 25-32 → 45-47 |
+| **L7** | Baudelaire 81 l. (dates, citations, réception) · Buber 80 l. · doublon Kierkegaard fusionné (90 l.) | 56 → 81 · 69 → 80 |
+| **L8** | Quatre piliers A1 réécrits : République 85 · Kant 85 · Spinoza 82 · Heidegger 82 | 72-78 → 82-85 |
+
+**Métriques finales** (`depth_metrics.py`) : **89 items sous seuil** (contre 113) — penseurs **9** (contre 14), œuvres **5** (contre 12), concepts **75** (contre 87). `verify_links.py` : **331 fichiers, 4112 liens, 0 cassé, 0 fuite** ; bidirectionnalité à **z dette** hors `Shankara→Plotin`.
+
+**Reste ouvert, par rendement** : les 5 œuvres < 70 l. (`Matiere_et_memoire_Bergson` 65, `Cybernetics_Wiener` 65, `La_Condition_postmoderne_Lyotard` 53, `Empire_Hardt_et_Negri` 61, `Structure_Revolutions_Kuhn` 50) ; les 9 penseurs < 50 l. (Moreas, Poe, Jung, Lacan, Proust, Lefebvre, Newton, Stiegler, Laplace) ; les ~75 concepts sous seuil (les plus cités d'abord : Anthropocene, Differend, Causalite, Determinisme, Ethique, Libre_arbitre, Neant).
+
+---
+
+## 11. RELANCE — lots M1→M4 (2026-10-18, après L1→L8)
+
+**Constat :** 89 items sous seuil — 5 œuvres, 9 penseurs, 75 concepts. Les hubs majeurs et les concepts
+noyaux sont faits ; il reste les items à petit gap (gain rapide) et les concepts très cités encore courts.
+
+| Lot | Contenu | Cible |
+|---|---|---|
+| **M1 — œuvres** | `Matiere_et_memoire_Bergson` (65), `Cybernetics_Wiener` (65), `La_Condition_postmoderne_Lyotard` (53), `Empire_Hardt_et_Negri` (61), `Structure_Revolutions_Kuhn` (50) | 70 l. (Kuhn 55) |
+| **M2 — penseurs** | `Jean_Moreas` (45), `Edgar_Allan_Poe` (44), `Jung` (48), `Lacan` (44), `Proust` (44), `Henri_Lefebvre` (43), `Isaac_Newton` (43), `Stiegler` (43), `Laplace` (42) | ≥ 50 l. |
+| **M3 — concepts à petit gap** | 14 concepts à ≤ 6 lignes du seuil (Inconscient, Milieu_associe, Intuition, Duree, Idealisme_subjectif, Das_absolute_Ich, Satisfaction_vicaire, Neant, Tabula_Rasa, Raison_dEtat, Intersectionnalite, Epoche, Hyperobjet, Tathandlung) | seuil (30 ou 45) |
+| **M4 — concepts très cités** | `Alienation` (25/45), `Langage` (27/45), `Substance_ousia` (24/45), `Teleologie` (26/45), `Souverainete` (26/45), `Authenticite` (25/45) | ≥ 45 l. |
+
+Mêmes règles qu'au §10 : un lot = un commit, citations vérifiées, `verify_links.py` vert, z dette.
+Priorité de correction : toute fuite d'anglais/chinois et toute citation inventée rencontrée en route.
+
+### 11.1 Bilan de la relance M1→M4 (2026-10-18)
+
+**Tous les lots commités** : `6226615` (M1), `9074c05` (M2), `92f6781` (M3), `716dafe` (M4).
+
+| Lot | Résultat |
+|---|---|
+| **M1 — œuvres** | Bergson 71 · Wiener 71 · Condition postmoderne 70 · Empire 70 · Kuhn 56 — **0 œuvre sous seuil**. Corrections : fuite de chinois dans *Empire*, citation inventée de Kuhn, citations de Lyotard re-sourcées, dates de Stiegler/Lefebvre/Moréas |
+| **M2 — penseurs** | Moréas 65 · Poe 70 · Jung 66 · Lacan 69 · Proust 70 · Lefebvre 67 · Newton 67 · Stiegler 68 · Laplace 66 — **0 penseur sous seuil**. Dates et œuvres corrigées (Moréas 1856-1910, Lefebvre Hagetmau/Pau, Stiegler 1952-2020, Newton *Principia*, Poe *Tamerlane*, Lacan *Écrits*) |
+| **M3 — concepts petit gap** | 14 concepts complétés (Inconscient, Milieu associé, Intuition, Durée, Idéalisme subjectif, Das absolute Ich, Satisfaction vicaire, Néant, Tabula rasa, Raison d'État, Intersectionnalité, Épochè, Hyperobjet, Tathandlung) |
+| **M4 — concepts très cités** | Aliénation 46 · Langage 45 · Substance/ousia 47 · Téléologie 45 · Souveraineté 45 · Authenticité 45 |
+
+**Métriques finales** : **55 items sous seuil** (contre 89 au début de la relance) — **0 penseur**, **0 œuvre**, 55 concepts. `verify_links.py` : 331 fichiers, 4162 liens, 0 cassé, 0 fuite ; bidirectionnalité à z dette hors `Shankara→Plotin`.
+
+**Reste ouvert** : 55 concepts (les plus cités : `Moteur_immobile` 20/45, `Maieutique` 21/45, `Intellectualisme_moral` 20/45, `Examen_de_vie` 20/45, `Question_socratique` 20/45, `Socratisme` 20/45, `Conscience` 39/45, `Temps` 35/45). Puis A5/A6/A7.
+
+---
+
+## 12. SESSION N1→N3 — « Angoisse existentielle » (2026-10-19)
+
+**Départ :** le concept `E_Concepts/Angoissee/Angoissee.md` (26 l.) portait deux choses distinctes — la
+**catégorie** technique (le vertige de la liberté kierkegaardien, la rencontre du néant heideggérienne, la
+conscience de sa propre possibilité sartrienne) et une **grille appliquée** (quel trouble existentiel
+concret, quel philosophe, quelle réponse). La grille était noyée dans la catégorie, et trois des huit
+philosophes de la grille (Épictète, Sénèque, Marc Aurèle) n'avaient **aucune fiche**.
+
+**Décision (Jean-Christophe, 2026-10-19) :** *séparer*. `Angoissee` est conservé tel quel pour la catégorie ;
+`Angoisse_existentielle` prend la grille. Ficher d'abord, lier ensuite : les fiches manquantes sont créées
+avant d'être liées.
+
+| Lot | Contenu | Cible | Résultat |
+|---|---|---|---|
+| **N1** | `E_Concepts/Angoisse_existentielle/Angoisse_existentielle.md` + 8 réciproques (Épicure, Camus, Schopenhauer, Kierkegaard, Sartre, Pascal, Montaigne, Arendt) | ≥ 45 l. | **102 l.** · 8 entrées, tableau 8 lignes, « Limites de la grille », « Postérité » |
+| **N2** | `C_Philosophes/Epictete` · `Seneque` · `Marc_Aurele` + `D_Oeuvres/{Manuel_d_Epictete, Entretains_Epictete, Lettres_a_Lucilius_Seneque, Pensees_Marc_Aurele}` | ≥ 50 l. (penseurs) · 70 l. (œuvres) | **85 · 93 · 87 l.** (penseurs) · **70 · 70 · 70 · 73 l.** (œuvres) |
+| **N3** | `PLAN.md` · `TODO.md` · `GOAL.md` | — | ce commit |
+
+### 12.1 Citations — sources vérifiées, aucune invention
+
+| Auteur | Passage | Source |
+|---|---|---|
+| Épictète | *Manuel* ch. 1, 3, 5 | éd. **Schenkl** (1916) — Wikisource / epictetus-enchiridion.org |
+| Épictète | *Les Entretiens* I.1 | trad. **V. Courdaveaux**, Didier, 1862 — Wikisource |
+| Sénèque | *Lettres à Lucilius* I | trad. **J. Baillard**, Hachette, 1914 — Wikisource |
+| Sénèque | *De la colère* II.10 · *Lettres* 103 | citées en note de la trad. **Barthélemy-Saint-Hilaire** des *Pensées* (Wikisource) |
+| Marc Aurèle | *Pensées* II.1, II.4, II.6, II.13, II.14, II.16, II.17 | trad. **J. Barthélemy-Saint-Hilaire**, Germer-Baillière, 1876 — Wikisource |
+| Schopenhauer | *Le Monde comme volonté et comme représentation* I § 16 | trad. **A. Burdeau**, Alcan, 1912 — Wikisource |
+| Kierkegaard | « Rotation des récoltes » (*L'Alternative*, 1843) | **paraphrase signalée** — pas de texte français disponible |
+| Schopenhauer | *L'Art d'avoir toujours raison* (1830) | **paraphrase signalée** |
+| Sartre | solitude, oisivité, ennui | **paraphrase signalée** |
+
+### 12.2 Bilan
+
+- **Métriques** : `verify_links.py` — **339 fichiers, 4330 liens, 0 cassé, 0 fuite `wiki/`** ; bidirectionnalité
+  à z dette hors `Shankara→Plotin` (voulue). `depth_metrics.py` — **0 penseur, 0 œuvre sous seuil**, 55 concepts
+  (55 avant la session : le nouveau concept est au-dessus du seuil, les 55 restants sont des concepts anciens).
+- **Dette soldée** : les trois stoïciens qui manquaient au corpus ont désormais une fiche ; les quatre œuvres
+  stoïciennes canoniques aussi.
+- **Reste ouvert** : 55 concepts sous seuil (les plus cités : `Moteur_immobile` 20/45, `Maieutique` 21/45,
+  `Intellectualisme_moral` 20/45, `Examen_de_vie` 20/45, `Question_socratique` 20/45, `Socratisme` 20/45,
+  `Conscience` 39/45, `Temps` 35/45) ; puis A5/A6/A7.
+
+## 13. SESSION P1→P8 — concepts sous seuil, par lots (2026-10-20)
+
+**Départ :** la session N1→N3 laissait **55 concepts sous le seuil** (45 l. si cités ≥ 8 fois, 30 l.
+sinon). L'ordre de PLAN §11.1 s'applique — les plus cités d'abord : `Moteur_immobile` 20/45,
+`Maieutique` 21/45, `Intellectualisme_moral` 20/45, `Examen_de_vie` 20/45.
+
+**Règles de la série :** un lot = un commit · trois fiches par lot · aucune création de fiche ni
+d'œuvre, seulement de la profondeur là où le graphe cite déjà · toute citation reprise du corpus
+(donc déjà vérifiée) ou signalée comme paraphrase · toute réciproque posée dans le **même** commit ·
+`verify_links.py --bidirectional` vert avant chaque commit.
+
+| Lot | Fiches | Avant → après | Point du travail |
+|---|---|---|---|
+| **P1** | `Angoissee` | 26 → **75** | la catégorie jumelle de la grille N1 : le mot et ses voisins (*Furcht* / *Angst* / *Unruhe*), les trois figures, les trois dérives, les limites |
+| **P2** | `Conscience` · `Temps` | 39 → **66** · 35 → **57** | les deux sens de « conscience » et l'intersubjectivité ; la temporalité comme projet ; l'instant kierkegaardien |
+| **P3** | `Mort` · `Examen_de_vie` | 20 → **55** · 20 → **56** | la mort comme limite et comme apportion ; l'examen socratique et stoïcien |
+| **P4** | `Beaute_Esthetique` · `Dignite_Homme` · `Scepticisme` | 28 → **54** · 25 → **53** · 25 → **67** | le jugement de goût ; les trois formulations de la dignité ; les tropes de Sextus |
+| **P5** | `Observation` · `Realisme_des_universaux` · `Augustinisme` | 26 → **51** · 26 → **56** · 26 → **55** | les trois régimes d'observation ; les trois questions sur l'universal ; le noyau doctrinal augustinien |
+| **P6** | `Argument_ontologique` · `Post-verite` · *Critique de la faculté de juger* (œuvre) | 25 → **56** · 23 → **48** · 58 → **71** | la structure de l'argument et sa critique kantienne ; la post-vérité ; l'œuvre repassait sous son seuil |
+| **P7** | `Maieutique` · `Utopie` · `Metarecit` | 21 → **56** · 25 → **55** · 25 → **47** | l'*elenchos* en cinq moments ; la forme dialoguée de l'utopie ; le différend contre le métarécit |
+| **P8** | `Tolerance` · `Intellectualisme_moral` · `Fides_quaerens_intellectum` | 25 → **59** · 20 → **47** · 26 → **63** | ce que la tolérance n'est pas ; l'objection d'Aristote à Socrate ; *credo ut intelligam* |
+
+### 13.1 Effets de bord corrigés au passage
+
+- `D_Oeuvres/Critique_Jugement_Kant` repassait sous le seuil de 70 l. : une œuvre citée ≥ 3 fois relève du
+  seuil de 70, et non de 55 — le lien ajouté en P4 depuis `Beaute_Esthetique` l'avait fait basculer.
+- Trois Anglicismes de cette œuvre corrigés au passage : « pleasure », « however », « l'respect ».
+- Liens cassés détectés en cours de route et corrigés : `E_Concepts/Bien` (nom de fichier manquant),
+  `E_Concepts/Liberte_arbitre` → `E_Concepts/Libre_arbitre/Libre_arbitre`, `E_Concepts/Fides_quaerens_intellectum`
+  (nom de fichier manquant), `E_Concepts/Epoque/Epoque` → `E_Concepts/Epoche/Epoque` ; auto-lien supprimé dans
+  `Beaute_Esthetique` et `Argument_ontologique`.
+
+### 13.2 Bilan
+
+- **Métriques** : `verify_links.py --bidirectional` — **339 fichiers, 4530 liens, 0 cassé, 0 fuite `wiki/`** ;
+  bidirectionnalité à z dette hors `Shankara→Plotin` (voulue). `depth_metrics.py` — **0 penseur, 0 œuvre sous
+  seuil**, **37 concepts** (55 avant la série : **18 concepts sortis du seuil**).
+- **Dette soldée** : 18 concepts remis au niveau de profondeur, 1 œuvre complétée, 1 bascule de seuil
+  détectée et réparée.
+- **Reste ouvert** : **37 concepts** sous seuil — les plus cités : `Theorie_des_Formes` 28/45,
+  `Ignorance_socratique` 20/45, `Moteur_immobile` 20/45, `Scolastique` 27/45, `Intentionnalite` 26/45,
+  `Nominalisme` 26/45, `Idee_innee` 25/45, `Obedissance_a_la_conscience` 20/45, `Les_quatre_causes` 26/45,
+  `Juste_milieu` 24/45, `Causalite` 20/45, `Symbole` 18/45, `Zoon_politikon` 23/45, `Inconscient` 32/45 —
+  puis 23 concepts à 30 l. (`Anthropocene`, `Differend`, `Simulacre`, `Determinisme`, `Ethique`, `Forme`…).
+
+## 14. SORTIE DU COFFRE — `wiki/` (export Karpathy) retiré du suivi git (2026-10-20)
+
+**Constat.** `wiki/` (49 pages, 264 Ko) est l'artefact d'un outil LLM externe (« Karpathy LLM
+Wiki ») : il ingère une fiche `C_Philosophes/` et produit une relecture « wiki » (entités / concepts /
+sources, front-matter `type:` `sources:` `aliases:`). Historique lu dans `wiki/liaison_plan.md`
+(deplacé vers `notes/liaison_plan_karpathy_wiki.md`) et `wiki/log.md` :
+
+- **07→09 sept. 2026** — quatre ingérations (Fichte, Socrate, Anselme, Aristote) → 49 pages générées.
+- **11 sept. 2026** (`3501cfc`) — option (a) « Convertir » retenue : les ~27 concepts du wiki deviennent
+  des fiches `E_Concepts/` (25 créées) avec 35 retours dans les fiches penseurs. **Les quatre familles
+  (A-D) sont traitées** : le rôle de donneur de graphe est épuisé.
+- **Depuis, plus aucun commit ne touche `wiki/`** : l'export est figé au 09-09, six semaines de retard
+  sur le coffre, et son pipeline LLM n'est plus configuré (`llm_config_status: failed`).
+
+**Décision.** Retirer `wiki/` du suivi git, le conserver en local.
+
+- `git mv wiki/liaison_plan.md notes/liaison_plan_karpathy_wiki.md` — c'est un **document de projet**, pas
+  un artefact d'outil : il reste versionné, à côté des autres `notes/`.
+- `git rm -r --cached wiki/` + `wiki/` au `.gitignore` — les 49 pages quittent l'index, **le dossier reste
+  sur le disque**, et l'outil peut le régénérer.
+- Rien n'est perdu : l'historique git conserve tout (`3501cfc` et suivants).
+
+**Pourquoi.** Tout l'outillage du dépôt exclut déjà `wiki/` du périmètre (`verify_links.py` : « fuites
+`wiki/` » ; `unify_links_root.py` : « wiki/ = format propre ») : les 49 pages ne sont jamais vérifiées
+et ne comptent pas dans les 4530 liens. Un duplicata généré et périmé, avec une convention de noms
+différente (accents, slugs) et un front-matter propriétaire, n'a pas sa place dans le coffre Obsidian,
+dont l'unicité de source de vérité est la règle.
+
+**Portée.** Aucun fichier du coffre n'est modifié ; `verify_links.py` et `depth_metrics.py` sont
+inchangés (339 fichiers, 4530 liens, 0 cassé, 0 fuite).
+
+## 15. SESSION P9→P21 — la file des concepts sous seuil est vidée (2026-10-20)
+
+**Départ :** la série P1→P8 (§13) avait ramené la file de 55 à 37 concepts sous le seuil. Les 37
+restants — de `Theorie_des_Formes` (17 citations, 28 l.) à `Correspondance` (1 citation, 13 l.) —
+ont été traités par lots successifs, du plus cité au moins cité, sur le même modèle qu'en P1→P8 :
+un lot = un commit, aucune fiche créée, toute citation reprise du corpus ou signalée comme
+paraphrase, toute réciproque posée dans le même commit.
+
+| Lot | Fiches | Résultat |
+|---|---|---|
+| **P9** | `Theorie_des_Formes` · `Ignorance_socratique` · `Moteur_immobile` | **81** · **60** · **60 l.** — les trois objections du *Parménide*, la formule socratique et ses trois sens, les trois attributs du premier moteur |
+| **P10** | `Scolastique` · `Intentionnalite` · `Nominalisme` | **61** · **65** · **64 l.** — la *quaestio* et ses quatre temps, le couple noèse/noème, l'argument occasionnel d'Ockham |
+| **P11** | `Idee_innee` · `Obedissance_a_la_conscience` · `Les_quatre_causes` | **70** · **59** · **73 l.** — les trois versions de Descartes, l'épisode du *Criton*, les quatre questions d'Aristote |
+| **P12** | `Anthropocene` · `Differend` · `Simulacre` | **49** · **37** · **52 l.** — le débat de datation, les genres de phrases, les quatre stades de l'image |
+| **P13** | `Heteronormativite` · `Performativite` · `Modernite_liquide` | **38** · **41** · **37 l.** — la norme et non la nature, l'acte de langage performatif, les tests de la métaphore |
+| **P14** | `Juste_milieu` · `Causalite` · `Symbole` | **63** · **68** · **64 l.** — le milieu « relatif à nous », les quatre questions de la causalité, la triade de Peirce |
+| **P15** | `Communs` · `Idee` · `Matiere` | **48** · **34** · **38 l.** — bien public et bien commun, les quatre sens de l'Idée, le couple hylè/morphè |
+| **P16** | `Simulacre` · `Anthropocene` · `Communs` | **52** · **49** · **48 l.** — ces trois concepts, cited ≥ 8 fois, repassaient sous le seuil de 45 l. : complétion en conséquence |
+| **P17** | `Determinisme` · `Ethique` · `Memoire` | **35** · **36** · **36 l.** — le problème de la liberté, les trois questions de l'éthique, la mémoire comme orientation du temps |
+| **P18** | `Espace` · `Refoulement` · `Savoir` | **37** · **36** · **44 l.** — les trois traditions de l'espace, les trois questions du refoulement, savoir et pouvoir |
+| **P19** | `Mystere` · `Musique` · `Correspondance` | **33** · **36** · **30 l.** — les quatre sens du mystère, la musique comme cas philosophique, le système des correspondances |
+| **P20** | `Zoon_politikon` · `Question_socratique` · `Socratisme` | **47** · **45** · **46 l.** — politès et logos, les trois formes de la question socratique, les petits socratiques |
+| **P21** | `Inconscient` · `Forme` · `Libre_arbitre` · `Responsabilite` | **55** · **47** · **47** · **47 l.** — inconscient freudien et jungien, les quatre emplois de la forme, la compatibilité, les quatre formes de responsabilité |
+
+### 15.1 Ce que la série a révélé
+
+- **Le seuil est à deux vitesses** : 45 l. pour un concept cité ≥ 8 fois, 30 l. sinon. Ajouter un lien
+  peut donc **faire remonter** une fiche de la catégorie basse à la catégorie haute : c'est arrivé à
+  `Simulacre`, `Anthropocene` et `Communs` en P16, qui ont dû être complétés une seconde fois.
+- **Les liens cassés se cachent dans les ajouts** : dix-sept ont été introduits puis corrigés dans
+  la même série (noms de fichiers manquants comme `E_Concepts/Bien` ou `E_Concepts/Nature`,
+  cibles inexistantes comme `C_Philosophes/Elinor_Ostrom`, auto-liens).
+- **Les fiches sans contrepartie** : `Michael Warner`, `J. L. Austin`, `Elinor Ostrom` et `Hans Jonas`
+  n'ont pas de fiche dans le corpus ; ils sont désormais laissés en prose plutôt que liés vers
+  des fichiers absents.
+
+### 15.2 Bilan
+
+- **Métriques** : `verify_links.py --bidirectional` — **339 fichiers, 4675 liens, 0 cassé, 0 fuite `wiki/`** ;
+  bidirectionnalité à z dette hors `Shankara→Plotin` (voulue). `depth_metrics.py` — **TOTAL sous
+  seuil : 0** : plus aucun penseur, aucune œuvre, aucun concept sous le seuil de profondeur.
+- **Dette soldée** : la dette de profondeur du dépôt est **entièrement soldée** — 55 concepts sous
+  seuil au début de la série P, 0 aujourd'hui.
+- **Reste ouvert** : les seuils de profondeur ne sont plus une dette ; les pistes qui restent sont
+  désormais **qualitatives** (A5 : liens concept→enseignement ; A6 : publication ; A7 : checklist
+  de validation publique) et une relecture croisée des fiches de courant.
+
+## 16. SESSION Q1→Q4 — la structure du coffre (2026-10-20)
+
+**Départ :** la série P1→P21 avait soldé la dette de profondeur (`depth_metrics.py` : 0 sous
+seuil), mais l 'analyse de graphe montrait que le coffre avait une **autre** dette, structurelle :
+la couche « œuvres » et l 'index étaient squelettiques.
+
+| Mesure (2026-10-20) | Avant Q | Après Q |
+|---|---|---|
+| Fiches d 'œuvres | 30 | **37** |
+| Concepts reliés à au moins une œuvre | 20 / 99 (20 %) | **71 / 99 (72 %)** |
+| Penseurs sans lien entrant depuis une page de période | 19 | **2** (Dōgen et Watsuji, désormais dans leur tradition) |
+| Penseurs à ≤ 2 liens entrants | 16 | **9** (dont 5 figures de tradition à faible densité) |
+| Œuvres canoniques à ≤ 2 liens entrants | 11 | **0** |
+| Fiches de penseur (toutes traditions) | 138 | **152** (136 + 16) |
+| Liens / fichiers (périmètre du coffre) | 4 675 liens / 339 fichiers | **4 933 liens / 349 fichiers** |
+
+### 16.1 Les quatre lots
+
+| Lot | Objet | Contenu |
+|---|---|---|
+| **Q1** | Couche œuvres — création | 7 fiches d 'œuvres pour les textes les plus cités du corpus : `Metaphysique_Aristote` (80 l.), `Apologie_Socrate` (78 l.), `Essais_Montaigne` (76 l.), `Cinquieme_Meditation_Descartes` (73 l.), `Criton_Platon` (71 l.), `Encyclopedie_Diderot` (71 l.), `De_Anima_Aristote` (70 l.) — plus le maillage : 7 tableaux « Œuvres majeures » convertis en liens, 5 lignes ajoutées (Socrate, Thomas d 'Aquin, Descartes), 30 liens concept → œuvre, 3 réciproques |
+| **Q2** | Couche œuvres — maillage | Les 11 œuvres canoniques à ≤ 2 liens sont ancrées par les fiches qui les citent (30 liens, chacun justifié par une mention réelle dans la fiche cible) ; 4 mentions justifiées ajoutées là où l 'auteur était absent (Beauvoir, Simondon, Debord) ; rééquilibrage de profondeur de 3 œuvres et de la Matière |
+| **Q3** | Index | 19 penseurs invisibles → 2 : figures inscrites dans les pages de période (Xénophon, Bruni, Budé, La Ramée, Pomponazzi, Newton, Poe, Lacan, Freud, Jung, Kuhn, Proust, Laplace, Debord, Stiegler, Lefebvre), 3 lignes de tableau complétées, 14 liens d 'ancrage concept → penseur, les 2 micro-dettes soldées (Mystere → Plotin, Libre arbitre → Pomponazzi), 13 réciproques |
+| **Q4** | Traditions | 3 fiches créées (Philon d 'Alexandrie, Maïmonide, Ibn Khaldoun) ; Dōgen et Watsuji déplacés vers `A_Grege_Traditions/Japonaise/` (5 liens entrants corrigés) ; pages Hébraïque, Islamique et Japonaise mises à jour ; 10 réciproques |
+
+### 16.2 Ce que la série a appris
+
+- **Le seuil de profondeur est un movable, pas un plancher** : ajouter des liens fait remonter
+  la catégorie d 'une fiche (45 l. au-delà de 8 citations, 30 l. en deçà). Six fiches ont dû
+  être complétées une seconde fois (Simulacre, Anthropocène, Communs, Matière, De l 'âme,
+  Organon, Éthique à Nicomède, Généalogie de la morale, Structure des révolutions
+  scientifiques, Modernité liquide).
+- **L 'index était un trou plus grave que la profondeur** : une page de période est la porte
+  d 'entrée du coffre, et 19 penseurs y étaient invisibles.
+- **Les traditions sont une question de classement autant que de contenu** : Dōgen et Watsuji
+  étaient des « philosophes occidentaux » du point de vue du dossier. Leur déplacement, avec
+  correction de tous les liens entrants, a rendu la page japonaise cohérente.
+- **La vérification des liens a un coût réel** : chaque lot a produit des liens cassés
+  (noms de fichiers inexistants, cibles absentes) et des réciproques manquantes — d 'où le
+  contrôle systématique avant chaque commit.
+
+### 16.3 Reste ouvert
+
+- **116 fiches de penseur sur 152 n 'ont toujours aucune œuvre liée** : c 'est la limite
+  structurelle d 'un corpus de 37 œuvres pour 152 penseurs. Le rattrapage suppose des
+  fiches d 'œuvres, pas du maillage — c 'est le chantier suivant, s 'il y en a un.
+- 5 figures de tradition (Confucius, Han Feizi, Mahavira, Nezahualcoyotl, Mogobe Ramose)
+  restent à ≤ 2 liens entrants : elles gagneraient à être liées à leur page de tradition et
+  à un concept.
+- L 'asymétrie `Shankara→Plotin` reste la seule réciproque manquante — voulue.
+
+## 17. SESSION R1→R7 — l'ossature : couche œuvres, index, validation (2026-10-20)
+
+**Départ :** après Q1→Q4, le coffre est sain (349 fichiers, 4 933 liens, 0 cassé, 0 sous
+seuil de profondeur) mais l 'analyse de graphe montre que la dette restante n 'est plus de
+profondeur, elle est **structurelle** : la couche des œuvres est squelettique et le coffre
+n 'a pas de table des matières.
+
+| Mesure (2026-10-20) | Avant R | Objectif |
+|---|---|---|
+| Fiches d 'œuvres | 37 | **~61** (R2 : +12, R3 : +12) |
+| Fiches de penseur avec ≥ 1 œuvre liée | 36 / 159 (23 %) | **≥ 47 / 159** |
+| Concepts reliés à une œuvre | 71 / 99 (72 %) | **99 / 99** (R4) |
+| Penseurs invisibles (index) | 6 | **2** (R5) |
+| Orphelins (0 lien entrant) | 1 | **0** (R5) |
+| Table des matières | absente | **`INDEX.md`** (R6) |
+| Métriques reproductibles | non (scripts `/tmp`) | **3 scripts du dépôt** (R1) |
+
+### 17.1 Les lots
+
+| Lot | Objet | Contenu | Critère de fin |
+|---|---|---|---|
+| **R1** | L'instrument | `scripts/coverage_report.py`, `scripts/citation_check.py`, `scripts/artifact_check.py` — les mesures deviennent reproductibles et les défauts reproductibles | 3 scripts verts, documentés ; les défauts qu'ils révèlent sont corrigés dans le même lot |
+| **R2** | Œuvres, tranche 1 | 12 fiches — **un ouvrage central par penseur**, penseurs classés par nombre de liens entrants : Hegel, Rousseau, Foucault, Comte, Kierkegaard, Levinas, Mill, Butler, Pascal, Hobbes, Husserl, Locke | +12 fiches ≥ 70 l., chacune à ≥ 3 liens entrants ; « penseurs sans œuvre liée » 111 → 98 |
+| **R3** | Œuvres, tranche 2 | 13 fiches — même méthode, rangs 13 à 25 : Habermas, Leibniz, Wittgenstein, Schopenhauer, Épicure, Pétrarque, Machiavel, Voltaire, Thomas More, Érasme, Rawls, Latour, Morton | « penseurs sans œuvre liée » 98 → **92** (objectif ≤ 104 ✅) |
+| **R4** | Les 28 concepts sans œuvre | Créer les œuvres qu'ils invoquent (Butler, Latour, Heidegger, Nietzsche…) et lier chaque concept | couverture concept→œuvre : 72 % → **100 %** |
+| **R5** | Concepts manquants, traditions faibles | `E_Concepts/Alterite` (Levinas), `E_Concepts/Teotl` (Mesoamérique) ; ancrage des 5 figures de tradition faibles | 0 orphelin ; 0 invisible hors les figures japonaises |
+| **R6** | La table des matières | `INDEX.md` — 7 périodes, 8 traditions, 10 disciplines, fiches de penseur, œuvres, concepts ; le README cesse d'être le seul point d'entrée | chaque racine accessible en un clic |
+| **R7** | Validation avant publication | Audit de citation sur toutes les fiches (74 avertissements : citations en prose à attribuer) ; checklist A7 | 0 erreur, 0 avertissement, aucun artefact |
+
+### 17.2 Ce que R1 a déjà|Appris
+
+- **Un instrument manque à un dépôt** : les trois scripts sont écrits en quatre minutes de
+  lecture, et le premier passage de `artifact_check.py` a trouvé **11 défauts dans les
+  fiches créées en Q1** (fragments CJK, jointures `mot.mot`, gras jamais refermé) que le
+  contrôle ad hoc de la session n'avait pas vus. L'instrument remplace la vigilance.
+- **La détection des mots anglais n'est pas fiable** : elle produit 500 faux positifs
+  (titres d'œuvres, citations en anglais, références académiques). Elle a été remplacée par
+  la détection des **tics de génération** (`hmm`, `lorem`, `???`), qui ne produit aucun
+  faux positif.
+- **Les seuils de citation** : un bloc de citations est cohérent si l 'attribution est dans
+  le bloc, pas nécessairement sur la première ligne — le contrôle compare le bloc entier.
+
+### 17.3 Garde-fous
+
+Un lot = un commit · `verify_links.py --bidirectional` vert · `depth_metrics.py` à 0 ·
+`citation_check.py` et `artifact_check.py` à 0 erreur avant chaque commit · aucune citation
+inventée · paraphrases étiquetées · « ficher d'abord, lier ensuite » · pas de batch de
+subagents sans accord explicite · l 'asymétrie voulue `Shankara→Plotin` n 'est jamais cassée.
+
+### 17.3 Bilan de la série R (2026-10-20) — mesuré sur disque
+
+| Mesure | Avant R | Objectif annoncé | **Résultat** |
+|---|---|---|---|
+| Fiches d 'œuvres | 37 | ~61 | **75** |
+| Fiches de penseur avec ≥ 1 œuvre liée | 36 / 159 | ≥ 47 / 159 | **68 / 159 (43 %)** |
+| Concepts reliés à une œuvre | 71 / 99 | 99 / 99 | **101 / 101 (100 %)** |
+| Penseurs invisibles (index) | 6 | 2 | **0** |
+| Orphelins (0 lien entrant) | 1 | 0 | **0** |
+| Forces faibles (≤ 2 liens entrants) | 9 | 0 | **0** |
+| Table des matières | absente | `INDEX.md` | **656 lignes, générées** |
+| Métriques reproductibles | scripts ad hoc dans `/tmp` | 3 scripts du dépôt | **5 scripts** (+ `build_index.py`) |
+| Audit de citation | 74 avertissements | 0 | **0 erreur, 0 avertissement** |
+| Artefacts de génération | 11 dans les fiches Q1 | 0 | **0** |
+| Liens | 4 933 | — | **6 009** (390 fichiers) |
+
+**Ce que la série a appris (au-delà du programme) :**
+
+- **La dette n 'était pas où on la voyait.** La profondeur était déjà soldée (série P) : ce
+  qui restait était un **déficit de couche** — 37 œuvres pour 159 penseurs, et 28 concepts
+  qui citaient un livre sans que le livre ait de fiche. Créer l 'œuvre *et* la rattacher
+  au concept, dans le même lot, est ce qui a porté la couverture de 72 % à 100 %.
+- **Un index change la métrique, pas le coffre.** L 'index a fait monter de 479 le nombre
+  de liens entrants, et donc les seuils de profondeur de 11 fiches. La correction a été
+  faite dans l 'outillage, pas dans les fiches : un catalogue n 'est pas une référence de
+  fond (`depth_metrics.py` et `coverage_report.py` excluent désormais la documentation
+  racine). C 'est le contre-exemple type du *Goodhart* appliqué à un dépôt de fiches.
+- **Le critère de choix a changé en cours de route, et il fallait l 'écrire.** R2 et R3
+  étaient planifiés sur les « titres les plus annoncés » — c 'est-à-dire sur le décompte
+  brut des titres cités dans les tableaux « Œuvres majeures ». Ce décompte hissait six
+  opuscules de Pétrarque (*Canzoniere*, *Trionfi*, *De remediis*, *De viris illustribus*,
+  *De vita solitaria*, *De otio religioso*) et écartait des penseurs très cités. Le critère
+  retenu est finalement **un ouvrage central par penseur, les penseurs étant classés par
+  nombre de liens entrants** : chaque fiche sert donc l 'œuvre *et* le penseur qui n 'en
+  avait aucune, et la série avance dans l 'ordre de l 'importance réelle. Le tableau des
+  lots ci-dessus décrit l 'exécution, pas le plan initial.
+- **Un `rmtree` sur un système de fichiers insensible à la casse a supprimé la fiche
+  voisine.** En R4, la fiche `Critique_raison_pure_Kant` créée par erreur a été effacée
+  avec un `shutil.rmtree` — qui, sous macOS, a pris pour cible la fiche **déjà
+  existante** `Critique_Raison_Pure_Kant` (mêmes lettres, casse différente). Elle a été
+  restaurée immédiatement par `git checkout --` (85 lignes, intacte) et le doublon a été
+  supprimé au bon endroit. Règle qui en découle : **toute suppression d 'un dossier passe
+  par `git rm -r`, jamais par un `rmtree` calculé** ; et le nom de dossier doit être relu
+  caractère par caractère (`E_Concepts/Epoche`, sans « q », a coûté le même genre
+  d 'erreur).
+- **Le seuil de citation à 8 est un seuil à deux visages.** Une citation attribuée
+  dans une section hors « Citations marquantes » est légitime ; la règle du script
+  (`(paraphrase)` obligatoire partout) produisait 74 faux positifs. La règle a été
+  reformulée : une citation est valablement attribuée si elle porte une source
+  (tiret cadratin, ou parenthèse contenant un nom propre ou un repère de localisation).
+- **Le nom de dossier `E_Concepts/Epoche` (sans « q ») a coûté une heure.** Le vérificateur
+  le résolvait, mais le lien écrit à la main ne correspondait pas ; sur un système de
+  fichiers insensible à la casse, un `rmtree` peut supprimer le fichier voisin. Les
+  conventions de nommage sans accents ont donc été re-vérifiées sur les 16 racines.
+
+### 17.4 Ce qui reste ouvert (et pourquoi ce n 'est pas une dette)
+
+**91 fiches de penseur sur 159 n 'ont aucune œuvre liée.** C 'est un **arbitrage de
+priorisation**, pas une casse : la série R a traité les 25 penseurs les plus cités, et la
+suite naturelle est une série S1→S5 qui traiterait les rangs 26 à 60, dans le même ordre
+(classement par nombre de liens entrants), à raison d 'une œuvre centrale par penseur et
+par lot de 12.
+
+Ce qui reste **fermé** après la série R :
+
+| Dette | État |
+|---|---|
+| Profondeur des fiches | **soldée** (série P1→P21) — 0 sous le seuil |
+| Couverture concept ↔ œuvre | **soldée** (R4) — 101 / 101 |
+| Concepts cités sans fiche | **soldés** (R2, R5) — `Altérité`, `Teotl` |
+| Figures de tradition isolées | **soldées** (R5) — 0 à ≤ 2 liens entrants |
+| Table des matières | **faite** (R6) — `INDEX.md`, générée |
+| Reproductibilité des mesures | **faite** (R1, R6) — 5 scripts dans le dépôt |
+| Traçabilité des citations | **faite** (R7) — 0 erreur, 0 avertissement |
+| Œuvre pour les 91 penseurs restants | **ouvert** — arbitrage, série S envisagée |

@@ -20,6 +20,8 @@
 | **Cynisme** | Diogène de Sinope (~412–323) | [Cynisme.md](Cynisme/Cynisme.md) | [C_Philosophes/Diogene_de_Sinope.md](../../C_Philosophes/Diogene_de_Sinope.md) | Vivre selon la nature, rejeter les conventions ; l'ascèse libère |
 | **Scepticisme** | Pyrrhon d'Élis (~360–270) | [Scepticisme.md](Scepticisme/Scepticisme.md) | [C_Philosophes/Pyrrhon.md](../../C_Philosophes/Pyrrhon.md) | Suspendre le jugement (épochè) pour atteindre l'ataraxie |
 
+**Continuateurs de l'école stoïcienne (époque impériale)** : [[C_Philosophes/Epictete|Épictète]] (c. 50–135) · [[C_Philosophes/Seneque|Sénèque]] (v. 4 av. J.-C. – 65) · [[C_Philosophes/Marc_Aurele|Marc Aurèle]] (121–180). Ils portent la doctrine du Portique à l'exercice : la *dichotomy du contrôle* chez Épictète, la gestion du temps chez Sénèque, l'examen de soi chez Marc Aurèle.
+
 ## Tensions et convergences entre écoles
 
 ### Le problème commun : **l'ataraxie**

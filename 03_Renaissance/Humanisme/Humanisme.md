@@ -35,6 +35,9 @@ Les humanistes rejettent les commentaires médiévaux pour lire Platon, Aristote
 * [[C_Philosophes/Thomas_More|Thomas More]] : *Utopie*, humanisme politique.
 * [[C_Philosophes/Montaigne|Montaigne]] : *Essais*, scepticisme, conscience de soi.
 * [[C_Philosophes/Giordano_Bruno|Giordano Bruno]] : univers infini, pluralité des mondes, hérésie.
+* [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] : humanisme civique florentin, les *Cives*, l 'érudit au service de la cité.
+* [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] : *De Asse et de Bello Gallico* — la critique des sources et le droit des gens.
+* [[C_Philosophes/Pierre_de_la_Ramee|Pierre de La Ramée (Ramus)]] : logique et rhetorique, les *Animadversiones* ; la querelle des analogies.
 * [[C_Philosophes/Galilee|Galilée]] : méthode expérimentale, mathématisation de la nature.
 
 ## Héritage

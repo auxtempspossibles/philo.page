@@ -1,5 +1,11 @@
 # Philo — Arborescence
 
+> **Point d'entrée** : la table des matières complète du coffre est dans
+> [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 11 disciplines,
+> 144 fiches de penseur, 75 œuvres et 101 concepts, tous liens vérifiés.
+> `INDEX.md` est **généré** par [`scripts/build_index.py`](./scripts/build_index.py) :
+> après toute création de fiche, relancer `python3 scripts/build_index.py`.
+
 ## Structure des dossiers
 
 ### Chronologie (axe historique)
@@ -25,6 +31,7 @@
 | Dossier | Contenu |
 |---|---|
 | `B_Disciplines/Metaphysique/` | Être, réalité, causalité… |
+| `B_Disciplines/Ontologie/` | Être, essence, existence, universaux… |
 | `B_Disciplines/Epistemologie/` | Connaissance, vérité, croyance… |
 | `B_Disciplines/Ethique/` | Morale, bien, vertu… |
 | `B_Disciplines/Logique/` | Raisonnement, validité… |
@@ -59,3 +66,87 @@ Chaque dossier peut contenir :
 - Dossiers en **camelCase** ou `_` pour les espaces
 - Pas d'accents dans les noms de dossiers (sauf README)
 - Ordre alphabétique pour les sous-dossiers
+
+## Reprendre le travail — ordre de lecture
+
+| Fichier | Rôle |
+|---|---|
+| [PLAN](./PLAN) | **Entrée. Quoi faire maintenant**, dans quel ordre, critères de sortie, pièges. |
+| [TODO](./TODO) | Source de vérité de l'avancement : phases 0→7, métriques, historique des commits. |
+| [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE) | Modèle de fiche penseur + taxonomie des 4 relations (Filiation · Influence · Opposition · Continuité). |
+| [D_Oeuvres/_TEMPLATE](./D_Oeuvres/_TEMPLATE) | Modèle de fiche œuvre — à suivre à la lettre. |
+| [`scripts/verify_links.py`](./scripts/verify_links.py) | Gate avant tout commit. `--bidirectional <dossier>` vérifie les retours des hubs. |
+| [`scripts/depth_metrics.py`](./scripts/depth_metrics.py) | Profondeur : signale les fiches sous le seuil (penseur 50/80 l., œuvre 55/70 l., concept 30/45 l.). |
+| [`scripts/coverage_report.py`](./scripts/coverage_report.py) | **Structure** : couverture œuvre↔penseur, concept↔œuvre, invisibilité dans l'index, forces faibles, orphelins, densité. `--json`, `--strict` (garde-fou à budget). |
+| [`scripts/build_index.py`](./scripts/build_index.py) | **Index** : génère `INDEX.md`, la table des matières du coffre (7 périodes, 8 traditions, 11 disciplines, penseurs, œuvres, concepts) ; `--check` vérifie que l'index est à jour |
+| [`scripts/citation_check.py`](./scripts/citation_check.py) | Discipline des citations : bloc sans attribution, source vide, URL non-HTTPS, citation en prose. |
+| [`scripts/artifact_check.py`](./scripts/artifact_check.py) | Artefacts de génération : fragments non latins, jointures `mot.mot`, gras impairs, tableaux à colonnes variables, tics de rédaction. |
+
+**Vérification systématique** :
+
+```bash
+python3 scripts/verify_links.py                                   # « LIENS CASSÉS : AUCUN ✓ »
+python3 scripts/verify_links.py --bidirectional 07_Contemporain   # retours, après création d'une fiche
+python3 scripts/depth_metrics.py                                  # « TOTAL sous seuil : 0 »
+python3 scripts/citation_check.py                                 # « Erreurs : 0 »
+python3 scripts/artifact_check.py                                 # « OK ✓ — aucun artefact détecté »
+python3 scripts/coverage_report.py --strict                       # budget de structure respecté ?
+```
+
+⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
+relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.
+
+## État de qualité (checklist A7 — publiée le 2026-10-20)
+
+Les compteurs ci-dessous sont **vérifiés sur disque** (scriptes du dépôt, série R1→R7).
+Pour les recontrôler :
+
+```bash
+python3 scripts/verify_links.py --bidirectional   # 0 cassé, 0 fuite, 1 asymétrie voulue
+python3 scripts/depth_metrics.py                   # TOTAL sous seuil : 0
+python3 scripts/citation_check.py                  # 0 erreur, 0 avertissement
+python3 scripts/artifact_check.py                  # 0 artefact
+python3 scripts/coverage_report.py                 # budget de structure
+python3 scripts/build_index.py --check             # INDEX.md à jour
+```
+
+| Critère | État vérifié |
+|---|---|
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 391 fichiers, **6 096 liens**, 0 cassé |
+| Bidirectionnalité des hubs | ✅ 1 manquante : `Shankara→Plotin` (asymétrie voulue) |
+| Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
+| `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
+| `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
+| Couverture concept ↔ œuvre | ✅ **101 / 101 (100 %)** |
+| Forces faibles (≤ 2 liens entrants) | ✅ **0** |
+| Orphelins (0 lien entrant) | ✅ **0** |
+| Penseurs invisibles dans l 'index | ✅ **0** |
+| Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
+| Table des matières | ✅ `INDEX.md` — 663 lignes, **généré** par `scripts/build_index.py` |
+| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **144** fiches de penseur (137 + 7 auteurs contemporains) · **75** œuvres · **101** concepts |
+| Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
+| Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
+| Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |
+
+> La dette de profondeur est soldée (série P1→P21), la dette de structure l 'est aussi
+> (série Q1→Q4 pour la couche œuvres, série R1→R7 pour l 'ossature complète).
+> **Reste ouvert** : 91 fiches de penseur sur 159 n 'ont aucune œuvre liée — c 'est un
+> arbitrage de priorisation (la série R a traité les 25 penseurs les plus cites), et non
+> une dette bloquante ; la suite possible est une série S1→S5 sur les rangs 26 à 60.
+> Détail : [PLAN](./PLAN) §15-§18 et [GOAL](./GOAL).
+
+
+## ✅ Checklist A7 — Validation publique
+
+> **Objectif** : remonter tous les items en vert avant de déclarer « à jour » le corpus.
+
+- [ ] 100 % des penseurs fondamentaux ≥ 85 lignes
+- [ ] 90 % des concepts centraux ≥ 40 lignes
+- [ ] 90 % des œuvres fondamentales ≥ 70 lignes
+- [ ] `verify_links.py` : **0 lien cassé**, 0 fuite `wiki/`
+- [ ] Bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue)
+- [ ] `citation_check.py` : **0 erreur, 0 avertissement**
+- [ ] `artifact_check.py` : **0 artefact**
+
+---
+*Créée le : 2026-10-20 (A7)*

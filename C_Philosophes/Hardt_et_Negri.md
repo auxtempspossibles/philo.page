@@ -61,20 +61,23 @@
 - **Continuité · [[C_Philosophes/Zygmunt_Bauman|Bauman]]** → Convergence sur le diagnostic (mondialisation, précarité, liquéfaction du politique), divergence sur la solution (communs révolutionnaires vs réformes sociales).
 
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
-- **Hub chronologique** → [[07_Contemporain/periode|période contemporaine]].
-- **Hub disciplinaire** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|philosophie politique]].
-- **Concepts** → [[E_Concepts/Souverainete/Souverainete|souveraineté]], [[E_Concepts/Liberte/Liberte|liberté]], [[E_Concepts/Justice/Justice|justice]].
 
 ## Hubs
-- **Période** → [[07_Contemporain/periode|Contemporain]]
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]].
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
+- **Œuvre** → [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]]
 
 ## Concepts associés
+
+- **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir-empire comme biopouvoir globalisé : le prolongement du pouvoir foucaldien à l'échelle du réseau mondial.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]]
+- **Genre et critique** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
+- **Communs** → [[E_Concepts/Communs/Communs|Communs]] — les communs immatériels (langages, affects, savoirs, code) produits par la multitude et capturés par le capitalisme cognitif (*Commonwealth*).
 
 ## Notes personnelles
 - *Empire* (2000) a été lu comme un « manifeste du mouvement altermondialiste » : il donne un cadre théorique à la mondialisation vue d'en bas.
@@ -85,7 +88,7 @@
 - Une question politique centrale traverse toute l'œuvre : quelle démocratie réelle peut émerger d'un pouvoir constituant immanent, sans retomber dans les formes représentatives que la multitude désarticule ? Hardt & Negri ne proposent pas de constitution prête à l'emploi, mais une *orientation* : institution par le commun, désobéissance productive et assemblées globales.
 - Leur lecture de Foucault mérite d'être nuancée : elle radicalise le biopouvoir en le mondialisant, mais elle est aussi contestée pour son optimisme téléologique sur les potentialités libératrices du capitalisme cognitif.
 - À relier à `E_Concepts/Liberte/`, `B_Disciplines/Philosophie_Politique/` et à `C_Philosophes/Karl_Marx.md`.
-- Placés dans le dossier chronologique : [`../07_Contemporain/periode.md`](../07_Contemporain/periode.md).
+- Placés dans le dossier chronologique : [../07_Contemporain/periode](../07_Contemporain/periode).
 
 ---
 *Créée le : 2026-09-08 (Priorité 1 — dossier chronologique XXIe)*

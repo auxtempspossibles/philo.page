@@ -89,12 +89,17 @@ L'augustinisme est l'un des courants les plus durables de l'histoire intellectue
 
 ## Concepts associés
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
+- **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] — les idées divines comme archétypes de la création.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]]
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la triple présence de l'avenir, du passé et du présent dans l'âme.
+- **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] — le *credo ut intelligam* et la lumière intelligible.
+- **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] — les idées divines comme archétypes de la création.
+
 
 ## Notes personnelles
 Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin dans le cadre chrétien, il offre une réponse durable au problème du mal, à la question du temps et au rapport foi-raison. Son influence traverse toute la scolastique — du côté augustinien d'Anselme et de Bonaventure — et resurgit avec force chez les Réformateurs puis chez Pascal. La phénoménologie moderne, en particulier celle de Heidegger, reprend la question augustinienne du temps comme mode de l'existence subjective.

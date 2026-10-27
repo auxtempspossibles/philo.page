@@ -24,7 +24,7 @@
 5. **L'association** — La **liberté d'association** est, pour Tocqueville, la **garantie** principale contre la tyrannie de la majorité. Les associations permettent aux **minorités** de se regrouper, de défendre leurs intérêts, d'exister publiquement.
 6. **La liberté locale** — Tocqueville défend la **liberté locale** (municipalités, communes) comme **rempart** contre la centralisation. C'est l'un des arguments de l'**État fédéral** (à la Madison) et de la **subsidiarité** (à la catholique).
 7. **La distinction entre les révolutions française et américaine** — Dans *L'Ancien Régime et la Révolution*, Tocqueville montre que la **Révolution française** n'est pas une rupture totale : elle accomplit l'œuvre de la **centralisation royale**. C'est la **révolution administrative** (la centralisation) qui a fait la **révolution politique**.
-8. **L'**habitude du cœur** — Tocqueville parle d'une « **habitude du cœur** » qui pousse les hommes à s'unir (et non d'un calcul d'intérêt, comme l'utilitarisme). Cette thèse, qui rappelle **Rousseau** et **Montaigne**, est l'un des **anticipations** de la **sociologie** (Durkheim) et de la **psychologie** des profondeurs (Freud).
+8. **L'habitude du cœur** — Tocqueville parle d'une « **habitude du cœur** » qui pousse les hommes à s'unir (et non d'un calcul d'intérêt, comme l'utilitarisme). Cette thèse, qui rappelle **Rousseau** et **Montaigne**, est l'un des **anticipations** de la **sociologie** (Durkheim) et de la **psychologie** des profondeurs (Freud).
 
 ## Courant / École philosophique
 - **Libéralisme** (au sens français : liberté politique + égalité civile)

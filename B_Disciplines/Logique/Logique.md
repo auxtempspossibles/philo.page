@@ -20,6 +20,7 @@ s'arrête ce que le langage peut dire sans se contredire ?
 
 ## Le XIXe : la logique du devenir
 
+- [[C_Philosophes/John_Stuart_Mill|Mill]] : la **logique inductive** — tout raisonnement réel va du particulier au particulier ; le syllogisme scolastique est un *petitio principii* déguisé. Mill formule les méthodes de la recherche expérimentale (accord, différence, variations concomitantes, résidus) et fait de la logique l'organon des sciences positives (*Système de logique*, 1843).
 - [[C_Philosophes/Hegel|Hegel]] : une **logique dialectique** — la pensée et l'être ne suivent pas une forme fixe mais le mouvement thèse/antithèse/synthèse ; la contradiction n'est pas une erreur de raisonnement, mais le mouvement même du réel et de l'esprit.
 
 ## Le XXe : logique mathématique et logique du langage
@@ -29,8 +30,8 @@ s'arrête ce que le langage peut dire sans se contredire ?
 
 ## Voir aussi
 
-- Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]] · [[../../06_Xxe_Siecle/periode|XXe siècle]]
-- Concepts : [[../../E_Concepts/Dialectique/Dialectique|Dialectique]]
+- Périodes : [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]] · [[06_Xxe_Siecle/periode]]
+- Concepts : [[E_Concepts/Dialectique/Dialectique]]
 
 ---
 *Créée le : 2026-09-12*

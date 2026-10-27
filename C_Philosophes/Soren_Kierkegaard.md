@@ -1,83 +1,94 @@
 # Søren Kierkegaard
 
 ## Biographie
-- **Naissance :** 1813, Copenhague (Danemark)
-- **Décès :** 1855, Copenhague (Danemark)
-- **Contexte historique :** Romantisme danois, époque du « Christendom » (chrétienté nominale danoise), montée de l'hégélianisme à l'université de Kiel
-- **Formation / Parcours :** Études de théologie à l'université de Copenhague (1841, sans diplôme). Fiançailles rompues publiquement avec Regine Olsen (1840-1841). Dix ans de vie littéraire intense (1843-1851) sous pseudonymes variés, financés par un héritage paternel. Dernières années dans la pauvreté, engagé dans une violente campagne de presse contre l'Église luthérienne danoise (« *L'Instant* », 1855).
+- **Naissance :** 5 mai 1813, Copenhague (Danemark)
+- **Décès :** 11 novembre 1855, Copenhague (Danemark)
+- **Contexte historique :** Romantisme danois, âge d'or de Copenhague, critique de l'Église luthérienne d'État
+- **Formation / Parcours :** Étudie la théologie et la philosophie à Copenhague ; thèse *Du concept d'ironie* (1841), consacrée à Socrate. Rompt ses fiançailles avec Regine Olsen (1841) — événement qui structure toute son œuvre. Vit reclus de sa petite fortune, écrit sous pseudonymes, puis attaque l'Église établie dans *L'Instant* (1855). Il meurt à 42 ans, épuisé.
 
 ## Œuvres majeures
-| Titre | Année | Pseudonyme | Notes |
-|---|---|---|---|
-| *Le concept d'ironie* (*Om Begrebet Ironi*) | 1841 | — | Dissertation de maîtrise sur Socrate — l'ironie socratique comme catégorie esthétique |
-| *Ou bien… ou bien* (*Enten-Eller*) | 1843 | Victor Eremita | Esthétique vs éthique, Don Giovanni, juge Wilhelm |
-| *Crainte et tremblement* (*Frygt og Bæven*) | 1843 | Johannes de Silentio | Foi comme paradoxe, sacrifice d'Isaac |
-| *Le concept de l'angoisse* (*Begrebet Angest*) | 1844 | Vigilius Haufniensis | Angoisse comme vertige de la liberté, péché originel |
-| *Miettes philosophiques* (*Philosophiske Smuler*) | 1844 | Johannes Climacus | Vérité comme paradoxe, contemporanéité du croyant |
-| *Post-scriptum aux miettes philosophiques* | 1846 | Johannes Climacus | La subjectivité est la vérité, critique de l'hégélianisme |
-| *La maladie à la mort* (*Sygedommen til Døden*) | 1849 | Anti-Climacus | Désespoir comme maladie du moi, alternative Foi/Péché |
+| Titre | Année | Notes |
+|---|---|---|
+| *Du concept d'ironie* | 1841 | Socrate, l'ironie comme position existentielle |
+| *Ou bien… ou bien* | 1843 | Esthétique vs éthique (pseudonyme Victor Eremita) |
+| *Crainte et tremblement* | 1843 | Foi comme paradoxe, sacrifice d'Isaac (Johannes de Silentio) |
+| *La Répétition* | 1843 | Le problème de la reprise (Constantin Constantius) |
+| *Miettes philosophiques* | 1844 | La vérité comme subjectivité (Johannes Climacus) |
+| [[D_Oeuvres/Concept_angoisse_Kierkegaard/Concept_angoisse_Kierkegaard|Le concept de l'angoisse]] | 1844 | Angoisse comme « vertige de la liberté » (Vigilius Haufniensis) |
+| *Post-scriptum final et non scientifique* | 1846 | Testament philosophique (Johannes Climacus) |
+| *Maladie mortelle* | 1849 | Désespoir comme maladie du moi (Anti-Climacus) |
+| *L'École du christianisme* | 1850 | Le christianisme comme imitation du Christ |
+| *L'Instant* | 1855 | Attaque frontale contre l'Église d'État |
 
 ## Idées clés
-1. **Les trois stades (sphères) de l'existence** — Sphères esthétique (plaisir immédiat), éthique (devoir et choix), religieuse (foi et abandon). Chaque sphère est une modalité existentielle, non un simple « moment » : on peut passer de l'esthétique à l'éthique par un choix moral, et de l'éthique au religieux par un « saut » irrationnel.
-2. **Le saut de la foi (Troens Spring)** — En dehors du religieux, le passage de l'éthique au religieux exige un « saut » (Spring) que la raison ne peut combler : Abraham devant le sacrifice d'Isaac incarne ce paradoxe où la foi suspend l'éthique (*Crainte et tremblement*, 1843).
-3. **Angoisse comme vertige de la liberté** — L'angoisse (*Angest*) n'est pas la peur (qui a un objet), c'est le vertige devant l'infinité des possibles : « L'angoisse est le vertige de la liberté » (*Begrebet Angest*, SKS 4, p. 365). Elle naît quand l'esprit veut poser la synthèse corps/âme et que la liberté, regardant dans son propre possible, saisit la finitude pour s'y accrocher — et s'y perd.
-4. **La subjectivité est la vérité** — La vérité n'est pas une donnée objective à connaître, c'est un processus d'appropriation existentielle : « Subjektivitet er Sandhed » (*Post-scriptum*, SKS 7, pp. 186-187). Critiqué depuis et souvent mal compris comme relativisme, ce n'est pas du subjectivisme : c'est la condition de toute vérité éthique et religieuse.
-5. **Le paradoxe absolu** — Le christianisme se fonde sur un paradoxe irrationnel : Dieu est venu dans le temps comme homme singulier (l'Incarnation). La raison ne peut que.buter sur ce paradoxe ; seule la passion infinie peut s'y ouvrir (*Miettes philosophiques*, 1844).
-6. **Le single individuo (l'individu singulier)** — Catégorie centrale et anticollective : face au « public » hégélien et à la masse, Kierkegaard défend l'individu devant Dieu, seul et responsable. « Devenir subjectif » est la tâche éthique par excellence.
-7. **Communication indirecte** — Les pseudonymes ne sont pas un artifice littéraire mais une méthode philosophique : ne pas communiquer directement (ce qui invite à la paresse spirituelle) mais indirectement, par le choc, pour forcer le lecteur à décider lui-même.
-8. **Le désespoir comme maladie de l'esprit** — « La maladie à la mort » (*Sygedommen til Døden*, 1849) : le désespoir n'est pas un accident mais l'échec à devenir soi — soit en voulant se fuir (désespoir faible), soit en voulant être soi par ses propres forces sans Dieu (désespoir démoniaque). Le désespoir est la forme la plus haute de la conscience de soi.
-9. **Critique de l'hégélianisme** — Kierkegaard oppose au système hégélien (qui réabsorbe toute contradiction dans une synthèse) la catégorie du « salto » (saut qualitatif) : entre les sphères d'existence, il n'y a pas de médiation dialectique mais un choix qualitatif.
-10. **Antipathie sympathisante** — L'angoisse est définie comme « une antipathie sympathisante et une sympathie antipathisante » (*Begrebet Angest*, SKS 4, p. 348) : elle attire et repousse à la fois, elle est la fascination du possible.
-11. **Attaque du « Christendom »** — Dans ses derniers textes (*L'Instant*, 1855), Kierkegaard attaque l'Église luthérienne danoise comme «ристианство » (chrétienté nominale) : la société danoise se dit chrétienne sans l'être — le christianisme est devenu une abstraction culturelle, non une foi existentielle.
-12. **La foi comme « répudiation »** — Face à Abraham, Johannes de Silentio avoue ne pas pouvoir l'expliquer, seulement le « répéter » : la foi est en dehors de l'éthique et ne peut se transmettre que par l'exemple, non par la démonstration (*Crainte et tremblement*, 1843).
+1. **Les trois stades de l'existence** — Esthétique (plaisir, beauté), éthique (devoir, choix, mariage), religieux (foi) ; ils ne se déduisent pas, on y accède par une **rupture**.
+2. **Le saut de la foi** — La foi n'est pas une conclusion rationnelle mais un paradoxe : Abraham sacrifie Isaac par foi absolue, au-delà de l'éthique (« suspension téléologique de l'éthique »).
+3. **L'angoisse (Angst)** — « L'angoisse est le vertige de la liberté » : elle naît de la conscience des possibilités infinies et de la responsabilité du choix.
+4. **La vérité comme subjectivité** — La vérité qui compte est celle à laquelle je peux **exister** ; l'objectivité du système est indifférente au sujet.
+5. **L'individu singulier** (*den Enkelte*) — Contre « la foule » et le public anonyme : « la foule est la non-vérité » ; chacun est responsable devant Dieu seul.
+6. **Le désespoir** — *Maladie mortelle* : désespérer, c'est refuser d'être le soi que l'on est ; les figures du désespoir sont celles de la mauvaise relation à soi.
+7. **La communication indirecte** — Les pseudonymes ne sont pas des masques : ils obligent le lecteur à produire lui-même sa vérité (maïeutique chrétienne).
 
-## Courant / École philosophique
-- **Existentialisme** (précurseur direct et fondateur)
-- Courants associés : christianisme existentiel, pensée de la singularité, critique de l'idéalisme spéculatif
+## Idées clés — développement
 
-## Influences
-- **À l'influence de :** Socrate (ironie, accouchement, maïeutique), Platon (l'individuel vs le général), Luther (foi et grâce), les哥哥 théologiens danois (Mynster)
-- **Il a influencé :** Heidegger (*Être et Temps* : être-pour-la-mort, authenticité), Sartre (*L'existentialisme est un humanisme* : liberté radicale), Camus (*Le Mythe de Sisyphe* : l'absurde, la décision), Arendt (natalité, pluralité), Jaspers (situations-limites), Marcel (existentialisme chrétien), Buber (*Je et Tu*), Wittgenstein (langage privé, règles), Tillich (théologie existentielle), la psychologie existentielle (Frankl, Boss), la thérapie existentielle contemporaine
+- **Contre Hegel** : le Système prétend médiatiser toutes les contradictions, mais il oublie l'existant singulier, qui ne peut jamais être réduit à un moment du concept ; la dialectique devient qualitative, non synthétique.
+- **Les pseudonymes** : chaque figure (Silentio, Climacus, Anti-Climacus, Haufniensis) porte une position existentielle ; Kierkegaard ne dit pas « je », il fait parler les stades — d'où le problème d'interprétation.
+- **La répétition** : à la réminiscence platonicienne (apprendre, c'est se ressouvenir), Kierkegaard oppose la reprise — vivre à nouveau, mais en avant, dans la décision.
+- **L'ironie socratique** : le jeune Kierkegaard y voit l'origine de la subjectivité moderne — Socrate ne sait rien et le fait savoir, ouvrant l'espace du choix.
+- **L'attaque de l'Église** : le christianisme danois est devenu un « christianisme de convention » ; être chrétien, c'est imiter le Christ dans la souffrance, non remplir un devoir social.
+- **Le moi comme relation** : « le moi est un rapport qui se rapporte à lui-même » — structure relationnelle qui doit se rapporter à la puissance qui l'a posée : la foi est la forme achevée de ce rapport.
 
-## Citations marquantes
-> « L'angoisse est le vertige de la liberté, qui naît parce que l'esprit veut poser la synthèse et que la liberté, plongeant dans son propre possible, saisit la finitude pour s'y accrocher. » — *Le concept de l'angoisse* (*Begrebet Angest*), SKS 4, p. 365 (Vigilius Haufniensis, 1844)
+## Positions et débats
 
-> « Subjektivitet er Sandhed » — « La subjectivité est la vérité » — *Post-scriptum aux miettes philosophiques* (*Afsluttende Efterskrift*), SKS 7, pp. 186-187 (Johannes Climacus, 1846)
+- **Contre Hegel** : refus du système, de la médiation et de la « pensée objective » ; l'existence est irréductible au concept.
+- **Contre l'Église d'État** : le luthéranisme établi a supprimé l'exigence chrétienne ; d'où la polémique de *L'Instant* (1855), mortelle pour sa réputation et pour lui.
+- **Contre Descartes** : le cogito est un point de départ abstrait ; le sujet réel est celui qui souffre, choisit et croit.
+- **Avec Nietzsche** : contemporains, deux critiques de la chrétienté en sens inverse — Nietzsche veut le surhomme après la mort de Dieu, Kierkegaard veut le chrétien après la mort de la chrétienté.
+- **Avec Sartre et Camus** : les existentialistes athées héritent de l'angoisse et du choix, mais Sartre récusera la foi comme solution ; Kierkegaard est donc un précurseur partiel.
+- **Avec la théologie dialectique** (Barth, Bultmann) : la redécouverte de Kierkegaard au XXe siècle passe par l'idée d'une foi qui ne se fonde pas sur la culture ; pour Barth, il est le correctif de la théologie libérale.
+- **Avec Adorno** : *Kierkegaard : construction de l'esthétique* (1933) critique l'intériorité bourgeoise et l'absence de médiation sociale — objection durable faite à l'existentialisme.
 
-## Postérité / Héritage
-Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le premier à poser l'existence individuelle comme catégorie philosophique centrale, antérieure à toute essence ou système. Son influence sur Heidegger (*Être et Temps*, 1927) est déterminante — l'analytique existentielle heideggérienne (être-pour-la-mort, authenticité, chute) est inconcevable sans Kierkegaard. Sartre reconnaîtra Kierkegaard comme précurseur dans *L'existentialisme est un humanisme* (1946), bien qu'il inverse le rapport : là où Kierkegaard oppose foi et raison, Sartre fait de la liberté radicale la condition de toute valeur. Camus, dans *Le Mythe de Sisyphe*, s'inscrit dans la filiation kierkegaardienne de l'absurde, mais refuse le « saut » vers la foi — le « kierkegaardien » serait pour Camus un « excuse » de la raison. La psychologie et la psychothérapie existentielles (Frankl, Boss, Irvin Yalom) se réclament explicitement de Kierkegaard : le一对一 individuel, l'angoisse comme condition de la liberté, la confrontation au désespoir comme chemin vers l'authenticité. Jaspers fonde sa philosophie des « situations-limites » en s'appuyant sur Kierkegaard. Marcel développe le « mysterious qua » kierkegaardien dans un existentialisme chrétien. La théologie du XXe siècle (Barth, Brunner, Tillich, Altizer) est transformée par la critique kierkegaardienne du christianisme libéral et du « Christendom ». La catégorie du « single individuo » reste un point de résistance contre la société de masse et l'indifférence politique — Arendt la reprendra pour penser la natalité et l'action.
+## Portée et limites
+
+- Kierkegaard fonde l'**existentialisme** et la philosophie de l'angoisse : sans lui, Sartre, Heidegger, Jaspers, Camus et les thérapies existentielles n'ont pas de source.
+- Sa critique de la foule et de la presse annonce les analyses modernes de la société de masse — et son culte de l'individu en montrera aussi la limite.
+- Limite : le saut et le paradoxe exposent sa pensée au reproche de **fidéisme** (renoncement à la rationalité) ; la frontière entre foi et irrationalisme reste son point fragile.
+- Limite : il n'a ni philosophie politique ni philosophie sociale — l'individu singulier laisse l'histoire et la justice de côté (critique d'Adorno, puis de la philosophie politique moderne).
+- Limite : certains passages sur les femmes et le mariage ont vieilli et prêtent à critique.
 
 ## Liens avec d'autres philosophes
-- **Opposition · [[C_Philosophes/Hegel|Hegel]]** → Kierkegaard attaque systématiquement la prétention hégélienne à résoudre les contradictions dans une synthèse : entre les sphères d'existence, il n'y a pas de médiation dialectique mais un saut qualitatif irrationnel ; la subjectivité existentielle ne se réabsorbe pas dans l'objectivité spéculative.
-- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → Contemporains (Kierkegaard mort en 1855, Nietzsche né en 1844), ils critiquent chacun la modernité à leur manière : Nietzsche la morale, Kierkegaard le christianisme nominal. Tous deux refusent le système et valorisent l'individu face à la masse.
-- **Filiation · [[C_Philosophes/Heidegger|Heidegger]]** → *Être et Temps* (1927) doit à Kierkegaard l'analytique de l'existence (être-pour-la-mort, authenticité, chute [Verfallen]), bien que Heidegger considère la sienne comme plus fondamentale (ontologique vs existentiel).
-- **Filiation · [[C_Philosophes/Sartre|Sartre]]** → *L'existentialisme est un humanisme* (1946) proclame Kierkegaard précurseur ; Sartre radicalise la liberté kierkegaardienne en l'athéisme — là où Kierkegaard fait de la foi un engagement irrationnel, Sartre fait du choix une liberté radicale sans fondement.
-- **Continuité · Camus** → *Le Mythe de Sisyphe* (1942) : l'absurde camusien prolonge l'angoisse kierkegaardienne ; mais Camus refuse le « saut » kierkegaardien vers la foi et répond par la révolte (révolte).
-- **Continuité · Arendt** → La catégorie du « individu » kierkegaardien irrigue la pensée de la pluralité et de la natalité chez Arendt (*Condition de l'homme moderne*, 1958).
-- **Influence · [[C_Philosophes/Socrate|Socrate]]** → dans *Le concept d'ironie* (*Om Begrebet Ironi*, 1841), Kierkegaard fait de l'ironie socratique une catégorie esthétique fondamentale : Socrate est le premier à se tenir dans une distance absolue par rapport au monde.
-
-- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
-- **Ethique** → [[B_Disciplines/Ethique/Ethique|Ethique]].
-- **Epistemologie** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
-- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
-- **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Pessimisme et existentialisme naissant]].
-- **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
-- **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]].
-- **Authenticite** → [[E_Concepts/Authenticite/Authenticite|Authenticité]].
-- **Foi (Fides quaerens intellectum)** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] (la foi cherchant l'entendement — Kierkegaard, mais pas de fiche autonome « Foi »).
+- **Opposition · [[C_Philosophes/Hegel|Hegel]]** → critique (système et médiation contre subjectivité et existence).
+- **Filiation · [[C_Philosophes/Sartre|Sartre]]** → héritier (existentialisme, liberté, angoisse), sans la foi.
+- **Continuité · [[C_Philosophes/Camus|Camus]]** → l'absurde et la révolte, dans une descendance kierkegaardienne non chrétienne.
+- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → contemporains et miroirs inversés : après la mort de Dieu, quelle réponse ?
+- **Continuité · [[C_Philosophes/Socrate|Socrate]]** → l'ironie et la maïeutique, sources de sa première œuvre.
+- **Continuité · [[C_Philosophes/Heidegger|Heidegger]]** → l'angoisse et l'existence jetée reprennent, en la sécularisant, l'analytique kierkegaardienne du sujet.
+- **Continuité · [[C_Philosophes/Jules_Lequier|Jules Lequier]]** → contemporains sans se connaître : la vérité comme acte et comme risque, deux philosophies de l'existence contre les systèmes.
 
 ## Hubs
-- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
-- **Discipline** → [[B_Disciplines/Ethique/Ethique|Ethique]]
-- **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
+- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (postérité).
+- **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme (XIXe)]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · christianisme existentiel.
+- **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
+
+## Concepts associés
+- **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — le vertige de la liberté, la conscience des possibles.
+- **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] — la lecture existentielle d'Augustin : le passage de la foi à l'entendement comme « saut ».
+- **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — le désespoir et le temps perdu ; le saut comme réponse.
+- **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]] — être le soi que l'on est, contre le désespoir et la foule.
+- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme possibilité angoissante et comme choix incessant.
+- **Vérite** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité comme subjectivité : celle que le sujet peut exister.
+- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort comme possibilité la plus propre, à assumer dans l'existence (écho de *Maladie mortelle*).
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — l'instant comme catégorie de l'éternité ; le « temps perdu » de « Rotation des récoltes » (1843).
+- **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — la critique du modèle : l'obéissance à l'institution ne dispense pas du choix individuel.
 
 ## Notes personnelles
-- Les pseudonymes de Kierkegaard sont un système philosophique en soi : chaque pseudonyme incarne une position (Victor Eremita = esthétique, Johannes de Silentio = foi paradoxale, Johannes Climacus = objectivité/hypothèses, Anti-Climacus = christianisme positif). Kierkegaard lui-même ne signe que des textes religieux tardifs.
-- La catégorie de « saut » (Troens Spring) est souvent comprise comme un irrationalisme — à tort : Kierkegaard ne dit pas que la foi est irrationnelle, mais qu'elle est en dehors de la catégorie de la rationalité (elle est « para-doxale »).
-- La phrase « La subjectivité est la vérité » a été détournée en relativisme ; Kierkegaard précise que c'est une thèse sur la vérité *religieuse et éthique*, pas sur la vérité scientifique ou mathématique.
-- La campagne contre l'Église danoise (1855) lui coûta sa santé et ses revenus — il mourut pauvre, à 42 ans, ayant refusé les sacrements de l'institution qu'il attaquait.
+- Kierkegaard est le penseur de l'**existence singulière** : toute sa critique de Hegel tient dans l'idée qu'un système ne peut pas vivre à ma place.
+- Ses pseudonymes sont le dispositif philosophique le plus original du XIXe siècle : faire du lecteur le lieu de la décision, non du savoir.
+- Le rapport entre Kierkegaard et les thérapies existentielles (Rollo May, Frankl) est un chantier fécond : l'angoisse n'est plus un symptôme à supprimer mais une condition à assumer.
+- Sa rupture avec Regine Olsen n'est pas une anecdote : c'est la source existentielle de la théorie du saut et du sacrifice.
+- À documenter : la réception française (Sartre, Wahl, Deleuze), la lecture de Wittgenstein et celle d'Adorno.
 
 ---
 *Créée le : 2025-07-25*
-*Révisée le : 2026-09-20*
-*Source :* SKS (*Søren Kierkegaards Skrifter*), Gad 1997-2013 ; Hong & Hong ed. *Kierkegaard's Writings* (Princeton UP) ; SEP s.v. "Kierkegaard" ; Wikipedia / IEP (s.v. "Kierkegaard")
+*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
+*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*

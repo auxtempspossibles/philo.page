@@ -61,8 +61,8 @@ Le matérialisme socialiste fait passer la philosophie du **ciel à la terre** :
 ## Voir aussi
 
 - Fiches penseurs : [[C_Philosophes/Feuerbach\|Feuerbach]] · [[C_Philosophes/Proudhon\|Proudhon]] · [[C_Philosophes/Karl_Marx\|Marx]]
-- Période : [[../periode\|période XIXe]] (section IV)
-- Courant précédent : [[../Idealisme/Idealisme\|Idéalisme allemand]] (le système renversé)
+- Période : [[05_XIXe_Siecle/periode\|période XIXe]] (section IV)
+- Courant précédent : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]] (le système renversé)
 
 ---
 *Créée le : 2026-09-07*

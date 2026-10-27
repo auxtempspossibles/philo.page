@@ -125,7 +125,7 @@ et kantienne, il se prolonge dans l'idéalisme allemand et la logique moderne.
   [[C_Philosophes/Malebranche|Malebranche]] · [[C_Philosophes/Leibniz|Leibniz]].
 - **Courants voisins** : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (source des idées) ·
   [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (substance).
-- **Opposants** (empirisme) : [Locke](../../C_Philosophes/John_Locke.md) · [Berkeley](../../C_Philosophes/George_Berkeley.md) · [Hume](../../C_Philosophes/Hume.md).
+- **Opposants** (empirisme) : [Locke](../../C_Philosophes/John_Locke) · [Berkeley](../../C_Philosophes/George_Berkeley) · [Hume](../../C_Philosophes/Hume).
 - **Concepts** : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] ·
   [[E_Concepts/Argument_ontologique/Argument_ontologique|Preuve ontologique]] ·
   [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|intellectualisme moral]] ·

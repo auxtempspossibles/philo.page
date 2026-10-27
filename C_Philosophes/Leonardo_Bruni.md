@@ -4,7 +4,7 @@
 - **Naissance :** vers 1370, Arezzo (Toscane)
 - **Décès :** 9 mars 1444, Florence
 - **Contexte historique :** Quattrocento florentin ; essor de la République florentine sous les Médicis (avant leur hégémonie). Guerres entre Milan, Venise et Florence. Bruni vit dans un monde de cités-états en compétition intellectuelle autant que militaire.
-- **Formation / Parcours :** Élève de **Manuel Chrysoloras** (byzantin qui enseigne le grec à Florence à partir de 1396) — c'est la formation qui fait de lui le premier grand helléniste occidental depuis l'Antiquité. Secrétaire du pape Grégoire XII (1405–1414). Chancelier de la République florentine (1405–1444) — poste qu'il occupe 39 ans, faisant de Florence une capitale intellectuelle. Traducteur prolifique d'Aristote, Platon, Xénophon, Lucien, Aristophane. Son amitié avec **Pier Paolo Vergerio** et **Cattaneo Angeli** fonde le réseau des humanistes florentins.
+- **Formation / Parcours :** Élève de **Manuel Chrysoloras** (byzantin qui enseigne le grec à Florence à partir de 1396) — formation qui fait de lui l'un des premiers grands hellénistes occidentaux. Secrétaire apostolique du pape (1405-1414). **Chancelier de la République florentine** de 1427 à 1444 (après un premier passage en 1410-1411) : dix-sept années au service de la cité, à rédiger traités et discours officiels. Traducteur prolifique d'Aristote, Platon, Xénophon, Lucien, Aristophane. Son amitié avec **Pier Paolo Vergerio** et **Cattaneo Angeli** fonde le réseau des humanistes florentins.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -14,15 +14,15 @@
 | *De interpretatione recta* | 1420-1426 | Traité de traduction : ne pas traduire mot à mot mais rendre le sens et le style dans la langue cible |
 | *De studiis et litteris* (Lettre à Malpaghino) | 1424 | Manifeste des *studia humanitatis* : grammaire, rhétorique, histoire, morale, poésie comme formation du citoyen |
 | Traductions d'Aristote | 1403-1430 | *Éthique Nicomée*, *Politique*, *Météorologiques*, *Physique* — refondent la réception aristotélicienne en Occident |
-| *Dialogium* (ou *In Paganorum*) | ~1439 | Défense du christianisme contre les païens : le savoir grec est un don de Dieu, pas une conquête ennemie |
-| *Oratio in honorem Laurentii Magnae Familiae* | 1429 | Éloge des Médicis : Florence comme cité des arts et de la liberté sous le patronage des Laurent |
+| *Dialogus ad Petrum Paulum Histrum* | 1401-1406 | Dialogue sur la lecture des Anciens et le rapport aux poètes païens |
+| *Commentaria rerum suo tempore gestarum* | ~1440 | Mémoires politiques des guerres d'Italie |
 
 ## Idées clés
 1. **L'humanisme civique** — La vie intellectuelle n'est pas un retrait (comme chez Pétrarque) mais un engagement au service de la cité. Le philosophe doit être un citoyen actif : les *studia humanitatis* forment non des clercs isolés mais des hommes d'État, des diplomates, des magistrats. C'est une philosophie **politique** de l'érudit.
 2. **La méthode de traduction** — Dans *De interpretatione recta*, Bruni rejette la traduction littérale (mot à mot) au profit du « sens et du style » : il faut rendre dans le latin les mêmes effets que le grec produit en grec. C'est une théorie herméneutique : traduire, c'est **interpréter**, pas transcrire. Cette idée préfigure toute l'herméneutique moderne (Schleiermacher, Gadamer).
 3. **L'histoire comme philosophie du concret** — Bruni est le premier à écrire une histoire de Florence « depuis les origines romaines » dans un latin cicéronien pur. L'histoire n'est pas chronique ni moralisme : c'est l'étude des causes réelles, des institutions, des événements politiques. Il introduit la **critique des sources** et le rejet du merveilleux — fondement de l'historiographie moderne.
 4. **Les *studia humanitatis*** — Bruni définit le programme éducatif humaniste : grammaire, rhétorique, histoire, morale, poésie. Ce n'est pas un retour au passé mais une refonte du trivium et quadrivium médiévaux : la formation de l'homme passe par les textes antiques, non par la scolastique. Ce programme deviendra le fondement de l'université européenne jusqu'au XIXe siècle.
-5. **Le dialogue entre cultures** — Dans *Dialogium*, Bruni défend l'idée que le savoir grec (y compris Aristote) est un don divin préparant l'avènement du christianisme. Les païens ont reçu la raison ; les chrétiens ont reçu la révélation. Il n'y a pas de conflit fondamental : c'est une **conciliation** entre foi et raison, avant la querelle qui opposera plus tard les partisans d'Aristote aux théologiens orthodoxes.
+5. **Le dialogue entre cultures** — Bruni défend l'idée que le savoir grec (y compris Aristote) est un don divin préparant l'avènement du christianisme : les païens ont reçu la raison, les chrétiens la révélation. Il n'y a pas de conflit fondamental — c'est une **conciliation** entre foi et raison, avant la querelle qui opposera plus tard les partisans d'Aristote aux théologiens orthodoxes.
 6. **La pensée politique par la diplomatie** — Bruni conçoit la République comme une œuvre de raison : sa chancellerie rédige les traités, négocie avec Milan et Venise, et fait de Florence un acteur diplomatique de premier plan. La rhétorique n'est pas ornement : c'est l'instrument d'une politique de la parole, où le style latin cicéronien sert directement la grandeur de l'État.
 
 ## Courant / École philosophique
@@ -54,9 +54,9 @@
 ## Hubs
 
 - **Période** → [[03_Renaissance/periode|Renaissance]]
-- **École** → Humanisme florentin / humanisme civique
+- **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]] · humanisme civique florentin
 - **Concept central** — *studia humanitatis*, méthode de traduction, histoire critique
-- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Politique]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (critique des sources)
 
 ## Concepts associés
 
@@ -75,6 +75,13 @@ Le poste de chancelier de Florence (39 ans !) lui donne un pouvoir réel : il r�
 Sa **méthode diplomatique** est un chapitre à part : en rédigeant les lettres officielles de la République, Bruni a fait de la langue latine un instrument d'État — le style devient politique. C'est une des premières formes de ce que nous appellerions aujourd'hui « soft power ».
 
 Une question reste ouverte pour la suite du vault : comment articuler Bruni avec **Valla** et **Budé** dans un hub « Humanisme » plus riche ? Les trois forment le triangle fondateur de l'humanisme européen — Florence, Rome, Paris.
+
+## Repères de lecture
+- Trois mots-clés : **studia humanitatis**, **traduction**, **histoire critique**.
+- Bruni est le **pont entre Pétrarque et Érasme** : il transforme un humanisme littéraire et solitaire en programme civique et pédagogique.
+- Sa théorie de la traduction (« sens et style » contre le mot à mot) est la première herméneutique de la Renaissance.
+- Sa chancellerie fait du latin un **instrument d'État** : la rhétorique devient politique.
+- Contraste à exploiter : Bruni (engagement civique) contre Pétrarque (otium lettré) — deux versions de l'humanisme.
 
 ---
 *Créée le : 2026-09-14*

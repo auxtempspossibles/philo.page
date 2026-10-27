@@ -47,8 +47,10 @@
 - **Continuité · [[C_Philosophes/Descartes|Descartes]]** → L'« homme volant » annonce le cogito : la certitude de l'âme d'exister ne dépend d'aucune perception du corps.
 
 - **Metaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
+- **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].
 - **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
+- **Tradition** → [[A_Grege_Traditions/Moyen_Orientale/periode|Moyen-Orientale (helléno-arabe)]].
 
 ## Notes personnelles
 - Le **Canon de la médecine** reste un cas unique : une encyclopédie médicale enseignée à Montpellier

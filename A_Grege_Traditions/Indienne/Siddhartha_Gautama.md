@@ -40,6 +40,8 @@
 - **Heidegger** — S'intéresse au bouddhisme (notamment le zen) comme pensée non-substantielle, proche de sa propre réflexion sur l'être.
 - **Camus** — Le bouddhisme et l'absurde partagent un constat : la vie n'a pas de sens transcendant. Mais Camus dit « oui » à la souffrance, le bouddhisme cherche à la cesser.
 
+- **Tradition** → [[A_Grege_Traditions/Indienne/periode|Tradition indienne]].
+
 ## Notes personnelles
 - Le **bouddhisme** n'est pas une religion au sens occidental : il ne postule pas de Dieu créateur. C'est avant tout un **système pratique** pour mettre fin à la souffrance.
 - L'**anatta** (non-soi) est l'une des idées les plus radicales de l'histoire : non seulement il n'y a pas d'âme éternelle, mais il n'y a **rien** qui puisse être identifié comme un « soi » permanent.

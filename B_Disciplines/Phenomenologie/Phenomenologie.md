@@ -25,8 +25,8 @@ au monde, ou au corps ?
 
 ## Voir aussi
 
-- Période : [[../../06_Xxe_Siecle/periode|XXe siècle]]
-- Concepts : [[../../E_Concepts/Tathandlung/Tathandlung|Tathandlung]] · [[../../E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idéalisme subjectif]] · [[../../E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Moi absolu]]
+- Période : [[06_Xxe_Siecle/periode]]
+- Concepts : [[E_Concepts/Tathandlung/Tathandlung]] · [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif]] · [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich]]
 
 ---
 *Créée le : 2026-09-12*

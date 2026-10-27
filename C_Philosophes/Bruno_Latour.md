@@ -23,7 +23,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Laboratory Life: The Social Construction of Scientific Facts* | 1979 (trad. fr. *La Vie de laboratoire*, 1988) | Ethnographie du laboratoire de Roger Guillemin au Salk Institute ; coécrit avec Steve Woolgar. Faits scientifiques = faits construits dans des réseaux matériels et sociaux. |
-| *La Science en action* (*Science in Action*) | 1987 | Manuel méthodologique de la sociologie des sciences : suivre les scientifiques et les ingénieurs dans la société ; règles de méthode, inscriptions, controverses, centres de calcul. |
+| [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]] | 1987 | Manuel méthodologique de la sociologie des sciences : suivre les scientifiques et les ingénieurs dans la société ; règles de méthode, inscriptions, controverses, centres de calcul. |
 | *Nous n'avons jamais été modernes* | 1991 | Manifeste de l'« anthropologie symétrique » : la modernité est une croyance en un Grand Partage nature/culture que la pratique moderne viole constamment. |
 | *La Clef de Berlin et autres leçons d'un amateur de sciences* | 1993 | Recueil d'articles (réédité sous le titre *Petites leçons de sociologie des sciences* en 1996). Médiation technique, script, prescription, délégation, clef de Berlin comme objet-philosophe. |
 | *Les Microbes : guerre et paix* (*The Pasteurization of France*) | 1984 (trad. angl. 1988) | Biographie politique de Louis Pasteur et des microbes ; microbes comme acteurs de l'histoire. |
@@ -75,6 +75,7 @@
 - **Influence · [[C_Philosophes/Foucault|Michel Foucault]]** → héritage de l'analyse des rapports pouvoir/savoir ; Latour prolonge cette analyse dans les laboratoires et les objets techniques. Débat : Foucault reste dans le champ humain du pouvoir, Latour y intègre les non-humains.
 - **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → immanence, une seule substance, tout en relation : l'actant-réseau est une monade spinoziste en acte.
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]] / [[C_Philosophes/Friedrich_Engels|Engels]]** → la nature est « travaillée » par le social et l'histoire ; Latour radicalise ce geste en montrant que les non-humains sont des forces politiques, pas seulement des marchandises ou des instruments.
+- **Continuité · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]** → natureculture, non-humains et composition du monde commun : Haraway est l'une de ses interlocutrices les plus proches.
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]], [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]], [[B_Disciplines/Ethique/Ethique|Éthique]].
@@ -82,12 +83,16 @@
 - **Hub principal** → [[07_Contemporain/periode|Contemporain]].
 - **Hub secondaire** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] / [[B_Disciplines/Ethique/Ethique|Éthique environnementale]] / Science, technique et société.
 
+## Hubs
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
+- **Concepts** → [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Nature/Nature|Nature]] (le Grand Partage et Gaïa).
+
 ## Notes personnelles
 - La **« clef de Berlin »** est le paradigme pédagogique de Latour : un objet banal qui, dès qu'on le décrit de près, révèle une épaisseur de morale, de technique, de droit et de société. C'est l'exemple parfait de la **médiation technique** : la clef ne porte pas simplement un sens préexistant, elle l'invente.
 - Latour est **rare** en philosophie française par son **pragmatisme méthodologique** : il ne théorise pas depuis son bureau, mais suit les acteurs dans les laboratoires, les tribunaux, les usines, les forêts amazoniennes, les salles de rédaction.
 - Le **tournant écologique** (après 2004) n'est pas une rupture mais une radicalisation : si les non-humains sont des acteurs politiques, le réchauffement climatique est le moment où la Terre **répond** à l'humanité et où l'on doit quitter le « hors-sol » de la modernité.
 - Son **lien à la théologie** reste sous-estimé : catholique pratiquant, lecteur assidu de la Bible, il a cherché dans l'encyclique *Laudato si'* (2015) un pont entre foi et écologie.
-- **À relier absolument** : `E_Concepts/Nature/` (à créer), `B_Disciplines/Ethique/` (éthique environnementale, justice climatique), `B_Disciplines/Philosophie_Politique/` (démocratie, représentation), `07_Contemporain/` (Anthropocène), et éventuellement `B_Disciplines/Epistemologie/` (sociologie des sciences).
+- **À relier absolument** : ~~`E_Concepts/Nature/`~~ ✅ (fiché le 2026-10-12), `B_Disciplines/Ethique/` (éthique environnementale, justice climatique), `B_Disciplines/Philosophie_Politique/` (démocratie, représentation), `07_Contemporain/` (Anthropocène), et éventuellement `B_Disciplines/Epistemologie/` (sociologie des sciences).
 - **Faute à corriger dans l'ancienne fiche** : la date de naissance était 22 juillet 1940 (faux) ; il est né le 22 juin 1947 à Beaune.
 
 ---

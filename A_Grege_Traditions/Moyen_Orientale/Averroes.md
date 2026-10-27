@@ -42,6 +42,7 @@
 - **Logique** → [[B_Disciplines/Logique/Logique|Logique]].
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
+- **Tradition** → [[A_Grege_Traditions/Moyen_Orientale/periode|Moyen-Orientale (helléno-arabe)]].
 
 ## Notes personnelles
 - Le débat Averroès / Al-Ghazali est la fracture fondatrice de la raison islamique : la philosophie (ma'rifa) ou la révélation (sharīʿa) comme voie suprême. Il n'y a pas de réponse unique, mais une tension constitutive.

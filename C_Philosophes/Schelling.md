@@ -62,7 +62,7 @@
 - **Influence · [[C_Philosophes/Nietzsche|Nietzsche]]** → la critique de la métaphysique
 - **Influence · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la métaphysique, l'art comme « vérité »
 - **Influence · Steiner** → l'anthroposophie
-- **Influence · Bergson** → l'intuition, l'évolution
+- **Influence · [[C_Philosophes/Bergson|Bergson]]** → l'intuition, l'évolution
 - **Influence · Whitehead** → la philosophie du procès
 - **Continuité · Klee, Kandinsky** → l'art abstrait
 - **Influence · Hannah Arendt** → la critique de la philosophie politique moderne (Schelling est l'une de ses références)

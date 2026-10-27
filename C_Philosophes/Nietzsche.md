@@ -82,6 +82,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **Influence · [[C_Philosophes/Foucault|Foucault]]** → La généalogie nietzschéenne inspire directement la méthode de généalogie du pouvoir, du savoir et de la sexualité.
 - **Continuité · [[C_Philosophes/Sartre|Sartre]]** → Sartre reprend l'exigence de créer ses valeurs dans un monde sans Dieu, mais critique la notion de surhomme comme déshumanisante.
 - **Influence · [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → *Pour une morale de l'ambiguïté* dialogue avec l'idée nietzschéenne de transvaluation et de création de soi.
+- **Continuité · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** → l'auto-dépassement, la critique de la morale et la « tension verticale » de l'existence.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
@@ -95,6 +96,11 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
+- **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — l'esthétique comme affirmation de la vie, expression de la force (Wagner, *Naissance de la tragédie*).
+- **Temps** → [[E_Concepts/Temps/Temps|Temps]] — le retour éternel : l'instant ne passe pas, il revient.
+- **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — le perspectivisme : « Il n'y a pas de faits, seulement des interprétations » (*Par-delà bien et mal*, 1886).
+- **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — la mort du premier moteur et la fin de l'ordre hiérarchique des valeurs.
+- **la philosophie du climat, lue contre l 'avatar du temps présent** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
 
 ## Notes personnelles
 - La sœur de Nietzsche, **Elisabeth Förster-Nietzsche**, a manipulé les manuscrits posthumes (notamment *La Volonté de Puissance*) pour les adapter à son antisémitisme et à l'idéologie nationaliste. Nietzsche lui-même était violemment hostile à l'antisémitisme de son époque.

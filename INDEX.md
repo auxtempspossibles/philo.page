@@ -1,0 +1,663 @@
+# Index du coffre
+
+> **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
+> 11 disciplines, 144 fiches de penseur, 75 œuvres et 101 concepts.
+> Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
+> mais relancer le script après toute création de fiche.
+
+| Compteur | Valeur |
+|---|---|
+| Fiches de penseur (`C_Philosophes/`) | 137 |
+| Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
+| Œuvres (`D_Oeuvres/`) | 75 |
+| Concepts (`E_Concepts/`) | 101 |
+
+## Navigation rapide
+
+| Racine | Contenu |
+|---|---|
+| `01_Antiquite/` | Antiquité — [[01_Antiquite/periode|page de période]] |
+| `02_Moyen_Age/` | Moyen Âge — [[02_Moyen_Age/periode|page de période]] |
+| `03_Renaissance/` | Renaissance — [[03_Renaissance/periode|page de période]] |
+| `04_Modernite/` | Modernité — [[04_Modernite/periode|page de période]] |
+| `05_XIXe_Siecle/` | XIXᵉ siècle — [[05_XIXe_Siecle/periode|page de période]] |
+| `06_Xxe_Siecle/` | XXᵉ siècle — [[06_Xxe_Siecle/periode|page de période]] |
+| `07_Contemporain/` | XXIᵉ siècle — contemporain — [[07_Contemporain/periode|page de période]] |
+| `A_Grege_Traditions/Africaine/` | Philosophie africaine — [[A_Grege_Traditions/Africaine/periode|page de tradition]] |
+| `A_Grege_Traditions/Chinoise/` | Philosophie chinoise — [[A_Grege_Traditions/Chinoise/periode|page de tradition]] |
+| `A_Grege_Traditions/Hebraique/` | Philosophie hébraïque — [[A_Grege_Traditions/Hebraique/periode|page de tradition]] |
+| `A_Grege_Traditions/Indienne/` | Philosophie indienne — [[A_Grege_Traditions/Indienne/periode|page de tradition]] |
+| `A_Grege_Traditions/Islamique/` | Philosophie islamique — [[A_Grege_Traditions/Islamique/periode|page de tradition]] |
+| `A_Grege_Traditions/Japonaise/` | Philosophie japonaise — [[A_Grege_Traditions/Japonaise/periode|page de tradition]] |
+| `A_Grege_Traditions/Moyen_Orientale/` | Philosophie du Moyen-Orient — [[A_Grege_Traditions/Moyen_Orientale/periode|page de tradition]] |
+| `A_Grege_Traditions/Prescolombienne/` | Philosophie précolombienne — [[A_Grege_Traditions/Prescolombienne/periode|page de tradition]] |
+| `B_Disciplines/Epistemologie/` | Epistemologie — [[B_Disciplines/Epistemologie/Epistemologie|fiche]] |
+| `B_Disciplines/Esthetique/` | Esthetique — [[B_Disciplines/Esthetique/Esthetique|fiche]] |
+| `B_Disciplines/Ethique/` | Ethique — [[B_Disciplines/Ethique/Ethique|fiche]] |
+| `B_Disciplines/Existentialisme/` | Existentialisme — [[B_Disciplines/Existentialisme/Existentialisme|fiche]] |
+| `B_Disciplines/Litterature/` | Litterature — [[B_Disciplines/Litterature/Litterature|fiche]] |
+| `B_Disciplines/Logique/` | Logique — [[B_Disciplines/Logique/Logique|fiche]] |
+| `B_Disciplines/Metaphysique/` | Metaphysique — [[B_Disciplines/Metaphysique/Metaphysique|fiche]] |
+| `B_Disciplines/Ontologie/` | Ontologie — [[B_Disciplines/Ontologie/Ontologie|fiche]] |
+| `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
+| `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
+| `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
+| `C_Philosophes/` | 137 fiches de penseur |
+| `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
+| `D_Oeuvres/` | 75 œuvres |
+| `E_Concepts/` | 101 concepts |
+
+## Les sept périodes
+
+### Antiquité — `01_Antiquite/`
+
+Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] · [[01_Antiquite/Neoplatonisme/periode|Neoplatonisme]] · [[01_Antiquite/Socrate_Platon_Aristote/periode|Socrate Platon Aristote]]
+
+- [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
+- [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Macédoine)
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin 
+- [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
+- [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
+- [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (Grèce)
+- [[C_Philosophes/Heraclite|Héraclite d'Éphèse]] — Naissance : vers 535 av. J.-C., Éphèse (Ionie)
+- [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
+- [[C_Philosophes/Platon|Platon]] — Naissance : vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère)
+- [[C_Philosophes/Plotin|Plotin]] — Naissance : v. 204–205, à Lycopolis (Égypte)
+- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
+- [[C_Philosophes/Socrate|Socrate]] — Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, chacun avec son angle :
+- [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
+- [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
+- [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — pourpre (la teinture de luxe). Selon la tradition rapportée par Diogène Laërce (VII.3), il amenait
+
+### Moyen Âge — `02_Moyen_Age/`
+
+Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]]
+
+- [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
+- [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Anselme est le père de la scolastique …au sens fort : il fonde la pratique de la fides quaerens intellectum, c
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin 
+- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Ockham est le destructeur …de la synthèse scolastique mais aussi le père …de la philosophie moderne. Son nomin
+- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Thomas d'Aquin incarne la synthèse la plus aboutie entre la raison philosophique aristotélicienne et la foi ch
+
+### Renaissance — `03_Renaissance/`
+
+Courants : [[03_Renaissance/Humanisme/Humanisme|Humanisme]] · [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]] · [[03_Renaissance/Science/Science|Science]]
+
+- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Érasme est le plus grand lettré de son siècle (le prince des humanistes …selon ses contemporains). Voltaire le
+- [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Galilée est l'inventeur de la science moderne au sens strict : observation, expérience, mathématisation. Il es
+- [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Bruno est le martyr de la liberté de pensée. Brûlé vif, il incarne l'indépendance philosophique absolue. Il a 
+- [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Machiavel est le penseur le plus mal lu de l'histoire de la philosophie. Le machiavélisme … est une invention 
+- [[C_Philosophes/Marsile_Ficin|Marsile Ficin (Marsilio Ficino)]] — Ficin est le grand passeur : sans lui, Platon serait resté un auteur mal lu à travers le Timée latin de Chalci
+- [[C_Philosophes/Montaigne|Michel de Montaigne]] — Montaigne est le père de l'essai moderne (le mot est de lui, du latin exagium, peser …). L'Essai est le genre 
+- [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Nicolas de Cues est l'une des figures les plus importantes et les moins connues de la philosophie. C'est un pe
+- [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole (Giovanni Pico della Mirandola)]] — Le Discours sur la dignité de l'homme est l'un des textes fondateurs de la Renaissance, considéré comme son ma
+- [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — L'Utopia est l'un des grands livres fondateurs de la philosophie politique moderne : elle invente le genre uto
+
+### Modernité — `04_Modernite/`
+
+Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumieres/Lumieres|Lumieres]] · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
+
+- [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Condillac est le grand pédagogue des Lumières : son Cours d'études pour l'instruction du Prince de Parme (24 v
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — D'Alembert est le Newton français. Ses travaux en mécanique, hydrodynamique, astronomie sont des sommets de la
+- [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (château de Joué-lès-Tours)
+- [[C_Philosophes/Diderot|Denis Diderot]] — Diderot est le penseur central de l'Encyclopédie et l'un des philosophes les plus complets du XVIIIe siècle. I
+- [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 1685, Irishtown (comté de Kilkenny, Irlande)
+- [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Helvétius est le scandale des Lumières. De l'Esprit déclenche :
+- [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse)
+- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Rousseau est la figure des Lumières qui se retourne contre les Lumières. Il partage avec Voltaire et Diderot l
+- [[C_Philosophes/John_Locke|John Locke]] — Naissance : 1632, Wrington (Angleterre)
+- [[C_Philosophes/Kant|Immanuel Kant]] — Naissance : 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
+- [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Leibniz est le plus grand intellectuel de son siècle (avec Newton). Il a fondé (ou co-fondé) :
+- [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Malebranche est le plus grand métaphysicien du Grand Siècle (après Descartes). Sa Recherche de la vérité est l
+- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Montesquieu est le fondateur de la science politique moderne. Avant lui, la politique était théologique (Thoma
+- [[C_Philosophes/Pascal|Blaise Pascal]] — Pascal est l'unique génie universel français : mathématicien de génie (calcul des probabilités, calcul infinit
+- [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
+- [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
+- [[C_Philosophes/Vico|Giambattista Vico]] — Vico est le plus grand philosophe italien entre Galilée et Croce, et l'un des plus originaux du XVIIIe siècle.
+- [[C_Philosophes/Voltaire|Voltaire (François-Marie Arouet, dit Voltaire)]] — Voltaire est la figure centrale des Lumières françaises. Il est tout à la fois :
+
+### XIXᵉ siècle — `05_XIXe_Siecle/`
+
+Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[05_XIXe_Siecle/Idealisme/Idealisme|Idealisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]] · [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme]]
+
+- [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris (9e arrondissement). Père polonais d'origine juive, Michał Bergson, composi
+- [[C_Philosophes/Brentano|Franz Brentano]] — Brentano est le chaînon manquant entre la philosophie classique (Aristote, Thomas) et la phénoménologie (Husse
+- [[C_Philosophes/Charles_Fourier|Charles Fourier]] — Naissance : 7 avril 1772, Besançon
+- [[C_Philosophes/Charles_Renouvier|Charles Renouvier]] — Naissance : 1er janvier 1815, Montpellier (France)
+- [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
+- [[C_Philosophes/Comte|Auguste Comte]] — Comte est le fondateur de la sociologie comme science. Le mot sociologie …est de lui (1838). Il faut noter que
+- [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
+- [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Feuerbach est l'un des pères du matérialisme du XIXe siècle. C'est l'intermédiaire décisif entre l'idéalisme h
+- [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Fichte est l'un des trois grands idéalistes allemands (avec Schelling et Hegel), mais il est souvent le moins 
+- [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Engels reste le systématisateur du couple Marx-Engels : sa clarté pédagogique, son ouverture aux sciences natu
+- [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Hegel est le plus grand philosophe systématique de la modernité. Il a tenté de penser tout : la logique, la na
+- [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
+- [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre)
+- [[C_Philosophes/Karl_Marx|Karl Marx]] — Le matérialisme historique de Marx reste l'une des tentatives les plus ambitieuses pour penser ensemble économ
+- [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
+- [[C_Philosophes/Mikhail_Bakunin|Mikhail Bakounine]] — Naissance : 30 mai 1814 (19 mai au calendrier julien), Prutnevo (gouvernement de Tver, Russie)
+- [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Proudhon est l'un des pères de l'anarchisme et du socialisme libertaire. Sa formule la propriété, c'est le vol
+- [[C_Philosophes/Robert_Owen|Robert Owen]] — Owen est le prototype du capitaliste philanthrope converti au socialisme. Son originalité n'est pas théorique 
+- [[C_Philosophes/Saint_Simon|Claude-Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris
+- [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Schelling est le plus romantique des idéalistes allemands. C'est lui qui développe la philosophie de la nature
+- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Schopenhauer est le philosophe pessimiste par excellence, mais aussi l'un des premiers penseurs européens à pr
+- [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
+- [[C_Philosophes/Taine|Hippolyte Taine]] — Taine est l'un des pères de la critique littéraire moderne. Sa méthode (race-milieu-moment) a été enseignée da
+- [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
+- [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Tocqueville est le penseur politique le plus important du XIXe siècle français, et l'un des plus importants de
+- [[C_Philosophes/Vladimir_Soloviev|Vladimir Soloviev]] — Naissance : 28 janvier 1853, Moscou (Russie)
+- [[C_Philosophes/William_James|William James]] — Naissance : 11 janvier 1842, New York (États-Unis)
+
+### XXᵉ siècle — `06_Xxe_Siecle/`
+
+Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]] · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[06_Xxe_Siecle/Lacan/Lacan|Lacan]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phenomenologie]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie Analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du Langage]] · [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
+
+- [[C_Philosophes/Camus|Albert Camus]] — Camus ne se revendique pas comme philosophe académique : il est écrivain, journaliste, dramaturge et moraliste
+- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France)
+- [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : 18 juin 1929, Düsseldorf (Allemagne)
+- [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
+- [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
+- [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
+- [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906, Kaunas (Kovno, Lituanie)
+- [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Nantes (France)
+- [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
+- [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
+- [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
+- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 9 juin 1905, Paris
+- [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
+- [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Vienne (Autriche-Hongrie)
+
+### XXIᵉ siècle — contemporain — `07_Contemporain/`
+
+Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Politique]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et Critique]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA Transhumanisme]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
+
+- [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
+- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
+- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — 1 bis. Le différend (differend, 1983) — Un différend n'est pas un litige : dans un litige, les deux parties re
+- [[C_Philosophes/Judith_Butler|Judith Butler]] — Judith Butler est une philosophe politique au sens fort : sa théorie du genre n'est pas une simple description
+- [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
+- [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
+- [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — braquage qu'il assume comme expérience de la prolétarisation …. Étudie ensuite à l'ÉNS
+- [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
+- [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
+- [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
+
+Fiches de penseur sans rattachement explicite à une page de période :
+
+- [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — y sert à 17 ans, aveuglé partiellement par le gaz), la montée des totalitarismes, puis la
+- [[C_Philosophes/Arthur_Rimbaud|Arthur Rimbaud]] — Naissance : 20 octobre 1854, Charleville-Mézières
+- [[C_Philosophes/Boutroux|Émile Boutroux]] — la IIIᵉ République qui cherche à concilier science et morale laïque
+- [[C_Philosophes/Buber|Martin Buber]] — Naissance : 8 février 1878, Vienne (Autriche-Hongrie)
+- [[C_Philosophes/Charles_Baudelaire|Charles Baudelaire]] — Naissance : 9 avril 1821, Paris
+- [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
+- [[C_Philosophes/Epictete|Épictète]] — Né vers 50 à Hiérapolis en Phrygie (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mi
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Bacon est rarement lu aujourd'hui comme un philosophe systématique au sens strict : son style est fragmentaire
+- [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
+- [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
+- [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
+- [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Guillaume Budé est le grand organisateur intellectuel de l’humanisme français, celui qui transforme l’amour de
+- [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
+- [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
+- [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
+- [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
+- [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
+- [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
+- [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Bretagne, France)
+- [[C_Philosophes/Julian_Huxley|Julian Huxley]] — décolonisation et la guerre froide ; l'eugénisme en vogue, puis discrédité après 1945
+- [[C_Philosophes/Jung|Carl Gustav Jung]] — Naissance : 26 juillet 1875, Kesswil (Suisse)
+- [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
+- [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
+- [[C_Philosophes/Lachelier|Jules Lachelier]] — République cherche une philosophie officielle capable de fonder la morale laïque sans
+- [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
+- [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Leonardo Bruni est le pont entre Pétrarque et Érasme : il prend l'humanisme naissant de Pétrarque (solitaire, 
+- [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Dordogne sous Napoléon, conseiller d'État, député) autant qu'un philosophe — ce qui
+- [[C_Philosophes/Marc_Aurele|Marc Aurèle]] — Né à Rome en 121, Marcus Annius Verus est adopté en 138 par Antonin le Pieux, sur la volonté d'Hadrien. Il mon
+- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Bostrom est le philosophe analytique du futur. Là où la tradition continentale a souvent regardé la technique 
+- [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
+- [[C_Philosophes/Paul_Verlaine|Paul Verlaine]] — Naissance : 30 mars 1844, Metz
+- [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Pétrarque est à la fois le dernier homme médiéval (il est chrétien sincère, parle d'Augustin, dialogue avec le
+- [[C_Philosophes/Pierre_de_la_Ramee|Pierre de la Ramée (Petrus Ramus)]] — Son enseignement connaît un succès immédiat auprès des étudiants : ses cours sont réputés clairs, méthodiques 
+- [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] — Pomponazzi est le philosophe du paradoxe renaissant : profondément chrétien dans sa foi, il pousse la raison a
+- [[C_Philosophes/Proust|Marcel Proust]] — Naissance : 10 juillet 1871, Auteuil (Paris)
+- [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Ravaisson est à la fois inspecteur général de l'Instruction publique et conservateur des
+- [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
+- [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
+- [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
+- [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
+- [[C_Philosophes/Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (France)
+- [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — métaphysique classique, puis qui vit la politisation de l'Université sous la
+- [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
+- [[C_Philosophes/Valla|Lorenzo Valla]] — Valla est l'un des ancêtres oubliés …de la critique moderne : sa démonstration de la fausseté de la Donation d
+- [[C_Philosophes/Victor_Cousin|Victor Cousin]] — l'homme de la Restauration libérale puis de la monarchie de Juillet — professeur,
+- [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
+
+## Les huit traditions
+
+### Philosophie africaine — `A_Grege_Traditions/Africaine/`
+
+- [[A_Grege_Traditions/Africaine/Mogobe_Ramose|Mogobe Ramose]] — Naissance : 1950, Afrique du Sud (Limpopo)
+
+### Philosophie chinoise — `A_Grege_Traditions/Chinoise/`
+
+- [[A_Grege_Traditions/Chinoise/Confucius|Confucius (Kong Fuzi)]] — Naissance : 551 av. J.-C., Zou (État de Lu, Chine)
+- [[A_Grege_Traditions/Chinoise/Han_Feizi|Han Fei (Han Feizi)]] — impitoyable entre États, besoin de méthodes de gouvernement efficaces
+- [[A_Grege_Traditions/Chinoise/Laozi|Laozi (Lao Tseu)]] — Naissance : VIe siècle av. J.-C. (dates incertaines, vers 604-531 av. J.-C.), Chu (Chine)
+
+### Philosophie hébraïque — `A_Grege_Traditions/Hebraique/`
+
+- [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide (Mūsā ibn Maymūn, 1138-1204)]] — Maïmonide est le point exact où la tradition hébraïque, la philosophie arabe et la scolastique
+- [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon d'Alexandrie (Philon d'Alexandrie, c. 20 av. J.-C. – c. 50 apr. J.-C.)]] — Philon est la charnière du dépôt : il montre qu 'une tradition peut recevoir la philosophie
+
+### Philosophie indienne — `A_Grege_Traditions/Indienne/`
+
+- [[A_Grege_Traditions/Indienne/Mahavira|Mahavira (Vardhamana)]] — (Bouddha, Upanishads) ; contestation de l'autorité védique et des sacrifices brahmaniques
+- [[A_Grege_Traditions/Indienne/Shankara|Shankara (Adi Shankaracharya)]] — floraison des écoles philosophiques (darshanas)
+- [[A_Grege_Traditions/Indienne/Siddhartha_Gautama|Siddhartha Gautama (Le Bouddha)]] — Naissance : vers 563 av. J.-C., Lumbini (actuel Népal, royaume des Sakya)
+
+### Philosophie islamique — `A_Grege_Traditions/Islamique/`
+
+- [[A_Grege_Traditions/Islamique/Ibn_Khaldoun|Ibn Khaldoun (ʿIbn Ḫaldūn, 1332-1406)]] — Ibn Khaldoun comble une absence notable : le corpus n 'avait aucune figure de philosophie
+
+### Philosophie japonaise — `A_Grege_Traditions/Japonaise/`
+
+- [[A_Grege_Traditions/Japonaise/Dogen|Dogen (道元禅師)]] — Naissance : 1200, Kyoto (Japon)
+- [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji Tetsuro (和辻哲郎)]] — Naissance : 1889, Himeji (préfecture de Hyogo, Japon)
+
+### Philosophie du Moyen-Orient — `A_Grege_Traditions/Moyen_Orientale/`
+
+- [[A_Grege_Traditions/Moyen_Orientale/Al-Ghazali|Al-Ghazali (Abu Hamid)]] — Naissance : 1058, Tus (Khorasan, Perse)
+- [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès (Ibn Rushd)]] — Naissance : 1126, Cordoue (Al-Andalus)
+- [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne (Ibn Sina)]] — travers les cours persanes. Écrit une œuvre colossale en arabe et en persan, de la médecine à la
+
+### Philosophie précolombienne — `A_Grege_Traditions/Prescolombienne/`
+
+- [[A_Grege_Traditions/Prescolombienne/Nezahualcoyotl|Nezahualcoyotl]] — Naissance : 1397, Texcoco (Empire aztèque)
+
+## Les onze disciplines
+
+### Epistemologie — `B_Disciplines/Epistemologie/`
+
+[[B_Disciplines/Epistemologie/Epistemologie|fiche de la discipline]]
+
+### Esthetique — `B_Disciplines/Esthetique/`
+
+[[B_Disciplines/Esthetique/Esthetique|fiche de la discipline]]
+
+### Ethique — `B_Disciplines/Ethique/`
+
+[[B_Disciplines/Ethique/Ethique|fiche de la discipline]]
+
+### Existentialisme — `B_Disciplines/Existentialisme/`
+
+[[B_Disciplines/Existentialisme/Existentialisme|fiche de la discipline]]
+
+### Litterature — `B_Disciplines/Litterature/`
+
+[[B_Disciplines/Litterature/Litterature|fiche de la discipline]]
+
+### Logique — `B_Disciplines/Logique/`
+
+[[B_Disciplines/Logique/Logique|fiche de la discipline]]
+
+### Metaphysique — `B_Disciplines/Metaphysique/`
+
+[[B_Disciplines/Metaphysique/Metaphysique|fiche de la discipline]]
+
+### Ontologie — `B_Disciplines/Ontologie/`
+
+[[B_Disciplines/Ontologie/Ontologie|fiche de la discipline]]
+
+### Phenomenologie — `B_Disciplines/Phenomenologie/`
+
+[[B_Disciplines/Phenomenologie/Phenomenologie|fiche de la discipline]]
+
+### Philosophie Politique — `B_Disciplines/Philosophie_Politique/`
+
+[[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche de la discipline]]
+
+### Philosophie de lEsprit — `B_Disciplines/Philosophie_de_lEsprit/`
+
+[[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche de la discipline]]
+
+## Les fiches de penseur
+
+137 fiches, classées alphabétiquement.
+
+- [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
+- [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — y sert à 17 ans, aveuglé partiellement par le gaz), la montée des totalitarismes, puis la
+- [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Anselme est le père de la scolastique …au sens fort : il fonde la pratique de la fides quaerens intellectum, c
+- [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
+- [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Macédoine)
+- [[C_Philosophes/Arthur_Rimbaud|Arthur Rimbaud]] — Naissance : 20 octobre 1854, Charleville-Mézières
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin 
+- [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris (9e arrondissement). Père polonais d'origine juive, Michał Bergson, composi
+- [[C_Philosophes/Boutroux|Émile Boutroux]] — la IIIᵉ République qui cherche à concilier science et morale laïque
+- [[C_Philosophes/Brentano|Franz Brentano]] — Brentano est le chaînon manquant entre la philosophie classique (Aristote, Thomas) et la phénoménologie (Husse
+- [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
+- [[C_Philosophes/Buber|Martin Buber]] — Naissance : 8 février 1878, Vienne (Autriche-Hongrie)
+- [[C_Philosophes/Camus|Albert Camus]] — Camus ne se revendique pas comme philosophe académique : il est écrivain, journaliste, dramaturge et moraliste
+- [[C_Philosophes/Charles_Baudelaire|Charles Baudelaire]] — Naissance : 9 avril 1821, Paris
+- [[C_Philosophes/Charles_Fourier|Charles Fourier]] — Naissance : 7 avril 1772, Besançon
+- [[C_Philosophes/Charles_Renouvier|Charles Renouvier]] — Naissance : 1er janvier 1815, Montpellier (France)
+- [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
+- [[C_Philosophes/Comte|Auguste Comte]] — Comte est le fondateur de la sociologie comme science. Le mot sociologie …est de lui (1838). Il faut noter que
+- [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Condillac est le grand pédagogue des Lumières : son Cours d'études pour l'instruction du Prince de Parme (24 v
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — D'Alembert est le Newton français. Ses travaux en mécanique, hydrodynamique, astronomie sont des sommets de la
+- [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (château de Joué-lès-Tours)
+- [[C_Philosophes/Diderot|Denis Diderot]] — Diderot est le penseur central de l'Encyclopédie et l'un des philosophes les plus complets du XVIIIe siècle. I
+- [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
+- [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
+- [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
+- [[C_Philosophes/Epictete|Épictète]] — Né vers 50 à Hiérapolis en Phrygie (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mi
+- [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (Grèce)
+- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Érasme est le plus grand lettré de son siècle (le prince des humanistes …selon ses contemporains). Voltaire le
+- [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
+- [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Feuerbach est l'un des pères du matérialisme du XIXe siècle. C'est l'intermédiaire décisif entre l'idéalisme h
+- [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Fichte est l'un des trois grands idéalistes allemands (avec Schelling et Hegel), mais il est souvent le moins 
+- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France)
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Bacon est rarement lu aujourd'hui comme un philosophe systématique au sens strict : son style est fragmentaire
+- [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
+- [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
+- [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Engels reste le systématisateur du couple Marx-Engels : sa clarté pédagogique, son ouverture aux sciences natu
+- [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Galilée est l'inventeur de la science moderne au sens strict : observation, expérience, mathématisation. Il es
+- [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 1685, Irishtown (comté de Kilkenny, Irlande)
+- [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
+- [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Bruno est le martyr de la liberté de pensée. Brûlé vif, il incarne l'indépendance philosophique absolue. Il a 
+- [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Guillaume Budé est le grand organisateur intellectuel de l’humanisme français, celui qui transforme l’amour de
+- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Ockham est le destructeur …de la synthèse scolastique mais aussi le père …de la philosophie moderne. Son nomin
+- [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
+- [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : 18 juin 1929, Düsseldorf (Allemagne)
+- [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
+- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
+- [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Hegel est le plus grand philosophe systématique de la modernité. Il a tenté de penser tout : la logique, la na
+- [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
+- [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Helvétius est le scandale des Lumières. De l'Esprit déclenche :
+- [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
+- [[C_Philosophes/Heraclite|Héraclite d'Éphèse]] — Naissance : vers 535 av. J.-C., Éphèse (Ionie)
+- [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
+- [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse)
+- [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
+- [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
+- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — 1 bis. Le différend (differend, 1983) — Un différend n'est pas un litige : dans un litige, les deux parties re
+- [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
+- [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
+- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Rousseau est la figure des Lumières qui se retourne contre les Lumières. Il partage avec Voltaire et Diderot l
+- [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
+- [[C_Philosophes/John_Locke|John Locke]] — Naissance : 1632, Wrington (Angleterre)
+- [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre)
+- [[C_Philosophes/Judith_Butler|Judith Butler]] — Judith Butler est une philosophe politique au sens fort : sa théorie du genre n'est pas une simple description
+- [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Bretagne, France)
+- [[C_Philosophes/Julian_Huxley|Julian Huxley]] — décolonisation et la guerre froide ; l'eugénisme en vogue, puis discrédité après 1945
+- [[C_Philosophes/Jung|Carl Gustav Jung]] — Naissance : 26 juillet 1875, Kesswil (Suisse)
+- [[C_Philosophes/Kant|Immanuel Kant]] — Naissance : 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
+- [[C_Philosophes/Karl_Marx|Karl Marx]] — Le matérialisme historique de Marx reste l'une des tentatives les plus ambitieuses pour penser ensemble économ
+- [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
+- [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
+- [[C_Philosophes/Lachelier|Jules Lachelier]] — République cherche une philosophie officielle capable de fonder la morale laïque sans
+- [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
+- [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Leibniz est le plus grand intellectuel de son siècle (avec Newton). Il a fondé (ou co-fondé) :
+- [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
+- [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Leonardo Bruni est le pont entre Pétrarque et Érasme : il prend l'humanisme naissant de Pétrarque (solitaire, 
+- [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906, Kaunas (Kovno, Lituanie)
+- [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Machiavel est le penseur le plus mal lu de l'histoire de la philosophie. Le machiavélisme … est une invention 
+- [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Dordogne sous Napoléon, conseiller d'État, député) autant qu'un philosophe — ce qui
+- [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Malebranche est le plus grand métaphysicien du Grand Siècle (après Descartes). Sa Recherche de la vérité est l
+- [[C_Philosophes/Marc_Aurele|Marc Aurèle]] — Né à Rome en 121, Marcus Annius Verus est adopté en 138 par Antonin le Pieux, sur la volonté d'Hadrien. Il mon
+- [[C_Philosophes/Marsile_Ficin|Marsile Ficin (Marsilio Ficino)]] — Ficin est le grand passeur : sans lui, Platon serait resté un auteur mal lu à travers le Timée latin de Chalci
+- [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Nantes (France)
+- [[C_Philosophes/Mikhail_Bakunin|Mikhail Bakounine]] — Naissance : 30 mai 1814 (19 mai au calendrier julien), Prutnevo (gouvernement de Tver, Russie)
+- [[C_Philosophes/Montaigne|Michel de Montaigne]] — Montaigne est le père de l'essai moderne (le mot est de lui, du latin exagium, peser …). L'Essai est le genre 
+- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Montesquieu est le fondateur de la science politique moderne. Avant lui, la politique était théologique (Thoma
+- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Bostrom est le philosophe analytique du futur. Là où la tradition continentale a souvent regardé la technique 
+- [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Nicolas de Cues est l'une des figures les plus importantes et les moins connues de la philosophie. C'est un pe
+- [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
+- [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
+- [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
+- [[C_Philosophes/Pascal|Blaise Pascal]] — Pascal est l'unique génie universel français : mathématicien de génie (calcul des probabilités, calcul infinit
+- [[C_Philosophes/Paul_Verlaine|Paul Verlaine]] — Naissance : 30 mars 1844, Metz
+- [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Pétrarque est à la fois le dernier homme médiéval (il est chrétien sincère, parle d'Augustin, dialogue avec le
+- [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole (Giovanni Pico della Mirandola)]] — Le Discours sur la dignité de l'homme est l'un des textes fondateurs de la Renaissance, considéré comme son ma
+- [[C_Philosophes/Pierre_de_la_Ramee|Pierre de la Ramée (Petrus Ramus)]] — Son enseignement connaît un succès immédiat auprès des étudiants : ses cours sont réputés clairs, méthodiques 
+- [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] — Pomponazzi est le philosophe du paradoxe renaissant : profondément chrétien dans sa foi, il pousse la raison a
+- [[C_Philosophes/Platon|Platon]] — Naissance : vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère)
+- [[C_Philosophes/Plotin|Plotin]] — Naissance : v. 204–205, à Lycopolis (Égypte)
+- [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Proudhon est l'un des pères de l'anarchisme et du socialisme libertaire. Sa formule la propriété, c'est le vol
+- [[C_Philosophes/Proust|Marcel Proust]] — Naissance : 10 juillet 1871, Auteuil (Paris)
+- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
+- [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Ravaisson est à la fois inspecteur général de l'Instruction publique et conservateur des
+- [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
+- [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
+- [[C_Philosophes/Robert_Owen|Robert Owen]] — Owen est le prototype du capitaliste philanthrope converti au socialisme. Son originalité n'est pas théorique 
+- [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
+- [[C_Philosophes/Saint_Simon|Claude-Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris
+- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 9 juin 1905, Paris
+- [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Schelling est le plus romantique des idéalistes allemands. C'est lui qui développe la philosophie de la nature
+- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Schopenhauer est le philosophe pessimiste par excellence, mais aussi l'un des premiers penseurs européens à pr
+- [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
+- [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
+- [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
+- [[C_Philosophes/Socrate|Socrate]] — Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, chacun avec son angle :
+- [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
+- [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
+- [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
+- [[C_Philosophes/Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (France)
+- [[C_Philosophes/Taine|Hippolyte Taine]] — Taine est l'un des pères de la critique littéraire moderne. Sa méthode (race-milieu-moment) a été enseignée da
+- [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
+- [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — métaphysique classique, puis qui vit la politisation de l'Université sous la
+- [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
+- [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
+- [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — L'Utopia est l'un des grands livres fondateurs de la philosophie politique moderne : elle invente le genre uto
+- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Thomas d'Aquin incarne la synthèse la plus aboutie entre la raison philosophique aristotélicienne et la foi ch
+- [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
+- [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Tocqueville est le penseur politique le plus important du XIXe siècle français, et l'un des plus importants de
+- [[C_Philosophes/Valla|Lorenzo Valla]] — Valla est l'un des ancêtres oubliés …de la critique moderne : sa démonstration de la fausseté de la Donation d
+- [[C_Philosophes/Vico|Giambattista Vico]] — Vico est le plus grand philosophe italien entre Galilée et Croce, et l'un des plus originaux du XVIIIe siècle.
+- [[C_Philosophes/Victor_Cousin|Victor Cousin]] — l'homme de la Restauration libérale puis de la monarchie de Juillet — professeur,
+- [[C_Philosophes/Vladimir_Soloviev|Vladimir Soloviev]] — Naissance : 28 janvier 1853, Moscou (Russie)
+- [[C_Philosophes/Voltaire|Voltaire (François-Marie Arouet, dit Voltaire)]] — Voltaire est la figure centrale des Lumières françaises. Il est tout à la fois :
+- [[C_Philosophes/William_James|William James]] — Naissance : 11 janvier 1842, New York (États-Unis)
+- [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Vienne (Autriche-Hongrie)
+- [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
+- [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — pourpre (la teinture de luxe). Selon la tradition rapportée par Diogène Laërce (VII.3), il amenait
+- [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
+
+## Les auteurs contemporains
+
+- [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
+- [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — braquage qu'il assume comme expérience de la prolétarisation …. Étudie ensuite à l'ÉNS
+- [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
+- [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
+- [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
+- [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
+
+## Les œuvres
+
+75 fiches d'œuvres, classées alphabétiquement.
+
+- [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
+- [[D_Oeuvres/Cantos_Nezahualcoyotl/Cantos_Nezahualcoyotl|Cantos de Nezahualcoyotl (les chants du roi-poète, XIVᵉ-XVIᵉ siècles)]] — Nezahualcoyotl (1402-1472), roi de Texcoco, est un souverain, un guerrier et un poète.
+- [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Le Canzonier (*Canzoniere*, 1348-1374)]] — Le Canzoniere est le recueil des poésies de Pétrarque, formé entre 1348 et 1374,
+- [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital (*Das Kapital*, 1867)]] — Comment fonctionne une économie capitaliste, et pourquoi produit-elle ses propres crises ?
+- [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation (Descartes, 1641)]] — Les Méditations métaphysiques paraissent en 1641, sans le nom de l'auteur sur la page de
+- [[D_Oeuvres/Concept_angoisse_Kierkegaard/Concept_angoisse_Kierkegaard|Le Concept de l'angoisse (*Begrebet Angest*, 1844)]] — L 'ouvrage est publié en 1844 sous le pseudonyme de Johannes Climacus, le nom d 'un
+- [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Les Confessions (*Confessiones*, 397-401)]] — Augustin, évêque d'Hippone (354-430), retrace sa conversion du manichéisme au christianisme dans
+- [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social (*Du contrat social*, 1762)]] — Écrit entre 1755 et 1762, l 'ouvrage paraît en juin 1762, au moment où Rousseau achève
+- [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive (*Cours de philosophie positive*, 1826-1832)]] — Les six volumes du Cours de philosophie positive paraissent entre 1826 et 1832. La question
+- [[D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant|La Critique de la faculté de juger (*Kritik der Urteilskraft*, 1790)]] — Entre la nature (objets de la Critique de la raison pure) et la liberté (objets de la Critique
+- [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|La Critique de la Raison pure (*Kritik der reinen Vernunft*, 1781 / 2e éd. 1787)]] — La Critique de la raison pure paraît en 1781, dans une Allemagne où la métaphysique de Leibniz et Wolff règne 
+- [[D_Oeuvres/Criton_Platon/Criton_Platon|Le Criton (Platon, ~390 av. J.-C.)]] — Le Criton est le dialogue qui suit l'Apologie : à quelques jours de l'exécution, les amis
+- [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener, 1948)]] — La rétroaction (feedback) — Un système compare son effet à une consigne et corrige son action : la boucle est 
+- [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme (*Peri psychês*, ~350 av. J.-C.)]] — sur le vivant …, car le grec psychê désigne aussi la vie. Le texte est composé de trois
+- [[D_Oeuvres/De_dignitate_hominis_Pico/De_dignitate_hominis_Pico|De la dignité de l'homme (*De la dignitate hominis*, 1486)]] — Le discours est prononcé en 1486 à l 'Académie de Florence, et il est publié
+- [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature (*Ecology without Nature: Rethinking Environmental Aesthetics*, 1994)]] — Le livre paraît en 1994, dans un moment où l 'écologie politique cherche ses
+- [[D_Oeuvres/Eloge_Folie_Erasme/Eloge_Folie_Erasme|Éloge de la folie (*Moriae Encomium*, 1509/1511)]] — Le texte est écrit en 1509, publié en 1511, et dedicated à Thomas More, dont
+- [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire (*Empire*, 2000)]] — En 2000, au moment de la mondialisation triomphante et juste avant le 11 septembre, Hardt et Negri publient le
+- [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie (Diderot et d'Alembert, 1751-1772)]] — L'Encyclopédie est le grand ouvrage collectif des Lumières : 28 volumes de texte et
+- [[D_Oeuvres/Entretains_Epictete/Entretains_Epictete|Les Entretiens d'Épictète]] — Ce que nous appelons l'œuvre d'Épictète est un reportage : Arrien, disciple d'Épictète lui-même et de Musonius
+- [[D_Oeuvres/Espace_public_Habermas/Espace_public_Habermas|L'Espace public (*Strukturwandel der Öffentlichkeit*, 1962)]] — L 'ouvrage paraît en 1962, à la suite d 'une thèse soutenue en 1955, et il porte un
+- [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|L'Enquête sur l'entendement humain (*An Enquiry Concerning Human Understanding*, 1748)]] — Le Traité de la nature humaine (1739-1740) était, selon Hume lui-même, tombé mort-né de la presse …. En 1748, 
+- [[D_Oeuvres/Essai_entendement_Locke/Essai_entendement_Locke|Essai sur l'entendement humain (*An Essay Concerning Human Understanding*, 1689)]] — L 'essai paraît en 1689 et fut pendant vingt ans le grand livre de l 'é|Empirisme anglais.
+- [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Les Essais (Michel de Montaigne, 1580-1588)]] — Les Essais sont le livre le plus personnel de la Renaissance : Montaigne y écrit sur tout —
+- [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque (*Ethica Nicomachea*, ~350 av. J.-C.)]] — Qu'est-ce que le bonheur, et comment le vivre ? Aristote enseigne au Lycée une éthique du
+- [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|L'Éthique (*Ethica ordine geometrica demonstrata*, 1677)]] — Publiée après la mort de Spinoza en 1677, l'Éthique est écrite selon l'ordre géométrique : définitions, axiome
+- [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps (*Sein und Zeit*, 1927)]] — Publié en 1927 dans le Jahrbuch für Philosophie und phänomenologische Forschung de Husserl, Sein und Zeit est 
+- [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant (Sartre, 1943)]] — Publié en 1943, sous l'Occupation, L'Être et le Néant. Phénoménologie d'un essai ontologique
+- [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble (*Gender Trouble: Feminism and the Subversion of Identity*, 1990)]] — L 'essai paraît en 1990, dans un contexte où le féminisme américain se heurte à la
+- [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|La Généalogie de la morale (*Zur Genealogie der Moral*, 1887)]] — Publiée en 1887, après Par-delà bien et mal (1886), la Généalogie est un texte polémique (Streitschrift) en tr
+- [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Principe de toute la science (*Grundlage der gesamten Wissenschaftslehre*, 1794)]] — L 'ouvrage est écrit en 1794, à l 'époque de la Révolution française, et
+- [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices pour une phénoménologie pure (*Ideen zu einer reinen Phänomenologie*, 1913)]] — Les Idées directrices paraissent en 1913, dans une Allemagne où la psychologie
+- [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion (Freud, 1927)]] — Publié en 1927, à Vienne, Die Zukunft einer Illusion (L'Avenir d'une illusion) est le premier
+- [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne (*La Condition postmoderne: rapport sur le savoir*, 1979)]] — Commandé par le Conseil des universités du Québec, ce bref essai diagnostique la crise du savoir à la fin du X
+- [[D_Oeuvres/La_Societe_du_spectacle_Debord/La_Societe_du_spectacle_Debord|La Société du spectacle (Guy Debord, 1967)]] — Paris, années 1960 : société de consommation, publicité de masse, télévision,
+- [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend (*Le Différend*, 1983)]] — Après La Condition postmoderne (1979), Lyotard cherche à fonder philosophiquement le politique une fois les gr
+- [[D_Oeuvres/Les_Fleurs_du_mal_Baudelaire/Les_Fleurs_du_mal_Baudelaire|Les Fleurs du mal (*Les Fleurs du mal*, 1857)]] — Le recueil paraît en 1857, un an après la mort de Baudelaire, et undergo un
+- [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée (*Letter to Menoeceus*, vers 300 av. J.-C.)]] — La lettre est l 'exposé le plus lisible de la morale epicurienne : un petit traité
+- [[D_Oeuvres/Lettres_a_Lucilius_Seneque/Lettres_a_Lucilius_Seneque|Les Lettres à Lucilius]] — Entre 63 et 65, Sénèque écrit à Lucilius Junculus Bassus, un ami de province, des lettres Syria composées sur 
+- [[D_Oeuvres/Lettres_philosophiques_Voltaire/Lettres_philosophiques_Voltaire|Lettres philosophiques (*Lettres philosophiques*, 1733-1735)]] — Le recueil paraît en 1733-1735, sous le nom de M. le docteur Ralph …, et
+- [[D_Oeuvres/Leviathan_Hobbes/Leviathan_Hobbes|Léviathan (*Leviathan, or the Matter, Forme, and Power of a Commonwealth*, 1651)]] — Publié en 1651, dans les années de la guerre civile anglaise, le Léviathan répond à une
+- [[D_Oeuvres/Logica_Ingredientibus_Abelard/Logica_Ingredientibus_Abelard|Logica « Ingredientibus » (*Logica ingredientibus*, vers 1020)]] — L 'ouvrage est le premier traité de logique formelle du Moyen Âge, et il
+- [[D_Oeuvres/Manuel_d_Epictete/Manuel_d_Epictete|Le Manuel (Enchiridion) d'Épictète]] — Épictète n'écrit rien : il enseigne à Nicopolis, et c'est Arrien, son disciple, qui met ses paroles par écrit.
+- [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire (Bergson, 1896)]] — Publié en 1896, Matière et mémoire. Essai sur la relation du corps à l'esprit affronte le problème classique d
+- [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques (*Meditationes de prima philosophia*, 1641)]] — Publiées en latin à Paris en 1641, puis en français (traduction du duc de Luynes, revue par Descartes) en 1647
+- [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|La Métaphysique (*Ta Meta*, ~340-320 av. J.-C.)]] — La Métaphysique est le recueil qui porte, depuis Andronicus de Rhodes (Iᵉʳ s. av. J.-C.), le
+- [[D_Oeuvres/Modernite_liquide_Bauman/Modernite_liquide_Bauman|Modernité liquide (*Liquid Modernity*, 2000)]] — Au tournant des années 2000, Bauman prolonge son diagnostic sur la mondialisation (Globalization, 1998) et sur
+- [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|La Monadologie (*Monadologia*, 1714)]] — Le texte est publié en 1714, à titre posthume, comme un article de revue tiré des
+- [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation (*Die Welt als Wille und Vorstellung*, 1818)]] — La première édition paraît en 1818, en quatre volumes, et l 'ouvrage est augmenté
+- [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les choses (*Les mots et les choses*, 1966)]] — L 'ouvrage ouvre, en 1966, la période archéologique de Foucault. Il part d 'un constat
+- [[D_Oeuvres/Organon_Aristote/Organon_Aristote|L'Organon (*Organon*, ~340 av. J.-C.)]] — L'Organon (instrument …) n'est pas un traité unique d'Aristote : c'est le nom donné par ses éditeurs, probable
+- [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Les Pensées de Marc Aurèle]] — Entre 170 et 180, au milieu des guerres du Danube et des épidémies, l'empereur Marc Aurèle écrit pour lui-même
+- [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|Les Pensées (*Pensées*, 1670-1678)]] — Les Pensées sont l 'œuvre inachevée d 'un Blaise Pascal qui meurt en 1662. Le titre
+- [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l'esprit (*Phänomenologie des Geistes*, 1807)]] — Publiée à Heidelberg en 1807, la Phénoménologie est le premier livre de Hegel. Il s'agit de
+- [[D_Oeuvres/Phenomenologie_perception_Merleau_Ponty/Phenomenologie_perception_Merleau_Ponty|Phénoménologie de la perception (*Phénoménologie de la perception*, 1945)]] — L 'ouvrage est la thèse qu 'Merleau-Ponty présente à Paris en 1945, et il
+- [[D_Oeuvres/Physique_Aristote/Physique_Aristote|Physique (*Peri physeos*, vers 350 av. J.-C.)]] — Le traité fait partie des textes qui fondent la science occidentale. Il s 'adresse
+- [[D_Oeuvres/Politique_Aristote/Politique_Aristote|La Politique (*Politikè*, vers 335 av. J.-C.)]] — L 'ouvrage est le dernier des traités d 'Aristote, et le plus novateur : il
+- [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince (*Il Principe*, 1513)]] — Le texte est écrit en 1513, dans l 'entourage de César Borgia, et publié seulement en
+- [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique (*Die Frage nach der Technik*, 1953)]] — La conférence est donnée en 1953 à l 'Académie des sciences de Hambourg, et
+- [[D_Oeuvres/Republique_Platon/Republique_Platon|La République (*Politeia*, v. 380-375 av. J.-C.)]] — Écrit après la défaite d'Athènes dans la guerre du Péloponnèse (404) et le procès de Socrate (399), La Républi
+- [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action (*Science in Action*, 1987)]] — L 'ouvrage paraît en anglais en 1987, et en français en 2005. Il est le résultat
+- [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe (Beauvoir, 1949)]] — Publié en 1949, Le Deuxième Sexe affronte une question que la philosophie avait laissée en
+- [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation (*Simulacres et Simulation*, 1981)]] — Publié en 1981, après La Société de consommation (1970) et Pour une critique de l'économie politique du signe 
+- [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|La Structure des révolutions scientifiques (*The Structure of Scientific Revolutions*, 1962)]] — Comment progresse la science ? L'empirisme logique (Carnap, Popper) répondait : par
+- [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|La Somme théologique (*Summa Theologiae*, 1265-1274)]] — Comment concilier la foi chrétienne et la raison aristotélicienne, alors que la Physique et
+- [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence (*Superintelligence: Paths, Dangers, Strategies*, 2014)]] — L 'ouvrage est écrit à la demande de la fondation Methuselah, qui cherchait un
+- [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir (*Surveiller et punir*, 1975)]] — L 'ouvrage paraît en 1975, et il est le premier livre de Foucault à appliquer
+- [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|Technique et temps (Simondon, 1958)]] — (1952-1955, publié en fragments à partir de 1958). Il y ouvre un chantier que la philosophie
+- [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice (*A Theory of Justice*, 1971)]] — L 'ouvrage paraît en 1971 et se présente comme une réponse à l 'utilitarisme, dont il
+- [[D_Oeuvres/Totalite_et_Infini_Levinas/Totalite_et_Infini_Levinas|Totalité et Infini (*Totalité et Infini*, 1961)]] — Publié en 1961, l 'ouvrage répond à une accusation précise : la philosophie occidentale
+- [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractacus logico-philosophicus (*Tractatus Logico-Philosophicus*, 1921/1922)]] — Le Tractatus paraît en allemand en 1921, avec une préface de Bertrand Russell, puis en
+- [[D_Oeuvres/Un_coup_de_des_Mallarme/Un_coup_de_des_Mallarme|Un coup de dés jamais n'abolira le hasard (*Un coup de dés jamais n'abolira le hasard*, 1897)]] — Le cahier est publié à la mort de Mallarmé, en 1897, et il est à la fois une œuvre
+- [[D_Oeuvres/Une_saison_en_enfer_Rimbaud/Une_saison_en_enfer_Rimbaud|Une saison en enfer (*Une saison en enfer*, 1871-1872)]] — Le booklet est écrit en 1871-1872, au moment où Rimbaud, à dix-sept ans, vit
+- [[D_Oeuvres/Utilitarisme_Mill/Utilitarisme_Mill|L'Utilitarisme (*Utilitarianism*, 1861)]] — L 'essai paraît en 1861, dans la revue Fraser's Magazine, et répond à une objection
+- [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie (*Utopia*, 1516)]] — Le livre paraît en 1516, après la découverte de l 'Amérique et l 'expédition de
+
+## Les concepts
+
+101 fiches de concepts, classées alphabétiquement.
+
+- [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
+- [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
+- [[E_Concepts/Alterite/Alterite|L'Altérité (concept)]] — L'altérité est la radicalité de l'autre : le fait qu'il ne soit pas un objet de ma
+- [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle (concept)]] — L'inquiétude existentielle est presque toujours nommée. Elle prend la forme d'un objet précis : la mort à crai
+- [[E_Concepts/Angoissee/Angoissee|L'angoisse (concept)]] — L'angoisse (angst, angoisse) naît lorsque ce devant quoi j'étais en sécurité se révèle
+- [[E_Concepts/Anthropocene/Anthropocene|L'anthropocène (concept)]] — La proposition de l'anthropocène n'est pas une description mais une délimitation : elle
+- [[E_Concepts/Apeiron/Apeiron|L'apeiron (concept)]] — Sa réponse à la question de l'[[E_Concepts/Arche/Arche|archè]] rompt avec ses prédécesseurs : le principe n'es
+- [[E_Concepts/Arche/Arche|L'archè (concept)]] — Cette triple unité est le premier geste de la philosophie : chercher ce qui est premier, c'est chercher d'un m
+- [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique (concept)]] — L'argument ontologique est un argument a priori en faveur de l'existence de Dieu, formulé pour
+- [[E_Concepts/Augustinisme/Augustinisme|Augustinisme (concept)]] — L'augustinisme désigne le courant philosophique et théologique issu de la pensée d'Augustin
+- [[E_Concepts/Authenticite/Authenticite|L'authenticité (concept)]] — L'authenticité (Eigentlichkeit) est le mode d'existence où chacun assume ce qui lui est
+- [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté / Esthétique (concept)]] — L'esthétique (du grec aisthēsis, sensation) est la philosophie du beau et de l'expérience sensible. La questio
+- [[E_Concepts/Bien/Bien|Le Bien (concept)]] — Le Bien est le principe suprême, source de l'être et de la connaissance. Il se décline en plusieurs acceptions
+- [[E_Concepts/Causalite/Causalite|La Causalité (concept)]] — La causalité est le principe selon lequel tout effet a une cause. Mais ce principe est-il universel ? Hume met
+- [[E_Concepts/Communs/Communs|Les communs (concept)]] — La distinction est technique et décisive : un bien public est non rival et non excluif (la
+- [[E_Concepts/Connaissance/Connaissance|La connaissance (concept)]] — La connaissance est le rapport entre un sujet cognitif et un objet connu. Elle se décline en plusieurs formes 
+- [[E_Concepts/Conscience/Conscience|La Conscience (concept)]] — La conscience est ce par quoi quelque chose apparaît …à quelqu'un. Mais qu'est-ce que cet apparaître …? Pour D
+- [[E_Concepts/Correspondance/Correspondance|Correspondance (concept)]] — Il est des rapports secrets entre le ciel et la terre, entre… Baudelaire postule une unité profonde du monde o
+- [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das absolute Ich (concept)]] — Le das absolute Ich (le Moi absolu) est la pierre angulaire de la philosophie de Fichte : le point
+- [[E_Concepts/Determinisme/Determinisme|Le Déterminisme (concept)]] — Le déterminisme affirme que chaque événement, y compris les actions humaines, est la conséquence nécessaire de
+- [[E_Concepts/Dialectique/Dialectique|La dialectique (concept)]] — Position, négation, dépassement : la pensée et le réel avancent par la contradiction,
+- [[E_Concepts/Differend/Differend|Le différend (concept)]] — Lyotard distingue plusieurs genres de discours — le cognitif (dire ce qui est), le
+- [[E_Concepts/Dignite_Homme/Dignite_Homme|La dignité de l'homme (concept)]] — La dignité de l'homme est l'idée que l'homme possède une valeur propre et inaliénable — non
+- [[E_Concepts/Duree/Duree|La durée (concept)]] — La durée est, chez [[C_Philosophes/Bergson|Bergson]], le temps de la conscience : une multiplicité qualitative
+- [[E_Concepts/Elan_vital/Elan_vital|L'élan vital (concept)]] — L'élan vital (élan vital) est le nom que [[C_Philosophes/Bergson|Bergson]] donne, dans L'Évolution créatrice (
+- [[E_Concepts/Epoche/Epoche|L'épochè (concept)]] — L'épochè (ἐποχή, suspension …) est l'opération par laquelle le phénoménologue suspend sa
+- [[E_Concepts/Espace/Espace|L'Espace (concept)]] — L'espace n'est pas un contenant vide. Il est structuré, social, vécu. Selon Lefebvre, l'espace est un produit 
+- [[E_Concepts/Ethique/Ethique|L'Éthique (concept)]] — L'éthique est la réflexion sur les normes morales, les valeurs, et les principes qui guident l'action humaine.
+- [[E_Concepts/Etre/Etre|L'Être (concept)]] — L'être est la question première de la métaphysique : qu'est-ce que être …? Aristote note
+- [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia (concept)]] — L'eudaimonia (εὐδαιμονία), souvent traduite par bonheur …ou floraison …, désigne chez
+- [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen_de_vie (concept)]] — L'examen de vie est le principe socratique de l'Apologie : une vie sans examen ne vaut pas la peine d'être véc
+- [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum (concept)]] — scolastique selon lequel la foi précède et dépasse la raison, sans que la raison vienne la fonder
+- [[E_Concepts/Forme/Forme|La Forme (concept)]] — La forme est ce qui donne structure, identité et intelligibilité à quelque chose. Dans l'architecture aristoté
+- [[E_Concepts/Heteronormativite/Heteronormativite|L'hétéronormativité (concept)]] — La notion d'hétéronormativité a précisément l'avantage de nommer une norme et non un fait
+- [[E_Concepts/Histoire/Histoire|L'histoire (concept)]] — L'histoire comme processus intelligible (et non chronique) : a-t-elle un sens, un moteur, une fin ?
+- [[E_Concepts/Hyperobjet/Hyperobjet|L'hyperobjet (concept)]] — Un hyperobjet est une entité si massivement distribuée dans le temps et l'espace qu'elle dépasse la perception
+- [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idéalisme subjectif (concept)]] — L'idéalisme subjectif est l'école philosophique selon laquelle toute la réalité est comprise comme
+- [[E_Concepts/Idee/Idee|L'Idée (concept)]] — L'Idée (Greek eidos, idea) est la forme universelle, immuable, qui sous-tend les choses contingentes. Selon Pl
+- [[E_Concepts/Idee_innee/Idee_innee|L'idée innée (concept)]] — L'idée innée est une idée que l'esprit posséderait indépendamment de l'expérience : Dieu,
+- [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance_socratique (concept)]] — L'ignorance socratique pose que la vraie sagesse consiste à reconnaître sa propre ignorance, résumé par la cél
+- [[E_Concepts/Inconscient/Inconscient|L'Inconscient (concept)]] — L'inconscient n'est pas le non-pensé …au sens simple — c'est une instance active, structurée, qui influence no
+- [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme_moral (concept)]] — L'intellectualisme moral est la thèse socratique selon laquelle la vertu est connaissance. Personne ne fait le
+- [[E_Concepts/Intentionnalite/Intentionnalite|L'intentionnalité (concept)]] — L'intentionnalité est la propriété de la conscience de toujours viser un objet : percevoir,
+- [[E_Concepts/Intersectionnalite/Intersectionnalite|L'intersectionnalité (concept)]] — Le terme est dû à Kimberlé Crenshaw, dans deux articles de 1989 et 1991, où il désigne
+- [[E_Concepts/Intuition/Intuition|L'intuition (concept)]] — Chez [[C_Philosophes/Bergson|Bergson]], l'intuition est une méthode, non un sentiment ni une faculté mystique 
+- [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu (concept)]] — Le juste milieu (mésotès) définit la vertu morale chez Aristote comme un  milieu entre deux
+- [[E_Concepts/Justice/Justice|La justice (concept)]] — La justice est le principe qui organise l'attribution des biens, droits et devoirs dans une communauté. Elle s
+- [[E_Concepts/Langage/Langage|Le langage (concept)]] — Le langage n'est plus, au XXe siècle, un simple véhicule de la pensée : il devient le
+- [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes (concept)]] — Pour connaître réellement un être, Aristote exige quatre réponses complémentaires : cause
+- [[E_Concepts/Liberte/Liberte|La liberté (concept)]] — La liberté est la capacité d'un être rationnel à se déterminer par lui-même, sans être déterminé par des cause
+- [[E_Concepts/Libre_arbitre/Libre_arbitre|Le Libre arbitre (concept)]] — Le libre arbitre est la puissance de choix qui distingue l'homme de la bête et de la machine. Mais cette liber
+- [[E_Concepts/Maieutique/Maieutique|Maieutique (concept)]] — La maïeutique est la méthode de Socrate qui se présente comme accoucheur d'âmes …: il ne transmet aucun savoir
+- [[E_Concepts/Matiere/Matiere|La Matière (concept)]] — La matière est ce qui reçoit la forme. Mais qu'est-ce que cette "réceptivité" ? Pour les matérialistes, la mat
+- [[E_Concepts/Memoire/Memoire|La Mémoire (concept)]] — La mémoire n'est pas un stockage passif. Elle est active, sélective, et toujours interprétative. Bergson disti
+- [[E_Concepts/Metarecit/Metarecit|Le métarécit (concept)]] — Les métarécits ne sont pas des additions modernes : ils organisent toute la période — le progrès des Lumières 
+- [[E_Concepts/Methode/Methode|La méthode (concept)]] — La méthode est l'ensemble des règles qui ordonnent la recherche pour en garantir la rigueur :
+- [[E_Concepts/Milieu_associe/Milieu_associe|Le milieu associé (concept)]] — Le milieu associé est le concept par lequel [[C_Philosophes/Simondon|Simondon]] (L'Individuation, 1958) refuse
+- [[E_Concepts/Modernite_liquide/Modernite_liquide|La modernité liquide (concept)]] — La métaphore n'est pas décorative : elle est le test du concept. Le solide a une forme
+- [[E_Concepts/Mort/Mort|La Mort (concept)]] — La mort n'est pas simplement un événement biologique. C'est une catégorie philosophique qui structure notre ex
+- [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur_immobile (concept)]] — Le moteur immobile est le premier principe de tout mouvement, exposé par Aristote dans la Métaphysique (livre 
+- [[E_Concepts/Musique/Musique|Musique (concept)]] — Pour Verlaine et les symbolistes, la musique est l'idéal poétique : elle exprime sans concept, directement dan
+- [[E_Concepts/Mystere/Mystere|Mystère (concept)]] — Le mystère n'est pas une ignorance provisoire, mais une structure fondamentale de l'existence. Dans le symboli
+- [[E_Concepts/Nature/Nature|La nature (concept)]] — (φύσις) — ce qui s'éveille de soi-même, le jaillissement, le devenir interne des choses —
+- [[E_Concepts/Neant/Neant|Néant (concept)]] — Le néant n'est pas simplement rien …— c'est une catégorie philosophique qui structure la conscience et l'exist
+- [[E_Concepts/Nominalisme/Nominalisme|Nominalisme (concept)]] — Le nominalisme est la doctrine médiévale selon laquelle les universaux — genres et espèces — n'ont
+- [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience (concept)]] — L'obéissance à la conscience est le principe selon lequel il faut suivre les impératifs de sa conscience et le
+- [[E_Concepts/Observation/Observation|L'observation (concept)]] — L'observation est la saisie attentive et méthodique des phénomènes, telle que la science
+- [[E_Concepts/Performativite/Performativite|La performativité (concept)]] — Le déplacement est double. D'abord, Austin distingue l'acte locutionnaire (dire) de l'acte
+- [[E_Concepts/Pharmakon/Pharmakon|Le pharmakon (concept)]] — [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] (La pharmacie de Platon …, dans La Dissémination, 1972) lit le Phèdr
+- [[E_Concepts/Post-verite/Post-verite|La post-vérité (concept)]] — Ce que les études contemporaines décrivent comme mécanismes récurrents, sans que le concept les fonde : la rép
+- [[E_Concepts/Pouvoir/Pouvoir|Le pouvoir (concept)]] — Que signifie avoir du pouvoir …? Deux réponses structurent la philosophie politique :
+- [[E_Concepts/Progres/Progres|Le progrès (concept)]] — [[C_Philosophes/Comte\|Comte]] : la loi des trois états ; « le progrès pour but » (devise positiviste) ; inspi
+- [[E_Concepts/Psychopouvoir/Psychopouvoir|Le psychopouvoir (concept)]] — La généalogie du concept passe par trois étages :
+- [[E_Concepts/Question_socratique/Question_socratique|Question_socratique (concept)]] — Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+- [[E_Concepts/Raison/Raison|La raison (concept)]] — La raison est la faculté humaine de penser, juger et raisonner. Elle se décline en plusieurs acceptions :
+- [[E_Concepts/Raison_dEtat/Raison_dEtat|La raison d'État (concept)]] — La raison d'État (ragione di stato) désigne l'exigence de sauvegarde de l'État, qui peut
+- [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux (concept)]] — Le réalisme des universaux est la position métaphysique selon laquelle les universaux — genres et
+- [[E_Concepts/Refoulement/Refoulement|Le Refoulement (concept)]] — Le refoulement est le processus par lequel un contenu psychique (désir, trauma, pensée) est activement chassé 
+- [[E_Concepts/Responsabilite/Responsabilite|La Responsabilité (concept)]] — La responsabilité suppose la liberté : on n'est responsable que si l'on a pu choisir autrement. Mais jusqu'où 
+- [[E_Concepts/Reve/Reve|Le Rêve (concept)]] — Le rêve est l'activité psychique qui se produit pendant le sommeil. Pour Freud, c'est la voie royale vers l'in
+- [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaire (concept)]] — La satisfaction vicaire est la doctrine de la rédemption formulée par Anselme de Cantorbéry dans le
+- [[E_Concepts/Savoir/Savoir|Le Savoir (concept)]] — Le savoir n'est pas neutre. Il est toujours inscrit dans des relations de pouvoir, des dispositifs institution
+- [[E_Concepts/Scepticisme/Scepticisme|Le scepticisme (concept)]] — Le scepticisme est l'attitude qui suspend le jugement (epochè) faute de critère certain de
+- [[E_Concepts/Scolastique/Scolastique|Scolastique (concept)]] — La scolastique est le courant philosophico-théologique médiéval dont Anselme de Cantorbéry est
+- [[E_Concepts/Simulacre/Simulacre|Le simulacre (concept)]] — Le mot est platonicien : dans le Sophiste, l'image est divided en deux — l'icône, qui ressemble
+- [[E_Concepts/Socratisme/Socratisme|Socratisme (concept)]] — Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+- [[E_Concepts/Souverainete/Souverainete|La souveraineté (concept)]] — La souveraineté est le pouvoir suprême, une, indivisible et perpétuel, qui fait d'un ensemble
+- [[E_Concepts/Substance_ousia/Substance_ousia|Substance ousia (concept)]] — La substance (ousia) est le concept central de la métaphysique d'Aristote : ce qui existe
+- [[E_Concepts/Surveillance/Surveillance|La surveillance (concept)]] — [[C_Philosophes/Foucault|Foucault]] (Surveiller et punir, 1975) fait du panoptique de Bentham le modèle de la 
+- [[E_Concepts/Symbole/Symbole|Symbole (concept)]] — Le symbole n'est pas une simple métaphore ou un code convenu. C'est un pont entre le sensible et l'intelligibl
+- [[E_Concepts/Tabula_Rasa/Tabula_Rasa|La tabula rasa (concept)]] — La tabula rasa est la thèse selon laquelle l'esprit ne contient aucune donnée innée : à la
+- [[E_Concepts/Tathandlung/Tathandlung|Tathandlung (concept)]] — La Tathandlung est un terme philosophique qui fusionne Tat … et Handlung …
+- [[E_Concepts/Teleologie/Teleologie|Teleologie (concept)]] — La téléologie (ou finalisme) est la doctrine selon laquelle la nature agit en vue d'une fin : un
+- [[E_Concepts/Temps/Temps|Le Temps (concept)]] — Le temps n'est pas une donnée unique. Il se décline en au moins trois modes : le temps physique (mesurable, ho
+- [[E_Concepts/Teotl/Teotl|Le Teotl (concept)]] — Le teotl (nahuatl) désigne la divinité dans les civilisations mésoaméricaines, et
+- [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie_des_Formes (concept)]] — La théorie des Formes (ou des Idées) est la doctrine centrale de Platon : les réalités véritables
+- [[E_Concepts/Tolerance/Tolerance|La tolérance (concept)]] — La tolérance est le renoncement légitime à user de la contrainte contre des convictions
+- [[E_Concepts/Travail/Travail|Le Travail (concept)]] — Le travail est l'activité par laquelle l'être humain transforme la nature pour satisfaire ses besoins. Mais ce
+- [[E_Concepts/Utopie/Utopie|L'utopie (concept)]] — L'utopie (ou-topos : le lieu qui n'existe pas …) est le récit d'une cité idéale — souvent
+- [[E_Concepts/Verite/Verite|La vérité (concept)]] — La vérité est la propriété d'une proposition, d'une croyance ou d'une connaissance d'être en adéquation avec l
+- [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon (concept)]] — Le zoon politikon (animal politique …) résume la thèse d'Aristote : l'être humain est fait par
+
+---
+
+*Index généré par `scripts/build_index.py` — toute modification de ce fichier doit passer par le script.*

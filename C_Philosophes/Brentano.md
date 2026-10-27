@@ -19,7 +19,7 @@
 | *L'abandon de la foi* (entretiens) | posth. | L'abandon du catholicisme |
 
 ## Idées clés
-1. **L'intentionnalité** — « Tout phénomène psychique contient en lui quelque chose qui est objet, une intention. » C'est la thèse centrale de Brentano : tout acte de conscience est **conscience de quelque chose**. La conscience est **toujours conscience d'un objet** (perception d'un arbre, jugement sur une proposition, amour d'une personne). Cette thèse est l'un des **mots d'ordre** de la phénoménologie (Husserl, Heidegger, Sartre, Merleau-Ponty).
+1. **L'intentionnalité** — « Tout phénomène psychique contient en lui quelque chose qui est objet, une intention. » (*Psychologie du point de vue empirique*, 1874) C'est la thèse centrale de Brentano : tout acte de conscience est **conscience de quelque chose**. La conscience est **toujours conscience d'un objet** (perception d'un arbre, jugement sur une proposition, amour d'une personne). Cette thèse est l'un des **mots d'ordre** de la phénoménologie (Husserl, Heidegger, Sartre, Merleau-Ponty).
 2. **La distinction acte-contenu** — Brentano distingue l'**acte** psychique (percevoir, juger, aimer) et le **contenu** de l'acte (ce qui est perçu, jugé, aimé). C'est la distinction qui inspire la **phénoménologie** (Husserl, *Recherches logiques*, 1900–1901).
 3. **La distinction phénomènes psychiques / phénomènes physiques** — Brentano distingue les **phénomènes psychiques** (qui ont une **intentionnalité** : percevoir, juger, aimer) des **phénomènes physiques** (sans intentionnalité : couleurs, sons, chaleurs). Cette distinction est l'un des **piliers** de la psychologie du XIXe siècle (Titchener la reprendra, la transformera en distinction « sensation / perception »).
 4. **L'empirisme** — Brentano défend une **psychologie empirique** : la philosophie et la psychologie doivent être **fondées sur l'expérience**, pas sur la métaphysique. C'est l'héritage de Mill, Comte, Spencer.
@@ -73,7 +73,7 @@
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]].
 
 ## Notes personnelles
-Brentano est **le chaînon manquant** entre la **philosophie classique** (Aristote, Thomas) et la **phénoménologie** (Husserl, Heidegger, Sartre). C'est l'un des **pères** de la philosophie du XXe siècle. Sans Brentano, pas de Husserl ; sans Husserl, pas de Heidegger ; sans Heidegger, pas de Sartre, Merleau-Ponty, Levinas, Derrida.
+Brentano est **le chaînon manquant** entre la **philosophie classique** (Aristote, Thomas) et la **phénoménologie** (Husserl, Heidegger, Sartre). C'est l'un des **pères** de la philosophie du XXe siècle. Sans Brentano, pas de Husserl ; sans Husserl, pas de Heidegger ; sans Heidegger, pas de Sartre, Merleau-Ponty, [[C_Philosophes/Levinas|Levinas]], Derrida.
 
 L'**école de Brentano** est l'un des **phares** de la philosophie du XXe siècle. Ses **élèves** directs sont :
 - **Husserl** (phénoménologie, 1900–1938),

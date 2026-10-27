@@ -23,17 +23,22 @@ ma connaissance atteint-elle le réel, s'arrêtant parfois à l'apparence ?
 - [[C_Philosophes/Hume|Hume]] : l'empirisme dans ses limites — l'habitude, non la raison, pour l'induction et la causalité ; ce que le savoir peut réellement promettre.
 - **Synthèse critique** — [[C_Philosophes/Kant|Kant]] : dépassement de la dispute rationalisme/empirisme ; la connaissance vient de l'expérience mais n'y reste pas (formes a priori de sensibilité, catégories de l'entendement) ; bornes entre phénomène connaissable et noumène pensable (*Critique de la Raison pure*).
 
+## Le temps de la science : mesuré ou vécu ?
+
+- [[C_Philosophes/Bergson|Bergson]] : la science **mesure** le temps (elle le spatialise) mais ne le saisit pas ; d'où le débat de 1922 avec Einstein (« le temps des philosophes n'existe pas ») et *Durée et simultanéité*. La connaissance scientifique est une **traduction symbolique utile**, non l'être même du réel.
+
 ## Les âges des sciences : une connaissance qui progresse
 
 - [[C_Philosophes/D_Alembert|D'Alembert]] : diffuser le savoir comme entreprise collective — préface de l'*Encyclopédie*, foi dans l'esprit scientifique et son usage social.
 - [[C_Philosophes/Comte|Comte]] : le **positivisme** — loi des trois états (théologique, métaphysique, positif) ; la connaissance véritable n'interroge plus les causes mais les lois.
 - [[C_Philosophes/Charles_Sanders_Peirce|Peirce]] : le **pragmatisme** et l'abduction comme logique de la recherche ; le savoir comme enquête d'une communauté qui se corrige.
+- [[C_Philosophes/Norbert_Wiener|Wiener]] : la connaissance comme **traitement d'information** — la rétroaction transforme la finalité en propriété observable, et l'information devient une catégorie irréductible à la matière et à l'énergie (*Cybernetics*, 1948).
 - Voisin — [[C_Philosophes/Pascal|Pascal]] : l'autre voie épistémologique — distinguer les « esprits de géométrie » et « de finesse », et savoir croire sans prouver (le pari) où la raison ne suffit pas.
 
 ## Voir aussi
 
-- Périodes : [[../../04_Modernite/periode|Modernité]] · [[../../05_XIXe_Siecle/periode|XIXe siècle]]
-- Concepts : [[../../E_Concepts/Maieutique/Maieutique|Maïutique]] · [[../../E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance socratique]] · [[../../E_Concepts/Question_socratique/Question_socratique|Question socratique]] · [[../../E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[../../E_Concepts/Dialectique/Dialectique|Dialectique]] · [[../../E_Concepts/Progres/Progres|Progrès]]
+- Périodes : [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]]
+- Concepts : [[E_Concepts/Maieutique/Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Question_socratique/Question_socratique]] · [[E_Concepts/Examen_de_vie/Examen_de_vie]] · [[E_Concepts/Dialectique/Dialectique]] · [[E_Concepts/Progres/Progres]]
 
 ---
 *Créée le : 2026-09-12*

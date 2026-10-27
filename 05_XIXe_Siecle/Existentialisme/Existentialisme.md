@@ -55,8 +55,8 @@ Schopenhauer et Kierkegaard ouvrent la brèche par où tout le XXe siècle passe
 ## Voir aussi
 
 - Fiches penseurs : [[C_Philosophes/Schopenhauer\|Schopenhauer]] · [[C_Philosophes/Soren_Kierkegaard\|Kierkegaard]]
-- Période : [[../periode\|période XIXe]] (sections V et VI)
-- Courant contesté : [[../Idealisme/Idealisme\|Idéalisme allemand]] (le Système)
+- Période : [[05_XIXe_Siecle/periode\|période XIXe]] (sections V et VI)
+- Courant contesté : [[05_XIXe_Siecle/Idealisme/Idealisme\|Idéalisme allemand]] (le Système)
 
 ---
 *Créée le : 2026-09-07*

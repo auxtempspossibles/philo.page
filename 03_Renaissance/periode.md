@@ -41,7 +41,7 @@ Avec l'effritement de l'autorité pontificale (Grand Schisme, Réforme) et l'ém
 |---|---|---|
 | **Nicolas Machiavel** | *Le Prince* (1513) | La politique obéit à ses propres lois (la « verità effettuale della cosa »), distinctes de la morale chrétienne. |
 | [[C_Philosophes/Jean_Bodin|Jean Bodin]] | *Les Six Livres de la République* (1576) | Théorie de la souveraineté ; absolutisme monarchique tempéré. |
-| **Thomas More** | *Utopie* (1516) | Fiction d'une île idéale — critique indirecte de l'Europe. |
+| **Thomas More** | *Utopie* (1516) — [C_Philosophes/Thomas_More.md](../C_Philosophes/Thomas_More) | Fiction d'une île idéale — critique indirecte de l'Europe. |
 | **Althusius** | *Politica methodice digesta* (1603) | Contre-pouvoir, fédéralisme. |
 
 > ⚠️ Machiavel est mal lu quand on le réduit à un « Prince fourbe » : il est un **observateur lucide** de la *raison d'État*, et un républicain dans ses *Discours sur Tite-Live*.
@@ -70,24 +70,24 @@ La Renaissance prépare la **révolution scientifique** du XVIIe siècle par :
 |---|---|---|---|
 | **Pétrarque** (Francesco Petrarca) | 1304–1374 | [[C_Philosophes/Petrarque\|Pétrarque]] | Père de l'humanisme ; *Secretum*, *De remediis* ; *Canzoniere* |
 | **Lorenzo Valla** | 1407–1457 | [[C_Philosophes/Valla\|Valla]] | Philologie critique ; démonte la Donation de Constantin ; *Elegantiae* |
-| **Nicolas de Cues** (Nikolaus von Kues) | 1401–1464 | [C_Philosophes/Nicolas_de_Cues.md](../C_Philosophes/Nicolas_de_Cues.md) | « Docte ignorance » ; Dieu comme *coincidentia oppositorum* ; univers infini |
-| **Marsile Ficin** (Marsilio Ficino) | 1433–1499 | [C_Philosophes/Marsile_Ficin.md](../C_Philosophes/Marsile_Ficin.md) | Traduction de Platon ; néoplatonisme florentin ; *Theologia Platonica* |
-| **Pic de la Mirandole** (Giovanni Pico) | 1463–1494 | [C_Philosophes/Pic_de_la_Mirandole.md](../C_Philosophes/Pic_de_la_Mirandole.md) | *Discours sur la dignité de l'homme* ;conciliation de toutes les traditions |
-| **Érasme** (Erasmus) | 1466–1536 | [C_Philosophes/Erasme.md](../C_Philosophes/Erasme.md) | *Éloge de la Folie* ; humanisme chrétien ; adages |
-| **Thomas More** | 1478–1535 | [C_Philosophes/Thomas_More.md](../C_Philosophes/Thomas_More.md) | *Utopie* ; humanisme politique |
-| **Michel de Montaigne** | 1533–1592 | [C_Philosophes/Montaigne.md](../C_Philosophes/Montaigne.md) | *Essais* ; scepticisme ; « Que sais-je ? » |
-| **Giordano Bruno** | 1548–1600 | [C_Philosophes/Giordano_Bruno.md](../C_Philosophes/Giordano_Bruno.md) | Univers infini ; pluralité des mondes ; cosmologie |
-| **Galilée** (Galileo Galilei) | 1564–1642 | [C_Philosophes/Galilee.md](../C_Philosophes/Galilee.md) | Méthode expérimentale ; mathématisation de la nature ; *Dialogue sur les deux grands systèmes du monde* |
+| **Nicolas de Cues** (Nikolaus von Kues) | 1401–1464 | [C_Philosophes/Nicolas_de_Cues.md](../C_Philosophes/Nicolas_de_Cues) | « Docte ignorance » ; Dieu comme *coincidentia oppositorum* ; univers infini |
+| **Marsile Ficin** (Marsilio Ficino) | 1433–1499 | [C_Philosophes/Marsile_Ficin.md](../C_Philosophes/Marsile_Ficin) | Traduction de Platon ; néoplatonisme florentin ; *Theologia Platonica* |
+| **Pic de la Mirandole** (Giovanni Pico) | 1463–1494 | [C_Philosophes/Pic_de_la_Mirandole.md](../C_Philosophes/Pic_de_la_Mirandole) | *Discours sur la dignité de l'homme* ;conciliation de toutes les traditions |
+| **Érasme** (Erasmus) | 1466–1536 | [C_Philosophes/Erasme.md](../C_Philosophes/Erasme) | *Éloge de la Folie* ; humanisme chrétien ; adages |
+| **Thomas More** | 1478–1535 | [C_Philosophes/Thomas_More.md](../C_Philosophes/Thomas_More) | *Utopie* ; humanisme politique |
+| **Michel de Montaigne** | 1533–1592 | [C_Philosophes/Montaigne.md](../C_Philosophes/Montaigne) | *Essais* ; scepticisme ; « Que sais-je ? » |
+| **Giordano Bruno** | 1548–1600 | [C_Philosophes/Giordano_Bruno.md](../C_Philosophes/Giordano_Bruno) | Univers infini ; pluralité des mondes ; cosmologie |
+| **Galilée** (Galileo Galilei) | 1564–1642 | [C_Philosophes/Galilee.md](../C_Philosophes/Galilee) | Méthode expérimentale ; mathématisation de la nature ; *Dialogue sur les deux grands systèmes du monde* |
 
 ### Philosophie politique
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Nicolas Machiavel** | 1469–1527 | [C_Philosophes/Machiavel.md](../C_Philosophes/Machiavel.md) | *Le Prince* ; *Discours sur Tite-Live* ; raison d'État ; républicanisme |
+| **Nicolas Machiavel** | 1469–1527 | [C_Philosophes/Machiavel.md](../C_Philosophes/Machiavel) | *Le Prince* ; *Discours sur Tite-Live* ; raison d'État ; républicanisme |
 
 ## Avant / Après
 
-- **Avant :** Moyen Âge ([`../02_Moyen_Age/periode.md`](../02_Moyen_Age/periode.md)). La Renaissance **réagit contre** la scolastique : retour aux sources antiques contre la *summa* médiévale. Mais elle hérite de l'augustinisme (Pic, Ficin sont néo-augustiniens).
-- **Après :** Modernité ([`../04_Modernite/periode.md`](../04_Modernite/periode.md)) — Descartes, Hobbes, Locke. La Renaissance prépare la rupture rationaliste (méthode chez Galilée, doute chez Montaigne) et la rupture empiriste (Bacon). Fiches détaillées déjà en place : Pascal, Leibniz, Malebranche, Montesquieu, Voltaire, Diderot, d'Alembert, Condillac, Helvétius, Vico.
+- **Avant :** Moyen Âge ([../02_Moyen_Age/periode](../02_Moyen_Age/periode)). La Renaissance **réagit contre** la scolastique : retour aux sources antiques contre la *summa* médiévale. Mais elle hérite de l'augustinisme (Pic, Ficin sont néo-augustiniens).
+- **Après :** Modernité ([../04_Modernite/periode](../04_Modernite/periode)) — Descartes, Hobbes, Locke. La Renaissance prépare la rupture rationaliste (méthode chez Galilée, doute chez Montaigne) et la rupture empiriste (Bacon). Fiches détaillées déjà en place : Pascal, Leibniz, Malebranche, Montesquieu, Voltaire, Diderot, d'Alembert, Condillac, Helvétius, Vico.
 
 ## Les grandes ruptures
 

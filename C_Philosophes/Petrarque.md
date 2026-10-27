@@ -60,7 +60,7 @@
 
 ## Influences
 - **A l'influence de :** Cicéron (épistolographie, éloquence — découverte de 1345), Sénèque (stoïcisme moral), Augustin (interrogation intérieure, *Confessions*), Virgile (épopée et modèle latin), Tite-Live et l'historiographie romaine, Platon (lu à travers Augustin et les traductions partielles)
-- **Il a influencé :** Boccace et Coluccio Salutati, [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]], [[C_Philosophes/Valla|Lorenzo Valla]], [[C_Philosophes/Marsile_Ficin|Marsile Ficin]], [[C_Philosophes/Erasme|Érasme]], [[C_Philosophes/Guillaume_Budé|Guillaume Budé]], [[C_Philosophes/Montaigne|Montaigne]] (le « moi » des *Essais*), tout le pétrarchisme du XVIe et la tradition humaniste européenne
+- **Il a influencé :** Boccace et Coluccio Salutati, [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]], [[C_Philosophes/Valla|Lorenzo Valla]], [[C_Philosophes/Marsile_Ficin|Marsile Ficin]], [[C_Philosophes/Erasme|Érasme]], [[C_Philosophes/Guillaume_Bude|Guillaume Budé]], [[C_Philosophes/Montaigne|Montaigne]] (le « moi » des *Essais*), tout le pétrarchisme du XVIe et la tradition humaniste européenne
 
 ## Citations marquantes
 > Toutes les références ci-dessous **attestées** (texte original contrôlé en ligne, 2026-09-22).

@@ -13,7 +13,7 @@
 | *Traité de l'équilibre et du mouvement des fluides* | 1744 | Hydrodynamique |
 | *Recherches sur la précession des équinoxes* | 1749 | Astronomie |
 | *Essai d'une nouvelle théorie de la résistance des fluides* | 1752 | Mécanique des fluides |
-| *Discours préliminaire de l'Encyclopédie* | 1751 | Texte fondateur des Lumières françaises |
+| *Discours préliminaire* de l'[[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie]] | 1751 | Texte fondateur des Lumières françaises |
 | *Éléments de philosophie* | 1759 | Méthode, mathématiques, métaphysique et philosophie des sciences |
 | *Mélanges de littérature, de philosophie et d'histoire* | 1753–... | Éloges, réflexions sur le génie, la musique, la morale |
 | Article **« Genève »** de l'*Encyclopédie* | 1757 | Tolérance, déisme et querelle avec Rousseau |

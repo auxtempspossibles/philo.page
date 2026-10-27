@@ -17,7 +17,7 @@
 | *Anthropic Bias: Observation Selection Effects in Science and Philosophy* | 2002 | Thèse développée en monographie sur les biais de l'observation et le raisonnement anthropique. |
 | *In Defence of Posthuman Dignity* et articles fondateurs du transhumanisme | 2004–2005 | Réponse aux bioconservateurs ; défense éthique de l'augmentation humaine. |
 | *Global Catastrophic Risks* (coédité avec Milan Ćirković) | 2008 | Ouvrage collectif sur les risques globaux : pandémies, changement climatique, IA, nanotechnologie. |
-| *Superintelligence: Paths, Dangers, Strategies* | 2014 | Trajectoires vers une intelligence artificielle supérieure, dangers existentiels, problème de l'alignement. |
+| [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence]] | 2014 | Trajectoires vers une intelligence artificielle supérieure, dangers existentiels, problème de l'alignement. |
 | *Human Enhancement* (coédité avec Julian Savulescu) | 2009 | Anthologie académique sur l'amélioration humaine : éthique, cognition, longévité. |
 | *Deep Utopia: Life and Meaning in a Solved World* | 2024 | Le sens de l'existence dans un monde post-scarcité et post-travail, où les problèmes techniques seraient résolus. |
 | Articles clés : « Are You Living in a Computer Simulation? » (2003) ; « The Future of Humanity » (2008) ; « Existential Risk Prevention as Global Priority » (2013) ; « The Vulnerable World Hypothesis » (2019) | 2003–2019 | Les textes fondateurs du programme de recherche de Bostrom. |
@@ -43,7 +43,7 @@
 - **Il a influencé :** le mouvement **effective altruism** (et le longtermism de William MacAskill), la recherche en **alignment de l'IA** (OpenAI, Anthropic, DeepMind), le débat public sur les risques globaux, la Silicon Valley, les penseurs du futur comme **Max Tegmark** et **Ray Kurzweil**
 
 ## Citations marquantes
-> « La plupart des gens sous-estiment ce qui peut être fait en dix ans, mais surestiment ce qui peut être fait en un an. »
+> « La plupart des gens sous-estiment ce qui peut être fait en dix ans, mais surestiment ce qui peut être fait en un an. » — (formule attribuée à Bostrom, source exacte non vérifiée)
 
 > « Les risques existentiels sont le plus important des défis de notre siècle. Nous ne devons pas être sages après coup. » — *Superintelligence*
 
@@ -55,7 +55,7 @@
 
 > « Un désastre existentiel est un événement qui détruit le potentiel futur de l'humanité ; ce qui est perdu, ce ne sont pas seulement les vies actuelles, mais toutes les vies qui aurait pu vivre. » — *Existential Risk Prevention as Global Priority*
 
-> « Le futur n'est pas un lieu où l'on va : c'est un lieu que l'on construit, et la philosophie doit en dessiner les plans. »
+> « Le futur n'est pas un lieu où l'on va : c'est un lieu que l'on construit, et la philosophie doit en dessiner les plans. » — (paraphrase)
 
 > « La survie n'est pas suffisante ; il faut aussi éviter les pièges du conformisme technologique et des dystopies verrouillées. » — *Deep Utopia*
 
@@ -65,6 +65,7 @@
 - **Continuité · [[C_Philosophes/Hume|David Hume]]** → raisonnement inductif, probabilités et épistémologie sous incertitude ; Bostrom formalise le problème de l'induction dans des contextes cosmologiques.
 - **Influence · [[C_Philosophes/Descartes|Descartes]]** → le doute méthodique transporté vers le futur : que sais-je vraiment sur ce que l'IA deviendra ?
 - **Opposition · [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]]** → critique de la « pensée du risque » : la technicité n'est pas seulement menace (pharmakon), elle est condition de l'esprit ; le transhumanisme risque d'abandonner le soin aux systèmes techniques.
+- **Continuité · [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener)]]** → le Golem de 1948 comme origine du problème : une machine qui exécute une consigne mal spécifiée.
 - **Influence · Max Tegmark** → Tegmark prolonge le programme de Bostrom dans une direction cosmologique et mathématique (*Life 3.0*, *Our Mathematical Universe*), en élargissant la question de l'IA à l'échelle de l'univers.
 - **Influence · Ray Kurzweil** → Kurzweil partage avec Bostrom la conviction d'une singularité technologique, mais accentue l'optimisme transhumaniste sur la longévité et l'augmentation cognitive.
 - **Influence · Nick Bate** → scénarios stratégiques, prospective et anticipation des ruptures ; Bostrom s'inscrit dans une lignée de planification sous incertitude radicale.
@@ -73,6 +74,12 @@
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+
+## Concepts associés
+- **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — *Superintelligence* (2014) : orthogonalité de l'intelligence et des buts, convergence instrumentale, « tournant perfide », problème du contrôle ; il hérite du Golem de Wiener (1960).
+- **Pharmakon** → [[E_Concepts/Pharmakon/Pharmakon|Pharmakon]] — la tension **gouvernance / pharmacologie** avec Stiegler : le risque à borner (alignement, moratoires) contre le soin à composer ; aucune des deux positions ne suffit seule.
+- **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — l'hypothèse du **monde vulnérable** (2019) : si une technologie de destruction est à portée d'un individu, la survie peut exiger une surveillance totale (le « totalitarisme à clé unique ») — l'argument qui inverse Foucault.
 
 ## Notes personnelles
 Bostrom est **le philosophe analytique du futur**. Là où la tradition continentale a souvent regardé la technique comme aliénation ou dévoilement, Bostrom la traite comme un **problème de décision sous incertitude** : connaissances limitées, enjeux cosmiques, actions irréversibles. Son style est celui d'un **ingénieur philosophique** : distinctions, taxonomies, scénarios, probabilités.

@@ -3,101 +3,117 @@
 ## Biographie
 - **Naissance :** 28 juin 1712, Genève (république de Genève, cité protestante calviniste)
 - **Décès :** 2 juillet 1778, Ermenonville (France), près de la propriété du marquis de Girardin
-- **Contexte historique :** Siècle des Lumières, monarchie absolue française, crise religieuse et sociale, prélude à la Révolution française. Genève offre un modèle républicain contrasté avec Versailles.
+- **Contexte historique :** Siècle des Lumières, monarchie française absolue, crise religieuse et sociale, prélude à la Révolution française. Genève offre un modèle républicain contrasté avec Versailles.
 - **Formation / Parcours :**
-  - Issu d'une **famille protestante modeste** : père Isaac Rousseau, horloger, mère Suzanne Bernard (meurt peu après sa naissance).
-  - Enfance à Genève : le père lui donne le goût de la lecture (Plutarque, classiques, théâtre). 1722 : le père s'exile ; Rousseau est placé chez le pasteur Lambercier à Bossey.
-  - 1725–1728 : apprentissage chez un notaire puis un graveur. Fuit Genève à 15 ans.
-  - 1728 : conversion au catholicisme à Turin. Séjour chez la бароне de Warens à Chambéry (1729–1742), formation en autodidacte.
-  - 1742 : arrive à Paris avec un système de notation musicale. Fréquente les salons, collabore à l'*Encyclopédie* avec Diderot.
-  - 1750 : prix de l'Académie de Dijon pour le *Discours sur les sciences et les arts* — célèbre du jour au lendemain.
-  - 1754 : *Discours sur l'inégalité* ; redevient citoyen de Genève.
-  - 1756–1762 : retraite à Montmorency. Écrit *Julie* (1761), *Émile* et *Du contrat social* (1762).
-  - 1762 : condamnation des deux derniers ouvrages. Exil en Suisse (Neuchâtel), puis en Angleterre chez Hume (1766), retour en France (1767–1778).
-  - Musique : compose le *Devin du village* (1752), participe à la querelle des Bouffons.
+  - Issu d'une **famille protestante modeste** : père Isaac Rousseau, horloger, mère Suzanne Bernard (meurt peu après sa naissance, dixième enfant).
+  - Enfance à Genève auprès du père, qui lui donne le goût de la lecture par la **nuit (lecture romanesque des romans de sa mère)** : Plutarque, les classiques, le théâtre.
+  - 1722 : le père s'exile après une querelle ; Rousseau est placé chez le pasteur Lambercier à **Bossey**, où il découvre l'affection, la punition et le sentiment de l'injustice.
+  - 1725–1728 : apprentissage chez un notaire, puis un graveur ; fuit Genève à **15 ans** pour échapper à une punition.
+  - **Déviation à Turin** (1728) : rencontre avec la **baronne de Warens** à Annecy, puis conversion au catholicisme à Turin ; retour chez Mme de Warens à **Chambéry** (1729–1742), où il est protégé, aimé, et se forme en autodidacte (musique, mathématiques, philosophie).
+  - 1742 : arrive à **Paris** avec un nouveau système de notation musicale, présenté à l'Académie des Sciences. Vit dans la précarité, copiste, secrétaire, précepteur.
+  - 1743–1744 : secrétaire de l'ambassadeur de France à **Venise**, M. de Montaigu ; découvre la corruption politique et l'inégalité des riches et des pauvres.
+  - 1745 : rencontre **Thérèse Levasseur**, lingère ; union libre, quinze enfants placés à l'hôpital des Enfants-Trouvés (confessé plus tard dans les *Confessions* avec culpabilité).
+  - 1746–1757 : collaboration aux **salons parisiens** et à l'*Encyclopédie* avec **Diderot** (articles de musique, politique, économie). Amitié passionnée, puis rupture progressive.
+  - 1750 : succès du **Discours sur les sciences et les arts** (prix de l'Académie de Dijon) ; Rousseau devient célèbre du jour au lendemain.
+  - 1754 : *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* ; Rousseau redevient **protestant/citoyen de Genève**.
+  - 1756–1762 : retraite à la **Montmorency** chez Mme d'Épinay, puis chez le duc de Luxembourg. Écrit *Julie ou la Nouvelle Héloïse* (1761), *Émile* et *Du contrat social* (1762).
+  - 1762 : condamnation d'*Émile* et du *Contrat social* en France et à Genève. Fuit à **Motiers** (Suisse, principauté de Neuchâtel, terre prussienne), puis à l'île Saint-Pierre sur le lac de Bienne.
+  - 1766–1767 : exil en **Angleterre** chez **David Hume**, qui l'accueille mais dont il se brouille (paranoïa, querelle publique).
+  - 1767–1770 : retour en France sous un faux nom (**Renou**), puis réautorisation à séjourner à Paris.
+  - 1772–1778 : dernières années à **Ermenonville** et Paris ; achève *Les Confessions*, écrit *Les Rêveries du promeneur solitaire*, meurt d'une attaque d'apoplexie.
+  - Musique : Rousseau compose le **Devin du village** (1752, représenté devant Louis XV), écrit la lettre sur la musique française (querelle des Bouffons, 1753), participe activement à la querelle entre amateurs de musique française (Lully) et italienne (Pergolèse).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Discours sur les sciences et les arts* | 1750 | Prix Dijon. Les sciences corrompent les mœurs. |
-| *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* | 1755 | Genèse historique de l'inégalité ; état de nature vs propriété. |
-| *Julie ou la Nouvelle Héloïse* | 1761 | Roman épistolaire ; succès de librairie. |
-| *Émile ou De l'éducation* | 1762 | Pédagogie naturelle, négative, progressive ; vicaire savoyard. |
-| *Du contrat social* | 1762 | Philosophie politique ; volonté générale, souveraineté populaire. |
-| *Les Confessions* | 1764–1770 (posthume 1782) | Autobiographie ; invention du « moi » moderne. |
-| *Les Rêveries du promeneur solitaire* | 1776–1778 (posthume 1782) | Méditations, botanique, sentiment d'exister. |
-| *Considérations sur le gouvernement de Pologne* | 1772 | Réformes pour une fédération républicaine. |
-| *Lettres écrites de la montagne* | 1764 | Défense du *Contrat social* et d'*Émile*. |
-| *Essai sur l'origine des langues* | 1761 (publié 1781) | Langue née du besoin passionnel ; mélodie et chant. |
+| *Discours sur les sciences et les arts* | 1750 | Prix de l'Académie de Dijon. Thèse paradoxale : le progrès des sciences et des arts n'a pas moralisé l'homme ; il a corrompu les mœurs. |
+| *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* | 1755 | Deuxième Discours. Genèse de l'inégalité : l'état de nature est pacifique et libre ; la propriété privée, la métallurgie, l'agriculture créent la société civile et le désir de domination. |
+| *Julie ou la Nouvelle Héloïse* | 1761 | Roman épistolaire. Passion amoureuse, vertu, nature, éducation sentimentale : succès de librairie immédiat et immense. |
+| *Émile ou De l'éducation* | 1762 | Traité pédagogique. Éducation progressive, négative, conforme aux étapes naturelles de l'enfant. Le précepteur guide sans contraindre ; *Profession de foi du vicaire savoyard* : religion naturelle, sentiment intérieur contre théologie dogmatique. |
+| [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]] | 1762 | Philosophie politique. Le peuple est souverain ; la loi exprime la volonté générale. Esquisse d'une république directe et d'une religion civile. |
+| *Les Confessions* | 1764–1770 / 1782 (posthume) | Autobiographie en deux parties. Invention du « moi » moderne : Rousseau se livre sans fard, y compris ses hontes. |
+| *Dialogues (Rousseau juge de Jean-Jacques)* | 1772–1776 / 1782 | Autojustification sous forme de dialogue entre un « Français » et un « Rousseau ». |
+| *Les Rêveries du promeneur solitaire* | 1776–1778 / 1782 | Dernier livre. Méditations dans la retraite : le « sentiment d'exister », la botanique, le renoncement aux hommes. |
+| *Considérations sur le gouvernement de Pologne* | 1772 | Réformes institutionnelles pour une république fédérative ; éducation civique et vertu militaire. |
+| *Lettres écrites de la montagne* | 1764 | Défense du *Contrat social* et d'*Émile* contre les autorités de Genève. |
+| *Essai sur l'origine des langues* | 1761 / publié 1781 | Langue et musique nées du besoin passionnel ; le chant comme expression naturelle des sentiments. |
+| *Dictionnaire de musique* | 1767 | Articles techniques et philosophiques sur l'harmonie, le rythme, l'opéra, la mélodie. |
 
 ## Idées clés
-1. **État de nature bon / bonté naturelle** — L'homme à l'état naturel est bon, pacifique, autarcique, guidé par l'**amour de soi** (conservation). La société, la propriété privée, les comparaisons sociales introduisent l'**amour-propre**, la domination, l'inégalité (*Discours sur l'inégalité*, 1755).
-2. **Amour de soi vs amour-propre** — Distinction centrale : l'amour de soi est naturel, sain, orienté vers la conservation de soi. L'amour-propre naît de la comparaison sociale et engendre vanité, honte, envie, servitude (*Discours sur l'inégalité*, IIe partie).
-3. **Volonté générale** — Dans *Du contrat social* (1762), la souveraineté appartient au peuple indivisible. La volonté générale vise le **bien commun** ; elle ne peut pas s'aliéner ni se représenter. Livre I, chapitre 1 : « L'homme est né libre, et partout il est dans les fers. » (OC Pléiade, t.III, p.351).
-4. **Propriété comme origine de l'inégalité** — « Le premier qui, ayant enclos un terrain, s'avisa de dire : ceci est à moi, et trouva des gens assez simples pour le croire, fut le vrai fondateur de la société civile. » (*Discours sur l'inégalité*, OC Pléiade, t.III, p.164).
-5. **Éducation négative** — Dans *Émile* (1762), l'éducation doit préserver l'enfant du vice avant de le former : elle est d'abord négative, puis progressive selon les étapes de développement (enfant sensible, raisonneur, citoyen). « Tout est bien sortant des mains de l'Auteur des choses ; tout dégénère entre les mains de l'homme. » (*Émile*, livre I).
-6. **Religion naturelle / vicaire savoyard** — La *Profession de foi du vicaire savoyard* (*Émile*, livre IV) : la religion véritable est le culte intérieur de la conscience morale. Défend la tolérance civile, mais exclut l'intolérant de la société (*Contrat social*, livre IV, chapitre 8).
-7. **Religion civile** — *Du contrat social*, livre IV, chapitre 8 : une religion civile républicaine avec dogmes simples (existence de Dieu, viefuture, justice) qui renforce la cohésion sociale, sans empiéter sur la liberté de conscience.
-8. **Sentiment d'exister** — Les *Rêveries du promeneur solitaire* (1776-1778) : bonheur purement intérieur, le simple fait d'être, en dehors de toute opinion sociale. Présence immédiate à soi, quasi-mystique, dans le présent.
-9. **Perfectibilité** — Capacité spécifiquement humaine à se modifier par l'habitude et l'expérience ; elle explique la chute de l'état de nature et la possibilité d'éducation et de progrès moral.
-10. **Souveraineté inaliénable** — La souveraineté ne peut pas se transférer : nul ne peut donner sa volonté à un autre. Le peuple doit législateur lui-même. Ce principe fonde la critique de la représentation.
-11. **Pédagogie de l'expérience** — Éduquer c'est moins transmettre des savoirs que laisser l'enfant expérimenter par lui-même, dans un environnement préparé. Rousseau anticipe le constructivisme et les pédagogie actives (Pestalozzi, Montessori).
-12. **Critique de la civilisation** — Rousseau est le seul des Lumières à retourner la critique contre le progrès lui-même : la civilisation n'améliore pas l'homme, elle le corrompt. Tension permanente avec Voltaire et Diderot.
+1. **L'état de nature contre la société** — L'homme à l'état naturel est **bon**, pacifique, autarcique, guidé par l'**amour de soi** (préservation). La société, la propriété privée, les comparaisons introduisent l'**amour-propre**, la domination, l'inégalité, le mal moral.
+2. **La volonté générale** — Dans *Du contrat social*, la souveraineté appartient au peuple. La volonté générale vise le **bien commun**, tandis que la somme des volontés particulières peut être égoïste. Elle ne peut pas se représenter ni se aliéner : le peuple doit législer lui-même.
+3. **L'éducation positive/négative** — Dans *Émile*, il faut laisser l'enfant **développer ses forces naturelles** sans briser sa spontanéité. L'éducation est d'abord négative (préserver du vice) ; elle devient positive selon les étapes : sensible, puis rationnelle, puis morale.
+4. **Le sentiment d'exister** — Dans les *Rêveries*, Rousseau découvre une forme de bonheur purement intérieure : le simple fait d'être, en dehors de toute opinion ou désir social. C'est une expérience quasi-mystique du présent.
+5. **Amour de soi vs amour-propre** — L'amour de soi est naturel, sain, orienté vers la conservation. L'amour-propre naît de la **comparaison sociale**, du regard d'autrui ; il engendre vanité, honte, envie, servitude.
+6. **La démocratie directe** — Rousseau critique la représentation politique : on ne peut pas donner sa volonté à un autre. Il valorise les **petites républiques** (Genève idéalisée, Corse, Pologne) où le citoyen participe activement aux lois.
+7. **La musique comme expression naturelle** — La mélodie et le chant expriment directement les passions ; la musique française, trop harmonique et parlée, a perdu ce lien avec la nature. Rousseau préfère la musique italienne et invente une notation plus simple.
+8. **La religion naturelle et la tolérance** — *Profession de foi du vicaire savoyard* : la religion véritable est le culte intérieur de la conscience morale, indépendant des dogmes et des Églises. Rousseau défend la tolérance civile, mais exclut l'intolérant de la société.
 
 ## Courant / École philosophique
-- **Lumières radicales** (critique sociale et politique)
-- Courants associés : préromantisme, républicanisme, pédagogie moderne, écologie politique (postérité)
+- **Contratualisme moderne** (avec Hobbes, Locke)
+- **Préromantisme** : nature, sentiment, moi, éducation sensible
+- **Lumières radicales** : critique sociale, politique et religieuse, mais souvent en tension avec les encyclopédistes (Voltaire, Diderot)
+- Courants associés : pédagogie moderne, républicanisme, écologie politique (postérité)
 
 ## Influences
-- **À l'influence de :** Platon (République), Montaigne (moi, nature), Hobbes (contrat, mais réponse opposée), Locke (propriété, éducation), Machiavel (république, vertu civique), les stoïciens, les calvinistes genevois
-- **Il a influencé :** Kant (*Critique de la raison pratique* : autonomie), Robespierre, les révolutionnaires français, Hegel (volonté générale), Marx (critique de la propriété, aliénation), Proudhon (propriété = vol, fédéralisme), Pestalozzi (pédagogie naturelle), Freud (moi, enfance), les mouvements écologistes et décroissants, le romantisme allemand (Herder, Goethe), la démocratie directe contemporaine
+- **À l'influence de :** Platon (idéal républicain, *République*), Montaigne (moi, introspection, nature), Hobbes (problème du contrat, mais réponse opposée), Locke (éducation, gouvernement), Machiavel (république, vertu civique), les stoïciens (autarcie, vertu), les calvinistes genevois (liberté individuelle, morale intérieure)
+- **Il a influencé :** Kant (morale autonome, respect de la loi), Robespierre et les révolutionnaires français, les socialistes utopiques (Proudhon, Fourier), Hegel (volonté générale), Marx (critique de la propriété privée), Pestalozzi et les pédagogues modernes, Freud (moi, enfance, pulsion), les mouvements écologistes et décroissants, la démocratie directe contemporaine, le romantisme allemand et français
 
 ## Citations marquantes
-> « L'homme est né libre, et partout il est dans les fers. Tel se croit le maître des autres, qui ne laisse pas d'être plus esclave qu'eux. » — *Du contrat social*, livre I, chapitre 1 (OC Pléiade, t.III, p.351, 1762)
-
-> « Le premier qui, ayant enclos un terrain, s'avisa de dire : ceci est à moi, et trouva des gens assez simples pour le croire, fut le vrai fondateur de la société civile. » — *Discours sur l'origine et les fondements de l'inégalité parmi les hommes*, IIe partie (OC Pléiade, t.III, p.164, 1755)
-
-> « Tout est bien sortant des mains de l'Auteur des choses ; tout dégénère entre les mains de l'homme. » — *Émile ou De l'éducation*, livre I (OC Pléiade, t.IV, p.245, 1762)
-
-> « La volonté générale est toujours droite et tend toujours à l'utilité publique. » — *Du contrat social*, livre II, chapitre 3 (OC Pléiade, t.III, p.371, 1762)
-
-## Postérité / Héritage
-Rousseau est le **seul des Lumières à retourner la critique contre le progrès lui-même** : la civilisation n'améliore pas l'homme, elle le corrompt. Cette inversion structure tout le romantisme européen (Herder, Goethe, Rousseau *teur*), puis l'écologie politique contemporaine qui voit en lui un précurseur de la critique de la croissance. Kant fonde sa morale autonome (« ты autonomes Gesetz ») sur l'idée rousseauiste que la liberté consiste à obéir à une loi qu'on se donne à soi-même — sans Rousseau, pas de Kant éthique. La Révolution française (*Contrat social*, livre I, chapitre 1, en particulier) puise directement dans la souveraineté populaire et l'inaliénabilité de la volonté générale. Hegel systématise la dialectique du particulier et de l'universel à partir de Rousseau. Marx reproche à Rousseau de ne pas aller assez loin : la propriété privée n'est pas seulement un abus historique, c'est le fondement du capitalisme — critique que Marx radicalise en aliénation. La pédagogique naturelle (*Émile*) anticipele constructivisme et toutes les pédagogie actives (Pestalozzi, Montessori, Freinet) : l'enfant n'est pas un adulte en miniature, son rythme de développement doit être respecté. Le Rousseau des *Confessions* invente l'autobiographie moderne du forçage de soi : non pas la célébration du moi mais son exposition dans sa nudité, ses contradictions et ses hontes.
+> « L'homme est né libre, et partout il est dans les fers. » — *Du contrat social*, livre I, chapitre 1
+> « Tel qu'il a mis le pied sur la terre, je ne le vois occupé que d'une chose : celle de se conserver. » — *Discours sur l'inégalité*
+> « Le premier qui, ayant enclos un terrain, s'avisa de dire : ceci est à moi, et trouva des gens assez simples pour le croire, fut le vrai fondateur de la société civile. » — *Discours sur l'inégalité*
+> « Tout est bien sortant des mains de l'Auteur de la nature ; tout dégénère entre les mains de l'homme. » — *Émile ou De l'éducation*
+> « La nature veut que les enfants soient des enfants avant que d'être des hommes. » — *Émile*
+> « L'objet de toute école doit être de former l'homme naturel, le citoyen, l'homme. » — *Émile*
+> « Nul n'a, en ce sens, une autorité naturelle sur son semblable, et la force n'en produit aucune de droit. » — *Du contrat social*
+> « La volonté générale est toujours droite et tend toujours à l'utilité publique. » — *Du contrat social*
+> « Je me sentis dans ce moment plus que jamais délivré de l'amour-propre et de toute autre passion vile ; mon âme, élevée au-dessus de la sphère des choses terrestres, s'avançait dans l'élément intelligible. » — *Rêveries du promeneur solitaire*, Cinquième Promenade
+> « Je ne suis fait comme aucun de ceux que j'ai vus ; j'ose croire n'être fait comme aucun de ceux qui existent. » — *Les Confessions*, livre I
+> « J'entrepris de me traiter comme d'un objet de sciences naturelles, et de prendre le thermomètre, le pouls, le compte des respirations. » — *Les Confessions*
+> « La musique ne rend ses plus grands effets que par le plaisir des sens ; cet agrément n'a de charme que par l'expression. » — *Lettre sur la musique française*
 
 ## Liens avec d'autres philosophes
-- **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → réponse au Leviathan : l'état de nature n'est pas une guerre de tous contre tous ; la société n'est pas fondée sur la peur mais sur une convention qui préserve la liberté naturelle.
-- **Opposition · [[C_Philosophes/Voltaire|Voltaire]]** → duel intellectuel : civilisation, progrès et tolérance (Voltaire) vs nature, innocence et critique de la culture (Rousseau). « Enfants du même siècle, l'un pensait, l'autre sentait. »
-- **Amitié puis rupture · [[C_Philosophes/Diderot|Diderot]]** → collaboration à l'*Encyclopédie*, puis divergence sur le matérialisme, le théâtre, la nature humaine.
-- **Opposition · [[C_Philosophes/John_Locke|Locke]]** → Locke accepte la propriété comme fondement du contrat ; Rousseau voit dans la propriété le début de l'inégalité. Le contrat social de Rousseau exige l'aliénation totale à la communauté, Locke protège la sphère individuelle.
-- **Influence · [[C_Philosophes/Kant|Kant]]** → Kant (*Fondements de la métaphysique des mœurs*, 1785) : la morale autonome s'inspire directement de la volonté générale rousseauiste ; le catégorique impératif est un écho du « pacte social » appliqué à la morale individuelle.
-- **Filiation · [[C_Philosophes/Hegel|Hegel]]** → *Principes de la philosophie du droit* (1821) : la dialectique du particulier et de l'universel, la volonté libre comme fondement de l'État, prolongent Rousseau.
-- **Filiation · [[C_Philosophes/Karl_Marx|Marx]]** → la critique de la propriété privée et l'analyse de l'aliénation sociale prolongent Rousseau ; Marx reproche à Rousseau de ne pas identifier la racine économique de l'inégalité.
-- **Continuité · Proudhon** → *Qu'est-ce que la propriété ?* (1840) : « La propriété c'est le vol » ; fédéralisme, anarchisme — filiation directe avec Rousseau.
-- **Continuité · Pestalozzi** → la pédagogie naturelle de l'*Émile* inspire directement Pestalozzi, puis Montessori.
-- **Continuité · Arendt** → *Condition de l'homme moderne* (1958) : la natalité et l'action politique s'inscrivent dans la filiation rousseauiste de la liberté publique.
+- **Influence · [[C_Philosophes/Platon|Platon]]** → modèle républicain, éducation des âmes, vertu civique
+- **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → réponse au Leviathan : l'état de nature n'est pas une guerre de tous contre tous ; la société n'est pas seulement issue de la peur.
+- **Dialogue · [[C_Philosophes/John_Locke|Locke]]** → reprend le contrat et l'éducation, mais critique la propriété, la représentation et la société commerciale anglaise.
+- **Influence · [[C_Philosophes/Montaigne|Montaigne]]** → le moi comme sujet d'écriture, la nature contre l'artifice, la culture comme second nature
+- **Amitié puis rupture · [[C_Philosophes/Diderot|Diderot]]** → collaboration à l'*Encyclopédie*, puis divergence sur le matérialisme, le théâtre, la nature humaine
+- **Opposition · [[C_Philosophes/Voltaire|Voltaire]]** → duel intellectuel : civilisation, progrès et tolérance (Voltaire) contre nature, innocence et république (Rousseau)
+- **Influence · [[C_Philosophes/Machiavel|Machiavel]]** → république, vertu civique, petites cités, danger de la corruption
+- **Héritier · [[C_Philosophes/Kant|Kant]]** → autonomie morale, respect de la loi, obligation universelle
+- **Héritier · [[C_Philosophes/Hegel|Hegel]]** → volonté générale, lien entre particularité et universalité
+- **Héritier · [[C_Philosophes/Karl_Marx|Marx]]** → critique de la propriété privée, aliénation sociale
+- **Héritier · [[C_Philosophes/Proudhon|Proudhon]]** → propriété comme vol, anarchisme, fédéralisme
+- **Dialogue · [[C_Philosophes/Hume|Hume]]** → séjour en Angleterre, rupture célèbre, deux conceptions de la nature humaine
+- **Héritier · Pestalozzi** → pédagogie naturelle, éducation selon les étapes de l'enfance
 
-- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
-- **Ethique** → [[B_Disciplines/Ethique/Ethique|Ethique]].
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
+- **Hub** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Hub** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]].
+- **Bien** → [[E_Concepts/Bien/Bien|Bien]].
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]].
 
-## Hubs
-- **Période** → [[04_Modernite/periode|Modernité]]
-- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
-- **Discipline** → [[B_Disciplines/Ethique/Ethique|Ethique]]
-
 ## Notes personnelles
-- Rousseau est la figure des Lumières qui se retourne contre les Lumières. Cette tension le rend insaisissable : à la fois révolutionnaire et conservateur, individualiste et collectiviste, rationaliste et sentimental.
-- Le *Discours sur les sciences et les arts* (1750) est une provocation contre l'optimisme progressiste. Le deuxième *Discours* en donne la genèse : l'inégalité n'est pas naturelle, elle est historique — proto-matérialisme historique avant Marx.
-- *Du contrat social* pose un problème que la démocratie représentative n'a jamais résolu : la volonté générale ne peut pas se représenter sans se déformer.
-- *Émile* reste son livre le plus vivant : l'idée d'une éducation qui respecte le rythme de l'enfant anticipe toutes les pédagogie actives.
-- Les *Confessions* inventent le « moi moderne » comme problème, pas seulement comme sujet.
-- La querelle avec Hume (1766) : Rousseau souffrait de paranoïa — il interprète l'hospitalité de Hume comme un piège. Cet épisode illustre la tension entre le projet philosophique de transparence et la réalité psychique de Rousseau.
+Rousseau est la figure des **Lumières qui se retourne contre les Lumières**. Il partage avec Voltaire et Diderot le combat contre l'intolérance, l'arbitraire, le dogme ; mais il accuse la **civilisation elle-même** d'être le mal. Cette tension le rend insaisissable : à la fois révolutionnaire et conservateur, individualiste et collectiviste, rationaliste et sentimental.
+
+Son *Discours sur les sciences et les arts* est une provocation contre l'optimisme progressiste. Le deuxième *Discours* en donne la genèse : l'inégalité n'est pas naturelle, elle est **historique**, issue de la propriété et de la division sociale. C'est un proto-matérialisme historique avant Marx.
+
+*Du contrat social* pose un problème que la démocratie représentative n'a jamais vraiment résolu : comment la volonté du peuple peut-elle être exprimée sans se déformer ? La « volonté générale » reste un concept débattu, mais elle continue d'alimenter les théories de la participation citoyenne, du référendum, de l'assemblée.
+
+*Émile* est peut-être son livre le plus vivant aujourd'hui. L'idée d'une éducation qui respecte le rythme de l'enfant, qui protège de la compétition prématurée, qui privilégie l'expérience au savoir livresque, résonne avec les pédagogies alternatives (Montessori, Freinet, Decroly). Le vicaire savoyard, lui, pose une religion intérieure et morale très éloignée des institutions ecclésiales.
+
+Les *Rêveries du promeneur solitaire* montrent un autre Rousseau : celui qui a renoncé au monde, qui cherche le bonheur dans la botanique, la solitude, le **sentiment pur d'exister**. C'est une méditation presque bouddhiste sur le détachement et la présence.
+
+Sur la musique, Rousseau est à la fois théoricien et praticien. Sa notation simplifiée n'a pas été adoptée, mais sa défense de la mélodie contre l'harmonie, du chant contre l'orchestre, annonce des débats esthétiques qui traversent tout le XIXe siècle.
+
+Enfin, son autobiographie change l'écriture de soi. Les *Confessions* ne se contentent pas de célébrer le moi : elles l'exposent dans sa nudité, avec ses contradictions. C'est le **moi moderne** comme problème, et non seulement comme sujet.
 
 ---
 *Créée le : 2025-07-25*
-*Révisée le : 2026-09-20*
-*Source :* OC Pléiade, t.III (*Du contrat social*, *Discours sur l'inégalité*) et t.IV (*Émile*) ; Wikipedia / SEP s.v. "Jean-Jacques Rousseau" ; IEP (s.v. "Rousseau")
+*Mise à jour : 2026-09-15*
+*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy / Encyclopédie philosophique / Œuvres complètes (Pléiade)*

@@ -10,7 +10,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Ecology without Nature: Rethinking Environmental Aesthetics* | 2007 | Critique de la notion de « Nature » comme arrière-plan esthétique figé et romantique |
+| [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature]] | 2007 | Critique de la notion de « Nature » comme arrière-plan esthétique figé et romantique |
 | *The Ecological Thought* | 2010 | « L'écologique » comme pensée de l'interdépendance radicale de tous les êtres |
 | *Hyperobjects: Philosophy and Ecology after the End of the World* | 2013 | Objets si vastes qu'ils dépassent la perception humaine : réchauffement, plastique, radioactivité |
 | *The Ecological Thought* (édition revisitée) | 2010 / 2012 | Mise en forme du *mesh* : tout est relié, mais cette connexion n'est pas harmonieuse |
@@ -40,7 +40,7 @@
 - **Écocritique et éco-esthétique** — dialogue avec les études environnementales, l'art contemporain et la fiction spéculative
 
 ## Influences
-- **A l'influence de :** [[C_Philosophes/Heidegger|Heidegger]] (l'être des étants, le retrait, la finitude), [[C_Philosophes/Bruno_Latour|Bruno Latour]] (les actants non-humains, l'écologie politique des choses), le bouddhisme (Thich Nhat Hanh), les romantiques anglais (Shelley, Keats, Wordsworth), le romantisme allemand, la théorie queer et la déconstruction (Derrida, Butler), Jean Baudrillard, Henry David Thoreau
+- **A l'influence de :** [[C_Philosophes/Heidegger|Heidegger]] (l'être des étants, le retrait, la finitude), [[C_Philosophes/Bruno_Latour|Bruno Latour]] (les actants non-humains, l'écologie politique des choses), le bouddhisme (Thich Nhat Hanh), les romantiques anglais (Shelley, Keats, Wordsworth), le romantisme allemand, la théorie queer et la déconstruction (Derrida, Butler), [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]], Henry David Thoreau
 - **Il a influencé :** l'éco-esthétique, les études environnementales, les arts écologiques, le débat anthropocène (avec Latour, Haraway, Tsing), la philosophie de la technologie, la théorie de la culture populaire, la psychologie de l'éco-anxiété
 
 ## Citations marquantes
@@ -56,9 +56,9 @@
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Heidegger|Heidegger]]** → héritage assumé de la pensée de l'être des étants, du retrait et de la finitude. Morton retourne la perspective : les hyperobjets font apparaître la « profondeur » des objets à un humain, non l'inverse.
 - **Continuité · [[C_Philosophes/Bruno_Latour|Bruno Latour]]** → les non-humains comme acteurs politiques à part entière ; l'écologie politique des choses, la critique du Grand Partage nature/culture, le Parlament of Things.
-- **Influence · Jean Baudrillard** → la déréalisation, l'hyperréalité, la dissolution des frontières entre réel et simulation : les hyperobjets ressemblent à des simulacres qui structurent l'expérience sans être perceptibles.
+- **Influence · [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]]** → la déréalisation, l'hyperréalité, la dissolution des frontières entre réel et simulation : les hyperobjets ressemblent à des simulacres qui structurent l'expérience sans être perceptibles.
 - **Influence · Henry David Thoreau** → le rapport à la nature non comme décor idyllique mais comme pratique d'attention et d'étrangeté ; Morton déconstruit le romantisme waldenien tout en l'héritant.
-- **Continuité · Donna Haraway** → critique de l'anthropocentrisme, figures du cyborg, solidarité avec les non-humains, multi-espèces et chthulucène.
+- **Continuité · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]** → critique de l'anthropocentrisme, figures du cyborg, solidarité avec les non-humains, multi-espèces et chthulucène.
 - **Influence · Thich Nhat Hanh** → le concept bouddhiste d'« inter-être » (*interbeing*) : aucun être n'existe séparément, chaque chose est un nœud de relations.
 - **Continuité · Graham Harman** → OOO, réalisme spéculatif, retrait de l'objet ; Morton prolonge Harman vers une écologie des objets massivement distribués.
 - **Continuité · [[C_Philosophes/Judith_Butler|Judith Butler]]** → déconstruction des « natures » (nature humaine, genre, corps) : le corps et le sujet ne sont pas des données fixes mais des devenirs ; l'écologie s'inscrit dans la même critique de l'essence et de la normativité.
@@ -70,6 +70,14 @@
 - **Courant** → [[E_Concepts/Etre/Etre|Être]].
 - **Être** → [[E_Concepts/Etre/Etre|Être]].
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]].
+
+## Hubs
+- **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
+- **Concept** → [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Nature/Nature|Nature]] (l'« écologie sans nature »).
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+
+## Concepts associés
+- **IA et transhumanisme** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
 
 ## Notes personnelles
 - Les **hyperobjets** sont le geste le plus original de Morton : penser une entité dont la grandeur échappe à la perception sensible et au cadre philosophique du « sujet qui se représente le monde ». Le réchauffement climatique n'est plus un problème à résoudre mais un objet philosophique qui réorganise le temps, l'espace et le sujet.

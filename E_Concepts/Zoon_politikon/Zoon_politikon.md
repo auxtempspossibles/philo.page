@@ -15,9 +15,34 @@ un contrat mais la fin (*telos*) vers laquelle tend l'homme ; c'est aussi le lie
 
 - [[C_Philosophes/Aristote\|Aristote]] : « L'homme est par nature un animal politique » (*Politique*, I, 1).
 
+## Politès et logos
+
+Aristote fonde la thèse sur deux articulations (paraphrase de la *Politique*, I, 1-2) :
+
+- **Le genre de l'homme** : l'homme est le seul animal qui possède le **logos** — la parole, c'est-à-dire la capacité de dire ce qui est juste et ce qui est injuste. C'est cette capacité, et non la sociabilité en général, qui fonde sa nature politique.
+- **La cité avant l'individu** : la cité est antérieure à l'individu, comme le tout est antérieur à la partie. L'homme qui vit hors de la cité est ou bien un animal (au sens d'Alexandre), ou bien un dieu — dans les deux cas, hors de la communauté politique (paraphrase).
+
+D'où la conséquence : la cité n'est pas un artefact, elle est une **fin**, et c'est en elle que
+l'eudaimonia se réalise. La politique n'est donc pas une technique de gouvernement parmi
+d'autres, mais la condition de la vie bonne elle-même (paraphrase).
+
+## La portée et ses limites
+
+La formule a des consequences politiques considérables, et la reception est ambivalente
+(paraphrase) : elle fonde la politique comme science, mais elle suppose une communauté
+politique donnée, dont elle ne questionne pas la légitimité. C'est ce qui permet à la
+philosophie politique moderne (Hobbes, Locke, Rousseau) de reprendre la thèse tout en
+la déplaçant : du fait de nature au contrat, de la cité à l'État, de l'animal politique au
+citoyen (paraphrase).
+
+Les critiques contemporaines sont de deux types : l'une historiciste, qui montre que la
+« nature » aristotélicienne est une construction politique déguisée ; l'autre universaliste, qui
+dénonce l'exclusion de ceux qui ne participent pas pleinement à la cité (esclaves, femmes,
+étrangers) (paraphrase).
 ## Voir aussi
 
-- Concepts : [[../Eudaimonia/Eudaimonia\|Eudaimonia]] · [[../Juste_milieu/Juste_milieu\|Juste_milieu]] · [[../Les_quatre_causes/Les_quatre_causes\|Les_quatre_causes]] · [[../Moteur_immobile/Moteur_immobile\|Moteur_immobile]] · [[../Substance_ousia/Substance_ousia\|Substance_ousia]] · [[../Theorie_des_Formes/Theorie_des_Formes\|Theorie des_Formes]] · [[../Teleologie/Teleologie\|Teleologie]]
+- Concepts : [[E_Concepts/Eudaimonia/Eudaimonia\|Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu\|Juste_milieu]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes\|Les_quatre_causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile\|Moteur_immobile]] · [[E_Concepts/Substance_ousia/Substance_ousia\|Substance_ousia]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes\|Theorie des_Formes]] · [[E_Concepts/Teleologie/Teleologie\|Teleologie]]
+- Œuvres : [[D_Oeuvres/Politique_Aristote/Politique_Aristote|Politique]]
 
 ---
 *Créée le : 2026-09-10*

@@ -7,18 +7,18 @@
 - **Formation / Parcours :** Né dans une famille noble bretonne, il étudie la logique à Paris avec Roscelin de Compiègne puis Guillaume de Champeaux. Brillant, provocateur et méticuleux, il voyage à travers l'Europe pour lire les textes originaux et devient le maître le plus célèbre de Paris vers 1110. Il dispute publiquement avec Guillaume de Champeaux sur les universaux, le contraignant à réviser sa position. Sa liaison avec Héloïse, nièce du chanoine Fulbert, aboutit à une castration ordonnée par les proches de celle-ci (1118). Il entre alors au monastère de Saint-Denis, fonde l'Oratoire du Paraclet, enseigne à nouveau à Paris et au Paraclet, et est condamné deux fois au concile de Sens (1121 puis 1141), sur l'intervention de Bernard de Clairvaux. Il meurt en 1142 au prieuré de Saint-Marcel-lès-Chalon, pris en charge par Pierre le Vénérable.
 
 ## Œuvres majeures
-| Titre | Année | Notes |
-|---|---|---|
-| *Logica « Ingredientibus »* | ~1100 | Premiers cours de logique ; critique de la théorie des universaux de Guillaume de Champeaux. |
-| *Dialectica* | ~1110-1116 | Traité complet de logique : signification, propositions, arguments, lieux dialectiques. |
-| *Sic et Non* | ~1122 | Recueil de 158 questions théologiques accompagnées d'autorités contradictoires des Pères ; manuel de la méthode dialectique appliquée à la foi. |
-| *Theologia Summi Boni* | ~1120 | Première formulation de sa théologie rationnelle sur l'unité et la Trinité divine. |
-| *Theologia « Christiani »* | ~1123-1126 | Version développée de sa théologie, condamnée au concile de Sens (1121, revision 1122). |
-| *Theologia Scholarium* | ~1134-1137 | Dernière version, rédigée pour ses étudiants, plus didactique et défensive. |
-| *Ethica* / *Scito Te Ipsum* | ~1130-1140 | Philosophie morale : le péché réside dans le consentement de la volonté, non dans l'acte extérieur. |
-| *Historia Calamitatum* | ~1132-1136 | Récit autobiographique de sa relation avec Héloïse, de ses malheurs et de sa vie intellectuelle. |
-| *Planctus* et hymnes | ~1120-1140 | Poèmes latins mêlant lament biblique et expression personnelle. |
-| Correspondance avec Héloïse | ~1130-1140 | Lettres philosophiques, spirituelles et érotiques, où Héloïse développe elle-même une réflexion morale originale. |
+| Titre                       | Année      | Notes                                                                                                                                           |
+| --------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[D_Oeuvres/Logica_Ingredientibus_Abelard/Logica_Ingredientibus_Abelard|Logica « Ingredientibus »]] | ~1100      | Premiers cours de logique ; critique de la théorie des universaux de Guillaume de Champeaux.                                                    |
+| *Dialectica*                | ~1110-1116 | Traité complet de logique : signification, propositions, arguments, lieux dialectiques.                                                         |
+| *Sic et Non*                | ~1122      | Recueil de 158 questions théologiques accompagnées d'autorités contradictoires des Pères ; manuel de la méthode dialectique appliquée à la foi. |
+| *Theologia Summi Boni*      | ~1120      | Première formulation de sa théologie rationnelle sur l'unité et la Trinité divine.                                                              |
+| *Theologia « Christiani »*  | ~1123-1126 | Version développée de sa théologie, condamnée au concile de Sens (1121, revision 1122).                                                         |
+| *Theologia Scholarium*      | ~1134-1137 | Dernière version, rédigée pour ses étudiants, plus didactique et défensive.                                                                     |
+| *Ethica* / *Scito Te Ipsum* | ~1130-1140 | Philosophie morale : le péché réside dans le consentement de la volonté, non dans l'acte extérieur.                                             |
+| *Historia Calamitatum*      | ~1132-1136 | Récit autobiographique de sa relation avec Héloïse, de ses malheurs et de sa vie intellectuelle.                                                |
+| *Planctus* et hymnes        | ~1120-1140 | Poèmes latins mêlant lament biblique et expression personnelle.                                                                                 |
+| Correspondance avec Héloïse | ~1130-1140 | Lettres philosophiques, spirituelles et érotiques, où Héloïse développe elle-même une réflexion morale originale.                               |
 
 ## Idées clés
 1. **Dialectique théologique (*Sic et Non*)** — Abélard applique la méthode dialectique aux textes sacrés : on expose les arguments *pro* et *contra* chaque question théologique, puis on les résout par l'exégèse raisonnée. Cette pratique fonde la *quaestio* scolastique et ouvre la voie à la méthode universitaire.
@@ -74,6 +74,7 @@
 - **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]]
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]] — la logique des *Sententiae* et la dispute universitaire ; l'inversion abélardienne du rapport foi/raison.
 
 ## Notes personnelles
 - Abélard est le penseur le plus « moderne » du Moyen Âge central : son inversion critique de la formule anselmienne marque un tournant dans l'histoire du rapport foi-raison.

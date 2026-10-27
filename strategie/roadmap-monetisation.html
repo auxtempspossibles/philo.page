@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philo → Monétisation · Feuille de route</title>
+<style>
+  :root{
+    --bg:#fbfaf8; --fg:#1a1a1a; --muted:#6b6b6b; --line:#e3e0da;
+    --card:#fff; --accent:#8a3324; --accent-soft:#f4ece9;
+    --ok:#2f6b4f; --ok-soft:#eaf2ed; --warn:#8a6a12; --warn-soft:#f7f1e0;
+    --bad:#8a2f2f; --bad-soft:#f8ebeb;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#161514; --fg:#ecebe8; --muted:#9a9894; --line:#2e2c29;
+      --card:#1e1d1b; --accent:#e08a76; --accent-soft:#2a211d;
+      --ok:#7cc79a; --ok-soft:#1a2620; --warn:#d9b45e; --warn-soft:#262116;
+      --bad:#e08a8a; --bad-soft:#2a1a1a;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:56px 24px 96px}
+  h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px}
+  h2{font-size:1.15rem;letter-spacing:-.01em;margin:52px 0 6px;padding-top:20px;border-top:1px solid var(--line)}
+  h3{font-size:1rem;margin:26px 0 6px}
+  p{margin:10px 0}
+  .sub{color:var(--muted);font-size:.94rem;margin-bottom:34px}
+  .lede{font-size:1.05rem;border-left:3px solid var(--accent);padding-left:18px;margin:28px 0}
+  .verdict{background:var(--accent-soft);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:26px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.9rem}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+  tr:last-child td{border-bottom:none}
+  .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  ol,ul{padding-left:22px}
+  li{margin:7px 0}
+  .tag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
+       padding:2px 8px;border-radius:20px;background:var(--line);color:var(--muted);vertical-align:middle}
+  .tag.ok{background:var(--ok-soft);color:var(--ok)}
+  .tag.warn{background:var(--warn-soft);color:var(--warn)}
+  .tag.bad{background:var(--bad-soft);color:var(--bad)}
+  .tag.a{background:var(--accent-soft);color:var(--accent)}
+  .phase{border-left:2px solid var(--line);padding-left:18px;margin:22px 0}
+  .phase .when{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .gate{background:var(--ok-soft);border-left:3px solid var(--ok);border-radius:0 8px 8px 0;
+        padding:12px 16px;margin:14px 0;font-size:.92rem}
+  .stop{background:var(--bad-soft);border-left:3px solid var(--bad);border-radius:0 8px 8px 0;
+        padding:12px 16px;margin:14px 0;font-size:.92rem}
+  .src{color:var(--muted);font-size:.84rem;margin-top:6px}
+  code{background:var(--line);padding:1px 5px;border-radius:4px;font-size:.86em}
+  hr{border:none;border-top:1px solid var(--line);margin:48px 0}
+  .foot{color:var(--muted);font-size:.84rem;margin-top:48px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Philo → Monétisation</h1>
+  <p class="sub">Feuille de route chiffrée · 30 septembre 2026 · données de marché FR, sourcing en bas de page</p>
+
+  <div class="lede">
+    L'actif, c'est 212 fiches structurées, sourcées (SEP/Wikipedia), graphe-liaisonnées, en français —
+    plus un pipeline de génération reproductible. Ni l'un ni l'autre ne rapportent d'argent tant
+    qu'ils ne sont pas vendus. Voici par quoi commencer, dans quel ordre, avec quels seuils.
+  </div>
+
+  <h2>La correction d'abord</h2>
+  <div class="card">
+    <p style="margin-top:0"><span class="tag bad">Faux positif à éviter</span></p>
+    <p>La panique « l'AI Act oblige à former, donc il y a un marché » est à nuancer. L'article 4
+    est réel et sanctionnable depuis le <strong>2 août 2026</strong>, sans seuil d'effectif. Mais la
+    Commission précise explicitement qu'il n'y a <strong>aucune obligation de formation externe</strong>,
+    <strong>aucun certificat</strong> exigé, et que « les organisations peuvent tenir un registre interne ».
+    Le Digital Omnibus (règl. UE 2026/1744) a volontairement supprimé l'exigence d'un « niveau suffisant ».</p>
+    <p style="margin-bottom:0">Concrètement : l'urgence est un <em>ouvreur de conversation</em>, pas un
+    carnet de commandes. Et la formation IA générique est un océan rouge — 228 organismes de formation
+    IA en France, plus 1 528 agences, 1 066 ESN, 809 consultants, et un test qui dit le marché « saturé ».
+    <strong>Ne pas se positionner là.</strong></p>
+  </div>
+
+  <h2>Où se trouve l'espace libre</h2>
+  <table>
+    <thead><tr><th>Offre</th><th>Prix marché</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr><td>Formation IA générique (prompts + outils + RGPD)</td><td class="num">900 – 2 500 € / jour</td><td><span class="tag bad">Océan rouge</span> 228 OF, marché déclaré saturé</td></tr>
+      <tr><td>E-learning IA en masse</td><td class="num">50 – 200 € / pers.</td><td><span class="tag bad">Commode</span> bas volume, pas de différenciation</td></tr>
+      <tr><td>Bootcamps / cursus certifiants</td><td class="num">2 000 – 10 000 €</td><td><span class="tag warn">Autre jeu</span> institutions, RNCP,-years d'avance</td></tr>
+      <tr><td><strong>Gouvernance morale de l'IA</strong> : qui décide, sur quoi, qui répond</td><td class="num">2 000 – 8 000 € / mission</td><td><span class="tag ok">Espace libre</span> zéro profondeur philosophique chez personne</td></tr>
+    </tbody>
+  </table>
+  <p class="src">Sources : nerolia-formation.fr, finyear.com, chatbot-entreprise.fr (recensement de 4 533 structures IA).</p>
+
+  <h2>Les trois avenues, classées</h2>
+
+  <h3><span class="tag a">1</span> Service à forte valeur, prospection directe</h3>
+  <p>Le seul poste qui encaisse en semaines. Modèle : atelier d'une demi-journée + livrable écrit
+  (cartographie des usages IA, charte, registre de formation — ce dernier est explicitement demandé
+  par l'article 4). Cible : PME/ETI de 20–250 salariés en RH, santé, finance, juridique, secteur public.</p>
+  <div class="card">
+    <table>
+      <tbody>
+        <tr><td>Cold email pur</td><td class="num">3,8 % de réponses</td></tr>
+        <tr><td>Email + LinkedIn</td><td class="num">6,1 % <span style="color:var(--muted)">(+60 %)</span></td></tr>
+        <tr><td>Email + LinkedIn + téléphone</td><td class="num">8,4 % <span style="color:var(--muted)">(+121 %)</span></td></tr>
+        <tr><td>Pour 1 000 emails FR</td><td class="num">8 – 20 RDV · 0,8 – 2,5 ventes</td></tr>
+        <tr><td>Coût pour 1 000 emails</td><td class="num">600 – 1 200 € HT</td></tr>
+        <tr><td>Marché adressable France</td><td class="num">1,8 M entreprises</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src">Sources : overloop.com, volia.fr (INSEE 2026), datacloser.com. Les benchmarks Volia/Overloop
+  sont calibrés sur un ACV SaaS à 12 000 €/an — à un ticket de 2 000–8 000 € de service, le taux de closing est
+  plus élevé et la valeur plus faible : c'est mon estimation, pas un chiffre mesuré.</p>
+
+  <h3><span class="tag a">2</span> Newsletter comme entonnoir, pas comme business</h3>
+  <p>C'est le résultat le plus contre-intuitif de l'étude. Une liste n'est pas une source de revenu,
+  c'est un <em>canal d'acquisition</em> vers la mission à forte valeur.</p>
+  <div class="card">
+    <table>
+      <tbody>
+        <tr><td>Abonnements payants, 2 000 abonnés @ 8 € (5 % conv.)</td><td class="num">≈ 690 € / mois nets</td></tr>
+        <tr><td>Les <em>mêmes</em> 2 000 abonnés → 2 missions de 4 000 €</td><td class="num">≈ 8 000 € / trimestre</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Soit environ <strong>trois fois plus</strong> en orientant l'audience vers le service. Et surtout,
+  10 000 abonnés engagés prennent <strong>12 à 24 mois</strong> à se constituer — délai qui n'existe pas
+  dans la prospection à froid. Ne pas bâtir une entreprise d'abonnement sur Substack.</p>
+  <p class="src">Sources : entrepreneur-anonyme.com, plateya.fr, net-profit.fr. Coût par lead : inbound
+  30–80 € (délai 6–12 mois) vs cold email 32 € (délai 5 jours).</p>
+
+  <h3><span class="tag a">3</span> Produit (MCP / skill)</h3>
+  <p>Réel, mais <strong>petit et lent</strong>. Le meilleur cas documenté en français/anglais tourne autour
+  de 600–1 800 €/mois pour un skill qui marche. Les marketplaces sont encore naissantes : « la plupart
+  des listings sont gratuites ou open-source », la monétisation y est qualifiée de « embryonnaire »
+  par les analyseurs eux-mêmes. Six mois minimum avant le premier revenu.</p>
+  <div class="card">
+    <table>
+      <tbody>
+        <tr><td>Skill / pack, vendu sur Gumroad (10 % de commission)</td><td class="num">20 – 150 €</td></tr>
+        <tr><td>Serveur MCP, licence</td><td class="num">40 – 150 €</td></tr>
+        <tr><td>Sur-mesure pour une entreprise</td><td class="num">1 500 – 15 000 €</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>À traiter comme un <strong>actif de crédibilité</strong> qui alimente l'avenue 1, pas comme une
+  source de revenu à court terme.</p>
+  <p class="src">Sources : licensesaas.com, theagenticprotocol.com, spunk.codes, note.com (cas documentés).</p>
+
+  <h2>Le plan 90 jours</h2>
+
+  <div class="phase">
+    <p class="when">Semaines 1–2 · Positionnement</p>
+    <h3 style="margin-top:4px">Nommer l'offre et laproof</h3>
+    <p>Arrêter de dire « formation IA ». Dire <em>gouvernance morale de l'IA</em> : qui prend la décision
+    automatisée, sur quelle base, qui en répond, et ce que ça doit à la personne concernée. Livrable
+    written built à partir du corpus — c'est là que Philo devient un actif et pas un hobby.</p>
+    <div class="stop">Seuil d'arrêt : si tu ne peux pas écrire une page de vente d'une page, le problème
+    n'est pas l'offre, c'est le besoin. Retour au terrain avant d'aller plus loin.</div>
+  </div>
+
+  <div class="phase">
+    <p class="when">Semaines 3–4 · Preuve de marché</p>
+    <h3 style="margin-top:4px">Vendre avant d'avoir construit</h3>
+    <p>Liste de 100 entreprises cibles. Séquence multicanale (email + LinkedIn + téléphone — c'est celle
+    qui performe). Objectif : 10 rendez-vous, 1 vente. Budget outils : DataCloser 49 € + boîte dédiée 5 €
+    + nom de domaine secondaire. Soit <strong>~80 €/mois</strong>.</p>
+    <div class="gate">Seuil : 1 mission facturée entre 2 000 et 4 000 € avant d'investir davantage. C'est le
+    seul signal qui compte. Pas de site web, pas de logo, pas de Qualiopi avant ça.</div>
+  </div>
+
+  <div class="phase">
+    <p class="when">Semaines 5–8 · Première mission</p>
+    <h3 style="margin-top:4px">Livrer, documenter, recommander</h3>
+    <p>Une demi-journée d'atelier + le livrable écrit. L'objectif commercial est le suivant : 3 clients
+    au même endroit, ou 1 testimonial écrit avec un nom. L'article 4 demande un registre de formation —
+    ce document est à la fois ton livrable et ta preuve.</p>
+    <div class="stop">Geler l'enrichissement du corpus pendant toute cette phase. Une 98ᵉ fiche n'a aucune
+    valeur commerciale ici ; le premier euro, lui, en a une énorme.</div>
+  </div>
+
+  <div class="phase">
+    <p class="when">Semaines 9–12 · Industrialiser</p>
+    <h3 style="margin-top:4px">Rendre la 2ᵉ vente plus facile que la 1ʳᵉ</h3>
+    <p>Newsletter hebdomadaire (l'angle : <em>chaque débat sur l'IA rejoue un vieux débat</em> — agency,
+    responsabilité, personne, technique). Objectif modeste et réaliste : 300–500 abonnés qualifiés à 90 jours,
+    zéro revenu — c'est le funnel, pas la boutique. En parallèle, Qualiopi seulement si un client le demande.</p>
+  </div>
+
+  <h2>Ce que coûte et produit Qualiopi</h2>
+  <table>
+    <thead><tr><th>Étape</th><th class="num">Coût</th><th class="num">Délai</th><th>Quand</th></tr></thead>
+    <tbody>
+      <tr><td>Déclaration d'activité (DREETS) — <strong>obligatoire</strong>, gratuite, aucun diplôme exigé</td><td class="num">0 €</td><td class="num">2 mois</td><td>Dans les 3 mois après le 1ᵉʳ contrat signé</td></tr>
+      <tr><td>Certification Qualiopi — <strong>facultative pour exercer</strong></td><td class="num">1 190 – 3 500 € HT</td><td class="num">4 – 6 mois</td><td>À 5 clients, quand l'OPCO entre en jeu</td></tr>
+      <tr><td>Maintien Qualiopi</td><td class="num">523 € HT / an</td><td class="num">—</td><td>Idem</td></tr>
+      <tr><td>Structure + dossier de démarrage complet</td><td class="num">1 500 – 3 250 €</td><td class="num">2 – 3 mois</td><td>Au premier euro encaissé</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Le point clé :</strong> sans Qualiopi tu peux facturer directement, mais tes clients paient
+  de leur poche — pas d'OPCO, pas de CPF. Le certificat change le prix affiché (70–100 % de prise en charge
+  OPCO) plus que le prix affiché par toi. C'est un déclencheur, pas une première étape.</p>
+  <p class="src">Sources : AFNOR Certification, DREETS/Normandie, ICPF, certif-icpf.org, swapn.fr.
+  Attention : au 1<sup>er</sup> octobre 2026, certains OPCO passent du règlement direct à l'organisme au
+  remboursement à l'entreprise — vérifie le tien avant de chiffrer un devis pris en charge.</p>
+
+  <h2>Tableau de synthèse</h2>
+  <table>
+    <thead><tr><th>Avenue</th><th>1er revenu</th><th class="num">Investissement</th><th class="num">Revenu à 12 mois</th><th>Risque</th></tr></thead>
+    <tbody>
+      <tr><td>1 · Service gouvernance IA</td><td>3 – 6 semaines</td><td class="num">~100 €</td><td class="num">15 – 60 k€</td><td><span class="tag warn">Effort = revenu</span></td></tr>
+      <tr><td>2 · Newsletter → service</td><td>Aucun (fuel)</td><td class="num">~0 €</td><td class="num">compounding</td><td><span class="tag ok">Faible</span></td></tr>
+      <tr><td>3 · Produit MCP / skill</td><td>6 – 9 mois</td><td class="num">~0 €</td><td class="num">0 – 20 k€</td><td><span class="tag warn">Discrétionnaire</span></td></tr>
+      <tr><td>4 · Pipeline B2B</td><td>12 – 18 mois</td><td class="num">élevé</td><td class="num">0 – 100 k€</td><td><span class="tag warn">Startup</span></td></tr>
+      <tr><td>5 · App B2C philosophie</td><td>— </td><td class="num">très élevé</td><td class="num">≈ 0</td><td><span class="tag bad">Philocour gratuit</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="verdict">
+    <p style="margin:0"><strong>La décision à prendre maintenant :</strong> ne pas choisir entre les
+    avenues. Démarrer l'avenue 1 parce qu'elle encaisse, faire tourner l'avenue 2 en parallèle parce
+    qu'elle coûte presque rien et qu'elle multiplie lificulté de l'avenue 1, et traiter l'avenue 3
+    comme un actif de crédibilité. Le corpus reste en pause.</p>
+  </div>
+
+  <p class="foot">
+    Document de travail interne, non destiné à la publication.<br>
+    Les chiffres marqués « mon estimation » sont des ordres de grandeur calculés, pas des données mesurées.
+    Vérifier chaque tarif auprès d'une source primaire avant de l'engager dans un devis.
+  </p>
+
+</div>
+</body>
+</html>

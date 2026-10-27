@@ -17,7 +17,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Subjects of Desire: Hegelian Reflections in Twentieth-Century France* | 1987 | Thèse remaniée : Hegel, Kojève, Hyppolite, Sartre, Foucault, Derrida et la question du désir dans la philosophie française |
-| *Gender Trouble: Feminism and the Subversion of Identity* | 1990 | Ouvrage fondateur : le genre comme performativité, subversion du binaire et critique de l'identité féminine comme essence |
+| [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble]] | 1990 | Ouvrage fondateur : le genre comme performativité, subversion du binaire et critique de l'identité féminine comme essence |
 | *Bodies That Matter: On the Discursive Limits of "Sex"* | 1993 | Le corps aussi est performatif ; le sexe biologique est un effet matériel des normes de genre, non une donnée première |
 | *Excitable Speech: A Politics of the Performative* | 1997 | Théorie du performatif (Austin, Derrida) appliquée au langage haineux, à la censure et à la violence symbolique |
 | *Antigone's Claim: Kinship Between Life and Death* | 2000 | Lecture d'Antigone : le conflit entre loi de l'État et loi familiale, et les limites de la normalisation du lien social |
@@ -72,11 +72,19 @@
 - **Continuité · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]** → l'action politique, la pluralité et l'espace public inspirent sa théorie des assemblages et de la vie politique démocratique.
 - **Influence · Monique Wittig** → critique radicale de la catégorie « femme » comme construit normatif, proche du matérialisme lesbien.
 - **Influence · Gayle Rubin** → distinction système sexe/genre et critique de l'économie politique du sexe.
+- **Continuité · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]** → antinaturalisme du genre et critique des identités fixes, avec un matérialisme plus appuyé chez Haraway.
+- **Continuité · [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]** → la précarité et la vulnérabilité comme conditions politiques : qui compte comme sujet, qui est exposé à la mort.
+- **Opposition · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → « The Professor of Parody » (1999) : la déconstruction du sujet serait politiquement paralysante.
 
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/periode|Contemporain]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (critique des natures fixées)]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique (langage, Austin, Wittgenstein)]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (corps, chair, vie)]] · [[06_Xxe_Siecle/periode|Poststructuralisme]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique (non-violence, reconnaissance)]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit (sujet, identité)]] · [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].
 - **Concepts** → [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Langage/Langage|Langage]].
+
+## Hubs
+- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
+- **Concepts** → [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]] · [[E_Concepts/Nature/Nature|Nature]] (les « natures » fixées critiquées).
+- **Altérité** → [[E_Concepts/Alterite/Alterite|Altérité]] — l 'identité comme effet de la norme, et l 'irrecevabilité de l 'autre.
 
 ## Notes personnelles
 Judith Butler est une philosophe *politique* au sens fort : sa théorie du genre n'est pas une simple description sociologique mais une **critique des normes** qui vise à ouvrir des espaces de vie viables pour ceux que l'ordre social exclut, méconnaît ou expose à la mort. Sa pensée est toujours située : elle répond aux guerres, aux violences étatiques, aux nationalismes et aux nouvelles formes de fascisme.

@@ -53,6 +53,8 @@
 
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 
+- **Tradition** → [[A_Grege_Traditions/Chinoise/periode|Tradition chinoise]].
+
 ## Notes personnelles
 - Le légalisme n'est pas l'« état de droit » moderne : les lois protègent l'État, pas les droits des
   sujets — c'est une théorie de l'**efficacité**, non de la justice.

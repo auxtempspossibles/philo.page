@@ -60,8 +60,8 @@ L'idéalisme allemand transforme la philosophie : de la critique des conditions 
 ## Voir aussi
 
 - Fiches penseurs : [[C_Philosophes/Fichte|Fichte]] · [[C_Philosophes/Schelling|Schelling]] · [[C_Philosophes/Hegel|Hegel]]
-- Période : [[../periode|période XIXe]] (section I)
-- Concepts : [[../../E_Concepts/Dialectique/Dialectique\|Dialectique]] (l'*Aufhebung* ; le Moi absolu : à venir en E_Concepts)
+- Période : [[05_XIXe_Siecle/periode]] (section I)
+- Concepts : [[E_Concepts/Dialectique/Dialectique\|Dialectique]] (l'*Aufhebung* ; le Moi absolu : à venir en E_Concepts)
 
 ---
 *Créée le : 2026-09-07*

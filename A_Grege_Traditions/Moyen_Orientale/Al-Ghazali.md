@@ -39,6 +39,7 @@
 
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].
+- **Tradition** → [[A_Grege_Traditions/Moyen_Orientale/periode|Moyen-Orientale (helléno-arabe)]].
 
 ## Notes personnelles
 - Le choix d'Al-Ghazali — renoncer à la gloire académique pour l'expérience — fait de sa `Critique des philosophes` non un traité abstrait mais le fruit d'un parcours : sa métaphysique est au service d'un salut.
