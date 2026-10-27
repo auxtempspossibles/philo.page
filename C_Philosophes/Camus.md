@@ -17,7 +17,7 @@
 | *L'Envers et l'Endroit* | 1937 | Premiers essais ; misère, beauté et mort à Alger |
 | *Noces* | 1938 | Essai lyrique : méditerranéité, soleil, amour du monde (éd. Charlot ; certaines notices 1939) |
 | *L'Étranger* | 1942 | Roman de l'absurde : Meursault, le soleil, le meurtre, le procès |
-| *Le Mythe de Sisyphe* | 1942 | Essai : l'absurde, le suicide, l'homme absurde |
+| [[D_Oeuvres/Mythe_de_Sisyphe_Camus/Mythe_de_Sisyphe_Camus|Le Mythe de Sisyphe]] | 1942 | Essai : l'absurde, le suicide, l'homme absurde |
 | *Caligula* | 1944 | Drame de l'absolu absurde : le pouvoir démesuré face à la mort |
 | *Le Malentendu* | 1944 | Tragédie de l'incompréhension et de la quête d'absolu |
 | *Lettres à un ami allemand* | 1945 | Quatre lettres de la Résistance : la justice sans renoncer à la beauté |

@@ -11,7 +11,7 @@
 |---|---|---|
 | *Essays* (1ʳᵉ édition : 10 essais) | 1597 | Maximes morales et politiques, dans la veine du moraliste. La collection sera augmentée : 38 essais en 1612, 58 en 1625. |
 | *The Advancement of Learning* | 1605 | Manifeste de la réforme du savoir : critique de la scolastique, catalogue des sciences, programme d'une science empirique et coopérative. Publié en latin en 1623 sous le titre *De Dignitate et Augmentis Scientiarum*. |
-| *Novum Organum* | 1620 | Nouvelle logique de l'invention scientifique : tables d'observation, induction par élimination, description des **idoles** qui faussent l'entendement. |
+| [[D_Oeuvres/Novum_Organum_Bacon/Novum_Organum_Bacon|Novum Organum]] | 1620 | Nouvelle logique de l'invention scientifique : tables d'observation, induction par élimination, description des **idoles** qui faussent l'entendement. |
 | *Instauratio Magna* (Partis) | 1620 | Programme encyclopédique de « restauration » ou de « refondation » du savoir, en six parties ; seule une partie fut réalisée de son vivant, le *Novum Organum* en constituant la **deuxième partie**. |
 | *New Atlantis* | 1627, posthume | Utopie scientifique : l'île de Bensalem abrite la **Maison de Salomon**, où savants et techniciens organisent l'enquête collective sur la nature. |
 | *Sylva Sylvarum* | 1627, posthume | Recueil d'expériences et observations sur l'histoire naturelle, compilées comme matériau brut pour l'induction. |

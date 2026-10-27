@@ -17,7 +17,7 @@
 | *Lettres persanes* | 1721 | Publié à Amsterdam, anonyme. Roman épistolaire : Usbek et Rica, Persans à Paris, observent la société française avec un regard étranger (le « regard décalé »). Premier succès littéraire. |
 | *Considérations sur les causes de la grandeur des Romains et de leur décadence* | 1734 | Anonyme. Essai historique : mœurs, lois, guerres, corruption interne — pourquoi Rome a-t-elle grandi, puis décliné ? |
 | *Réflexions sur la monarchie universelle* | 1734 | Rédigées et imprimées en 1734 ; Montesquieu fit détruire tous les exemplaires sauf un. |
-| *De l'esprit des lois* | 1748 | Publié anonyme à Genève (J. Barrillot), **31 livres**. Œuvre maîtresse : le grand livre de la science politique moderne. |
+| [[D_Oeuvres/De_lesprit_des_lois_Montesquieu/De_lesprit_des_lois_Montesquieu|De l'esprit des lois]] | 1748 | Publié anonyme à Genève (J. Barrillot), **31 livres**. Œuvre maîtresse : le grand livre de la science politique moderne. |
 | *Défense de l'Esprit des lois* | 1750 | Début février 1750 : réponse aux critiques jansénistes (*Nouvelles ecclésiastiques*). |
 | *Index* de *L'Esprit des lois* | 1751 | Appareil de renvois de l'œuvre. |
 | *Lettres familières* | 1767 | Posthume, publiées par l'abbé Guasco. |

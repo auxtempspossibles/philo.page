@@ -13,7 +13,7 @@
 ## Œuvres majeures
 | Corpus | Date | Statut et contenu |
 |---|---|---|
-| **Ennéades** | c. 253–270 | **Attesté :** 54 traités de Plotin, rédigés en grec pour son cercle, puis édités par Porphyre. Ce titre d'ensemble n'est pas un titre unique donné par l'auteur. |
+| [[D_Oeuvres/Enneades_Plotin/Enneades_Plotin|Ennéades]] | c. 253–270 | **Attesté :** 54 traités de Plotin, rédigés en grec pour son cercle, puis édités par Porphyre. Ce titre d'ensemble n'est pas un titre unique donné par l'auteur. |
 
 - Les traités sont des reprises d'enseignement, de discussions et de recherches ; leur rédaction orale, leur syntaxe dense et leurs reprises expliquent leur aspect non linéaire (attesté, *VP* 8 et 13-14).
 - **54 traités + une introduction :** Porphyre compte 54 traités de Plotin (*VP* 4-6), répartis en six ensembles de neuf. Son *Introduction aux Ennéades* est un texte séparé de Plotin ; elle ne doit pas être confondue avec I.9, le court traité plotinien sur le départ de l'âme du corps.

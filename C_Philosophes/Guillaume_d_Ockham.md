@@ -10,7 +10,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Commentaire des Sentences* (*Liber Sententiarum*, *Ordinatio*) | ~1317–1324 | Version révisée du commentaire du Livre des Sentences de Pierre Lombard ; critique des thèses thomistes et scotistes sur les universaux et la distinction essence/existence |
-| *Somme de logique* (*Summa totius logicae*) | 1323 | Traité de logique le plus complet du Moyen Âge ; linguistique, supposition, conséquence, sémantique des termes singuliers |
+| [[D_Oeuvres/Somme_de_logique_Ockham/Somme_de_logique_Ockham|Somme de logique]] (*Summa totius logicae*) | 1323 | Traité de logique le plus complet du Moyen Âge ; linguistique, supposition, conséquence, sémantique des termes singuliers |
 | *Quodlibeta septem* | avant 1328 | Sept questions quodlibétiques sur la puissance divine, la connaissance, la volonté et les sacrements |
 | *Opus nonaginta dierum* | 1332 | Traité politico-théologique en quatre livres, rédigé en quatre-vingt-dix jours, défendant la pauvreté radicale des Franciscains contre Jean XXII |
 | *Dialogus* | 1332–1347 | Grand dialogue politique inachevé sur les rapports entre pouvoir spirituel et pouvoir temporel ; théorie de la souveraineté et limites du pape |
