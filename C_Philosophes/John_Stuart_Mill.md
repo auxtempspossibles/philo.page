@@ -83,6 +83,16 @@
 >
 > « À la mémoire aimée et regrettée de celle qui fut l'inspiratrice, et en partie l'auteur, de tout ce qu'il y a de meilleur dans mes écrits — l'amie et l'épouse dont le sens exalté de la vérité et du droit fut mon plus puissant aiguillon, et dont l'approbation fut ma principale récompense — je dédie ce volume. » — *De la liberté*, dédicace à Harriet Taylor (Robson XVIII:5)
 
+## Réception et débats
+- **L'utilitarisme en procès** — Bernard Williams lui reproche de détruire l'intégrité personnelle (je serais obligé de tuer un innocent si le calcul l'exige) ; Rawls lui oppose la priorité des libertés et le refus d'agréger les préférences ; Moore dénonce le « sophisme naturaliste » de sa preuve du principe d'utilité.
+- **Défenses contemporaines** — R. M. Hare, Peter Singer et Derek Parfit reformulent l'utilitarisme (préférences, conséquences, impartialité) ; l'utilitarisme reste l'une des matrices de l'éthique appliquée (bioéthique, éthique animale, politiques publiques).
+- **La liberté et ses limites** — le principe de non-nuisance nourrit les débats sur la liberté d'expression (discours de haine), le paternalisme (Dworkin contre Hart) et la régulation des conduites privées. La question de Mill — où s'arrête le « nuisible à autrui » ? — n'a pas de réponse stable.
+- **Un féminisme libéral discuté** — *De l'assujettissement des femmes* est un texte fondateur, mais les féministes intersectionnelles lui reprochent son universalisme abstrait et son silence sur la race et la classe ; Mill pense l'égalité des femmes surtout à partir de la situation des femmes bourgeoises anglaises.
+
+## Pourquoi lire Mill aujourd'hui
+- **Le laboratoire du libéralisme** — il formule à la fois la liberté individuelle, ses limites et la difficulté de les tenir ensemble ; lire Mill, c'est voir le libéralisme se construire, pas se répéter.
+- **Une pensée de la réforme** — Mill ne sépare pas la théorie de l'enquête concrète : économie, logique, droit des femmes, administration coloniale. Son œuvre oblige à penser ensemble ce que la philosophie sépare souvent.
+
 ## Liens avec d'autres philosophes
 
 - **Période · [[05_XIXe_Siecle/periode|XIXe siècle]]** → Fiche de contexte : utilitarisme anglais (Bentham, Mill), positivisme, libéralisme victorien.

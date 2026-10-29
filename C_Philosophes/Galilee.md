@@ -45,6 +45,10 @@
 - **Héliocentrisme** défendu comme hypothèse cosmologique physiquement recevable, malgré la pression institutionnelle.
 - **Empirisme critique** contre l’*ipse dixit*, sans induction baconienne systématique.
 
+## Influences
+- **À l'influence de :** Archimède (mathématiques), Pythagore et Platon (mathématisation), Ficin (l'âme du monde), Copernic, Tycho Brahé (observations), Roger Bacon, Pic de la Mirandole (la dignité de la science)
+- **Il a influencé :** Descartes (méthode, mécanique), Newton (mécanique, inertie, relativité du mouvement), Huygens, Leibniz, Locke et Berkeley (qualités primaires/secondaires), Kant (la révolution copernicienne), Einstein (la relativité du mouvement, qui se réfère explicitement à Galilée), la science moderne en général
+
 ## Observations, expériences et démonstrations
 - **Observation :** les quatre corps observés autour de Jupiter ou les phases de Vénus sont datés, instrumentés et parfois accompagnés d’un dessin.
 - **Expérience réelle :** plans inclinés, pendule, chute et pesées ; Galilée contrôle certaines conditions, mais la résistance de l’air et le frottement l’empêchent de réaliser directement le vide.
@@ -116,6 +120,28 @@
 - *Sidereus Nuncius*, trad. Albert Van Helden, University of Chicago Press, 1989 ; *The Assayer*, trad. Stillman Drake, 1960.
 - Maurice Finocchiaro, *The Galileo Affair: A Documentary History*, University of California Press, 1989 ; *Retrying Galileo, 1633–1992*, 2005.
 - Henry Ansgar Kelly, « Galileo’s Non-Trial (1616), Pre-Trial (1632–1633), and Trial », *Church History* 85.4, 2016 ; Marco Beretta, « The Organization of Experimentalism at the Accademia del Cimento », *Notes and Records of the Royal Society* 54.2, 2000.
+
+## Notes personnelles
+Galilée est **l'inventeur de la science moderne** au sens strict : observation, expérience, mathématisation. Il est aussi **le penseur du procès** : son cas est l'un des **mythes fondateurs** de la **liberté de recherche**. La légende de l'Église hostile à la science est en partie un mythe (l'Église catholique, luthérienne et calviniste est divisée), mais le **procès de Galilée** est un fait historique.
+
+La science moderne naît d'une **rupture** :
+
+- avec l'**autorité d'Aristote** (la physique des lieux naturels, la chute des corps proportionnelle au poids) ;
+- avec l'**argument d'autorité** (l'observation prime sur l'enseignement) ;
+- avec le **géocentrisme** (la Terre n'est pas au centre).
+
+Mais Galilée est **encore** un homme de la Renaissance :
+
+- il cite **Pythagore et Platon** ;
+- il pratique la **magie naturelle** (l'astrologie, les talismans — Ficin !) ;
+- il écrit en **italien** (et non en latin) — c'est l'humaniste ;
+- il est **musicien** (le père est théoricien de la musique) et peintre.
+
+Galilée incarne le **moment où la Renaissance bascule dans la Modernité**. Sa trajectoire est **semblable** à celle de Giordano Bruno (qui meurt en 1600) : tous deux sont libres, mathématiques, anti-aristotéliciens, ennemis de l'orthodoxie — mais l'un meurt et l'autre survit en abjurant. La différence entre les deux destins est aussi l'**enjeu** de la liberté de conscience moderne.
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
 
 ---
 *Créée le : 2026-09-06*

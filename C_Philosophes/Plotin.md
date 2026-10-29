@@ -117,6 +117,13 @@
 - **Mystère** → [[E_Concepts/Mystere/Mystere|Mystère]]
 - **Theorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie des Formes]]
 
+## Hubs thématiques
+- **Période :** [[01_Antiquite/Neoplatonisme/periode|Antiquité tardive — Néoplatonisme]]
+- **Courant :** [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]]
+- **Discipline :** [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
+- **Concepts :** [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Dialectique/Dialectique|Dialectique]] · [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]]
+- **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] — la Forme devient l'Un, source des Ames : procession et retour.
+
 ## Notes critiques
 - **Un / être :** « au-delà de l'Être » ne signifie pas que l'Un est une entité distincte du monde. Il n'est pas non plus un néant.
 - **Procession / création :** « émanation » masque le risque de comprendre une perte de substance. Les textes parlent de production et de causalité éternelles.
@@ -126,6 +133,19 @@
 - **Citations :** « Le Bien est au-delà de l'essence » et « L'Un est parfait parce qu'il ne cherche rien... » n'ont pas été conservées comme citations exactes : ce sont des formulations composées, sans référence sûre.
 - **Homère et la « chère patrie » :** ne **pas** réintroduire la référence « *Odyssée* XX, 269 », supprimée le 2026-09-28 faute d'attestation (voir la citation I.6.8). Pour un ancrage homérique, poser la formule prudente « allégorie plotinienne du *nostos* : Ulysse arraché à Circé et à Calypso », et mentionner *Odyssée* V, 399 comme le vers que Porphyre (*VP* 22.27) mobilise sur ce thème, en signalant que l'information vient d'une source secondaire non collationnée.
 - **Sources :** Bréhier est une édition savante importante, mais Henry–Schwyzer est le texte de référence ; MacKenna et Bouillet sont des traductions, à collationner avec lui.
+
+## Notes personnelles
+
+- Plotin est souvent considéré comme **le philosophe antique le plus influent** sur la philosophie médiévale et moderne, précisément parce qu'il constitue le pont entre la pensée antique et les trois monothéismes.
+- Sa lecture de Platon est sélective et créative : il lit le *Parménide* comme une théologie affirmative de l'Un, alors que Platon l'avait probablement conçu comme un exercice dialectique.
+- La théorie de l'émanation permet à Plotin de penser la multiplicité sans postuler un acte créateur volontaire : le monde naît de la surabondance de l'Un, non d'une décision.
+- L'âme plotinienne n'est pas prisonnière du corps : elle peut s'élever par la vertu intellectuelle et la contemplation, mais reste attachée au cosmos parce qu'elle en est la source vitale.
+- La fiche de période ([01_Antiquite/Neoplatonisme/periode](../01_Antiquite/Neoplatonisme/periode)) place Plotin dans l'enchaînement chronologique des écoles hellénistiques au Moyen Âge.
+- Lire aussi : Augustin ([Augustin_d_Hippone](./Augustin_d_Hippone)) pour la transmission au christianisme latin, et Thomas d'Aquin pour la médiation scolastique.
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy / LAROUSSE / philosophes.org*
 
 ## Sources consultées
 - [SEP, « Plotinus » (Paul Kalligas, 2024)](https://plato.stanford.edu/entries/plotinus/) ; [SEP, « Neoplatonism »](https://plato.stanford.edu/entries/neoplatonism/).

@@ -73,6 +73,9 @@
 > « J'entrepris de me traiter comme d'un objet de sciences naturelles, et de prendre le thermomètre, le pouls, le compte des respirations. » — *Les Confessions*
 > « La musique ne rend ses plus grands effets que par le plaisir des sens ; cet agrément n'a de charme que par l'expression. » — *Lettre sur la musique française*
 
+## Postérité / Héritage
+Rousseau est le **seul des Lumières à retourner la critique contre le progrès lui-même** : la civilisation n'améliore pas l'homme, elle le corrompt. Cette inversion structure tout le romantisme européen (Herder, Goethe, Rousseau), puis l'écologie politique contemporaine qui voit en lui un précurseur de la critique de la croissance. Kant fonde sa morale autonome — la loi que la raison se donne à elle-même — sur l'idée rousseauiste que la liberté consiste à obéir à une loi qu'on se donne à soi-même — sans Rousseau, pas de Kant éthique. La Révolution française (*Contrat social*, livre I, chapitre 1, en particulier) puise directement dans la souveraineté populaire et l'inaliénabilité de la volonté générale. Hegel systématise la dialectique du particulier et de l'universel à partir de Rousseau. Marx reproche à Rousseau de ne pas aller assez loin : la propriété privée n'est pas seulement un abus historique, c'est le fondement du capitalisme — critique que Marx radicalise en aliénation. La pédagogique naturelle (*Émile*) anticipe le constructivisme et toutes les pédagogie actives (Pestalozzi, Montessori, Freinet) : l'enfant n'est pas un adulte en miniature, son rythme de développement doit être respecté. Le Rousseau des *Confessions* invente l'autobiographie moderne du forçage de soi : non pas la célébration du moi mais son exposition dans sa nudité, ses contradictions et ses hontes.
+
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Platon|Platon]]** → modèle républicain, éducation des âmes, vertu civique
 - **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → réponse au Leviathan : l'état de nature n'est pas une guerre de tous contre tous ; la société n'est pas seulement issue de la peur.
@@ -97,6 +100,11 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]].
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]].
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]].
+
+## Hubs
+- **Période** → [[04_Modernite/periode|Modernité]]
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Ethique]]
 
 ## Notes personnelles
 Rousseau est la figure des **Lumières qui se retourne contre les Lumières**. Il partage avec Voltaire et Diderot le combat contre l'intolérance, l'arbitraire, le dogme ; mais il accuse la **civilisation elle-même** d'être le mal. Cette tension le rend insaisissable : à la fois révolutionnaire et conservateur, individualiste et collectiviste, rationaliste et sentimental.

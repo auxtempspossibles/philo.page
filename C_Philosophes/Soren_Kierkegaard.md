@@ -38,6 +38,22 @@
 - **L'attaque de l'Église** : le christianisme danois est devenu un « christianisme de convention » ; être chrétien, c'est imiter le Christ dans la souffrance, non remplir un devoir social.
 - **Le moi comme relation** : « le moi est un rapport qui se rapporte à lui-même » — structure relationnelle qui doit se rapporter à la puissance qui l'a posée : la foi est la forme achevée de ce rapport.
 
+## Courant / École philosophique
+- **Existentialisme** (précurseur direct et fondateur)
+- Courants associés : christianisme existentiel, pensée de la singularité, critique de l'idéalisme spéculatif
+
+## Influences
+- **À l'influence de :** Socrate (ironie, accouchement, maïeutique), Platon (l'individuel vs le général), Luther (foi et grâce), les théologiens danois (Mynster)
+- **Il a influencé :** Heidegger (*Être et Temps* : être-pour-la-mort, authenticité), Sartre (*L'existentialisme est un humanisme* : liberté radicale), Camus (*Le Mythe de Sisyphe* : l'absurde, la décision), Arendt (natalité, pluralité), Jaspers (situations-limites), Marcel (existentialisme chrétien), Buber (*Je et Tu*), Wittgenstein (langage privé, règles), Tillich (théologie existentielle), la psychologie existentielle (Frankl, Boss), la thérapie existentielle contemporaine
+
+## Citations marquantes
+> « L'angoisse est le vertige de la liberté, qui naît parce que l'esprit veut poser la synthèse et que la liberté, plongeant dans son propre possible, saisit la finitude pour s'y accrocher. » — *Le concept de l'angoisse* (*Begrebet Angest*), SKS 4, p. 365 (Vigilius Haufniensis, 1844)
+
+> « Subjektivitet er Sandhed » — « La subjectivité est la vérité » — *Post-scriptum aux miettes philosophiques* (*Afsluttende Efterskrift*), SKS 7, pp. 186-187 (Johannes Climacus, 1846)
+
+## Postérité / Héritage
+Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le premier à poser l'existence individuelle comme catégorie philosophique centrale, antérieure à toute essence ou système. Son influence sur Heidegger (*Être et Temps*, 1927) est déterminante — l'analytique existentielle heideggérienne (être-pour-la-mort, authenticité, chute) est inconcevable sans Kierkegaard. Sartre reconnaîtra Kierkegaard comme précurseur dans *L'existentialisme est un humanisme* (1946), bien qu'il inverse le rapport : là où Kierkegaard oppose foi et raison, Sartre fait de la liberté radicale la condition de toute valeur. Camus, dans *Le Mythe de Sisyphe*, s'inscrit dans la filiation kierkegaardienne de l'absurde, mais refuse le « saut » vers la foi — le « kierkegaardien » serait pour Camus un « excuse » de la raison. La psychologie et la psychothérapie existentielles (Frankl, Boss, Irvin Yalom) se réclament explicitement de Kierkegaard : l'individu singulier, l'angoisse comme condition de la liberté, la confrontation au désespoir comme chemin vers l'authenticité. Jaspers fonde sa philosophie des « situations-limites » en s'appuyant sur Kierkegaard. Marcel développe le « mystère » kierkegaardien dans un existentialisme chrétien. La théologie du XXe siècle (Barth, Brunner, Tillich, Altizer) est transformée par la critique kierkegaardienne du christianisme libéral et du « Christendom ». La catégorie de l'« individu singulier » reste un point de résistance contre la société de masse et l'indifférence politique — Arendt la reprendra pour penser la natalité et l'action.
+
 ## Positions et débats
 
 - **Contre Hegel** : refus du système, de la médiation et de la « pensée objective » ; l'existence est irréductible au concept.

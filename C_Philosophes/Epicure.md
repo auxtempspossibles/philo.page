@@ -59,6 +59,21 @@
 > « La nature ne demande que ce qui est facile à obtenir ; l'habitude de la simplicité n'a rien de pénible. » — *Sentences Vaticanes* (Sent. Vat. 25, Usener)
 > « De tous les moyens que la sagesse a trouvés pour servir au bonheur de la vie, le plus excellent est l'acquisition de l'amitié. » — *Sentences Vaticanes* (Sent. Vat. 78, Usener)
 
+## Portée et limites
+
+- L'épicurisme est le premier matérialisme conséquent de la tradition occidentale : il fonde l'éthique sur la physique, sans recours à l'au-delà.
+- Sa postérité est immense : Lucrèce (*De rerum natura*), Gassendi, l'épicurisme des Lumières (Diderot, La Mettrie), la thèse de doctorat de Marx sur Démocrite et Épicure, et la philosophie contemporaine du bien-être.
+- Limite scientifique : la physique atomiste est fausse dans ses détails (atomes indivisibles, clinamen) ; sa valeur est philosophique et non physique.
+- Limite éthique : l'apolitisme et le retrait ont été lus comme une résignation ; l'épicurisme ne dit rien de la justice collective.
+
+## Positions et débats
+
+- **Contre Platon et Aristote** : refus de la théorie des Formes et de toute finalité dans la nature ; la physique épicurienne explique le monde sans dessein.
+- **Contre les stoïciens** : il refuse le destin (heimarmene) et la providence ; le clinamen introduit une part de hasard irréductible.
+- **Contre les cyniques** : l'ascèse cynique provoque pour libérer ; le Jardin propose un retrait discret — « vis caché » (*lathe biōsas*).
+- **Contre les sceptiques** : l'épicurisme est un **dogmatisme** assumé — la sensation ne trompe pas, elle est le critère ; il faut donc sortir du doute pour agir.
+- **Débat sur l'engagement** : l'apolitisme épicurien (« vis caché ») a été opposé à la citoyenneté stoïcienne ; Marx y lira au contraire une philosophie de la libération.
+
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Epicure|Démocrite]]** → (note : Démocrite n'a pas de fiche dans ce vault — influence directe sur l'atomisme) ; Démocrite pose le modèle, Épicure y ajoute le *clinamen* (déclinaison) qui brise le déterminisme.
 - **Continuité · [[C_Philosophes/Marsile_Ficin|Marsile Ficin]]** → à la Renaissance, Ficin traduit les lettres d'Épicure et réintroduit l'épicurisme dans le débat philosophique, en parallèle du néoplatonisme.
@@ -101,6 +116,18 @@
 - Le rapport aux philosophies orientales (bouddhisme, taoïsme) est fascinant : les trois poisons du bouddhisme (avidité, aversion, ignorance) correspondent aux désirs vains de l'épicurisme, et la quête de l'absence de trouble est parallèle.
 - **Points à vérifier** : (a) la formation auprès du platonicien Pamphile — source : Diogène Laërce X 1-2 ; (b) l'attribution exacte des *Sentences Vaticanes* à Épicure lui-même ou à son disciple Métrodore (Usener, *Epicurea*, 1887) — le ms. Vaticanus 1302 donne une attribution incertaine.
 - **Fact-check** : *Fact-check : 2026-09-20 — dates de naissance/décès (341/270) : vérifiées (Britannica, SEP) ; lettre à Hérodote : orthographe correcte (« Hérodote », DK 140) ; les autres attributions restent à vérifier (cf. *VERIFICATION.md*).
+
+## Repères de lecture
+- Retenir le **tétrapharmakon** comme grille : quatre peurs à dissoudre (dieux, mort, bien inaccessible, mal insupportable).
+- Distinguer le plaisir **catastématique** (en repos, absence de trouble) du plaisir **cinétique** (en mouvement) : le premier est le but.
+- Ne pas confondre épicurisme et cyrénaïsme (Aristippe) : l'un calcule, l'autre jouit de l'instant.
+- La **canonique** (sensation, prolepse, affection) est la clé épistémologique de toute l'éthique.
+- Le Jardin est une institution philosophique : amitié, entraide, mémoire du maître — pas une simple retraite.
+
+---
+*Créée le : 2025-07-25*
+*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
+*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
 
 ---
 *Créée le : 2025-07-25*

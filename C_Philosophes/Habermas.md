@@ -84,6 +84,25 @@
 > « Au lieu d'imposer à tous les autres une maxime dont je veux qu'elle soit une loi universelle, je dois soumettre ma maxime à tous les autres afin d'examiner par la discussion sa prétention à l'universalité. » — *Morale et communication. Conscience morale et activité communicationnelle*, Cerf, 1986, p. 88 (trad. fr. de *Moralbewusstsein und kommunikatives Handeln*, 1983).
 > « Irgendwie ist es ein "symbolischer Akt", der zum Ende der Frankfurter Schule gehört. » — lettre à Herbert Marcuse, 1971, citée dans S. Müller-Doohm, *Jürgen Habermas. Eine Biographie*, Suhrkamp, 2014, p. 226 (réf. donnée par la Wikipédia DE).
 
+## Portée et limites
+
+- Habermas est le **philosophe allemand le plus influent de la seconde moitié du XXe siècle** : théorie critique, sociologie, philosophie du droit, éthique de la discussion.
+- Son œuvre a nourri la démocratie délibérative, le droit constitutionnel européen, les politiques de transparence et l'idée de **patriotisme constitutionnel**.
+- Limite : l'idéal d'un débat libre et égalitaire reste peu réaliste face à la puissance de l'argent, des médias et des plateformes — objection qu'il a lui-même partiellement intégrée en 2022.
+- Limite : sa philosophie de la modernité reste largement eurocentrée ; la pluralité des modernités et l'histoire coloniale y sont peu thématisées.
+- Limite : la postérité de sa métaphysique du langage est contestée par la sociologie des sciences et par les approches systémiques.
+
+## Positions et débats
+
+- **Querelle du positivisme** (1961-1967) : contre Popper et Albert, il soutient que les sciences sociales ne peuvent être purement descriptives — elles portent un intérêt émancipatoire.
+- **Avec Gadamer** : l'herméneutique est nécessaire mais insuffisante ; la critique de l'idéologie doit percer les distorsions de la communication.
+- **Contre Luhmann** : la société n'est pas seulement un système autorégulé ; le monde vécu oppose une résistance normative à l'expansion systémique.
+- **Contre Foucault** : le langage n'est pas seulement un dispositif de pouvoir ; l'agir communicationnel vise l'accord sans domination.
+- **Avec Rawls** : convergence sur la raison publique, divergence sur son statut (procédure dialogique contre conception politique autonome).
+- **Avec Derrida** : longues hostilités, puis rapprochement public en 2003 sur l'Europe et la raison.
+- **Historikerstreit** (1986) : il dénonce la relativisation du génocide nazi et défend une mémoire critique de la Shoah — moment fondateur du débat public allemand.
+- **Critiques reçues** : idéalisation du débat (système théorique), angle mort féministe (Young, Benhabib) et postcolonial, eurocentrisme de sa philosophie de la modernité.
+
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Kant|Kant]]** → l'universalisabilité de l'impératif catégorique est reconstruite par le test de discussion (SEP, § 3.4) ; Kant est aussi la référence de *Der philosophische Diskurs der Moderne* (1985) sur l'origine du moderne et de l'« âge métaphysique ».
 - **Continuité · [[C_Philosophes/Hegel|Hegel]]** → la branche hégéliano-marxiste de l'École de Francfort, dont il se distingue par l'« intégration d'un large spectre de théories plus récentes » (Wikipédia DE).

@@ -31,6 +31,18 @@
 - **Pyrrhonisme et scepticisme académique** : Arcésilas et Carnéade font du doute une thèse (le « probable ») ; le pyrrhonien refuse même cette thèse — il ne dit pas « rien n'est vrai », il suspend.
 - **La sagesse comme manière de vivre** : Pyrrhon ne construit pas une épistémologie, il propose une *thérapie* — la tranquillité comme fin, l'absence de croyance comme moyen.
 
+## Courant / École philosophique
+- **Scepticisme pyrrhonien** (fondation)
+- Courants associés : empirisme, scepticisme académique (Arcésilau, Carneade — qui radicalisent le doute en thèse positive)
+
+## Influences
+- **A l'influence de :** Démocrite (dont les doutes sur la connaissance sensible l'auraient marqué), les gymnosophistes indiens (rencontrés lors de l'expédition d'Alexandre), les Sophistes (relativité du savoir)
+- **Il a influencé :** Timon de Phlionte (son disciple, qui transmit son enseignement), Sextus Empiricus, Montaigne (« Que sais-je ? »), Pascal (le doute méthodique), les philosophes des Lumières, Descartes (doute hyperbolique)
+
+## Citations marquantes
+> « Je ne détermine rien. » — *fragments*
+> « Les choses sont également pour moi de telle et telle nature. » — *fragments*
+
 ## Positions et débats
 
 - **Contre Platon et Aristote** : refus de la connaissance des Formes et de la science démonstrative ; les dogmatiques affirment plus qu'ils ne peuvent savoir.

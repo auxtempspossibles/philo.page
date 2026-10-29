@@ -80,6 +80,23 @@
 > 3. **Les *Dialogues* n'ont pas de sections** : la SEP les cite **par page** de l'édition Luce-Jessop ([W] 2:163-263). Ici on cite **par dialogue** (« Dialogue II »), ce qui est systématique et sans risque. Ne jamais fabriquer un « Dialogues, § 3 ».
 > 4. *Alciphron* se cite, dans la SEP, « by dialogue, section, and page number » ; *Philosophical Commentaries*, par numéro d'entrée ; *NTV*, *Siris*, *De Motu*, *Passive Obedience*, par numéro de section.
 
+## Portée et limites
+
+- Berkeley est le premier à formuler l'idéalisme comme un **empirisme conséquent** : ce n'est pas une rêverie, mais un argument qui suit de la critique des idées abstraites.
+- Sa théorie de la vision et sa critique du langage métaphysique font de lui un précurseur de la philosophie de l'esprit et de la philosophie du langage.
+- Limite : la solution théologique (Dieu comme cause permanente) est aussi le point faible — elle déplace le problème plutôt qu'elle ne le résout pour un lecteur non croyant.
+- Limite : l'accusation de solipsisme et le paradoxe de l'intersubjectivité (comment savoir qu'un autre esprit perçoit ?) restent ouverts ; son *Siris* et ses travaux tardifs sur l'eau de goudron montrent la fragilité de l'ensemble.
+
+## Positions et débats
+
+- **Contre Locke** : critiques des idées abstraites et de la substance matérielle — l'empirisme conséquent conduit à l'immatérialisme.
+- **Contre Descartes** : refus de la substance étendue comme constituant du monde physique.
+- **Contre les matérialistes et les athées** : la matière étant un mot sans idée, le matérialisme n'est pas une hypothèse mais une confusion linguistique.
+- **Avec Malebranche** : même conclusion sur la causalité divine (Dieu cause immédiate de nos perceptions), par une autre voie — l'occasionnalisme de l'un, l'immatérialisme de l'autre.
+- **Avec Hume** : Hume retire Dieu de l'édifice et retourne l'empirisme en scepticisme ; il note que les arguments de Berkeley, bien qu'anti-sceptiques, aboutissent en réalité au scepticisme.
+- **Avec Kant** : la « Réfutation de l'idéalisme » (Critique de la raison pure) prend l'idéalisme problématique — nommément Berkeley — comme cible à écarter.
+- **Avec le positivisme logique** : le phénoménalisme du XXe siècle (Mill, Ayer, les constructions logiques de Russell) prolonge l'idée que les objets sont des faisceaux d'impressions.
+
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/John_Locke|Locke]]** → critique radicale : le *Principes* détruit la substance matérielle et les idées abstraites de l'*Essai*.
 - **Continuité · [[C_Philosophes/Malebranche|Malebranche]]** → la vision en Dieu et l'« en soi » se rejoignent : le *sensorium* de Berkeley est la doctrine occasionaliste de la vision en Dieu.
@@ -116,6 +133,18 @@
 - **L'exemple mathématique àcreuser** : la division indéfinie d'une ligne est le test classique de la thèse anti-abstraction. Je n'ai pas localisé la section exacte dans le *Principes* — à sourcer avant toute reprise.
 - **Littérature secondaire du XXe siècle** (idéalisme analytique, causalité efficiente) : lead identifié, **non vérifié en ligne pour cette fiche** — à faire.
 - **Piège de datation** : le projet américain ne doit pas être résumé à « un projet de collège aux Bermudes ». C'est un dispositif **ecclésiastique et colonial** (1725-1731/1732), avec plantation et main-d'œuvre esclave (Wikipedia documente l'esclavage sur la plantation de Newport) — c'est la même opération, pas un détail annexe.
+
+## Repères de lecture
+- Trois mots-clés : **perception**, **esprit**, **idées**.
+- « *Esse est percipi* » vaut pour les idées ; « *esse est percipere* » pour les esprits.
+- Ne pas confondre immatérialisme et négation du monde sensible : la pierre est dure, mais son être est d'être perçue.
+- La critique des **idées abstraites** (Introduction du *Traité*) est la clé de tout l'argument.
+- Comparer avec Malebranche (causalité divine) et Kant (réfutation de l'idéalisme).
+
+---
+*Créée le : 2025-07-25*
+*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
+*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
 
 ---
 *Créée le : 2025-07-25*

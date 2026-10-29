@@ -155,6 +155,17 @@
 - Point sombre : la *Politique* justifie l'« **esclavage naturel** » et la subordination des femmes — thèses déjà contestées dans l'Antiquité (les stoïciens affirment l'égale dignité humaine) et rejetées sans appel par la pensée moderne.
 - Sa **théologie naturelle** (moteur immobile, « pensée de la pensée ») a fait de lui, pour les médiévaux, le philosophe providentiel — jusqu'à ce que la physique moderne sépare la question du premier principe de celle des causes naturelles.
 
+## Repères de lecture
+- Trois ruptures avec Platon : les Formes ne sont pas séparées, la connaissance commence par l'expérience, le bien se réalise dans la cité et non dans un au-delà.
+- Les **quatre causes** sont la grille de toute explication aristotélicienne : les oublier, c'est lire Aristote comme un simple empiriste.
+- L'*Organon* n'est pas un traité de logique formelle moderne : c'est un instrument (*organon*) pour bien parler et démontrer.
+- Distinguer l'**eudaimonia** (floraison, activité conforme à la vertu) du bonheur-sensation : le bonheur aristotélicien se mesure à une vie entière.
+- Postérité double : la scolastique chrétienne et islamique (Thomas, Avicenne, Averroès) et la science moderne, qui se construit largement **contre** sa physique.
+
+---
+*Créée le : 2026-07-25*
+*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+
 ---
 *Créée le : 2026-07-25*
 *Enrichie le : 2026-09-19 (creusement : biographie, œuvres, 13 idées clés, postérité, 20 liens typés)*

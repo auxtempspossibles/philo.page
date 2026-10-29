@@ -70,6 +70,26 @@
 > « Là où il y a pouvoir, il y a résistance — cependant, ou plutôt par suite, celle-ci n'est jamais en position d'extériorité par rapport au pouvoir. » — *Histoire de la sexualité*, t. 1 : *La Volonté de savoir* (1976), Gallimard, p. 125-126 (attesté, cité dans la littérature secondaire avec pagination).
 > « Le supplice ne rétablissait pas la justice ; il réactivait le pouvoir. » — *Surveiller et punir* (1975), p. 53 (page rapportée par la littérature secondaire ; édition Gallimard/Tel — pagination non revérifiée sur l'édition papier).
 
+## Portée et limites
+
+- Foucault est le penseur du pouvoir le plus influent du XXe siècle : son œuvre a transformé l'histoire, la sociologie, la criminologie, la médecine, les études de genre et le travail social.
+- Ses notions de biopouvoir, panoptisme, gouvernementalité et techniques de soi sont des outils standards pour penser la surveillance numérique et l'IA.
+- Limite : le concept de pouvoir, diffus et relationnel, explique mal le changement et tend à tout inclure.
+- Limite : son anti-humanisme normatif laisse ouverte la question des critères de la critique — par quoi juger une domination si tout savoir est un effet de pouvoir ?
+- Limite : son silence relatif sur l'État, le colonialisme et le genre est aujourd'hui largement discuté ; ses thèses historiques restent contestées dans le détail.
+
+## Positions et débats
+
+- **Avec Derrida** : la critique de la lecture foucaldienne de Descartes dans l'*Histoire de la folie* (1963) ouvre un long débat sur la méthode et sur le « texte ».
+- **Avec Sartre** : opposition entre philosophie du sujet et anti-humanisme structuraliste ; Sartre et Foucault se sont peu ménagés.
+- **Avec Habermas** : pour Foucault, la raison est traversée par le pouvoir ; pour Habermas, l'agir communicationnel vise l'accord sans domination.
+- **Avec Chomsky** (1971) : grand débat télévisé sur la nature humaine, la justice et la révolution — Foucault refuse l'idée d'une justice universelle.
+- **Avec Deleuze** (1972) : conversation « Les intellectuels et le pouvoir » ; proximité sur le pouvoir comme multiplicité de rapports.
+- **Avec les historiens** : ses thèses sur la folie et la prison ont été contestées sur le plan empirique (Mandel, Midelfort) — débat majeur sur les rapports entre philosophie et histoire.
+- **Avec le marxisme** : ni marxiste ni anti-marxiste, il déplace l'analyse de l'exploitation vers celle du pouvoir — mais refuse le pouvoir comme simple superstructure.
+- **Avec les études de genre** : Butler hérite de la critique du sujet et du « dispositif de sexualité » — tout en reprochant à Foucault son androcentrisme.
+- **L'épisode iranien** (1978-1979) : ses reportages sur la révolution iranienne et sa notion de « spiritualité politique » lui sont reprochés — un point aveugle de sa pensée politique.
+
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Nietzsche|Nietzsche]]** : la généalogie nietzschéenne (ressentiment, ascendant des valeurs « naturelles ») fournit à Foucault sa méthode des années 1970 — Nietzsche a d'ailleurs lui-même pointé Foucault du doigt (réciproque déjà posée dans la fiche Nietzsche).
 - **Opposition / distanciation · [[C_Philosophes/Sartre|Sartre]]** : Foucault refuse le sujet comme point de départ transcendantal (« narcissisme transcendantal ») et le rôle d'« intellectuel universel » — dialogue tendu de deux générations d'intellectuels français (SEP).

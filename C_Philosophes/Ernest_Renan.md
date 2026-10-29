@@ -37,6 +37,18 @@
 - **La critique du germanisme** : Renan refuse la définition objective (langue, race) au profit du vouloir-vivre collectif ; c'est le texte de référence du « patriotisme constitutionnel » avant la lettre.
 - **La question coloniale** : Renan soutient la mission civilisatrice de la France et hiérarchise les « races » dans son vocabulaire — un aspect de son œuvre que la critique postcoloniale a justement mis en cause.
 
+## Courant / École philosophique
+- **Positivisme spiritualiste**
+- Histoire des religions, libéralisme
+
+## Influences
+- **À l'influence de :** Comte (le positivisme), Strauss (*Vie de Jésus*, 1835 — la critique allemande), Herder (l'esprit des peuples), Michelet (l'histoire ressuscitée)
+- **Il a influencé :** l'exégèse historico-critique, les théoriciens de la nation (débats jusqu'à Anderson, Gellner), la laïcité française, Barrès (en débat)
+
+## Citations marquantes
+> « Une nation est une âme, un principe spirituel. » — *Qu'est-ce qu'une nation ?* (1882)
+> « L'existence d'une nation est un plébiscite de tous les jours. » — *Qu'est-ce qu'une nation ?* (1882)
+
 ## Positions et débats
 
 - **Contre l'Église catholique** : la *Vie de Jésus* lui coûte sa chaire ; il ne sera pas excommunié, mais reste l'ennemi de l'ultramontanisme et le héraut de la laïcité.

@@ -69,6 +69,21 @@
 >
 > « Rappelez-vous, monsieur le comte, que vous avez de grandes choses à faire. » — le valet chaque matin (attribué, *Encyclopædia Britannica* 1911)
 
+## Portée et limites
+
+- Saint-Simon inaugure l'idée d'une **société organisée par la science et l'industrie** : elle nourrit le positivisme de Comte, la technocratie, la planification et, par contraste critique, le marxisme.
+- Son école a transformé la France matérielle : les frères Pereire, le Crédit mobilier, les premiers chemins de fer, les canaux — une utopie qui s'est partiellement réalisée en infrastructure.
+- Limite : la confiance dans les « producteurs » fait l'économie d'une théorie du pouvoir et du conflit ; l'administration des choses peut devenir la dépolitisation des choix.
+- Limite méthodologique : la science invoquée reste largement programmatique ; la succession de Comte a imposé une rigueur que Saint-Simon n'avait pas.
+
+## Positions et débats
+
+- **Rupture avec Comte (1824)** : la querelle de paternité sur le « système » et sur la science sociale est l'un des épisodes fondateurs de la sociologie naissante.
+- **Avec les économistes libéraux** (Say, industriels libéraux) : convergence sur la production, divergence sur le rôle organisateur de l'État et de la science.
+- **Avec Marx et Engels** : dette reconnue et critique — Engels range Saint-Simon parmi les « socialistes utopiques » parce qu'il attend la réforme des producteurs éclairés, non de la lutte des classes.
+- **L'Église saint-simonienne** : après sa mort, Enfantin et Bazard organisent une véritable religion (hiérarchie, « Père suprême », communauté de Ménilmontant, doctrine de l'amour libre) — scandale et procès en 1832.
+- **Le religieux comme lien social** : *Le Nouveau Christianisme* ne propose pas un retour au dogme mais une morale commune minimale (« aimez-vous les uns les autres ») — version moderne d'une religion civile.
+
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Comte|Comte]]** → le secrétaire 1817–1824, devenu rival ; Comte revendique d'abord, puis nie sa dette (réciprocité : Comte le range en « Filiation »).
 - **Influence · [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → dette reconnue puis dépassement en « socialisme scientifique » ; Engels cite Saint-Simon en *Opposition*.
@@ -98,6 +113,18 @@
 - La rupture avec Comte (1824) marque la naissance d'un mouvement autonome : le saint-simonisme, qui irriguera l'économie (Crédit mobilier), les travaux publics (Suez), la sociologie et Marx.
 - *Le Nouveau christianisme* mêle foi du progrès et fraternité universelle : une religion laïque du progrès, inachevée au moment de sa mort.
 - ⚠️ **Deux Saint-Simon** : cette fiche ne traite que d'Henri (1760–1825). Le géologue (1675–1755), « le bon Henry » des Encyclopédistes, n'est pas fiché et ne doit pas être confondu.
+
+## Repères de lecture
+- Trois mots-clés : **industrie**, **organisation**, **capacité**.
+- La **parabole de 1819** est le meilleur résumé de sa thèse : les savants et les producteurs *sont* la nation.
+- Distinguer Saint-Simon de l'Église saint-simonienne (Enfantin, Bazard) : l'école a durci et ritualisé le programme.
+- La rupture de 1824 avec Comte explique la naissance de la sociologie — et l'effacement du maître par le disciple.
+- Comparer avec Fourier : organisation industrielle et hiérarchie de la capacité, contre association passionnée et libre.
+
+---
+*Créée le : 2026-09-07*
+*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
+*Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
 
 ---
 *Créée le : 2026-09-07*

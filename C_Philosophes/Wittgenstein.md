@@ -82,6 +82,23 @@
 > « What is your aim in philosophy ? — To show the fly the way out of the fly-bottle. » — *Philosophical Investigations*, §309 (Anscombe trans.)
 > « If you know that here is one hand, we'll grant you all the rest. » — *On Certainty*, §1 (Anscombe & Paul trans.)
 
+## Portée et limites
+
+- Wittgenstein est le philosophe qui a donné au XXe siècle **deux programmes opposés** : le langage idéal (logique) puis le langage ordinaire (usage) — la philosophie analytique en est sortie transformée.
+- Sa critique de la privation du sens, du mental et de la règle irrigue la philosophie de l'esprit, la philosophie du langage, l'anthropologie et la théologie.
+- Limite : pas de système, pas de thèse générale — sa pensée se prête à tous les usages et à tous les contresens ; le « jeu de langage » est devenu un slogan.
+- Limite : la seconde philosophie ne dit presque rien de positif sur le langage, l'esprit ou la société ; elle défait plus qu'elle ne construit.
+- Limite : l'héritage éditorial (exécuteurs testamentaires, publication posthume) a durablement façonné et parfois faussé la réception de sa pensée.
+
+## Positions et débats
+
+- **Avec Russell** : son mentor et ami, dérouté par la radicalité du *Tractatus* — qui abandonne la théorie des types et l'atomisme logique du maître.
+- **Avec le Cercle de Vienne** : il ne l'a jamais rejoint, mais il en fut l'inspirateur paradoxal ; il leur lisait des poèmes de Mörike au lieu de traiter de logique.
+- **Avec Ramsey et Sraffa** : ce dernier, par un geste napolitain, lui aurait montré que le sens est un usage — moment de naissance de la seconde philosophie.
+- **Avec Turing** : les cours de 1939 sur les fondements des mathématiques discutent le calcul et la règle.
+- **Avec Popper** : la légendaire altercation au Moral Sciences Club (1946) autour du tisonnier symbolise l'opposition entre philosophie thérapeutique et philosophie normative.
+- **Avec Kierkegaard et James** : lectures décisives pour la dimension religieuse et psychologique de sa pensée.
+
 ## Liens avec d'autres philosophes
 - **Période · [[06_Xxe_Siecle/periode|XXe siècle]]** → Fiche de contexte du XXe siècle philosophique.
 - **Filiation · [[C_Philosophes/Russell|Russell]]** → Maître et ami à Cambridge (1911-1913) ; Wittgenstein élabore le *Tractatus* en réaction à Russell (atomisme logique, types, neutralité du métalangage). Russell écrit l'introduction au *Tractatus* (1922), jugée par Wittgenstein « pleine de malentendus ». La rupture consomme la séparation entre Russell et la tradition wittgensteinienne.

@@ -33,6 +33,22 @@
 - **La prérogative et la dissolution** : le gouvernement peut être dissous sans que la société le soit ; le pouvoir revient alors au peuple, qui peut en instituer un autre.
 - **L'éducation comme formation** : l'enfant n'est pas un vase à remplir mais un être à discipliner par l'habitude et l'exemple ; l'empirisme y devient pédagogie.
 
+## Courant / École philosophique
+- **Empirisme anglais** (fondateur avec Berkeley, chef de file face au rationalisme continental)
+- Courants associés : libéralisme classique, contractualisme, droit naturel moderne
+
+## Influences
+- **À l'influence de :** Descartes (méthode, mais opposition sur les idées innées), Boyle, Sydenham (médecine), la tradition du droit naturel (Grotius, Pufendorf)
+- **Il a influencé :** Berkeley, Hume, Leibniz (controverses), Montesquieu (séparation des pouvoirs), Voltaire, les Lumières écossaises (Hutcheson, Smith), Jefferson, les Pères fondateurs américains, Bentham (utilitarisme), Mill, Rawls
+
+## Citations marquantes
+> « The understanding is the mind… a white paper, void of all characters… how come it to be furnished?… I answer, from experience. » — *Essay concerning Human Understanding* I.1.2
+
+> « The end of the law is not to abolish or restrain, but to preserve and enlarge freedom. » — *Second Treatises of Government* §57 (Nidditch ed., p. 57)
+
+## Postérité / Héritage
+Locke est le **père de l'empirisme moderne** et du **libéralisme politique classique**. Son *Essay* impose l'expérience comme source unique de la connaissance humaine et ouvrira la voie à Berkeley puis Hume, avant d'irriguer toute la tradition analytique. Son *Second Treatise* fonde la légitimité politique sur le consentement et les droits naturels préalables à toute institution — une inversion radicale de la hiérarchie Hobbes/Rousseau : les droits ne naissent pas du contrat, ils lui préexistent. La Déclaration d'Indépendance américaine (1776) paraphrase littéralement les §§87-88 du *Second Treatise* sur le droit à la vie, à la liberté et à la poursuite du bonheur (propriété). Les §§168-171 alimentent la doctrine de la résistance à la tyrannie, mobilisée par les révolutionnaires anglais, américains et français. La théorie lockienne de la propriété (travail + terre) reste un reference en économie politique (Marx, premier chapitre du *Capital*, la critique explicitement).
+
 ## Positions et débats
 
 - **Contre Descartes** : refus des idées innées ; la connaissance se construit, elle ne se découvre pas dans l'esprit.

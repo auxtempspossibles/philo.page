@@ -35,6 +35,17 @@
 - **L'œcuménisme** : Soloviev plaide pour la réunion des Églises d'Orient et d'Occident, non par soumission mais par réconciliation ; cela lui valut la censure en Russie.
 - **La question nationale** : il critique le nationalisme russe et défend le droit des peuples (polonais, juifs) — position minoritaire dans la Russie de son temps.
 
+## Courant / École philosophique
+- **Philosophie religieuse russe** (fondateur)
+- Sophiologie, slavophilisme dépassé
+
+## Influences
+- **À l'influence de :** Schelling (la dernière philosophie, la Révélation), Hegel (admiré puis critiqué), Schopenhauer, Dostoïevski (l'ami), Platon et les Pères grecs
+- **Il a influencé :** Berdiaev, Boulgakov (la sophiologie), Florenski, les symbolistes (Blok et sa Dame Belle), toute la renaissance religieuse russe
+
+## Citations marquantes
+> « L'idée russe. » — conférence à Paris (1888) : la Russie doit réconcilier l'Orient et l'Occident
+
 ## Positions et débats
 
 - **Contre le positivisme de Comte** : le « culte de l'Humanité » est une religion sans Dieu, un humanitarisme qui prépare l'Antéchrist.

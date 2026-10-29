@@ -106,6 +106,28 @@ Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présente
 - La formule « religion = instrument » réduit les *Discours* : la religion est aussi une forme de liaison sociale, de serment et d'éducation ; la critique du christianisme institutionnel ne suffit pas à conclure à l'athéisme.
 - Thomas More, Guicciardini et Érasme ne sont pas les « adversaires » que la fiche primitive suggérait ; leurs relations sont parallèles ou contrastées, avec des limites documentaires.
 
+## Notes personnelles
+Machiavel est **le penseur le plus mal lu** de l'histoire de la philosophie. Le « machiavélisme » (en mauvaise part) est une **invention** de ses ennemis — surtout des **anti-italiens** français et anglais au XVIe siècle. L'auteur du *Prince* est en réalité :
+
+1. Un **patriote républicain** (les *Discours* sont son grand œuvre) ;
+2. Un **scientifique de la politique** — il procède par observation et induction, comme Galilée en physique ;
+3. Un **ironiste** : les phrases les plus dures du *Prince* sont souvent en **paradoxe** (« Le prince ne doit pas être clément dans la mesure où la cruauté le servirait »).
+
+Le *Prince* est dédié à **Laurent II de Médicis** — Machiavel espère rentrer en grâce auprès de la dynastie qui l'a exilé. La dédicace est le sommet de l'ironie machiavélienne.
+
+Machiavel est **un précurseur de la science politique moderne** : pour la première fois, on fait de la politique un **objet d'analyse**, comme on ferait de la physique ou de l'astronomie. C'est la **révolution scientifique** appliquée à l'humain.
+
+## Repères de lecture
+- Trois mots-clés : **verità effettuale**, **virtù**, **fortuna** — l'expérience contre la norme.
+- *Le Prince* (1513) et les *Discours* (1513-1519) ne se contredisent pas : l'un traite du cas d'exception, l'autre du régime républicain durable.
+- Le « machiavélisme » est une **invention polémique** (anti-italienne, puis catholique) : Machiavel n'enseigne pas la cruauté, il décrit les moyens du pouvoir.
+- Le chapitre 18 (le renard et le lion) doit être lu avec le chapitre 15 (la vérité effective) : le réalisme est méthodologique, pas moral.
+- Postérité double : la science politique (Bodin, Hobbes, Weber, Gramsci) et la littérature anti-machiavélienne (Érasme, Gentillet).
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+
 ---
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-09-23 (creusement : biographie, carrière, cinq œuvres, treize idées clés, rhétorique, postérité et corrections factuelles)*

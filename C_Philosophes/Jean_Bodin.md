@@ -33,6 +33,18 @@
 - **La théorie monétaire** : dans sa réponse à Malestroit, il attribue la hausse des prix à l'afflux d'or et d'argent d'Amérique — une analyse pionnière de l'inflation monétaire.
 - **L'unité religieuse de la cité** : Bodin soutient que la paix civile exige une religion commune, tout en écrivant un dialogue où toutes les confessions se valent — tension jamais résolue entre le théoricien de l'État et le philosophe de la tolérance.
 
+## Courant / École philosophique
+- Philosophie politique de la Renaissance
+- Humanisme juridique
+- Précurseur de l’absolutisme et du droit public moderne
+
+## Influences
+- **A l'influence de :** Humanisme, scolastique médiévale, Machiavel
+- **Il a influencé :** Thomas Hobbes, Montesquieu, droit public moderne
+
+## Citations marquantes
+> « La souveraineté est la puissance absolue et perpétuelle d’une République » — *Les Six Livres de la République*
+
 ## Positions et débats
 
 - **Contre Machiavel** : il refuse la séparation de la politique et de la morale, et oppose à la « raison d'État » la justice et la loi naturelle — tout en empruntant au Florentin l'analyse réaliste du pouvoir.

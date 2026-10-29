@@ -63,6 +63,12 @@ L'augustinisme est l'un des courants les plus durables de l'histoire intellectue
 > « Croire, c'est entendre avec assentiment. » *(paraphrase de De libero arbitrio I, 4 ; II, 6 — le texte exact cite Isaïe 7,9 : « Nisi credideritis, non intellegetis »* — CCSL 29)
 > « Aime, et fais ce que tu veux. » — *In Io. ev. tract.* VII, 8 (PL 35, 2023 / CCSL 36)
 
+## Postérité et actualité
+- L'*ordo amoris* et la critique de l'*amor sui* moderne nourrissent les débats contemporains sur l'éthique, le consumérisme et l'identité.
+- La phénoménologie du temps augustinienne reste centrale en philosophie de l'esprit et en théologie.
+- L'herméneutique biblique moderne (Ricœur, Gadamer) reprend la distinction signe/chose, héritée de *De doctrina christiana*.
+- Le dialogue foi-raison dépasse le cadre chrétien : on le retrouve dans les débats sur la laïcité, la rationalité et le pluralisme religieux.
+
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → Augustin adapte la théorie des Formes, l'allégorie de la caverne et l'ascension de l'âme au langage chrétien de la création et de l'illumination.
 - **Filiation · [[C_Philosophes/Plotin|Plotin]]** → source directe des hypostases, de la lumière intelligible et de la vision de l'Un ; Augustin christianise l'émanation plotinienne en création ex nihilo.
@@ -99,7 +105,6 @@ L'augustinisme est l'un des courants les plus durables de l'histoire intellectue
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la triple présence de l'avenir, du passé et du présent dans l'âme.
 - **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]] — le *credo ut intelligam* et la lumière intelligible.
 - **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] — les idées divines comme archétypes de la création.
-
 
 ## Notes personnelles
 Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin dans le cadre chrétien, il offre une réponse durable au problème du mal, à la question du temps et au rapport foi-raison. Son influence traverse toute la scolastique — du côté augustinien d'Anselme et de Bonaventure — et resurgit avec force chez les Réformateurs puis chez Pascal. La phénoménologie moderne, en particulier celle de Heidegger, reprend la question augustinienne du temps comme mode de l'existence subjective.

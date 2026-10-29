@@ -43,6 +43,19 @@
 - **L'éthique** : Russell défend une position proche de l'émotivisme et de l'utilitarisme des désirs ; ses textes moraux (*Mariage et morale*, 1929 ; *La Conquête du bonheur*, 1930) ont eu une influence sociale considérable.
 - **L'engagement politique** : de l'opposition à la Première Guerre mondiale au Tribunal Russell sur le Vietnam (1967), sa vie est celle d'un intellectuel public — ce qui lui valut prison, censure et prix Nobel.
 
+## Courant / École philosophique
+- Philosophie analytique (fondateur)
+- Logisme
+
+## Influences
+- **A l'influence de :** Frege, la logique mathématique, le rationalisme classique.
+- **Il a influencé :** Toute la tradition analytique, le positivisme logique.
+
+## Citations marquantes
+> « La philosophie est un combat contre l'emprise de la magie sur le monde. » (paraphrase)
+>
+> « Le but de la philosophie est d'élargir notre conception de nous-mêmes et du monde. » (paraphrase)
+
 ## Positions et débats
 
 - **Avec Frege et Whitehead** : la logique comme fondement, mais en rupture avec le logicisme après Gödel.

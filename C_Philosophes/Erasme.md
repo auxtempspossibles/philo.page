@@ -49,6 +49,18 @@
 > « Là où l'on discute, j'interviens ; là où l'on dispute, je me tais. » — à propos des controverses religieuses
 > « Il n'y a personne qui ne soit un peu fou. » — *Éloge de la Folie*
 
+## Postérité / Héritage
+
+**L'érasmisme au XVIe siècle** — Lefèvre d'Étaples, [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] et [[C_Philosophes/Thomas_More|Thomas More]] partagent le projet de réforme par les *bonae litterae*. L'érasmisme est le terreau de la Réforme sans en être la continuation : Luther utilise les outils philologiques d'Érasme mais rompt avec son irénisme.
+
+**La querelle avec Luther** — *De libero arbitrio* (1524) inaugurale ; Luther répond par *De servo arbitrio* (1525), l'une des réponses les plus violentes de l'histoire de la théologie : Érasme est appelé « crible de Satan » (*Satan's Sift*). Érasme réplique par *Hyperaspistes* (1526–1527). La controverse révèle l'incompatibilité entre irénisme humaniste et radicalisme évangélique.
+
+**Les Lumières et la libre-pensée** — la verve satirique de l'*Eloge de la Folie*, sa critique du clergé et son agnosticisme tempéré font d'Érasme un auteur de référence pour Voltaire, Diderot et l'*Encyclopédie*. La tradition érasmienne alimente la critique anticléricale du XVIIIe siècle.
+
+**XIXe–XXe siècle** — Montaigne (qui dédie sa « Chambre » à Érasme et l'inscrit en tête de ses *Essais*), Gide (*Journal des Fleurs du Mal*, référence à Érasme comme figure de la conscience libre), Marguerite Yourcenar (*Éloges*, 1932, qui fait d'Érasme un modèle de mesure et d'indépendance), Stefan Zweig (*Triumph und Tragik des Erasmus von Rotterdam*, 1934), Roland Bainton (*Erasmus of Christendom*, 1969).
+
+**L'héritage contemporain** — Bataille organise en 1966 un « Colloque de sociologie » sur Érasme à Paris ; [[C_Philosophes/Montaigne|Montaigne]] est l'héritier direct et revendiqué le plus influent. La notion d'érasmisme désigne encore au XXe siècle un certain type d'humanisme critique, distant et ironique.
+
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Petrarque|Pétrarque]]** → modèle de l'humaniste chrétien
 - **Influence · [[C_Philosophes/Valla|Lorenzo Valla]]** → philologie critique (Érasme réédite Valla en 1505)

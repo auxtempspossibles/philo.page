@@ -122,6 +122,17 @@
 - Les passages antisémites et certaines critiques de cultes doivent être contextualisés comme des propos de son époque et de ses dialogues, sans être étendus sans preuve à toute sa pensée.
 - L'encyclopédisme de Bruno est réel, mais son unité est la « nouvelle philosophie » : kosmos, âme, Dieu et perfection intellectuelle ne se séparent pas facilement.
 
+## Repères de lecture
+- Trois mots-clés : **infini**, **monade**, **fureur héroïque** — la cosmologie comme expérience spirituelle.
+- L'infinité de l'univers n'est pas chez lui une thèse seulement scientifique : elle est la condition d'une **religion naturelle** et d'une éthique de l'élévation.
+- Distinguer le procès de Venise (1592, sur des questions philosophiques et théologiques) du procès romain (1599-1600) : c'est le second qui décide de sa mort.
+- Sa postérité est double : cosmologique (Giordano Bruno lu par les astronomes et Einstein) et philosophique (Spinoza, Leibniz, Schelling, Hegel).
+- Le « martyr de la liberté de pensée » est une figure construite au XIXe siècle (statue de 1889) autant qu'un fait historique : les deux doivent être distingués.
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+
 ---
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-09-23 (creusement : biographie, œuvres, 13 idées clés, postérité, relations typées et citations sourcées)*

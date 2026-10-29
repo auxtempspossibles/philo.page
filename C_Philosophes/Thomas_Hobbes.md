@@ -34,6 +34,28 @@
 - **Érastianisme** : l'autorité religieuse est subordonnée au souverain civil, seul juge des interprétations publiques de l'Écriture — condition de la paix religieuse.
 - **La brèche dans l'absolutisme** : le droit de se défendre contre l'agression mortelle est inaliénable ; le condamné peut résister au bourreau — ce qui a nourri les lectures libérales de Hobbes.
 
+## Courant / École philosophique
+- **Matérialisme mécaniste** (fondateur)
+- **Contratualisme** (avec Locke, Rousseau — mais absolutiste)
+- **Rationalisme géométrique** (méthode axiomatique appliquée à la morale et à la politique)
+
+## Influences
+- **À l'influence de :** Thucydide (histoire et réalisme politique), Euclide (méthode géométrique), Galilée (mécanique), Descartes (rigueur et méthode, qu'il critique), les scolastiques (qu'il combat).
+- **Il a influencé :** Spinoza (continuité matérialiste), Locke (réponse libérale), Rousseau (contrat), La Mettrie, d'Holbach, Marx (matérialisme), H.L.A. Hart, Carl Schmitt, Raymond Aron (réalisme en RI), la théorie du choix rationnel.
+
+## Citations marquantes
+> « La vie de l'homme, solitaire, pauvre, sale, brutale et brève. » — *Leviathan*, Part I, Chapitre XIII (*« the life of man, solitary, poor, nasty, brutish, and short »*)
+> « Sans pouvoir commun pour imposer la paix, les hommes sont dans cette condition qu'on appelle la guerre — guerre de chaque homme contre chaque homme. » — *Leviathan*, Part I, Chapitre XIII
+> « L'homme est un loup pour l'homme. » — *(attribué à Hobbes ; en réalité : proverbe de Plaute (*Asinaria* v.495), popularisé par Érasme (*Adagia* I 1,70), utilisé par Hobbes dans la dédicace de* De Cive *: « Man to Man is an arrant Wolfe »)*
+
+## Postérité / Héritage
+- **Libéralisme politique** : Locke et Rousseau partent de Hobbes mais refusent la souveraineté absolue. Locke inverse le rapport : les droits naturels précèdent le contrat, et le peuple peut résister à un souverain qui les viole. Rousseau radicalise la délibération collective.
+- **Matérialisme moderne** : La réduction de la pensée à la matière en mouvement anticipel'empirisme britannique (Locke), le matérialisme français du XVIIIe (La Mettrie, d'Holbach) et la neuroscience cognitive.
+- **Théorie réaliste du droit** : Hans Kelsen et Carl Schmitt répondent tous deux à Hobbes (l'un en réduisant le droit à une norme formelle, l'autre en maintenant la décision souveraine).
+- **Philosophie analytique** : H.L.A. Hart (*The Concept of Law*, 1961) reprend la distinction droit naturel/loi naturelle et critique le modèle hobbesien de la souveraineté.
+- **Relations internationales** : L'état de nature hobbesien est le socle du réalisme en Relations Internationales (Morgenthau : « politique de puissance »).
+- **Économie et théorie des jeux** : Le modèle de l'état de nature comme interaction stratégique (dilemme du prisonnier) a été formalisé par les théoriciens du choix rationnel.
+
 ## Positions et débats
 
 - **Contre Aristote** : l'homme n'est pas naturellement politique (*zoon politikon*) ; il est naturellement asocial et ne s'associe que par calcul.

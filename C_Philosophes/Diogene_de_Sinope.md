@@ -32,6 +32,20 @@
 - **Le cosmopolitisme négatif** : être citoyen du monde, pour Diogène, ce n'est pas appartenir à une humanité idéale, c'est n'appartenir à aucune cité — un exil revendiqué comme liberté.
 - **La liberté de parole comme risque** : la parrhèsia cynique se paie (exil, coups, mépris) ; elle n'est pas un droit mais une pratique de courage.
 
+## Courant / École philosophique
+- **Cynisme** (fondateur avec Antisthène)
+- Courants associés : ascèse, parrhèsia, anti-conformisme
+
+## Influences
+- **A l'influence de :** Socrate (via Antisthène), la tradition socratique de l'examen de soi
+- **Il a influencé :** Zénon de Kition (stoïcisme — qui hérite du cynisme pratique), les Cyniques romains (Caton, Pausanias), le christianisme primitif (ascèse, mendicité), Nietzsche (« Dionysiaque »)
+
+## Citations marquantes
+> « Je suis un homme, je vis comme un chien. » — à ceux qui le méprisent
+> « Ne m'empêche pas de voir le soleil. » — à Alexandre le Grand
+> « La nuit est venue, les hommes se sont éteints. » — en allumant sa lanterne en plein jour (il cherchait un homme)
+> « Je suis un cosmopolite. » — *fragments* (première occurrence du terme)
+
 ## Positions et débats
 
 - **Héritier de Socrate par Antisthène** : même examen de soi et même indifférence aux biens ; mais Diogène pousse la rupture avec les usages jusqu'à la provocation publique.

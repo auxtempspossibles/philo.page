@@ -35,6 +35,17 @@
 - **Le personnalisme** : la personne est le seul absolu acceptable ; les relations entre personnes (justice, amour, association) constituent la réalité sociale et politique.
 - **La République comme régime de la personne** : suffrage universel, école laïque obligatoire, séparation des Églises et de l'État — Renouvier fournit à la IIIe République une philosophie de la morale indépendante.
 
+## Courant / École philosophique
+- **Néo-criticisme** (fondateur français)
+- Personnalisme, républicanisme philosophique
+
+## Influences
+- **À l'influence de :** Kant (le maître corrigé), Lequier (faire la vérité, la liberté), Hume (le phénoménisme), Descartes (le *Manuel* de 1842)
+- **Il a influencé :** James (la sortie de la dépression, 1870), Boutroux, Hamelin, Brunschvicg, la philosophie républicaine (Ferry, Buisson), le personnalisme (Mounier en hérite à distance)
+
+## Citations marquantes
+> « Uchronie : l'utopie dans l'histoire. » — sous-titre d'*Uchronie* (1876, histoire contrefactuelle)
+
 ## Positions et débats
 
 - **Contre Comte** : le positivisme supprime la liberté et fait de l'humanité un grand être sans personnes ; Renouvier oppose le personnalisme au culte de l'Humanité.

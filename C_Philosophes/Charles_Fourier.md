@@ -32,6 +32,17 @@
 - **L'émancipation des femmes** : « l'extension des privilèges de la femme est le principe général de tous les progrès sociaux » (*Théorie des quatre mouvements*, 1822) — formule reprise par les féministes du XXe siècle.
 - **L'utopie amoureuse** : dans *Le Nouveau Monde amoureux*, il propose une liberté sexuelle organisée, qui fit scandale et ne fut publiée qu'en 1967.
 
+## Courant / École philosophique
+- **Fouriérisme** (fondateur)
+- Socialisme utopique
+
+## Influences
+- **À l'influence de :** les Lumières, Rousseau (la critique de la civilisation)
+- **Il a influencé :** Proudhon (le milieu fouriériste), Marx et Engels (dette critique), Godin (le familistère), Breton et les surréalistes (*Ode à Fourier*, 1947)
+
+## Citations marquantes
+> « Les attractions sont proportionnelles aux destinées. » — *Théorie des quatre mouvements*
+
 ## Positions et débats
 
 - **Avec Saint-Simon et Owen** : Engels les range ensemble parmi les « socialistes utopiques » (*Socialisme utopique et socialisme scientifique*, 1880) — ils veulent réformer la société par l'exemple, non par la lutte.

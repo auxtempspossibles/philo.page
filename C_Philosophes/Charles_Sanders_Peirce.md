@@ -34,6 +34,17 @@
 - **La sémiotique** : la triade icône/indice/symbole fonde la sémiotique moderne (Morris, Jakobson, Eco) ; le signe n'est pas seulement une représentation, il est un processus (sémiose) indéfiniment ouvert.
 - **La cosmologie évolutionnaire** : le hasard (tychisme) et la continuité (synéchisme) rendent l'univers ouvert ; l'agapisme fait de l'amour évolutif le principe de la croissance des lois de la nature.
 
+## Courant / École philosophique
+- **Pragmatisme** (fondateur)
+- Sémiotique, logique moderne
+
+## Influences
+- **À l'influence de :** Kant, Duns Scot (le réalisme des universaux), Boole et De Morgan (la logique), Hegel (admiré puis critiqué)
+- **Il a influencé :** James, Dewey, Royce, Morris, Jakobson et Eco (la sémiotique), Apel et Habermas, Putnam, Rorty
+
+## Citations marquantes
+> « Considérer quels effets pratiques… : la conception de tous ces effets est la conception complète de l'objet. » — *Comment rendre nos idées claires* (1878)
+
 ## Positions et débats
 
 - **Contre Descartes** : pas de doute universel, pas d'intuition fondatrice, pas de cogito immédiat — la philosophie doit partir de la vie quotidienne et de la communauté.

@@ -102,6 +102,17 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
 
+## Repères de lecture
+- Trois mots-clés : **Moi absolu**, **Tathandlung**, **liberté** — l'acte avant l'être.
+- La *Wissenschaftslehre* a été réécrite une dizaine de fois : il n'y a pas « une » doctrine de la science, mais des exposés successifs.
+- Distinguer l'idéalisme **subjectif** de Fichte de l'idéalisme **absolu** de Hegel et de la philosophie de la **nature** de Schelling.
+- La querelle de l'athéisme (1798-1799) est le tournant politique : de Iéna à Berlin, de la théorie du droit aux *Discours*.
+- Les *Discours à la nation allemande* doivent être lus dans leur contexte (occupation, humiliation de 1806) et non comme un nationalisme racial — le mot « nation » y est d'abord **culturel et pédagogique**.
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+
 ## Sources vérifiées
 - **SEP** — « Johann Gottlieb Fichte », révision substantielle du 18 février 2022 : biographie, sections 2 à 5, droit, morale, athéisme et réception.
 - **IEP** — « Fichte, Johann Gottlieb », Curtis Bowman : chronologie, *Tathandlung*, *Wissenschaftslehre* et athéisme.

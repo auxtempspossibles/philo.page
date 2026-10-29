@@ -40,6 +40,31 @@
 - **La chair (Leib)** : dans *Idées II*, le corps propre n'est ni chose ni esprit ; il est le point d'insertion de la conscience dans le monde — thème repris par Merleau-Ponty.
 - **L'idéalisme transcendantal** : à la fin, Husserl affirme que l'être est « un index de la conscience » — position que beaucoup de ses élèves (dont Heidegger) refuseront.
 
+## Courant / École philosophique
+- **Phénoménologie** (fondateur)
+- **Idéalisme transcendantal** (phase maturité)
+- **Antipsychologisme** (phase précoce)
+
+## Influences
+- **À l'influence de :** Brentano (*Psychologie vom empirischen Standpunkt*, 1874 — intentionalité), Frege (logique et antipsychologisme), Descartes (le doute, le *cogito*), Kant (conditions de possibilité), Weierstrass (rigueur mathématique).
+- **Il a influencé :** Heidegger, Sartre, Merleau-Ponty, Lévinas, Gadamer, Ricoeur, Edith Stein, Jan Patočka, Roman Jakobson, la PNS et la théorie de l'esprit.
+
+## Citations marquantes
+> « Revenir aux choses mêmes ! » — devise de la phénoménologie (*« Zu den Sachen selbst! »* — Hua XIX/1, S.10, *Logische Untersuchungen* II, 1, 1901)
+> « La conscience est toujours conscience de quelque chose. » *(concept d'intentionnalité — de Brentano (*Psychologie vom empirischen Standpunkt*, 1874) ; systématisé par Husserl dans* Ideas I *Hua 3/177*)
+> « Le principe de tous les principes : toute intuition originairement donatrice est une source de droit pour la connaissance. » — *Ideas I*, Hua 3/1, §24
+
+## Postérité / Héritage
+- **Phénoménologie transcendantale** : Husserl reste la référence — Roman Jakobson, Jan Patočka (qui prolonge le *Lebenswelt*), Luigi Pareyson.
+- **Heidegger** (*Être et temps*, 1927) : Part de Husserl mais opère un « tournant ontologique » — l'être-au-monde remplace la conscience constituante. Husserl critiquera cette dérive.
+- **Sartre** (*La Transcendance de l'ego*, 1936 ; *L'Être et le Néant*, 1943) : Reprend l'intentionnalité, la conscience comme néant, l'existence précède l'essence — mais refuse le sujet transcendantal.
+- **Merleau-Ponty** (*Phénoménologie de la perception*, 1945) : Continue Husserl en insistant sur le corps vécu (*Leib*) comme chair du monde. Critique la distinction sujet/objet.
+- **Lévinas** : Formation chez Husserl et Heidegger, mais refuse la primauté de la conscience — l'éthique précède l'ontologie, autrui précède le monde.
+- **Ricoeur** : Médiation entre Husserl et Heidegger, la herméneutique et la philosophie analytique.
+- **Phénoménologie herméneutique (Gadamer)** : Le *Lebenswelt* et l'horizon de sens nourrissent *Vérité et Méthode*.
+- **Phénoménologie et PNS** : La notion d'empathie (*Einfühlung*) a été prolongée par la théorie de l'esprit, la neuroscience sociale et la psychopathologie.
+- **Philosophie contemporaine de l'esprit** : L'intentionnalité est redevenue centrale (Searle, Dennett) ; la structure noèse-noème dialogue avec les théories de la représentation.
+
 ## Positions et débats
 
 - **Avec Frege** : la critique du premier livre conduit Husserl hors du psychologisme ; la logique est objective.
@@ -81,7 +106,6 @@
 - **Etre** → [[E_Concepts/Etre/Etre|Être]] — l'être comme corrélat de la conscience constituante (idéalisme transcendantal).
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — l'intentionnalité de la conscience.
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la conscience intime du temps.
-
 
 ## Notes personnelles
 - Husserl cherche à sauver la philosophie de la psychologisation : il ne veut pas étudier « comment l'esprit fonctionne », mais « comment les essences apparaissent ».

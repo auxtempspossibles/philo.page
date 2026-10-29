@@ -35,6 +35,18 @@
 - **L'agnosticisme** : science et religion ne se contredisent pas — elles parlent de deux ordres : le connaissable (relatif) et l'Inconnaissable (absolu). C'est le premier usage philosophique majeur du terme « agnostique » (d'Huxley, popularisé par Spencer).
 - **La « survivance du plus apte »** : l'expression vient bien de Spencer (1864), et Darwin l'adopte en 1869 pour la cinquième édition de *L'Origine des espèces* — nuance importante contre l'idée d'un « darwinisme » social d'origine darwinienne.
 
+## Courant / École philosophique
+- **Évolutionnisme** (fondateur en philosophie)
+- Positivisme anglais, libéralisme, utilitarisme (prolongé)
+
+## Influences
+- **À l'influence de :** Lamarck, Malthus, Smith, Mill, Comte (admiré puis critiqué), Hume
+- **Il a influencé :** Darwin (qui adopte « survival of the fittest »), Taine (l'évolutionnisme), Durkheim (dialogue critique), Sumner et le darwinisme social américain, la sociologie et l'anthropologie
+
+## Citations marquantes
+> « La survivance du plus apte. » — *Principles of Biology* (1864)
+> « La liberté de chacun finit où commence celle d'autrui. » — *Social Statics* (1851)
+
 ## Positions et débats
 
 - **Avec Darwin** : dette croisée — Darwin fournit le mécanisme (sélection naturelle), Spencer la formule et l'extension sociale ; Darwin refusera d'en tirer une morale.

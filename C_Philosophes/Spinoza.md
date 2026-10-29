@@ -47,6 +47,9 @@
 > « La béatitude n'est pas le prix de la vertu, mais la vertu elle-même. » — Éthique, V
 > « L'État le plus naturel, et celui qui convient le plus à la liberté humaine, c'est la démocratie. » — Traité politique
 
+## Postérité / Héritage
+Spinoza est le **pivot de la philosophie moderne** : Hegel le dit sans ambages — « il faut passer par Spinoza pour faire de la philosophie », et « qui ne commence pas par Spinoza ne connaît rien à la philosophie ». Son **panthéisme immanentiste** (Dieu=Nature) a anticipé l'évolutionnisme et l'écologie politique : il n'y a pas de transcendance, tout est dans le monde, tout est interconnecté. Deleuze (*Spinoza : philosophie pratique*, 1981) redécouvre Spinoza contre l'hégélianisme : le corps comme agencement de forces, les affects comme matériau politique, la joie comme ethique. Negri (*L'Anomalie sauvage*, 1981) fait de Spinoza le penseur de la multitude et de la puissance contre la souveraineté, filiation directe avec Hardt/Negri (*Empire*, 2000). La physique contemporaine (Einstein, Smolin) se réclame d'un spinozisme sans surnature : un monde clos, localement divers, intelligemment organisé. Le « Deus sive Natura » est devenu un mantra de l'éthique environnementale : tout est dans la Nature, rien ne lui est extérieur.
+
 ## Liens avec d'autres philosophes
 
 - **Continuité · [[C_Philosophes/Descartes|Descartes]]** → Spinoza reprend le dualisme corps/âme de Descartes mais le radicalise : ce ne sont pas deux substances mais un seul mode sous deux attributs (pensée et étendue). Il conserve l'idée de science claire et distincte, mais refuse la liberté d'indifférence.
@@ -93,7 +96,6 @@
 - **Libre arbitre** → [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] — l'illusion du libre arbitre : la liberté comme connaissance de la nécessité.
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — la naturalisation : le premier principe est l'ordre des lois de la nature, non un sujet (*Deus sive Natura*).
 - **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — la *causa sui* : la nature comme cause de elle-même, qui ne s'explique par rien d'autre.
-
 
 ## Notes personnelles
 

@@ -81,6 +81,24 @@
 > « cette certitude d'un monde commun est en nous l'assise de la vérité. » — *Le Visible et l'invisible*, p. 27
 > « Les problèmes posés dans la Phénoménologie de la perception sont insolubles parce que j'y pars de la distinction conscience, objet. » — *Le Visible et l'invisible*, notes de travail, p. 253 *(auto-critique)*
 
+## Portée et limites
+
+- Merleau-Ponty est le fondateur de la **phénoménologie incarnée** et l'ancêtre reconnu de la cognition incarnée, de la philosophie du corps et de l'esthétique de la perception.
+- Son influence touche la peinture et l'architecture, la psychiatrie (phénoménologie clinique), les sciences cognitives et la philosophie du langage.
+- Limite : son ontologie de la chair est restée inachevée (*Le Visible et l'Invisible* s'arrête en cours de route) — le programme n'a pas reçu sa forme finale.
+- Limite : ses écrits politiques des années 1947-1955 sont datés par la guerre froide, même si leur méthode critique reste utile.
+- Limite : la notion d'« ambiguïté » a été reprochée comme un refus de conclure — objection qui vise aussi son style, dense et sinueux.
+
+## Positions et débats
+
+- **Avec Husserl** : il radicalise la phénoménologie en y intégrant le corps et l'incarnation, en s'appuyant sur les inédits (Ideen II, la Krisis) plutôt que sur les seuls textes publiés.
+- **Contre Sartre** : ami puis adversaire — la liberté absolue et le dualisme en-soi/pour-soi ignorent la finitude corporelle et l'épaisseur du social ; *Les Aventures de la dialectique* (1955) scelle la rupture.
+- **Avec le marxisme** : *Humanisme et terreur* défend un marxisme critique (contre l'anticommunisme de salon), mais refuse le « ultra-bolchevisme » qui fait du prolétariat un sujet pur.
+- **Avec Descartes** : *L'Œil et l'Esprit* relit la *Dioptrique* — le « sentir » précède le cogito ; la vision est déjà pensée, mais une pensée incarnée.
+- **Avec Bergson** : la durée et la perception sont reprises, mais Merleau-Ponty reproche à Bergson une philosophie de la conscience trop peu incarnée.
+- **Avec la psychanalyse et Lacan** : le stade du miroir et l'imaginaire recoupent ses descriptions de l'enfant devant le miroir ; l'inconscient reste pour lui un problème ouvert.
+- **Avec les sciences cognitives** : Dreyfus et Varela revendiquent Merleau-Ponty comme ancêtre de l'**énaction** et de la cognition incarnée ; le débat sur le rôle du corps dans la perception se poursuit aujourd'hui.
+
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Husserl|Husserl]]** → Héritage de la méthode (réduction, éidétique, intentionnalité) et de la « foi perceptive » ; visitateur des Archives Husserl à Louvain en avril 1939, il y consulte notamment *Idées II* et des sections de la *Krisis*. Il abandonne l'idéalisme transcendantal au profit d'une ontologie de la chair.
 - **Influence · [[C_Philosophes/Heidegger|Heidegger]]** → La question de la vérité ontologique traverse *Le Visible et l'invisible* ; Merleau-Ponty retient Heidegger contre les philosophies de la réflexion, mais refuse sa métaphysique et radicalise l'idée d'un « avec » charnel.

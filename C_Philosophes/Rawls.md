@@ -35,6 +35,19 @@
 - **La raison publique** : les décisions sur les questions constitutionnelles essentielles doivent être justifiées par des raisons que tous les citoyens raisonnables peuvent accepter — d'où le débat sur la place des arguments religieux.
 - **Le droit des gens** : *The Law of Peoples* étend la théorie aux relations internationales, mais refuse un principe de différence mondial ; il parle de « peuples accablés » et d'un devoir d'assistance, non de redistribution globale.
 
+## Courant / École philosophique
+- Philosophie politique contemporaine
+- Libéralisme politique
+
+## Influences
+- **A l'influence de :** Kant (impératif catégorique), la tradition du contrat social (Locke, Rousseau).
+- **Il a influencé :** La théorie de la justice moderne, les politiques sociales libérales.
+
+## Citations marquantes
+> « La justice est la première vertu des institutions sociales. » — *Théorie de la justice*, §1 (1971)
+>
+> « Nous ne devons pas chercher à faire de la justice une question d'utilité, mais de droit. » (paraphrase)
+
 ## Positions et débats
 
 - **Contre l'utilitarisme** (Mill, Bentham, Sidgwick) : la justice n'est pas la maximisation du bien-être ; les droits ne se négocient pas.

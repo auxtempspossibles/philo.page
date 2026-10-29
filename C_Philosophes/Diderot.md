@@ -153,6 +153,17 @@ Diderot est **l'anti-Rousseau** (nature : perfectible mais corrompue chez lui, b
 
 L'**anti-colonialisme du *Supplément*** et les *Deux Indes* font de Diderot un ancêtre de l'abolitionnisme et de la critique impériale — thèses aujourd'hui bien établies (Benot 1970, SEP).
 
+## Repères de lecture
+- Trois mots-clés : **matière sensible**, **encyclopédie**, **dialogue** — la philosophie comme genre littéraire.
+- Le matérialisme de Diderot n'est pas mécaniste : la sensibilité et le vivant y sont premiers (d'où l'intérêt de la biologie contemporaine).
+- Sa trilogie matérialiste : *Entretien entre d'Alembert et Diderot*, *Le Rêve de d'Alembert*, *Suite de l'Entretien* — à lire d'un seul tenant.
+- Le *Paradoxe sur le comédien* est le grand texte esthétique : l'acteur joue d'autant mieux qu'il ne ressent pas.
+- Contraste structurant : Diderot contre Rousseau (nature, famille, religion) — le duel intellectuel du siècle.
+
+---
+*Créée le : 2026-09-06*
+*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+
 ---
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-09-22 (creusement : biographie vérifiée Vincennes/Encyclopédie/voyage russe, 13 idées clés, section Postérité, 13 citations avec statut)*

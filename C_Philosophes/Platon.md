@@ -55,6 +55,12 @@
 > « L'amour est l'enfant du Ressource et de l'Expédient. » — *Le Banquet* (discours de Diotime)
 > « Le plus grand bien de l'âme, c'est de devenir aussi semblable que possible au divin. » — *Théétète*
 
+## Postérité / Héritage
+- **Alfred North Whitehead** : dans *Processus et Réalité*, il écrit que « toute philosophie occidentale n'est qu'une série de notes de bas de page à Platon » — formule qui place Platon comme source du canon occidental.
+- **Néoplatonisme** : Plotin (IIIe s.), Proclus (Ve s.) systématisent la hiérarchie des hypostases (l'Un, le Nous, l'Âme) et réinterprète Platon dans une perspective mystique : pont vers la pensée chrétienne (Augustin, Pseudo-Denys l'Aréopagite).
+- **Platonisme de la Renaissance** : [[C_Philosophes/Marsile_Ficin|Marsile Ficin]] traduit l'ensemble des dialogues de Platon en latin (*Opera*, 1484) ; à Florence, l'Académie des Médicis cultive une philosophie de l'amour et de la beauté (Botticelli, « Naissance de Vénus »).
+- **Platonisme britannique (XIXe–XXe)** : à Cambridge, **A. E. Taylor** (sa biographie *Plato: the Man and His Work*, 1926) ; à Oxford, **F. H. Bradley** (idéalisme) — un idéalisme britannique marqué par Platon.
+
 ## Liens avec d'autres philosophes
 - **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** → Fiche de contexte historique et point d'entrée vers Socrate, Platon et Aristote.
 - **Filiation · [[C_Philosophes/Socrate|Socrate]]** → Maître de Platon. Dans les dialogues jeunes, Socrate est le protagoniste ; dans les dialogues matures, Platon développe ses propres idées sous le masque de Socrate.
@@ -116,7 +122,6 @@
 - **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — le refus de s'évader du *Criton* comme fondement de l'exemplarité.
 - **Simulacre** → [[E_Concepts/Simulacre/Simulacre|Simulacre]] — la division de l'image en icône et simulacre dans le *Sophiste*.
 - **la montée de l 'âme et les Formes, lues dans la Torah** → [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon_Alexandrie.md]].
-
 
 ## Notes personnelles
 - Le fait que Platon ait écrit sous forme de **dialogues** (et non de traités) est en soi un choix philosophique : la vérité se construit par l'échange dialectique, non par le dogme.

@@ -32,6 +32,18 @@
 - **La propriété et le travail** : la propriété légitime est celle qui sert le bien commun ; le travailleur doit être associé, non traité comme un instrument — thème du *New Liberalism*.
 - **L'éducation** : la liberté réelle suppose l'instruction ; Green fut un artisan de l'école publique et de la réforme universitaire.
 
+## Courant / École philosophique
+- **Idéalisme britannique** (néo-hégélien)
+- **Libéralisme d'Oxford** — fondateur du « New Liberalism » (libéralisme réformé, qui réconcilie liberté individuelle et action collective)
+
+## Influences
+- **À l'influence de :** Hegel (l'absolu, la volonté, le tout), Kant (la raison pratique), Rousseau (la volonté générale), Fichte, le protestantisme.
+- **Il a influencé :** F.H. Bradley et Bernard Bosanquet (l'idéalisme britannique) ; L.T. Hobhouse et les libéraux du « New Liberalism » (État providence de Lloyd George) ; la notion moderne de liberté positive, théorisée par Isaiah Berlin dans *Deux conceptions de la liberté* (1958).
+
+## Citations marquantes
+> « Une liberté n'a de valeur réelle que dans la mesure où elle fait partie d'une œuvre que le corps collectif des citoyens mène ensemble. » — *Lectures on the Principles of Political Obligation*
+> « Le vrai bien de l'homme, en tant qu'être moral, est l'épanouissement complet de ses facultés les plus humaines. » — *Prolegomena to Ethical Theory*
+
 ## Positions et débats
 
 - **Contre Herbert Spencer et les libéraux du laissez-faire** : la liberté n'est pas l'absence de contrainte étatique ; les « contrats libres » entre un patron et un ouvrier affamé ne sont pas libres.
