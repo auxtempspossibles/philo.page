@@ -136,16 +136,11 @@
 
 ## Notes personnelles
 
-- Plotin est souvent considéré comme **le philosophe antique le plus influent** sur la philosophie médiévale et moderne, précisément parce qu'il constitue le pont entre la pensée antique et les trois monothéismes.
-- Sa lecture de Platon est sélective et créative : il lit le *Parménide* comme une théologie affirmative de l'Un, alors que Platon l'avait probablement conçu comme un exercice dialectique.
-- La théorie de l'émanation permet à Plotin de penser la multiplicité sans postuler un acte créateur volontaire : le monde naît de la surabondance de l'Un, non d'une décision.
-- L'âme plotinienne n'est pas prisonnière du corps : elle peut s'élever par la vertu intellectuelle et la contemplation, mais reste attachée au cosmos parce qu'elle en est la source vitale.
-- La fiche de période ([01_Antiquite/Neoplatonisme/periode](../01_Antiquite/Neoplatonisme/periode)) place Plotin dans l'enchaînement chronologique des écoles hellénistiques au Moyen Âge.
-- Lire aussi : Augustin ([Augustin_d_Hippone](./Augustin_d_Hippone)) pour la transmission au christianisme latin, et Thomas d'Aquin pour la médiation scolastique.
-
----
-*Créée le : 2026-09-06*
-*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy / LAROUSSE / philosophes.org*
+- **Le relais :** Plotin est le passeur par lequel le platonisme entre dans la pensée chrétienne, juive et musulmane — non parce qu'il serait « le plus influent », mais parce que sa lecture fournit la grammaire de l'Un, de la procession et de la remontée.
+- **Lecture sélective :** il lit le *Parménide* comme une théologie affirmative de l'Un ; cette lecture est créative et ne se présente pas comme l'intention de Platon.
+- **Émanation :** la multiplicité naît de la surabondance de l'Un, sans acte créateur volontaire — à tenir avec les distinctions de *Notes critiques* (production éternelle, non perte de substance).
+- **L'âme :** elle n'est pas prisonnière du corps et peut s'élever par la vertu intellectuelle et la contemplation, mais reste attachée au cosmos parce qu'elle en est la source vitale ; la « descente » doit être conciliée avec l'âme « non descendue » (*I.1.12* ; *IV.8.8*).
+- **Pour situer :** période [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]] ; transmission latine [[C_Philosophes/Augustin_d_Hippone|Augustin]] ; médiation scolastique [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]].
 
 ## Sources consultées
 - [SEP, « Plotinus » (Paul Kalligas, 2024)](https://plato.stanford.edu/entries/plotinus/) ; [SEP, « Neoplatonism »](https://plato.stanford.edu/entries/neoplatonism/).
