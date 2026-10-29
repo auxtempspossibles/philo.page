@@ -46,7 +46,7 @@
 - **Empirisme critique** contre l’*ipse dixit*, sans induction baconienne systématique.
 
 ## Influences
-- **À l'influence de :** Archimède (mathématiques), Pythagore et Platon (mathématisation), Ficin (l'âme du monde), Copernic, Tycho Brahé (observations), Roger Bacon, Pic de la Mirandole (la dignité de la science)
+- **À l'influence de :** Archimède (mathématiques), la tradition pythagoricienne et platonicienne (mathématisation), Copernic, Tycho Brahé (observations), Roger Bacon, Pic de la Mirandole. La filiation ficinienne (« l'âme du monde ») est **retirée** : l'IEP documente un contexte florentin, non une dépendance directe (voir *Notes critiques*).
 - **Il a influencé :** Descartes (méthode, mécanique), Newton (mécanique, inertie, relativité du mouvement), Huygens, Leibniz, Locke et Berkeley (qualités primaires/secondaires), Kant (la révolution copernicienne), Einstein (la relativité du mouvement, qui se réfère explicitement à Galilée), la science moderne en général
 
 ## Observations, expériences et démonstrations
@@ -122,26 +122,10 @@
 - Henry Ansgar Kelly, « Galileo’s Non-Trial (1616), Pre-Trial (1632–1633), and Trial », *Church History* 85.4, 2016 ; Marco Beretta, « The Organization of Experimentalism at the Accademia del Cimento », *Notes and Records of the Royal Society* 54.2, 2000.
 
 ## Notes personnelles
-Galilée est **l'inventeur de la science moderne** au sens strict : observation, expérience, mathématisation. Il est aussi **le penseur du procès** : son cas est l'un des **mythes fondateurs** de la **liberté de recherche**. La légende de l'Église hostile à la science est en partie un mythe (l'Église catholique, luthérienne et calviniste est divisée), mais le **procès de Galilée** est un fait historique.
-
-La science moderne naît d'une **rupture** :
-
-- avec l'**autorité d'Aristote** (la physique des lieux naturels, la chute des corps proportionnelle au poids) ;
-- avec l'**argument d'autorité** (l'observation prime sur l'enseignement) ;
-- avec le **géocentrisme** (la Terre n'est pas au centre).
-
-Mais Galilée est **encore** un homme de la Renaissance :
-
-- il cite **Pythagore et Platon** ;
-- il pratique la **magie naturelle** (l'astrologie, les talismans — Ficin !) ;
-- il écrit en **italien** (et non en latin) — c'est l'humaniste ;
-- il est **musicien** (le père est théoricien de la musique) et peintre.
-
-Galilée incarne le **moment où la Renaissance bascule dans la Modernité**. Sa trajectoire est **semblable** à celle de Giordano Bruno (qui meurt en 1600) : tous deux sont libres, mathématiques, anti-aristotéliciens, ennemis de l'orthodoxie — mais l'un meurt et l'autre survit en abjurant. La différence entre les deux destins est aussi l'**enjeu** de la liberté de conscience moderne.
-
----
-*Créée le : 2026-09-06*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+- **« Inventeur de la science moderne » :** formule de réception, pas description. Ce que la fiche documente est plus étroit et plus solide — mathématisation de la philosophie naturelle, contrôle instrumental, primat de l'observation sur l'*ipse dixit* ; la formule est écartée comme mythe de rupture dans *Notes critiques*.
+- **Rupture et continuité :** la rupture est réelle sur trois points (autorité d'Aristote, argument d'autorité, géocentrisme) ; elle coexiste avec des traits de la Renaissance — l'italien comme langue de la science, la référence pythagoricienne et platonicienne, la culture musicale du père. La « magie naturelle » et la filiation ficinienne, elles, ne sont **pas** documentées : ne pas les réintroduire.
+- **Le procès :** le cas est devenu un mythe fondateur de la liberté de recherche ; la fiche sépare le fait (1633) de sa mise en récit. La comparaison avec Bruno (1600) reste utile à condition de ne pas en faire une typologie : l'un est exécuté, l'autre abjure, et les procédures diffèrent.
+- **À lire dans la fiche :** *Observations, expériences et démonstrations* pour ce que Galilée fait réellement ; *Le procès de 1633* pour la chronologie ; *Notes critiques* pour les formules retirées.
 
 ---
 *Créée le : 2026-09-06*
