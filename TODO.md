@@ -436,6 +436,22 @@ Les dettes constatées après la fusion ont été **soldées** :
 | Concepts sous le seuil de profondeur | 3 | **0** | `c4ae50d` (Épochè 53 l., Idéalisme subjectif 53 l., Tathandlung 51 l.) |
 | Avertissements de citation | 50 | **0** | `ba78bd8` (attribution avant citation reconnue + 3 corrections) |
 
+### Rattrapage de la fusion (2026-10-28)
+
+La fusion du 27-10 conservait **une version par fiche** sans réinjecter les apports de l'autre
+lignée : **38 fiches sur 61** avaient perdu au moins une section (les deux lignées n'utilisaient pas
+le même gabarit — local : *Citations marquantes*, *Influences*, *Courant*, *Postérité*, *Hubs*,
+*Concepts associés* ; distant : *Portée et limites*, *Positions et débats*, *Idées clés —
+développement*, *Repères de lecture*).
+
+- **88 sections réinjectées dans 37 fiches** (`5ce4129`), puis replacées dans l'ordre canonique.
+- Exclues volontairement : « Idées clés — développement » (doublon) et variantes mal titrées.
+- Défauts ramenés par les contenus de septembre, corrigés : 1 lien cassé (`Guillaume_Bude`),
+  4 fragments hallucinés (`ты`, `哥哥`, `一对一`), 2 citations non attribuées (Rawls, Russell),
+  7 coquilles dans la « Postérité » de Husserl.
+- ⚠️ **À relire** : ces sections proviennent des versions de septembre et n'ont pas toutes la
+  densité de sourcing des fiches revues — une passe de copy-edit reste utile.
+
 - Les artefacts étaient de vrais défauts de contenu : fragments chinois, russes et anglais
   hallucinés dans les fiches creusées en septembre (« 才会有 », « 稳固 », « философия »,
   « 社会中 », « 科学 », « secretary », « friendship »…), plus « .gen malin » pour « génie malin »
