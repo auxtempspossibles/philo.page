@@ -1,17 +1,43 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-10-28** — le dépôt est désormais
-> **relié à GitHub** (`origin` = `soloofboom/Philo`, privé) et les deux lignées historiques ont été
-> **fusionnées**. État à jour : section « ▶ Reprise — 2026-10-28 » ci-dessous ; les sections
-> datées de septembre sont conservées comme archive.
-> Résumé : chantier **A (relecture / fact-check de la dette de revue) 2/7** (`Plotin` ✅ `b1e8ee0`,
-> `Giordano_Bruno` ✅ `a028c78`) ; discipline de recherche web dans `VERIFICATION.md` ; erreur de
-> mesure « `Plotin` 1 citation » rectifiée (7 en réalité) ; **deux consignes de revue rectifiées le
-> 28-09 après remesure** : `de.wikisource.org` n'est **pas** inaccessible (le corpus Fichte/Feuerbach
-> y est) et `Machiavel` **a bien** une section `## Postérité` (l. 48) — ne pas l'« ajouter ».
+> quoi que ce soit dans le vault. Dernière révision : **2026-10-29** — état remesuré sur disque,
+> dette de fusion réparée. État à jour : section « ▶ Reprise — 2026-10-29 » ci-dessous ; les
+> sections datées de septembre sont conservées comme archive.
+> Résumé : la « dette de revue » annoncée en octobre **n'était pas celle du disque** (les 5
+> fiches portaient déjà un `Fact-check : 2026-09-23`) ; c'est la **fusion `5ce4129`** qui avait
+> réinjecté 88 sections de septembre dans 37 fiches, dont 4 **contredisant la revue** — réparées
+> le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`). Restent **33 fiches** de la
+> fusion à auditer, par tranches A/B/C : `PLAN.md` §18.4. **Le « 39 retours manquants » est
+> périmé : la mesure est à 0 depuis `6932b84`.**
 
-## ▶ Reprise — 2026-10-28 (état réel, remesuré sur disque)
+## ▶ Reprise — 2026-10-29 (état réel, remesuré sur disque)
+
+- **Mesures du jour** : `verify_links.py` → **402 fichiers, 7 111 liens, 0 cassé, 0 fuite
+  `wiki/`** ; `--bidirectional` → **0 manquante (OK ✓)** ; `depth_metrics.py` → **0 sous seuil** ;
+  `citation_check.py` → 0 erreur, 0 avertissement ; `artifact_check.py` → 0 ; `INDEX.md`
+  régénéré (`build_index.py --check` OK, 669 lignes).
+- **Ce qui a été réparé** : 4 sections `## Notes personnelles` réinjectées qui **défaisaient** le
+  fact-check du 23-09 (Galilee : Ficin et « inventeur de la science moderne » ; Machiavel :
+  « anti-italiens » et pseudo-citation du chap. 18 ; Feuerbach : contrefactuel Marx et « retour à
+  Feuerbach » ; Plotin : « le philosophe antique le plus influent »), + **11 pieds `*Créée le*`
+  dupliqués**. Décision : notes **réécrites**, pas supprimées — notes de lecture sans assertion
+  factuelle, chacune renvoyant aux sections qui prouvent.
+- **Ce qui reste** : audit des **33 fiches** restantes de `5ce4129` (tranche A : 16 fiches au trio
+  mécanique ; tranche B : 7 fiches en prose doctrinale ; tranche C : assertions et `Postérité`),
+  puis spot-check des pieds `2026-09-23` (1-2 loci par fiche), puis S1→S3 œuvres (rangs 26-60,
+  cible 45 % → ~57 %). Détail et ordre : `PLAN.md` §18.4-18.5.
+- **Couverture œuvre ↔ penseur : 45 % (73/160)** — 87 sans œuvre au dénominateur large
+  (64 sur `C_Philosophes` seul, 137 fiches).
+- **Garde-fous** : `depth_metrics.py`, `citation_check.py`, `artifact_check.py` doivent rester à
+  **0** ; `verify_links.py --bidirectional` doit rester **OK** ; ne jamais reprendre un chiffre
+  d'un doc sans le remesurer ; `copilot/` et `.copilot/` sont hors contenu (ignorés des scripts).
+- **Piège ajouté** : **une fusion peut défaire un fact-check.** Réinjecter les sections d'une
+  lignée non relue réintroduit des affirmations que l'autre avait retirées, et le pied
+  `Fact-check` reste en place. Après toute fusion : comparer les sections réinjectées aux
+  `## Notes critiques` des fiches ; un pied `Fact-check` est une **date**, pas une garantie.
+
+## ▶ Archive — 2026-10-28 (fusion des lignées, dettes soldées)
 
 - **Dépôt relié à GitHub** : `origin` = `https://github.com/soloofboom/Philo.git` (privé) ;
   `main` local = `main` distant ; branche `archive/main-local-20260928` = état du 28 septembre.
@@ -108,13 +134,20 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
   `git merge` de la branche `feat/auto-*` sur `main` avant de clôturer.
 - Trous connus à ne pas perdre de vue :
   - **Aristote** : audit `philo-verify` **clos** (2026-09-22) — 8 Bekker + Hegel §20 confirmés, 0 correction.
-  - `verify_links.py --bidirectional` signale **39** retours manquants côté hubs `E_Concepts/` et
-    `B_Disciplines/` (vivier des fiches courtes). Chantier ouvert, non bloquant.
+  - `verify_links.py --bidirectional` signalait **39** retours manquants côté hubs `E_Concepts/` et
+    `B_Disciplines/` (vivier des fiches courtes). **Périmé : 0 depuis `6932b84`** (mesure du 29-10).
   - 5 corrections factuelles notées dans le batch du 2026-09-20 (détails dans `TODO.md`) — décès
     Montaigne, naissance Sartre, Manchester vs Wuppertal (Wittgenstein), œuvre fictive supprimée,
     Berlin/Mill (liberté positive/négative).
 
-## ▶ Reprise — prochaine session (à lire avant « État au 2026-09-28 »)
+## ⚠️ Archive — « Reprise — prochaine session » (PÉRIMÉE le 2026-10-29)
+
+> **Ne pas exécuter cette section telle quelle.** Elle date du 2026-09-28 et décrit la dette de
+> revue de `eb67414` (2/7). Depuis : `Plotin` et `Bruno` sont faits, mais surtout la **fusion**
+> a changé la nature du travail — voir « ▶ Reprise — 2026-10-29 » et `PLAN.md` §18. Les 5 fiches
+> citées ci-dessous ont un pied `Fact-check : 2026-09-23` ; ce qui restait à faire le 29-10 était
+> l'audit des sections réinjectées (33 fiches), pas une re-revue. Conservé comme trace du
+> protocole et des pièges.
 
 **En cours : chantier A = relecture / fact-check de la dette `eb67414` — 2/7 faits.**
 

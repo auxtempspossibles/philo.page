@@ -4,22 +4,28 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-20** · état vérifié sur le disque (`verify_links.py` : 349 fichiers, 4 933 liens, 0 cassé, 0 fuite `wiki/` ; bidirectionnalité verte sur `C_Philosophes`, `E_Concepts`, `D_Oeuvres`, `B_Disciplines` et `A_Grege_Traditions` — seule `Shankara→Plotin` reste asymétrique, **voulue**)
+> Maj : **2026-10-29** · état vérifié sur le disque (`verify_links.py` : **402 fichiers, 7 111 liens,
+> 0 cassé, 0 fuite `wiki/`** ; `--bidirectional` : **0 manquante** ; `depth_metrics.py` : **0 sous seuil** ;
+> `citation_check.py` : 0 erreur, 0 avertissement ; `artifact_check.py` : 0 ; `coverage_report.py` :
+> 73/160 penseurs avec œuvre, 101/102 concepts avec œuvre)
 >
-> **▶ Session P1→P8 exécutée le 2026-10-20 (voir §13) :** 18 concepts remis au niveau de profondeur, une œuvre complétée ;
-> **55 → 37 concepts sous seuil**.
-> Prochaine étape possible : **P9→P11** (37 concepts restants, du plus cité au moins cité), puis A5 (liens concept→enseignement),
-> A6 (publication) ou A7 (checklist de validation) — aucune engagée.
+> **▶ Reprise 2026-10-29 (voir §18) :** la « dette de revue » annoncée n'était plus celle du disque.
+> Les 5 fiches portaient déjà un pied `Fact-check : 2026-09-23` ; c'est la fusion `5ce4129` qui avait
+> réinjecté 88 sections non sourcées dans 37 fiches, dont **4 contredisant la revue** (Galilee,
+> Machiavel, Feuerbach, Plotin) et **11 pieds dupliqués**. Réparé le 2026-10-29 (`943bb61`, `21a2009`,
+> `2af8e51`, `0fbcfe5`, `db4d37a`) ; reste **33 fiches** de la fusion à auditer (§18.4).
 
 ---
 
 ## 0. Où on est — en 6 lignes
 
-- **138 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18 ;
-  `Epictete`, `Seneque`, `Marc_Aurele` créées le 2026-10-19). `E_Concepts/` **99** · `D_Oeuvres/` **30** ·
-  `B_Disciplines/` 10 · `F_Auteurs_Contemporains/` **7** · traditions : **toutes** ont leur `periode.md`.
-  Verify : **349 fichiers, 4 933 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **z dette**
-  (hors `Shankara→Plotin`, voulue).
+- **137 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18 ;
+  `Epictete`, `Seneque`, `Marc_Aurele` créées le 2026-10-19). Couverture structurelle
+  (`coverage_report.py`) : **160 penseurs** (137 + 7 `F_Auteurs_Contemporains` + 16 figures des
+  traditions), **80 œuvres**, **102 concepts** ; couverture œuvre ↔ penseur **73/160 (45 %)**.
+  Verify : **402 fichiers, 7 111 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **0 manquante**.
+  La seule asymétrie penseur → penseur (`Shankara → Plotin`) n'est pas contrôlée par le script
+  et reste **voulue**.
 - **Session P1→P8 — concepts sous seuil (2026-10-20)** : 18 concepts remis au niveau de profondeur
   (`Angoissee` 75 l., `Conscience` 66, `Temps` 57, `Mort` 55, `Examen_de_vie` 56, `Beauté/Esthétique` 54,
   `Dignité de l'homme` 53, `Scepticisme` 67, `Observation` 51, `Réalisme des universaux` 56, `Augustinisme` 55,
@@ -794,11 +800,13 @@ subagents sans accord explicite · l 'asymétrie voulue `Shankara→Plotin` n 'e
 
 ### 17.4 Ce qui reste ouvert (et pourquoi ce n 'est pas une dette)
 
-**91 fiches de penseur sur 159 n 'ont aucune œuvre liée.** C 'est un **arbitrage de
+**87 penseurs sur 160 n 'ont aucune œuvre liée** (mesure `coverage_report.py` du 2026-10-29 ;
+le dénominateur inclut les 7 `F_Auteurs_Contemporains` et les 16 figures des traditions — sur
+`C_Philosophes` seul : 64 fiches sur 137). C 'est un **arbitrage de
 priorisation**, pas une casse : la série R a traité les 25 penseurs les plus cités, et la
-suite naturelle est une série S1→S5 qui traiterait les rangs 26 à 60, dans le même ordre
+suite naturelle est une série S1→S3 qui traiterait les rangs 26 à 60, dans le même ordre
 (classement par nombre de liens entrants), à raison d 'une œuvre centrale par penseur et
-par lot de 12.
+par lot de 12 — cible **45 % → ~57 %** (§18.5).
 
 Ce qui reste **fermé** après la série R :
 
@@ -811,4 +819,102 @@ Ce qui reste **fermé** après la série R :
 | Table des matières | **faite** (R6) — `INDEX.md`, générée |
 | Reproductibilité des mesures | **faite** (R1, R6) — 5 scripts dans le dépôt |
 | Traçabilité des citations | **faite** (R7) — 0 erreur, 0 avertissement |
-| Œuvre pour les 91 penseurs restants | **ouvert** — arbitrage, série S envisagée |
+| Œuvre pour les 87 penseurs restants | **ouvert** — arbitrage, série S1→S3 engagée (§18.5) |
+
+---
+
+## 18. SESSION 2026-10-29 — la dette de fusion, les docs réalignés, le plan de suite
+
+### 18.1 Ce que le disque disait (et que les docs ne disaient plus)
+
+| Mesure | Disque (29-10) | Doc d'avant | Verdict |
+|---|---|---|---|
+| `verify_links.py` | 402 fichiers · 7 111 liens · 0 cassé · 0 fuite | AGENTS : « 402 / ~7 100 » | ✅ |
+| `--bidirectional` | **0 manquante (OK ✓)** | AGENTS : « jamais plus de 39 » | **périmé** — dette soldée par `6932b84` |
+| `depth_metrics.py` | 0 penseur / 0 œuvre / 0 concept | PLAN : 0 | ✅ |
+| `citation_check.py` | 0 erreur · 0 avertissement | R7 : 0 | ✅ |
+| `artifact_check.py` | 0 | — | ✅ |
+| Couverture œuvre ↔ penseur | 73/160 (45 %) | AGENTS : 45 % | ✅ |
+| Fiches penseurs | **137** | TODO : 143 · PLAN : 138 | **périmé** |
+| `INDEX.md` | `--check` → PÉRIMÉ | R6 : généré | **régénéré ce jour** |
+| PLAN §0 | annonçait 349 fichiers · 4 933 liens | — | **remesuré** |
+
+Deux périmètres de comptage coexistent : `verify_links.py` (402 fichiers) et
+`coverage_report.py` (410). Ne jamais mélanger les deux dans un même énoncé.
+
+### 18.2 La « dette de revue » n'était pas celle des docs
+
+Les 5 fiches annoncées (`Fichte`, `Galilee`, `Feuerbach`, `Taine`, `Machiavel`) portaient
+toutes un pied `Fact-check : 2026-09-23`, avec le détail de ce qui avait été vérifié. Ce que
+la fusion `5ce4129` avait fait, en revanche : **88 sections réinjectées dans 37 fiches**
+(552 lignes), dont 4 `## Notes personnelles` de septembre **contredisant les sections relues**,
+et **11 pieds dupliqués**.
+
+| Fiche | Contradiction (section relue ↔ section réinjectée) | Commit |
+|---|---|---|
+| `Galilee` | `Influences` : « Ficin (l'âme du monde) » ↔ « L'ancienne influence de Ficin est donc retirée » (l.107) ; « inventeur de la science moderne au sens strict » ↔ « cette formule construit un mythe de rupture » | `943bb61` |
+| `Machiavel` | « invention… surtout des anti-italiens » ↔ « généralisation inexacte » (l.52) ; pseudo-citation du chap. 18 entre guillemets | `21a2009` |
+| `Feuerbach` | contrefactuel « sans Feuerbach, Marx… » ; « retour à Feuerbach » comme devise des *Manuscrits de 1844* (formule non retrouvée) | `2af8e51` |
+| `Plotin` | « le philosophe antique le plus influent » ; liens Markdown relatifs, hors du périmètre de `verify_links.py` | `0fbcfe5` |
+| 7 fiches | pieds `*Créée le*` en double : Aristote, Diderot, Épicure, Fichte, Berkeley, Bruno, Saint-Simon | `db4d37a` |
+
+**Décision prise** : réécrire les notes plutôt que les supprimer. Elles restent des notes de
+lecture, mais ne portent plus d'assertion factuelle non sourcée ; chaque point renvoie aux
+sections qui font la preuve, et la liste de ce qu'il ne faut pas réintroduire est explicite.
+
+### 18.3 Le piège ajouté à la liste des pièges connus
+
+**Une fusion peut défaire un fact-check.** Réinjecter les sections d'une lignée non relue
+réintroduit des affirmations que l'autre lignée avait explicitement retirées — et le pied
+`Fact-check` de la fiche reste, lui, en place. Conséquence : après toute fusion,
+**comparer chaque section réinjectée aux `## Notes critiques`** de la fiche, et lire un pied
+`Fact-check` comme une **date**, pas comme une garantie.
+
+### 18.4 À faire — audit des 33 fiches restantes de `5ce4129`
+
+Les sections réinjectées sont homogènes ; l'audit se fait par tranches, pas fiche par fiche.
+
+| Tranche | Sections | Fiches (33) | Statut |
+|---|---|---|---|
+| **A** — trio mécanique | `Citations marquantes` + `Courant` + `Influences` | Fourier, Renouvier, Peirce, Diogène, Renan, Spencer, Husserl, Bodin, Locke, Pyrrhon, Rawls, Russell, Kierkegaard, Hill Green, Hobbes, Soloviev | **à faire** |
+| **B** — prose doctrinale | `Portée et limites` + `Positions et débats` | Épicure, Foucault, Berkeley, Habermas, Merleau-Ponty, Saint-Simon, Wittgenstein | **à faire** |
+| **C** — assertions | `Repères` (8), `Postérité` (8), `Hubs` | Aristote, Diderot, Fichte, Bruno, Saint-Simon, Erasme, Rousseau, Platon, Spinoza, Augustin, Mill (+ Machiavel, fait) | **à faire** |
+| **D** — pieds | doublons | — | **fait** (`db4d37a`) |
+
+Les recoupements entre tranches expliquent 34 lignes pour 33 fiches distinctes (Épicure et
+Berkeley sont en B et C ; Husserl, Locke, Kierkegaard et Hobbes en A et C).
+
+**Méthode** : pour chaque section, un statut explicite — *sourcé* (le texte le porte),
+*paraphrase signalée*, ou *retiré* (avec la raison). Une section n'est « auditée » que si son
+statut est écrit. **Sortie de tranche** : un commit par lot de 5-6 fiches + ce tableau à jour.
+
+### 18.5 Après l'audit — lots suivants
+
+1. **Spot-check des pieds `2026-09-23`** (1 session) : 1-2 loci par fiche dans le texte
+   primaire, puis ligne `*Fact-check : 2026-10-29 (revue après eb67414)*`. Galilee : les
+   4 citations anglaises (Drake, Crew–De Salvio) ; Taine : p. xxiv et « vitriol et sucre ».
+2. **S1→S3 — œuvres** (2-3 sessions) : rangs 26-60 sans œuvre, 12 par lot, ordre des liens
+   entrants mesuré sur `C_Philosophes` — `Diogene_de_Sinope` (9), `Galilee` (8), `Saint_Simon`
+   (8), `George_Berkeley` (7), `Giordano_Bruno` (7), `Taine` (7), `Herbert_Spencer` (7),
+   `Parmenide` (7), `William_James` (7), `Schelling` (7), `Feuerbach` (6), `Jean_Bodin` (6).
+   Cible : couverture **45 % → ~57 %**.
+3. **Creusements restants** : le filtre dur (≤ 92 l., sans `Postérité`, inchangée depuis
+   septembre) ne laisse que `Malebranche` (87), `Nicolas_de_Cues` (92), `Robert_Owen` (88),
+   `Xenophon` (86) — à confirmer par `git log -1` avant d'écrire.
+4. **Hétérogénéité de gabarit** : 86 fiches sans `## Postérité` (les deux lignées n'avaient
+   pas le même gabarit). Ce n'est **pas** une dette de profondeur ; décision à prendre —
+   normaliser (coût élevé, gain faible) ou documenter comme assumé.
+
+### 18.6 Garde-fous de session
+
+```bash
+python3 scripts/verify_links.py                 # 402 / 7 111 / 0 cassé / 0 fuite
+python3 scripts/verify_links.py --bidirectional # « OK ✓ » (0 manquante)
+python3 scripts/depth_metrics.py                # TOTAL sous seuil : 0
+python3 scripts/citation_check.py               # 0 erreur, 0 avertissement
+python3 scripts/artifact_check.py               # 0
+python3 scripts/build_index.py --check          # INDEX.md à jour
+```
+
+**Rappel** : aucun chiffre de ce fichier ne se reprend sans le remesurer ; une consigne de doc
+se remesure comme un fait (cf. §18.2, et le piège `Machiavel`/`## Postérité` de septembre).
