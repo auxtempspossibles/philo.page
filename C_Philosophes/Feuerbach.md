@@ -112,19 +112,11 @@
 - Les anciennes citations « logique/théologie » et la formule « l’homme est ce qu’il mange » attribuée à *De l’immortalité* ont été retirées ou corrigées ; les liens inexistants ont été supprimés.
 
 ## Notes personnelles
-Feuerbach est **l'un des pères** du matérialisme du XIXe siècle. C'est l'**intermédiaire** décisif entre l'idéalisme hégélien et le matérialisme marxiste. Sans Feuerbach, **Marx** n'aurait pas pu passer de l'idéalisme au matérialisme. L'expression « **retour à Feuerbach** » est l'une des devises de Marx dans les *Manuscrits de 1844*.
-
-*L'Essence du christianisme* (1841) a été l'un des **best-sellers** de l'Allemagne du XIXe siècle. L'ouvrage a déclenché une **polémique** retentissante : Bruno Bauer, Friedrich Engels, Max Stirner, Karl Marx ont tous répondu. C'est l'un des **livres** les plus discutés de l'histoire de la philosophie allemande.
-
-La thèse de la **projection religieuse** est l'une des **anticipations** les plus fortes de la **psychanalyse** (Freud) et de la **sociologie de la religion** (Durkheim). Feuerbach soutient que la religion projette l'**essence de l'homme** dans un être **séparé** (Dieu) — c'est l'**aliénation** au sens philosophique (le terme sera repris par Marx). L'homme se **dédouble** : il devient l'adorateur de lui-même défiguré.
-
-La phrase « **L'homme est ce qu'il mange** » (*Der Mensch ist, was er ißt*) est l'un des **adages** les plus célèbres de l'histoire de la philosophie. Elle est souvent mal comprise : Feuerbach veut dire que l'homme est ce qu'il **absorbe** (au sens matériel, intellectuel, social). C'est l'un des **ancêtres** du **matérialisme culturel** (Marx, puis l'anthropologie).
-
-Feuerbach a connu un **destin paradoxal** : admiré dans les années 1840, **oublié** dans les années 1850–1960, **redécouvert** dans les années 1960–1980 (avec l'École de Francfort, le *retour à Marx* d'Althusser, la *psychanalyse* de Lacan, l'*anthropologie* de l'École de Francfort). Aujourd'hui, Feuerbach est un **classique** de la philosophie.
-
----
-*Créée le : 2026-09-06*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+- **Le geste :** la théologie est ramenée à l'anthropologie — Dieu est la projection de l'essence humaine. La fiche en donne le texte (*L'Essence du christianisme*, 1841) et la conséquence : l'aliénation religieuse, que Marx déplacera vers les conditions sociales du travail.
+- **Le matérialisme est anthropologique, non dialectique :** Feuerbach part de la sensibilité et de l'espèce (*Gattungswesen*), pas des rapports de production. La continuité avec Marx est réelle, l'identité non — c'est précisément la critique marxienne de son abstraction.
+- **La formule de 1850** (« L'homme est ce qu'il mange ») est un mot d'esprit sur l'alimentation ; elle ne résume pas la doctrine et ne doit pas être promue au rang de thèse.
+- **Réception :** l'oubli puis la redécouverte sont documentés ; les « anticipations » de Freud et de Durkheim relèvent de la comparaison rétrospective, pas d'une filiation établie.
+- **Ne pas réintroduire :** le contrefactuel « sans Feuerbach, Marx n'aurait pas pu… », l'étiquette de « père du matérialisme », l'idée d'un « best-seller » sans chiffre sourcé, et « retour à Feuerbach » comme citation des *Manuscrits de 1844* — formule non retrouvée dans les sources consultées.
 
 ---
 *Créée le : 2026-09-06*
