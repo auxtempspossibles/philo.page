@@ -131,10 +131,6 @@
 
 ---
 *Créée le : 2026-09-06*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
-
----
-*Créée le : 2026-09-06*
 *Enrichie le : 2026-09-23 (creusement : biographie, œuvres, 13 idées clés, postérité, relations typées et citations sourcées)*
 *Source de première ébauche : Wikipedia, SEP, IEP, encyclopédiephilosophique.fr*
 *Fact-check : 2026-09-23 — vérifié : naissance, formation dominicaine, voyage, emprisonnement, sentence, exécution, dates et titres des œuvres, doctrines de l'infini, de la matière, de l'âme du monde, du panpsychisme, de la religion et citations (SEP, IEP, Britannica, ILIESI/CNR, Firpo 2000, BOI/BOL) ; reste à qualifier : mois exact de naissance, influence directe de Bruno sur Pic, Spinoza et Leibniz, influence littéraire sur Shakespeare et Marlowe.*

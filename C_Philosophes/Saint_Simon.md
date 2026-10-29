@@ -123,11 +123,7 @@
 
 ---
 *Créée le : 2026-09-07*
-*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
-*Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
-
----
-*Créée le : 2026-09-07*
 *Enrichie le : 2026-09-22*
+*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
 *Fact-check : 2026-09-22 — vérifié : 17/10/1760 et 19/05/1825 (Britannica/Wikisource 1911), Yorktown 1781, prison de la Terreur puis libération post-9-Thermidor, secrétariat Comte 1817–1824 et 3ᵉ cahier du Catéchisme, suicide 9/3/1823, citations du Nouveau christianisme (Wikisource FR). Reste à vérifier : dates exactes des *Opinions littéraires, industrielles et philosophiques* (1819-1820 vs continuation 1825), rôle de Ferdinand de Lesseps, dénonciation pendant la Terreur, lieu de détention (Luxembourg vs Sainte-Pélagie, sources divergentes).*

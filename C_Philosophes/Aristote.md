@@ -164,9 +164,5 @@
 
 ---
 *Créée le : 2026-07-25*
-*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
-
----
-*Créée le : 2026-07-25*
 *Enrichie le : 2026-09-19 (creusement : biographie, œuvres, 13 idées clés, postérité, 20 liens typés)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*

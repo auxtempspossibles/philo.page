@@ -126,10 +126,6 @@
 
 ---
 *Créée le : 2025-07-25*
-*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
-*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
-
----
-*Créée le : 2025-07-25*
 *Enrichie le : 2026-09-20*
+*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy (IEP « Epicurus »)*

@@ -162,10 +162,6 @@ L'**anti-colonialisme du *Supplément*** et les *Deux Indes* font de Diderot un 
 
 ---
 *Créée le : 2026-09-06*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
-
----
-*Créée le : 2026-09-06*
 *Enrichie le : 2026-09-22 (creusement : biographie vérifiée Vincennes/Encyclopédie/voyage russe, 13 idées clés, section Postérité, 13 citations avec statut)*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
 *Fact-check : 2026-09-22 — vérifié : dates Vincennes (24 juillet-3 nov. 1749), Encyclopédie (Chambers 1745, Prospectus nov. 1750, 28 vol.), voyage (SPb 9 oct. 1773-5 mars 1774), bibliothèque Catherine (~1765/66), citations « Attente de vérité » (pensée 29), « L'homme le plus heureux » (Entretiens), « incrédulité/sot » (XXXII), « Autorité politique », « Éclectisme », « but d'une encyclopédie », « comment » (Pensées interprétation), organes/besoins (Rêve), « Méfiez-vous » (Supplément), « une seule substance » (DPV XVII 107). Retiré/non localisé : « plus grand effort de la raison », « effet composé », « d'estimer un homme ». Apocryphe signalé : « premier pas… incrédulité » (Britannica). Brecht/Neveu-Hegel/Deux Indes-Marx : confirmés (SEP + monographies). — Worker batch Diderot*

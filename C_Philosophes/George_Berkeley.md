@@ -143,12 +143,8 @@
 
 ---
 *Créée le : 2025-07-25*
-*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
-*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
-
----
-*Créée le : 2025-07-25*
 *Enrichie le : 2026-09-27*
+*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
 *Sources de l'enrichissement : SEP « George Berkeley » (rév. 12/08/2026) · Britannica · MacTutor (St Andrews) · 1911 Encyclopædia Britannica · Wikipedia · Project Gutenberg (PG 4723 *Principes*, PG 4724 *Dialogues*, PG 4722 *An Essay towards a New Theory of Vision*) · Eighteenth-Century Poetry Archive*
 *Fact-check : reste à vérifier — date exacte du poème *Verses…* (1728 / 1742 / 1743 non tranchées) ; retour d'Amérique 1731 vs 1732 ; *Alciphron* 1732 vs 1733 ; liste exacte des textes minéralogiques posthumes.*
