@@ -1,18 +1,38 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-09-28** — la **reprise immédiate**
-> (fiches à revoir, protocole, pièges, angles morts) est groupée dans la section
-> « ▶ Reprise — prochaine session » ci-dessous ; état détaillé dans « État au 2026-09-28 ».
+> quoi que ce soit dans le vault. Dernière révision : **2026-10-28** — le dépôt est désormais
+> **relié à GitHub** (`origin` = `soloofboom/Philo`, privé) et les deux lignées historiques ont été
+> **fusionnées**. État à jour : section « ▶ Reprise — 2026-10-28 » ci-dessous ; les sections
+> datées de septembre sont conservées comme archive.
 > Résumé : chantier **A (relecture / fact-check de la dette de revue) 2/7** (`Plotin` ✅ `b1e8ee0`,
 > `Giordano_Bruno` ✅ `a028c78`) ; discipline de recherche web dans `VERIFICATION.md` ; erreur de
 > mesure « `Plotin` 1 citation » rectifiée (7 en réalité) ; **deux consignes de revue rectifiées le
 > 28-09 après remesure** : `de.wikisource.org` n'est **pas** inaccessible (le corpus Fichte/Feuerbach
 > y est) et `Machiavel` **a bien** une section `## Postérité` (l. 48) — ne pas l'« ajouter ».
 
+## ▶ Reprise — 2026-10-28 (état réel, remesuré sur disque)
+
+- **Dépôt relié à GitHub** : `origin` = `https://github.com/soloofboom/Philo.git` (privé) ;
+  `main` local = `main` distant ; branche `archive/main-local-20260928` = état du 28 septembre.
+- **Fusion des deux lignées** (`ed55d25`, deux parents `c26cacd` + `f2629b7`) : 60 fiches en
+  conflit arbitrées (34 versions locales, 22 distantes), puis **88 sections réinjectées** dans
+  37 fiches (`5ce4129`) pour ne rien perdre des deux gabarits éditoriaux.
+- **Dettes soldées (0 partout)** : retours bidirectionnels 148 → 0, artefacts 33 → 0 (fragments
+  chinois/russes/anglais hallucinés), citations 50 → 0, concepts sous seuil 3 → 0.
+- **État mesuré** : 402 fichiers, ~7 100 liens, 0 cassé, 0 fuite `wiki/`, bidirectionnalité OK.
+- **Couverture œuvre ↔ penseur : 45 % (73/160)** après un premier lot de 5 fiches d'œuvres
+  (`e16f4ee`). Reste **87 penseurs sans œuvre** — prochain lot naturel : Taine, Saint-Simon,
+  Feuerbach, Galilée, Spencer, Bodin.
+- **À relire** : les 88 sections réinjectées viennent des versions de septembre et n'ont pas
+  toutes la densité de sourcing des fiches revues (copy-edit à faire).
+- **Garde-fous** : `depth_metrics.py`, `citation_check.py`, `artifact_check.py` doivent rester à
+  **0** ; `verify_links.py --bidirectional` doit rester **OK** ; ne jamais reprendre un chiffre
+  d'un doc sans le remesurer ; `copilot/` et `.copilot/` sont hors contenu (ignorés des scripts).
+
 ## Ce qu'est ce dépôt
 
-Un **vault de connaissance philosophique** (Obsidian, liens inter-fiches `[[ ]]`) : ~96 fiches penseurs,
+Un **vault de connaissance philosophique** (Obsidian, liens inter-fiches `[[ ]]`) : ~140 fiches penseurs,
 des fiches de période, de courant, de discipline, d'œuvre et de concept. Ce n'est pas un projet
 logiciel : les « livrables » sont des fiches Markdown **reliées entre elles** et **sourcées**.
 
@@ -314,8 +334,9 @@ ultérieur si besoin).
 - Un creusement = **un commit**, message en français, avec les chiffres (lignes avant/après,
   citations, liens) et l'état de `verify_links`.
 - Reporter le hash dans `TODO.md`, et mettre à jour la file d'attente de `PLAN.md`.
-- L'historique de ce dépôt est **linéaire sur `main`** (pas de remote) : continuer ainsi, sauf
-  demande explicite.
+- Le dépôt a un **remote** (`origin`, GitHub privé). L'historique reste **linéaire sur `main`**,
+  avec un seul commit de fusion (les deux lignées) : pousser après chaque lot
+  (`git push origin main`) et **ne pas réécrire l'histoire** (pas de `--force`).
 
 ## Note d'environnement
 
