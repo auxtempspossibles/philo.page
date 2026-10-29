@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 144 fiches de penseur, 75 œuvres et 101 concepts.
+> 11 disciplines, 144 fiches de penseur, 80 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,8 +9,8 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 137 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 75 |
-| Concepts (`E_Concepts/`) | 101 |
+| Œuvres (`D_Oeuvres/`) | 80 |
+| Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
 
@@ -44,8 +44,8 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 137 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 75 œuvres |
-| `E_Concepts/` | 101 concepts |
+| `D_Oeuvres/` | 80 œuvres |
+| `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
 
@@ -54,97 +54,97 @@
 Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] · [[01_Antiquite/Neoplatonisme/periode|Neoplatonisme]] · [[01_Antiquite/Socrate_Platon_Aristote/periode|Socrate Platon Aristote]]
 
 - [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
-- [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Macédoine)
-- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin 
+- [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 354, Tagaste (Numidie, actuelle Algérie)
 - [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
 - [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
-- [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (Grèce)
+- [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
 - [[C_Philosophes/Heraclite|Héraclite d'Éphèse]] — Naissance : vers 535 av. J.-C., Éphèse (Ionie)
 - [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
 - [[C_Philosophes/Platon|Platon]] — Naissance : vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère)
-- [[C_Philosophes/Plotin|Plotin]] — Naissance : v. 204–205, à Lycopolis (Égypte)
+- [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
 - [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
-- [[C_Philosophes/Socrate|Socrate]] — Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, chacun avec son angle :
+- [[C_Philosophes/Socrate|Socrate]] — Naissance : vers 470/469 av. J.-C., Athènes (Britannica : vers 470 ; d'autres chronologies : 469), dème d'Alop
 - [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
-- [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — pourpre (la teinture de luxe). Selon la tradition rapportée par Diogène Laërce (VII.3), il amenait
+- [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — Naissance : ~334 av. J.-C., Kition (Chypre) — cité phénicienne et grecque, port prospère du commerce méditerra
 
 ### Moyen Âge — `02_Moyen_Age/`
 
 Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]]
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
-- [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Anselme est le père de la scolastique …au sens fort : il fonde la pratique de la fides quaerens intellectum, c
-- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin 
-- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Ockham est le destructeur …de la synthèse scolastique mais aussi le père …de la philosophie moderne. Son nomin
-- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Thomas d'Aquin incarne la synthèse la plus aboutie entre la raison philosophique aristotélicienne et la foi ch
+- [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 354, Tagaste (Numidie, actuelle Algérie)
+- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
+- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : ~1225, château de Roccasecca (royaume de Sicile, près de Naples)
 
 ### Renaissance — `03_Renaissance/`
 
 Courants : [[03_Renaissance/Humanisme/Humanisme|Humanisme]] · [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]] · [[03_Renaissance/Science/Science|Science]]
 
-- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Érasme est le plus grand lettré de son siècle (le prince des humanistes …selon ses contemporains). Voltaire le
-- [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Galilée est l'inventeur de la science moderne au sens strict : observation, expérience, mathématisation. Il es
-- [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Bruno est le martyr de la liberté de pensée. Brûlé vif, il incarne l'indépendance philosophique absolue. Il a 
-- [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Machiavel est le penseur le plus mal lu de l'histoire de la philosophie. Le machiavélisme … est une invention 
-- [[C_Philosophes/Marsile_Ficin|Marsile Ficin (Marsilio Ficino)]] — Ficin est le grand passeur : sans lui, Platon serait resté un auteur mal lu à travers le Timée latin de Chalci
-- [[C_Philosophes/Montaigne|Michel de Montaigne]] — Montaigne est le père de l'essai moderne (le mot est de lui, du latin exagium, peser …). L'Essai est le genre 
-- [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Nicolas de Cues est l'une des figures les plus importantes et les moins connues de la philosophie. C'est un pe
-- [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole (Giovanni Pico della Mirandola)]] — Le Discours sur la dignité de l'homme est l'un des textes fondateurs de la Renaissance, considéré comme son ma
-- [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — L'Utopia est l'un des grands livres fondateurs de la philosophie politique moderne : elle invente le genre uto
+- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Naissance : 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays
+- [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Naissance : 15 février 1564 à Pise, dans le duché de Florence — attesté (SEP, révision 2025 ; Britannica, 2026
+- [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Naissance : 1548 à Nola, près de Naples ; le mois reste incertain (janvier ou février selon le SEP).
+- [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Naissance : 3 mai 1469 à Florence, dans une famille de juristes socialement modeste, propriétaire d'un petit d
+- [[C_Philosophes/Marsile_Ficin|Marsile Ficin (Marsilio Ficino)]] — Naissance : 19 octobre 1433, à Figline Valdarno, petit village au sud-est de Florence (Toscane). Père : Dietif
+- [[C_Philosophes/Montaigne|Michel de Montaigne]] — Naissance : 28 février 1533, Château de Montaigne (Saint-Michel-de-Montaigne, Périgord, royaume de France) — a
+- [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Naissance : 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)
+- [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole (Giovanni Pico della Mirandola)]] — Naissance : 24 février 1463, Mirandola (duché de Mirandola, Saint-Empire — aujourd'hui en Émilie, Italie)
+- [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — Naissance : 7 février 1478, Londres (Angleterre), fils de Sir John More (avocat puis juge) et d'Agnes Graunger
 
 ### Modernité — `04_Modernite/`
 
 Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumieres/Lumieres|Lumieres]] · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
 
-- [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Condillac est le grand pédagogue des Lumières : son Cours d'études pour l'instruction du Prince de Parme (24 v
-- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — D'Alembert est le Newton français. Ses travaux en mécanique, hydrodynamique, astronomie sont des sommets de la
-- [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (château de Joué-lès-Tours)
-- [[C_Philosophes/Diderot|Denis Diderot]] — Diderot est le penseur central de l'Encyclopédie et l'un des philosophes les plus complets du XVIIIe siècle. I
-- [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 1685, Irishtown (comté de Kilkenny, Irlande)
-- [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Helvétius est le scandale des Lumières. De l'Esprit déclenche :
-- [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse)
-- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Rousseau est la figure des Lumières qui se retourne contre les Lumières. Il partage avec Voltaire et Diderot l
+- [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
+- [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
+- [[C_Philosophes/Diderot|Denis Diderot]] — Naissance : 5 octobre 1713, Langres (Champagne, royaume de France)
+- [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
+- [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Naissance : 26 janvier 1715, Paris (royaume de France)
+- [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse) — quatrième enfant d'une famille de la petite noblesse terrienne é
+- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste)
 - [[C_Philosophes/John_Locke|John Locke]] — Naissance : 1632, Wrington (Angleterre)
 - [[C_Philosophes/Kant|Immanuel Kant]] — Naissance : 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
-- [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Leibniz est le plus grand intellectuel de son siècle (avec Newton). Il a fondé (ou co-fondé) :
-- [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Malebranche est le plus grand métaphysicien du Grand Siècle (après Descartes). Sa Recherche de la vérité est l
-- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Montesquieu est le fondateur de la science politique moderne. Avant lui, la politique était théologique (Thoma
-- [[C_Philosophes/Pascal|Blaise Pascal]] — Pascal est l'unique génie universel français : mathématicien de génie (calcul des probabilités, calcul infinit
+- [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Naissance : 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique) — dans une famille d
+- [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Naissance : 6 août 1638, Paris (royaume de France)
+- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : 18 janvier 1689, château de La Brède (près de Bordeaux, royaume de France)
+- [[C_Philosophes/Pascal|Blaise Pascal]] — Naissance : 19 juin 1623, Clermont-Ferrand (Auvergne, royaume de France)
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
 - [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
-- [[C_Philosophes/Vico|Giambattista Vico]] — Vico est le plus grand philosophe italien entre Galilée et Croce, et l'un des plus originaux du XVIIIe siècle.
-- [[C_Philosophes/Voltaire|Voltaire (François-Marie Arouet, dit Voltaire)]] — Voltaire est la figure centrale des Lumières françaises. Il est tout à la fois :
+- [[C_Philosophes/Vico|Giambattista Vico]] — Naissance : 23 juin 1668, Naples (royaume de Naples, sous domination espagnole)
+- [[C_Philosophes/Voltaire|Voltaire (François-Marie Arouet, dit Voltaire)]] — Naissance : 21 novembre 1694, Paris (royaume de France).
 
 ### XIXᵉ siècle — `05_XIXe_Siecle/`
 
 Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[05_XIXe_Siecle/Idealisme/Idealisme|Idealisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]] · [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme]]
 
 - [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris (9e arrondissement). Père polonais d'origine juive, Michał Bergson, composi
-- [[C_Philosophes/Brentano|Franz Brentano]] — Brentano est le chaînon manquant entre la philosophie classique (Aristote, Thomas) et la phénoménologie (Husse
+- [[C_Philosophes/Brentano|Franz Brentano]] — Naissance : 16 janvier 1838, Marienberg (Bade, Royaume de Wurtemberg)
 - [[C_Philosophes/Charles_Fourier|Charles Fourier]] — Naissance : 7 avril 1772, Besançon
 - [[C_Philosophes/Charles_Renouvier|Charles Renouvier]] — Naissance : 1er janvier 1815, Montpellier (France)
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
-- [[C_Philosophes/Comte|Auguste Comte]] — Comte est le fondateur de la sociologie comme science. Le mot sociologie …est de lui (1838). Il faut noter que
+- [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain [(SE
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
-- [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Feuerbach est l'un des pères du matérialisme du XIXe siècle. C'est l'intermédiaire décisif entre l'idéalisme h
-- [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Fichte est l'un des trois grands idéalistes allemands (avec Schelling et Hegel), mais il est souvent le moins 
-- [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Engels reste le systématisateur du couple Marx-Engels : sa clarté pédagogique, son ouverture aux sciences natu
-- [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Hegel est le plus grand philosophe systématique de la modernité. Il a tenté de penser tout : la logique, la na
+- [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
+- [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
+- [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
+- [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Naissance : 27 août 1770, Stuttgart (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
-- [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre)
-- [[C_Philosophes/Karl_Marx|Karl Marx]] — Le matérialisme historique de Marx reste l'une des tentatives les plus ambitieuses pour penser ensemble économ
+- [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre).
+- [[C_Philosophes/Karl_Marx|Karl Marx]] — Naissance : 5 mai 1818, Trèves (Royaume de Prusse) — fils d'un avocat converti au protestantisme, famille d'as
 - [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
 - [[C_Philosophes/Mikhail_Bakunin|Mikhail Bakounine]] — Naissance : 30 mai 1814 (19 mai au calendrier julien), Prutnevo (gouvernement de Tver, Russie)
-- [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Proudhon est l'un des pères de l'anarchisme et du socialisme libertaire. Sa formule la propriété, c'est le vol
-- [[C_Philosophes/Robert_Owen|Robert Owen]] — Owen est le prototype du capitaliste philanthrope converti au socialisme. Son originalité n'est pas théorique 
-- [[C_Philosophes/Saint_Simon|Claude-Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris
-- [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Schelling est le plus romantique des idéalistes allemands. C'est lui qui développe la philosophie de la nature
-- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Schopenhauer est le philosophe pessimiste par excellence, mais aussi l'un des premiers penseurs européens à pr
+- [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Naissance : 15 janvier 1809, Besançon (Doubs, France)
+- [[C_Philosophes/Robert_Owen|Robert Owen]] — Naissance : 14 mai 1771, Newtown (Powys, pays de Galles), dans une famille modeste d'artisans et de commerçant
+- [[C_Philosophes/Saint_Simon|Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris — famille d'ancienne noblesse, d'une branche cadette parente du duc de Sain
+- [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Naissance : 27 janvier 1775, Leonberg (duché de Wurtemberg, Saint-Empire romain germanique)
+- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (ville libre du Saint-Empire, aujourd'hui Gdańsk, Pologne)
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
-- [[C_Philosophes/Taine|Hippolyte Taine]] — Taine est l'un des pères de la critique littéraire moderne. Sa méthode (race-milieu-moment) a été enseignée da
+- [[C_Philosophes/Taine|Hippolyte Taine]] — Naissance : 21 avril 1828 à Vouziers (Ardennes), France [(Académie française)](https://www.academie-francaise.
 - [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
-- [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Tocqueville est le penseur politique le plus important du XIXe siècle français, et l'un des plus importants de
+- [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Naissance : 29 juillet 1805, Paris (France)
 - [[C_Philosophes/Vladimir_Soloviev|Vladimir Soloviev]] — Naissance : 28 janvier 1853, Moscou (Russie)
 - [[C_Philosophes/William_James|William James]] — Naissance : 11 janvier 1842, New York (États-Unis)
 
@@ -152,20 +152,20 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 
 Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]] · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[06_Xxe_Siecle/Lacan/Lacan|Lacan]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phenomenologie]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie Analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du Langage]] · [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
 
-- [[C_Philosophes/Camus|Albert Camus]] — Camus ne se revendique pas comme philosophe académique : il est écrivain, journaliste, dramaturge et moraliste
-- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France)
-- [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : 18 juin 1929, Düsseldorf (Allemagne)
+- [[C_Philosophes/Camus|Albert Camus]] — Naissance : 7 novembre 1913, Mondovi (aujourd'hui Dréan), département d'Oran, Algérie française
+- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
+- [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906, Kaunas (Kovno, Lituanie)
-- [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Nantes (France)
+- [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Rochefort-sur-Mer (Charente-Maritime) — fils d'un capitaine d'artillerie coloniale (
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
 - [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
 - [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
-- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 9 juin 1905, Paris
+- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris (16e arrondissement) — confirmation croisée Britannica et SEP (le vault disait
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
-- [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Vienne (Autriche-Hongrie)
+- [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Wien (Autriche-Hongrie), dans l'une des plus riches familles industrielles et cultu
 
 ### XXIᵉ siècle — contemporain — `07_Contemporain/`
 
@@ -173,63 +173,63 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 
 - [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
 - [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
-- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — 1 bis. Le différend (differend, 1983) — Un différend n'est pas un litige : dans un litige, les deux parties re
-- [[C_Philosophes/Judith_Butler|Judith Butler]] — Judith Butler est une philosophe politique au sens fort : sa théorie du genre n'est pas une simple description
+- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 23 août 1924, Vincennes (France)
+- [[C_Philosophes/Judith_Butler|Judith Butler]] — Naissance : 24 février 1956, Cleveland (Ohio, États-Unis)
 - [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
 - [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
-- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — braquage qu'il assume comme expérience de la prolétarisation …. Étudie ensuite à l'ÉNS
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
 - [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
 
 Fiches de penseur sans rattachement explicite à une page de période :
 
-- [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — y sert à 17 ans, aveuglé partiellement par le gaz), la montée des totalitarismes, puis la
+- [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
 - [[C_Philosophes/Arthur_Rimbaud|Arthur Rimbaud]] — Naissance : 20 octobre 1854, Charleville-Mézières
-- [[C_Philosophes/Boutroux|Émile Boutroux]] — la IIIᵉ République qui cherche à concilier science et morale laïque
+- [[C_Philosophes/Boutroux|Émile Boutroux]] — Naissance : 22 juillet 1845, à Montrouge (Seine, France)
 - [[C_Philosophes/Buber|Martin Buber]] — Naissance : 8 février 1878, Vienne (Autriche-Hongrie)
 - [[C_Philosophes/Charles_Baudelaire|Charles Baudelaire]] — Naissance : 9 avril 1821, Paris
 - [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
 - [[C_Philosophes/Epictete|Épictète]] — Né vers 50 à Hiérapolis en Phrygie (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mi
-- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Bacon est rarement lu aujourd'hui comme un philosophe systématique au sens strict : son style est fragmentaire
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, Londres (York House, demeure familiale près de Whitehall)
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
-- [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Guillaume Budé est le grand organisateur intellectuel de l’humanisme français, celui qui transforme l’amour de
+- [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Naissance : 26 janvier 1467, Paris
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
-- [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Bretagne, France)
-- [[C_Philosophes/Julian_Huxley|Julian Huxley]] — décolonisation et la guerre froide ; l'eugénisme en vogue, puis discrédité après 1945
+- [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Naissance : 30 janvier 1814, à Quessoy (Côtes-du-Nord, aujourd'hui Côtes-d'Armor,
+- [[C_Philosophes/Julian_Huxley|Julian Huxley]] — Naissance : 22 septembre 1887, à Londres (Angleterre)
 - [[C_Philosophes/Jung|Carl Gustav Jung]] — Naissance : 26 juillet 1875, Kesswil (Suisse)
 - [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
 - [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
-- [[C_Philosophes/Lachelier|Jules Lachelier]] — République cherche une philosophie officielle capable de fonder la morale laïque sans
+- [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 16 mars 1832, à Fontainebleau (Seine-et-Marne, France)
 - [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
-- [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Leonardo Bruni est le pont entre Pétrarque et Érasme : il prend l'humanisme naissant de Pétrarque (solitaire, 
-- [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Dordogne sous Napoléon, conseiller d'État, député) autant qu'un philosophe — ce qui
+- [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Naissance : vers 1370, Arezzo (Toscane)
+- [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Naissance : 29 novembre 1766, à Bergerac (Dordogne, France)
 - [[C_Philosophes/Marc_Aurele|Marc Aurèle]] — Né à Rome en 121, Marcus Annius Verus est adopté en 138 par Antonin le Pieux, sur la volonté d'Hadrien. Il mon
-- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Bostrom est le philosophe analytique du futur. Là où la tradition continentale a souvent regardé la technique 
+- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
 - [[C_Philosophes/Paul_Verlaine|Paul Verlaine]] — Naissance : 30 mars 1844, Metz
-- [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Pétrarque est à la fois le dernier homme médiéval (il est chrétien sincère, parle d'Augustin, dialogue avec le
-- [[C_Philosophes/Pierre_de_la_Ramee|Pierre de la Ramée (Petrus Ramus)]] — Son enseignement connaît un succès immédiat auprès des étudiants : ses cours sont réputés clairs, méthodiques 
-- [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] — Pomponazzi est le philosophe du paradoxe renaissant : profondément chrétien dans sa foi, il pousse la raison a
+- [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Naissance : 20 juillet 1304, Arezzo (Toscane, Italie)
+- [[C_Philosophes/Pierre_de_la_Ramee|Pierre de la Ramée (Petrus Ramus)]] — Naissance : vers 1515, Cuts en Picardie (royaume de France), dans une famille de laboureurs.
+- [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] — Naissance : 16 septembre 1462, Téolo, près de Padoue (république de Venise)
 - [[C_Philosophes/Proust|Marcel Proust]] — Naissance : 10 juillet 1871, Auteuil (Paris)
-- [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Ravaisson est à la fois inspecteur général de l'Instruction publique et conservateur des
+- [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Naissance : 23 octobre 1813, à La Rochelle (Charente-Maritime, France)
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
 - [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
 - [[C_Philosophes/Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (France)
-- [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — métaphysique classique, puis qui vit la politisation de l'Université sous la
+- [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
-- [[C_Philosophes/Valla|Lorenzo Valla]] — Valla est l'un des ancêtres oubliés …de la critique moderne : sa démonstration de la fausseté de la Donation d
-- [[C_Philosophes/Victor_Cousin|Victor Cousin]] — l'homme de la Restauration libérale puis de la monarchie de Juillet — professeur,
+- [[C_Philosophes/Valla|Lorenzo Valla]] — Naissance : 1407, Rome (alors dans les États pontificaux)
+- [[C_Philosophes/Victor_Cousin|Victor Cousin]] — Naissance : 28 novembre 1792, à Paris (France)
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
 
 ## Les huit traditions
@@ -241,23 +241,23 @@ Fiches de penseur sans rattachement explicite à une page de période :
 ### Philosophie chinoise — `A_Grege_Traditions/Chinoise/`
 
 - [[A_Grege_Traditions/Chinoise/Confucius|Confucius (Kong Fuzi)]] — Naissance : 551 av. J.-C., Zou (État de Lu, Chine)
-- [[A_Grege_Traditions/Chinoise/Han_Feizi|Han Fei (Han Feizi)]] — impitoyable entre États, besoin de méthodes de gouvernement efficaces
+- [[A_Grege_Traditions/Chinoise/Han_Feizi|Han Fei (Han Feizi)]] — Naissance : vers 280 av. J.-C., État de Han (Chine)
 - [[A_Grege_Traditions/Chinoise/Laozi|Laozi (Lao Tseu)]] — Naissance : VIe siècle av. J.-C. (dates incertaines, vers 604-531 av. J.-C.), Chu (Chine)
 
 ### Philosophie hébraïque — `A_Grege_Traditions/Hebraique/`
 
-- [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide (Mūsā ibn Maymūn, 1138-1204)]] — Maïmonide est le point exact où la tradition hébraïque, la philosophie arabe et la scolastique
-- [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon d'Alexandrie (Philon d'Alexandrie, c. 20 av. J.-C. – c. 50 apr. J.-C.)]] — Philon est la charnière du dépôt : il montre qu 'une tradition peut recevoir la philosophie
+- [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide (Mūsā ibn Maymūn, 1138-1204)]] — Naissance : 1138, Cordoue (al-Andalus), dans une famille de rabbins.
+- [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon d'Alexandrie (Philon d'Alexandrie, c. 20 av. J.-C. – c. 50 apr. J.-C.)]] — Naissance : vers 20 av. J.-C., à Alexandrie, dans une famille juive influente (liée au grand sacerdoce).
 
 ### Philosophie indienne — `A_Grege_Traditions/Indienne/`
 
-- [[A_Grege_Traditions/Indienne/Mahavira|Mahavira (Vardhamana)]] — (Bouddha, Upanishads) ; contestation de l'autorité védique et des sacrifices brahmaniques
-- [[A_Grege_Traditions/Indienne/Shankara|Shankara (Adi Shankaracharya)]] — floraison des écoles philosophiques (darshanas)
+- [[A_Grege_Traditions/Indienne/Mahavira|Mahavira (Vardhamana)]] — Naissance : ~599 av. J.-C. (tradition jaïna), Kundagrama près de Vaishali (Inde)
+- [[A_Grege_Traditions/Indienne/Shankara|Shankara (Adi Shankaracharya)]] — Naissance : ~788, Kaladi (Kerala, Inde)
 - [[A_Grege_Traditions/Indienne/Siddhartha_Gautama|Siddhartha Gautama (Le Bouddha)]] — Naissance : vers 563 av. J.-C., Lumbini (actuel Népal, royaume des Sakya)
 
 ### Philosophie islamique — `A_Grege_Traditions/Islamique/`
 
-- [[A_Grege_Traditions/Islamique/Ibn_Khaldoun|Ibn Khaldoun (ʿIbn Ḫaldūn, 1332-1406)]] — Ibn Khaldoun comble une absence notable : le corpus n 'avait aucune figure de philosophie
+- [[A_Grege_Traditions/Islamique/Ibn_Khaldoun|Ibn Khaldoun (ʿIbn Ḫaldūn, 1332-1406)]] — Naissance : 1332, Tunis, dans une famille d 'ascendance andalouse (originaire de Fès).
 
 ### Philosophie japonaise — `A_Grege_Traditions/Japonaise/`
 
@@ -268,7 +268,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 - [[A_Grege_Traditions/Moyen_Orientale/Al-Ghazali|Al-Ghazali (Abu Hamid)]] — Naissance : 1058, Tus (Khorasan, Perse)
 - [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès (Ibn Rushd)]] — Naissance : 1126, Cordoue (Al-Andalus)
-- [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne (Ibn Sina)]] — travers les cours persanes. Écrit une œuvre colossale en arabe et en persan, de la médecine à la
+- [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne (Ibn Sina)]] — Naissance : 980, Afshana près de Boukhara (actuel Ouzbékistan)
 
 ### Philosophie précolombienne — `A_Grege_Traditions/Prescolombienne/`
 
@@ -325,148 +325,148 @@ Fiches de penseur sans rattachement explicite à une page de période :
 137 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
-- [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — y sert à 17 ans, aveuglé partiellement par le gaz), la montée des totalitarismes, puis la
-- [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Anselme est le père de la scolastique …au sens fort : il fonde la pratique de la fides quaerens intellectum, c
+- [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
+- [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
 - [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
-- [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Macédoine)
+- [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
 - [[C_Philosophes/Arthur_Rimbaud|Arthur Rimbaud]] — Naissance : 20 octobre 1854, Charleville-Mézières
-- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Augustin est le grand pont entre la philosophie antique et la pensée médiévale. En intégrant Platon et Plotin 
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 354, Tagaste (Numidie, actuelle Algérie)
 - [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris (9e arrondissement). Père polonais d'origine juive, Michał Bergson, composi
-- [[C_Philosophes/Boutroux|Émile Boutroux]] — la IIIᵉ République qui cherche à concilier science et morale laïque
-- [[C_Philosophes/Brentano|Franz Brentano]] — Brentano est le chaînon manquant entre la philosophie classique (Aristote, Thomas) et la phénoménologie (Husse
+- [[C_Philosophes/Boutroux|Émile Boutroux]] — Naissance : 22 juillet 1845, à Montrouge (Seine, France)
+- [[C_Philosophes/Brentano|Franz Brentano]] — Naissance : 16 janvier 1838, Marienberg (Bade, Royaume de Wurtemberg)
 - [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
 - [[C_Philosophes/Buber|Martin Buber]] — Naissance : 8 février 1878, Vienne (Autriche-Hongrie)
-- [[C_Philosophes/Camus|Albert Camus]] — Camus ne se revendique pas comme philosophe académique : il est écrivain, journaliste, dramaturge et moraliste
+- [[C_Philosophes/Camus|Albert Camus]] — Naissance : 7 novembre 1913, Mondovi (aujourd'hui Dréan), département d'Oran, Algérie française
 - [[C_Philosophes/Charles_Baudelaire|Charles Baudelaire]] — Naissance : 9 avril 1821, Paris
 - [[C_Philosophes/Charles_Fourier|Charles Fourier]] — Naissance : 7 avril 1772, Besançon
 - [[C_Philosophes/Charles_Renouvier|Charles Renouvier]] — Naissance : 1er janvier 1815, Montpellier (France)
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
-- [[C_Philosophes/Comte|Auguste Comte]] — Comte est le fondateur de la sociologie comme science. Le mot sociologie …est de lui (1838). Il faut noter que
-- [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Condillac est le grand pédagogue des Lumières : son Cours d'études pour l'instruction du Prince de Parme (24 v
-- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — D'Alembert est le Newton français. Ses travaux en mécanique, hydrodynamique, astronomie sont des sommets de la
-- [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (château de Joué-lès-Tours)
-- [[C_Philosophes/Diderot|Denis Diderot]] — Diderot est le penseur central de l'Encyclopédie et l'un des philosophes les plus complets du XVIIIe siècle. I
+- [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain [(SE
+- [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
+- [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
+- [[C_Philosophes/Diderot|Denis Diderot]] — Naissance : 5 octobre 1713, Langres (Champagne, royaume de France)
 - [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
 - [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
 - [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
 - [[C_Philosophes/Epictete|Épictète]] — Né vers 50 à Hiérapolis en Phrygie (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mi
-- [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (Grèce)
-- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Érasme est le plus grand lettré de son siècle (le prince des humanistes …selon ses contemporains). Voltaire le
+- [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
+- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Naissance : 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
-- [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Feuerbach est l'un des pères du matérialisme du XIXe siècle. C'est l'intermédiaire décisif entre l'idéalisme h
-- [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Fichte est l'un des trois grands idéalistes allemands (avec Schelling et Hegel), mais il est souvent le moins 
-- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France)
-- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Bacon est rarement lu aujourd'hui comme un philosophe systématique au sens strict : son style est fragmentaire
+- [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
+- [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
+- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, Londres (York House, demeure familiale près de Whitehall)
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
-- [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Engels reste le systématisateur du couple Marx-Engels : sa clarté pédagogique, son ouverture aux sciences natu
-- [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Galilée est l'inventeur de la science moderne au sens strict : observation, expérience, mathématisation. Il es
-- [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 1685, Irishtown (comté de Kilkenny, Irlande)
+- [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
+- [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Naissance : 15 février 1564 à Pise, dans le duché de Florence — attesté (SEP, révision 2025 ; Britannica, 2026
+- [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
-- [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Bruno est le martyr de la liberté de pensée. Brûlé vif, il incarne l'indépendance philosophique absolue. Il a 
-- [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Guillaume Budé est le grand organisateur intellectuel de l’humanisme français, celui qui transforme l’amour de
-- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Ockham est le destructeur …de la synthèse scolastique mais aussi le père …de la philosophie moderne. Son nomin
+- [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Naissance : 1548 à Nola, près de Naples ; le mois reste incertain (janvier ou février selon le SEP).
+- [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Naissance : 26 janvier 1467, Paris
+- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
-- [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : 18 juin 1929, Düsseldorf (Allemagne)
+- [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
 - [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
-- [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Hegel est le plus grand philosophe systématique de la modernité. Il a tenté de penser tout : la logique, la na
+- [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Naissance : 27 août 1770, Stuttgart (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
-- [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Helvétius est le scandale des Lumières. De l'Esprit déclenche :
+- [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Naissance : 26 janvier 1715, Paris (royaume de France)
 - [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
 - [[C_Philosophes/Heraclite|Héraclite d'Éphèse]] — Naissance : vers 535 av. J.-C., Éphèse (Ionie)
 - [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
-- [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse)
+- [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse) — quatrième enfant d'une famille de la petite noblesse terrienne é
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
-- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — 1 bis. Le différend (differend, 1983) — Un différend n'est pas un litige : dans un litige, les deux parties re
+- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 23 août 1924, Vincennes (France)
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
-- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Rousseau est la figure des Lumières qui se retourne contre les Lumières. Il partage avec Voltaire et Diderot l
+- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste)
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
 - [[C_Philosophes/John_Locke|John Locke]] — Naissance : 1632, Wrington (Angleterre)
-- [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre)
-- [[C_Philosophes/Judith_Butler|Judith Butler]] — Judith Butler est une philosophe politique au sens fort : sa théorie du genre n'est pas une simple description
-- [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Bretagne, France)
-- [[C_Philosophes/Julian_Huxley|Julian Huxley]] — décolonisation et la guerre froide ; l'eugénisme en vogue, puis discrédité après 1945
+- [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre).
+- [[C_Philosophes/Judith_Butler|Judith Butler]] — Naissance : 24 février 1956, Cleveland (Ohio, États-Unis)
+- [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Naissance : 30 janvier 1814, à Quessoy (Côtes-du-Nord, aujourd'hui Côtes-d'Armor,
+- [[C_Philosophes/Julian_Huxley|Julian Huxley]] — Naissance : 22 septembre 1887, à Londres (Angleterre)
 - [[C_Philosophes/Jung|Carl Gustav Jung]] — Naissance : 26 juillet 1875, Kesswil (Suisse)
 - [[C_Philosophes/Kant|Immanuel Kant]] — Naissance : 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
-- [[C_Philosophes/Karl_Marx|Karl Marx]] — Le matérialisme historique de Marx reste l'une des tentatives les plus ambitieuses pour penser ensemble économ
+- [[C_Philosophes/Karl_Marx|Karl Marx]] — Naissance : 5 mai 1818, Trèves (Royaume de Prusse) — fils d'un avocat converti au protestantisme, famille d'as
 - [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
 - [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
-- [[C_Philosophes/Lachelier|Jules Lachelier]] — République cherche une philosophie officielle capable de fonder la morale laïque sans
+- [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 16 mars 1832, à Fontainebleau (Seine-et-Marne, France)
 - [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
-- [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Leibniz est le plus grand intellectuel de son siècle (avec Newton). Il a fondé (ou co-fondé) :
+- [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Naissance : 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique) — dans une famille d
 - [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
-- [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Leonardo Bruni est le pont entre Pétrarque et Érasme : il prend l'humanisme naissant de Pétrarque (solitaire, 
+- [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Naissance : vers 1370, Arezzo (Toscane)
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906, Kaunas (Kovno, Lituanie)
-- [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Machiavel est le penseur le plus mal lu de l'histoire de la philosophie. Le machiavélisme … est une invention 
-- [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Dordogne sous Napoléon, conseiller d'État, député) autant qu'un philosophe — ce qui
-- [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Malebranche est le plus grand métaphysicien du Grand Siècle (après Descartes). Sa Recherche de la vérité est l
+- [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Naissance : 3 mai 1469 à Florence, dans une famille de juristes socialement modeste, propriétaire d'un petit d
+- [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Naissance : 29 novembre 1766, à Bergerac (Dordogne, France)
+- [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Naissance : 6 août 1638, Paris (royaume de France)
 - [[C_Philosophes/Marc_Aurele|Marc Aurèle]] — Né à Rome en 121, Marcus Annius Verus est adopté en 138 par Antonin le Pieux, sur la volonté d'Hadrien. Il mon
-- [[C_Philosophes/Marsile_Ficin|Marsile Ficin (Marsilio Ficino)]] — Ficin est le grand passeur : sans lui, Platon serait resté un auteur mal lu à travers le Timée latin de Chalci
-- [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Nantes (France)
+- [[C_Philosophes/Marsile_Ficin|Marsile Ficin (Marsilio Ficino)]] — Naissance : 19 octobre 1433, à Figline Valdarno, petit village au sud-est de Florence (Toscane). Père : Dietif
+- [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Rochefort-sur-Mer (Charente-Maritime) — fils d'un capitaine d'artillerie coloniale (
 - [[C_Philosophes/Mikhail_Bakunin|Mikhail Bakounine]] — Naissance : 30 mai 1814 (19 mai au calendrier julien), Prutnevo (gouvernement de Tver, Russie)
-- [[C_Philosophes/Montaigne|Michel de Montaigne]] — Montaigne est le père de l'essai moderne (le mot est de lui, du latin exagium, peser …). L'Essai est le genre 
-- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Montesquieu est le fondateur de la science politique moderne. Avant lui, la politique était théologique (Thoma
-- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Bostrom est le philosophe analytique du futur. Là où la tradition continentale a souvent regardé la technique 
-- [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Nicolas de Cues est l'une des figures les plus importantes et les moins connues de la philosophie. C'est un pe
+- [[C_Philosophes/Montaigne|Michel de Montaigne]] — Naissance : 28 février 1533, Château de Montaigne (Saint-Michel-de-Montaigne, Périgord, royaume de France) — a
+- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : 18 janvier 1689, château de La Brède (près de Bordeaux, royaume de France)
+- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
+- [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Naissance : 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
 - [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
-- [[C_Philosophes/Pascal|Blaise Pascal]] — Pascal est l'unique génie universel français : mathématicien de génie (calcul des probabilités, calcul infinit
+- [[C_Philosophes/Pascal|Blaise Pascal]] — Naissance : 19 juin 1623, Clermont-Ferrand (Auvergne, royaume de France)
 - [[C_Philosophes/Paul_Verlaine|Paul Verlaine]] — Naissance : 30 mars 1844, Metz
-- [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Pétrarque est à la fois le dernier homme médiéval (il est chrétien sincère, parle d'Augustin, dialogue avec le
-- [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole (Giovanni Pico della Mirandola)]] — Le Discours sur la dignité de l'homme est l'un des textes fondateurs de la Renaissance, considéré comme son ma
-- [[C_Philosophes/Pierre_de_la_Ramee|Pierre de la Ramée (Petrus Ramus)]] — Son enseignement connaît un succès immédiat auprès des étudiants : ses cours sont réputés clairs, méthodiques 
-- [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] — Pomponazzi est le philosophe du paradoxe renaissant : profondément chrétien dans sa foi, il pousse la raison a
+- [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Naissance : 20 juillet 1304, Arezzo (Toscane, Italie)
+- [[C_Philosophes/Pic_de_la_Mirandole|Pic de la Mirandole (Giovanni Pico della Mirandola)]] — Naissance : 24 février 1463, Mirandola (duché de Mirandola, Saint-Empire — aujourd'hui en Émilie, Italie)
+- [[C_Philosophes/Pierre_de_la_Ramee|Pierre de la Ramée (Petrus Ramus)]] — Naissance : vers 1515, Cuts en Picardie (royaume de France), dans une famille de laboureurs.
+- [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] — Naissance : 16 septembre 1462, Téolo, près de Padoue (république de Venise)
 - [[C_Philosophes/Platon|Platon]] — Naissance : vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère)
-- [[C_Philosophes/Plotin|Plotin]] — Naissance : v. 204–205, à Lycopolis (Égypte)
-- [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Proudhon est l'un des pères de l'anarchisme et du socialisme libertaire. Sa formule la propriété, c'est le vol
+- [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
+- [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Naissance : 15 janvier 1809, Besançon (Doubs, France)
 - [[C_Philosophes/Proust|Marcel Proust]] — Naissance : 10 juillet 1871, Auteuil (Paris)
 - [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
-- [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Ravaisson est à la fois inspecteur général de l'Instruction publique et conservateur des
+- [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Naissance : 23 octobre 1813, à La Rochelle (Charente-Maritime, France)
 - [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
-- [[C_Philosophes/Robert_Owen|Robert Owen]] — Owen est le prototype du capitaliste philanthrope converti au socialisme. Son originalité n'est pas théorique 
+- [[C_Philosophes/Robert_Owen|Robert Owen]] — Naissance : 14 mai 1771, Newtown (Powys, pays de Galles), dans une famille modeste d'artisans et de commerçant
 - [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
-- [[C_Philosophes/Saint_Simon|Claude-Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris
-- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 9 juin 1905, Paris
-- [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Schelling est le plus romantique des idéalistes allemands. C'est lui qui développe la philosophie de la nature
-- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Schopenhauer est le philosophe pessimiste par excellence, mais aussi l'un des premiers penseurs européens à pr
+- [[C_Philosophes/Saint_Simon|Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris — famille d'ancienne noblesse, d'une branche cadette parente du duc de Sain
+- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris (16e arrondissement) — confirmation croisée Britannica et SEP (le vault disait
+- [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Naissance : 27 janvier 1775, Leonberg (duché de Wurtemberg, Saint-Empire romain germanique)
+- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (ville libre du Saint-Empire, aujourd'hui Gdańsk, Pologne)
 - [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
-- [[C_Philosophes/Socrate|Socrate]] — Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, chacun avec son angle :
+- [[C_Philosophes/Socrate|Socrate]] — Naissance : vers 470/469 av. J.-C., Athènes (Britannica : vers 470 ; d'autres chronologies : 469), dème d'Alop
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
 - [[C_Philosophes/Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (France)
-- [[C_Philosophes/Taine|Hippolyte Taine]] — Taine est l'un des pères de la critique littéraire moderne. Sa méthode (race-milieu-moment) a été enseignée da
+- [[C_Philosophes/Taine|Hippolyte Taine]] — Naissance : 21 avril 1828 à Vouziers (Ardennes), France [(Académie française)](https://www.academie-francaise.
 - [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
-- [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — métaphysique classique, puis qui vit la politisation de l'Université sous la
+- [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
 - [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
 - [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
-- [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — L'Utopia est l'un des grands livres fondateurs de la philosophie politique moderne : elle invente le genre uto
-- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Thomas d'Aquin incarne la synthèse la plus aboutie entre la raison philosophique aristotélicienne et la foi ch
+- [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — Naissance : 7 février 1478, Londres (Angleterre), fils de Sir John More (avocat puis juge) et d'Agnes Graunger
+- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : ~1225, château de Roccasecca (royaume de Sicile, près de Naples)
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
-- [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Tocqueville est le penseur politique le plus important du XIXe siècle français, et l'un des plus importants de
-- [[C_Philosophes/Valla|Lorenzo Valla]] — Valla est l'un des ancêtres oubliés …de la critique moderne : sa démonstration de la fausseté de la Donation d
-- [[C_Philosophes/Vico|Giambattista Vico]] — Vico est le plus grand philosophe italien entre Galilée et Croce, et l'un des plus originaux du XVIIIe siècle.
-- [[C_Philosophes/Victor_Cousin|Victor Cousin]] — l'homme de la Restauration libérale puis de la monarchie de Juillet — professeur,
+- [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Naissance : 29 juillet 1805, Paris (France)
+- [[C_Philosophes/Valla|Lorenzo Valla]] — Naissance : 1407, Rome (alors dans les États pontificaux)
+- [[C_Philosophes/Vico|Giambattista Vico]] — Naissance : 23 juin 1668, Naples (royaume de Naples, sous domination espagnole)
+- [[C_Philosophes/Victor_Cousin|Victor Cousin]] — Naissance : 28 novembre 1792, à Paris (France)
 - [[C_Philosophes/Vladimir_Soloviev|Vladimir Soloviev]] — Naissance : 28 janvier 1853, Moscou (Russie)
-- [[C_Philosophes/Voltaire|Voltaire (François-Marie Arouet, dit Voltaire)]] — Voltaire est la figure centrale des Lumières françaises. Il est tout à la fois :
+- [[C_Philosophes/Voltaire|Voltaire (François-Marie Arouet, dit Voltaire)]] — Naissance : 21 novembre 1694, Paris (royaume de France).
 - [[C_Philosophes/William_James|William James]] — Naissance : 11 janvier 1842, New York (États-Unis)
-- [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Vienne (Autriche-Hongrie)
+- [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Wien (Autriche-Hongrie), dans l'une des plus riches familles industrielles et cultu
 - [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
-- [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — pourpre (la teinture de luxe). Selon la tradition rapportée par Diogène Laërce (VII.3), il amenait
+- [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — Naissance : ~334 av. J.-C., Kition (Chypre) — cité phénicienne et grecque, port prospère du commerce méditerra
 - [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
 
 ## Les auteurs contemporains
 
 - [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
-- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — braquage qu'il assume comme expérience de la prolétarisation …. Étudie ensuite à l'ÉNS
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
@@ -474,7 +474,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-75 fiches d'œuvres, classées alphabétiquement.
+80 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Cantos_Nezahualcoyotl/Cantos_Nezahualcoyotl|Cantos de Nezahualcoyotl (les chants du roi-poète, XIVᵉ-XVIᵉ siècles)]] — Nezahualcoyotl (1402-1472), roi de Texcoco, est un souverain, un guerrier et un poète.
@@ -491,10 +491,12 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener, 1948)]] — La rétroaction (feedback) — Un système compare son effet à une consigne et corrige son action : la boucle est 
 - [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme (*Peri psychês*, ~350 av. J.-C.)]] — sur le vivant …, car le grec psychê désigne aussi la vie. Le texte est composé de trois
 - [[D_Oeuvres/De_dignitate_hominis_Pico/De_dignitate_hominis_Pico|De la dignité de l'homme (*De la dignitate hominis*, 1486)]] — Le discours est prononcé en 1486 à l 'Académie de Florence, et il est publié
+- [[D_Oeuvres/De_lesprit_des_lois_Montesquieu/De_lesprit_des_lois_Montesquieu|De l'esprit des lois (*De l'esprit des lois*, 1748)]] — Publié anonymement à Genève en 1748 (deux volumes in-4°, chez Barrillot et fils), De l'esprit
 - [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature (*Ecology without Nature: Rethinking Environmental Aesthetics*, 1994)]] — Le livre paraît en 1994, dans un moment où l 'écologie politique cherche ses
 - [[D_Oeuvres/Eloge_Folie_Erasme/Eloge_Folie_Erasme|Éloge de la folie (*Moriae Encomium*, 1509/1511)]] — Le texte est écrit en 1509, publié en 1511, et dedicated à Thomas More, dont
 - [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire (*Empire*, 2000)]] — En 2000, au moment de la mondialisation triomphante et juste avant le 11 septembre, Hardt et Negri publient le
 - [[D_Oeuvres/Encyclopedie_Diderot/Encyclopedie_Diderot|L'Encyclopédie (Diderot et d'Alembert, 1751-1772)]] — L'Encyclopédie est le grand ouvrage collectif des Lumières : 28 volumes de texte et
+- [[D_Oeuvres/Enneades_Plotin/Enneades_Plotin|Les Ennéades (*Enneades*, c. 253-270)]] — Les Ennéades ne sont pas un livre composé par Plotin : ce sont 54 traités rédigés en grec
 - [[D_Oeuvres/Entretains_Epictete/Entretains_Epictete|Les Entretiens d'Épictète]] — Ce que nous appelons l'œuvre d'Épictète est un reportage : Arrien, disciple d'Épictète lui-même et de Musonius
 - [[D_Oeuvres/Espace_public_Habermas/Espace_public_Habermas|L'Espace public (*Strukturwandel der Öffentlichkeit*, 1962)]] — L 'ouvrage paraît en 1962, à la suite d 'une thèse soutenue en 1955, et il porte un
 - [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|L'Enquête sur l'entendement humain (*An Enquiry Concerning Human Understanding*, 1748)]] — Le Traité de la nature humaine (1739-1740) était, selon Hume lui-même, tombé mort-né de la presse …. En 1748, 
@@ -526,6 +528,8 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|La Monadologie (*Monadologia*, 1714)]] — Le texte est publié en 1714, à titre posthume, comme un article de revue tiré des
 - [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation (*Die Welt als Wille und Vorstellung*, 1818)]] — La première édition paraît en 1818, en quatre volumes, et l 'ouvrage est augmenté
 - [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les choses (*Les mots et les choses*, 1966)]] — L 'ouvrage ouvre, en 1966, la période archéologique de Foucault. Il part d 'un constat
+- [[D_Oeuvres/Mythe_de_Sisyphe_Camus/Mythe_de_Sisyphe_Camus|Le Mythe de Sisyphe (*Le Mythe de Sisyphe*, 1942)]] — occupé, avec le sous-titre Essai sur l'absurde. Camus l'a écrit en 1940-1941, en marge de
+- [[D_Oeuvres/Novum_Organum_Bacon/Novum_Organum_Bacon|Novum Organum (*Novum Organum*, 1620)]] — Le Novum Organum paraît à Londres en 1620, en latin, comme deuxième partie de
 - [[D_Oeuvres/Organon_Aristote/Organon_Aristote|L'Organon (*Organon*, ~340 av. J.-C.)]] — L'Organon (instrument …) n'est pas un traité unique d'Aristote : c'est le nom donné par ses éditeurs, probable
 - [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Les Pensées de Marc Aurèle]] — Entre 170 et 180, au milieu des guerres du Danube et des épidémies, l'empereur Marc Aurèle écrit pour lui-même
 - [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|Les Pensées (*Pensées*, 1670-1678)]] — Les Pensées sont l 'œuvre inachevée d 'un Blaise Pascal qui meurt en 1662. Le titre
@@ -539,6 +543,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action (*Science in Action*, 1987)]] — L 'ouvrage paraît en anglais en 1987, et en français en 2005. Il est le résultat
 - [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe (Beauvoir, 1949)]] — Publié en 1949, Le Deuxième Sexe affronte une question que la philosophie avait laissée en
 - [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation (*Simulacres et Simulation*, 1981)]] — Publié en 1981, après La Société de consommation (1970) et Pour une critique de l'économie politique du signe 
+- [[D_Oeuvres/Somme_de_logique_Ockham/Somme_de_logique_Ockham|Somme de logique (*Summa logicae*, c. 1323)]] — Guillaume d'Ockham enseigne à Oxford dans les années 1317-1324. La Summa logicae, écrite vers
 - [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|La Structure des révolutions scientifiques (*The Structure of Scientific Revolutions*, 1962)]] — Comment progresse la science ? L'empirisme logique (Carnap, Popper) répondait : par
 - [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|La Somme théologique (*Summa Theologiae*, 1265-1274)]] — Comment concilier la foi chrétienne et la raison aristotélicienne, alors que la Physique et
 - [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence (*Superintelligence: Paths, Dangers, Strategies*, 2014)]] — L 'ouvrage est écrit à la demande de la fondation Methuselah, qui cherchait un
@@ -554,7 +559,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-101 fiches de concepts, classées alphabétiquement.
+102 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -565,6 +570,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Apeiron/Apeiron|L'apeiron (concept)]] — Sa réponse à la question de l'[[E_Concepts/Arche/Arche|archè]] rompt avec ses prédécesseurs : le principe n'es
 - [[E_Concepts/Arche/Arche|L'archè (concept)]] — Cette triple unité est le premier geste de la philosophie : chercher ce qui est premier, c'est chercher d'un m
 - [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique (concept)]] — L'argument ontologique est un argument a priori en faveur de l'existence de Dieu, formulé pour
+- [[E_Concepts/Ataraxie/Ataraxie|L'ataraxie (concept)]] — L'ataraxie (ἀταραξία, a-privatif + tarassô, troubler …) désigne l'absence de trouble, la
 - [[E_Concepts/Augustinisme/Augustinisme|Augustinisme (concept)]] — L'augustinisme désigne le courant philosophique et théologique issu de la pensée d'Augustin
 - [[E_Concepts/Authenticite/Authenticite|L'authenticité (concept)]] — L'authenticité (Eigentlichkeit) est le mode d'existence où chacun assume ce qui lui est
 - [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté / Esthétique (concept)]] — L'esthétique (du grec aisthēsis, sensation) est la philosophie du beau et de l'expérience sensible. La questio

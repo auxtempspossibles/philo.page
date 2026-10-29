@@ -64,6 +64,15 @@ def fiche(rel):
     text = open(p, encoding="utf-8").read()
     m = H1.search(text)
     titre = m.group(1).strip() if m else rel.split("/")[-1]
+    # Priorité au repère biographique : 135 fiches penseurs portent une ligne
+    # « - **Naissance :** … ». C'est un résumé stable, alors que la première
+    # phrase de prose change dès qu'une section est déplacée ou réinjectée
+    # (cas de la fusion de 2026-10 : l'index s'est retrouvé à décrire des
+    # notes de bas de fiche).
+    for ligne in text.splitlines():
+        s = ligne.strip()
+        if re.match(r"^-\s+\*\*Naissance", s):
+            return titre, re.sub(r"\*+", "", s[2:])[:110]
     resume = ""
     for ligne in text.splitlines():
         s = ligne.strip()
