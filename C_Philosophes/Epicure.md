@@ -61,7 +61,7 @@
 
 ## Portée et limites
 
-- L'épicurisme est le premier matérialisme conséquent de la tradition occidentale : il fonde l'éthique sur la physique, sans recours à l'au-delà.
+- L'épicurisme est le premier matérialisme **systématique** de la tradition occidentale (après les atomistes présocratiques) : il fonde l'éthique sur la physique, sans recours à l'au-delà.
 - Sa postérité est immense : Lucrèce (*De rerum natura*), Gassendi, l'épicurisme des Lumières (Diderot, La Mettrie), la thèse de doctorat de Marx sur Démocrite et Épicure, et la philosophie contemporaine du bien-être.
 - Limite scientifique : la physique atomiste est fausse dans ses détails (atomes indivisibles, clinamen) ; sa valeur est philosophique et non physique.
 - Limite éthique : l'apolitisme et le retrait ont été lus comme une résignation ; l'épicurisme ne dit rien de la justice collective.
@@ -129,3 +129,4 @@
 *Enrichie le : 2026-09-20*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy (IEP « Epicurus »)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; « premier matérialisme conséquent » précisé en « premier matérialisme systématique (après les atomistes présocratiques) ».*

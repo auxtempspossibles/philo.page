@@ -72,7 +72,7 @@
 
 ## Portée et limites
 
-- Foucault est le penseur du pouvoir le plus influent du XXe siècle : son œuvre a transformé l'histoire, la sociologie, la criminologie, la médecine, les études de genre et le travail social.
+- Foucault est **l'un des penseurs du pouvoir les plus influents du XXe siècle** : son œuvre a transformé l'histoire, la sociologie, la criminologie, la médecine, les études de genre et le travail social.
 - Ses notions de biopouvoir, panoptisme, gouvernementalité et techniques de soi sont des outils standards pour penser la surveillance numérique et l'IA.
 - Limite : le concept de pouvoir, diffus et relationnel, explique mal le changement et tend à tout inclure.
 - Limite : son anti-humanisme normatif laisse ouverte la question des critères de la critique — par quoi juger une domination si tout savoir est un effet de pouvoir ?
@@ -140,3 +140,4 @@
 *Créée le : ce jour ; enrichie le : 2026-09-22*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
 *Fact-check : 2026-09-22 — vérifié en ligne (SEP *Foucault* ; Wikipédia FR en dépannage pour chronologie ; Gallimard/presse pour fin des Mots et les choses p. 398 ; littérature secondaire pour HS t. 1 p. 125-126 et biopouvoir p. 183) ; reste à vérifier : pagination *Surveiller et punir* p. 53 sur édition papier, dates exactes des postes à l'étranger (SEP 1955-59 vs Wikipédia 1954-58), attribution Klossowski, citations non retenues (« Je ne suis pas un moraliste », « savoir ce que l'on pense… », « le savoir est le pouvoir qui se déguise en vérité » — aucune source trouvée, écartées).*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; superlatif « le penseur du pouvoir le plus influent » ramené à « l'un des plus influents ».*

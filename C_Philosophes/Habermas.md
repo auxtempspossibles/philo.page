@@ -86,9 +86,9 @@
 
 ## Portée et limites
 
-- Habermas est le **philosophe allemand le plus influent de la seconde moitié du XXe siècle** : théorie critique, sociologie, philosophie du droit, éthique de la discussion.
+- Habermas est **l'un des philosophes allemands les plus influents de la seconde moitié du XXe siècle** : théorie critique, sociologie, philosophie du droit, éthique de la discussion.
 - Son œuvre a nourri la démocratie délibérative, le droit constitutionnel européen, les politiques de transparence et l'idée de **patriotisme constitutionnel**.
-- Limite : l'idéal d'un débat libre et égalitaire reste peu réaliste face à la puissance de l'argent, des médias et des plateformes — objection qu'il a lui-même partiellement intégrée en 2022.
+- Limite : l'idéal d'un débat libre et égalitaire reste peu réaliste face à la puissance de l'argent, des médias et des plateformes — objection qu'il a lui-même partiellement intégrée dans *Ein neuer Strukturwandel der Öffentlichkeit* (2022).
 - Limite : sa philosophie de la modernité reste largement eurocentrée ; la pluralité des modernités et l'histoire coloniale y sont peu thématisées.
 - Limite : la postérité de sa métaphysique du langage est contestée par la sociologie des sciences et par les approches systémiques.
 
@@ -147,3 +147,4 @@
 *Créée le : 2026-09-08 (axe XXe — fiche Habermas, Axe 3 du plan)*
 *Enrichie le : 2026-09-27 (creusement — sources : Wikipédia DE et FR, Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; superlatif « le philosophe allemand le plus influent » ramené à « l'un des plus influents » ; la limite sur la sphère publique est datée (*Ein neuer Strukturwandel der Öffentlichkeit*, 2022).*

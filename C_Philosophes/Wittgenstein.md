@@ -85,7 +85,7 @@
 ## Portée et limites
 
 - Wittgenstein est le philosophe qui a donné au XXe siècle **deux programmes opposés** : le langage idéal (logique) puis le langage ordinaire (usage) — la philosophie analytique en est sortie transformée.
-- Sa critique de la privation du sens, du mental et de la règle irrigue la philosophie de l'esprit, la philosophie du langage, l'anthropologie et la théologie.
+- Sa critique du **langage privé**, du mental et de la règle irrigue la philosophie de l'esprit, la philosophie du langage, l'anthropologie et la théologie.
 - Limite : pas de système, pas de thèse générale — sa pensée se prête à tous les usages et à tous les contresens ; le « jeu de langage » est devenu un slogan.
 - Limite : la seconde philosophie ne dit presque rien de positif sur le langage, l'esprit ou la société ; elle défait plus qu'elle ne construit.
 - Limite : l'héritage éditorial (exécuteurs testamentaires, publication posthume) a durablement façonné et parfois faussé la réception de sa pensée.
@@ -142,3 +142,4 @@
 *Enrichie le : 2026-09-20*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
 *Fact-check : 2026-09-20 — biographie, dates et œuvres vérifiées via SEP (Biletzki & Matar, révision 2026-09-17) et *Ludwig Wittgenstein: The Duty of Genius* (Monk, 1990). Citations *Tractatus* et *Philosophical Investigations* vérifiées sur la SEP ; les traductions Ogden (1922) pour le *Tractatus* et Anscombe (1953) pour les *Investigations* sont les références canoniques. Correction critique : la fiche antérieure indiquait « École polytechnique de Wuppertal » — c'est Manchester University (1908-1911, ingénierie aéronautique) ; voir SEP §1 « Biographical Sketch ». Dernière parole (« Tell them I've had a wonderful life », Monk 1990 : 579) rapportée comme légende par Malcolm, non attestée au sens strict.*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; « critique de la privation du sens » corrigée en « critique du langage privé ».*
