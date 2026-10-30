@@ -33,11 +33,11 @@
 
 ## Courant / École philosophique
 - **Scepticisme pyrrhonien** (fondation)
-- Courants associés : empirisme, scepticisme académique (Arcésilau, Carneade — qui radicalisent le doute en thèse positive)
+- Courants associés : empirisme, scepticisme académique (Arcésilas, Carnéade — qui font du doute une thèse positive, à la différence du pyrrhonien)
 
 ## Influences
 - **A l'influence de :** Démocrite (dont les doutes sur la connaissance sensible l'auraient marqué), les gymnosophistes indiens (rencontrés lors de l'expédition d'Alexandre), les Sophistes (relativité du savoir)
-- **Il a influencé :** Timon de Phlionte (son disciple, qui transmit son enseignement), Sextus Empiricus, Montaigne (« Que sais-je ? »), Pascal (le doute méthodique), les philosophes des Lumières, Descartes (doute hyperbolique)
+- **Il a influencé :** Timon de Phlionte (son disciple, qui transmit son enseignement), Sextus Empiricus, Montaigne (« Que sais-je ? »), Pascal (le pyrrhonisme des *Pensées*), les philosophes des Lumières, Descartes (doute hyperbolique, mais **en réponse** au scepticisme : voir *Positions et débats*)
 
 ## Citations marquantes
 > « Je ne détermine rien. » — *fragments*
@@ -97,3 +97,4 @@
 *Créée le : 2025-07-25*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; « Arcésilau, Carneade » corrigés en Arcésilas et Carnéade ; « Pascal, doute méthodique » corrigé en pyrrhonisme des *Pensées* ; Descartes précisé comme réponse au scepticisme.*

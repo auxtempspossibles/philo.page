@@ -39,12 +39,12 @@
 - **Le moi comme relation** : « le moi est un rapport qui se rapporte à lui-même » — structure relationnelle qui doit se rapporter à la puissance qui l'a posée : la foi est la forme achevée de ce rapport.
 
 ## Courant / École philosophique
-- **Existentialisme** (précurseur direct et fondateur)
+- **Existentialisme** (précurseur ; le label est postérieur à Kierkegaard, qui ne l'emploie pas)
 - Courants associés : christianisme existentiel, pensée de la singularité, critique de l'idéalisme spéculatif
 
 ## Influences
 - **À l'influence de :** Socrate (ironie, accouchement, maïeutique), Platon (l'individuel vs le général), Luther (foi et grâce), les théologiens danois (Mynster)
-- **Il a influencé :** Heidegger (*Être et Temps* : être-pour-la-mort, authenticité), Sartre (*L'existentialisme est un humanisme* : liberté radicale), Camus (*Le Mythe de Sisyphe* : l'absurde, la décision), Arendt (natalité, pluralité), Jaspers (situations-limites), Marcel (existentialisme chrétien), Buber (*Je et Tu*), Wittgenstein (langage privé, règles), Tillich (théologie existentielle), la psychologie existentielle (Frankl, Boss), la thérapie existentielle contemporaine
+- **Il a influencé :** Heidegger (*Être et Temps* : être-pour-la-mort, authenticité), Sartre (*L'existentialisme est un humanisme* : liberté radicale), Camus (*Le Mythe de Sisyphe* : l'absurde, la décision), Jaspers (situations-limites), Marcel (existentialisme chrétien), Buber (*Je et Tu*), Tillich (théologie existentielle), la psychologie existentielle (Frankl, Boss), la thérapie existentielle contemporaine. — *Retirés faute d'attestation : Arendt (« natalité, pluralité ») et Wittgenstein (« langage privé, règles »).*
 
 ## Citations marquantes
 > « L'angoisse est le vertige de la liberté, qui naît parce que l'esprit veut poser la synthèse et que la liberté, plongeant dans son propre possible, saisit la finitude pour s'y accrocher. » — *Le concept de l'angoisse* (*Begrebet Angest*), SKS 4, p. 365 (Vigilius Haufniensis, 1844)
@@ -108,3 +108,4 @@ Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le
 *Créée le : 2025-07-25*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; « fondateur » corrigé en « précurseur » (le label existentialiste est postérieur) ; Arendt et Wittgenstein retirés de la postérité, faute d'attestation.*

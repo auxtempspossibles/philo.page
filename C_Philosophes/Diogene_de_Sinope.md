@@ -18,10 +18,10 @@
 
 ## Idées clés
 1. **La vie selon la nature (kata phusin)** — Rejeter les conventions sociales (nomos) pour vivre dans la simplicité radicale : dormir dehors, manger au sol, se vêtir d'un manteau usé. La nature suffit ; le reste est artifice.
-2. **L'ascèse comme libération** — L'exercice du corps et de l'esprit (askesis) affranchit des désirs superflus. « Je suis un homme, je vis comme un chien » : la honte sociale n'a plus de prise.
-3. **La parrhèsia (franchise)** — Dire la vérité sans crainte, même au roi. Diogène confronte Alexandre le Grand : « Ne m'empêche pas de voir le soleil. »
+2. **L'ascèse comme libération** — L'exercice du corps et de l'esprit (askesis) affranchit des désirs superflus. Le nom même de l'école vient du chien (*kuōn*) : vivre « comme un chien », c'est n'avoir plus de honte sociale.
+3. **La parrhèsia (franchise)** — Dire la vérité sans crainte, même au roi. Diogène confronte Alexandre le Grand : « Ôte-toi de mon soleil » (rapporté par Plutarque, *Vie d'Alexandre*, 14).
 4. **L'autosuffisance (autarkeia)** — Le sage n'a besoin de rien d'extérieur ; il est libre parce qu'il ne dépend de personne.
-5. **Le cosmopolitisme** — « Je suis citoyen du monde » (*kosmopolitēs*) : la première occurrence connue du terme. La cité n'est plus la mesure de l'appartenance.
+5. **Le cosmopolitisme** — « Je suis citoyen du monde » (Diogène Laërce, VI, 63) : la cité n'est plus la mesure de l'appartenance.
 6. **L'anaideia (impudence)** — La mise en scène publique de ce que la pudeur cache (manger, uriner, mourir) est une méthode : elle arrache les conventions à leur évidence.
 
 ## Idées clés — développement
@@ -38,13 +38,12 @@
 
 ## Influences
 - **A l'influence de :** Socrate (via Antisthène), la tradition socratique de l'examen de soi
-- **Il a influencé :** Zénon de Kition (stoïcisme — qui hérite du cynisme pratique), les Cyniques romains (Caton, Pausanias), le christianisme primitif (ascèse, mendicité), Nietzsche (« Dionysiaque »)
+- **Il a influencé :** Zénon de Kition (stoïcisme — qui hérite du cynisme pratique), les cyniques de l'Empire (Démétrius, Œnomaos, Pérégrinos), le christianisme primitif (ascèse, mendicité), Nietzsche (le cynisme comme vie philosophique)
 
 ## Citations marquantes
-> « Je suis un homme, je vis comme un chien. » — à ceux qui le méprisent
-> « Ne m'empêche pas de voir le soleil. » — à Alexandre le Grand
-> « La nuit est venue, les hommes se sont éteints. » — en allumant sa lanterne en plein jour (il cherchait un homme)
-> « Je suis un cosmopolite. » — *fragments* (première occurrence du terme)
+> « Ôte-toi de mon soleil. » — rapporté par Plutarque, *Vie d'Alexandre*, 14 : « I would have you stand from between me and the sun ». **Statut : rapporté** (Diogène n'a laissé aucun texte).
+> « Je cherche un homme. » — Diogène Laërce, *Vies et doctrines des philosophes illustres*, VI, 41 (la lanterne en plein jour). **Statut : rapporté.**
+> « Je suis citoyen du monde. » — Diogène Laërce, VI, 63. **Statut : rapporté** ; c'est la formule qui a fait du cosmopolitisme une position philosophique.
 
 ## Positions et débats
 
@@ -67,7 +66,7 @@
 - **Continuité · [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]]** → héritier : le stoïcisme domestique le cynisme (même éthique, moins de provocation).
 - **Opposition · [[C_Philosophes/Platon|Platon]]** → la définition, l'école et la cité juste tournées en dérision.
 - **Opposition · [[C_Philosophes/Epicure|Épicure]]** → contemporain et rival : même souci du bonheur, mais Diogène rejette toute communauté ; Épicure fonde le Jardin.
-- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → résonance moderne (« Dionysiaque », l'homme libre des conventions).
+- **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → résonance moderne (le cynisme comme vie philosophique, l'homme libre des conventions).
 - **Continuité · [[C_Philosophes/Foucault|Foucault]]** → le cynisme comme modèle de parrhèsia dans *Le Courage de la vérité* (1984).
 
 ## Hubs
@@ -104,3 +103,4 @@
 *Créée le : 2026-09-05*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Diogène Laërce, VI ; Stanford Encyclopedia of Philosophy (cynics)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; trois citations non attestées (« je vis comme un chien », « ne m'empêche pas de voir le soleil », « la nuit est venue… ») remplacées par Plutarque, *Alexandre* 14 (« Ôte-toi de mon soleil ») et Diogène Laërce VI.41 et VI.63 ; « Dionysiaque » et « Cyniques romains (Caton, Pausanias) » retirés.*

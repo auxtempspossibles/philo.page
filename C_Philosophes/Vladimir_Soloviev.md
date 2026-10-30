@@ -44,7 +44,7 @@
 - **Il a influencé :** Berdiaev, Boulgakov (la sophiologie), Florenski, les symbolistes (Blok et sa Dame Belle), toute la renaissance religieuse russe
 
 ## Citations marquantes
-> « L'idée russe. » — conférence à Paris (1888) : la Russie doit réconcilier l'Orient et l'Occident
+> « L'idée russe » — **titre** de la conférence de Paris (1888), non une citation : la formule désigne la mission de réconciliation de la Russie entre l'Orient et l'Occident. **Statut : titre d'œuvre, pas de citation textuelle.**
 
 ## Positions et débats
 
@@ -96,3 +96,4 @@
 *Créée le : 2026-09-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; « L'idée russe » requalifiée en titre de conférence (1888), non en citation.*

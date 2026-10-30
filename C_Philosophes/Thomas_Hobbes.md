@@ -41,10 +41,10 @@
 
 ## Influences
 - **À l'influence de :** Thucydide (histoire et réalisme politique), Euclide (méthode géométrique), Galilée (mécanique), Descartes (rigueur et méthode, qu'il critique), les scolastiques (qu'il combat).
-- **Il a influencé :** Spinoza (continuité matérialiste), Locke (réponse libérale), Rousseau (contrat), La Mettrie, d'Holbach, Marx (matérialisme), H.L.A. Hart, Carl Schmitt, Raymond Aron (réalisme en RI), la théorie du choix rationnel.
+- **Il a influencé :** Spinoza (lecture critique du *Léviathan*), Locke (réponse libérale), Rousseau (contrat), La Mettrie, d'Holbach, Marx (matérialisme), H.L.A. Hart, Carl Schmitt, Raymond Aron (réalisme en RI), la théorie du choix rationnel.
 
 ## Citations marquantes
-> « La vie de l'homme, solitaire, pauvre, sale, brutale et brève. » — *Leviathan*, Part I, Chapitre XIII (*« the life of man, solitary, poor, nasty, brutish, and short »*)
+> « La vie de l'homme, solitaire, pauvre, pénible, brutale et brève. » — *Leviathan*, I, chap. XIII (trad. fr. ; l'original : « solitary, poor, nasty, brutish, and short » — *nasty* est rendu par « pénible » ou « méprisable », non par « sale »).
 > « Sans pouvoir commun pour imposer la paix, les hommes sont dans cette condition qu'on appelle la guerre — guerre de chaque homme contre chaque homme. » — *Leviathan*, Part I, Chapitre XIII
 > « L'homme est un loup pour l'homme. » — *(attribué à Hobbes ; en réalité : proverbe de Plaute (*Asinaria* v.495), popularisé par Érasme (*Adagia* I 1,70), utilisé par Hobbes dans la dédicace de* De Cive *: « Man to Man is an arrant Wolfe »)*
 
@@ -110,3 +110,4 @@
 *Créée le : 2025-07-25*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; « sale » corrigé en « pénible » (nasty, trad. fr.) ; « Spinoza, continuité matérialiste » corrigé en lecture critique du *Léviathan*.*

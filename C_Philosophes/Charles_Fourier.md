@@ -41,7 +41,7 @@
 - **Il a influencé :** Proudhon (le milieu fouriériste), Marx et Engels (dette critique), Godin (le familistère), Breton et les surréalistes (*Ode à Fourier*, 1947)
 
 ## Citations marquantes
-> « Les attractions sont proportionnelles aux destinées. » — *Théorie des quatre mouvements*
+> « Les attractions sont proportionnelles aux destinées. » — *Théorie des quatre mouvements* (1808)
 
 ## Positions et débats
 
@@ -95,3 +95,4 @@
 *Créée le : 2026-09-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; date (1808) ajoutée à la citation ; reste à unifier la date de la *Théorie des quatre mouvements*, donnée 1822 ailleurs dans la fiche.*

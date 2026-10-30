@@ -39,11 +39,11 @@
 - Précurseur de l’absolutisme et du droit public moderne
 
 ## Influences
-- **A l'influence de :** Humanisme, scolastique médiévale, Machiavel
+- **A l'influence de :** Humanisme, scolastique médiévale, Machiavel (lu et critiqué — voir *Positions et débats*)
 - **Il a influencé :** Thomas Hobbes, Montesquieu, droit public moderne
 
 ## Citations marquantes
-> « La souveraineté est la puissance absolue et perpétuelle d’une République » — *Les Six Livres de la République*
+> « La souveraineté est la puissance absolue et perpétuelle d’une République » — *Les Six Livres de la République*, I, 1
 
 ## Positions et débats
 
@@ -97,3 +97,4 @@
 *Créée le : 2026-09-14*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipédia / SEP*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; citation datée du livre I, ch. 1 ; « Machiavel » précisé en « lu et critiqué » (cf. *Positions et débats*).*

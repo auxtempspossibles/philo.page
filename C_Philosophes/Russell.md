@@ -52,9 +52,7 @@
 - **Il a influencé :** Toute la tradition analytique, le positivisme logique.
 
 ## Citations marquantes
-> « La philosophie est un combat contre l'emprise de la magie sur le monde. » (paraphrase)
->
-> « Le but de la philosophie est d'élargir notre conception de nous-mêmes et du monde. » (paraphrase)
+> « Le but de la philosophie est d'élargir notre conception de nous-mêmes et du monde. » — paraphrase de *The Value of Philosophy* (1912) : la philosophie « enlarge[s] our conception of what is possible ».
 
 ## Positions et débats
 
@@ -104,3 +102,4 @@
 *Créée le : 2026-09-06*
 *Enrichie et rectifiée le : 2026-10-08 (profondeur ≥ 85 l. ; dates, lieux, ouvrage inventé et coquilles corrigés)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; paraphrase « combat contre l'emprise de la magie » retirée : c'est une formule de Wittgenstein (Investigations philosophiques, §109), non de Russell.*

@@ -42,9 +42,9 @@
 - **Il a influencé :** Berkeley, Hume, Leibniz (controverses), Montesquieu (séparation des pouvoirs), Voltaire, les Lumières écossaises (Hutcheson, Smith), Jefferson, les Pères fondateurs américains, Bentham (utilitarisme), Mill, Rawls
 
 ## Citations marquantes
-> « The understanding is the mind… a white paper, void of all characters… how come it to be furnished?… I answer, from experience. » — *Essay concerning Human Understanding* I.1.2
+> « Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished?… To this I answer, in one word, from experience. » — *An Essay concerning Human Understanding*, II, 1, §2 (texte anglais ; trad. fr. : « Supposons donc que l'âme soit, comme on dit, une table rase, vide de tous caractères, sans aucune idée… D'où tire-t-elle tous ces matériaux ?… À cela je réponds en un mot : de l'expérience. »)
 
-> « The end of the law is not to abolish or restrain, but to preserve and enlarge freedom. » — *Second Treatises of Government* §57 (Nidditch ed., p. 57)
+> « The end of the law is not to abolish or restrain, but to preserve and enlarge freedom. » — *Second Treatise of Government*, §57
 
 ## Postérité / Héritage
 Locke est le **père de l'empirisme moderne** et du **libéralisme politique classique**. Son *Essay* impose l'expérience comme source unique de la connaissance humaine et ouvrira la voie à Berkeley puis Hume, avant d'irriguer toute la tradition analytique. Son *Second Treatise* fonde la légitimité politique sur le consentement et les droits naturels préalables à toute institution — une inversion radicale de la hiérarchie Hobbes/Rousseau : les droits ne naissent pas du contrat, ils lui préexistent. La Déclaration d'Indépendance américaine (1776) paraphrase littéralement les §§87-88 du *Second Treatise* sur le droit à la vie, à la liberté et à la poursuite du bonheur (propriété). Les §§168-171 alimentent la doctrine de la résistance à la tyrannie, mobilisée par les révolutionnaires anglais, américains et français. La théorie lockienne de la propriété (travail + terre) reste un reference en économie politique (Marx, premier chapitre du *Capital*, la critique explicitement).
@@ -103,3 +103,4 @@ Locke est le **père de l'empirisme moderne** et du **libéralisme politique cla
 *Créée le : 2025-07-25*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; citation de l'*Essai* corrigée : livre II, ch. 1, §2 (et non I.1.2), texte littéral et traduction ; « Second Treatises » corrigé en *Second Treatise*.*

@@ -44,8 +44,8 @@
 - **Il a influencé :** Darwin (qui adopte « survival of the fittest »), Taine (l'évolutionnisme), Durkheim (dialogue critique), Sumner et le darwinisme social américain, la sociologie et l'anthropologie
 
 ## Citations marquantes
-> « La survivance du plus apte. » — *Principles of Biology* (1864)
-> « La liberté de chacun finit où commence celle d'autrui. » — *Social Statics* (1851)
+> « La survivance du plus apte. » — *Principles of Biology* (1864) ; l'expression anglaise *survival of the fittest* est de Spencer, reprise par Darwin en 1869.
+> « La liberté de chacun finit où commence celle d'autrui. » — *Social Statics* (1851), **traduction** de la « loi de l'égale liberté » : « every man has freedom to do all that he wills, provided he infringes not the equal freedom of any other man ».
 
 ## Positions et débats
 
@@ -96,3 +96,4 @@
 *Créée le : 2026-09-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; citation de *Social Statics* marquée comme traduction de la loi de l'égale liberté ; paternité de *survival of the fittest* précisée (Spencer 1864, repris par Darwin en 1869).*

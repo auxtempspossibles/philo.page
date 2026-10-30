@@ -51,7 +51,7 @@
 
 ## Citations marquantes
 > « Revenir aux choses mêmes ! » — devise de la phénoménologie (*« Zu den Sachen selbst! »* — Hua XIX/1, S.10, *Logische Untersuchungen* II, 1, 1901)
-> « La conscience est toujours conscience de quelque chose. » *(concept d'intentionnalité — de Brentano (*Psychologie vom empirischen Standpunkt*, 1874) ; systématisé par Husserl dans* Ideas I *Hua 3/177*)
+> « La conscience est toujours conscience de quelque chose. » — **formule scolaire** de l'intentionnalité, non une citation littérale : le thème vient de Brentano (*Psychologie vom empirischen Standpunkt*, 1874) et Husserl le systématise dans *Ideas I* (Hua 3/177).
 > « Le principe de tous les principes : toute intuition originairement donatrice est une source de droit pour la connaissance. » — *Ideas I*, Hua 3/1, §24
 
 ## Postérité / Héritage
@@ -118,3 +118,4 @@
 *Créée le : 2026-09-06*
 *Enrichie et rectifiée le : 2026-10-08 (profondeur ≥ 85 l. ; coquilles et doublons d'œuvres corrigés)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; formule de l'intentionnalité déclarée non littérale : elle était entre guillemets comme une citation de Husserl.*

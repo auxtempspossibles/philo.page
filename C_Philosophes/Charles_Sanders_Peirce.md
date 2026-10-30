@@ -43,7 +43,7 @@
 - **Il a influencé :** James, Dewey, Royce, Morris, Jakobson et Eco (la sémiotique), Apel et Habermas, Putnam, Rorty
 
 ## Citations marquantes
-> « Considérer quels effets pratiques… : la conception de tous ces effets est la conception complète de l'objet. » — *Comment rendre nos idées claires* (1878)
+> « Considérer quels effets pratiques… : la conception de tous ces effets est la conception complète de l'objet. » — *Comment rendre nos idées claires* (1878), **traduction** de la maxime pragmatiste (« Consider what effects… »).
 
 ## Positions et débats
 
@@ -95,3 +95,4 @@
 *Créée le : 2026-09-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; citation marquée comme traduction française de la maxime pragmatiste.*
