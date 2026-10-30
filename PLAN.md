@@ -13,7 +13,9 @@
 > Les 5 fiches portaient déjà un pied `Fact-check : 2026-09-23` ; c'est la fusion `5ce4129` qui avait
 > réinjecté 88 sections non sourcées dans 37 fiches, dont **4 contredisant la revue** (Galilee,
 > Machiavel, Feuerbach, Plotin) et **11 pieds dupliqués**. Réparé le 2026-10-29 (`943bb61`, `21a2009`,
-> `2af8e51`, `0fbcfe5`, `db4d37a`) ; reste **33 fiches** de la fusion à auditer (§18.4).
+> `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`) ; **37/37 fiches auditées**
+> (§18.4) — **24 corrigées, 13 conformes**. Prochaine étape : spot-check des pieds `2026-09-23`
+> (§18.5.1), puis série S1→S3 des œuvres.
 
 ---
 
@@ -858,6 +860,9 @@ et **11 pieds dupliqués**.
 | `Plotin` | « le philosophe antique le plus influent » ; liens Markdown relatifs, hors du périmètre de `verify_links.py` | `0fbcfe5` |
 | 7 fiches | pieds `*Créée le*` en double : Aristote, Diderot, Épicure, Fichte, Berkeley, Bruno, Saint-Simon | `db4d37a` |
 
+Puis l'**audit des 37 fiches** de `5ce4129`, par tranches : `ab220e8` (A, 16 fiches),
+`c091d5c` (B, 7 fiches), `2996136` (C, 11 fiches) — voir §18.4.
+
 **Décision prise** : réécrire les notes plutôt que les supprimer. Elles restent des notes de
 lecture, mais ne portent plus d'assertion factuelle non sourcée ; chaque point renvoie aux
 sections qui font la preuve, et la liste de ce qu'il ne faut pas réintroduire est explicite.
@@ -870,23 +875,31 @@ réintroduit des affirmations que l'autre lignée avait explicitement retirées 
 **comparer chaque section réinjectée aux `## Notes critiques`** de la fiche, et lire un pied
 `Fact-check` comme une **date**, pas comme une garantie.
 
-### 18.4 À faire — audit des 33 fiches restantes de `5ce4129`
+### 18.4 Fait — audit des 33 fiches restantes de `5ce4129` (2026-10-29)
 
-Les sections réinjectées sont homogènes ; l'audit se fait par tranches, pas fiche par fiche.
+Les sections réinjectées sont homogènes ; l'audit a été fait par tranches, pas fiche par fiche.
+**37/37 fiches auditées ; 24 corrigées ; 13 conformes.**
 
 | Tranche | Sections | Fiches (33) | Statut |
 |---|---|---|---|
-| **A** — trio mécanique | `Citations marquantes` + `Courant` + `Influences` | Fourier, Renouvier, Peirce, Diogène, Renan, Spencer, Husserl, Bodin, Locke, Pyrrhon, Rawls, Russell, Kierkegaard, Hill Green, Hobbes, Soloviev | **à faire** |
-| **B** — prose doctrinale | `Portée et limites` + `Positions et débats` | Épicure, Foucault, Berkeley, Habermas, Merleau-Ponty, Saint-Simon, Wittgenstein | **à faire** |
-| **C** — assertions | `Repères` (8), `Postérité` (8), `Hubs` | Aristote, Diderot, Fichte, Bruno, Saint-Simon, Erasme, Rousseau, Platon, Spinoza, Augustin, Mill (+ Machiavel, fait) | **à faire** |
+| **A** — trio mécanique | `Citations marquantes` + `Courant` + `Influences` | Fourier, Renouvier, Peirce, Diogène, Renan, Spencer, Husserl, Bodin, Locke, Pyrrhon, Rawls, Russell, Kierkegaard, Hill Green, Hobbes, Soloviev | **fait** (`ab220e8`) — 12 corrigées, 4 conformes |
+| **B** — prose doctrinale | `Portée et limites` + `Positions et débats` | Épicure, Foucault, Berkeley, Habermas, Merleau-Ponty, Saint-Simon, Wittgenstein | **fait** (`c091d5c`) — 4 corrigées, 3 conformes |
+| **C** — assertions | `Repères` (8), `Postérité` (8), `Hubs` | Aristote, Diderot, Fichte, Bruno, Saint-Simon, Erasme, Rousseau, Platon, Spinoza, Augustin, Mill (+ Machiavel, fait) | **fait** (`2996136`) — 4 corrigées, 7 conformes |
 | **D** — pieds | doublons | — | **fait** (`db4d37a`) |
 
 Les recoupements entre tranches expliquent 34 lignes pour 33 fiches distinctes (Épicure et
 Berkeley sont en B et C ; Husserl, Locke, Kierkegaard et Hobbes en A et C).
 
-**Méthode** : pour chaque section, un statut explicite — *sourcé* (le texte le porte),
-*paraphrase signalée*, ou *retiré* (avec la raison). Une section n'est « auditée » que si son
-statut est écrit. **Sortie de tranche** : un commit par lot de 5-6 fiches + ce tableau à jour.
+**Corrections notables** : Diogène (trois citations non attestées), Locke (citation de l'*Essai*
+au mauvais livre), Russell (formule de Wittgenstein), Kierkegaard (« fondateur »), Hobbes
+(« sale »), Pyrrhon (Arcésilas, Pascal), Bodin, Spencer, Husserl, Peirce, Soloviev, Fourier ;
+Foucault et Habermas (superlatifs), Wittgenstein (« langage privé »), Épicure (matérialisme) ;
+Rousseau (« le seul »), Spinoza (formules de Hegel), Érasme (« crible de Satan »), Bruno (dates
+du procès romain).
+
+**Méthode appliquée** : pour chaque section, un statut explicite — *sourcé* (le texte le porte),
+*paraphrase signalée*, ou *retiré* (avec la raison). Les fiches corrigées portent un pied
+`*Audit fusion : 2026-10-29 — …*` ; les fiches conformes sont consignées ici.
 
 ### 18.5 Après l'audit — lots suivants
 

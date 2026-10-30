@@ -7,9 +7,9 @@
 > Résumé : la « dette de revue » annoncée en octobre **n'était pas celle du disque** (les 5
 > fiches portaient déjà un `Fact-check : 2026-09-23`) ; c'est la **fusion `5ce4129`** qui avait
 > réinjecté 88 sections de septembre dans 37 fiches, dont 4 **contredisant la revue** — réparées
-> le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`). Restent **33 fiches** de la
-> fusion à auditer, par tranches A/B/C : `PLAN.md` §18.4. **Le « 39 retours manquants » est
-> périmé : la mesure est à 0 depuis `6932b84`.**
+> le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
+> **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
+> manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
 
 ## ▶ Reprise — 2026-10-29 (état réel, remesuré sur disque)
 
@@ -23,10 +23,16 @@
   Feuerbach » ; Plotin : « le philosophe antique le plus influent »), + **11 pieds `*Créée le*`
   dupliqués**. Décision : notes **réécrites**, pas supprimées — notes de lecture sans assertion
   factuelle, chacune renvoyant aux sections qui prouvent.
-- **Ce qui reste** : audit des **33 fiches** restantes de `5ce4129` (tranche A : 16 fiches au trio
-  mécanique ; tranche B : 7 fiches en prose doctrinale ; tranche C : assertions et `Postérité`),
-  puis spot-check des pieds `2026-09-23` (1-2 loci par fiche), puis S1→S3 œuvres (rangs 26-60,
-  cible 45 % → ~57 %). Détail et ordre : `PLAN.md` §18.4-18.5.
+- **Audit des 37 fiches de `5ce4129` : fait** (tranches A `ab220e8`, B `c091d5c`, C `2996136`) —
+  **24 fiches corrigées, 13 conformes**. Corrections notables : Diogène (trois citations non
+  attestées), Locke (citation de l'*Essai* au mauvais livre), Russell (formule de Wittgenstein),
+  Kierkegaard (« fondateur » de l'existentialisme), Hobbes (« sale » pour *nasty*), Pyrrhon
+  (Arcésilas, Pascal), Foucault et Habermas (superlatifs), Rousseau (« le seul des Lumières »),
+  Spinoza (formules de Hegel), Érasme (« crible de Satan »), Bruno (dates du procès romain).
+  Chaque fiche corrigée porte un pied `Audit fusion : 2026-10-29`. Détail : `PLAN.md` §18.4.
+- **Ce qui reste** : spot-check des pieds `2026-09-23` (1-2 loci par fiche dans le texte primaire),
+  puis S1→S3 œuvres (rangs 26-60, cible 45 % → ~57 %), puis creusements (`Malebranche`,
+  `Nicolas_de_Cues`, `Robert_Owen`, `Xenophon`). Détail et ordre : `PLAN.md` §18.5.
 - **Couverture œuvre ↔ penseur : 45 % (73/160)** — 87 sans œuvre au dénominateur large
   (64 sur `C_Philosophes` seul, 137 fiches).
 - **Garde-fous** : `depth_metrics.py`, `citation_check.py`, `artifact_check.py` doivent rester à

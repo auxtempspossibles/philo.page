@@ -3,15 +3,22 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-29** — **La dette de fusion réparée : 4 sections qui contredisaient la revue, 11 pieds dédupliqués, docs réalignés sur le disque.**
-> Cinq commits : `943bb61` Galilee · `21a2009` Machiavel · `2af8e51` Feuerbach · `0fbcfe5` Plotin ·
-> `db4d37a` pieds (7 fiches). La fusion `5ce4129` avait réinjecté **88 sections** de septembre dans
+> Dernière mise à jour : **2026-10-29** — **Dette de fusion soldée : les 37 fiches de `5ce4129` auditées, 24 corrigées ; 11 pieds dédupliqués ; docs réalignés sur le disque.**
+> Huit commits : `943bb61` Galilee · `21a2009` Machiavel · `2af8e51` Feuerbach · `0fbcfe5` Plotin ·
+> `db4d37a` pieds (7 fiches) · `ab220e8` tranche A (16 fiches) · `c091d5c` tranche B (7) ·
+> `2996136` tranche C (11). La fusion `5ce4129` avait réinjecté **88 sections** de septembre dans
 > **37 fiches**, dont 4 `## Notes personnelles` non sourcées qui **défaisaient** le fact-check du
 > 2026-09-23 : « Ficin (l'âme du monde) » et « inventeur de la science moderne » chez Galilee,
 > « anti-italiens » chez Machiavel, contrefactuel Marx et « retour à Feuerbach » chez Feuerbach,
 > « le philosophe antique le plus influent » chez Plotin. **Décision** : notes **réécrites** (pas
 > supprimées) — notes de lecture, sans assertion factuelle non sourcée.
-> Restent **33 fiches** de la fusion à auditer, par tranches A/B/C : [PLAN](./PLAN) §18.4.
+> **Audit des 37 fiches** : **24 corrigées, 13 conformes** (Renouvier, Rawls, Hill Green, Renan,
+> Berkeley, Merleau-Ponty, Saint-Simon, Aristote, Diderot, Fichte, Platon, Augustin, Mill).
+> Corrections notables : Diogène (3 citations non attestées), Locke (citation de l'*Essai* au
+> mauvais livre), Russell (formule de Wittgenstein), Kierkegaard (« fondateur »), Hobbes
+> (« sale »), Pyrrhon (Arcésilas, Pascal), Foucault et Habermas (superlatifs), Rousseau
+> (« le seul »), Spinoza (formules de Hegel), Érasme (« crible de Satan »), Bruno (dates du
+> procès romain). Détail : [PLAN](./PLAN) §18.4.
 > **Mesures du jour** : `verify_links.py` **402 fichiers · 7 111 liens · 0 cassé · 0 fuite** ;
 > `--bidirectional` **0 manquante** (le « 39 retours » des docs était périmé : soldé par `6932b84`) ;
 > `depth_metrics.py` **0 sous seuil** ; `citation_check.py` **0 erreur, 0 avertissement** ;
