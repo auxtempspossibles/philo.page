@@ -53,7 +53,7 @@
 
 **L'érasmisme au XVIe siècle** — Lefèvre d'Étaples, [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] et [[C_Philosophes/Thomas_More|Thomas More]] partagent le projet de réforme par les *bonae litterae*. L'érasmisme est le terreau de la Réforme sans en être la continuation : Luther utilise les outils philologiques d'Érasme mais rompt avec son irénisme.
 
-**La querelle avec Luther** — *De libero arbitrio* (1524) inaugurale ; Luther répond par *De servo arbitrio* (1525), l'une des réponses les plus violentes de l'histoire de la théologie : Érasme est appelé « crible de Satan » (*Satan's Sift*). Érasme réplique par *Hyperaspistes* (1526–1527). La controverse révèle l'incompatibilité entre irénisme humaniste et radicalisme évangélique.
+**La querelle avec Luther** — *De libero arbitrio* (1524) inaugurale ; Luther répond par *De servo arbitrio* (1525), l'une des réponses les plus violentes de l'histoire de la théologie. Érasme réplique par *Hyperaspistes* (1526–1527). La controverse révèle l'incompatibilité entre irénisme humaniste et radicalisme évangélique.
 
 **Les Lumières et la libre-pensée** — la verve satirique de l'*Eloge de la Folie*, sa critique du clergé et son agnosticisme tempéré font d'Érasme un auteur de référence pour Voltaire, Diderot et l'*Encyclopédie*. La tradition érasmienne alimente la critique anticléricale du XVIIIe siècle.
 
@@ -109,3 +109,4 @@ L'**Érasmisme** survit au XVIIe–XVIIIe siècle : il inspire Bayle (*Dictionna
 *Créée le : 2026-09-06*  
 *Modifiée le : 2026-09-15*  
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; l'épithète « crible de Satan » (attribution non recoupée) retirée de la querelle avec Luther.*

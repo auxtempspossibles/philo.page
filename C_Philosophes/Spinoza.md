@@ -48,7 +48,7 @@
 > « L'État le plus naturel, et celui qui convient le plus à la liberté humaine, c'est la démocratie. » — Traité politique
 
 ## Postérité / Héritage
-Spinoza est le **pivot de la philosophie moderne** : Hegel le dit sans ambages — « il faut passer par Spinoza pour faire de la philosophie », et « qui ne commence pas par Spinoza ne connaît rien à la philosophie ». Son **panthéisme immanentiste** (Dieu=Nature) a anticipé l'évolutionnisme et l'écologie politique : il n'y a pas de transcendance, tout est dans le monde, tout est interconnecté. Deleuze (*Spinoza : philosophie pratique*, 1981) redécouvre Spinoza contre l'hégélianisme : le corps comme agencement de forces, les affects comme matériau politique, la joie comme ethique. Negri (*L'Anomalie sauvage*, 1981) fait de Spinoza le penseur de la multitude et de la puissance contre la souveraineté, filiation directe avec Hardt/Negri (*Empire*, 2000). La physique contemporaine (Einstein, Smolin) se réclame d'un spinozisme sans surnature : un monde clos, localement divers, intelligemment organisé. Le « Deus sive Natura » est devenu un mantra de l'éthique environnementale : tout est dans la Nature, rien ne lui est extérieur.
+Spinoza est le **pivot de la philosophie moderne** : pour Hegel, on ne peut philosopher sans passer par lui, et commencer par Spinoza, c'est déjà savoir ce qu'est la philosophie (**formules rapportées**, non citations littérales). Son **panthéisme immanentiste** (Dieu=Nature) a anticipé l'évolutionnisme et l'écologie politique : il n'y a pas de transcendance, tout est dans le monde, tout est interconnecté. Deleuze (*Spinoza : philosophie pratique*, 1981) redécouvre Spinoza contre l'hégélianisme : le corps comme agencement de forces, les affects comme matériau politique, la joie comme ethique. Negri (*L'Anomalie sauvage*, 1981) fait de Spinoza le penseur de la multitude et de la puissance contre la souveraineté, filiation directe avec Hardt/Negri (*Empire*, 2000). La physique contemporaine (Einstein, Smolin) se réclame d'un spinozisme sans surnature : un monde clos, localement divers, intelligemment organisé. Le « Deus sive Natura » est devenu un mantra de l'éthique environnementale : tout est dans la Nature, rien ne lui est extérieur.
 
 ## Liens avec d'autres philosophes
 
@@ -109,3 +109,4 @@ Spinoza est le **pivot de la philosophie moderne** : Hegel le dit sans ambages �
 ---
 *Créée le : 2026-07-25 ; enrichie le : 2026-09-15.*
 *Sources de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu).*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; les deux formules prêtées à Hegel sont déclarées « rapportées », non citations littérales.*
