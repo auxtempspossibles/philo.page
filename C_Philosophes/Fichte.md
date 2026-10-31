@@ -72,7 +72,7 @@
 >
 > « Le concept du droit est donc le concept de la relation nécessaire entre des êtres libres les uns aux autres » (« The conception of Rights is therefore the conception of the necessary relation of free Beings to each other »). — *Grundlage des Naturrechts*, introduction, II, §2 (1796) [(attesté)](https://en.wikisource.org/wiki/The_Science_of_Rights/Introduction)
 >
-> « Ce n'est pas de savoir, mais d'agir selon son savoir qui est ta vocation ; c'est ton action, elle seule, qui détermine ta valeur. » — *Die Bestimmung des Menschen*, livre III, section I (1800) ; version anglaise de William Smith (1848) [(attesté)](https://en.wikisource.org/wiki/The_Vocation_of_Man/Part_3)
+> « Ce n'est pas de savoir, mais d'agir selon son savoir qui est ta vocation ; c'est ton action, elle seule, qui détermine ta valeur. » — *Die Bestimmung des Menschen*, livre III, section I (1800) ; version anglaise de William Smith (1848) [(collationnée)](https://en.wikisource.org/wiki/The_Vocation_of_Man/Part_3) : « for action art thou here; thine action, and thine action alone, determines thy worth ».
 >
 > « Je ne peux dépasser ce point de vue, parce qu'il ne m'est pas permis de le faire. » — *Ueber den Grund unsers Glaubens an eine göttliche Weltregierung* (1798) [(attesté)](https://plato.stanford.edu/entries/johann-fichte/#StarPoinJenaWiss)
 >
@@ -131,3 +131,4 @@
 *Enrichie le : 2026-09-23*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
 *Fact-check : 2026-09-23 — vérifié : biographie, œuvre et positions d'Iéna (SEP, IEP, Britannica) ; querelle de l'athéisme dans le *Philosophisches Journal* et non dans l'*Athenaeum* ; *Discours* 1807-1808 ; nature, langue et éducation des *Reden* (SEP et Gregory Moore) ; citations : *Grundlage* I §1, *Naturrecht* I §1 et introduction II, *Destination de l'homme* III, IIe et VIIe *Discours* ; corrections : date du décès retenue au 29 janvier 1814, limitation de l'*Ich*, réception hégélienne et marxiste, suppression de « praxis/aliénation » comme filiation directe. Non vérifié : dette textuelle directe de Rousseau ou de Lessing envers Fichte et modalité précise de sa contamination par le typhus.*
+*Fact-check : 2026-10-31 (spot-check après l'audit de fusion) — 3 citations collationnées dans les traductions anglaises effectivement consultées (Smith 1848, *Vocation of Man* III ; Kroeger 1889, *Science of Rights* I.1 et Introduction II) ; la citation allemande de la *Grundlage* reste adossée à la SEP ; le texte français de Barchou (*Destination de l'homme*, 1832) n'est pas lisible sur Wikisource (page sans corps) ; le VIIe *Discours* n'a pas été ouvert.*

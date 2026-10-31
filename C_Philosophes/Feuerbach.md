@@ -123,3 +123,4 @@
 *Enrichie le : 2026-09-23*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
 *Fact-check : 2026-09-23 — attesté : dates, formation, œuvres et citations primaires (SEP rév. 2023 ; Britannica ; textes allemands) ; divergence signalée : *Das Wesen der Religion* (1845-1846) ; non vérifié : filiation directe avec Darwin et filiation directe de Nietzsche ; influence Freud attestée comme tradition transformée, non comme identité.*
+*Fact-check : 2026-10-31 (spot-check après l'audit de fusion) — les textes allemands ne sont pas sur de.wikisource (seul un article de Meyer) et le texte des *Thesen* n'a pas pu être atteint : les 6 citations restent adossées à la SEP, à Britannica et à MEW 3, p. 5, sans collation. Statut inchangé.*
