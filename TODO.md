@@ -3,6 +3,16 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-10-31** — **Spot-check des pieds `2026-09-23` : 17 citations collationnées sur 5 fiches, 1 correction.**
+> Deux commits : `b0bd5c5` (Galilee — *Discorsi*, Crew–De Salvio, p. 198, mot à mot) et `b9c9bd8`
+> (les quatre autres). Résultat par fiche : **Machiavel 12/12** collationnées dans la traduction
+> Périès (éd. Louandre, 1855) sur Wikisource — aucune correction ; **Taine 2/7** (*Origines*,
+> préface et *L'Ancien Régime* I.4 ; « centralisation **administrative** » rétablie, la citation
+> était tronquée) ; **Fichte 3/5** (Smith 1848, *Vocation of Man* III ; Kroeger 1889,
+> *Science of Rights* I.1 et Introduction II) ; **Feuerbach 0/6** (textes allemands absents de
+> de.wikisource, *Thesen* inatteignables) ; Galilee 1/4. Les citations non atteintes gardent leur
+> statut « adossée à une source secondaire », désormais écrit au pied de fiche — rien n'est
+> présenté comme collationné qui ne l'est pas. Détail : [PLAN](./PLAN) §18.5.1.
 > Dernière mise à jour : **2026-10-29** — **Dette de fusion soldée : les 37 fiches de `5ce4129` auditées, 24 corrigées ; 11 pieds dédupliqués ; docs réalignés sur le disque.**
 > Huit commits : `943bb61` Galilee · `21a2009` Machiavel · `2af8e51` Feuerbach · `0fbcfe5` Plotin ·
 > `db4d37a` pieds (7 fiches) · `ab220e8` tranche A (16 fiches) · `c091d5c` tranche B (7) ·

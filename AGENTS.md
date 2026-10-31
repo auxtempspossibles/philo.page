@@ -1,9 +1,10 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-10-29** — état remesuré sur disque,
-> dette de fusion réparée. État à jour : section « ▶ Reprise — 2026-10-29 » ci-dessous ; les
-> sections datées de septembre sont conservées comme archive.
+> quoi que ce soit dans le vault. Dernière révision : **2026-10-31** — état remesuré sur disque,
+> dette de fusion réparée, citations des 5 fiches relues collationnées quand le texte était
+> atteignable. État à jour : sections « ▶ Reprise » ci-dessous ; les sections datées de septembre
+> sont conservées comme archive.
 > Résumé : la « dette de revue » annoncée en octobre **n'était pas celle du disque** (les 5
 > fiches portaient déjà un `Fact-check : 2026-09-23`) ; c'est la **fusion `5ce4129`** qui avait
 > réinjecté 88 sections de septembre dans 37 fiches, dont 4 **contredisant la revue** — réparées
@@ -30,9 +31,14 @@
   (Arcésilas, Pascal), Foucault et Habermas (superlatifs), Rousseau (« le seul des Lumières »),
   Spinoza (formules de Hegel), Érasme (« crible de Satan »), Bruno (dates du procès romain).
   Chaque fiche corrigée porte un pied `Audit fusion : 2026-10-29`. Détail : `PLAN.md` §18.4.
-- **Ce qui reste** : spot-check des pieds `2026-09-23` (1-2 loci par fiche dans le texte primaire),
-  puis S1→S3 œuvres (rangs 26-60, cible 45 % → ~57 %), puis creusements (`Malebranche`,
-  `Nicolas_de_Cues`, `Robert_Owen`, `Xenophon`). Détail et ordre : `PLAN.md` §18.5.
+- **Spot-check des pieds `2026-09-23` : fait** (2026-10-31, `b0bd5c5` + `b9c9bd8`) — **17 citations
+  collationnées** : Machiavel 12/12 (Périès, éd. Louandre 1855), Taine 2/7 (« centralisation
+  administrative » rétablie), Fichte 3/5 (Smith 1848, Kroeger 1889), Galilee 1/4, Feuerbach 0/6
+  (textes allemands absents de de.wikisource). Les citations non atteintes portent désormais leur
+  statut « adossée à une source secondaire ». Détail : `PLAN.md` §18.5.1.
+- **Ce qui reste** : S1→S3 œuvres (rangs 26-60, cible 45 % → ~57 % ; l'œuvre de Galilee bute sur
+  le texte italien du *Dialogo*, mal transclus sur it.wikisource), puis creusements
+  (`Malebranche`, `Nicolas_de_Cues`, `Robert_Owen`, `Xenophon`). Détail : `PLAN.md` §18.5.
 - **Couverture œuvre ↔ penseur : 45 % (73/160)** — 87 sans œuvre au dénominateur large
   (64 sur `C_Philosophes` seul, 137 fiches).
 - **Garde-fous** : `depth_metrics.py`, `citation_check.py`, `artifact_check.py` doivent rester à

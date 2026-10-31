@@ -14,8 +14,9 @@
 > réinjecté 88 sections non sourcées dans 37 fiches, dont **4 contredisant la revue** (Galilee,
 > Machiavel, Feuerbach, Plotin) et **11 pieds dupliqués**. Réparé le 2026-10-29 (`943bb61`, `21a2009`,
 > `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`) ; **37/37 fiches auditées**
-> (§18.4) — **24 corrigées, 13 conformes**. Prochaine étape : spot-check des pieds `2026-09-23`
-> (§18.5.1), puis série S1→S3 des œuvres.
+> (§18.4) — **24 corrigées, 13 conformes**. **Spot-check des pieds `2026-09-23` fait le 31-10**
+> (`b0bd5c5`, `b9c9bd8`) : **17 citations collationnées** (Machiavel 12/12, Taine 2, Fichte 3,
+> Galilee 1, Feuerbach 0). Prochaine étape : série **S1→S3** des œuvres (§18.5.2).
 
 ---
 
@@ -903,14 +904,20 @@ du procès romain).
 
 ### 18.5 Après l'audit — lots suivants
 
-1. **Spot-check des pieds `2026-09-23`** (1 session) : 1-2 loci par fiche dans le texte
-   primaire, puis ligne `*Fact-check : 2026-10-29 (revue après eb67414)*`. Galilee : les
-   4 citations anglaises (Drake, Crew–De Salvio) ; Taine : p. xxiv et « vitriol et sucre ».
+1. **Spot-check des pieds `2026-09-23` — FAIT (2026-10-31, `b0bd5c5` + `b9c9bd8`)** :
+   **17 citations collationnées** sur 5 fiches. Galilee 1/4 (Discorsi, Crew–De Salvio, p. 198) ;
+   Machiavel **12/12** (Périès, éd. Louandre 1855, Wikisource) ; Taine 2/7 (Origines, préface et
+   I.4 — « administrative » rétabli) ; Fichte 3/5 (Smith 1848 ; Kroeger 1889) ; Feuerbach 0/6
+   (textes allemands absents de de.wikisource, *Thesen* inatteignables). Les citations non
+   atteintes restent au statut « adossées à une source secondaire », désormais écrit au pied
+   de chaque fiche. Détail des loci dans les messages de commit.
 2. **S1→S3 — œuvres** (2-3 sessions) : rangs 26-60 sans œuvre, 12 par lot, ordre des liens
    entrants mesuré sur `C_Philosophes` — `Diogene_de_Sinope` (9), `Galilee` (8), `Saint_Simon`
    (8), `George_Berkeley` (7), `Giordano_Bruno` (7), `Taine` (7), `Herbert_Spencer` (7),
    `Parmenide` (7), `William_James` (7), `Schelling` (7), `Feuerbach` (6), `Jean_Bodin` (6).
-   Cible : couverture **45 % → ~57 %**.
+   Cible : couverture **45 % → ~57 %**. *Note du 31-10 : l'œuvre de Galilee est amorçable mais
+   le texte italien du* Dialogo *se lit mal sur it.wikisource (pages transcluses, corps vide) —
+   prévoir de passer par l'édition Favaro ou une traduction ouverte avant d'écrire.*
 3. **Creusements restants** : le filtre dur (≤ 92 l., sans `Postérité`, inchangée depuis
    septembre) ne laisse que `Malebranche` (87), `Nicolas_de_Cues` (92), `Robert_Owen` (88),
    `Xenophon` (86) — à confirmer par `git log -1` avant d'écrire.
