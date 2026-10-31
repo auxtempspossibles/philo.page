@@ -917,8 +917,10 @@ du procès romain).
    `Parmenide` (7), `William_James` (7), `Schelling` (7), `Feuerbach` (6), `Jean_Bodin` (6).
    Cible : couverture **45 % → ~57 %**.
    **Fait le 31-10 (2/12)** : `Principes_connaissance_humaine_Berkeley` (1710, 74 l.,
-   `88a78fe`) et `Discorsi_Galilee` (1638, 72 l., `7379542`), 8 citations collationnées sur
-   les textes (Gutenberg PG 4723 ; Wikisource Crew–De Salvio). Couverture **45 % → 47 %**,
+   `88a78fe`, **5 citations** collationnées : §§3, 6, 23, 27, 51) et `Discorsi_Galilee` (1638,
+   72 l., `7379542`, **4 citations** : définition, théorème II, effet d'échelle, ouverture) —
+   soit **9 citations** sur les textes (Gutenberg PG 4723 ; Wikisource Crew–De Salvio).
+   Couverture **45 % → 47 %**,
    84 penseurs sans œuvre. Chaque œuvre a reçu 3 liens entrants et ses retours.
    *Reste : 10 œuvres pour boucler S1. Le* Dialogo *italien de Galilee se lit mal sur
    it.wikisource (pages transcluses, corps vide) — passer par Favaro ou une traduction
