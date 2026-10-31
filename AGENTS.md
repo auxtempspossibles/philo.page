@@ -31,7 +31,7 @@
   (Arcésilas, Pascal), Foucault et Habermas (superlatifs), Rousseau (« le seul des Lumières »),
   Spinoza (formules de Hegel), Érasme (« crible de Satan »), Bruno (dates du procès romain).
   Chaque fiche corrigée porte un pied `Audit fusion : 2026-10-29`. Détail : `PLAN.md` §18.4.
-- **Spot-check des pieds `2026-09-23` : fait** (2026-10-31, `b0bd5c5` + `b9c9bd8`) — **17 citations
+- **Spot-check des pieds `2026-09-23` : fait** (2026-10-31, `b0bd5c5` + `b9c9bd8`) — **18 citations
   collationnées** : Machiavel 12/12 (Périès, éd. Louandre 1855), Taine 2/7 (« centralisation
   administrative » rétablie), Fichte 3/5 (Smith 1848, Kroeger 1889), Galilee 1/4, Feuerbach 0/6
   (textes allemands absents de de.wikisource). Les citations non atteintes portent désormais leur

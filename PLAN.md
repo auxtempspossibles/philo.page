@@ -15,7 +15,7 @@
 > Machiavel, Feuerbach, Plotin) et **11 pieds dupliqués**. Réparé le 2026-10-29 (`943bb61`, `21a2009`,
 > `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`) ; **37/37 fiches auditées**
 > (§18.4) — **24 corrigées, 13 conformes**. **Spot-check des pieds `2026-09-23` fait le 31-10**
-> (`b0bd5c5`, `b9c9bd8`) : **17 citations collationnées** (Machiavel 12/12, Taine 2, Fichte 3,
+> (`b0bd5c5`, `b9c9bd8`) : **18 citations collationnées** (Machiavel 12/12, Taine 2, Fichte 3,
 > Galilee 1, Feuerbach 0). Prochaine étape : série **S1→S3** des œuvres (§18.5.2).
 
 ---
@@ -905,7 +905,7 @@ du procès romain).
 ### 18.5 Après l'audit — lots suivants
 
 1. **Spot-check des pieds `2026-09-23` — FAIT (2026-10-31, `b0bd5c5` + `b9c9bd8`)** :
-   **17 citations collationnées** sur 5 fiches. Galilee 1/4 (Discorsi, Crew–De Salvio, p. 198) ;
+   **18 citations collationnées** sur 5 fiches. Galilee 1/4 (Discorsi, Crew–De Salvio, p. 198) ;
    Machiavel **12/12** (Périès, éd. Louandre 1855, Wikisource) ; Taine 2/7 (Origines, préface et
    I.4 — « administrative » rétabli) ; Fichte 3/5 (Smith 1848 ; Kroeger 1889) ; Feuerbach 0/6
    (textes allemands absents de de.wikisource, *Thesen* inatteignables). Les citations non

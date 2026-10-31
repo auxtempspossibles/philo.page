@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-10-31** — **Spot-check des pieds `2026-09-23` : 17 citations collationnées sur 5 fiches, 1 correction.**
+> Dernière mise à jour : **2026-10-31** — **Spot-check des pieds `2026-09-23` : 18 citations collationnées sur 5 fiches, 1 correction.**
 > Deux commits : `b0bd5c5` (Galilee — *Discorsi*, Crew–De Salvio, p. 198, mot à mot) et `b9c9bd8`
 > (les quatre autres). Résultat par fiche : **Machiavel 12/12** collationnées dans la traduction
 > Périès (éd. Louandre, 1855) sur Wikisource — aucune correction ; **Taine 2/7** (*Origines*,
