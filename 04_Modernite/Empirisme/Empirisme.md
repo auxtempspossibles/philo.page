@@ -25,7 +25,7 @@ Le programme est simple : l'esprit naît *tabula rasa*, vide, et est rempli par 
 ## Figures
 
 * [[C_Philosophes/John_Locke|John Locke]] : *Essai sur l'entendement humain*, tabula rasa, idées simples/complexes.
-* [[C_Philosophes/George_Berkeley|George Berkeley]] : *Traité sur les principes de la connaissance humaine*, idéalisme, *esse est percipi*.
+* [[C_Philosophes/George_Berkeley|George Berkeley]] : *Traité sur les principes de la connaissance humaine* ([[D_Oeuvres/Principes_connaissance_humaine_Berkeley/Principes_connaissance_humaine_Berkeley|fiche de l'œuvre]]), idéalisme, *esse est percipi*.
 * [[C_Philosophes/Hume|Hume]] : *Traité de la nature humaine*, scepticisme, habitude, séparation fait/valeur.
 * [[C_Philosophes/Condillac|Condillac]] : *Traité des sensations*, statue qui apprend à penser par les sens.
 

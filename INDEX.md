@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 144 fiches de penseur, 80 œuvres et 102 concepts.
+> 11 disciplines, 144 fiches de penseur, 81 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 137 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 80 |
+| Œuvres (`D_Oeuvres/`) | 81 |
 | Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 137 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 80 œuvres |
+| `D_Oeuvres/` | 81 œuvres |
 | `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
@@ -474,7 +474,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-80 fiches d'œuvres, classées alphabétiquement.
+81 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Cantos_Nezahualcoyotl/Cantos_Nezahualcoyotl|Cantos de Nezahualcoyotl (les chants du roi-poète, XIVᵉ-XVIᵉ siècles)]] — Nezahualcoyotl (1402-1472), roi de Texcoco, est un souverain, un guerrier et un poète.
@@ -538,6 +538,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Physique_Aristote/Physique_Aristote|Physique (*Peri physeos*, vers 350 av. J.-C.)]] — Le traité fait partie des textes qui fondent la science occidentale. Il s 'adresse
 - [[D_Oeuvres/Politique_Aristote/Politique_Aristote|La Politique (*Politikè*, vers 335 av. J.-C.)]] — L 'ouvrage est le dernier des traités d 'Aristote, et le plus novateur : il
 - [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince (*Il Principe*, 1513)]] — Le texte est écrit en 1513, dans l 'entourage de César Borgia, et publié seulement en
+- [[D_Oeuvres/Principes_connaissance_humaine_Berkeley/Principes_connaissance_humaine_Berkeley|Les Principes de la connaissance humaine (*A Treatise concerning the Principles of Human Knowledge*, 1710)]] — Publié à Dublin en 1710, alors que Berkeley a vingt-cinq ans, le Traité paraît après les Nouvelles théories de
 - [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique (*Die Frage nach der Technik*, 1953)]] — La conférence est donnée en 1953 à l 'Académie des sciences de Hambourg, et
 - [[D_Oeuvres/Republique_Platon/Republique_Platon|La République (*Politeia*, v. 380-375 av. J.-C.)]] — Écrit après la défaite d'Athènes dans la guerre du Péloponnèse (404) et le procès de Socrate (399), La Républi
 - [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action (*Science in Action*, 1987)]] — L 'ouvrage paraît en anglais en 1987, et en français en 2005. Il est le résultat

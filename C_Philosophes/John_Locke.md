@@ -69,7 +69,7 @@ Locke est le **père de l'empirisme moderne** et du **libéralisme politique cla
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → critique (épistémologie : refus de l'inné).
 - **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → réponse (droit de propriété et résistance vs absolutisme).
 - **Filiation · [[C_Philosophes/Montesquieu|Montesquieu]]** → héritier (libéralisme politique, séparation des pouvoirs).
-- **Opposition · [[C_Philosophes/George_Berkeley|Berkeley]]** → le substrat matériel, inconnu chez Locke, est déclaré inintelligible.
+- **Opposition · [[C_Philosophes/George_Berkeley|Berkeley]]** → le substrat matériel, inconnu chez Locke, est déclaré inintelligible ; voir [[D_Oeuvres/Principes_connaissance_humaine_Berkeley/Principes_connaissance_humaine_Berkeley|Principes de la connaissance humaine]] (1710), dont l'Introduction attaque les idées abstraites lockéennes.
 - **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → diffusion des *Lettres philosophiques* et de la tolérance en France.
 - **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la propriété comme droit naturel contre la propriété comme origine de l'inégalité.
 

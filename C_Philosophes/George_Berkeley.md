@@ -112,6 +112,7 @@
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]]
+- **Œuvre centrale** → [[D_Oeuvres/Principes_connaissance_humaine_Berkeley/Principes_connaissance_humaine_Berkeley|Principes de la connaissance humaine]] (1710, texte vérifié)
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (théorie de la connaissance, critique de l'abstraction)
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (ontologie des esprits et des idées)
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] (perception, *sensorium* divin)
