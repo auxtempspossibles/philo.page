@@ -92,7 +92,7 @@
 ## Citations marquantes
 > “It is written in the language of mathematics, and its characters are triangles, circles, and other geometrical figures, without which it is humanly impossible to understand a single word of it; without these, one is wandering around in a dark labyrinth.” — *Il Saggiatore* (1623), trad. Stillman Drake, 1960, p. 184. **Statut : attesté dans l’œuvre.**
 
-> “A motion is said to be uniformly accelerated, when starting from rest, it acquires, during equal time-intervals, equal increments of speed.” — *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (1638), 3e jour, trad. Crew–De Salvio, 1914, p. 198. **Statut : attesté dans l’œuvre.**
+> “A motion is said to be uniformly accelerated, when starting from rest, it acquires, during equal time-intervals, equal increments of speed.” — *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (1638), 3e jour, trad. Crew–De Salvio, 1914, p. 198. **Statut : collationnée mot à mot** (2026-10-30) sur le texte de cette traduction, la pagination [198] apparaissant dans la page.
 
 > “All experiments practicable upon the earth are insufficient measures for proving its mobility, since they are indifferently adaptable to an earth in motion or at rest.” — *Dialogo sopra i due massimi sistemi del mondo* (1632), « Au lecteur discret », trad. Stillman Drake, 1967, p. 6. **Statut : attesté dans la traduction savante ; ne pas confondre avec l’aphorisme « Mesure ce qui est mesurable ».**
 
@@ -132,3 +132,4 @@
 *Enrichie le : 2026-09-23*
 *Fact-check : 2026-09-23 — chronologie, formation, lunette, œuvres, méthode, marées, rapport religion/procès et citations vérifiés ; « tour de Pise », « Mesure ce qui est mesurable », influence directe de Ficin et *Eppur si muove* sont signalés comme non attestés ou rapportés.*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+*Fact-check : 2026-10-30 (spot-check après l'audit de fusion) — sur les 4 citations, **1 collationnée mot à mot** (*Discorsi*, 3e jour, trad. Crew–De Salvio, 1914, p. 198, texte et pagination) ; les 3 autres reposent sur Drake (1960, 1967) et Favaro (vol. V), non consultables ici : elles restent « attestées dans la traduction savante », leur pagination non ouverte. Rien n'est retiré.*
