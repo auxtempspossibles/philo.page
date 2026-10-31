@@ -36,11 +36,17 @@
   administrative » rétablie), Fichte 3/5 (Smith 1848, Kroeger 1889), Galilee 1/4, Feuerbach 0/6
   (textes allemands absents de de.wikisource). Les citations non atteintes portent désormais leur
   statut « adossée à une source secondaire ». Détail : `PLAN.md` §18.5.1.
-- **Ce qui reste** : S1→S3 œuvres (rangs 26-60, cible 45 % → ~57 % ; l'œuvre de Galilee bute sur
-  le texte italien du *Dialogo*, mal transclus sur it.wikisource), puis creusements
-  (`Malebranche`, `Nicolas_de_Cues`, `Robert_Owen`, `Xenophon`). Détail : `PLAN.md` §18.5.
-- **Couverture œuvre ↔ penseur : 45 % (73/160)** — 87 sans œuvre au dénominateur large
-  (64 sur `C_Philosophes` seul, 137 fiches).
+- **Série S1 ouverte (2026-10-31)** : deux fiches d'œuvres créées — `88a78fe` **Berkeley,
+  *Principes de la connaissance humaine*** (1710, 74 l., 5 citations collationnées sur
+  Gutenberg PG 4723) et `7379542` **Galilée, *Discorsi*** (1638, 72 l., 4 citations
+  collationnées sur Crew–De Salvio via Wikisource). Chaque œuvre a 3 liens entrants et ses
+  retours ; `Isaac_Newton` a été complétée à 80 l. parce que le nouveau lien la faisait
+  franchir la cible de profondeur.
+- **Ce qui reste** : 10 œuvres pour boucler S1 (rangs 26-60, cible 45 % → ~57 %) — candidats
+  `Diogene_de_Sinope`, `Saint_Simon`, `Bruno`, `Taine`, `Spencer`, `Parmenide`,
+  `William_James`, `Schelling`, `Feuerbach`, `Bodin` ; puis creusements (`Malebranche`,
+  `Nicolas_de_Cues`, `Robert_Owen`, `Xenophon`). Détail : `PLAN.md` §18.5.
+- **Couverture œuvre ↔ penseur : 47 % (76/160)** — 84 sans œuvre au dénominateur large.
 - **Garde-fous** : `depth_metrics.py`, `citation_check.py`, `artifact_check.py` doivent rester à
   **0** ; `verify_links.py --bidirectional` doit rester **OK** ; ne jamais reprendre un chiffre
   d'un doc sans le remesurer ; `copilot/` et `.copilot/` sont hors contenu (ignorés des scripts).

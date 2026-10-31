@@ -915,9 +915,15 @@ du procès romain).
    entrants mesuré sur `C_Philosophes` — `Diogene_de_Sinope` (9), `Galilee` (8), `Saint_Simon`
    (8), `George_Berkeley` (7), `Giordano_Bruno` (7), `Taine` (7), `Herbert_Spencer` (7),
    `Parmenide` (7), `William_James` (7), `Schelling` (7), `Feuerbach` (6), `Jean_Bodin` (6).
-   Cible : couverture **45 % → ~57 %**. *Note du 31-10 : l'œuvre de Galilee est amorçable mais
-   le texte italien du* Dialogo *se lit mal sur it.wikisource (pages transcluses, corps vide) —
-   prévoir de passer par l'édition Favaro ou une traduction ouverte avant d'écrire.*
+   Cible : couverture **45 % → ~57 %**.
+   **Fait le 31-10 (2/12)** : `Principes_connaissance_humaine_Berkeley` (1710, 74 l.,
+   `88a78fe`) et `Discorsi_Galilee` (1638, 72 l., `7379542`), 8 citations collationnées sur
+   les textes (Gutenberg PG 4723 ; Wikisource Crew–De Salvio). Couverture **45 % → 47 %**,
+   84 penseurs sans œuvre. Chaque œuvre a reçu 3 liens entrants et ses retours.
+   *Reste : 10 œuvres pour boucler S1. Le* Dialogo *italien de Galilee se lit mal sur
+   it.wikisource (pages transcluses, corps vide) — passer par Favaro ou une traduction
+   ouverte. Candidats suivants : `Diogene_de_Sinope`, `Saint_Simon`, `Bruno`, `Taine`,
+   `Spencer`, `Parmenide`, `William_James`, `Schelling`, `Feuerbach`, `Bodin`.*
 3. **Creusements restants** : le filtre dur (≤ 92 l., sans `Postérité`, inchangée depuis
    septembre) ne laisse que `Malebranche` (87), `Nicolas_de_Cues` (92), `Robert_Owen` (88),
    `Xenophon` (86) — à confirmer par `git log -1` avant d'écrire.
