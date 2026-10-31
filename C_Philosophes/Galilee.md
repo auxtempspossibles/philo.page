@@ -85,6 +85,7 @@
 
 ## Hubs
 - **Période** → [[03_Renaissance/periode|Renaissance]].
+- **Œuvre centrale** → [[D_Oeuvres/Discorsi_Galilee/Discorsi_Galilee|Discorsi]] (1638, texte vérifié)
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 - **Discipline** → [[03_Renaissance/Science/Science|Sciences de la Renaissance]].
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]].

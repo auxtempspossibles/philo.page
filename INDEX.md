@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 144 fiches de penseur, 81 œuvres et 102 concepts.
+> 11 disciplines, 144 fiches de penseur, 82 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 137 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 81 |
+| Œuvres (`D_Oeuvres/`) | 82 |
 | Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 137 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 81 œuvres |
+| `D_Oeuvres/` | 82 œuvres |
 | `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
@@ -474,7 +474,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-81 fiches d'œuvres, classées alphabétiquement.
+82 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Cantos_Nezahualcoyotl/Cantos_Nezahualcoyotl|Cantos de Nezahualcoyotl (les chants du roi-poète, XIVᵉ-XVIᵉ siècles)]] — Nezahualcoyotl (1402-1472), roi de Texcoco, est un souverain, un guerrier et un poète.
@@ -492,6 +492,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme (*Peri psychês*, ~350 av. J.-C.)]] — sur le vivant …, car le grec psychê désigne aussi la vie. Le texte est composé de trois
 - [[D_Oeuvres/De_dignitate_hominis_Pico/De_dignitate_hominis_Pico|De la dignité de l'homme (*De la dignitate hominis*, 1486)]] — Le discours est prononcé en 1486 à l 'Académie de Florence, et il est publié
 - [[D_Oeuvres/De_lesprit_des_lois_Montesquieu/De_lesprit_des_lois_Montesquieu|De l'esprit des lois (*De l'esprit des lois*, 1748)]] — Publié anonymement à Genève en 1748 (deux volumes in-4°, chez Barrillot et fils), De l'esprit
+- [[D_Oeuvres/Discorsi_Galilee/Discorsi_Galilee|Discours et démonstrations mathématiques sur deux nouvelles sciences (*Discorsi e dimostrazioni matematiche intorno a due nuove scienze*, 1638)]] — Publiés à Leyde en 1638, chez les Elzevir, les Discorsi sont le dernier livre de Galilée et le seul traité sys
 - [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature (*Ecology without Nature: Rethinking Environmental Aesthetics*, 1994)]] — Le livre paraît en 1994, dans un moment où l 'écologie politique cherche ses
 - [[D_Oeuvres/Eloge_Folie_Erasme/Eloge_Folie_Erasme|Éloge de la folie (*Moriae Encomium*, 1509/1511)]] — Le texte est écrit en 1509, publié en 1511, et dedicated à Thomas More, dont
 - [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire (*Empire*, 2000)]] — En 2000, au moment de la mondialisation triomphante et juste avant le 11 septembre, Hardt et Negri publient le

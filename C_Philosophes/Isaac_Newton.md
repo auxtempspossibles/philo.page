@@ -43,6 +43,15 @@
 - **Einstein** — la relativité générale remplace l'espace et le temps absolus, mais la gravitation newtonienne reste valable comme limite non relativiste.
 - **L'alchimie et la théologie** — Newton a écrit autant sur l'alchimie et les prophéties bibliques que sur la physique ; cette part de son œuvre est aujourd'hui étudiée comme partie intégrante de sa pensée.
 
+## Postérité
+
+- **La mécanique céleste** — Laplace, Lagrange et Euler portent les *Principia* à leur forme analytique ; la stabilité du système solaire devient un problème mathématique, et le déterminisme laplacien une conséquence assumée.
+- **Le paradigme newtonien** — pendant deux siècles, « newtonien » veut dire « scientifique » : Voltaire, d'Alembert et Kant y voient la preuve qu'une connaissance universelle et nécessaire est possible.
+- **La relativité** — Einstein (1905, 1915) retire l'espace et le temps absolus, mais la gravitation de Newton reste la limite non relativiste de la relativité générale ; le périhélie de Mercure, inexpliqué par Newton, est l'un des tests décisifs de la nouvelle théorie.
+- **La mécanique quantique** — elle marque une limite de validité aux échelles microscopiques, sans invalider les lois newtoniennes dans leur domaine : la physique classique devient une approximation.
+- **L'unité de la physique** — les mêmes lois valent au ciel et sur la terre : la séparation aristotélicienne entre monde sublunaire et monde supralunaire tombe, et avec elle une cosmologie de deux ordres.
+- **L'histoire des sciences** — les papiers alchimiques et théologiques, longtemps mis de côté, sont aujourd'hui étudiés comme partie de son programme : comprendre la nature, y compris ses aspects invisibles.
+
 ## Débats
 - **L'action à distance** — comment la gravitation peut-elle agir sans contact ? Newton refuse d'inventer une cause et laisse la question ouverte ; Leibniz y voit un retour à la scolastique.
 - **L'espace absolu** — la querelle avec Leibniz (correspondance Clarke-Leibniz) porte sur la nature de l'espace et du temps : substance ou relation ?
@@ -54,6 +63,7 @@
 - **Continuité · [[C_Philosophes/Kant|Kant]]** → la physique newtonienne est le modèle de la connaissance scientifique ; Kant cherche ses conditions a priori.
 - **Continuité · [[C_Philosophes/Laplace|Laplace]]** → Laplace systématise la mécanique céleste newtonienne et en tire un déterminisme radical.
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → Newton rejette les tourbillons et la physique déductive cartésienne, au profit d'une méthode expérimentale et mathématique.
+- **Continuité · [[D_Oeuvres/Discorsi_Galilee/Discorsi_Galilee|Discorsi]]** (Galilée, 1638) → la cinématique de la chute et du projectile, dont les *Principia* généralisent les lois.
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]] · [[05_XIXe_Siecle/periode|XIXe siècle]] (postérité)
@@ -61,9 +71,10 @@
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Concepts** → [[E_Concepts/Espace/Espace|Espace]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Causalite/Causalite|Causalité]]
 - **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] — l'explication par la seule cause efficiente, et le « premier moteur » relégué en causes occultes.
+- **Courant (contexte)** → [[03_Renaissance/Science/Science|La révolution scientifique]].
 
 ---
 *Créée le : 2026-10-13 (K6 — nouveau penseur pour lien Espace)*
 *Corrigée et enrichie le : 2026-10-18 (Lot M2 — titre des Principia, dates et citations vérifiées)*
+*Enrichie le : 2026-10-31 (postérité, seuil de profondeur franchi après le maillage des Discorsi)*
 *Sources : Newton, *Principia* (1687), *Opticks* (1704) ; Wikisource ; SEP, *Newton's Philosophy* ; Westfall, *Never at Rest* (1980).*
-- **Courant** → [[03_Renaissance/Science/Science|La révolution scientifique]].
