@@ -15,6 +15,7 @@
 | *République* (attribuée) | — | Utopie cynique d'une cité sans monnaie ni institutions |
 
 > **Note :** Diogène n'a laissé aucun texte authentique. Sa philosophie est transmise par l'anecdote, la parole vive et le geste — ce qui pose un problème philologique et fait de lui un cas unique dans le corpus.
+> Le corpus de référence est réuni dans **[[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène]]** (transmis par Diogène Laërce, Livre VI).
 
 ## Idées clés
 1. **La vie selon la nature (kata phusin)** — Rejeter les conventions sociales (nomos) pour vivre dans la simplicité radicale : dormir dehors, manger au sol, se vêtir d'un manteau usé. La nature suffit ; le reste est artifice.
@@ -76,6 +77,7 @@
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|L'Épicurisme (307 av. J.-C. → Ier s. apr. J.-C.)]]
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]
+- **Œuvre** → [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène]] (corpus d'anecdotes et maximes, Diogène Laërce VI).
 
 ## Concepts associés
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — le bonheur par la réduction des besoins, non par la possession.

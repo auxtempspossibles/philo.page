@@ -37,6 +37,7 @@ Le cynisme n'est pas un système mais une **transvaluation** : vivre selon la na
 - Concepts : [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]]
 - Penseurs : [[C_Philosophes/Antisthene|Antisthène]] · [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] · [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] (disciple de Cratès)
 - Discipline : [[B_Disciplines/Ethique/Ethique|Éthique]]
+- Œuvre source : [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène]] (corpus transmis par Diogène Laërce, VI)
 
 ---
 *Créée le : 2026-09-19*
