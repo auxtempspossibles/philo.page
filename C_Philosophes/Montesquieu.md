@@ -73,6 +73,7 @@ Les *Lettres persanes* restent le premier grand **essai satirique** des Lumière
 > « L'étude a été pour moi le souverain remède contre les dégoûts, n'ayant jamais eu de chagrin qu'une heure de lecture ne m'ait ôté. » — *Mes pensées*, éd. Pléiade, 1949, p. 975
 
 ## Liens avec d'autres philosophes
+- **Repère · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]** (1875-1894) → l'attention aux milieux et aux institutions, que Taine prolonge par l'analyse du despotisme administratif.
 - **Continuité · [[C_Philosophes/Aristote|Aristote]]** → la typologie des gouvernements (république / monarchie / despotisme) reprise et modernisée
 - **Influence · [[C_Philosophes/John_Locke|Locke]]** → la séparation des pouvoirs (Locke distingue déjà législatif et exécutif ; Montesquieu ajoute la puissance de juger) et la [[E_Concepts/Liberte/Liberte|liberté]] comme droit
 - **Continuité · [[C_Philosophes/Machiavel|Machiavel]]** → l'observation sans morale du pouvoir et l'analyse des régimes

@@ -95,6 +95,7 @@
 
 ## Liens avec d'autres philosophes
 
+- **Influence · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]** (1875-1894) → la logique inductive appliquée à l'histoire : Taine transforme *Le Positivisme anglais* en méthode d'explication documentaire.
 - **Période · [[05_XIXe_Siecle/periode|XIXe siècle]]** → Fiche de contexte : utilitarisme anglais (Bentham, Mill), positivisme, libéralisme victorien.
 - **Filiation · Bentham** → Le maître et le fondateur de l'utilitarisme. Mill reprend le « plus grand bonheur » comme critère, mais en **corrige** l'hédonisme quantitatif (qualité des plaisirs, distinction qualitative). [Fiche Bentham absente du dossier `C_Philosophes/`.]
 - **Filiation · James Mill** → Le père et le précepteur ; auteur de *The Analysis of the Phenomena of the Human Mind* (1829), dont Mill prolonge l'associationnisme dans le *System of Logic*.

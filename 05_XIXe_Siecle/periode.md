@@ -71,7 +71,7 @@ Le positivisme est la doctrine selon laquelle la science **positive** (empirique
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Auguste Comte** | 1798–1857 | [C_Philosophes/Comte.md](../C_Philosophes/Comte) | Loi des trois états ; sociologie ; religion de l'Humanité |
-| **Hippolyte Taine** | 1828–1893 | [C_Philosophes/Taine.md](../C_Philosophes/Taine) | Histoire positiviste ; race-milieu-moment ; critique d'art |
+| **Hippolyte Taine** | 1828–1893 | [C_Philosophes/Taine.md](../C_Philosophes/Taine) | Histoire positiviste ; race-milieu-moment ; critique d'art ([[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|*Les Origines de la France contemporaine*]]) |
 | **Ernest Renan** | 1823–1892 | (cf. *Vie de Jésus*) | Science des religions ; positivisme spiritualiste |
 | **Herbert Spencer** | 1820–1903 | [C_Philosophes/Herbert_Spencer.md](../C_Philosophes/Herbert_Spencer) | Évolutionnisme philosophique ; darwinisme social |
 

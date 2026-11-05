@@ -72,6 +72,7 @@
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → deux réponses au paupérisme : sélection naturelle contre lutte des classes.
 - **Influence · Darwin** → dette croisée (le mécanisme d'un côté, l'expression de l'autre).
 - **Influence · [[C_Philosophes/Taine|Taine]]** → l'évolutionnisme transposé à l'histoire et à la critique littéraire.
+- **Comparaison · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]** (1875-1894) → l'évolutionnisme transposé à l'histoire : les deux auteurs comparent les sociétés à des organismes, mais Spencer généralise tandis que Taine instrumente l'explication par les documents.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → mépris réciproque (Nietzsche raille l'« anglomanie » et l'utilitarisme).
 
 ## Hubs

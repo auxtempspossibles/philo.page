@@ -100,6 +100,7 @@
 ## Concepts associés
 - **Alienation** → [[E_Concepts/Alienation/Alienation|Alienation]]
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
+- **Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Déterminisme]] (déterminisme économique : les rapports de production déterminent la conscience et la politique)
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]

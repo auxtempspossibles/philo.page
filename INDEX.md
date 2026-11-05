@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 144 fiches de penseur, 84 œuvres et 102 concepts.
+> 11 disciplines, 144 fiches de penseur, 85 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 137 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 84 |
+| Œuvres (`D_Oeuvres/`) | 85 |
 | Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 137 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 84 œuvres |
+| `D_Oeuvres/` | 85 œuvres |
 | `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
@@ -474,7 +474,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-84 fiches d'œuvres, classées alphabétiquement.
+85 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -517,6 +517,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/La_Societe_du_spectacle_Debord/La_Societe_du_spectacle_Debord|La Société du spectacle (Guy Debord, 1967)]] — Paris, années 1960 : société de consommation, publicité de masse, télévision,
 - [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend (*Le Différend*, 1983)]] — Après La Condition postmoderne (1979), Lyotard cherche à fonder philosophiquement le politique une fois les gr
 - [[D_Oeuvres/Les_Fleurs_du_mal_Baudelaire/Les_Fleurs_du_mal_Baudelaire|Les Fleurs du mal (*Les Fleurs du mal*, 1857)]] — Le recueil paraît en 1857, un an après la mort de Baudelaire, et undergo un
+- [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine (*Les Origines de la France contemporaine*, 1875-1894)]] — Écrit à partir de 1875, le jour où la République naissante se demande ce qu'elle a hérité, l'ouvrage se termin
 - [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée (*Letter to Menoeceus*, vers 300 av. J.-C.)]] — La lettre est l 'exposé le plus lisible de la morale epicurienne : un petit traité
 - [[D_Oeuvres/Lettres_a_Lucilius_Seneque/Lettres_a_Lucilius_Seneque|Les Lettres à Lucilius]] — Entre 63 et 65, Sénèque écrit à Lucilius Junculus Bassus, un ami de province, des lettres Syria composées sur 
 - [[D_Oeuvres/Lettres_philosophiques_Voltaire/Lettres_philosophiques_Voltaire|Lettres philosophiques (*Lettres philosophiques*, 1733-1735)]] — Le recueil paraît en 1733-1735, sous le nom de M. le docteur Ralph …, et

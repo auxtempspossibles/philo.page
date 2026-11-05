@@ -71,6 +71,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 > « Ma formule pour la grandeur de l'homme, c'est *amor fati* : ne vouloir rien d'autre, ni en avant, ni en arrière, ni pour l'éternité. » — *Ecce homo*, KSA 6, S. 258
 
 ## Liens avec d'autres philosophes
+- **Réception critique · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]** (1875-1894) → la psychologie historique admirée puis combattue : Nietzsche reproche à Taine de dissoudre l'individu dans le milieu et la série.
 - **Influence / opposition · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → Nietzsche découvre Schopenhauer en 1865 et le vénère comme maître. Il conserve la centralité de la volonté mais la transmute en volonté de puissance et refuse le pessimisme, l'ascétisme et le renoncement.
 - **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → Le recours à l'aphorisme, la méfiance envers les systèmes abstraits, l'attention au moi changeant et à la multiplicité des perspectives.
 - **Influence / opposition · [[C_Philosophes/Pascal|Pascal]]** → Nietzsche admire la profondeur psychologique de Pascal mais le tient pour un penseur de la misère et du renoncement chrétien, qu'il combat.

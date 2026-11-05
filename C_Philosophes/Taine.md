@@ -86,6 +86,7 @@
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
+- **Œuvre centrale** → [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]] (1875-1894, texte vérifié).
 - **Concept** → [[E_Concepts/Histoire/Histoire|Histoire]].
 
 ## Concepts associés
@@ -93,7 +94,7 @@
 - **Esthétique** : caractère essentiel, imitation amplifiante et milieu.
 - **Psychologie** : sensations, signes, images, associations et physiologie.
 - **Race, hérédité, milieu, moment** : grille historique de Taine, à historiciser et à critiquer.
-- **Déterminisme** : promesse d'explication complète, en tension avec l'agentivité et la contingence.
+- **Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Déterminisme]] : promesse d'explication complète, en tension avec l'agentivité et la contingence.
 
 ## Notes critiques
 - La triade ne doit pas être présentée comme une loi biologique actuelle : elle appartient à une histoire de la pensée et à une raciologie du XIXe siècle.

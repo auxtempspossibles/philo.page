@@ -26,11 +26,28 @@ Trois réponses se distinguent (paraphrase) :
 Le débat a un versant **scientifique** : la mécanique quantique a semblé fournir un argument en
 faveur de l'indéterminisme, mais l'interprétation de ce que cela implique pour l'action reste
 discutée (paraphrase).
+## Les formes historiques
+
+Le mot recouvre des thèses très différentes ; le vault les distingue plutôt qu'il ne les fusionne :
+
+- **Déterminisme physico-mathématique** — le monde est un système fermé de causes ; sa formule canonique est le démon de Laplace.
+- **Déterminisme psychologique** — les actions s'expliquent par des causes internes (caractère, pulsions, perceptions) : c'est le terrain de [[C_Philosophes/Spinoza|Spinoza]] et de la psychopathologie du XIXe siècle.
+- **Déterminisme historique** — les événements s'accomplissent en séries causales : chez Hegel la logique de l'histoire, chez [[C_Philosophes/Taine|Taine]] la triade race-milieu-moment, que le vault historicise et critique.
+- **Déterminisme économique** — chez [[C_Philosophes/Karl_Marx|Marx]], les rapports de production déterminent la conscience et la politique (paraphrase).
+
+## Critiques
+
+Trois objections reviennent :
+
+- **L'explication ne dit pas tout** — l opposition windelbandienne entre lois nomothétiques et singularités idiographiques, reprise par Ricoeur, rappelle que l'historien ne fait pas que poser des causes (paraphrase).
+- **L'agent résiste** — la méthode explique par des ensembles (milieu, classe, époque) ce qui laisse peu de place au désaccord, à l'écart et à la décision : c'est la critique que Flaubert adresse à Taine, et celle que Marx adresse aux utopistes.
+- **Le déterminisme n'est pas une thèse scientifique** — c'est un cadre d'interprétation, pas une loi : il décrit un rapport de l'explication au genre d'objet expliqué (paraphrase).
+
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Laplace|Laplace]] · [[C_Philosophes/Hume|Hume]]
-- Concepts : [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Causalite/Causalite|Causalité]]
-- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]]
+- Penseurs : [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Laplace|Laplace]] · [[C_Philosophes/Hume|Hume]] · [[C_Philosophes/Taine|Taine]] · [[C_Philosophes/Karl_Marx|Marx]]
+- Concepts : [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Causalite/Causalite|Causalité]] · [[E_Concepts/Histoire/Histoire|Histoire]]
+- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]] · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept support pour Libre arbitre)*
