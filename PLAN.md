@@ -107,8 +107,10 @@ git commit -m "Courants XXIe : 01_Antiquite/periode + Postmodernisme/Ecologie_Po
 git add TODO.md && git commit -m "TODO: état 2026-09-30 (courants XXIe, Bioéthique)"
 ```
 
-> ⚠️ **Ne pas commit `.worktrees/`** — il n'est dans `.gitignore` **nulle part**.
-> Ajouter une ligne `.worktrees/` au `.gitignore` en même temps que B0.
+> ✅ **`.worktrees/` est gitignoré** (`.gitignore`, ligne 24-25 — depuis `6242b6a` le 30-09) : le point de
+> vigilance est **levé**, la consigne « ajouter une ligne au `.gitignore` » est obsolète. Ce qui reste
+> à surveiller : ne pas commiter un worktree par accident — `git status --short` ne doit montrer que
+> `.DS_Store` (ignoré).
 
 **Sortie de B0** : `git status --short` ne montre plus que `.worktrees/` (ou rien après le fix gitignore).
 

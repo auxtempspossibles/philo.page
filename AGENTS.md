@@ -1,7 +1,7 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-10-31** — état remesuré sur disque,
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-05** — état remesuré sur disque,
 > dette de fusion réparée, citations des 5 fiches relues collationnées quand le texte était
 > atteignable. État à jour : sections « ▶ Reprise » ci-dessous ; les sections datées de septembre
 > sont conservées comme archive.
@@ -11,6 +11,25 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-05 (état git synchronisé, remesuré sur disque)
+
+- **Sync GitHub** : `origin/main` = `26a6535` = `main` local (**0/0**, `git status` → `## main...origin/main`).
+  Le `git pull` du 05-11 n'a rien apporté — le remote n'avait rien de neuf ; l'écart était **inverse** :
+  `bfecd9c` (S1 lot 1/10, *Les Apophthegmes de Diogène*) existait **localement sans avoir jamais été poussé**.
+  Poussé avec `26a6535` (régénération d'`INDEX.md`). **Aucun `--force`, aucune réécriture d'historique.**
+- **`INDEX.md` était périmé** (la nouvelle fiche œuvre n'y figurait pas) → `build_index.py` relancé
+  (672 l.), `--check` à jour ✓.
+- **Worktrees : 4 → 2.** Les deux worktrees périmés (`feat-auto-20261021-492d3715`,
+  `feat-auto-20261023-f58405ff`) ont été retirés : arbres **propres**, branches **0 ahead** de `main`,
+  suppression réversible (corbeille) puis `git worktree prune`.
+- **Branches `feat/auto-*` mergées → supprimées** (`git branch -d`), conformément au précédent du 30-09
+  (`PLAN.md` §1, B0). `main` est linéaire et contient déjà leurs commits (`9f64323`, `0173d9b` vérifiés
+  ancêtres) : **la trace est dans l'historique, pas dans la ref**. Il reste `main` +
+  `archive/main-local-20260928` + la branche de session en cours (à supprimer en fin de session).
+- **Garde-fous repassés après coup** : 405 fichiers, 7 153 liens, **0 cassé**, **0 fuite `wiki/`** ;
+  bidirectionnel **OK ✓** ; `depth_metrics` **0** ; `citation_check` **0** erreur / 0 avertissement ;
+  `artifact_check` **0** ; `build_index --check` à jour ✓.
 
 ## ▶ Reprise — 2026-10-29 (état réel, remesuré sur disque)
 
@@ -369,8 +388,10 @@ L'orchestration tourne en **batches** plutôt qu'en continu. Pattern observé :
     `TODO.md`/`PLAN.md`/hubs ; ne crée aucune fiche.
 - L'orchestrateur fait **un seul commit docs** à la fin (consolidation `TODO.md` + `PLAN.md`) pour
   éviter les conflits entre N docs en parallèle.
-- À la fin : fermer le worktree (`git worktree remove`) ; la branche reste en refs git, à merger
-  sur `main` quand voulu.
+- À la fin : fermer le worktree (`git worktree remove`) ; une fois la branche **fusionnée dans
+  `main`**, la supprimer aussi (`git branch -d`) — `main` est linéaire et porte déjà la trace dans
+  son historique. **Ne pas l'avancer sur `main`** (`git branch -f`) : la branche dirait alors
+  produire le travail des sessions suivantes. Précédent : 30-09 (`PLAN.md` §1, B0).
 
 **Pourquoi ce pattern** : le sequential bottleneck de `verify_links.py` + le risque de conflits git
 sur des hubs partagés favorisent la séparation worker/parent. Les 5 commits sont linéaires sur la
