@@ -59,7 +59,7 @@
 >
 > « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre. » — *Nouveau christianisme* (1825) · [(attesté)](https://fr.wikisource.org/wiki/Nouveau_Christianisme)
 >
-> « L'âge d'or du genre humain n'est point derrière nous, il est au-devant. » — attribution courante au *Nouveau christianisme* (1825) — (attribué, non tracé à la ligne dans l'édition consultée)
+> « L'âge d'or du genre humain n'est point derrière nous, il est au-devant. » — attribution courante à Saint-Simon — (attribué ; **absent du texte du *Nouveau Christianisme* collationné le 2026-11-05** : recherche « âge d'or » et « au-devant » sur l'édition de 1825 → 0 occurrence ; sans locus dans cette œuvre)
 >
 > « Remplacer le gouvernement des hommes par l'administration des choses. » — formule d'école souvent attribuée à Saint-Simon (attribué ; locus exact débattu) ; popularisée par Engels, *Anti-Dühring* (1878)
 >
@@ -99,6 +99,7 @@
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
+- **Œuvre centrale** → [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]] (1825, texte vérifié)
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 
 ## Concepts associés

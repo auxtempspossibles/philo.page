@@ -101,7 +101,7 @@ Le XIXe siècle voit l'émergence du **socialisme** comme philosophie politique 
 
 | Courant | Auteur(s) | Thèse |
 |---|---|---|
-| **Socialisme utopique** | Saint-Simon, Fourier, Owen | Projets idéalistes de communautés harmonieuses |
+| **Socialisme utopique** | Saint-Simon ([[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|*Nouveau Christianisme*]]), Fourier, Owen | Projets idéalistes de communautés harmonieuses ; morale de la classe la plus pauvre |
 | **Socialisme scientifique** | Marx, Engels | Critique de l'économie politique ; lutte des classes ; communisme |
 | **Mutuellisme / anarchisme** | Proudhon, Bakounine | Abolition de l'État et du capital ; association libre |
 

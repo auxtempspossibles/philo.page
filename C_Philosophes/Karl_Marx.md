@@ -77,6 +77,7 @@
 - **Influence · Rousseau** — Critique de la propriété privée et de l'inégalité dans le *Discours*.
 - **Influence · Épicure** — Dissertation de doctorat sur l'atomisme et le clinamen ; la liberté individuelle comme déclinaison du clinamen.
 - **Opposition · Proudhon** — Critique du socialisme petit-bourgeois et du crédit gratuit (*Misère de la philosophie*).
+- **Opposition · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → l'utopie de l'association des producteurs, critiquée comme utopique (Engels, *Socialisme utopique et socialisme scientifique*, 1880) mais dont Marx conserve la thèse de l'association productive.
 - **Opposition · Bakounine** — Divergence sur l'État : anarchisme vs prolétariat comme agent de la transition.
 - **Opposition · Kropotkine** — Anarcho-communisme vs État prolétarien.
 - **Continuité · Gramsci** — Hégémonie culturelle, philosophie de la praxis, subalternité.

@@ -52,6 +52,7 @@
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** → la dialectique, mais Proudhon refuse l'idéalisme
 - **Continuité · [[C_Philosophes/Charles_Fourier|Fourier]]** → l'utopie socialiste
 - **Continuité · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel
+- **Continuité · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → la critique du parasitisme et du pouvoir des oisifs, que Proudhon radicalise contre toute organisation industrielle de la société.
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → l'adversaire (la *Misère de la philosophie*, 1847)
 - **Continuité · [[C_Philosophes/Mikhail_Bakunin|Bakounine]]** → l'allié (l'anarchisme)
 - **Influence · [[C_Philosophes/Kant|Kant]]** → la justice

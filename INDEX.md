@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 144 fiches de penseur, 83 œuvres et 102 concepts.
+> 11 disciplines, 144 fiches de penseur, 84 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 137 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 83 |
+| Œuvres (`D_Oeuvres/`) | 84 |
 | Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 137 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 83 œuvres |
+| `D_Oeuvres/` | 84 œuvres |
 | `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
@@ -474,7 +474,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-83 fiches d'œuvres, classées alphabétiquement.
+84 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -531,6 +531,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Monde_vouillette_Schopenhauer/Monde_vouillette_Schopenhauer|Le Monde comme volonté et comme représentation (*Die Welt als Wille und Vorstellung*, 1818)]] — La première édition paraît en 1818, en quatre volumes, et l 'ouvrage est augmenté
 - [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les choses (*Les mots et les choses*, 1966)]] — L 'ouvrage ouvre, en 1966, la période archéologique de Foucault. Il part d 'un constat
 - [[D_Oeuvres/Mythe_de_Sisyphe_Camus/Mythe_de_Sisyphe_Camus|Le Mythe de Sisyphe (*Le Mythe de Sisyphe*, 1942)]] — occupé, avec le sous-titre Essai sur l'absurde. Camus l'a écrit en 1940-1941, en marge de
+- [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Le Nouveau Christianisme (*Nouveau Christianisme*, 1825)]] — Écrit et dicté dans les derniers mois de sa vie, le Nouveau Christianisme paraît en 1825 — la page de titre po
 - [[D_Oeuvres/Novum_Organum_Bacon/Novum_Organum_Bacon|Novum Organum (*Novum Organum*, 1620)]] — Le Novum Organum paraît à Londres en 1620, en latin, comme deuxième partie de
 - [[D_Oeuvres/Organon_Aristote/Organon_Aristote|L'Organon (*Organon*, ~340 av. J.-C.)]] — L'Organon (instrument …) n'est pas un traité unique d'Aristote : c'est le nom donné par ses éditeurs, probable
 - [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Les Pensées de Marc Aurèle]] — Entre 170 et 180, au milieu des guerres du Danube et des épidémies, l'empereur Marc Aurèle écrit pour lui-même

@@ -77,6 +77,7 @@
 - **Continuité · [[C_Philosophes/Feuerbach|Feuerbach]]** → le bilan de 1886 (*Ludwig Feuerbach*) : Hegel idéaliste, Feuerbach matérialiste mais sans dialectique, Marx et Engels achèvent le mouvement
 - **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → influence sur *L'origine de la famille* (genèse de l'inégalité, critique de la propriété) réinterprétée par l'anthropologie de Morgan
 - **Opposition · [[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Charles_Fourier|Fourier]], [[C_Philosophes/Robert_Owen|Owen]]** → les « utopistes » honorés mais dépassés (socialisme scientifique contre utopique)
+- **Opposition · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → l'écrit où Saint-Simon fait du christianisme une morale de l'amélioration de la classe la plus pauvre ; Engels range cette œuvre parmi les socialismes utopiques (*Socialisme utopique et socialisme scientifique*, 1880).
 - **Opposition · [[C_Philosophes/Mikhail_Bakunin|Bakunin]]** → au sein de la Première Internationale, Engels défend l'organisation politique du prolétariat contre l'anti-autoritarisme anarchiste (congrès de La Haye, 1872)
 - **Opposition · Dühring** → l'adversaire réfuté point par point dans l'*Anti-Dühring* (non fiché)
 - **Filiation · Lénine** → l'héritier qui systématisera le corpus (non fiché)

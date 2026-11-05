@@ -61,6 +61,7 @@
 
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Robert_Owen|Owen]]** → les autres « utopistes » : association, coopération, critique du paupérisme.
+- **Continuité · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → même critique du parasitisme et même exigence d'une organisation industrielle de la société ; mais chez Fourier l'association se fait passionnée et volontaire, non réglée par la seule capacité.
 - **Continuité · [[C_Philosophes/Proudhon|Proudhon]]** → lecteur du milieu fouriériste, critique de la propriété et du parasitisme.
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Friedrich_Engels|Engels]]** → critique de l'utopisme et dette conceptuelle (travail, aliénation, association).
 - **Continuité · Breton** → la redécouverte surréaliste du désir et de l'analogie.
