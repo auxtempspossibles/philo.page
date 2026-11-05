@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 144 fiches de penseur, 82 œuvres et 102 concepts.
+> 11 disciplines, 144 fiches de penseur, 83 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 137 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 82 |
+| Œuvres (`D_Oeuvres/`) | 83 |
 | Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 137 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 82 œuvres |
+| `D_Oeuvres/` | 83 œuvres |
 | `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
@@ -474,9 +474,10 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-82 fiches d'œuvres, classées alphabétiquement.
+83 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
+- [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
 - [[D_Oeuvres/Cantos_Nezahualcoyotl/Cantos_Nezahualcoyotl|Cantos de Nezahualcoyotl (les chants du roi-poète, XIVᵉ-XVIᵉ siècles)]] — Nezahualcoyotl (1402-1472), roi de Texcoco, est un souverain, un guerrier et un poète.
 - [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Le Canzonier (*Canzoniere*, 1348-1374)]] — Le Canzoniere est le recueil des poésies de Pétrarque, formé entre 1348 et 1374,
 - [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital (*Das Kapital*, 1867)]] — Comment fonctionne une économie capitaliste, et pourquoi produit-elle ses propres crises ?
