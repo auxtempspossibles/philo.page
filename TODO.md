@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-11-05** — **Série S1 : 5/10 fiches d'œuvres créées, couverture 48 % → 51 %.**
+> Dernière mise à jour : **2026-11-05** — **Série S1 : 5/12 fiches d'œuvres créées, couverture 48 % → 51 %.**
 > `88a78fe` **Berkeley, *Principes de la connaissance humaine*** (1710, 74 l.) — 5 citations
 > collationnées sur le texte anglais (Project Gutenberg PG 4723) : §3, §6, §23, §27, §51 ;
 > maillage par `George_Berkeley` (« Œuvre centrale »), `Idealisme_subjectif` et `Empirisme`,
@@ -212,38 +212,57 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 ---
 
-## 📍 État des lieux (2026-09-10)
+## 📍 État des lieux (2026-11-05, remesuré sur disque)
+
+> Compteurs **remesurés** le 05-11 (`ls`, `coverage_report.py`). La version précédente datait
+> du 10-09 : elle était périmée sur six lignes.
 
 | Zone | Statut réel |
 | --- | --- |
-| `C_Philosophes/` (par penseur) | ✅ **96 fiches** remplies, qualité homogène — de Thalès à Latour (+ Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla, Kuhn, Morton, Bostrom, Hardt & Negri, Butler, Xenophon, Abelard, Antisthene) |
-| `01_Antiquite` | ✅ `periode.md` top-level (synthèse 4 sous-périodes) + 4 sous-dossiers (Pre_socratiques, Socrate_Platon_Aristote, Ecoles_hellenistiques, Neoplatonisme) — chaque sous-dossier avec sa propre fiche de période |
-| `02_Moyen_Age` | 🟡 `periode.md` + 2 courant fiches (`Patristique/`, `Scolastique/`). Anselme, Ockham dans `C_Philosophes/` |
+| `C_Philosophes/` (par penseur) | ✅ **137 fiches** remplies, qualité homogène — de Thalès à Latour (+ Bodin, Bacon, Pomponazzi, Ramus, Budé, Bruni, Valla, Kuhn, Morton, Bostrom, Hardt & Negri, Butler, Xenophon, Abelard, Antisthene) ; **160 penseurs** au total avec les traditions et les auteurs contemporains — couverture œuvre ↔ penseur **83/160 (51 %)** |
+| `01_Antiquite` | ✅ `periode.md` top-level (synthèse 4 sous-périodes) + **3 sous-dossiers** (`Socrate_Platon_Aristote/`, `Ecoles_hellenistiques/`, `Neoplatonisme/`) — `Pre_socratiques/` n'existe plus : les 4 pré-socratiques ont été rapatriés dans `C_Philosophes/` (`1430e50`) |
+| `02_Moyen_Age` | ✅ `periode.md` + 2 courant fiches (`Patristique/`, `Scolastique/`) |
 | `03_Renaissance` | ✅ `periode.md` + 3 courant fiches (`Humanisme/`, `Philosophie_Politique/`, `Science/`) |
 | `04_Modernite` | ✅ `periode.md` + 3 courant fiches (`Rationalisme/`, `Empirisme/`, `Lumieres/`) |
-| `05_XIXe_Siecle` | ✅ `periode.md` + 4 courant fiches (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`) |
-| `06_Xxe_Siecle` | ✅ `periode.md` + **7 sous-dossiers** : courants (`Existentialisme/`, `Phenomenologie/`, `Philosophie_Analytique/`, **`Philosophie_du_Langage/`**) + penseurs (`Deleuze/`, `Derrida/`, `Lacan/`) ; `plan.md` et `Axe2_Intro.md` archivés dans `notes/` |
+| `05_XIXe_Siecle` | ✅ `periode.md` + **5 courant fiches** (`Idealisme/`, `Positivisme/`, `Marxisme/`, `Existentialisme/`, `Spiritualisme/`) |
+| `06_Xxe_Siecle` | ✅ `periode.md` + **9 sous-dossiers** : courants (`Existentialisme/`, `Phenomenologie/`, `Philosophie_Analytique/`, `Philosophie_du_Langage/`, `Cybernetique/`, `Symbolisme/`) + penseurs (`Deleuze/`, `Derrida/`, `Lacan/`) ; `plan.md` et `Axe2_Intro.md` archivés dans `notes/` |
 | `07_Contemporain` | ✅ `periode.md` + **4 courant fiches** (`IA_Transhumanisme/`, `Postmodernisme/`, `Ecologie_Politique/`, `Genre_et_Critique/`) + 6 penseurs (Lyotard, Bauman, Hardt & Negri, Butler, Latour, Morton, Bostrom) dans `C_Philosophes/` |
-| `A_Grege_Traditions/Chinoise` | ✅ 3 fiches (Confucius, Laozi, **Han_Feizi** — légalisme) |
-| `A_Grege_Traditions/Indienne` | ✅ 3 fiches (Siddhartha_Gautama, **Mahavira** — jaïnisme, **Shankara** — Advaita) |
-| `A_Grege_Traditions/Africaine` | ✅ Fiche de tradition (`periode.md`) : sagesse orale, ethnophilosophie (Tempels, Kagame), ubuntu, critique hountondjienne |
-| `A_Grege_Traditions/Moyen_Orientale` | ✅ Fiche pilote : Avicenne (essence/existence, Être nécessaire, homme volant) |
-| `B_Disciplines/` (9 dossiers) | ✅ **9/9 remplies** : 2 historiques + 7 fiches-matières ; **section Bioéthique ajoutée à `Ethique/`** (Stiegler, Bostrom, Butler, Latour, Morton) — 2026-09-30 |
-| `D_Oeuvres/` (par livre) | ✅ **14 œuvres** (Phase 3 : 6 fondatrices + Phase 7 : 8 2e vague) : Méditations, République, Organon, Éthique Nicomée, Éthique Spinoza, Généalogie Morale, Critique Raison Pure, Critique Jugement, Essai connaissance Hume, Capital Marx, Confessions Augustin, Summa Theologiae Thomas, Etre Temps Heidegger, Structure Revolutions Kuhn |
-| `E_Concepts/` | ✅ **51 concepts** (4 + 25 wiki + 22 Phase 7, Phase 5+7) |
-| `F_Auteurs_Contemporains/` | ✅ Fiche pilote : **Bernard Stiegler** (technique, pharmakon, psychopouvoir) |
+| `A_Grege_Traditions/` | ✅ **8 traditions, 24 fiches** (16 fiches de penseur) : Chinoise (4), Indienne (4), Moyen_Orientale (4), Hébraïque (3), japonaise (3), Africaine (2), Islamique (2), Précolombienne (2) |
+| `B_Disciplines/` (11 dossiers) | ✅ **11/11 remplies** : 2 historiques + 9 fiches-matières ; **section Bioéthique ajoutée à `Ethique/`** (Stiegler, Bostrom, Butler, Latour, Morton) — 2026-09-30 |
+| `D_Oeuvres/` (par livre) | ✅ **85 œuvres** — 14 fondatrices (Phase 3+7), 5 de la série S1 d'octobre (Montesquieu, Camus, Plotin, Bacon, Ockham), puis *Apophthegmes de Diogène* (02-11) ; **série S1 : 5/12** au 05-11 (*Nouveau Christianisme*, *Les Origines de la France contemporaine*) |
+| `E_Concepts/` | ✅ **102 concepts** (51 à l'état du 10-09) ; couverture concept ↔ œuvre **100 %** |
+| `F_Auteurs_Contemporains/` | ✅ **7 fiches** : Stiegler (fiche pilote, 113 l.), Haraway, Césaire, Mbembe, Said, Nussbaum, Sloterdijk |
 
 ### Points de vigilance
 
 - **Git** : ✅ Phase 0 (sécurisation) déjà commitée (`7bceeb9`) — les fiches XXIe et `07_Contemporain/periode.md` sont protégées. Penser à committer chaque phase terminée.
 - **`wiki/`** (format Karpathy-wiki) : ✅ ingests Socrate, Fichte, **Anselme, Aristote** — les 2 derniers committés le 2026-09-10 (`adc1036`) **après nettoyage des fuites LLM** (3 fiches réparées, contenu dupliqué dédoublé, liens nus normalisés en chemins complets sur 29 fiches, résumés d'index régénérés, tags `person` ajoutés). 15 entités, 25 concepts, 4 sources ; index et log cohérents. Toujours **hors-arborescence** ; Phase 5 **terminée** : décision = **convertir**, 4 familles committées (`cc933cf`, `1ef2806`, `c6f672d`, `680dac5`) — cf. [wiki/liaison_plan](./wiki/liaison_plan).
-- **Profondeur hétérogène** : certaines fiches ≈ 40 lignes vs d'autres ≈ 200+. Homogénéiser au fil des retouches, pas d'atelier dédié.
+- **Profondeur hétérogène** : ✅ **soldée** — `depth_metrics.py` → **0 fiche sous seuil** (cibles : 80 lignes pour un penseur cité ≥ 8 fois, 70 pour une œuvre citée ≥ 3 fois, 45 pour un concept cité ≥ 8 fois). ⚠️ chaque nouveau lien entrant peut faire basculer une fiche sous la cible : la compléter dans le même lot (cf. `Isaac_Newton` le 31-10, `Determinisme` le 05-11).
 
 ---
 
 ## 🔜 Priorités (ordre d'exécution)
 
-> ### 🎯 En cours — K1 (backlog §5) : Philo de la technique / IA
+### ▶ En cours — Série S1 : les œuvres des penseurs qui n'en ont pas (couverture 48 % → ~57 %)
+
+- **File** : 12 œuvres, rangs 26-60, ordre des liens entrants mesurés sur `C_Philosophes` (comptage
+  **remesuré le 05-11**, forme enracinée `[[C_Philosophes/…]]`) — détail et ordre dans
+  [PLAN](./PLAN) §18.5.2.
+- **Fait : 5/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
+  `Apophthegmes_Diogene` (02-11), `Nouveau_Christianisme` (05-11),
+  `Les_Origines_de_la_France_contemporaine` (05-11).
+- **Reste : 7** — `Herbert_Spencer` et `William_James` (Gutenberg), `Feuerbach` (fr *Essence du
+  christianisme*), `Giordano_Bruno` (it, éd. Gentile déjà localisée), `Jean_Bodin` (fr *Six Livres
+  de la République*), puis `Schelling` (allemand) et `Parmenide` (fragments grecs) à traiter par
+  sources secondaires assumées.
+- **Règle de sortie par œuvre** : citations collationnées mot à mot sur le texte primaire, statut
+  explicite (attesté / rapporté / non vérifié), maillage retour dans la fiche du penseur, 3 liens
+  entrants au minimum, et les cinq garde-fous à 0 (`verify_links`, `--bidirectional`,
+  `depth_metrics`, `citation_check`, `artifact_check`) avant commit.
+- **Suite possible** : creusements restants (`Malebranche`, `Nicolas_de_Cues`, `Robert_Owen`,
+  `Xenophon`) puis normalisation du gabarit des 86 fiches sans `## Postérité`.
+
+> ### ✅ K1 (clos) (backlog §5) : Philo de la technique / IA
 >
 > **Lot 1 de K1 — les 5 fiches nouvelles/déplacées à ≥ 85 lignes — est FAIT
 > (2026-10-05)** : [[C_Philosophes/Simondon|Simondon]] 96 l. (`7aaa15b`, `f7df920`),
@@ -432,7 +451,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 
 - **[P1] Traditions non-occidentales** ✅ FAIT (`198bbb5`) — Mogobe Ramose (Africaine), Averroès + Al-Ghazali (Moyen_Orientale). Chinoise (3) et Indienne (3) déjà correctes.
 - **[P2] Liens bidirectionnels restants** ✅ FAIT (`db03088`) — `06_Xxe_Siecle/Phenomenologie/Phenomenologie.md` cite Heidegger & Sartre, retours ajoutés dans leurs fiches.
-- **[P3] Profondeur hétérogène** ✅ **Batch 2 fait** (`8d75dd4`) — 10 fiches enrichies (Anselme 57→85, Antisthene 54→86, Camus 54→95, Rousseau 54→123, Morton 54→84, Butler 55→96, Bostrom 55→94, Thomas_Aquin 55→88, Latour 56→102, Valla 56→83) ; liens cassés nettoyés, `verify_links.py` → 0. Restent ~29 fiches entre 54-79 lignes à traiter en batches suivants.
+- **[P3] Profondeur hétérogène** ✅ **FAIT** (`8d75dd4` + batch 3) — 10 fiches enrichies (Anselme 57→85, Antisthene 54→86, Camus 54→95, Rousseau 54→123, Morton 54→84, Butler 55→96, Bostrom 55→94, Thomas_Aquin 55→88, Latour 56→102, Valla 56→83) ; liens cassés nettoyés, `verify_links.py` → 0. Les ~29 fiches restantes (54-79 l.) ont été traitées au batch 3 ; `depth_metrics.py` → **0 sous seuil** au 05-11.
 - **[P3] Batch 3** ✅ **FAIT** — 29 fiches enrichies avec sections `## Hubs` + `## Concepts associés` (format Kant.md) ; liens cassés corrigés (Kropotkine, Savonarole, Philologie, Rhétorique, Economie_Politique, Epistémologie accent, Plotin ../../) ; `verify_links.py` → 0 lien cassé. Toutes les fiches ≥ 85 lignes.
 
 #### Priorités ouvertes (détaillées et chiffrées dans [PLAN](./PLAN) §2 et §5)
@@ -446,7 +465,7 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 - **K5 TERMINÉ** (`2026-10-13`) : 8 traditions non-occidentales complètes + 4 fiches penseurs.
 - **K6 TERMINÉ** (`2026-10-13`) : 26 œuvres dont 3 enrichies (Beauvoir, Sartre, Marx).
 - **E_Concepts/ enrichi** (+7 concepts : Travail, Temps, Conscience, Inconscient, Mémoire, Mort, Refoulement, Idée, Matière, Libre arbitre, Espace, Savoir, Vérité) + 5 fiches penseurs support (Jung, Lacan, Proust, Kierkegaard, Stiegler, Laplace, Arendt).
-- Prochain lot : **Lot 4** — Concepts : Beauté/Esthétique, Néant, Substance.
+- ~~**Prochain lot : Lot 4** — Concepts : Beauté/Esthétique, Néant, Substance.~~ ✅ **FAIT** — les trois concepts existent (`Beaute_Esthetique`, `Neant`, `Substance_ousia`) ; le lot ouvert est désormais la **série S1** (voir « ▶ En cours » plus haut).
 - ~~**[P4] 12 manquances préexistantes**~~ ✅ FAIT (`8a75c73`) — retours posés (Kant ×7 dont Critique_Jugement en `**Œuvre**` + Figures fichtéennes en Liens/concepts ; Schopenhauer ×2 ; Beauvoir → courant 06 ; Thomas → E_Concepts/Scolastique) ; `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivés dans `notes/`. `Shankara→Plotin` = asymétrie **voulue**, laissée telle quelle.
 
 > Vérifier avant chaque commit : `python3 scripts/verify_links.py` (doit afficher « LIENS CASSÉS : AUCUN »).
@@ -457,11 +476,11 @@ Aristote ; concepts : maïeutique, ignorance socratique, argument ontologique, e
 ## 📏 Métrique de fin de projet
 
 - Zéro dossier vide (hors `notes/` · `textes/` · `commentaires/`) — ✅ **atteint** : tous les sous-dossiers « courants » sont remplis → Phase 6 terminée (**11/11 faits** : Patristique, Rationalisme, Scolastique, Humanisme, Philosophie_Politique, Empirisme, Lumieres, Existentialisme, Phenomenologie, Philosophie_Analytique, Science)
-- Toute fiche ≥ 2 liens sortants — ✅ **atteint** (96/96 au 2026-09-15, Phase 1+7)
-- Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes) ; asymétrie assumée entre penseurs (cf. Phase 1)
-- `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint** (14 œuvres, Phase 3+7)
+- Toute fiche ≥ 2 liens sortants — ✅ **atteint** (137 fiches `C_Philosophes/` ; contrôle refait au 05-11)
+- Bidirectionnalité — ✅ pour les hubs (concepts, disciplines, périodes, œuvres) : **0 manquante** mesurée le 05-11 (`verify_links.py --bidirectional`) ; asymétrie assumée entre penseurs (cf. Phase 1) et entre fiches de tradition (`Shankara → Plotin`, documentée dans la fiche)
+- `D_Oeuvres/` ≥ 6 œuvre fondatrices — ✅ **atteint et dépassé** : **85 œuvres** au 05-11 (Phase 3+7, puis séries S1)
 - `wiki/` réintégré ou archivé avec décision tracée — ✅ réintégré (Phase 5)
-- 0 lien cassé, 0 fuite wiki/, 0 fuite LLM, 0 accent dans noms — ✅ **atteint** (Phase 7 vérif.)
+- 0 lien cassé, 0 fuite wiki/, 0 fuite LLM, 0 accent dans noms — ✅ **atteint** (mesure du 05-11 : 407 fichiers, 7 216 liens, 0 cassé, 0 fuite `wiki/`)
 
 ## 🧭 Conventions (rappel)
 

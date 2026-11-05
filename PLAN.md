@@ -4,10 +4,17 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-10-29** · état vérifié sur le disque (`verify_links.py` : **402 fichiers, 7 111 liens,
+> Maj : **2026-11-05** · état vérifié sur disque (`verify_links.py` : **407 fichiers, 7 216 liens,
 > 0 cassé, 0 fuite `wiki/`** ; `--bidirectional` : **0 manquante** ; `depth_metrics.py` : **0 sous seuil** ;
 > `citation_check.py` : 0 erreur, 0 avertissement ; `artifact_check.py` : 0 ; `coverage_report.py` :
-> 73/160 penseurs avec œuvre, 101/102 concepts avec œuvre)
+> 83/160 penseurs avec œuvre, 102/102 concepts avec œuvre)
+>
+> **▶ Reprise 2026-11-05 :** git resynchronisé avec GitHub (`bfecd9c` n'avait jamais été poussé ;
+> `INDEX.md` régénéré), 2 worktrees périmés retirés, 3 branches `feat/auto-*` mergées supprimées,
+> convention de fin de session clarifiée (§ « Cadence de batches »). **Série S1 relancée** :
+> 2 œuvres créées (`b5f7fff` Saint-Simon *Nouveau Christianisme* ; `2c30155` Taine *Les Origines
+> de la France contemporaine*) — **12 citations collationnées** sur les textes primaires.
+> Couverture œuvre ↔ penseur **48 % → 51 %**. Suites : 7 œuvres (§18.5.2).
 >
 > **▶ Reprise 2026-10-29 (voir §18) :** la « dette de revue » annoncée n'était plus celle du disque.
 > Les 5 fiches portaient déjà un pied `Fact-check : 2026-09-23` ; c'est la fusion `5ce4129` qui avait
@@ -25,8 +32,8 @@
 - **137 fiches penseurs** (doublon `Kierkegaard` fusionné dans `Soren_Kierkegaard` le 2026-10-18 ;
   `Epictete`, `Seneque`, `Marc_Aurele` créées le 2026-10-19). Couverture structurelle
   (`coverage_report.py`) : **160 penseurs** (137 + 7 `F_Auteurs_Contemporains` + 16 figures des
-  traditions), **80 œuvres**, **102 concepts** ; couverture œuvre ↔ penseur **73/160 (45 %)**.
-  Verify : **402 fichiers, 7 111 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **0 manquante**.
+  traditions), **85 œuvres**, **102 concepts** ; couverture œuvre ↔ penseur **83/160 (51 %)**.
+  Verify : **407 fichiers, 7 216 liens, 0 cassé, 0 fuite**. Bidirectionnalité : **0 manquante**.
   La seule asymétrie penseur → penseur (`Shankara → Plotin`) n'est pas contrôlée par le script
   et reste **voulue**.
 - **Session P1→P8 — concepts sous seuil (2026-10-20)** : 18 concepts remis au niveau de profondeur
@@ -844,8 +851,8 @@ Ce qui reste **fermé** après la série R :
 | `INDEX.md` | `--check` → PÉRIMÉ | R6 : généré | **régénéré ce jour** |
 | PLAN §0 | annonçait 349 fichiers · 4 933 liens | — | **remesuré** |
 
-Deux périmètres de comptage coexistent : `verify_links.py` (402 fichiers) et
-`coverage_report.py` (410). Ne jamais mélanger les deux dans un même énoncé.
+Deux périmètres de comptage coexistent : `verify_links.py` (407 fichiers) et
+`coverage_report.py` (411). Ne jamais mélanger les deux dans un même énoncé.
 
 ### 18.2 La « dette de revue » n'était pas celle des docs
 
@@ -947,7 +954,7 @@ du procès romain).
 ### 18.6 Garde-fous de session
 
 ```bash
-python3 scripts/verify_links.py                 # 402 / 7 111 / 0 cassé / 0 fuite
+python3 scripts/verify_links.py                 # 407 / 7 216 / 0 cassé / 0 fuite
 python3 scripts/verify_links.py --bidirectional # « OK ✓ » (0 manquante)
 python3 scripts/depth_metrics.py                # TOTAL sous seuil : 0
 python3 scripts/citation_check.py               # 0 erreur, 0 avertissement
