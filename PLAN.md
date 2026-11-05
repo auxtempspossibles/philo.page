@@ -914,20 +914,29 @@ du procès romain).
    atteintes restent au statut « adossées à une source secondaire », désormais écrit au pied
    de chaque fiche. Détail des loci dans les messages de commit.
 2. **S1→S3 — œuvres** (2-3 sessions) : rangs 26-60 sans œuvre, 12 par lot, ordre des liens
-   entrants mesuré sur `C_Philosophes` — `Diogene_de_Sinope` (9), `Galilee` (8), `Saint_Simon`
-   (8), `George_Berkeley` (7), `Giordano_Bruno` (7), `Taine` (7), `Herbert_Spencer` (7),
-   `Parmenide` (7), `William_James` (7), `Schelling` (7), `Feuerbach` (6), `Jean_Bodin` (6).
+   entrants mesuré sur `C_Philosophes` — comptage **remesuré le 05-11** (fichiers sources
+   uniques, forme enracinée `[[C_Philosophes/…]]`) : `Saint_Simon` 8, `Taine` 7,
+   `Herbert_Spencer` 7, `William_James` 6, `Schelling` 6, `Feuerbach` 6, `Giordano_Bruno` 5
+   (+2 hors `C_Philosophes`), `Jean_Bodin` 4 (+2), `Parmenide` 3 (+3).
    Cible : couverture **45 % → ~57 %**.
    **Fait le 31-10 (2/12)** : `Principes_connaissance_humaine_Berkeley` (1710, 74 l.,
    `88a78fe`, **5 citations** collationnées : §§3, 6, 23, 27, 51) et `Discorsi_Galilee` (1638,
    72 l., `7379542`, **4 citations** : définition, théorème II, effet d'échelle, ouverture) —
    soit **9 citations** sur les textes (Gutenberg PG 4723 ; Wikisource Crew–De Salvio).
-   Couverture **45 % → 47 %**,
-   84 penseurs sans œuvre. Chaque œuvre a reçu 3 liens entrants et ses retours.
-   *Reste : 10 œuvres pour boucler S1. Le* Dialogo *italien de Galilee se lit mal sur
+   Couverture **45 % → 47 %**.
+   **Fait le 02-11 (3/12)** : `Apophthegmes_Diogene` (80 l., `bfecd9c`, 5 citations rapportées).
+   **Fait le 05-11 (5/12)** : `Nouveau_Christianisme` (1825, 93 l., `b5f7fff`, **6 citations
+   collationnées** sur le texte de 1825 — Wikisource FR) et `Les_Origines_de_la_France_contemporaine`
+   (1875-1894, 93 l., `2c30155`, **6 citations collationnées** sur le t. 1 — Wikisource FR,
+   éd. Hachette 1909). Couverture **47 % → 51 %** (83/160), **77** penseurs sans œuvre.
+   Chaque œuvre a reçu 3 liens entrants et ses retours.
+   *Reste : 7 œuvres pour boucler S1. Le* Dialogo *italien de Galilee se lit mal sur
    it.wikisource (pages transcluses, corps vide) — passer par Favaro ou une traduction
-   ouverte. Candidats suivants : `Diogene_de_Sinope`, `Saint_Simon`, `Bruno`, `Taine`,
-   `Spencer`, `Parmenide`, `William_James`, `Schelling`, `Feuerbach`, `Bodin`.*
+   ouverte. Candidats suivants, par accessibilité du texte primaire : `Herbert_Spencer`
+   (Gutenberg), `William_James` (Gutenberg), `Feuerbach` (fr `Essence du Christianisme`,
+   33 sous-pages), `Giordano_Bruno` (it, éd. Gentile déjà localisée), `Jean_Bodin` (fr,
+   *Six Livres de la République*, sous-pages numérotées) ; `Schelling` (allemand) et
+   `Parmenide` (fragments grecs) à traiter par sources secondaires assumées.*
 3. **Creusements restants** : le filtre dur (≤ 92 l., sans `Postérité`, inchangée depuis
    septembre) ne laisse que `Malebranche` (87), `Nicolas_de_Cues` (92), `Robert_Owen` (88),
    `Xenophon` (86) — à confirmer par `git log -1` avant d'écrire.

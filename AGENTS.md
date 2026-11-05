@@ -30,6 +30,12 @@
 - **Garde-fous repassés après coup** : 405 fichiers, 7 153 liens, **0 cassé**, **0 fuite `wiki/`** ;
   bidirectionnel **OK ✓** ; `depth_metrics` **0** ; `citation_check` **0** erreur / 0 avertissement ;
   `artifact_check` **0** ; `build_index --check` à jour ✓.
+- **Série S1 relancée (05-11) — 2 fiches d'œuvres créées** : `b5f7fff` **Saint-Simon,
+  *Nouveau Christianisme*** (1825, 93 l., **6 citations collationnées** sur Wikisource FR ; le
+  texte est un fragment ; la formule « L'âge d'or… » est **absente** du texte collationné) et
+  `2c30155` **Taine, *Les Origines de la France contemporaine*** (1875-1894, 93 l., **6 citations
+  collationnées** sur le t. 1). Couverture **48 % → 51 %** (83/160). Le concept `Determinisme`
+  a été complété (36 → 53 l.) : le nouveau lien le faisait passer sous la cible de profondeur.
 
 ## ▶ Reprise — 2026-10-29 (état réel, remesuré sur disque)
 

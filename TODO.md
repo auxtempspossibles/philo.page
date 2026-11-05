@@ -3,7 +3,7 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-11-02** — **Série S1 : 3/10 fiches d'œuvres créées, couverture 47 % → 48 %.**
+> Dernière mise à jour : **2026-11-05** — **Série S1 : 5/10 fiches d'œuvres créées, couverture 48 % → 51 %.**
 > `88a78fe` **Berkeley, *Principes de la connaissance humaine*** (1710, 74 l.) — 5 citations
 > collationnées sur le texte anglais (Project Gutenberg PG 4723) : §3, §6, §23, §27, §51 ;
 > maillage par `George_Berkeley` (« Œuvre centrale »), `Idealisme_subjectif` et `Empirisme`,
@@ -12,14 +12,28 @@
 > `Galilee`, avec retours dans Newton et Aristote. Le lien vers Newton a fait passer cette
 > fiche de 7 à 8 citations, donc sous la cible de 80 lignes : `Isaac_Newton` est complétée
 > (section « Postérité », 80 l.) et un bullet égaré après son pied de fiche est remis dans
-> les Hubs. **Nouveau lot** : **Diogène de Sinope — *Les Apophthegmes de Diogène*** (80 l.) —
+> les Hubs. **Lot du 02-11** : **Diogène de Sinope — *Les Apophthegmes de Diogène*** (80 l.) —
 > corpus d'anecdotes et maximes transmis par Diogène Laërce (VI, 22–81) ; 5 citations
 > rapportées (Plutarque, Diogène Laërce) ; maillage par `Diogene_de_Sinope`, `Cynisme`,
 > `Liberte`, `Eudaimonia`, `Ataraxie`, `Examen_de_vie`, `Intellectualisme_moral` ; retours
-> bidirectionnels posés. **Mesures** : 77/160 penseurs avec œuvre (48 %), 83 sans œuvre ;
-> `depth_metrics` 0 sous seuil ; `verify_links` 0 cassé ; `--bidirectional` OK ;
-> `citation_check` 0/0 ; `artifact_check` 0/0.
-> Reste 9 œuvres pour boucler S1 : [PLAN](./PLAN) §18.5.2.
+> bidirectionnels posés. **Lot du 05-11** : `b5f7fff` **Saint-Simon, *Nouveau Christianisme***
+> (1825, 93 l.) — **6 citations collationnées** mot à mot sur le texte de 1825 (Wikisource FR) ;
+> le texte publié n'est qu'un **fragment** (avant-propos + premier dialogue ; parties par
+> religion annoncées et jamais écrites) ; **correction** : la formule « L'âge d'or du genre
+> humain n'est point derrière nous » est **absente** du texte collationné (recherche : 0
+> occurrence) — le statut « attribué » est durci dans la fiche de l'auteur ; maillage par
+> `Saint_Simon` (« Œuvre centrale »), `05_XIXe_Siecle/periode`, avec retours dans Comte, Marx,
+> Engels, Fourier, Owen, Proudhon. `2c30155` **Taine, *Les Origines de la France contemporaine***
+> (1875-1894, 93 l.) — **6 citations collationnées** mot à mot sur le t. 1 (Wikisource FR,
+> éd. Hachette 1909) ; structure et éditions relevées (11 volumes, 3ᵉ partie inachevée, mort
+> de Taine en 1893, dernier volume en 1894) ; la citation de la centralisation administrative
+> est recontrôlée (livre I, ch. IV, p. 93 sqq.) et la formule des « crocodiles » reste
+> **rapportée** (texte non ouvert) ; le concept `Determinisme` a été complété (36 → 53 l.)
+> parce que le nouveau lien le faisait passer sous la cible de profondeur, avec retours dans
+> `Taine` et `Karl_Marx`. **Mesures** : 83/160 penseurs avec œuvre (51 %), 77 sans œuvre ;
+> `depth_metrics` 0 sous seuil ; `verify_links` 0 cassé (407 fichiers, 7 216 liens) ;
+> `--bidirectional` OK ; `citation_check` 0/0 ; `artifact_check` 0.
+> Reste 7 œuvres pour boucler S1 : [PLAN](./PLAN) §18.5.2.
 > Dernière mise à jour : **2026-10-31** — **Spot-check des pieds `2026-09-23` : 18 citations collationnées sur 5 fiches, 1 correction.**
 > Deux commits : `b0bd5c5` (Galilee — *Discorsi*, Crew–De Salvio, p. 198, mot à mot) et `b9c9bd8`
 > (les quatre autres). Résultat par fiche : **Machiavel 12/12** collationnées dans la traduction
