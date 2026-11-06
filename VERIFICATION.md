@@ -151,6 +151,13 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   localisation impossible à automatiser — pas sur une formule fausse ni sur une paternité
   douteuse. **Les garde-fous garantissent la forme, pas la véracité** : le contrôle humain
   reste requis, et c'est lui qui a trouvé les 3 défauts du lot Spencer.
+- **Sur macOS, un lien à la mauvaise casse passe tous les garde-fous** (2026-11-06). Le système
+  de fichiers de la machine de travail est **insensible à la casse** : `[[C_Philosophes/Zenon_de_kition]]`
+  résout vers `Zenon_de_Kition.md` sans broncher — `verify_links` voit « AUCUN lien cassé ». Sur
+  Linux, donc en CI, le même lien est **cassé** : le premier run de la porte a trouvé 3 liens de
+  ce type (`Seneque`, `Epictete`, `Marc_Aurele`). **Vérifier la casse des cibles**, et faire
+  tourner la CI sur Linux — la 7ᵉ porte de `quality_gate.py` (« casse des liens ») rend l'écart
+  visible même en local.
 
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 

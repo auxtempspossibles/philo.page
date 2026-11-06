@@ -18,7 +18,11 @@
 > de 1859 désignent **Lord Spencer** (élevage bovin) — vérifié sur le texte de la 1re édition
 > (PG 1228). Réciprocité : `C_Philosophes/Karl_Marx.md` pointe désormais vers l'œuvre.
 > **Porte de qualité** : `scripts/quality_gate.py` — un seul point d'entrée qui enchaîne les
-> 6 garde-fous et sort en code ≠ 0 dès qu'un seul échoue (testé en négatif) ;
+> 7 garde-fous et sort en code ≠ 0 dès qu'un seul échoue (testé en négatif) ;
+> **le premier run de la CI a trouvé 3 liens à la mauvaise casse** (`Zenon_de_kition` au lieu de
+> `Zenon_de_Kition`, dans `Seneque`, `Epictete`, `Marc_Aurele`) que macOS ne pouvait pas voir
+> (système de fichiers insensible à la casse) — corrigés, et une 7ᵉ porte « casse des liens »
+> a été ajoutée pour rendre l'écart visible aussi en local ;
 > `.github/workflows/quality.yml` la rejoue à **chaque push sur `main` et à chaque PR**.
 > Le README porte le badge et ses compteurs périmés ont été remis à jour (144→145 penseurs,
 > 75→87 œuvres, 101→102 concepts, 391→410 fichiers, 6 096→7 293 liens).

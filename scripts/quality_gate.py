@@ -31,6 +31,12 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPTS = os.path.join(ROOT, "scripts")
 
+# Même périmètre que `verify_links.py` (racines du coffre + INDEX.md).
+RACINES = ["01_Antiquite", "02_Moyen_Age", "03_Renaissance", "04_Modernite", "05_XIXe_Siecle",
+            "06_Xxe_Siecle", "07_Contemporain", "A_Grege_Traditions", "B_Disciplines",
+            "C_Philosophes", "D_Oeuvres", "E_Concepts", "F_Auteurs_Contemporains"]
+LIEN = re.compile(r"\[\[(.*?)\]\]")
+
 
 def run(script, args=()):
     """Lance un script du coffre et rend (code, sortie)."""
@@ -100,6 +106,71 @@ def porte_couverture(out):
     return f"{m.group(1)}/{m.group(2)} ({m.group(3)} %)"
 
 
+def ecart_de_casse(abs_path):
+    """Renvoie (attendu, réel) si un composant du chemin ne correspond pas
+    exactement au nom réellement écrit sur disque, sinon None.
+
+    Sur macOS le système de fichiers est **insensible à la casse** : un lien vers
+    `C_Philosophes/Zenon_de_kition` résout vers `Zenon_de_Kition.md` sans broncher,
+    et passe tous les garde-fous locaux. Sur Linux — donc en CI — le même lien est
+    cassé. Ce contrôle rend l'écart visible partout, sur la machine de travail
+    comme sur le runner.
+    """
+    cur = os.sep
+    for part in abs_path.split(os.sep):
+        if not part:
+            continue
+        if not os.path.isdir(cur):
+            return None
+        entries = os.listdir(cur)
+        if part in entries:
+            cur = os.path.join(cur, part)
+            continue
+        variantes = [e for e in entries if e.lower() == part.lower()]
+        if variantes:
+            return (part, variantes[0])
+        return None
+    return None
+
+
+def porte_casse(_sortie=None):
+    """Liens résolus sur macOS mais cassés sur un système sensible à la casse."""
+    ecarts = []
+    for racine in RACINES:
+        base = os.path.join(ROOT, racine)
+        if not os.path.isdir(base):
+            continue
+        for r, _, fs in os.walk(base):
+            for f in fs:
+                if not f.endswith(".md") or f == "_TEMPLATE.md":
+                    continue
+                p = os.path.join(r, f)
+                rel = os.path.relpath(p, ROOT)
+                texte = open(p, encoding="utf-8", errors="replace").read()
+                for m in LIEN.finditer(texte):
+                    tgt = m.group(1).split("|")[0].strip().rstrip("\\").strip()
+                    if tgt.startswith(("http://", "https://")) or not tgt:
+                        continue
+                    cands = []
+                    if not tgt.startswith((".", "/")):
+                        cands.append(os.path.join(ROOT, tgt))
+                    cands.append(os.path.normpath(os.path.join(os.path.dirname(p), tgt)))
+                    for c in cands:
+                        if os.path.isfile(c):
+                            reel = c
+                        elif os.path.isfile(c + ".md"):
+                            reel = c + ".md"
+                        else:
+                            continue
+                        ecart = ecart_de_casse(reel)
+                        if ecart:
+                            ecarts.append(f"{rel} -> {tgt} ({ecart[0]} au lieu de {ecart[1]})")
+                        break
+    if ecarts:
+        return False, f"{len(ecarts)} lien(s) à casse incorrecte"
+    return True, "casse exacte"
+
+
 PORTES = [
     ("Liens (cassés / fuites wiki/)", ("verify_links.py", ()), porte_liens),
     ("Retours hub → penseur", ("verify_links.py", ("--bidirectional",)), porte_bidirectionnel),
@@ -107,6 +178,7 @@ PORTES = [
     ("Citations", ("citation_check.py", ()), porte_citations),
     ("Artefacts de texte", ("artifact_check.py", ()), porte_artefacts),
     ("Index (INDEX.md)", ("build_index.py", ("--check",)), porte_index),
+    ("Casse des liens (macOS ≠ Linux)", None, porte_casse),
 ]
 
 INFORMATIONS = [
@@ -123,8 +195,12 @@ def main(argv):
     print("PORTE DE QUALITÉ — coffre Philo")
     print("=" * 78)
 
-    for nom, (script, args), verificateur in PORTES:
-        code, out = run(script, args)
+    for nom, tache, verificateur in PORTES:
+        if tache is None:
+            code, out = 0, ""
+        else:
+            script, args = tache
+            code, out = run(script, args)
         ok, mesure = verificateur(out)
         # Le code de retour du script prime : une porte peut être verte à l'écran
         # alors que le script a rendu 1 (erreur non consignée dans son résumé).

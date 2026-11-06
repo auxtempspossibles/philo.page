@@ -93,6 +93,7 @@ python3 scripts/quality_gate.py                                     # « PORTE O
 
 Elle rejoue dans l'ordre : `verify_links.py`, `verify_links.py --bidirectional`,
 `depth_metrics.py`, `citation_check.py`, `artifact_check.py`, `build_index.py --check`,
+**un contrôle de casse des liens** (invisible sur macOS, visible sur Linux — voir ci-dessous),
 puis `coverage_report.py` en information. Le détail, contrôle par contrôle :
 
 ```bash
@@ -108,6 +109,13 @@ python3 scripts/coverage_report.py --strict                       # budget de st
 > rejoue `scripts/quality_gate.py` à chaque push sur `main` et à chaque PR. Un push
 > qui casse un garde-fou est refusé — l'état propre ne dépend plus de la mémoire
 > de l'agent qui écrit. Le badge en tête de fichier montre l'état du dernier run.
+>
+> ⚠️ **Pourquoi la CI tourne sur Linux et pas seulement en local** : macOS ne distingue
+> pas la casse dans les noms de fichiers. Un lien vers `C_Philosophes/Zenon_de_kition`
+> y résout vers `Zenon_de_Kition.md` sans broncher et passe tous les garde-fous locaux ;
+> sur Linux, le même lien est **cassé**. Le premier run de la CI a trouvé 3 liens de ce
+> type (`Seneque`, `Epictete`, `Marc_Aurele`) que macOS ne pouvait pas voir. D'où la
+> 7ᵉ porte — « casse des liens » — qui rend l'écart visible **aussi** en local.
 
 ⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
 relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.

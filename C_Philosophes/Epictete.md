@@ -45,7 +45,7 @@ L'ironie de sa situation : c'est un esclave devenu le plus célèbre des stoïci
 
 ## Liens avec d'autres philosophes
 
-- **Influence · [[C_Philosophes/Zenon_de_kition|Zénon de Kition]]** → l'école du Portique passe de la formule à l'exercice : la même idée de la maîtrise de soi, mais enseignée comme un exercice quotidien.
+- **Influence · [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]]** → l'école du Portique passe de la formule à l'exercice : la même idée de la maîtrise de soi, mais enseignée comme un exercice quotidien.
 - **Proximité · [[C_Philosophes/Epicure|Épicure]]** → les deux visent l'*ataraxie* par des voies opposées : l'épicurien fuit le trouble par le calcul du plaisir, l'épicuréen par l'examen du jugement.
 - **Continuité · [[C_Philosophes/Marc_Aurele|Marc Aurèle]]** → les *Pensées* sont un journal d'exercices dans la veine du *Manuel* : mêmes exercices, même langue de la pragma.
 - **Influence · [[C_Philosophes/Pascal|Pascal]]** → Pascal lit Épictète de près et en fait « l'homme-grand » de l'*Entretien avec M. de Sacy*, face au « homme-petit » de Montaigne.

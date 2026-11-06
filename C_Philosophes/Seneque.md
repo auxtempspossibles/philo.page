@@ -49,7 +49,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 
 ## Liens avec d'autres philosophes
 
-- **Influence · [[C_Philosophes/Zenon_de_kition|Zénon de Kition]]** → le stoïcisme du Portique passe du système à l'exercice mondain : même dogme, ton complètement autre.
+- **Influence · [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]]** → le stoïcisme du Portique passe du système à l'exercice mondain : même dogme, ton complètement autre.
 - **Proximité · [[C_Philosophes/Epicure|Épicure]]** → rivaux sur la doctrine, complices sur la peur de la mort : l'un la neutralise par la thèse, l'autre par l'habitude et la raison.
 - **Continuité · [[C_Philosophes/Epictete|Épictète]]** → même exigence de maîtrise de soi, mais tournée vers la vie civique plutôt que vers l'examen de soi.
 - **Proximité · [[C_Philosophes/Marc_Aurele|Marc Aurèle]]** → l'un écrit pour un ami, l'autre pour soi ; même paix stoïcienne, deux usages.

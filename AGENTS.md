@@ -222,11 +222,17 @@ wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 ```
 
 > **La porte de qualité est le point d'entrée unique depuis le 2026-11-06.** Elle enchaîne
-> `verify_links`, `--bidirectional`, `depth_metrics`, `citation_check`, `artifact_check` et
-> `build_index --check`, et sort en code ≠ 0 dès qu'un seul échoue. **Elle est rejouée à
+> `verify_links`, `--bidirectional`, `depth_metrics`, `citation_check`, `artifact_check`,
+> `build_index --check` et un **contrôle de casse des liens**, et sort en code ≠ 0 dès
+> qu'un seul échoue. **Elle est rejouée à
 > chaque push sur `main` et à chaque PR** par `.github/workflows/quality.yml` : un push qui
 > casse un garde-fou est refusé. Lancer `python3 scripts/quality_gate.py` **avant** de
 > committer, ne pas se contenter des scripts pris isolément.
+>
+> ⚠️ **Le contrôle de casse n'est pas décoratif** : macOS ne distingue pas la casse dans
+> les noms de fichiers — un lien à la mauvaise casse passe donc **tous** les garde-fous
+> locaux, et casse le coffre pour quiconque clone sur Linux. C'est ce qu'a trouvé le
+> premier run de la CI (3 liens vers `Zenon_de_Kition`, corrigés le 2026-11-06).
 
 ## Règles non négociables
 

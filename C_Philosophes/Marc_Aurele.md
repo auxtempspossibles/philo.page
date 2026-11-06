@@ -47,7 +47,7 @@ Il a été l'un des plus puissants souverains de son temps et, simultanément, l
 
 - **Influence · [[C_Philosophes/Epictete|Épictète]]** → le cahier d'exercices d'un empereur : la dichotomie, le jugement, la pratique quotidienne.
 - **Proximité · [[C_Philosophes/Seneque|Sénèque]]** → l'un écrit à un ami, l'autre à soi ; même paix stoïcienne, deux usages.
-- **Influence · [[C_Philosophes/Zenon_de_kition|Zénon de Kition]]** → la doctrine du Portique comme device de gouvernement chez un empereur qui gouverne.
+- **Influence · [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]]** → la doctrine du Portique comme device de gouvernement chez un empereur qui gouverne.
 - **Opposition · [[C_Philosophes/Epicure|Épicure]]** → l'ataraxie par la fuite (Épicure) contre l'ataraxie par l'action (Marc Aurèle).
 
 ## Hubs
