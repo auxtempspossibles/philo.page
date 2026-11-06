@@ -61,6 +61,7 @@
 - **Continuité · [[C_Philosophes/Diogene_de_Sinope|Diogène]]** → le *kynisme* comme protestation incarnée, opposé au cynisme moderne.
 - **Continuité · [[C_Philosophes/Foucault|Foucault]]** → les techniques de soi et l'ascèse, étendues en anthropotechnique générale.
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → la controverse sur le « parc humain » : amélioration génétique et dignité de l'espèce.
+- **Filiation · [[C_Philosophes/Osho|Osho]]** → disciple à l'ashram de Pune de 1978 à 1980, il le qualifie de « Wittgenstein des religions » : l'ambiguïté assumée de l'enseignement osho nourrit sa lecture de la religion.
 
 ## Hubs
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].

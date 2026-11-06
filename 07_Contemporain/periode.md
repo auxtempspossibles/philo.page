@@ -116,6 +116,7 @@ Le XXIe voit l'émergence d'une **philosophie de la [[E_Concepts/Nature/Nature|n
 - [x] Fiche **Jean-François Lyotard** dans `C_Philosophes/` (postmodernisme, fin des grands récits) ✅
 - [x] Fiches penseurs de l'IA / transhumanisme ✅ — [[C_Philosophes/Nick_Bostrom\|Nick Bostrom]] + courant [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme\|IA et transhumanisme]]
 - [x] Fiche **Timothy Morton** (écologie profonde, hyperobjets) ✅
+- [x] Fiche [[C_Philosophes/Osho\|Osho]] (1931-1990) — le néo-sannyas et l'Osho International Meditation Resort : la spiritualité transformée en industrie du bien-être ✅
 - [x] Lien vers `E_Concepts/` — **Pouvoir** (`E_Concepts/Pouvoir/`, 2026-10-12) ; **Vérité** (post-vérité) ; **Nature** — les autres concepts liés le sont depuis les fiches penseurs (Liberté via Arendt, Butler, etc.)
 - [ ] Lien vers `B_Disciplines/` — Éthique (bioéthique), Philosophie_politique, Esthétique
 

@@ -34,6 +34,8 @@ la rejouant autrement.
   des points de vue (anekantavada), l'ascèse libératrice.
 - [[A_Grege_Traditions/Indienne/Shankara|Shankara]] — l'Advaita Vedanta : brahman seul réel,
   maya, l'identité atman/brahman.
+- [[C_Philosophes/Osho|Osho]] — la voix indienne du XXe siècle : zen, tantra et célébration
+  de la vie ; un cas pour la philosophie de la religion.
 
 ## Concepts clés
 

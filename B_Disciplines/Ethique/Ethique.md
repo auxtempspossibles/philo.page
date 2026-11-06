@@ -42,6 +42,7 @@ règle suivie par habitude ?
 
 - [[A_Grege_Traditions/Indienne/Mahavira|Mahavira]] : l'**ahimsa** — non-violence radicale envers tout vivant, jusqu'au moindre insecte ; le karma comme matière à purifier par l'ascèse et la non-possession (*aparigraha*).
 - **Traditions africaines (ubuntu)** — « une personne est une personne par les autres personnes » : l'humanité se conquiert dans la relation communautaire, non dans le contrat — cf. [[A_Grege_Traditions/Africaine/periode|Philosophie africaine]].
+- [[C_Philosophes/Osho|Osho]] : l'éthique de la **célébration de la vie** et du **nouveau sannyas** — la responsabilité personnelle plutôt que le renoncement social : le « Zorba le Bouddha » réunit la rigueur du scientifique et la chaleur du mystique ; et le maître déconstruit lui-même son autorité.
 
 ## Bioéthique et éthique du XXIe siècle
 

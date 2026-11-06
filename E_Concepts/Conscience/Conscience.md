@@ -26,6 +26,7 @@ Freud renverse la philosophie traditionnelle : la conscience n'est pas le maîtr
 - **Conscience comme iceberg** — Le moi conscient n'est que la pointe ; l'inconscient est la masse immergée.
 - **La résistance** — En psychanalyse, la conscience résiste à la vérité inconsciente : c'est le mécanisme de la **refoulement** ([Freud, 1915](https://www.lutecium.org/ftp/Freud/pdf/1915_the_unconscious.pdf)).
 - **Intentionnalité husserlienne** — Pour Husserl, « toute conscience est conscience de quelque chose » : la conscience n'est pas un contenu, c'est un **rapport** à l'objet ([Manuel de Philosophie](https://philo-lycee.fr/book/?file=.%2Fconscience%2Fhusserl.html&notion=conscience)).
+- **Le mental chez [[C_Philosophes/Osho|Osho]]** — le « mental » est un mécanisme de survie qui rejoue le passé ; il n'a aucune capacité propre pour la joie, il ne fait que penser à la joie (attribué, Fox 2002, pp. 3-4).
 
 ## Conscience et autrui
 

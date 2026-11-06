@@ -16,6 +16,7 @@ menée « à la manière des autres », dans le anonymat de « on » (*das Man*)
 - **XXe siècle** — [[C_Philosophes/Heidegger\|Heidegger]] : le *Dasein* est d'abord tombé dans le « on » (*das Man*) — on pense, on juge, on meurt comme tout le monde ; l'authenticité naît du *retour* sur soi, arraché par l'angoisse et l'être-pour-la-mort. [[C_Philosophes/Sartre\|Sartre]] : la « mauvaise foi » est la fuite devant la liberté — celui qui se voit comme « valet » croit l'être, se donne une essence fixe pour éviter de choisir ; l'authenticité consiste à se reconnaître liberté projective. [[C_Philosophes/Camus\|Camus]] : l'absurde assumé sans consolation ni suicide — lucidité radicale face à un monde sans raison.
 
 ## Les figures de l'authenticité
+- **Osho** — l'« homme nouveau » : ni retour sur soi ni simple sincérité, mais une **création** de soi, à laquelle il adjoint l'exigence de **célébrer la vie** ; et il déconstruit lui-même son autorité de maître, pour qu'aucun disciple n'y reste accroché.
 - **Rousseau** — la sincérité des *Confessions* : se montrer tel qu'on est, sans masque, est déjà une forme d'authenticité.
 - **Kierkegaard** — devenir soi-même devant Dieu, contre la foule et le public anonyme ; l'authenticité est une tâche existentielle, jamais achevée.
 - **Nietzsche** — « deviens ce que tu es » : l'authenticité n'est pas la découverte d'un moi donné, mais la création de soi.

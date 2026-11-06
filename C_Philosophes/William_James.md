@@ -62,6 +62,7 @@
 - **Opposition · [[C_Philosophes/Hegel|Hegel]], Bradley** → l'Absolu moniste combattu au nom du pluralisme.
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** → la renaissance néo-pragmatiste du XXe siècle.
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → l'attention au langage ordinaire et le refus des pseudo-problèmes métaphysiques.
+- **Influence · [[C_Philosophes/Osho|Osho]]** → il reprend à James le mot « océanique » pour dire sa propre expérience — et pour nommer son maître : la dissolution dans l'océan de l'existence.
 - **Influence · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'instrumentalisme psychologist prolonged en philosophie de l'éducation et de la démocratie.
 
 ## Hubs

@@ -46,6 +46,7 @@ L'examen a une version déformée, celle de la **rumination** : non plus examine
 - La **revue de soir** des stoïciens est devenue une habitude de gestion de soi, puis une pratique d'organisation : la « revue » contemporaine en est l'héritière lointaine (paraphrase).
 - **Pierre Hadot** a replacé la philosophie antique dans les « exercices spirituels » : non une doctrine à savoir, mais un entraînement de l'âme à vivre (paraphrase).
 - Les **cyniques** en ont fait la forme la plus radicale : [[C_Philosophes/Diogene_de_Sinope|Diogène]] examine les conventions jusqu'à les renverser — l'examen comme destruction des habitudes.
+- **[[C_Philosophes/Osho|Osho]]** : le *darshan* — l'entretien individuel où le maître questionne le disciple — déplace l'examen de l'opinion vers l'acte : il n'y a pas de thèse à valider, mais une transformation à opérer sur le questionné comme sur le questionnant.
 
 ## Voir aussi
 
