@@ -28,6 +28,10 @@ règle suivie par habitude ?
 - [[C_Philosophes/Nietzsche|Nietzsche]] : critique de la morale — **morale de maîtres** (affirmation) vs **morale de faibles** (ressentiment, culpabilité) ; appel à la « transvaluation des valeurs ».
 - [[C_Philosophes/Levinas|Levinas]] : l'éthique comme **philosophie première** — la rencontre d'autrui (le visage qui commande « tu ne tueras point ») précède l'ontologie et la connaissance ; la responsabilité est **asymétrique**, sans contrat ni réciprocité ; la justice naît avec le tiers. Cf. [[A_Grege_Traditions/Hebraique/periode|Tradition Hébraïque]].
 
+## Le XXe siècle : la démocratie comme mode de vie
+
+- [[C_Philosophes/John_Dewey|Dewey]] : l'éthique comme **mode de vie associée** — une démocratie n'est pas d'abord une forme de gouvernement mais une existence commune, dont les conditions (communication, enquête, participation) sont des conditions **éducatives** ; l'école est le lieu où cette vie commune se fabrique ou se défait (*Democracy and Education*, 1916).
+
 ## Fondements théologiques et sensibles
 
 - [[C_Philosophes/Augustin_d_Hippone|Augustin]] : la morale dans l'**amour** — « aime et fais ce que tu veux » ; l'ordre de l'amour : aimer Dieu, son prochain et soi-même dans le bon ordre.

@@ -121,6 +121,21 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   p. 99-192) qui porte la page de titre de 1825 : écrire « source primaire : 1825 » était faux
   même si les citations, elles, étaient exactes. Toujours nommer l'édition **réellement ouverte**
   — l'en-tête de la page Wikisource la donne.
+- **Une formule de mémoire peut n'exister dans aucun texte** (2026-11-06, 2ᵉ session). La fiche
+  Dewey attribuait à *The Public and Its Problems* (1927) la formule « l'avance de l'éthique et
+  de l'esthétique » : **0 occurrence** de « aesthetic » dans l'ouvrage entier (PG 71000). Une
+  formule précise et convaincante est aussi dangereuse qu'un numéro inventé : **compter
+  l'occurrence (0 ou 1) avant de propager la formule à un autre concept** — la propager dans
+  `E_Concepts/Progres` l'aurait figée dans un hub à 102 liens.
+- **Une fiche d'œuvre qui cite un penseur lui impose un retour** (2026-11-06). `Democracy_and_Education`
+  pointait vers Peirce, James, Rorty et Marx : la règle « hub → penseur ⇒ retour exigé »
+  (`scripts/verify_links.py`, `check_bidirectional`) a imposé **4 réciprocités dans leurs fiches**,
+  à poser dans le **même commit** que l'œuvre, sinon le garde-fou signale les manques.
+- **La convention du pipe échappé est par fichier, pas globale** (2026-11-06). Le vault compte
+  383 liens `[[cible\|libellé]]` contre 6 858 `[[cible|libellé]]` : le majoritaire n'échappe pas,
+  mais 42 fichiers le font. Le parseur tolère les deux (`split('|')[0]` puis `rstrip('\\')`).
+  **Suivre la convention dominante du fichier édité** — sinon l'ancre de remplacement échoue sur
+  un caractère invisible.
 
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 

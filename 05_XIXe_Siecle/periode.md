@@ -198,6 +198,7 @@ Contre le **positivisme** qui achève le siècle, une ligne **spiritualiste** tr
 - [ ] Fiche Auguste Rodin (n'est pas philosophe) — à éviter
 - [x] Fiche William James (1842-1910) (transition XIXe-XXe, pragmatisme) — [C_Philosophes/William_James](../C_Philosophes/William_James)
 - [x] Fiche Charles Sanders Peirce (1839-1914) (pragmatisme) — [C_Philosophes/Charles_Sanders_Peirce](../C_Philosophes/Charles_Sanders_Peirce)
+- [x] Fiche John Dewey (1859-1952) (transition XIXe-XXe, pragmatisme, enquête) — [C_Philosophes/John_Dewey](../C_Philosophes/John_Dewey)
 - [x] Fiche Herbert Spencer (1820-1903) — [C_Philosophes/Herbert_Spencer](../C_Philosophes/Herbert_Spencer)
 - [x] Fiche Ernest Renan (1823-1892) — [C_Philosophes/Ernest_Renan](../C_Philosophes/Ernest_Renan)
 - [x] Fiche Charles Renouvier (1815-1903) (philosophie française) — [C_Philosophes/Charles_Renouvier](../C_Philosophes/Charles_Renouvier)

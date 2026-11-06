@@ -1,15 +1,15 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 144 fiches de penseur, 85 œuvres et 102 concepts.
+> 11 disciplines, 145 fiches de penseur, 86 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 137 |
+| Fiches de penseur (`C_Philosophes/`) | 138 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 85 |
+| Œuvres (`D_Oeuvres/`) | 86 |
 | Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
@@ -42,9 +42,9 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 137 fiches de penseur |
+| `C_Philosophes/` | 138 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 85 œuvres |
+| `D_Oeuvres/` | 86 œuvres |
 | `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
@@ -132,6 +132,7 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
 - [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Naissance : 27 août 1770, Stuttgart (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
+- [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
 - [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre).
 - [[C_Philosophes/Karl_Marx|Karl Marx]] — Naissance : 5 mai 1818, Trèves (Royaume de Prusse) — fils d'un avocat converti au protestantisme, famille d'as
 - [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
@@ -158,6 +159,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
+- [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906, Kaunas (Kovno, Lituanie)
 - [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Rochefort-sur-Mer (Charente-Maritime) — fils d'un capitaine d'artillerie coloniale (
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
@@ -322,7 +324,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-137 fiches, classées alphabétiquement.
+138 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -384,6 +386,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
 - [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste)
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
+- [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
 - [[C_Philosophes/John_Locke|John Locke]] — Naissance : 1632, Wrington (Angleterre)
 - [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]] — Naissance : 20 mai 1806, Pentonville (Londres, Angleterre).
 - [[C_Philosophes/Judith_Butler|Judith Butler]] — Naissance : 24 février 1956, Cleveland (Ohio, États-Unis)
@@ -474,7 +477,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-85 fiches d'œuvres, classées alphabétiquement.
+86 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -493,6 +496,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme (*Peri psychês*, ~350 av. J.-C.)]] — sur le vivant …, car le grec psychê désigne aussi la vie. Le texte est composé de trois
 - [[D_Oeuvres/De_dignitate_hominis_Pico/De_dignitate_hominis_Pico|De la dignité de l'homme (*De la dignitate hominis*, 1486)]] — Le discours est prononcé en 1486 à l 'Académie de Florence, et il est publié
 - [[D_Oeuvres/De_lesprit_des_lois_Montesquieu/De_lesprit_des_lois_Montesquieu|De l'esprit des lois (*De l'esprit des lois*, 1748)]] — Publié anonymement à Genève en 1748 (deux volumes in-4°, chez Barrillot et fils), De l'esprit
+- [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation (*Democracy and Education*, 1916)]] — Publié en 1916, au plus fort de l'âge progressiste …américain, Democracy and Education est le livre que Dewey 
 - [[D_Oeuvres/Discorsi_Galilee/Discorsi_Galilee|Discours et démonstrations mathématiques sur deux nouvelles sciences (*Discorsi e dimostrazioni matematiche intorno a due nuove scienze*, 1638)]] — Publiés à Leyde en 1638, chez les Elzevir, les Discorsi sont le dernier livre de Galilée et le seul traité sys
 - [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature (*Ecology without Nature: Rethinking Environmental Aesthetics*, 1994)]] — Le livre paraît en 1994, dans un moment où l 'écologie politique cherche ses
 - [[D_Oeuvres/Eloge_Folie_Erasme/Eloge_Folie_Erasme|Éloge de la folie (*Moriae Encomium*, 1509/1511)]] — Le texte est écrit en 1509, publié en 1511, et dedicated à Thomas More, dont

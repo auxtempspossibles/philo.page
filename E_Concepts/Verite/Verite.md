@@ -24,7 +24,7 @@ La vérité est la propriété d'une proposition, d'une croyance ou d'une connai
 
 - **Correspondance** — la vérité est une relation entre une proposition et un fait (Aristote, Moore, Russell). Difficulté : comment vérifier la relation elle-même ?
 - **Cohérence** — une proposition est vraie si elle appartient à un système cohérent (Bradley, Blanshard). Difficulté : un système cohérent peut être entièrement faux.
-- **Pragmatique** — est vrai ce qui réussit pratiquement (James, Dewey). Difficulté : le succès n'est pas la vérité — une croyance fausse peut réussir.
+- **Pragmatique** — est vrai ce qui réussit pratiquement (James, [[C_Philosophes/John_Dewey\|Dewey]]). Difficulté : le succès n'est pas la vérité — une croyance fausse peut réussir.
 - **Déflationniste** — « vrai » n'est pas une propriété réelle : dire « p est vrai » revient à dire p (Ramsey, Tarski, Quine). La vérité est un opérateur, non un prédicat substantiel.
 
 ## Le problème

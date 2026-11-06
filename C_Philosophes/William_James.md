@@ -44,7 +44,7 @@
 - **Avec Bergson** : admiration mutuelle ; deux défenses de la durée et de l'expérience immédiate contre l'intellectualisme.
 - **Contre Hegel et Bradley** : refus du monisme de l'Absolu et du système qui dissout le pluriel.
 - **Avec Russell** : débat sur la vérité — Russell attaque le pragmatisme comme théorie de la croyance utile ; James répond par *The Meaning of Truth*.
-- **Avec Dewey** : l'instrumentalisme prolonge le pragmatisme en philosophie de l'éducation et de la démocratie.
+- **Avec [[C_Philosophes/John_Dewey|Dewey]]** : l'instrumentalisme prolonge le pragmatisme en philosophie de l'éducation et de la démocratie.
 - **Avec la phénoménologie et Wittgenstein** : l'attention à l'expérience vécue et le refus des pseudo-problèmes rapprochent James des deux traditions — Wittgenstein le tenait en haute estime.
 
 ## Portée et limites
@@ -62,6 +62,7 @@
 - **Opposition · [[C_Philosophes/Hegel|Hegel]], Bradley** → l'Absolu moniste combattu au nom du pluralisme.
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** → la renaissance néo-pragmatiste du XXe siècle.
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → l'attention au langage ordinaire et le refus des pseudo-problèmes métaphysiques.
+- **Influence · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'instrumentalisme psychologist prolonged en philosophie de l'éducation et de la démocratie.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (transition).

@@ -1,8 +1,10 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — revue de véracité du lot
-> du 05-11 : 12 citations recollationnées sur les textes primaires, 5 défauts corrigés, 2
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — 2ᵉ session : **fiche
+> John Dewey créée** (penseur + œuvre *Democracy and Education*, **13 citations collationnées**),
+> couverture œuvre ↔ penseur 51 % → 54 %. Avant cela, revue de véracité du lot du 05-11 :
+> 12 citations recollationnées sur les textes primaires, 5 défauts corrigés, 2
 > compléments de sourçage. État à jour : sections « ▶ Reprise » ci-dessous ; les sections datées
 > de septembre sont conservées comme archive.
 > Résumé : la « dette de revue » annoncée en octobre **n'était pas celle du disque** (les 5
@@ -11,6 +13,37 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-06 (2ᵉ session — création de la fiche John Dewey)
+
+- **Ce qui a été fait** : John Dewey (1859-1952) était **absent du coffre**. Création de
+  `C_Philosophes/John_Dewey.md` (**114 l.**, **6 citations collationnées**) et de
+  `D_Oeuvres/Democracy_and_Education/` (**97 l.**, **7 citations collationnées**) —
+  **13 citations**, chacune relevée **une seule fois** dans sa source (Gutenberg PG 852, 25172,
+  37423, 71000) ; biographie et chronologie sur la SEP « John Dewey » (David Hildebrand, rév.
+  2024-03-31, « Short Chronology » d'après Hickman & Alexander, *The Essential Dewey*, 1998).
+- **Maillage complet** : 11 mentions transformées en wikilinks (`Peirce`, `William_James`,
+  `Rorty`, `Habermas`, `Russell`, `Verite`, `Ecologie_Politique`) ; 9 hubs alimentés (`Verite`,
+  `Progres`, `Methode`, `Epistemologie`, `Ethique` — **nouvelle section** « Le XXe siècle : la
+  démocratie comme mode de vie » —, `Philosophie_Politique`, `Ecologie_Politique`,
+  `05_XIXe_Siecle`, `06_Xxe_Siecle`) ; **4 réciprocités d'œuvre** posées dans `Peirce`, `James`,
+  `Rorty` et `Marx` — la règle « hub → penseur ⇒ retour exigé » l'impose : **une fiche d'œuvre
+  qui cite un penseur lui doit un retour**.
+- **Piège des homonymes** : les 2 mentions de `C_Philosophes/D_Alembert.md` désignent **Melvil
+  Dewey** (1831-1917, classification décimale de 1876) — **non liées**, et signalées dans la
+  fiche Dewey. Même nom, autre homme : vérifier avant de lier.
+- **1 défaut trouvé et corrigé sur la fiche neuve** : la formule « l'avance de l'éthique et de
+  l'esthétique », attribuée à *The Public and Its Problems* (1927), est **absente de l'ouvrage**
+  (0 occurrence de « aesthetic », PG 71000) — remplacée par une citation collationnée du même
+  livre : « Progress is not steady and continuous. Retrogression is as periodic as advance. » (*The Public and Its Problems*, 1927, ch. I « Search for the Public ») → nouveau piège dans `VERIFICATION.md`.
+- **Couverture** : œuvre ↔ penseur **83/160 (51 %) → 87/161 (54 %)** ; 161 penseurs, 86 œuvres.
+- **Garde-fous** : `verify_links` 409 fichiers / 7 270 liens / 0 cassé / 0 fuite ;
+  `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ; `artifact_check` 0 ;
+  `build_index --check` à jour.
+- ⚠️ **worktree principal occupé** : une session concurrente y avait laissé des modifications
+  **non commitées** du lot Spencer (`05_XIXe_Siecle/periode.md`, `C_Philosophes/Herbert_Spencer.md`,
+  `INDEX.md` + `D_Oeuvres/First_Principles_Spencer/` non suivi). Elles ont été **mises de côté
+  par `git stash` avant la fusion, puis restaurées** : le diff Spencer est intact.
 
 ## ▶ Reprise — 2026-11-06 (revue de véracité du lot du 05-11)
 

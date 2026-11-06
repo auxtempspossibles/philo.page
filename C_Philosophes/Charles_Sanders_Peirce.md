@@ -40,7 +40,7 @@
 
 ## Influences
 - **À l'influence de :** Kant, Duns Scot (le réalisme des universaux), Boole et De Morgan (la logique), Hegel (admiré puis critiqué)
-- **Il a influencé :** James, Dewey, Royce, Morris, Jakobson et Eco (la sémiotique), Apel et Habermas, Putnam, Rorty
+- **Il a influencé :** James, [[C_Philosophes/John_Dewey|Dewey]], Royce, Morris, Jakobson et Eco (la sémiotique), Apel et Habermas, Putnam, Rorty
 
 ## Citations marquantes
 > « Considérer quels effets pratiques… : la conception de tous ces effets est la conception complète de l'objet. » — *Comment rendre nos idées claires* (1878), **traduction** de la maxime pragmatiste (« Consider what effects… »).
@@ -50,7 +50,7 @@
 - **Contre Descartes** : pas de doute universel, pas d'intuition fondatrice, pas de cogito immédiat — la philosophie doit partir de la vie quotidienne et de la communauté.
 - **Contre Kant** : les catégories kantiennes sont triplées et repensées comme phénoménologie des catégories ; la « chose en soi » est abandonnée.
 - **Avec William James** : amitié et dette réciproque, mais Peirce refuse la « volonté de croire » (on ne bloque pas la route de l'enquête) et le nom même de pragmatisme.
-- **Avec Dewey et Royce** : Dewey instrumentalise sa méthode ; Royce (Harvard) fut son ami et son interprète, malgré des désaccords métaphysiques.
+- **Avec [[C_Philosophes/John_Dewey|Dewey]] et Royce** : Dewey instrumentalise sa méthode ; Royce (Harvard) fut son ami et son interprète, malgré des désaccords métaphysiques.
 - **Avec Habermas et Apel** : la « communauté illimitée de communication » de l'éthique du discours est d'inspiration peircienne — Peirce lu comme fondateur d'une pragmatique universelle.
 - **Avec Rorty** : Rorty retient la communauté d'enquête (objectivité = solidarité), mais récuse l'idéal de convergence finale et la sémiotique systématique.
 - **Avec la sémiologie européenne (Saussure)** : deux fondateurs contemporains, deux voies — Peirce triadique et processuel, Saussure dyadique et structural.
@@ -69,7 +69,8 @@
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → l'adversaire de 1868 (pas de fondement intuitif, pas de doute universel).
 - **Continuité · [[C_Philosophes/Habermas|Habermas]]** → la communauté illimitée de communication hérite de l'enquête peircienne.
 - **Opposition · [[C_Philosophes/Richard_Rorty|Rorty]]** → la solidarité sans convergence finale ne retient qu'une moitié de Peirce.
-- **Filiation · Dewey, Royce** → les héritiers américains (pragmatisme, idéalisme).
+- **Filiation · [[C_Philosophes/John_Dewey|Dewey]], Royce** → les héritiers américains (pragmatisme, idéalisme).
+- **Influence · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'enquête pragmatiste appliquée à l'éducation : la suggestion devient hypothèse soumise à l'épreuve de l'expérience concrète.
 - **Continuité · Saussure** → l'autre fondateur de la sémiologie (voie européenne, dyadique).
 
 ## Hubs

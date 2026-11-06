@@ -3,6 +3,25 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-06 (2ᵉ session)** — **Fiche John Dewey créée (penseur + œuvre) ; couverture œuvre ↔ penseur 51 % → 54 %.**
+> John Dewey (1859-1952) était **absent du coffre** : 12 mentions de son nom y traînaient, dont 2
+> désignant l'**homonyme** Melvil Dewey (classification décimale, 1876) — exclues et signalées.
+> Création de `C_Philosophes/John_Dewey.md` (**114 l.**, **6 citations collationnées** : PG 852,
+> 25172, 37423, 71000 ; biographie sur la « Short Chronology » de la SEP — Hildebrand, rév.
+> 2024-03-31) et de `D_Oeuvres/Democracy_and_Education/` (**97 l.**, **7 citations collationnées**
+> sur le texte intégral de Gutenberg PG 852) — **13 citations**, chacune présente une seule fois
+> dans sa source. Maillage : **11 mentions transformées en wikilinks** (`Peirce`, `William_James`,
+> `Rorty`, `Habermas`, `Russell`, `Verite`, `Ecologie_Politique`) + **retours de hubs** (`Verite`,
+> `Progres`, `Methode`, `Epistemologie`, `Ethique` — nouvelle section « Le XXe siècle : la
+> démocratie comme mode de vie » —, `Philosophie_Politique`, `05_XIXe_Siecle`, `06_Xxe_Siecle`) +
+> **4 réciprocités d'œuvre** dans `Peirce`, `James`, `Rorty`, `Marx` (la règle « hub → penseur ⇒
+> retour exigé » l'impose). **Un défaut corrigé sur la fiche neuve** : la formule « l'avance de
+> l'éthique et de l'esthétique », attribuée à *The Public and Its Problems* (1927), est **absente
+> de l'ouvrage** (0 occurrence de « aesthetic ») — remplacée par une citation collationnée du même
+> livre. Couverture œuvre ↔ penseur : **83/160 (51 %) → 87/161 (54 %)**. **Mesures** :
+> `verify_links` 409 fichiers / 7 270 liens / 0 cassé / 0 fuite ; `--bidirectional` OK ;
+> `depth_metrics` 0 ; `citation_check` 0/0 ; `artifact_check` 0 ; `build_index --check` à jour.
+> Détail : [PLAN](./PLAN) §20.
 > Dernière mise à jour : **2026-11-06** — **Revue de véracité du lot du 05-11 : 5 défauts corrigés, 12/12 citations collationnées.**
 > Les deux fiches d'œuvres créées le 05-11 (`b5f7fff` Saint-Simon, `2c30155` Taine) ont été
 > recollationnées sur les textes primaires (Wikisource FR) : **6/6 citations pour chacune**,

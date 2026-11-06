@@ -60,7 +60,7 @@
 - **Avec Wittgenstein** : il découvre et soutient son génie ; le *Tractatus* abandonne sa théorie des types, puis le second Wittgenstein abandonne l'atomisme logique — deux ruptures successives.
 - **Contre l'idéalisme britannique** (Bradley, McTaggart) : la révolte de 1898 avec G. E. Moore ouvre la tradition analytique contre l'hégélianisme d'Oxford et de Cambridge.
 - **Avec le Cercle de Vienne** : sa logique est adoptée, mais Russell refuse le vérificationnisme et l'anti-métaphysique militante.
-- **Avec Dewey et James** : proximité sur le monisme neutre, distance sur le pragmatisme.
+- **Avec [[C_Philosophes/John_Dewey|Dewey]] et James** : proximité sur le monisme neutre, distance sur le pragmatisme.
 - **Avec [[C_Philosophes/Norbert_Wiener|Wiener]]** : Wiener fut son étudiant à Cambridge (1913-1914) — la logique russellienne marque la cybernétique naissante.
 - **Avec la philosophie politique** : défenseur du socialisme libéral et du désarmement, critiqué à gauche comme à droite pour ses positions durant les deux guerres.
 

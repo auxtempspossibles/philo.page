@@ -11,11 +11,11 @@
 |---|---|---|
 | *The Linguistic Turn* (dir.) | 1967 | Anthologie fondatrice : il forge l'expression « tournant linguistique » |
 | *Philosophy and the Mirror of Nature* | 1979 | Critique du représentationnisme : la connaissance n'est pas un miroir du réel |
-| *Consequences of Pragmatism* | 1982 | Retour à Dewey, James, Wittgenstein (et critique de l'épistémologie) |
+| *Consequences of Pragmatism* | 1982 | Retour à [[C_Philosophes/John_Dewey|Dewey]], James, Wittgenstein (et critique de l'épistémologie) |
 | *Contingency, Irony, and Solidarity* | 1989 | Ironie libérale, contingence du langage et du soi, critique de la cruauté |
 | *Objectivity, Relativism, and Truth* | 1991 | Recueil : vérité sans correspondance, solidarité sans fondement |
 | *Essays on Heidegger and Others* | 1991 | Lectures continentales d'un philosophe analytique |
-| *Achieving Our Country* | 1998 | Défense d'un patriotisme de gauche américain (Dewey contre la gauche théorique) |
+| *Achieving Our Country* | 1998 | Défense d'un patriotisme de gauche américain ([[C_Philosophes/John_Dewey|Dewey]] contre la gauche théorique) |
 | *Truth and Progress* | 1998 | Vérité, progrès moral et espoir social |
 | *Philosophy and Social Hope* | 1999 | Le pragmatisme comme politique de l'espoir |
 | *The Future of Religion* (avec G. Vattimo) | 2005 | Dialogue sur la religion après la métaphysique |
@@ -59,6 +59,7 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** (nuancée) → solidarité historique contre raison communicationnelle universelle.
 - **Continuité · [[C_Philosophes/Gianni_Vattimo|Vattimo]]** → anti-fondationnalisme partagé, mais issue libérale et littéraire là où Vattimo est religieux et ontologique.
 - **Opposition · [[C_Philosophes/Foucault|Foucault]]** → critique et réforme libérale contre généalogie du pouvoir sans espoir social.
+- **Continuité · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → le livre que le néopragmatisme reprend comme point de départ.
 
 ## Hubs
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].

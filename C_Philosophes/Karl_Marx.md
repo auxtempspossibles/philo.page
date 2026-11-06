@@ -78,6 +78,7 @@
 - **Influence · Épicure** — Dissertation de doctorat sur l'atomisme et le clinamen ; la liberté individuelle comme déclinaison du clinamen.
 - **Opposition · Proudhon** — Critique du socialisme petit-bourgeois et du crédit gratuit (*Misère de la philosophie*).
 - **Opposition · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → l'utopie de l'association des producteurs, critiquée comme utopique (Engels, *Socialisme utopique et socialisme scientifique*, 1880) mais dont Marx conserve la thèse de l'association productive.
+- **Opposition · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'autre grande réponse du XXe à la question de l'éducation et du changement social : instruction publique et reconstruction, contre dressage et lutte de classes.
 - **Opposition · Bakounine** — Divergence sur l'État : anarchisme vs prolétariat comme agent de la transition.
 - **Opposition · Kropotkine** — Anarcho-communisme vs État prolétarien.
 - **Continuité · Gramsci** — Hégémonie culturelle, philosophie de la praxis, subalternité.

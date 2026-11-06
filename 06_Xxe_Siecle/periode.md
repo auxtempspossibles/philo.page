@@ -151,6 +151,7 @@ Le XXe siècle invente une **troisième catégorie** du réel à côté de la ma
 - [x] Lien vers [`E_Concepts/Langage/`](../E_Concepts/Langage/Langage) — Wittgenstein, Derrida
 - [x] Fiche de courant `Philosophie_du_Langage/` — [Philosophie du langage](Philosophie_du_Langage/Philosophie_du_Langage) (Russell, Wittgenstein, Lacan, Derrida, Deleuze) + §III
 - [x] Fiche Norbert Wiener (1894-1964) (cybernétique, information, éthique de la technique) — [../C_Philosophes/Norbert_Wiener](../C_Philosophes/Norbert_Wiener) + §V
+- [x] Fiche John Dewey (1859-1952) (pragmatisme, enquête, démocratie comme mode de vie) — [../C_Philosophes/John_Dewey](../C_Philosophes/John_Dewey)
 
 ---
 *Créée le : 2026-09-06*

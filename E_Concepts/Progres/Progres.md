@@ -24,6 +24,7 @@
 - **Benjamin** — l'« ange de l'histoire » regarde les ruines du progrès ; la catastrophe est le continuum de l'histoire.
 - **Foucault, Bauman** — le progrès comme discipline, contrôle et précarisation ; la modernité produit ses propres exclus.
 - **Anthropocène et décroissance** — le progrès matériel rencontre les limites planétaires ; la question devient celle d'un progrès soutenable ou d'une sortie du progressisme.
+- **[[C_Philosophes/John_Dewey\|Dewey]]** — le progrès n'est ni continu ni garanti : « Progress is not steady and continuous. Retrogression is as periodic as advance. » (*The Public and Its Problems*, 1927) ; l'expérience se reconstruit au lieu de s'accumuler, et la régression est aussi périodique que l'avance.
 - **Simondon** — le progrès n 'est pas une accumulation, mais une opération : il suppose l 'appariement de l 'individuel et du collectif, du sujet et de son milieu, et ne se laisse pas mesurer par la seule quantité (paraphrase, d 'après *Du monde existant* et *Technique et temps*).
 
 ## Généalogie rapide de l'idée

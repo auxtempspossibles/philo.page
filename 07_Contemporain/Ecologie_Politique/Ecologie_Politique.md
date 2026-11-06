@@ -23,7 +23,7 @@ Comment repenser la relation de l'humain à la nature (et aux non-humains) à l'
 
 | Débat | Pôles |
 |---|---|
-| **Statut des non-humains** | Latour (acteurs non-humains) vs écologie profonde (Naess : valeur intrinsèque de la nature) vs pragmatisme (Dewey : humains comme « participant » à la nature) |
+| **Statut des non-humains** | Latour (acteurs non-humains) vs écologie profonde (Naess : valeur intrinsèque de la nature) vs pragmatisme ([[C_Philosophes/John_Dewey|Dewey]] : humains comme « participant » à la nature) |
 | **Anthropocène : fatalité ou bifurcation ?** | Latour (la bifurcation est encore possible, *Où atterrir ?*) vs pessimistes (Morton, Hamilton : il est trop tard, vivre dans la mélancolie) |
 | **Écologie politique vs écologie politique** | Latour (écologie politique « à gauche ») vs Serge Audier (les libéralismes) |
 | **Hyperobjets : sont-ils connaissables ?** | Morton (oui, mais différemment) vs objectivisme classique (non, hors de portée) |
