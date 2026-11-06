@@ -100,6 +100,28 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   que la vérification réellement effectuée** — dater et chiffrer l'état réel (« 7/7 mot à mot sous
   Bouillet, 1/7 collationnée avec MacKenna, 0/7 sur Henry–Schwyzer »).
 
+- **Un écart d'un mot passe pour un écart de fond** (2026-11-06). Sur `Nouveau_Christianisme`, la
+  fiche portait « parce que jusqu'à cette époque il **était** supérieur aux laïques » là où la
+  source dit « il **a été** supérieur ». Une collation « mot à mot » échoue sur un seul verbe :
+  comparer caractère à caractère, pas à l'œil, et ne jamais conclure d'un seul passage lu vite.
+- **Les marqueurs de note faussent la collation** (2026-11-06). Dans le texte Wikisource des
+  *Origines*, le marqueur `[25]` est posé entre « administrative » et le point : une recherche
+  par sous-chaîne échoue alors que la citation est exacte. Neutraliser `[\d+]` avant de conclure.
+- **La typographie de la transcription n'est pas le texte** (2026-11-06). Espaces insécables et
+  apostrophes courbes de Wikisource produisent des désaccords apparents sur des citations
+  parfaitement exactes : normaliser (`\u00a0`, `\u2019`) **avant** de conclure à une erreur.
+- **Une fiche d'œuvre et sa fiche d'auteur doivent concorder sur les faits** (2026-11-06). La
+  fiche d'œuvre annonçait « onze volumes » pendant que la fiche d'auteur annonçait « Six
+  volumes » pour la même œuvre : créer une fiche ne dispense pas de relire la fiche liée.
+- **Un artefact de texte peut passer tous les garde-fous** (2026-11-06). « cartes deonado le
+  Comité ecclésiastique » est resté dans une fiche sans que `artifact_check.py` (ni
+  `citation_check.py`) ne le signale : le contrôle de veracité du texte reste **humain**.
+- **Collationner un extrait ne suffit pas à attester une édition** (2026-11-06). Le texte
+  Wikisource du *Nouveau Christianisme* est la réimpression des *Œuvres complètes* (Dentu, 1869,
+  p. 99-192) qui porte la page de titre de 1825 : écrire « source primaire : 1825 » était faux
+  même si les citations, elles, étaient exactes. Toujours nommer l'édition **réellement ouverte**
+  — l'en-tête de la page Wikisource la donne.
+
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 
 > Le provider par défaut est **`ollama`** (`~/.pi/agent/web-search.json`, `searchProvider`). Il

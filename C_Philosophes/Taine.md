@@ -25,7 +25,7 @@
 | *De l'Idéal dans l'art* | 1867 | Théorie de l'idéal et de la valeur des œuvres. |
 | *De l'intelligence* | 1870 | Deux volumes ; psychologie empiriste et critique des « facultés » métaphysiques. |
 | *Notes sur l'Angleterre* | 1872 | Observations politiques et sociales sur le pays victorien ; certains articles avaient paru en 1871. |
-| *Les Origines de la France contemporaine* | 1875–1893 ; dernier volume en 1894 | Six volumes ; *Le Régime moderne* reste inachevé et son dernier volume paraît après la mort de Taine. |
+| *Les Origines de la France contemporaine* | 1875–1893 ; dernier volume en 1894 | Onze volumes ; *Le Régime moderne* reste inachevé et son dernier volume paraît après la mort de Taine. |
 | *Derniers essais de critique et d'histoire* | 1894 | Publication posthume. |
 
 ## Idées clés
@@ -117,3 +117,4 @@
 *Sources de contrôle : Académie française, Britannica, SEP, IEP, Gallica/OBVIL, Persée, Centre Flaubert, Dumas, Lanson, Kahn, Wellek, Sorosina, Douglas et Greenshields.*
 *Fact-check : 2026-09-23 — biographies, dates, œuvres, citations et relations documentées revus dans les sources consultées ; pagination signalée selon édition ; statut historique et critique des thèses raciales explicité ; les filiations non attestées ne sont pas retenues.*
 *Fact-check : 2026-10-31 (spot-check après l'audit de fusion) — 2 citations collationnées mot à mot (*Origines*, préface et *L'Ancien Régime* I.4 ; « administrative » rétabli, la citation était tronquée) ; 2 autres adossées à Persée et à OBVIL, dont les pages n'ont pas livré le texte (OBVIL injoignable, Persée sans plein texte) ; 2 citations de l'*Histoire de la littérature anglaise* non atteintes, le texte n'étant pas sur Wikisource ; la formule de Clemenceau reste correctement écartée.*
+*Fact-check : 2026-11-06 (revue après la création de la fiche d'œuvre) — nombre de volumes corrigé : **onze**, et non six (catalogue Hachette : « index général des onze volumes », 1914 ; cohérent avec la cartographie des pages de titre relevée dans la fiche d'œuvre *Les Origines de la France contemporaine*) ; le reste est confirmé : 1875-1893, dernier volume en 1894, troisième partie inachevée ; dates d'origine relevées sur les pages de titre de l'édition Hachette — t. 1 daté 1875, t. 3 daté 1878, t. 5 daté 1881, t. 7 daté 1883, t. 9-11 datés 1890-1893.*

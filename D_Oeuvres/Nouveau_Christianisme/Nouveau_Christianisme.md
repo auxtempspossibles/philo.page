@@ -44,7 +44,7 @@ La question tient en une réduction : **peut-on faire du christianisme une moral
 
 > « Ceux qui doivent fonder le Nouveau Christianisme et se constituer chefs de la nouvelle église, ce sont les hommes les plus capables de contribuer par leurs travaux à l'accroissement du bien-être de la classe la plus pauvre. Les fonctions du clergé se réduiront à enseigner la nouvelle doctrine chrétienne, au perfectionnement de laquelle les chefs de l'église travailleront sans relâche. » — *Premier dialogue*, Le Novateur. **Statut : collationnée.**
 
-> « Le clergé romain a été orthodoxe jusqu'à l'avènement de Léon X au trône papal, parce que jusqu'à cette époque il était supérieur aux laïques dans toutes les sciences dont les progrès ont contribué à l'accroissement du bien-être de la classe la plus pauvre ; depuis, il est devenu hérétique, parce qu'il n'a plus cultivé que la théologie, et qu'il s'est laissé surpasser par les laïques dans les beaux-arts, dans les sciences exactes, et sous le rapport de la capacité industrielle. » — *Premier dialogue*, « De la religion catholique », Le Novateur. **Statut : collationnée**.
+> « Le clergé romain a été orthodoxe jusqu'à l'avènement de Léon X au trône papal, parce que jusqu'à cette époque il a été supérieur aux laïques dans toutes les sciences dont les progrès ont contribué à l'accroissement du bien-être de la classe la plus pauvre ; depuis, il est devenu hérétique, parce qu'il n'a plus cultivé que la théologie, et qu'il s'est laissé surpasser par les laïques dans les beaux-arts, dans les sciences exactes, et sous le rapport de la capacité industrielle. » — *Premier dialogue*, « De la religion catholique », Le Novateur. **Statut : collationnée**.
 
 ## Postérité
 
@@ -78,8 +78,8 @@ La question tient en une réduction : **peut-on faire du christianisme une moral
 
 ## Sources et éditions
 
-- **Source primaire** : *Nouveau Christianisme*, 1825 — avant-propos et premier dialogue, texte intégral collationné le 2026-11-05 sur `fr.wikisource.org/wiki/Nouveau_Christianisme` (rendu : 178 973 o, texte utile ≈ 104 000 caractères).
-- **Édition de référence** : l'édition originale de 1825, publiée à part ; le rattachement ultérieur de ce texte aux *Œuvres complètes* de Saint-Simon est **rapporté**, non collationné ici.
+- **Source primaire** : *Nouveau Christianisme* — avant-propos et premier dialogue, texte intégral collationné le 2026-11-05, recontrôlé le 2026-11-06, sur `fr.wikisource.org/wiki/Nouveau_Christianisme` (rendu : 178 973 o, texte utile ≈ 105 000 caractères).
+- **Édition effectivement collationnée** : ⚠️ **ce n'est pas l'édition de 1825** — la page Wikisource est transcrite du djvu « Saint-Simon - Œuvres, vol. 6-7.djvu » et son en-tête indique « *Œuvres*, Dentu, 1869 (p. 99-192) ». Le texte collationné est donc celui des *Œuvres complètes* (Dentu, 1869), qui reproduit la première édition : sa page de titre (« NOUVEAU CHRISTIANISME / DIALOGUES ENTRE UN CONSERVATEUR ET UN NOVATEUR / PREMIER DIALOGUE », suivie de l'épître aux Romains et du millésime « 1825 ») est bien présente en tête du texte collationné. **L'édition originale de 1825 publiée à part n'a pas été ouverte** : elle reste le texte d'origine, non collationné.
 - **Sources secondaires** : SEP, « Solidarity in Social and Political Philosophy » (Saint-Simon parmi les fondateurs du socialisme ; Durkheim, *Le socialisme*, 1928) ; *Revue d'histoire des religions* (1998), sur Leroux, disciple de Saint-Simon jusqu'en 1831.
 
 ## Voir aussi
@@ -90,4 +90,5 @@ La question tient en une réduction : **peut-on faire du christianisme une moral
 
 ---
 *Créée le : 2026-11-05 (Série S1 — couverture œuvre ↔ penseur, lot 2/10)*
-*Source : texte français de 1825 (Wikisource FR, « Nouveau Christianisme ») — 6 citations collationnées mot à mot le 2026-11-05 ; SEP « Solidarity in Social and Political Philosophy » ; Revue d'histoire des religions, 1998.*
+*Source : texte français de 1825, collationné dans l'édition *Œuvres* (Dentu, 1869, p. 99-192) transcrite par Wikisource FR — 6 citations collationnées mot à mot le 2026-11-05 et recontrôlées le 2026-11-06 (6/6) ; SEP « Solidarity in Social and Political Philosophy » ; Revue d'histoire des religions, 1998.*
+*Fact-check : 2026-11-06 (revue de la fiche après sa création) — 6/6 citations recollationnées mot à mot sur le texte intégral : les désaccords initiaux venaient des espaces insécables et des apostrophes courbes de la transcription, non du fond ; **correction d'une citation** — « parce que jusqu'à cette époque il *était* supérieur aux laïques » → « … il *a été* supérieur aux laïques », conforme à la source ; **correction de l'édition de référence** — la page Wikisource est transcrite des *Œuvres complètes* (Dentu, 1869, p. 99-192) et non de l'édition de 1825, que le pied de fiche disait à l'inverse ; confirmations — « âge d'or » et « au-devant » : 0 occurrence dans le texte collationné (statut « attribué » maintenu dans la fiche Saint-Simon) ; page de titre « 1825 », « PREMIER DIALOGUE » et épître aux Romains présents en tête du texte ; mentions « DES RELIGIONS. », « DE LA RELIGION CATHOLIQUE. » et « redevenez bons chrétiens » attestées ; reste non collationné : l'édition originale de 1825 publiée à part.*

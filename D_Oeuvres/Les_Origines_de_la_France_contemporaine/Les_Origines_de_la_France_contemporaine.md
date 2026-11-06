@@ -21,14 +21,14 @@ La méthode est affichée dès la préface : l'historien se fait **naturaliste**
 4. **Quatre forces, non une** — « la situation, les passions, les idées, les volontés de chaque groupe » : l'explication tainienne est plurielle et mesurable, là où le récit politique ne retient qu'un mobile.
 5. **Le rejet de la constitution faite d'un bloc** — un peuple peut dire la forme de gouvernement qu'il veut, « mais non celle dont il a besoin ; il ne le saura qu'à l'usage » ; la forme sociale est « déterminée par son caractère et son passé », non livrée à l'arbitrage.
 6. **Le despotisme administratif comme fait social** — la monarchie en accaparant « tous les pouvoirs » et en se chargeant « de toutes les fonctions » : l'agent n'est pas seulement un tyran, c'est un **organisateur**. C'est là que la Révolution radicalise un appareil déjà en place.
-7. **Le document comme instrument de reconstitution** — correspondances d'intendants, procès-verbaux des États généraux, cartes deonado le Comité ecclésiastique : l'historien travaille sur des vivants, « presque le contemporain des hommes dont on fait l'histoire ».
+7. **Le document comme instrument de reconstitution** — correspondances d'intendants, procès-verbaux des États généraux, les cent cartons du Comité ecclésiastique : l'historien travaille sur des vivants, « presque le contemporain des hommes dont on fait l'histoire ».
 
 ## Structure de l'œuvre
 
 Trois parties, une méthode, onze volumes (édition Hachette, que transcrit Wikisource) :
 
 - **L'Ancien Régime** (vol. 1-2) — *tome 1* : **Préface** (p. i) ; **Livre I — La structure de la société** : ch. I *Origine des privilèges* (p. 3), ch. II *Les privilèges* (p. 20), ch. III *Services locaux que doivent les privilégiés* (p. 43), ch. IV *Services généraux que doivent les privilégiés* (p. 93) — c'est là qu'est énoncée la thèse de la centralisation ; **Livre II — Les mœurs et les caractères** (p. 133) ; **Livre III — L'esprit et la doctrine** (p. 265).
-- **La Révolution** (vol. 5-8) — *la conquête jacobine* (t. 1 daté 1881), *le gouvernement révolutionnaire*, *l'anarchie*.
+- **La Révolution** (vol. 3-8) — *L'Anarchie* (vol. 3-4 ; t. 3 daté 1878), *La Conquête jacobine* (vol. 5-6 ; t. 5 daté 1881), *Le Gouvernement révolutionnaire* (vol. 7-8 ; t. 7 daté 1883).
 - **Le Régime moderne** (vol. 9-11, 1890-1894) — **inachevée** : le premier volume s'ouvre sur *Napoléon Bonaparte* ; Taine meurt avant d'avoir terminé la partie.
 
 ## Citations marquantes
@@ -43,7 +43,7 @@ Trois parties, une méthode, onze volumes (édition Hachette, que transcrit Wiki
 
 > « La forme sociale et politique dans laquelle un peuple peut entrer et rester n'est pas livrée à son arbitraire, mais déterminée par son caractère et son passé. » — *Les Origines*, t. 1, **Préface**. **Statut : collationnée.**
 
-> « Car ce n'est point la Révolution, c'est la monarchie qui a implanté en France la centralisation administrative. » — *Les Origines*, **L'Ancien Régime**, livre I, ch. IV (« Services généraux que doivent les privilégiés », p. 93 sqq.). **Statut : collationnée** (recontrôlée le 2026-11-05 ; déjà collationnée le 2026-10-31, « administrative » rétabli).
+> « Car ce n'est point la Révolution, c'est la monarchie qui a implanté en France la centralisation administrative. » — *Les Origines*, **L'Ancien Régime**, livre I, ch. IV (« Services généraux que doivent les privilégiés »), § V « Le roi », **p. 121**. **Statut : collationnée** (recontrôlée le 2026-11-06 ; collationnée le 2026-10-31 puis le 2026-11-05, « administrative » rétabli ; pagination précisée le 2026-11-06).
 
 ## Postérité
 
@@ -78,8 +78,8 @@ Trois parties, une méthode, onze volumes (édition Hachette, que transcrit Wiki
 
 ## Sources et éditions
 
-- **Source primaire** : *Les Origines de la France contemporaine*, t. 1, *L'Ancien Régime* (1875) — Préface et livre I, collation mot à mot le 2026-11-05 sur `fr.wikisource.org/wiki/Les_Origines_de_la_France_contemporaine` (121 sous-pages transcrites ; édition Hachette, 24e éd. 1904 pour les volumes 5 et 9, 27e éd. 1909 pour le tome 1).
-- **Édition de référence** : Librairie Hachette, **onze volumes** (1904-1909) ; chaque volume y porte la date de sa publication d'origine (vol. 1 : 1875 ; vol. 5 : 1881 ; vol. 9 : 1890-1893).
+- **Source primaire** : *Les Origines de la France contemporaine*, t. 1, *L'Ancien Régime* (1875) — Préface et livre I, collation mot à mot le 2026-11-05, recontrôlée le 2026-11-06, sur `fr.wikisource.org/wiki/Les_Origines_de_la_France_contemporaine` (121 sous-pages transcrites ; réimpressions Hachette effectivement consultées : 27e éd. 1909-1910 pour les t. 1-2, 26e éd. 1909-1910 pour les t. 3-4, 24e éd. 1904 pour les t. 5-11).
+- **Édition de référence** : Librairie Hachette, **onze volumes** ; chaque volume porte la date de sa publication d'origine (vol. 1 : 1875 ; vol. 3 : 1878 ; vol. 5 : 1881 ; vol. 7 : 1883 ; vol. 9-11 : 1890-1893, le t. 11 publié après la mort de Taine en 1894). Cartographie relevée sur les pages de titre de l'édition : t. 1-2 *L'Ancien Régime* · t. 3-4 *La Révolution, l'anarchie* · t. 5-6 *La Révolution, la conquête jacobine* · t. 7-8 *La Révolution, le gouvernement révolutionnaire* · t. 9-11 *Le régime moderne*.
 - **Sources de contexte** : Académie française ; Britannica ; SEP « History » et « Race » ; Persée (Zola, Flaubert) ; Centre Flaubert.
 
 ## Voir aussi
@@ -91,3 +91,4 @@ Trois parties, une méthode, onze volumes (édition Hachette, que transcrit Wiki
 ---
 *Créée le : 2026-11-05 (Série S1 — couverture œuvre ↔ penseur, lot 3/10)*
 *Source : texte français de 1875 (Wikisource FR, « Les Origines de la France contemporaine », t. 1) — 6 citations collationnées mot à mot le 2026-11-05 ; Académie française ; Britannica ; SEP.*
+*Fact-check : 2026-11-06 (revue de la fiche après sa création) — 6/6 citations recollationnées mot à mot sur les sous-pages du t. 1 : le désaccord initial venait du marqueur de note `[25]` placé après « administrative », non du texte ; correction d'un **texte corrompu** (« cartes deonado le Comité ecclésiastique » → « les cent cartons du Comité ecclésiastique », source : Préface, 1875) ; correction de la structure des parties (La Révolution = vol. 3-8 et non 5-8 : *L'Anarchie* t. 3-4, *La Conquête jacobine* t. 5-6, *Le Gouvernement révolutionnaire* t. 7-8 — dates relevées sur les pages de titre de l'édition Hachette) ; pagination de la thèse de centralisation précisée (ch. IV, § V « Le roi », p. 121 : le marqueur de page immédiatement précédent la phrase est bien « 121 ») ; reste au statut rapporté : la formule des « crocodiles » (texte non ouvert) et la date de publication du t. 11 (1894, après la mort de Taine le 5 mars 1893).*

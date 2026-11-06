@@ -3,6 +3,27 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-06** — **Revue de véracité du lot du 05-11 : 5 défauts corrigés, 12/12 citations collationnées.**
+> Les deux fiches d'œuvres créées le 05-11 (`b5f7fff` Saint-Simon, `2c30155` Taine) ont été
+> recollationnées sur les textes primaires (Wikisource FR) : **6/6 citations pour chacune**,
+> 12/12 au total — les désaccords apparents venaient des espaces insécables et des apostrophes
+> courbes de la transcription, puis du marqueur de note `[25]`, non du texte. Corrections :
+> (1) `D_Oeuvres/Les_Origines_de_la_France_contemporaine/` — **texte corrompu** « cartes
+> deonado le Comité ecclésiastique » → « les cent cartons du Comité ecclésiastique » (Préface,
+> 1875) ; (2) structure des parties : La Révolution = **vol. 3-8** et non 5-8 (*L'Anarchie*
+> t. 3-4, *La Conquête jacobine* t. 5-6, *Le Gouvernement révolutionnaire* t. 7-8 — dates relevées
+> sur les pages de titre de l'édition Hachette) ; (3) pagination de la thèse de centralisation
+> précisée (ch. IV, § V « Le roi », **p. 121**) ; (4) `C_Philosophes/Taine.md` — « Six volumes »
+> → **onze volumes** (catalogue Hachette : « index général des onze volumes », 1914) ;
+> (5) `D_Oeuvres/Nouveau_Christianisme/` — **édition de référence inversée** : le texte collationné
+> est celui des *Œuvres complètes* (Dentu, 1869, p. 99-192), et non l'édition de 1825 ; citation
+> 6 corrigée (« il **a été** supérieur aux laïques »). Deux compléments de sourçage :
+> `C_Philosophes/Saint_Simon.md` — formulation **attestée** de la formule « âge d'or » (épigraphe
+> du *Producteur* ; rapporté, le journal n'ayant pas été ouvert) ; `C_Philosophes/Nietzsche.md` —
+> la critique de Taine est désormais sourcée (*Généalogie de la morale* II §12 ; *Humanities*
+> 5/3, 2016). **Mesures** : `verify_links` 407 fichiers / 7 216 liens / 0 cassé / 0 fuite ;
+> `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ; `artifact_check` 0 ;
+> `build_index --check` à jour. Détail : [PLAN](./PLAN) §19.
 > Dernière mise à jour : **2026-11-05** — **Série S1 : 5/12 fiches d'œuvres créées, couverture 48 % → 51 %.**
 > `88a78fe` **Berkeley, *Principes de la connaissance humaine*** (1710, 74 l.) — 5 citations
 > collationnées sur le texte anglais (Project Gutenberg PG 4723) : §3, §6, §23, §27, §51 ;

@@ -1,16 +1,45 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-05** — état remesuré sur disque,
-> dette de fusion réparée, citations des 5 fiches relues collationnées quand le texte était
-> atteignable. État à jour : sections « ▶ Reprise » ci-dessous ; les sections datées de septembre
-> sont conservées comme archive.
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — revue de véracité du lot
+> du 05-11 : 12 citations recollationnées sur les textes primaires, 5 défauts corrigés, 2
+> compléments de sourçage. État à jour : sections « ▶ Reprise » ci-dessous ; les sections datées
+> de septembre sont conservées comme archive.
 > Résumé : la « dette de revue » annoncée en octobre **n'était pas celle du disque** (les 5
 > fiches portaient déjà un `Fact-check : 2026-09-23`) ; c'est la **fusion `5ce4129`** qui avait
 > réinjecté 88 sections de septembre dans 37 fiches, dont 4 **contredisant la revue** — réparées
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-06 (revue de véracité du lot du 05-11)
+
+- **Ce qui a été fait** : les deux fiches d'œuvres créées le 05-11 (`b5f7fff` Saint-Simon,
+  `2c30155` Taine) ont été **recollationnées mot à mot** sur les textes primaires (Wikisource FR),
+  et leurs affirmations de structure, de pagination et d'édition remesurées sur les **pages de
+  titre** de l'édition Hachette. Résultat : **12/12 citations verbales** (6/6 par fiche).
+- **5 défauts corrigés** : (1) texte corrompu « cartes deonado le Comité ecclésiastique » → « les
+  cent cartons du Comité ecclésiastique » ; (2) structure des parties — La Révolution = **vol. 3-8**
+  et non 5-8 ; (3) pagination de la thèse de centralisation = ch. IV, § V « Le roi », **p. 121** ;
+  (4) `C_Philosophes/Taine.md` — « Six volumes » → **onze volumes** ; (5) `Nouveau Christianisme` —
+  **édition de référence inversée** (le texte collationné est celui des *Œuvres*, Dentu 1869,
+  p. 99-192, et non l'édition de 1825) + citation 6 corrigée (« il **a été** supérieur »).
+- **2 compléments de sourçage** : `Saint_Simon.md` — formulation **attestée** de la formule
+  « âge d'or » (épigraphe du *Producteur*, statut « rapporté ») ; `Nietzsche.md` — la critique de
+  Taine est désormais sourcée (règle 5 : pas de relation d'influence sans source).
+- **Nouveau réflexe** : la création d'une fiche d'œuvre **impose de relire la fiche d'auteur
+  liée** — c'est là que « Six volumes » dormait depuis septembre, en contradiction avec les
+  « onze volumes » de la fiche d'œuvre. Détail et pièges : `PLAN.md` §19, `VERIFICATION.md`
+  (« Pièges connus »).
+- **Garde-fous** : `verify_links` 407 fichiers / 7 216 liens / 0 cassé / 0 fuite ;
+  `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ; `artifact_check` 0 ;
+  `build_index --check` à jour.
+- ⚠️ **worktrees périmés du 05-11** : `feat-auto-20261105-0699abac` et
+  `feat-auto-20261105-0d50bb03` sont restés sur le disque alors que la convention votée le 05-11
+  (`78cf08f`) impose le retrait du worktree **et** la suppression de la branche mergée.
+- ⚠️ **session concurrente** : le worktree principal `/Users/jeanchri/Philo` portait des
+  modifications non commitées (lot Spencer) pendant cette revue — les commits de cette session
+  ne touchent pas ces fichiers, la fusion en fast-forward a donc pu se faire sans les concerner.
 
 ## ▶ Reprise — 2026-11-05 (état git synchronisé, remesuré sur disque)
 
