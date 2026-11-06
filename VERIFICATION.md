@@ -136,6 +136,21 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   mais 42 fichiers le font. Le parseur tolère les deux (`split('|')[0]` puis `rstrip('\\')`).
   **Suivre la convention dominante du fichier édité** — sinon l'ancre de remplacement échoue sur
   un caractère invisible.
+- **Une citation exacte peut être mal localisée** (2026-11-06, 3ᵉ session). Sur *First Principles*,
+  2 citations sur 3 portaient la bonne phrase mais la **mauvaise localisation** : annoncées
+  « Part. II, ch. II, § 42/43 », elles sont en réalité en **ch. I, § 40** et **ch. I, § 41** —
+  la colonne « Part. II » avait été recopiée sans être recomptée. Une collation « mot à mot »
+  ne vérifie que le **texte** : la **référence** (partie, chapitre, §, page) doit être **relevée
+  séparément** sur le texte, en comptant les marqueurs, pas recopiée d'une autre fiche.
+- **Une citation en majuscule ne se retrouve pas en minuscule** (2026-11-06). « the phenomena »
+  (fiche) contre « The phenomena » (source) : **0 occurrence** de la forme de la fiche. La
+  recherche de fragments doit être faite sur le texte **tel quel**, et le fragment cité doit
+  commencer au début réel de la phrase.
+- **Un garde-fou mécanique ne voit pas une formule inventée** (2026-11-06). La porte de qualité
+  (`scripts/quality_gate.py`) ferme la porte sur un lien cassé, un `INDEX.md` périmé ou une
+  localisation impossible à automatiser — pas sur une formule fausse ni sur une paternité
+  douteuse. **Les garde-fous garantissent la forme, pas la véracité** : le contrôle humain
+  reste requis, et c'est lui qui a trouvé les 3 défauts du lot Spencer.
 
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 

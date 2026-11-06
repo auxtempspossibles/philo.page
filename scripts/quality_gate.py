@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""
+Porte de qualité du coffre Philo — un seul commande, tous les garde-fous.
+
+Jusqu'ici les garde-fous se lançaient à la main, un par un, et rien n'empêchait de
+pousser avec un lien cassé ou un INDEX périmé. Ce script les enchaîne dans un ordre
+fixe et sort en code ≠ 0 dès qu'un seul échoue : c'est le point d'entrée unique,
+en local comme en intégration continue (`.github/workflows/quality.yml`).
+
+Portes (toutes doivent être au vert) :
+  1. verify_links.py                 0 lien cassé, 0 fuite wiki/
+  2. verify_links.py --bidirectional  0 retour hub → penseur manquant
+  3. depth_metrics.py                0 fiche sous son seuil de profondeur
+  4. citation_check.py               0 erreur ET 0 avertissement
+  5. artifact_check.py               0 artefact (caractère non latin, mot soudé…)
+  6. build_index.py --check          INDEX.md à jour
+
+Puis, en information (ne fait PAS échouer la porte) :
+  7. coverage_report.py              couverture structurelle du coffre
+
+Usage :
+  python3 scripts/quality_gate.py [--verbose]
+
+Code de sortie : 0 si toutes les portes passent, 1 sinon.
+"""
+import os
+import re
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPTS = os.path.join(ROOT, "scripts")
+
+
+def run(script, args=()):
+    """Lance un script du coffre et rend (code, sortie)."""
+    proc = subprocess.run(
+        [sys.executable, os.path.join(SCRIPTS, script), *args],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    return proc.returncode, proc.stdout + proc.stderr
+
+
+def number(text, pattern, default=None):
+    """Premier entier trouvé dans `text` pour `pattern` (None si absent)."""
+    m = re.search(pattern, text)
+    return int(m.group(1)) if m else default
+
+
+def porte_liens(out):
+    if "LIENS CASSÉS : AUCUN" not in out:
+        return False, "lien(s) cassé(s)"
+    if "FUITES wiki/ : AUCUNE" not in out:
+        return False, "fuite wiki/"
+    return True, "0 cassé / 0 fuite"
+
+
+def porte_bidirectionnel(out):
+    if "OK ✓" in out.split("BIDIRECTIONNALITÉ")[-1]:
+        return True, "0 retour manquant"
+    n = number(out, r"(\d+)\s+manquante")
+    return False, f"{n if n is not None else '?'} retour(s) manquant(s)"
+
+
+def porte_profondeur(out):
+    n = number(out, r"TOTAL sous seuil:\s*(\d+)")
+    if n is None:
+        return False, "sortie illisible"
+    return (n == 0), f"{n} sous seuil"
+
+
+def porte_citations(out):
+    err = number(out, r"Erreurs\s*:\s*(\d+)", 0)
+    warn = number(out, r"Avertissements\s*:\s*(\d+)", 0)
+    if err:
+        return False, f"{err} erreur(s)"
+    if warn:
+        return False, f"{warn} avertissement(s)"
+    return True, "0 erreur / 0 avertissement"
+
+
+def porte_artefacts(out):
+    n = number(out, r"Erreurs\s*:\s*(\d+)")
+    if n is None:
+        return False, "sortie illisible"
+    return (n == 0), f"{n} erreur(s)"
+
+
+def porte_index(out):
+    if "est à jour" in out:
+        return True, "à jour"
+    return False, "périmé — lancer build_index.py"
+
+
+def porte_couverture(out):
+    """Information : ne fait pas échouer la porte."""
+    m = re.search(r"Couverture œuvre\s*↔\s*penseur\s*:\s*(\d+)/(\d+)\s*\((\d+)\s*%\)", out)
+    if not m:
+        return "non mesurée"
+    return f"{m.group(1)}/{m.group(2)} ({m.group(3)} %)"
+
+
+PORTES = [
+    ("Liens (cassés / fuites wiki/)", ("verify_links.py", ()), porte_liens),
+    ("Retours hub → penseur", ("verify_links.py", ("--bidirectional",)), porte_bidirectionnel),
+    ("Profondeur des fiches", ("depth_metrics.py", ()), porte_profondeur),
+    ("Citations", ("citation_check.py", ()), porte_citations),
+    ("Artefacts de texte", ("artifact_check.py", ()), porte_artefacts),
+    ("Index (INDEX.md)", ("build_index.py", ("--check",)), porte_index),
+]
+
+INFORMATIONS = [
+    ("Couverture structurelle", ("coverage_report.py", ()), porte_couverture),
+]
+
+
+def main(argv):
+    verbose = "--verbose" in argv
+    echecs = []
+    lignes = []
+
+    print("=" * 78)
+    print("PORTE DE QUALITÉ — coffre Philo")
+    print("=" * 78)
+
+    for nom, (script, args), verificateur in PORTES:
+        code, out = run(script, args)
+        ok, mesure = verificateur(out)
+        # Le code de retour du script prime : une porte peut être verte à l'écran
+        # alors que le script a rendu 1 (erreur non consignée dans son résumé).
+        if code != 0 and ok:
+            ok, mesure = False, f"code de retour {code}"
+        marque = "OK  " if ok else "ÉCHEC"
+        print(f"  [{marque}] {nom:38s} {mesure}")
+        lignes.append((nom, ok, mesure, out))
+        if not ok:
+            echecs.append(nom)
+        if verbose:
+            for l in out.splitlines():
+                print(f"         | {l}")
+
+    print("-" * 78)
+    for nom, (script, args), verificateur in INFORMATIONS:
+        code, out = run(script, args)
+        print(f"  [INFO] {nom:38s} {verificateur(out)}")
+    print("-" * 78)
+
+    if echecs:
+        print(f"✗ PORTE FERMÉE — {len(echecs)} contrôle(s) en échec : {', '.join(echecs)}")
+        print("  Aucun push ne doit être fait tant que la porte est fermée.")
+        return 1
+
+    print("✓ PORTE OUVERTE — tous les garde-fous sont au vert.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

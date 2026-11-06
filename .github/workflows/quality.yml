@@ -1,0 +1,39 @@
+name: Qualité du coffre
+
+# La porte de qualité est le filet de sécurité du coffre : elle rejoue à chaque
+# push et à chaque PR les garde-fous du dépôt (liens, retours hub → penseur,
+# profondeur, citations, artefacts, index). Un push qui les casse est refusé.
+# Historique : ces contrôles n'étaient lancés qu'à la main — voir
+# `scripts/quality_gate.py` et `PLAN.md` §21.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qualite-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  porte-de-qualite:
+    name: Porte de qualité
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le coffre
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Garde-fous (liens · profondeur · citations · artefacts · index)
+        run: python3 scripts/quality_gate.py
+
+      - name: Rapport de couverture (information)
+        run: python3 scripts/coverage_report.py >> "$GITHUB_STEP_SUMMARY"

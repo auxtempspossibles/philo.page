@@ -3,6 +3,29 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-06 (3ᵉ session)** — **Lot Spencer soldé + porte de qualité automatisée.**
+> Le seul travail resté non commité — le brouillon du lot Spencer du 05-11
+> (`D_Oeuvres/First_Principles_Spencer/`) — a été repris, collationné mot à mot sur le texte
+> primaire (Gutenberg PG 55046, 1 077 038 o) et commité (`b064418`) : **89 l.**, **6 citations
+> collationnées** (5 dans le texte, chacune **une seule fois** ; 1 rapportée via la SEP) ;
+> la section « Structure de l'œuvre », restée en points de suspension, est reconstruite d'après
+> la table des matières de l'édition 1863 (Partie I : 5 chapitres ; Partie II : 17 chapitres).
+> **3 défauts corrigés** : (1) **localisations fausses** — 2 citations sur 3 étaient attribuées à
+> « Part. II, ch. II » alors qu'elles sont en **ch. I, § 41** et **ch. I, § 40** ; (2) **majuscule
+> abaissée** — « the phenomena » là où le texte porte « The phenomena » ; (3) section « Structure »
+> jamais rédigée. **Postérité corrigée** : la paternité de « survival of the fittest » est celle
+> de **Spencer**, non de Darwin (SEP) ; les 2 mentions de « Spencer » dans l'*Origine des espèces*
+> de 1859 désignent **Lord Spencer** (élevage bovin) — vérifié sur le texte de la 1re édition
+> (PG 1228). Réciprocité : `C_Philosophes/Karl_Marx.md` pointe désormais vers l'œuvre.
+> **Porte de qualité** : `scripts/quality_gate.py` — un seul point d'entrée qui enchaîne les
+> 6 garde-fous et sort en code ≠ 0 dès qu'un seul échoue (testé en négatif) ;
+> `.github/workflows/quality.yml` la rejoue à **chaque push sur `main` et à chaque PR**.
+> Le README porte le badge et ses compteurs périmés ont été remis à jour (144→145 penseurs,
+> 75→87 œuvres, 101→102 concepts, 391→410 fichiers, 6 096→7 293 liens).
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 410 fichiers /
+> 7 293 liens / 0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check`
+> 0/0 ; `artifact_check` 0 ; `build_index --check` à jour ; couverture œuvre ↔ penseur
+> **87/161 (54 %)**. Détail : [PLAN](./PLAN) §21.
 > Dernière mise à jour : **2026-11-06 (2ᵉ session)** — **Fiche John Dewey créée (penseur + œuvre) ; couverture œuvre ↔ penseur 51 % → 54 %.**
 > John Dewey (1859-1952) était **absent du coffre** : 12 mentions de son nom y traînaient, dont 2
 > désignant l'**homonyme** Melvil Dewey (classification décimale, 1876) — exclues et signalées.

@@ -1,18 +1,50 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — 2ᵉ session : **fiche
-> John Dewey créée** (penseur + œuvre *Democracy and Education*, **13 citations collationnées**),
-> couverture œuvre ↔ penseur 51 % → 54 %. Avant cela, revue de véracité du lot du 05-11 :
-> 12 citations recollationnées sur les textes primaires, 5 défauts corrigés, 2
-> compléments de sourçage. État à jour : sections « ▶ Reprise » ci-dessous ; les sections datées
-> de septembre sont conservées comme archive.
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — 3ᵉ session : **lot Spencer
+> soldé** (brouillon du 05-11 collationné, 3 défauts corrigés) et **porte de qualité automatisée**
+> (`scripts/quality_gate.py` + CI GitHub Actions : les garde-fous sont rejoués à chaque push).
+> Avant cela, 2ᵉ session : **fiche John Dewey créée** (penseur + œuvre *Democracy and Education*,
+> **13 citations collationnées**), couverture œuvre ↔ penseur 51 % → 54 %. Avant cela, revue de
+> véracité du lot du 05-11 : 12 citations recollationnées sur les textes primaires, 5 défauts
+> corrigés, 2 compléments de sourçage. État à jour : sections « ▶ Reprise » ci-dessous ; les
+> sections datées de septembre sont conservées comme archive.
 > Résumé : la « dette de revue » annoncée en octobre **n'était pas celle du disque** (les 5
 > fiches portaient déjà un `Fact-check : 2026-09-23`) ; c'est la **fusion `5ce4129`** qui avait
 > réinjecté 88 sections de septembre dans 37 fiches, dont 4 **contredisant la revue** — réparées
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-06 (3ᵉ session — lot Spencer soldé, porte de qualité)
+
+- **Ce qui a été fait** : le seul travail resté non commité — le brouillon du lot Spencer du
+  05-11 (`D_Oeuvres/First_Principles_Spencer/`) — a été repris, collationné mot à mot sur le
+  texte primaire (Gutenberg PG 55046, 1 077 038 o) et commité (`b064418`) : **89 l.**,
+  **6 citations collationnées** (5 dans le texte, chacune **une seule fois** ; 1 rapportée via
+  la SEP). La section « Structure de l'œuvre », restée en points de suspension, est reconstruite
+  d'après la table des matières de l'édition 1863 (Partie I : 5 chapitres ; Partie II : 17).
+- **3 défauts corrigés** : (1) **localisations fausses** — 2 citations sur 3 étaient attribuées à
+  « Part. II, ch. II » alors qu'elles sont en **ch. I, § 41** et **ch. I, § 40** ; (2) **majuscule
+  abaissée** — « the phenomena » là où le texte porte « The phenomena » ; (3) la section
+  « Structure », jamais rédigée.
+- **Postérité corrigée** : la paternité de « survival of the fittest » est celle de **Spencer**,
+  non de Darwin (SEP) ; et les 2 mentions de « Spencer » dans l'*Origine des espèces* de 1859
+  désignent **Lord Spencer** (élevage bovin) — vérifié sur le texte de la 1re édition (PG 1228).
+- **Réciprocité** : `C_Philosophes/Karl_Marx.md` pointe désormais vers l'œuvre — la règle
+  « hub → penseur ⇒ retour exigé » l'imposait.
+- **Porte de qualité** : `scripts/quality_gate.py` — un seul point d'entrée qui enchaîne les
+  6 garde-fous et sort en code ≠ 0 dès qu'un seul échoue (testé en négatif : un lien cassé
+  ferme 4 portes, code 1) ; `.github/workflows/quality.yml` la rejoue à **chaque push sur
+  `main` et à chaque PR**. Le README porte le badge, et ses compteurs périmés ont été remis à
+  jour (144→145 penseurs, 75→87 œuvres, 101→102 concepts, 391→410 fichiers, 6 096→7 293 liens).
+- **Ce que la porte ne garantit pas** : la **véracité des faits**. Un garde-fou mécanique voit
+  un lien cassé, pas une formule inventée ni une localisation fausse : le contrôle humain reste
+  nécessaire (cf. `VERIFICATION.md`).
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 410 fichiers /
+  7 293 liens / 0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ;
+  `citation_check` 0/0 ; `artifact_check` 0 ; `build_index --check` à jour ; couverture
+  œuvre ↔ penseur **87/161 (54 %)**.
 
 ## ▶ Reprise — 2026-11-06 (2ᵉ session — création de la fiche John Dewey)
 
@@ -181,12 +213,20 @@ logiciel : les « livrables » sont des fiches Markdown **reliées entre elles**
 ## Commandes utiles
 
 ```bash
+python3 scripts/quality_gate.py                      # PORTE DE QUALITÉ — tout en un (code 0/1)
 python3 scripts/verify_links.py                      # liens cassés + fuites wiki/
 python3 scripts/verify_links.py --bidirectional      # retours manquants côté hubs
 python3 scripts/verify_links.py --bidirectional D_Oeuvres   # périmètre restreint
 python3 scripts/rank_philosophes.py --max-lines 100  # file d'attente (centralité × taille)
 wc -l C_Philosophes/<Fiche>.md                       # taille d'une fiche
 ```
+
+> **La porte de qualité est le point d'entrée unique depuis le 2026-11-06.** Elle enchaîne
+> `verify_links`, `--bidirectional`, `depth_metrics`, `citation_check`, `artifact_check` et
+> `build_index --check`, et sort en code ≠ 0 dès qu'un seul échoue. **Elle est rejouée à
+> chaque push sur `main` et à chaque PR** par `.github/workflows/quality.yml` : un push qui
+> casse un garde-fou est refusé. Lancer `python3 scripts/quality_gate.py` **avant** de
+> committer, ne pas se contenter des scripts pris isolément.
 
 ## Règles non négociables
 

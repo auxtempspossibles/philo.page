@@ -1,8 +1,10 @@
 # Philo — Arborescence
 
+[![Porte de qualité](https://github.com/soloofboom/Philo/actions/workflows/quality.yml/badge.svg)](https://github.com/soloofboom/Philo/actions/workflows/quality.yml)
+
 > **Point d'entrée** : la table des matières complète du coffre est dans
 > [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 11 disciplines,
-> 144 fiches de penseur, 75 œuvres et 101 concepts, tous liens vérifiés.
+> 145 fiches de penseur, 87 œuvres et 102 concepts, tous liens vérifiés.
 > `INDEX.md` est **généré** par [`scripts/build_index.py`](./scripts/build_index.py) :
 > après toute création de fiche, relancer `python3 scripts/build_index.py`.
 
@@ -81,8 +83,17 @@ Chaque dossier peut contenir :
 | [`scripts/build_index.py`](./scripts/build_index.py) | **Index** : génère `INDEX.md`, la table des matières du coffre (7 périodes, 8 traditions, 11 disciplines, penseurs, œuvres, concepts) ; `--check` vérifie que l'index est à jour |
 | [`scripts/citation_check.py`](./scripts/citation_check.py) | Discipline des citations : bloc sans attribution, source vide, URL non-HTTPS, citation en prose. |
 | [`scripts/artifact_check.py`](./scripts/artifact_check.py) | Artefacts de génération : fragments non latins, jointures `mot.mot`, gras impairs, tableaux à colonnes variables, tics de rédaction. |
+| [`scripts/quality_gate.py`](./scripts/quality_gate.py) | **Porte de qualité** : enchaîne tous les garde-fous ci-dessus et sort en code ≠ 0 dès qu'un seul échoue. C'est le point d'entrée unique — en local et en CI (`.github/workflows/quality.yml`). |
 
-**Vérification systématique** :
+**Vérification systématique** — une seule commande suffit désormais :
+
+```bash
+python3 scripts/quality_gate.py                                     # « PORTE OUVERTE » (code 0) ou « PORTE FERMÉE » (code 1)
+```
+
+Elle rejoue dans l'ordre : `verify_links.py`, `verify_links.py --bidirectional`,
+`depth_metrics.py`, `citation_check.py`, `artifact_check.py`, `build_index.py --check`,
+puis `coverage_report.py` en information. Le détail, contrôle par contrôle :
 
 ```bash
 python3 scripts/verify_links.py                                   # « LIENS CASSÉS : AUCUN ✓ »
@@ -93,60 +104,63 @@ python3 scripts/artifact_check.py                                 # « OK ✓ �
 python3 scripts/coverage_report.py --strict                       # budget de structure respecté ?
 ```
 
+> **La porte est automatique depuis le 2026-11-06** : `.github/workflows/quality.yml`
+> rejoue `scripts/quality_gate.py` à chaque push sur `main` et à chaque PR. Un push
+> qui casse un garde-fou est refusé — l'état propre ne dépend plus de la mémoire
+> de l'agent qui écrit. Le badge en tête de fichier montre l'état du dernier run.
+
 ⚠️ Le script **accepte deux syntaxes de liens** (`[[X|…]]` depuis la racine **et** `[[../../X|…]]`
 relatif) : il ne peut donc pas garantir qu'un lien soit vivant dans le graphe Obsidian. Voir `PLAN.md` §3.
 
-## État de qualité (checklist A7 — publiée le 2026-10-20)
+## État de qualité (remesuré le 2026-11-06)
 
-Les compteurs ci-dessous sont **vérifiés sur disque** (scriptes du dépôt, série R1→R7).
-Pour les recontrôler :
+Les compteurs ci-dessous sont **vérifiés sur disque**, en une seule commande :
 
 ```bash
-python3 scripts/verify_links.py --bidirectional   # 0 cassé, 0 fuite, 1 asymétrie voulue
-python3 scripts/depth_metrics.py                   # TOTAL sous seuil : 0
-python3 scripts/citation_check.py                  # 0 erreur, 0 avertissement
-python3 scripts/artifact_check.py                  # 0 artefact
-python3 scripts/coverage_report.py                 # budget de structure
-python3 scripts/build_index.py --check             # INDEX.md à jour
+python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tous les garde-fous
 ```
 
 | Critère | État vérifié |
 |---|---|
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 391 fichiers, **6 096 liens**, 0 cassé |
-| Bidirectionnalité des hubs | ✅ 1 manquante : `Shankara→Plotin` (asymétrie voulue) |
+| Porte de qualité | ✅ **ouverte** — `scripts/quality_gate.py`, rejouée à chaque push et à chaque PR par `.github/workflows/quality.yml` |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 410 fichiers, **7 293 liens**, 0 cassé |
+| Bidirectionnalité des hubs | ✅ **0** retour manquant |
 | Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
 | `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
 | `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
-| Couverture concept ↔ œuvre | ✅ **101 / 101 (100 %)** |
-| Forces faibles (≤ 2 liens entrants) | ✅ **0** |
+| `build_index.py --check` | ✅ `INDEX.md` à jour — **679 lignes**, **généré** par `scripts/build_index.py` |
+| Couverture œuvre ↔ penseur | **87 / 161 (54 %)** — 74 penseurs sans œuvre liée |
+| Couverture concept ↔ œuvre | ✅ **102 / 102 (100 %)** |
+| Forces faibles (≤ 2 liens entrants) | ⚠️ **5** œuvres à 1 seul lien entrant (câblées depuis leur auteur) |
 | Orphelins (0 lien entrant) | ✅ **0** |
 | Penseurs invisibles dans l 'index | ✅ **0** |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
-| Table des matières | ✅ `INDEX.md` — 663 lignes, **généré** par `scripts/build_index.py` |
-| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **144** fiches de penseur (137 + 7 auteurs contemporains) · **75** œuvres · **101** concepts |
+| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **145** fiches de penseur (138 + 7 auteurs contemporains) · **87** œuvres · **102** concepts |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
 | Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
 | Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |
 
 > La dette de profondeur est soldée (série P1→P21), la dette de structure l 'est aussi
 > (série Q1→Q4 pour la couche œuvres, série R1→R7 pour l 'ossature complète).
-> **Reste ouvert** : 91 fiches de penseur sur 159 n 'ont aucune œuvre liée — c 'est un
+> **Reste ouvert** : 74 fiches de penseur sur 161 n 'ont aucune œuvre liée — c 'est un
 > arbitrage de priorisation (la série R a traité les 25 penseurs les plus cites), et non
-> une dette bloquante ; la suite possible est une série S1→S5 sur les rangs 26 à 60.
-> Détail : [PLAN](./PLAN) §15-§18 et [GOAL](./GOAL).
+> une dette bloquante ; la suite possible est la série S1 sur les rangs 26 à 60.
+> Détail : [PLAN](./PLAN) §15-§21 et [GOAL](./GOAL).
 
 
 ## ✅ Checklist A7 — Validation publique
 
 > **Objectif** : remonter tous les items en vert avant de déclarer « à jour » le corpus.
+> Les seuils en pourcentage sont **remesurés** le 2026-11-06 (les deux lignes sans
+> pourcentage sont désormais contrôlées en continu par la porte de qualité).
 
-- [ ] 100 % des penseurs fondamentaux ≥ 85 lignes
-- [ ] 90 % des concepts centraux ≥ 40 lignes
-- [ ] 90 % des œuvres fondamentales ≥ 70 lignes
-- [ ] `verify_links.py` : **0 lien cassé**, 0 fuite `wiki/`
-- [ ] Bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue)
-- [ ] `citation_check.py` : **0 erreur, 0 avertissement**
-- [ ] `artifact_check.py` : **0 artefact**
+- [ ] 100 % des penseurs fondamentaux ≥ 85 lignes — ⚠️ 14 fiches de penseur sur 138 sous 85 lignes (0 sous le seuil de `depth_metrics`) ; item non validé, la sélection des « fondamentaux » n'est pas outillée
+- [x] 90 % des concepts centraux ≥ 40 lignes — ✅ **91 %** (93 sur 102)
+- [x] 90 % des œuvres fondamentales ≥ 70 lignes — ✅ **99 %** (86 sur 87)
+- [x] `verify_links.py` : **0 lien cassé**, 0 fuite `wiki/`
+- [x] Bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) — ✅ **0** retour manquant
+- [x] `citation_check.py` : **0 erreur, 0 avertissement**
+- [x] `artifact_check.py` : **0 artefact**
 
 ---
 *Créée le : 2026-10-20 (A7)*
