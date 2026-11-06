@@ -158,6 +158,15 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   ce type (`Seneque`, `Epictete`, `Marc_Aurele`). **Vérifier la casse des cibles**, et faire
   tourner la CI sur Linux — la 7ᵉ porte de `quality_gate.py` (« casse des liens ») rend l'écart
   visible même en local.
+- **Un éditeur qui bloque `curl` peut se lire par le navigateur** (2026-11-06). `osho.com` renvoie
+  **403** à `curl` (Cloudflare), et le proxy de lecture `r.jina.ai` bute sur le même challenge — mais
+  le **navigateur intégré** passe la vérification et accède à la **bibliothèque officielle**
+  OSHO International Foundation (`shop.osho.com`), dont les fiches produit publient des
+  **extraits intégraux** du texte. C'est une **voie de collation primaire légitime** quand le livre
+  est hors du domaine public : la bibliothèque de l'éditeur est la source, et non un extrait de
+  moteur de recherche. **Corollaire utile** : l'éditeur donne parfois le **repère de chapitre** de
+  l'extrait (ici « *Excerpts from: The Book of Secrets, Chapter 33* ») — ce qui permet une
+  localisation exacte, là où le reste du texte primaire reste inaccessible.
 - **Ne pas retirer le worktree qui est le répertoire de travail de la session** (2026-11-06). La
   convention du dépôt veut que le worktree de session soit retiré **en fin de session** — mais
   le retirer **pendant** la session supprime le répertoire de travail de l'agent : plus aucune
@@ -208,6 +217,7 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
 | `britannica.com` | 🟡 | **403** en curl direct ; le scraper `ollama`, lui, y passe |
 | `gallica.bnf.fr` | 🟡 | 200 ou **400 selon l'ark** (un ark inexistant renvoie 400 — ce n'est pas un défaut réseau) |
 | `perseus.tufts.edu` · `gutenberg.org` · `archive.org` | ✅ | 200 (23 961 / 30 438 / 1 872 o en page d'accueil) |
+| `osho.com` · `shop.osho.com` | 🟡 | **403 en `curl`** (Cloudflare) — **atteignable par le navigateur intégré**, qui passe le challenge ; la bibliothèque de l'éditeur y publie des **extraits intégraux** de plusieurs livres (voir le piège du 2026-11-06) |
 
 ### Les deux pièges qui produisent de faux « inaccessibles »
 
