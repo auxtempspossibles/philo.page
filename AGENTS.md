@@ -1,9 +1,12 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — 3ᵉ session : **lot Spencer
-> soldé** (brouillon du 05-11 collationné, 3 défauts corrigés) et **porte de qualité automatisée**
-> (`scripts/quality_gate.py` + CI GitHub Actions : les garde-fous sont rejoués à chaque push).
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — 4ᵉ session : **fiche Osho
+> créée** (guru indien du XXe, 120 l., 3 citations collationnées sur des extraits publiés par
+> l'éditeur officiel + 6 sourcées via sources secondaires, maillage de 12 hubs et 2 réciprocités).
+> Avant cela, 3ᵉ session : **lot Spencer soldé** (brouillon du 05-11 collationné, 3 défauts corrigés)
+> et **porte de qualité automatisée** (`scripts/quality_gate.py` + CI GitHub Actions : les
+> garde-fous sont rejoués à chaque push).
 > Avant cela, 2ᵉ session : **fiche John Dewey créée** (penseur + œuvre *Democracy and Education*,
 > **13 citations collationnées**), couverture œuvre ↔ penseur 51 % → 54 %. Avant cela, revue de
 > véracité du lot du 05-11 : 12 citations recollationnées sur les textes primaires, 5 défauts
@@ -15,6 +18,29 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-06 (4ᵉ session — fiche Osho)
+
+- **Ce qui a été fait** : Osho (Bhagwan Shree Rajneesh, 1931-1990) était **absent du coffre** —
+  `grep` sur tout le dépôt : **0 mention**. Création de `C_Philosophes/Osho.md` (**120 l.**),
+  avec le maillage complet exigé par la règle 2 : **10 hubs** (2 périodes, la tradition indienne,
+  2 disciplines, 5 concepts) et **2 réciprocités de penseurs** (`William_James`, `Peter_Sloterdijk`).
+- **Citations — 3 collationnées, 6 sourcées** : osho.com est derrière Cloudflare et les éditions
+  imprimées ne sont pas librement accessibles ; la voie retenue est la **bibliothèque officielle**
+  OSHO International Foundation (shop.osho.com), qui publie des **extraits intégraux** de *Freedom*
+  et de *The Book of Secrets* : collation mot à mot possible (dont le **chap. 33** de *The Book of
+  Secrets*, localisé par l'éditeur lui-même). Les 6 autres citations sont **reproduites par une
+  source secondaire**, chacune avec sa référence précise (Fox 2002, Urban 1996, Goldman 2004,
+  Osho 2004, Vedant 1982, Joshi 1982).
+- **Piège écarté** : la citation la plus frappante de la notice française (« Vous êtes coincés dans
+  la tête… ») est en **Référence nécessaire** — aucune source. Elle n'a pas été reprise.
+- **Notices divergentes signalées** : 751 (notice EN) ou 750 (notice FR) malades à The Dalles ;
+  600 ou 650 titres ; la date d'origine du texte de *Freedom* n'a pas été recoupée sur un catalogue.
+- **Ce qui reste** : Osho n'a **aucune œuvre liée** (couverture œuvre ↔ penseur 87/162, 53 %) —
+  la suite naturelle est `D_Oeuvres/Livre_des_secrets/` (Albin Michel) et `D_Oeuvres/Freedom/`.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 411 fichiers / 7 323
+  liens / 0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+  `artifact_check` 0 ; `build_index --check` à jour.
 
 ## ▶ Reprise — 2026-11-06 (3ᵉ session — lot Spencer soldé, porte de qualité)
 

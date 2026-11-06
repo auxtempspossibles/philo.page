@@ -3,6 +3,21 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-06 (4ᵉ session)** — **Fiche Osho créée (penseur) ; couverture œuvre ↔ penseur 53 %.**
+> Osho (Bhagwan Shree Rajneesh, 1931-1990) était **absent du coffre** : **0 mention** dans tout le
+> dépôt. Création de `C_Philosophes/Osho.md` (**120 l.**) avec le maillage complet exigé par la
+> règle 2 : **10 hubs** (2 périodes, la tradition indienne, 2 disciplines, 5 concepts) et
+> **2 réciprocités de penseurs** (`William_James`, `Peter_Sloterdijk`). **Citations : 3 collationnées
+> mot à mot** sur des extraits intégraux publiés par la bibliothèque officielle OSHO International
+> Foundation (shop.osho.com — dont le **chap. 33** de *The Book of Secrets*, localisé par l'éditeur),
+> et **6 reproduites par une source secondaire** avec référence précise (Fox 2002, Urban 1996,
+> Goldman 2004, Osho 2004, Vedant 1982, Joshi 1982). **Défaut écarté** : la citation la plus
+> frappante de la notice française est en « Référence nécessaire » — reprise interdite. Divergences
+> signalées (751/750 malades à The Dalles, 600/650 titres, date d'origine de *Freedom* non recoupée).
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 411 fichiers / 7 323 liens /
+> 0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+> `artifact_check` 0 ; `build_index --check` à jour ; couverture œuvre ↔ penseur **87/162 (53 %)**.
+> **Suite** : `D_Oeuvres/Livre_des_secrets/` et `D_Oeuvres/Freedom/`. Détail : [PLAN](./PLAN) §22.
 > Dernière mise à jour : **2026-11-06 (3ᵉ session)** — **Lot Spencer soldé + porte de qualité automatisée.**
 > Le seul travail resté non commité — le brouillon du lot Spencer du 05-11
 > (`D_Oeuvres/First_Principles_Spencer/`) — a été repris, collationné mot à mot sur le texte
