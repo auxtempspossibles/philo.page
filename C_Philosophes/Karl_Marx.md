@@ -77,6 +77,7 @@
 - **Influence · Rousseau** — Critique de la propriété privée et de l'inégalité dans le *Discours*.
 - **Influence · Épicure** — Dissertation de doctorat sur l'atomisme et le clinamen ; la liberté individuelle comme déclinaison du clinamen.
 - **Opposition · Proudhon** — Critique du socialisme petit-bourgeois et du crédit gratuit (*Misère de la philosophie*).
+- **Comparaison · [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|First Principles]]** (1862) → l'autre réponse victorienne au paupérisme : Spencer oppose la sélection et le non-interventionnisme, Marx la lutte des classes — mais tous deux comparent la société à un organisme.
 - **Opposition · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → l'utopie de l'association des producteurs, critiquée comme utopique (Engels, *Socialisme utopique et socialisme scientifique*, 1880) mais dont Marx conserve la thèse de l'association productive.
 - **Opposition · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'autre grande réponse du XXe à la question de l'éducation et du changement social : instruction publique et reconstruction, contre dressage et lutte de classes.
 - **Opposition · Bakounine** — Divergence sur l'État : anarchisme vs prolétariat comme agent de la transition.

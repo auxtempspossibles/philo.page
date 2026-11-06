@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 145 fiches de penseur, 86 œuvres et 102 concepts.
+> 11 disciplines, 145 fiches de penseur, 87 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 138 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
-| Œuvres (`D_Oeuvres/`) | 86 |
+| Œuvres (`D_Oeuvres/`) | 87 |
 | Concepts (`E_Concepts/`) | 102 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 138 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
-| `D_Oeuvres/` | 86 œuvres |
+| `D_Oeuvres/` | 87 œuvres |
 | `E_Concepts/` | 102 concepts |
 
 ## Les sept périodes
@@ -477,7 +477,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-86 fiches d'œuvres, classées alphabétiquement.
+87 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -512,6 +512,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|L'Éthique (*Ethica ordine geometrica demonstrata*, 1677)]] — Publiée après la mort de Spinoza en 1677, l'Éthique est écrite selon l'ordre géométrique : définitions, axiome
 - [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps (*Sein und Zeit*, 1927)]] — Publié en 1927 dans le Jahrbuch für Philosophie und phänomenologische Forschung de Husserl, Sein und Zeit est 
 - [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant (Sartre, 1943)]] — Publié en 1943, sous l'Occupation, L'Être et le Néant. Phénoménologie d'un essai ontologique
+- [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|*First Principles* (Premiers principes, 1862)]] — Publié à Londres en 1862, First Principles est le premier volume de la série A System of Philosophy …: le prol
 - [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble (*Gender Trouble: Feminism and the Subversion of Identity*, 1990)]] — L 'essai paraît en 1990, dans un contexte où le féminisme américain se heurte à la
 - [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|La Généalogie de la morale (*Zur Genealogie der Moral*, 1887)]] — Publiée en 1887, après Par-delà bien et mal (1886), la Généalogie est un texte polémique (Streitschrift) en tr
 - [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Principe de toute la science (*Grundlage der gesamten Wissenschaftslehre*, 1794)]] — L 'ouvrage est écrit en 1794, à l 'époque de la Révolution française, et

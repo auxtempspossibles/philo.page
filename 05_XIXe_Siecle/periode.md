@@ -73,7 +73,7 @@ Le positivisme est la doctrine selon laquelle la science **positive** (empirique
 | **Auguste Comte** | 1798–1857 | [C_Philosophes/Comte.md](../C_Philosophes/Comte) | Loi des trois états ; sociologie ; religion de l'Humanité |
 | **Hippolyte Taine** | 1828–1893 | [C_Philosophes/Taine.md](../C_Philosophes/Taine) | Histoire positiviste ; race-milieu-moment ; critique d'art ([[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|*Les Origines de la France contemporaine*]]) |
 | **Ernest Renan** | 1823–1892 | (cf. *Vie de Jésus*) | Science des religions ; positivisme spiritualiste |
-| **Herbert Spencer** | 1820–1903 | [C_Philosophes/Herbert_Spencer.md](../C_Philosophes/Herbert_Spencer) | Évolutionnisme philosophique ; darwinisme social |
+| **Herbert Spencer** | 1820–1903 | [C_Philosophes/Herbert_Spencer.md](../C_Philosophes/Herbert_Spencer) | Évolutionnisme philosophique ; darwinisme social ([[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|*First Principles*]]) |
 
 ### La loi des trois états (Comte)
 

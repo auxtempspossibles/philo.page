@@ -79,6 +79,7 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · évolutionnisme · libéralisme classique.
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (sociologie naissante).
+- **Œuvre centrale** → [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|First Principles]] (1862, texte vérifié)
 
 ## Concepts associés
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — le progrès comme loi naturelle d'adaptation et de complexification.
