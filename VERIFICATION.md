@@ -158,6 +158,12 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   ce type (`Seneque`, `Epictete`, `Marc_Aurele`). **Vérifier la casse des cibles**, et faire
   tourner la CI sur Linux — la 7ᵉ porte de `quality_gate.py` (« casse des liens ») rend l'écart
   visible même en local.
+- **Ne pas retirer le worktree qui est le répertoire de travail de la session** (2026-11-06). La
+  convention du dépôt veut que le worktree de session soit retiré **en fin de session** — mais
+  le retirer **pendant** la session supprime le répertoire de travail de l'agent : plus aucune
+  commande ne s'exécute (« Working directory does not exist »). Faire le retrait **en tout
+  dernier geste**, et savoir le rattraper : un `write` dans ce chemin recrée l'arborescence
+  (il crée ses parents) et rend la main.
 
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 

@@ -45,6 +45,10 @@
   7 293 liens / 0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ;
   `citation_check` 0/0 ; `artifact_check` 0 ; `build_index --check` à jour ; couverture
   œuvre ↔ penseur **87/161 (54 %)**.
+- **Dépôt nettoyé** : le worktree de session a été **retiré** (corbeille réversible, puis
+  `git worktree prune`) et sa branche mergée **supprimée** — il ne reste que `main`, à
+  `origin/main`. La CI du premier run ayant échoué sur 3 liens à la casse incorrecte, elle
+  est repassée **au vert** sur `cb330ba` après correction.
 
 ## ▶ Reprise — 2026-11-06 (2ᵉ session — création de la fiche John Dewey)
 
