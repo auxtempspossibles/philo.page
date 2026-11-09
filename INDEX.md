@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 146 fiches de penseur, 87 œuvres et 102 concepts.
+> 11 disciplines, 147 fiches de penseur, 87 œuvres et 102 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 139 |
+| Fiches de penseur (`C_Philosophes/`) | 140 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
 | Œuvres (`D_Oeuvres/`) | 87 |
 | Concepts (`E_Concepts/`) | 102 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 139 fiches de penseur |
+| `C_Philosophes/` | 140 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
 | `D_Oeuvres/` | 87 œuvres |
 | `E_Concepts/` | 102 concepts |
@@ -162,6 +162,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906, Kaunas (Kovno, Lituanie)
 - [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Rochefort-sur-Mer (Charente-Maritime) — fils d'un capitaine d'artillerie coloniale (
+- [[C_Philosophes/Nicolas_Gomez_Davila|Nicolás Gómez Dávila (dit « Don Colacho »)]] — Naissance : 18 mai 1913 à Bogotá (Colombie), dans une famille de l'élite bogotanaise ; sa mère descendait d'An
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
 - [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
 - [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
@@ -325,7 +326,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-139 fiches, classées alphabétiquement.
+140 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -414,6 +415,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Montaigne|Michel de Montaigne]] — Naissance : 28 février 1533, Château de Montaigne (Saint-Michel-de-Montaigne, Périgord, royaume de France) — a
 - [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : 18 janvier 1689, château de La Brède (près de Bordeaux, royaume de France)
 - [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
+- [[C_Philosophes/Nicolas_Gomez_Davila|Nicolás Gómez Dávila (dit « Don Colacho »)]] — Naissance : 18 mai 1913 à Bogotá (Colombie), dans une famille de l'élite bogotanaise ; sa mère descendait d'An
 - [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Naissance : 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 

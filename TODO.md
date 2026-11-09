@@ -3,6 +3,14 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-09** — **Nouvelle fiche : Nicolás Gómez Dávila (1913-1994).**
+> `42883dd` — `C_Philosophes/Nicolas_Gomez_Davila.md` (113 l.) : biographie recoupée sur
+> Wikipédia (en/es/fr), Picus, BibloRed et le Concejo de Bogotá ; 12 idées clés et **12 citations
+> collationnées** sur l'édition 1977 des *Escolios* (archive.org) ; maillage par la période XXe et
+> les concepts Souveraineté, Progrès, Liberté, Histoire. **Mesures** : 412 fichiers, 7 345 liens,
+> 0 cassé, bidirectionnalité OK ; `quality_gate.py` → **PORTE OUVERTE** (7 garde-fous) ;
+> `INDEX.md` régénéré (683 l.) ; couverture **87/163 (53 %)**. Compteurs README corrigés
+> (146→147 penseurs ; 162→163 et 75→76 pour la couverture).
 > Dernière mise à jour : **2026-11-06 (4ᵉ session)** — **Fiche Osho créée (penseur) ; couverture œuvre ↔ penseur 53 %.**
 > Osho (Bhagwan Shree Rajneesh, 1931-1990) était **absent du coffre** : **0 mention** dans tout le
 > dépôt. Création de `C_Philosophes/Osho.md` (**120 l.**) avec le maillage complet exigé par la
