@@ -21,6 +21,7 @@ Le XIXe déplace la question de « qu'est-ce que l'homme ? » vers « **qu'est-c
 ## Autres périodes (à compléter)
 
 - **Lumières** — Condorcet, le progrès indéfini (arrière-plan de Comte, pas encore de fiche) : à développer.
+- **XXe siècle** — [[C_Philosophes/Nicolas_Gomez_Davila\|Nicolás Gómez Dávila]] : l'histoire « n'a pas de structure » et nul ne connaît « la prétendue tâche de son temps » (*Escolios a un texto implícito*, t. II, p. 19) ; critique de l'historicisme nécessitariste.
 - **XXe siècle** — l'École des Annales (Febvre, Bloch), héritiers critiques de Taine : à développer.
 
 ## Le problème

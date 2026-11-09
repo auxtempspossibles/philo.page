@@ -15,6 +15,7 @@ contrat social.
 
 - **Renaissance** — [[C_Philosophes/Jean_Bodin\|Jean Bodin]] : dans *Les Six Livres de la République* (1576), la souveraineté est « la puissance absolue et perpétuelle » — sans elle, point de cité ; elle est au-dessus des lois qu'elle fait mais reste liée aux lois divines et naturelles.
 - **Modernité** — [[C_Philosophes/Thomas_Hobbes\|Hobbes]] : la souveraineté naît du pacte par lequel chacun cède ses droits à un souverain (*Léviathan*, 1651) qui garantit la paix ; indivisible et inaliénable. [[C_Philosophes/Jean_Jacques_Rousseau\|Rousseau]] : la souveraineté appartient au peuple — elle est l'exercice de la volonté générale, donc inaliénable et indivisible, mais déléguée au corps politique.
+- **XXe siècle** — [[C_Philosophes/Nicolas_Gomez_Davila\|Nicolás Gómez Dávila]] : la souveraineté populaire est une « divinisation de l'homme » ; « la démocratie proclame la souveraineté de l'homme, le christianisme celle de Dieu » (*Escolios a un texto implícito*, t. II, p. 77).
 
 ## Les métamorphoses de la souveraineté
 - **Bodin** — la souveraineté est absolue et perpétuelle, mais limitée par les lois divines et naturelles ; elle fonde l'État moderne.
