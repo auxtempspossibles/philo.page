@@ -67,7 +67,7 @@ de la pensée contemporaine (paraphrase).
 
 - Auteur : [[C_Philosophes/Nietzsche|Nietzsche]]
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]]
-- Concepts : [[E_Concepts/Ethique/Ethique|Éthique]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]]
+- Concepts : [[E_Concepts/Ethique/Ethique|Éthique]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]]
 - Disciplines : [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - Postérité : Foucault (généalogie du pouvoir) · Heidegger (lecture de Nietzsche)
 

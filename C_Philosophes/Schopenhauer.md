@@ -110,6 +110,7 @@
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — la raison subordonnée au vouloir, organe secondaire de la représentation.
 - **L'angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle]]
 - **Beauté / Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté / Esthétique]]
+- **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — le pessimisme de la volonté n'est pas le nihilisme : il dévalue la vie sans abolir toute valeur (compassion, art).
 
 ## Notes personnelles
 Schopenhauer est le **philosophe pessimiste par excellence**, mais aussi l'un des premiers penseurs européens à prendre au sérieux les traditions indiennes. Sa lecture du *Bhagavad-Gîtâ* et des Upanishads, dès les années 1810, est une révélation : il place sur sa table de travail une statue de Bouddha et parle sans cesse du « nirvâna ».

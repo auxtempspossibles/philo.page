@@ -78,6 +78,7 @@
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — ni vraie ni fausse : la suspension porte sur la valeur de vérité des impressions.
 - **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]] — le mot, repris par Husserl en un sens méthodologique très différent (mise entre parenthèses de la thèse du monde).
 - **L'ataraxie** → [[E_Concepts/Ataraxie/Ataraxie|L'ataraxie]]
+- **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — à distinguer : la suspension du jugement n'est pas la négation de toute valeur.
 
 ## Notes personnelles
 - Le scepticisme pyrrhonien n'est pas un nihilisme : c'est une pratique de libération. En cessant d'affirmer des choses qu'on ne peut pas savoir, on atteint la tranquillité (ataraxie).

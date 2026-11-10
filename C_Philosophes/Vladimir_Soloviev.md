@@ -84,6 +84,7 @@
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — l'absolu comme fin de l'histoire, mais un absolu qui se réalise librement.
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] — la dignité comme participation à la synthèse intégrale.
 - **Symbole** → [[E_Concepts/Symbole/Symbole|Symbole]] — la Sophie comme symbole du sens, et l 'unité du sens.
+- **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — le nihilisme russe des années 1860, climat intellectuel et politique de la jeunesse.
 
 ## Notes personnelles
 - Soloviev est le philosophe russe qui a voulu **réconcilier philosophie et mystique** sans renoncer à la rigueur spéculative — le dernier grand système russe.

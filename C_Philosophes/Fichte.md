@@ -101,6 +101,7 @@
 - **Tathandlung** → [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
+- **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — la lettre ouverte de Jacobi (1799) accuse la *Wissenschaftslehre* d'aboutir au nihilisme.
 
 ## Repères de lecture
 - Trois mots-clés : **Moi absolu**, **Tathandlung**, **liberté** — l'acte avant l'être.

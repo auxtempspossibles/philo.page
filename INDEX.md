@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 147 fiches de penseur, 87 œuvres et 102 concepts.
+> 11 disciplines, 147 fiches de penseur, 87 œuvres et 103 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 140 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
 | Œuvres (`D_Oeuvres/`) | 87 |
-| Concepts (`E_Concepts/`) | 102 |
+| Concepts (`E_Concepts/`) | 103 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 140 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
 | `D_Oeuvres/` | 87 œuvres |
-| `E_Concepts/` | 102 concepts |
+| `E_Concepts/` | 103 concepts |
 
 ## Les sept périodes
 
@@ -573,7 +573,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-102 fiches de concepts, classées alphabétiquement.
+103 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -640,6 +640,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Mystere/Mystere|Mystère (concept)]] — Le mystère n'est pas une ignorance provisoire, mais une structure fondamentale de l'existence. Dans le symboli
 - [[E_Concepts/Nature/Nature|La nature (concept)]] — (φύσις) — ce qui s'éveille de soi-même, le jaillissement, le devenir interne des choses —
 - [[E_Concepts/Neant/Neant|Néant (concept)]] — Le néant n'est pas simplement rien …— c'est une catégorie philosophique qui structure la conscience et l'exist
+- [[E_Concepts/Nihilisme/Nihilisme|Le nihilisme (concept)]] — Le nihilisme (du latin nihil, rien …) désigne la situation où les valeurs, les vérités et les fins qui orienta
 - [[E_Concepts/Nominalisme/Nominalisme|Nominalisme (concept)]] — Le nominalisme est la doctrine médiévale selon laquelle les universaux — genres et espèces — n'ont
 - [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience (concept)]] — L'obéissance à la conscience est le principe selon lequel il faut suivre les impératifs de sa conscience et le
 - [[E_Concepts/Observation/Observation|L'observation (concept)]] — L'observation est la saisie attentive et méthodique des phénomènes, telle que la science

@@ -72,6 +72,7 @@
 - **Être** → [[E_Concepts/Etre/Etre|Être]] — l'être affaibli, donné comme trace et non comme substance.
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]] — la fin de l'histoire conçue comme progrès unitaire.
 - **Post-vérité** → [[E_Concepts/Post-verite/Post-verite|Post-vérité]] — à distinguer : Vattimo ne célèbre pas la fausse nouvelle, il conteste l'idée de fait brut.
+- **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — le nihilisme accompli, chance d'une ontologie affaiblie.
 
 ## Notes personnelles
 - Vattimo est le penseur qui a fait entrer Heidegger dans le débat italien — et l'a servi par une écriture claire, presque journalistique.

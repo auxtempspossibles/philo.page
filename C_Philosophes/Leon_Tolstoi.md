@@ -98,6 +98,7 @@
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — liberté intérieure et responsabilité morale, alors que l'histoire obéit à la nécessité.
 - **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — l'État comme monopole de la contrainte, démasqué dans son origine violente.
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — la critique de la civilisation industrielle : le progrès technique n'est pas un progrès moral.
+- **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — le nihilisme russe, contre lequel se construit sa critique du progrès et de la foi.
 
 ## Notes personnelles
 - Tolstoï est le cas limite d'une **philosophie par la littérature** : les thèses sont plus convaincantes dans les scènes (la mort d'Ivan Ilitch, le bal d'Anna) que dans les traités, où la prédication s'alourdit.

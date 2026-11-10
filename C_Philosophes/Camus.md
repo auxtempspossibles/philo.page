@@ -105,6 +105,7 @@
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
 - **L'angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle]]
+- **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — la révolte refuse le nihilisme et lui oppose la mesure et la solidarité.
 
 ## Notes personnelles
 Camus ne se revendique pas comme philosophe académique : il est **écrivain, journaliste, dramaturge et moraliste**. Sa force réside dans l'alliance d'une **prose sobre et solaire** et d'une exigence éthique impitoyable. L'absurde n'est pas une doctrine, mais un **état de lucidité**.
