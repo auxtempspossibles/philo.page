@@ -123,6 +123,7 @@
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]] (formation discursive, fonction-auteur, retour du langage dans les Mots et les choses)
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (résistance immanente, critique, technologies de soi comme pratiques de liberté)
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]] (archéologie et généalogie)
+- **Généalogie** → [[E_Concepts/Genealogie/Genealogie|Généalogie]] — la méthode qui double l'archéologie à partir de *Surveiller et punir* : provenance, émergence, rapports de force.
 - **Le métarécit** → [[E_Concepts/Metarecit/Metarecit|Le métarécit]]
 - **Le pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Le pouvoir]]
 - **Le psychopouvoir** → [[E_Concepts/Psychopouvoir/Psychopouvoir|Le psychopouvoir]]

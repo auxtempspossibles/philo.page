@@ -104,6 +104,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] — la mort du premier moteur et la fin de l'ordre hiérarchique des valeurs.
 - **la philosophie du climat, lue contre l 'avatar du temps présent** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
 - **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — le diagnostic de la dévaluation des valeurs suprêmes, et la question de son dépassement par la transvaluation.
+- **Généalogie** → [[E_Concepts/Genealogie/Genealogie|Généalogie]] — la méthode de la *Généalogie de la morale* : reconstituer la provenance et la fonction des valeurs, non leur essence.
 
 ## Notes personnelles
 - La sœur de Nietzsche, **Elisabeth Förster-Nietzsche**, a manipulé les manuscrits posthumes (notamment *La Volonté de Puissance*) pour les adapter à son antisémitisme et à l'idéologie nationaliste. Nietzsche lui-même était violemment hostile à l'antisémitisme de son époque.

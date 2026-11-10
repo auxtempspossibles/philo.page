@@ -24,7 +24,7 @@ scolastiques.
 - **Induction** — partir des faits pour remonter aux lois (Bacon, Mill, les sciences expérimentales).
 - **Hypothético-déduction** — proposer une hypothèse, en tirer des conséquences testables, la confronter à l'expérience (Duhem, Poincaré, Popper).
 - **Dialectique** — suivre le mouvement de la contradiction (Hegel, Marx), non l'ordre linéaire des raisons.
-- **Généalogie** — reconstruire l'origine et la fonction d'une pratique ou d'une valeur (Nietzsche, Foucault).
+- **Généalogie** — reconstruire l'origine et la fonction d'une pratique ou d'une valeur (Nietzsche, Foucault) → [[E_Concepts/Genealogie/Genealogie\|Généalogie]].
 - **Phénoménologie** — décrire l'expérience telle qu'elle se donne, après épochè des préjugés (Husserl, Merleau-Ponty).
 
 ## Débats

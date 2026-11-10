@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 147 fiches de penseur, 87 œuvres et 103 concepts.
+> 11 disciplines, 147 fiches de penseur, 87 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 140 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
 | Œuvres (`D_Oeuvres/`) | 87 |
-| Concepts (`E_Concepts/`) | 103 |
+| Concepts (`E_Concepts/`) | 104 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 140 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
 | `D_Oeuvres/` | 87 œuvres |
-| `E_Concepts/` | 103 concepts |
+| `E_Concepts/` | 104 concepts |
 
 ## Les sept périodes
 
@@ -573,7 +573,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-103 fiches de concepts, classées alphabétiquement.
+104 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -609,6 +609,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen_de_vie (concept)]] — L'examen de vie est le principe socratique de l'Apologie : une vie sans examen ne vaut pas la peine d'être véc
 - [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum (concept)]] — scolastique selon lequel la foi précède et dépasse la raison, sans que la raison vienne la fonder
 - [[E_Concepts/Forme/Forme|La Forme (concept)]] — La forme est ce qui donne structure, identité et intelligibilité à quelque chose. Dans l'architecture aristoté
+- [[E_Concepts/Genealogie/Genealogie|La généalogie (concept)]] — le récit des ancêtres, des dieux et des héros. Platon parle de la généalogie d'Hésiode …
 - [[E_Concepts/Heteronormativite/Heteronormativite|L'hétéronormativité (concept)]] — La notion d'hétéronormativité a précisément l'avantage de nommer une norme et non un fait
 - [[E_Concepts/Histoire/Histoire|L'histoire (concept)]] — L'histoire comme processus intelligible (et non chronique) : a-t-elle un sens, un moteur, une fin ?
 - [[E_Concepts/Hyperobjet/Hyperobjet|L'hyperobjet (concept)]] — Un hyperobjet est une entité si massivement distribuée dans le temps et l'espace qu'elle dépasse la perception

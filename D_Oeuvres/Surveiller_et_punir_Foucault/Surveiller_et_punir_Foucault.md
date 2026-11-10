@@ -64,7 +64,7 @@ devenue un mot d 'usage courant, parfois au-delà de son sens strict (paraphrase
 
 >- Auteur : [[C_Philosophes/Foucault|Foucault]]
 - Période : [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]]
-- Concepts : [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] · [[E_Concepts/Savoir/Savoir|Savoir]]
+- Concepts : [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] · [[E_Concepts/Savoir/Savoir|Savoir]] · [[E_Concepts/Genealogie/Genealogie|Généalogie]]
 
 ---
 *Créée le : 2026-10-20 (R4 — couche œuvres : chaque concept sans œuvre reçoit l 'ouvrage qu 'il invoque.)*
