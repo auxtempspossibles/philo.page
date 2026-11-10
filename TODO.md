@@ -3,6 +3,22 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-10** — **Concept `Généalogie` créé (`eca8c3c`).**
+> Le concept était absent du coffre : **0 fiche** dans `E_Concepts/` (103 concepts), le mot ne vivait
+> que comme section ou mention dispersée (Nietzsche, Foucault, `Methode`, `Nihilisme`…). Création de
+> `E_Concepts/Genealogie/Genealogie.md` (**114 l.**) : le mot grec (γενεαλογία ; Platon, *Cratyle*
+> 396c ; Hécatée ; Polybe) → Nietzsche (*Généalogie de la morale*, 1887 : provenance et fonction des
+> valeurs, révolte des esclaves) → Foucault (1971 : *Ursprung* / *Herkunft* / *Entstehung*, « la
+> généalogie est grise », histoire effective ; de l'archéologie à la généalogie, *Surveiller et punir*
+> 1975) → méthode (trois déplacements) et limites (sophisme génétique, IEP). **6 citations
+> collationnées mot à mot** : Nietzsche, *Généalogie de la morale*, Avant-propos § 6 et Première
+> dissertation § 10 (trad. Henri Albert, 1900) ; Foucault, « Nietzsche, la généalogie, l'histoire »,
+> § 1 et § 3 (*Dits et écrits*, t. II, n° 84). **5 fiches receveuses** : Nietzsche, Foucault,
+> `Methode`, la *Généalogie de la morale* et *Surveiller et punir* ; retours bidirectionnels posés.
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 414 fichiers / 7 402 liens / 0 cassé ;
+> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` 685 l. ; couverture concept ↔ œuvre
+> **104/104 (100 %)**. Compteurs README corrigés (103→104 concepts ; 413→414 fichiers ;
+> 7 379→7 402 liens ; 684→685 l. d'INDEX).
 > Dernière mise à jour : **2026-11-09** — **Concept `Nihilisme` créé (`b52ceec`).**
 > Le concept était absent du coffre (0 fiche dans `E_Concepts/`, 0 lien, 16 fiches le mentionnaient
 > seulement en prose). Création de `E_Concepts/Nihilisme/Nihilisme.md` (**115 l.**) : généalogie

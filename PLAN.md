@@ -4,10 +4,10 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-11-05** · état vérifié sur disque (`verify_links.py` : **407 fichiers, 7 216 liens,
+> Maj : **2026-11-10** · état vérifié sur disque (`verify_links.py` : **414 fichiers, 7 402 liens,
 > 0 cassé, 0 fuite `wiki/`** ; `--bidirectional` : **0 manquante** ; `depth_metrics.py` : **0 sous seuil** ;
 > `citation_check.py` : 0 erreur, 0 avertissement ; `artifact_check.py` : 0 ; `coverage_report.py` :
-> 83/160 penseurs avec œuvre, 102/102 concepts avec œuvre)
+> 87/163 penseurs avec œuvre, 104/104 concepts avec œuvre)
 >
 > **▶ Reprise 2026-11-05 :** git resynchronisé avec GitHub (`bfecd9c` n'avait jamais été poussé ;
 > `INDEX.md` régénéré), 2 worktrees périmés retirés, 3 branches `feat/auto-*` mergées supprimées,
@@ -21,6 +21,13 @@
 > **6 citations collationnées**, **11 fiches receveuses** (9 penseurs + `Neant` + la *Généalogie
 > de la morale*). `quality_gate.py` → **PORTE OUVERTE** ; 413 fichiers / 7 379 liens / 0 cassé ;
 > couverture concept ↔ œuvre **103/103 (100 %)**. Journal complet dans `TODO.md`.
+>
+> **▶ Reprise 2026-11-10 :** concept **`Généalogie`** créé (`eca8c3c`) — `E_Concepts/Genealogie/`
+> (114 l.), du mot grec (γενεαλογία ; Platon, *Cratyle* 396c) à Nietzsche (1887) et à Foucault
+> (1971 ; *Surveiller et punir*, 1975), **6 citations collationnées**, **5 fiches receveuses**
+> (Nietzsche, Foucault, `Methode`, la *Généalogie de la morale*, *Surveiller et punir*).
+> `quality_gate.py` → **PORTE OUVERTE** ; 414 fichiers / 7 402 liens / 0 cassé ; couverture
+> concept ↔ œuvre **104/104 (100 %)**. Journal complet dans `TODO.md`.
 >
 > **▶ Reprise 2026-10-29 (voir §18) :** la « dette de revue » annoncée n'était plus celle du disque.
 > Les 5 fiches portaient déjà un pied `Fact-check : 2026-09-23` ; c'est la fusion `5ce4129` qui avait
