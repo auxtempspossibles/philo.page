@@ -16,6 +16,12 @@
 > de la France contemporaine*) — **12 citations collationnées** sur les textes primaires.
 > Couverture œuvre ↔ penseur **48 % → 51 %**. Suites : 7 œuvres (§18.5.2).
 >
+> **▶ Reprise 2026-11-09 :** concept **`Nihilisme`** créé (`b52ceec`) — `E_Concepts/Nihilisme/`
+> (115 l.), généalogie Jacobi → nihilisme russe → Nietzsche → Heidegger → Vattimo → Camus,
+> **6 citations collationnées**, **11 fiches receveuses** (9 penseurs + `Neant` + la *Généalogie
+> de la morale*). `quality_gate.py` → **PORTE OUVERTE** ; 413 fichiers / 7 379 liens / 0 cassé ;
+> couverture concept ↔ œuvre **103/103 (100 %)**. Journal complet dans `TODO.md`.
+>
 > **▶ Reprise 2026-10-29 (voir §18) :** la « dette de revue » annoncée n'était plus celle du disque.
 > Les 5 fiches portaient déjà un pied `Fact-check : 2026-09-23` ; c'est la fusion `5ce4129` qui avait
 > réinjecté 88 sections non sourcées dans 37 fiches, dont **4 contredisant la revue** (Galilee,

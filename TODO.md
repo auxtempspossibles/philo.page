@@ -3,6 +3,21 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-09** — **Concept `Nihilisme` créé (`b52ceec`).**
+> Le concept était absent du coffre (0 fiche dans `E_Concepts/`, 0 lien, 16 fiches le mentionnaient
+> seulement en prose). Création de `E_Concepts/Nihilisme/Nihilisme.md` (**115 l.**) : généalogie
+> Jacobi (1799) → nihilisme russe de Tourgueniev (1862) → Nietzsche → Heidegger → Vattimo → Camus ;
+> formes du nihilisme (moral, épistémologique, existentiel, politique) et distinctions avec le
+> scepticisme, le pessimisme, le relativisme et l'absurde. **6 citations collationnées mot à mot** :
+> Tourgueniev, *Pères et Enfants*, ch. V (trad. Charpentier, 1863) ; Nietzsche, *Le Gai Savoir*
+> § 108, § 125, § 346, § 347 (trad. Henri Albert, 1901) ; Heidegger, GA 48, § 4, p. 39. Jacobi,
+> Vattimo et Camus : paraphrases sourcées (SEP, IEP), non des citations littérales.
+> **Maillage** : **11 fiches** — 9 penseurs (Nietzsche, Heidegger, Vattimo, Camus, Fichte,
+> Soloviev, Tolstoï, Schopenhauer, Pyrrhon), `Neant` et la *Généalogie de la morale* ; retour
+> bidirectionnel posé partout. **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ;
+> 413 fichiers / 7 379 liens / 0 cassé ; profondeur 0 ; citations 0/0 ; artefacts 0 ;
+> `INDEX.md` 684 l. ; couverture concept ↔ œuvre **103/103 (100 %)**. Compteurs README corrigés
+> (102→103 concepts ; 411→413 fichiers ; 7 323→7 379 liens ; 679→684 l. d'INDEX).
 > Dernière mise à jour : **2026-11-09** — **Nouvelle fiche : Nicolás Gómez Dávila (1913-1994).**
 > `42883dd` — `C_Philosophes/Nicolas_Gomez_Davila.md` (113 l.) : biographie recoupée sur
 > Wikipédia (en/es/fr), Picus, BibloRed et le Concejo de Bogotá ; 12 idées clés et **12 citations
