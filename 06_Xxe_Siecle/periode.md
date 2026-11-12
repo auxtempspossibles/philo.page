@@ -106,6 +106,7 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 | **Hannah Arendt** | 1906–1975 | [C_Philosophes/Hannah_Arendt.md](../C_Philosophes/Hannah_Arendt) | Banalité du mal, espace public, pluralité |
 | **Michel Foucault** | 1926–1984 | [C_Philosophes/Foucault.md](../C_Philosophes/Foucault) | Pouvoir/savoir, biopolitique, dispositifs |
 | **Nicolás Gómez Dávila** | 1913–1994 | [C_Philosophes/Nicolas_Gomez_Davila.md](../C_Philosophes/Nicolas_Gomez_Davila) | Critique réactionnaire de la modernité et de la démocratie ; théologie politique, scolies |
+| **Slavoj Žižek** | 1949– | [F_Auteurs_Contemporains/Slavoj_Zizek.md](../F_Auteurs_Contemporains/Slavoj_Zizek) | Critique de l'idéologie, lecture lacanienne de Hegel et de Marx, « communisme qualifié » |
 
 ### Le débat central : pouvoir vs liberté
 

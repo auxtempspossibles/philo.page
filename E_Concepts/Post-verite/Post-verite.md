@@ -41,7 +41,7 @@ Ce que les études contemporaines décrivent comme mécanismes récurrents, sans
 ## Voir aussi
 
 - Courant : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
-- Penseurs : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Jean_Baudrillard|Baudrillard]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Rawls|Rawls]] · [[C_Philosophes/Habermas|Habermas]]
+- Penseurs : [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] · [[C_Philosophes/Jean_Baudrillard|Baudrillard]] · [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Rawls|Rawls]] · [[C_Philosophes/Habermas|Habermas]] · [[F_Auteurs_Contemporains/Slavoj_Zizek|Žižek]] (la distance cynique comme forme de l'idéologie)
 - Concepts : [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Differend/Differend|Différend]] · [[E_Concepts/Simulacre/Simulacre|Simulacre]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]]
 - Œuvres : [[D_Oeuvres/La_Condition_postmoderne_Lyotard/La_Condition_postmoderne_Lyotard|La Condition postmoderne]] · [[D_Oeuvres/Le_Differend_Lyotard/Le_Differend_Lyotard|Le Différend]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]]
 

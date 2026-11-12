@@ -19,6 +19,7 @@ La vérité est la propriété d'une proposition, d'une croyance ou d'une connai
 - **Modernité** — [[C_Philosophes/Descartes\|Descartes]] : la vérité est la clarté et la distinction des idées. Une idée est vraie si elle est claire et distincte. [[C_Philosophes/Kant\|Kant]] : la vérité est l'accord de la connaissance avec son objet. Mais nous ne connaissons que les phénomènes, pas les choses en soi.
 - **XXe siècle** — [[C_Philosophes/Wittgenstein\|Wittgenstein]] : les propositions sont vraies quand elles correspondent aux faits (logique picturale). Plus tard : le sens est l'usage dans un jeu linguistique. [[C_Philosophes/Heidegger\|Heidegger]] : la vérité est l'alétheia, le dévoilement de l'être.
 - **Après la vérité-proposition** — [[C_Philosophes/Levinas\|Levinas]] : la vérité ne se mesure pas à la cohérence d'un système mais à la **justice faite à l'autre** — la pensée juste précède la pensée vraie ; [[C_Philosophes/Buber\|Buber]] : la relation de Tu précède l'attitude de connaissance et son objectivation.
+- **Contemporain** — [[F_Auteurs_Contemporains/Slavoj_Zizek\|Žižek]] : la vérité n'est pas un stock de faits que l'idéologie dissimulerait ; elle se joue dans l'écart entre savoir et croyance, l'idéologie étant une pratique et non une simple erreur de représentation (paraphrase).
 
 ## Les théories, précisées
 

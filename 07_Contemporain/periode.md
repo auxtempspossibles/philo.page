@@ -101,6 +101,7 @@ Le XXIe voit l'émergence d'une **philosophie de la [[E_Concepts/Nature/Nature|n
 | **Donna Haraway** | le cyborg, le perspectivisme et la critique de l 'anthropocentrisme ; l 'attention à la multiplicité | [Haraway](../F_Auteurs_Contemporains/Donna_Haraway) |
 | **Martha Nussbaum** | les capabilités, l 'empathie et la dignité de l 'intellect : la philosophie normative de la justice | [Nussbaum](../F_Auteurs_Contemporains/Martha_Nussbaum) |
 | **Peter Sloterdijk** | les « sphères » : la condition humaine comme vie en cocons, la traversée de l 'épreuve et de l 'air | [Sloterdijk](../F_Auteurs_Contemporains/Peter_Sloterdijk) |
+| **Slavoj Žižek** | la critique de l'idéologie, la lecture lacanienne de Hegel et le « communisme qualifié » | [Žižek](../F_Auteurs_Contemporains/Slavoj_Zizek) |
 
 ## Avant / Après
 

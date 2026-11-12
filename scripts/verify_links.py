@@ -25,6 +25,9 @@ ROOTS = ["01_Antiquite","02_Moyen_Age","03_Renaissance","04_Modernite","05_XIXe_
 
 # Dossiers considérés comme des HUBS : leurs liens doivent être réciproques.
 HUB_DIRS = ("C_Philosophes", "B_Disciplines", "E_Concepts", "D_Oeuvres")
+# Fiches penseurs : l'asymétrie entre penseurs est assumée (règle du projet).
+# F_Auteurs_Contemporains contient des fiches penseurs, pas des hubs.
+THINKER_DIRS = ("C_Philosophes", "F_Auteurs_Contemporains")
 # Fiches de période (ex. 04_Modernite/periode.md) : hubs au même titre.
 PERIOD_RE = re.compile(r'^0\d_[^/]+/periode$')
 # Fichiers de documentation racine également vérifiés (l'index en priorité) :
@@ -103,7 +106,8 @@ def build_graph(files):
 def check_bidirectional(edges, scope):
     """
     Retour réciproque OBLIGATOIRE uniquement quand la CIBLE est une FICHE PENSEUR
-    (C_Philosophes/...) et que la SOURCE n'en est pas une :
+    de C_Philosophes et que la SOURCE n'est pas une fiche penseur
+    (C_Philosophes/... ou F_Auteurs_Contemporains/...) :
       - discipline  -> penseur   [Phase 2 : retour exigé]
       - oeuvre      -> penseur   [Phase 3 : retour exigé]
       - periode     -> penseur   [Phase 1]
@@ -114,7 +118,7 @@ def check_bidirectional(edges, scope):
     """
     missing = []
     for (src, dst) in edges:
-        if src not in scope or src.startswith("C_Philosophes" + os.sep):
+        if src not in scope or any(src.startswith(d + os.sep) for d in THINKER_DIRS):
             continue
         if not dst.startswith("C_Philosophes" + os.sep):
             continue

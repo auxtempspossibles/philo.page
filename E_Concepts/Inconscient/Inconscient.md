@@ -48,7 +48,7 @@ refoulement — seulement des processus fonctionnels (paraphrase).
 La question devient alors celle de l'**articulation** : le conscient est-il un sommet différencié du traitement inconscient, ou un type d'activité parmi d'autres ? (paraphrase)
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Jung|Jung]] · [[C_Philosophes/Lacan|Lacan]]
+- Penseurs : [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Jung|Jung]] · [[C_Philosophes/Lacan|Lacan]] · [[F_Auteurs_Contemporains/Slavoj_Zizek|Žižek]] (l'inconscient comme « savoir qui ne se sait pas »)
 - Concepts : [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Reve/Reve|Rêve]] · [[E_Concepts/Refoulement/Refoulement|Refoulement]]
 - Œuvres : [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]] · [[D_Oeuvres/Une_saison_en_enfer_Rimbaud/Une_saison_en_enfer_Rimbaud|Une saison en enfer]]
 

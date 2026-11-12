@@ -22,6 +22,7 @@ l'incarnation du rationnel, ou une machine à abolir ? La liberté s'accorde-t-e
 - **Renaissance** — [[C_Philosophes/Machiavel\|Machiavel]], fondateur (cf. checklist `03_Renaissance`) ; [[C_Philosophes/Thomas_More\|Thomas More]] (*Utopia*, 1516 : l'utopie comme genre politique, républicanisme, miroir du prince) : à développer.
 - **Modernité** — [[C_Philosophes/Thomas_Hobbes\|Hobbes]], [[C_Philosophes/John_Locke\|Locke]], [[C_Philosophes/Montesquieu\|Montesquieu]], [[C_Philosophes/Jean_Jacques_Rousseau\|Rousseau]] (cf. checklist `04_Modernite`) ; [[C_Philosophes/Saint_Simon\|Saint-Simon]] (industrialisme, pouvoir aux producteurs, contre les oisifs) ; [[C_Philosophes/Charles_Fourier\|Fourier]] (phalanstère, association) ; [[C_Philosophes/Robert_Owen\|Owen]] (coopération, trade-unions, coopératisme) ; [[C_Philosophes/Charles_Renouvier\|Renouvier]] (républicanisme, morale indépendante, école laïque) : à développer.
 - **XXe siècle** — [[C_Philosophes/Hannah_Arendt\|Arendt]], [[C_Philosophes/Rawls\|Rawls]] (fiches existantes), [[C_Philosophes/John_Dewey\|Dewey]] (la démocratie comme mode de vie associée ; l'école comme institution politique, *Democracy and Education*, 1916) : à développer.
+- **XXIe siècle** — [[F_Auteurs_Contemporains/Slavoj_Zizek\|Žižek]] : la critique de l'idéologie, du libéralisme et du « communisme qualifié » ; la politique comme antagonisme plutôt que comme consensus.
 
 ## Voir aussi
 

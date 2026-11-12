@@ -4,7 +4,7 @@
 
 > **Point d'entrée** : la table des matières complète du coffre est dans
 > [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 11 disciplines,
-> 147 fiches de penseur, 87 œuvres et 104 concepts, tous liens vérifiés.
+> 148 fiches de penseur, 87 œuvres et 104 concepts, tous liens vérifiés.
 > `INDEX.md` est **généré** par [`scripts/build_index.py`](./scripts/build_index.py) :
 > après toute création de fiche, relancer `python3 scripts/build_index.py`.
 
@@ -131,19 +131,19 @@ python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tou
 | Critère | État vérifié |
 |---|---|
 | Porte de qualité | ✅ **ouverte** — `scripts/quality_gate.py`, rejouée à chaque push et à chaque PR par `.github/workflows/quality.yml` |
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 414 fichiers, **7 402 liens**, 0 cassé |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 415 fichiers, **7 443 liens**, 0 cassé |
 | Bidirectionnalité des hubs | ✅ **0** retour manquant |
 | Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
 | `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
 | `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
-| `build_index.py --check` | ✅ `INDEX.md` à jour — **685 lignes**, **généré** par `scripts/build_index.py` |
-| Couverture œuvre ↔ penseur | **87 / 163 (53 %)** — 76 penseurs sans œuvre liée |
+| `build_index.py --check` | ✅ `INDEX.md` à jour — **688 lignes**, **généré** par `scripts/build_index.py` |
+| Couverture œuvre ↔ penseur | **87 / 164 (53 %)** — 77 penseurs sans œuvre liée |
 | Couverture concept ↔ œuvre | ✅ **104 / 104 (100 %)** |
 | Forces faibles (≤ 2 liens entrants) | ⚠️ **5** œuvres à 1 seul lien entrant (câblées depuis leur auteur) |
 | Orphelins (0 lien entrant) | ✅ **0** |
 | Penseurs invisibles dans l 'index | ✅ **0** |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
-| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **147** fiches de penseur (140 + 7 auteurs contemporains) · **87** œuvres · **104** concepts |
+| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **148** fiches de penseur (140 + 8 auteurs contemporains) · **87** œuvres · **104** concepts |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
 | Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
 | Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |
@@ -162,7 +162,7 @@ python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tou
 > Les seuils en pourcentage sont **remesurés** le 2026-11-06 (les deux lignes sans
 > pourcentage sont désormais contrôlées en continu par la porte de qualité).
 
-- [ ] 100 % des penseurs fondamentaux ≥ 85 lignes — ⚠️ 14 fiches de penseur sur 147 sous 85 lignes (0 sous le seuil de `depth_metrics`) ; item non validé, la sélection des « fondamentaux » n'est pas outillée
+- [ ] 100 % des penseurs fondamentaux ≥ 85 lignes — ⚠️ 14 fiches de penseur sur 148 sous 85 lignes (0 sous le seuil de `depth_metrics`) ; item non validé, la sélection des « fondamentaux » n'est pas outillée
 - [x] 90 % des concepts centraux ≥ 40 lignes — ✅ **91 %** (93 sur 102)
 - [x] 90 % des œuvres fondamentales ≥ 70 lignes — ✅ **99 %** (86 sur 87)
 - [x] `verify_links.py` : **0 lien cassé**, 0 fuite `wiki/`

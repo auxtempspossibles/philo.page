@@ -1,14 +1,14 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 147 fiches de penseur, 87 œuvres et 104 concepts.
+> 11 disciplines, 148 fiches de penseur, 87 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 140 |
-| Auteurs contemporains (`F_Auteurs_Contemporains/`) | 7 |
+| Auteurs contemporains (`F_Auteurs_Contemporains/`) | 8 |
 | Œuvres (`D_Oeuvres/`) | 87 |
 | Concepts (`E_Concepts/`) | 104 |
 
@@ -43,7 +43,7 @@
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 140 fiches de penseur |
-| `F_Auteurs_Contemporains/` | 7 auteurs contemporains |
+| `F_Auteurs_Contemporains/` | 8 auteurs contemporains |
 | `D_Oeuvres/` | 87 œuvres |
 | `E_Concepts/` | 104 concepts |
 
@@ -169,6 +169,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris (16e arrondissement) — confirmation croisée Britannica et SEP (le vault disait
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
 - [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Wien (Autriche-Hongrie), dans l'une des plus riches familles industrielles et cultu
+- [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
 
 ### XXIᵉ siècle — contemporain — `07_Contemporain/`
 
@@ -185,6 +186,7 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
 - [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
+- [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
 
 Fiches de penseur sans rattachement explicite à une page de période :
 
@@ -478,6 +480,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
 - [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
+- [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
 
 ## Les œuvres
 
