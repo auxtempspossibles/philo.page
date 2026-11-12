@@ -1,9 +1,13 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-06** — 4ᵉ session : **fiche Osho
-> créée** (guru indien du XXe, 120 l., 3 citations collationnées sur des extraits publiés par
-> l'éditeur officiel + 6 sourcées via sources secondaires, maillage de 12 hubs et 2 réciprocités).
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-12** — 5ᵉ session : **fiche Jack
+> Kerouac créée** (écrivain beat, 112 l., 4 citations collationnées + 3 reproduites par des sources
+> secondaires, 8 hubs, 4 liens penseurs), avec un effet de bord traité : la fiche `Arthur_Rimbaud`
+> est passée de 52 à 81 l. pour rester au-dessus de la cible de profondeur (7 → 8 citations).
+> Avant cela, 4ᵉ session : **fiche Osho créée** (guru indien du XXe, 120 l., 3 citations collationnées
+> sur des extraits publiés par l'éditeur officiel + 6 sourcées via sources secondaires, maillage de
+> 12 hubs et 2 réciprocités).
 > Avant cela, 3ᵉ session : **lot Spencer soldé** (brouillon du 05-11 collationné, 3 défauts corrigés)
 > et **porte de qualité automatisée** (`scripts/quality_gate.py` + CI GitHub Actions : les
 > garde-fous sont rejoués à chaque push).
@@ -18,6 +22,34 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-12 (5ᵉ session — fiche Jack Kerouac)
+
+- **Ce qui a été fait** : Kerouac (1922-1969) était **absent du coffre** — une seule mention de son
+  nom, dans la fiche d'œuvre *Une saison en enfer*. Création de `C_Philosophes/Jack_Kerouac.md`
+  (**112 l.**), avec **8 hubs** (XXe siècle, tradition indienne, Littérature, Musique, Liberté,
+  Authenticité, Méthode, Nature), **4 liens penseurs** (Proust, Rimbaud, Nietzsche, le Bouddha) et
+  **7 citations statuées** (4 collationnées, 3 reproduites par des sources secondaires).
+- **Effet de bord traité** : le lien vers `Arthur_Rimbaud` faisait passer cette fiche de 7 à
+  8 citations, donc sa cible de profondeur de 50 à 80 l. — `Arthur_Rimbaud.md` a été **complétée de
+  52 à 81 l.** (biographie reprise sur Britannica et la notice FR ; « Idées clés — développement »,
+  « Réception », « Débats », « Notes personnelles »). C'est le piège de profondeur déjà rencontré
+  avec `Isaac_Newton` et `Determinisme` : **ajouter un lien peut faire franchir un seuil à la fiche
+  liée, et fermer la porte.**
+- **Piège de citation** : la formule « I'm not a beatnik. I'm a Catholic » n'a **aucune référence
+  primaire** (le site officiel la rapporte sans source) — la fiche la donne comme *rapportée*,
+  jamais comme citation collationnée. Même prudence pour *Firing Line* 1968 : transcription non
+  vérifiée sur l'archive vidéo.
+- **Divergences signalées** : Benzedrine du rouleau (site officiel) vs café (Cunnell 2007) ;
+  *Some of the Dharma* 1997 ou 1999 ; *The Dharma Bums* daté 1959 par la nécrologie du *Times*
+  alors qu'il paraît en 1958 ; annulation du mariage Parker 1945 ou 1948.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 416 fichiers / 7 470 liens /
+  0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+  `artifact_check` 0 ; `build_index --check` à jour (690 l.) ; couverture œuvre ↔ penseur
+  **87/165 (52 %)**.
+- ⚠️ **session concurrente** : une autre session a créé `F_Auteurs_Contemporains/Slavoj_Zizek.md` et
+  commité (`3795ddf`, `8d97792`) pendant ce travail ; les deux lots sont dans l'historique, sans
+  conflit de fichiers. Vérifier `git log` avant de reprendre.
 
 ## ▶ Reprise — 2026-11-06 (4ᵉ session — fiche Osho)
 

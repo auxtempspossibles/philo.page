@@ -3,6 +3,23 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-12** — **Fiche Jack Kerouac créée (`a7c5d89`).**
+> Kerouac (1922-1969) était **absent du coffre** : une seule mention de son nom, dans la fiche
+> d'œuvre *Une saison en enfer* (Rimbaud). Création de
+> [`C_Philosophes/Jack_Kerouac.md`](./C_Philosophes/Jack_Kerouac.md) (**112 l.**) : **8 hubs**
+> (XXe siècle, tradition indienne, Littérature, Musique, Liberté, Authenticité, Méthode, Nature),
+> **4 liens penseurs** (Proust, Rimbaud, Nietzsche, le Bouddha) et **7 citations statuées** —
+> **4 collationnées** (*On the Road*, I,1 ; *Essentials of Spontaneous Prose*, 1957 ;
+> *Belief and Technique for Modern Prose*, 1959 ; *Paris Review*, 1968) et **3 reproduites par des
+> sources secondaires** (« The Origins of the Beat Generation », *Playboy*, juin 1959 ; *Firing
+> Line*, 1968 ; *Some of the Dharma*). **Effet de bord traité** : le lien vers `Arthur_Rimbaud`
+> faisait franchir à cette fiche le seuil de profondeur (7 → 8 citations, cible 50 → 80 l.) ; elle
+> est complétée de **52 à 81 l.** (biographie reprise sur Britannica et la notice FR, sections
+> « Idées clés — développement », « Réception », « Débats », « Notes personnelles »). **Mesures** :
+> `quality_gate.py` → **PORTE OUVERTE** ; 416 fichiers / 7 470 liens / 0 cassé ; profondeur 0 ;
+> citations 0/0 ; artefacts 0 ; `INDEX.md` **690 l.** ; couverture œuvre ↔ penseur
+> **87/165 (52 %)**. Compteurs README corrigés. **Suite** : fiche d'œuvre *On the Road* (le rouleau
+> de 1951 et l'édition de 1957).
 > Dernière mise à jour : **2026-11-12** — **Fiche Slavoj Žižek créée (`3795ddf`).**
 > Žižek (1949-) était **absent du coffre** : aucune fiche, quatre mentions en prose seulement
 > (Lacan, dossier Lacan, Hardt et Negri, *Empire*). Création de
