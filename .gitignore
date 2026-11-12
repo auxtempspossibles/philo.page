@@ -6,6 +6,8 @@
 *~
 
 # IA tooling configs / state (hors sujet)
+# Bundles de plugins Harness locaux (état d'outil, hors contenu du vault)
+.dsh-plugins/
 # Exception : dsh-research-verify est un skill écrit à la main, pas de la config
 # d'outil — il est versionné pour ne pas rester sans sauvegarde.
 .agents/*
