@@ -11,6 +11,7 @@ La littérature est-elle un simple divertissement, ou une forme de pensée à pa
 - **Parnasse** (XIXe) — forme parfaite, impersonnalité (Leconte de Lisle)
 - **Symbolisme** (fin XIXe) — suggestion, mystère, correspondances (Mallarmé, Rimbaud)
 - **Surréalisme** (XXe) — inconscient, rêve, automatisme (Breton, Éluard)
+- **Beat Generation** (XXe) — prose spontanée, jazz, refus du conformisme (Kerouac, Ginsberg, Burroughs) → [[C_Philosophes/Jack_Kerouac|Jack Kerouac]]
 
 ## Liens avec la philosophie
 - **Esthétique** — la littérature pose des questions sur le beau, le sublime, le langage.
@@ -18,7 +19,7 @@ La littérature est-elle un simple divertissement, ou une forme de pensée à pa
 - **Ontologie** — la fiction, le possible, l'imaginaire comme modes d'être.
 
 ## Voir aussi
-- Penseurs : [[C_Philosophes/Platon|Platon]] (critique de la poésie) · [[C_Philosophes/Aristote|Aristote]] (*Poétique*) · [[C_Philosophes/Kant|Kant]] (jugement esthétique)
+- Penseurs : [[C_Philosophes/Platon|Platon]] (critique de la poésie) · [[C_Philosophes/Aristote|Aristote]] (*Poétique*) · [[C_Philosophes/Kant|Kant]] (jugement esthétique) · [[C_Philosophes/Jack_Kerouac|Kerouac]] (prose spontanée, *On the Road*)
 - Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] · [[E_Concepts/Symbole/Symbole|Symbole]]
 
 ---

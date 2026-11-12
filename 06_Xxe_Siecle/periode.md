@@ -155,6 +155,7 @@ Le XXe siècle invente une **troisième catégorie** du réel à côté de la ma
 - [x] Fiche Norbert Wiener (1894-1964) (cybernétique, information, éthique de la technique) — [../C_Philosophes/Norbert_Wiener](../C_Philosophes/Norbert_Wiener) + §V
 - [x] Fiche John Dewey (1859-1952) (pragmatisme, enquête, démocratie comme mode de vie) — [../C_Philosophes/John_Dewey](../C_Philosophes/John_Dewey)
 - [x] Fiche Osho (1931-1990) (méditation dynamique, « Zorba le Bouddha », spiritualité contestée du XXe) — [[C_Philosophes/Osho|Osho]]
+- [x] Fiche Jack Kerouac (1922-1969) (Beat Generation, prose spontanée, bouddhisme américain) — [[C_Philosophes/Jack_Kerouac|Jack Kerouac]]
 
 ---
 *Créée le : 2026-09-06*

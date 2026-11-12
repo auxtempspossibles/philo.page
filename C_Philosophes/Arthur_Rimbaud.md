@@ -5,6 +5,10 @@
 - **Décès :** 10 novembre 1891, Marseille (à 37 ans)
 - **Contexte historique :** Guerre franco-prussienne (1870), Commune de Paris (1871)
 - **Formation / Parcours :** Enfant prodige, poète dès 15 ans, relation avec Verlaine (1871-1873), **deux séjours en Abyssinie (1880-1881, 1884-1888) — Harar, commerce (armes, café)**, amputation de la jambe droite, mort précoce à l'hospice de la Conception à Marseille
+- **Famille et enfance :** fils d'un capitaine d'infanterie, **Frédéric Rimbaud** (1814-1878), et de **Vitalie Cuif** (1825-?), fille de propriétaires paysans ; le père quitte le foyer après la naissance du dernier enfant, et la mère, rigide et soucieuse de respectabilité, élève seule les enfants. Élève brillant au collège de Charleville, latiniste primé (premier prix de vers latins au Concours académique, août 1870) ; premiers poèmes publiés dès janvier 1870.
+- **Les fugues et la Commune :** la guerre franco-prussienne ferme le collège (juillet 1870) ; fugue à Paris en août, arrêté à la gare pour voyage sans billet ; nouvelle fugue en février 1871, à Paris, pendant le siège de la Commune — trois semaines qui s'achèvent sur la déception politique. C'est de cette rupture que naissent les deux **lettres du voyant** (à Izambard le 13 mai, à Demeny le 15 mai 1871).
+- **Verlaine et le « drame de Bruxelles » :** invité à Paris par Verlaine (septembre 1871), il mène avec lui une vie de vagabondage littéraire entre Paris, Londres et Bruxelles ; le 10 juillet 1873, à Bruxelles, Verlaine tire sur lui et le blesse au poignet — Verlaine est condamné et emprisonné (libéré en janvier 1875). Rimbaud rentre écrire *Une saison en enfer* à la ferme de Roche.
+- **La fin de l'écriture :** vers 20 ans, il renonce à la littérature ; il ne laisse qu'un livre publié à compte d'auteur (*Une saison en enfer*, Bruxelles, 1873) et des poèmes épars. Suivent l'errance (Stuttgart 1875, engagement dans l'armée coloniale néerlandaise et désertion à Batavia en 1876), puis l'Afrique : **Aden** (1880), **Harar** (décembre 1880), comptoirs de café et de peaux, un trafic d'armes pour Ménélik resté sans profit. En 1891, une tumeur du genou droit le force à rentrer : amputé à Marseille, il meurt le 10 novembre 1891.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -18,6 +22,12 @@
 - **L'instant et l'éternel** — Rimbaud cherche l'absolu dans l'instant, la brûlure, la révolte. « Je est un autre. »
 - **La poésie comme vie** — La poésie n'est pas un métier mais une manière d'être au monde, de vivre intensément.
 
+## Idées clés — développement
+- **Le voyant et l'inconnu.** Rimbaud ne cherche pas un nouveau style mais un **objet** : l'« inconnu », force de vie universelle qui sous-tend la matière et que seuls quelques élus perçoivent. Le poète se fait instrument : sa conscience est prise et utilisée par ce qu'elle voit, puis restituée aux hommes comme une musique — la poésie devient une **mission** de progrès spirituel, non un divertissement.
+- **Le dérèglement comme méthode.** Pour voir, il faut se rendre voyant : « le dérèglement de tous les sens » n'est pas une posture mais un **protocole** — jeûne, douleur, alcool, drogues, culture de l'hallucination. Rimbaud y voit un martyre volontaire ; la postérité y verra le premier manifeste de l'expérience intérieure comme travail poétique.
+- **La forme déterminée par la vision.** Puisque la vision est informe, le poème doit l'être : il abandonne la métrique qu'il maîtrise pourtant en virtuose, laisse les associations d'images commander la structure (« Voyelles ») et pousse jusqu'au **poème en prose** (*Illuminations*, *Une saison en enfer*). C'est le geste qui ouvre la poésie moderne.
+- **Le silence comme œuvre.** À partir de 1873-1875, plus de poèmes : la correspondance d'Afrique (près de 180 lettres) et quelques récits géographiques. Ce silence, longtemps lu comme une conversion ou une faillite, est aussi une **continuation** — même refus du monde bourgeois, mêmes idées libertaires, appliqués cette fois au commerce et à l'aventure.
+
 ## Courant / École philosophique
 - **Symbolisme** — Rimbaud est le poète le plus radical du symbolisme, bien qu'il ait rapidement quitté le mouvement.
 - **Précurseur du surréalisme** — Son exploration de l'inconscient, du rêve, de l'irrationnel inspire Breton et les surréalistes.
@@ -25,6 +35,18 @@
 ## Influences
 - **A l'influence de :** Baudelaire, Hugo, sa formation de latiniste (prix de vers latins au collège de Charleville). *Point vérifié 2026-10-14* : rien dans la correspondance ni les éditions de référence (Matarasso-Petitfils, Guyaux) n'atteste **Verhaeren** comme une source de Rimbaud — la mention a été retirée (Verhaeren est un cadet symboliste belge, contemporain admiratif de Rimbaud *publié*, pas un maître).
 - **Il a influencé :** Les surréalistes, la poésie moderne, la chanson (Léo Ferré). *Cf. note 2026-10-14 — la filiation « rock » (Dylan, Smith) relève de l'admirable réception déclarée, pas d'une histoire documentée : à garder comme anecdotique.*
+
+## Réception
+- **Verlaine, inventeur du « poète maudit »** — une étude paraît dans *Lutèce* du 5 octobre au 17 novembre 1883, reprise l'année suivante dans *Les Poètes maudits* (Vanier, 1884) : c'est Verlaine qui impose Rimbaud au public lettré, dix ans après le silence, et qui fixe l'image du génie maudit.
+- **Les surréalistes** — Breton et sa génération reprennent les formules d'*Une saison en enfer* (« changer la vie », « il faut être absolument moderne ») comme mots d'ordre : Rimbaud devient le **précurseur** revendiqué du surréalisme, et l'objet d'un culte.
+- **Étiemble, briseur de mythe** — *Le Mythe de Rimbaud* (1952-1961) démonte la légende hagiographique, celle du « saint » comme celle du « voyou » : l'entreprise fait date et déplace l'attention vers la lettre des textes et l'histoire des éditions.
+- **Les Beat Generation** — la postérité américaine reprend le flambeau : chez Kerouac, le tournant « visionnaire » des *Visions of…* est présenté par Ginsberg comme un désir d'écrire « plus proche de Rimbaud » (*cf.* [[C_Philosophes/Jack_Kerouac|Kerouac]] ; Véronique Lane, *The French Genealogy of the Beat Generation*, 2017).
+
+## Débats
+- **La datation des *Illuminations*** — les poèmes en prose sont-ils antérieurs ou postérieurs à *Une saison en enfer* ? La question, jamais tranchée, commande toute lecture de l'évolution de Rimbaud : génie de la rupture (1873) ou continuité d'un travail commencé dès 1872.
+- **Le mythe** — la légende du voyou, du saint, du génie précoce a longtemps recouvert les textes ; la critique savante (Étiemble, puis les éditions de correspondance) a réappris à lire les poèmes sans la biographie romancée.
+- **Le silence** — renoncement, conversion, ou poursuite de la même révolte par d'autres moyens ? La correspondance africaine, longtemps dédaignée, est aujourd'hui lue comme un texte à part entière.
+- **Rimbaud et la philosophie** — il n'écrit pas de philosophie ; ce que la philosophie trouve chez lui est une **théorie visionnaire de la connaissance** (l'inconnu, le dérèglement des sens) et une éthique de l'intensité, qui nourrissent l'esthétique plus que la métaphysique.
 
 ## Citations marquantes
 > « Je est un autre. » — *Lettres du voyant* (1871)
@@ -36,6 +58,7 @@
 - **Filiation · [[C_Philosophes/Stephane_Mallarme|Mallarmé]]** → Rimbaud envoie ses poèmes à Mallarmé (1871) ; Verlaine le révèle plus tard aux *Poètes maudits* (1884) et au cercle symboliste.
 - **Relation complexe · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → liaison tumultueuse, influence réciproque.
 - **Héritage · [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]]** → le « The Philosophy of Composition » de Poe (1846) nourrit en amont l'exigence d'un travail conscient du vers ; lu **via Baudelaire** — réception française de Poe dont Rimbaud est l'héritier, pas la source.
+- **Continuité · [[C_Philosophes/Jack_Kerouac|Kerouac]]** → la postérité beat : Ginsberg présente le tournant « visionnaire » de Kerouac (les *Visions of…*) comme un désir d'écrire « plus proche de Rimbaud », et Lane (2017) documente ces appropriations françaises du cercle beat — une réception déclarée, non une filiation doctrinale.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
@@ -48,5 +71,11 @@
 - **Inconscient** → [[E_Concepts/Inconscient/Inconscient|Inconscient]]
 - **Symbole** → [[E_Concepts/Symbole/Symbole|Symbole]] — le « voyant » et le poème comme expérience de perception non ordinaire.
 
+## Notes personnelles
+- **Une fiche de poète dans un coffre de philosophie** — Rimbaud n'est pas un philosophe et la fiche ne prétend pas le contraire : il intéresse la philosophie par sa **théorie de la vision** (l'inconnu, le dérèglement) et par l'éthique de l'intensité qui en découle, pas par une doctrine.
+- **Ce que la fiche doit à l'enquête de 2026** — la biographie a été reprise sur Britannica et la notice française pour vérifier les dates (fugues, Bruxelles, Aden, Harar, amputation) ; les divergences de datation des *Illuminations* sont signalées comme telles.
+- **Le piège du mythe** — la légende (le voyou, le saint, le génie assassiné par Verlaine) est plus célèbre que les textes ; Étiemble reste la référence pour s'en défaire, et la fiche s'en tient aux faits documentés.
+
 ---
 *Créée le : 2026-10-14 (Symbolisme)*
+*Enrichie le : 2026-11-12 — la fiche est passée sous la cible de profondeur (52 l.) après l'ajout du lien depuis la fiche [[C_Philosophes/Jack_Kerouac|Kerouac]] : sections « Idées clés — développement », « Réception », « Débats » et « Notes personnelles » ajoutées, biographie reprise (sources : Britannica, notice Wikipédia FR, consultées le 2026-11-12).*

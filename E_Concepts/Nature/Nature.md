@@ -35,6 +35,8 @@ conventions. La nature devient le point d'où l'on **juge** le monde social — 
 n'a cessé de reparaître (le « bon sauvage » des Lumières, le pastoral des Romantiques,
 l'écologie politique).
 
+**XXe siècle — la nature comme voie.** Chez [[C_Philosophes/Jack_Kerouac|Kerouac]], la montagne n'est ni un décor ni un objet de science : elle est un **exercice spirituel** — le « feu de guet » du Desolation Peak (1956), la solitude en forêt comme condition d'une attention purifiée (*Lonesome Traveler*, *Desolation Angels*). La nature y joue le rôle que Rousseau lui donnait, mais sans société à juger : ce qui se perd dans la ville, c'est la possibilité même de l'expérience.
+
 ## Le Grand Partage et sa fin
 
 La modernité institue ce que [[C_Philosophes/Bruno_Latour|Latour]] appelle le **Grand Partage** :

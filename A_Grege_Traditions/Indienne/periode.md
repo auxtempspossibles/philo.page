@@ -63,7 +63,11 @@ rigoureuse qui a transmis l'ahimsa ; l'Advaita domine la philosophie indienne cl
 massive et en grande partie **maladroite** : Schopenhauer (qui lit les Upanishads et y voit
 « la consolation de sa vie »), la théosophie, puis le XXe siècle de la « spiritualité »
 commerciale — le prix d'un intérêt réel pour les premières enquêtes philosophiques sur la
-conscience. Les études contemporaines (philosophie comparée, mindfulness) redonnent aux textes
+conscience. Au XXe siècle, cette réception savante passe aussi par la littérature :
+[[C_Philosophes/Jack_Kerouac|Kerouac]] lit *A Buddhist Bible* de Goddard, écrit *Some of the
+Dharma* et *Les Clochards célestes* (1958) — un bouddhisme « littéraire », que la recherche
+récente décrit comme une appropriation idéalisée des traductions du début du siècle
+(Haynes 2019). Les études contemporaines (philosophie comparée, mindfulness) redonnent aux textes
 leur rigueur : le **non-Soi** bouddhique dialogue aujourd'hui avec les sciences cognitives et
 la philosophie de l'esprit.
 

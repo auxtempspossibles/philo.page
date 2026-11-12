@@ -15,6 +15,9 @@ La musique occupe une place singulière dans la réflexion esthétique, et ce po
 - **Elle est l'épreuve de la reproductibilité** : elle se transmet par l'exécution, non par la description — et c'est ce qui a fait d'elle, de bonne heure, l'objet d'une réflexion sur la transmission et sur l'audition.
 
 Les positions ancienne et moderne s'opposent sur ce point : les interdits de la musique dans la *République* (au nom du trouble que sa thématique des passions provoque) cèdent la place, au XXe siècle, à une esthétique qui en fait le modèle de toute expression (paraphrase).
+
+**XXe siècle — le jazz comme méthode.** Chez [[C_Philosophes/Jack_Kerouac|Kerouac]], la musique n'est plus un modèle d'expression mais une **procédure d'écriture** : souffler (*blowing*) sur un thème, tenir le chorus, ne pas revenir en arrière. La prose « bop » déplace ainsi la question esthétique — la musique ne dit pas l'indicible, elle donne un **temps** à la phrase.
+
 ## Trois usages philosophiques
 
 La musique est l'objet de trois usages classiques dans la réflexion philosophique
@@ -31,7 +34,7 @@ l'articulation entre esthétique et cité (paraphrase).
 ## Voir aussi
 - Concepts : [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]
 - Œuvres : [[D_Oeuvres/Republique_Platon/Republique_Platon|République]] · [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]]
-- Penseurs : [[C_Philosophes/Paul_Verlaine|Verlaine]]
+- Penseurs : [[C_Philosophes/Paul_Verlaine|Verlaine]] · [[C_Philosophes/Jack_Kerouac|Kerouac]] (le bop comme prosodie)
 
 ---
 *Créée le : 2026-10-14*

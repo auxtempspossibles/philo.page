@@ -17,6 +17,7 @@ menée « à la manière des autres », dans le anonymat de « on » (*das Man*)
 
 ## Les figures de l'authenticité
 - **Osho** — l'« homme nouveau » : ni retour sur soi ni simple sincérité, mais une **création** de soi, à laquelle il adjoint l'exigence de **célébrer la vie** ; et il déconstruit lui-même son autorité de maître, pour qu'aucun disciple n'y reste accroché.
+- **Kerouac** — l'authenticité comme **non-révision** : écrire d'un trait, refuser la « craft » au nom du sentiment (« FEELING… not CRAFTINESS », *Paris Review*, 1968) ; une authenticité de l'impulsion, que la critique (Capote : « de la dactylographie ») renvoie à l'absence de travail.
 - **Rousseau** — la sincérité des *Confessions* : se montrer tel qu'on est, sans masque, est déjà une forme d'authenticité.
 - **Kierkegaard** — devenir soi-même devant Dieu, contre la foule et le public anonyme ; l'authenticité est une tâche existentielle, jamais achevée.
 - **Nietzsche** — « deviens ce que tu es » : l'authenticité n'est pas la découverte d'un moi donné, mais la création de soi.

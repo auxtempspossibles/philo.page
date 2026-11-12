@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 148 fiches de penseur, 87 œuvres et 104 concepts.
+> 11 disciplines, 149 fiches de penseur, 87 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 140 |
+| Fiches de penseur (`C_Philosophes/`) | 141 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 8 |
 | Œuvres (`D_Oeuvres/`) | 87 |
 | Concepts (`E_Concepts/`) | 104 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 140 fiches de penseur |
+| `C_Philosophes/` | 141 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 8 auteurs contemporains |
 | `D_Oeuvres/` | 87 œuvres |
 | `E_Concepts/` | 104 concepts |
@@ -205,6 +205,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
+- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
@@ -328,7 +329,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-140 fiches, classées alphabétiquement.
+141 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -385,6 +386,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse) — quatrième enfant d'une famille de la petite noblesse terrienne é
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
+- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 23 août 1924, Vincennes (France)
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
