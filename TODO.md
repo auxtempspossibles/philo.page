@@ -3,6 +3,23 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-12** — **Fiche Slavoj Žižek créée (`3795ddf`).**
+> Žižek (1949-) était **absent du coffre** : aucune fiche, quatre mentions en prose seulement
+> (Lacan, dossier Lacan, Hardt et Negri, *Empire*). Création de
+> [`F_Auteurs_Contemporains/Slavoj_Zizek.md`](./F_Auteurs_Contemporains/Slavoj_Zizek.md) (**139 l.**) —
+> dossier `F_` et non `C_`, conformément au README (« penseurs récents ou vivants »). Biographie
+> recoupée sur l'EGS, la Slovenska biografija et l'IEP. **7 citations** : **6 collationnées mot à mot**
+> sur des textes intégraux en ligne (*The Matrix…*, 1999 ; *The Big Other…*, 1997, deux passages ;
+> *The Interpassive Subject*, 1998 ; *The Act and Its Vicissitudes*, 2005 ; « What Rumsfeld… », 2004)
+> et **1 reproduite par l'IEP** (la formule « they know it… »). Maillage : **8 hubs** (06, 07,
+> Philosophie politique, Inconscient, Pouvoir, Simulacre, Vérité, Post-vérité) et **9 liens penseurs**
+> (Hegel, Lacan, Marx, Freud, Sloterdijk, Jameson, Rorty, Habermas, Butler). **Correction d'outillage** :
+> `verify_links.py` traitait `F_Auteurs_Contemporains` comme un hub et exigeait des retours
+> penseur → penseur ; `THINKER_DIRS` inclut désormais `F_`, conformément à la règle d'asymétrie entre
+> penseurs. **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 415 fichiers / 7 443 liens /
+> 0 cassé ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` 688 l. ; couverture œuvre ↔
+> penseur **87/164 (53 %)**. Compteurs README corrigés (147→148 penseurs ; 163→164 ; 414→415 fichiers ;
+> 7 402→7 443 liens ; 685→688 l. d'INDEX). **Suite** : fiche d'œuvre *The Sublime Object of Ideology*.
 > Dernière mise à jour : **2026-11-10** — **Concept `Généalogie` créé (`eca8c3c`).**
 > Le concept était absent du coffre : **0 fiche** dans `E_Concepts/` (103 concepts), le mot ne vivait
 > que comme section ou mention dispersée (Nietzsche, Foucault, `Methode`, `Nihilisme`…). Création de
