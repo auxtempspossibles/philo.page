@@ -13,7 +13,7 @@
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Syntactic Structures* | 1957 (Mouton) | Le livre qui refonde la linguistique : grammaire générative, autonomie de la syntaxe. |
+| *Syntactic Structures* | 1957 (Mouton) | Le livre qui refonde la linguistique : grammaire générative, autonomie de la syntaxe — voir la fiche d'œuvre [[D_Oeuvres/Syntactic_Structures_Chomsky/Syntactic_Structures_Chomsky|*Syntactic Structures*]]. |
 | « A Review of B. F. Skinner's *Verbal Behavior* » | 1959 (*Language*, 35/1) | La critique du béhaviorisme qui ouvre la « révolution cognitive ». |
 | *Aspects of the Theory of Syntax* | 1965 (MIT Press) | Modèle standard : compétence/performance, structure profonde et structure de surface, universaux. |
 | *Cartesian Linguistics* | 1966 (Harper & Row) | Généalogie rationaliste de la grammaire générative, de Descartes à Humboldt. |
@@ -22,7 +22,7 @@
 | *The Logical Structure of Linguistic Theory* | 1975 (écrit en 1955) | Le manuscrit de 1955, publié vingt ans plus tard. |
 | *Lectures on Government and Binding* | 1981/1982 (Foris) | Le programme « principes et paramètres ». |
 | *Knowledge of Language* | 1986 (Praeger) | Synthèse philosophique : le langage comme état mental, le « problème de Platon ». |
-| *Manufacturing Consent* (avec Edward S. Herman) | 1988 (Pantheon) | Le **modèle de propagande** : cinq filtres qui fabriquent le consentement. |
+| *Manufacturing Consent* (avec [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman]]) | 1988 (Pantheon) | Le **modèle de propagande** : cinq filtres qui fabriquent le consentement. Écrit principalement par Herman — Chomsky a tenu son nom en tête de titre. |
 | *Necessary Illusions* | 1989 (South End Press) | Contrôle de la pensée et démocratie ; applications du modèle aux médias américains. |
 | *The Minimalist Program* | 1995 (MIT Press) | Le programme minimaliste : une seule opération syntaxique, *Merge*. |
 | *Profit over People* | 1999 (Seven Stories) | Néolibéralisme et destruction de la démocratie. |
@@ -95,6 +95,7 @@
 - **Les honneurs** : Kyoto Prize en sciences de base (1988), Benjamin Franklin Medal (1999), Sydney Peace Prize (2011) ; il a reçu de nombreux doctorats honorifiques.
 
 ## Liens avec d'autres philosophes
+- **Co-auteur · [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman]]** (1925-2017) → quarante ans de collaboration ; *Manufacturing Consent* (1988) est écrit principalement par Herman, dont la formation d'économiste (Wharton) fonde l'analyse structurelle du modèle de propagande.
 - **Influence · [[C_Philosophes/Descartes|Descartes]]** → *Cartesian Linguistics* (1966) : Chomsky lit dans le rationalisme cartésien (et dans Humboldt) l'ancêtre de la grammaire générative — l'idée d'une structure mentale innée qui rend possible la production d'énoncés nouveaux.
 - **Influence · [[C_Philosophes/Leibniz|Leibniz]]** → la reprise de l'innéisme sous forme de **dispositions** plutôt que de contenus : ce que Leibniz dit des vérités nécessaires, Chomsky le dit de la faculté de langage.
 - **Continuité · [[C_Philosophes/Platon|Platon]]** → le « problème de Platon » : comment l'enfant peut-il connaître la grammaire à partir de si peu ? Chomsky déplace le mythe de la réminiscence en hypothèse biologique.
@@ -121,7 +122,8 @@
 - **Un linguiste dans un palmarès de philosophes** — la place de Chomsky dans le « top 20 » de Murray s'explique par la méthode de *Human Accomplishment* : un décompte de mentions dans les ouvrages de référence, où la notoriété encyclopédique pèse autant que l'œuvre. Sa contribution philosophique est réelle mais **indirecte** : elle passe par la linguistique et les sciences cognitives, non par un système philosophique.
 - **Une même thèse, deux domaines** — l'innéisme de la faculté de langage et le modèle de propagande se répondent : dans les deux cas, Chomsky décrit des **structures** (biologiques ou institutionnelles) qui produisent des effets sans qu'un sujet les ait voulues. C'est ce qui rend son œuvre si facile à caricaturer dans les deux sens.
 - **La question de la méthode** — Chomsky revendique une « méthode galiléenne » : construire la meilleure théorie possible des structures mentales, même sans accès direct à leur implémentation neuronale. C'est aussi ce qui l'expose au reproche d'irréfutabilité.
-- **À créer** : aucune fiche d'œuvre du coffre ne correspond à Chomsky. Les candidats naturels sont *Syntactic Structures* (1957) et *Manufacturing Consent* (1988) — ce dernier exigerait de traiter la co-signature avec Edward S. Herman, qui n'est pas fiché.
+- **Œuvre centrale** → [[D_Oeuvres/Syntactic_Structures_Chomsky/Syntactic_Structures_Chomsky|*Syntactic Structures*]] (1957) → le livre fondateur : la grammaire devient un dispositif générateur, autonome du sens et de la statistique.
+- **À créer** : la fiche d'œuvre de *Manufacturing Consent* (1988) reste à faire — elle exigera de traiter la co-signature avec Edward S. Herman, qui n'est pas fiché.
 - **Piège de sourçage** — l'IEP donne 1947 pour le mariage avec Carol Schatz (date du début de leur relation) et parle d'un « mémoire de licence de 1951 » ; les notices biographiques concordantes donnent le mariage en **1949** et la maîtrise en **1951**. Les deux dates retenues ici sont celles qui sont recoupées.
 
 ---
