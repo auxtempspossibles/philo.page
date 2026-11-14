@@ -1,11 +1,14 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-13** — 6ᵉ session : **fiche d'œuvre
-> *Le Pragmatisme* (James, 1907) créée** (119 l., 13 citations collationnées sur le texte intégral
-> Gutenberg PG 5116 **et** sur l'exemplaire imprimé 1907, pagination vérifiée page par page),
-> couverture œuvre ↔ penseur 52 % → 53 %. Décision de gabarit : les 98 fiches sans `## Postérité`
-> sont documentées comme assumées.
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-14** — 7ᵉ session : **fiche Noam
+> Chomsky créée** (130 l., **9 citations collationnées** + 1 reproduite, 10 fiches receveuses), avec
+> un effet de bord traité : `E_Concepts/Tabula_Rasa` portait un corps corrompu par de la traduction
+> automatique, réécrit en français. Avant cela, 6ᵉ session : **fiche d'œuvre *Le Pragmatisme*
+> (James, 1907) créée** (119 l., 13 citations collationnées sur le texte intégral Gutenberg PG 5116
+> **et** sur l'exemplaire imprimé 1907, pagination vérifiée page par page), couverture œuvre ↔
+> penseur 52 % → 53 %. Décision de gabarit : les 98 fiches sans `## Postérité` sont documentées
+> comme assumées.
 > Avant cela, 5ᵉ session : **fiche Jack Kerouac créée** (écrivain beat, 112 l., 4 citations collationnées + 3 reproduites par des sources
 > secondaires, 8 hubs, 4 liens penseurs), avec un effet de bord traité : la fiche `Arthur_Rimbaud`
 > est passée de 52 à 81 l. pour rester au-dessus de la cible de profondeur (7 → 8 citations).
@@ -26,6 +29,40 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-14 (7ᵉ session — fiche Noam Chomsky)
+
+- **Ce qui a été fait** : Chomsky (1928-) était **absent du coffre** — une seule mention de son nom,
+  dans `C_Philosophes/Foucault.md` (le débat de 1971). Création de `C_Philosophes/Noam_Chomsky.md`
+  (**130 l.**), avec **9 citations collationnées** (*Syntactic Structures*, Mouton 1957, ch. 2, § 2.3,
+  p. 15, deux passages ; revue de Skinner, *Language* 35/1, 1959 ; *The Responsibility of Intellectuals*,
+  *NYRB*, 1967 ; *Notes on Anarchism*, 1970 ; débat Foucault, 1971, deux passages ; préface Faurisson,
+  1980 ; « What Makes Mainstream Media Mainstream », 1997) + **1 reproduite par l'IEP** (Berwick &
+  Chomsky 2016). Maillage : **6 hubs** (06, Philosophie analytique, Philosophie du langage, Logique,
+  Philosophie de l'esprit, Philosophie politique) et **4 concepts** (Langage, Idée innée, Tabula rasa,
+  Liberté) ; **10 liens penseurs** (Descartes, Leibniz, Platon, Locke, Foucault, Marx, Proudhon,
+  Rousseau, Russell, Dewey).
+- **Origine de la commande** : une image reprenant le « top 20 des philosophes » de Charles Murray
+  (*Human Accomplishment*). **19 des 20 noms étaient déjà fichés** ; Bouddha (`Siddhartha_Gautama`),
+  Shankara et Confucius vivent dans `A_Grege_Traditions/` (53, 71 et 56 l.) — présents, mais hors du
+  seuil de profondeur de 80 l., qui ne s'applique qu'à `C_Philosophes/`.
+- **Effet de bord traité** : `E_Concepts/Tabula_Rasa.md` contenait un corps corrompu (fragments de
+  traduction automatique : « l 'image », « la-goûter », « des gifts », « Les pending »,
+  « hoses-activement », titre `## Voir aussi` dupliqué) que **`artifact_check.py` ne détecte pas** —
+  corps réécrit en français sans changer la thèse (51 → 53 l.), lien Chomsky ajouté. Nouveau piège :
+  **les artefacts de traduction ne sont pas couverts par le garde-fou mécanique.**
+- **Divergences signalées** : mariage 1947 (IEP) ou 1949 (notices concordantes) ; « mémoire de licence
+  1951 » (IEP) alors que la maîtrise est de 1951 ; l'IEP cite *Why Only Us* en 2017, le livre est de 2016.
+- **Concurrence de session** : `origin/main` avait avancé de 3 commits (fiche *Le Pragmatisme*,
+  `ba7f5ce`) pendant ce travail ; rebasage sur `06a6216`, conflits résolus sur `INDEX.md` (régénéré),
+  `AGENTS.md`, `README.md`, `TODO.md` et `PLAN.md` — les deux journaux sont conservés, les compteurs
+  remesurés sur l'arbre fusionné (418 fichiers, 7 542 liens, 88/166).
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 418 fichiers / 7 542 liens /
+  0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+  `artifact_check` 0 ; `build_index --check` à jour (693 l.) ; couverture œuvre ↔ penseur
+  **88/166 (53 %)**.
+- **Ce qui reste** : aucune fiche d'œuvre liée à Chomsky. Candidats : *Syntactic Structures* (1957),
+  *Manufacturing Consent* (1988, co-signé avec Edward S. Herman, non fiché).
 
 ## ▶ Reprise — 2026-11-13 (6ᵉ session — fiche d'œuvre *Le Pragmatisme*, William James)
 

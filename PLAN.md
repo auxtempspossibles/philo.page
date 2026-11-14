@@ -4,10 +4,10 @@
 > de l'avancement global ; `PLAN.md` dit **quoi faire maintenant**, dans quel ordre,
 > avec les critères de sortie. Un agent qui arrive ici ne devrait avoir à rien deviner.
 >
-> Maj : **2026-11-10** · état vérifié sur disque (`verify_links.py` : **414 fichiers, 7 402 liens,
+> Maj : **2026-11-14** · état vérifié sur disque (`verify_links.py` : **418 fichiers, 7 542 liens,
 > 0 cassé, 0 fuite `wiki/`** ; `--bidirectional` : **0 manquante** ; `depth_metrics.py` : **0 sous seuil** ;
 > `citation_check.py` : 0 erreur, 0 avertissement ; `artifact_check.py` : 0 ; `coverage_report.py` :
-> 87/163 penseurs avec œuvre, 104/104 concepts avec œuvre)
+> 88/166 penseurs avec œuvre, 104/104 concepts avec œuvre)
 >
 > **▶ Reprise 2026-11-05 :** git resynchronisé avec GitHub (`bfecd9c` n'avait jamais été poussé ;
 > `INDEX.md` régénéré), 2 worktrees périmés retirés, 3 branches `feat/auto-*` mergées supprimées,
@@ -28,6 +28,19 @@
 > (Nietzsche, Foucault, `Methode`, la *Généalogie de la morale*, *Surveiller et punir*).
 > `quality_gate.py` → **PORTE OUVERTE** ; 414 fichiers / 7 402 liens / 0 cassé ; couverture
 > concept ↔ œuvre **104/104 (100 %)**. Journal complet dans `TODO.md`.
+>
+> **▶ Reprise 2026-11-14 :** fiche **`Noam Chomsky`** créée (130 l.) — 19 des 20 noms du
+> « top 20 » de Charles Murray étaient déjà fichés, Chomsky était le seul absent.
+> **9 citations collationnées** (*Syntactic Structures* 1957 p. 15, deux passages ; revue de
+> Skinner 1959 ; *The Responsibility of Intellectuals* 1967 ; *Notes on Anarchism* 1970 ; débat
+> Foucault 1971, deux passages ; préface Faurisson 1980 ; « What Makes Mainstream Media
+> Mainstream » 1997) + 1 reproduite par l'IEP. **10 fiches receveuses** : 6 hubs (06,
+> Philosophie analytique, Philosophie du langage, Logique, Philosophie de l'esprit, Philosophie
+> politique) et 4 concepts (Langage, Idée innée, Tabula rasa, Liberté). **Effet de bord traité** :
+> `Tabula_Rasa` contenait un corps corrompu (traduction automatique) — réécrit en français.
+> `quality_gate.py` → **PORTE OUVERTE** ; 418 fichiers / 7 542 liens / 0 cassé ; profondeur 0 ;
+> citations 0/0 ; artefacts 0 ; `INDEX.md` 693 l. ; couverture œuvre ↔ penseur **88/166 (53 %)**.
+> **Suite naturelle** : œuvre *Syntactic Structures* (1957) ou *Manufacturing Consent* (1988).
 >
 > **▶ Reprise 2026-10-29 (voir §18) :** la « dette de revue » annoncée n'était plus celle du disque.
 > Les 5 fiches portaient déjà un pied `Fact-check : 2026-09-23` ; c'est la fusion `5ce4129` qui avait

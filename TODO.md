@@ -3,6 +3,27 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-14** — **Fiche Noam Chomsky créée (`10192da`, `C_Philosophes/Noam_Chomsky.md`, 130 l.).**
+> Chomsky (1928-) était le **seul absent** du « top 20 des philosophes » de Charles Murray reproduit
+> dans une image : 19 des 20 noms avaient déjà leur fiche (Bouddha, Shankara et Confucius vivant dans
+> `A_Grege_Traditions/`). Une seule mention de son nom existait dans le coffre, dans `Foucault`
+> (le débat de 1971). **9 citations collationnées** (*Syntactic Structures*, Mouton 1957, ch. 2,
+> § 2.3, p. 15, deux passages ; « A Review of B. F. Skinner's *Verbal Behavior* », *Language* 35/1,
+> 1959 ; *The Responsibility of Intellectuals*, *NYRB*, 1967 ; « Notes on Anarchism », 1970 ; débat
+> Foucault, 22 octobre 1971, deux passages ; préface à Faurisson, 1980 ; « What Makes Mainstream
+> Media Mainstream », 1997) + **1 reproduite par l'IEP** (Berwick & Chomsky 2016). **Maillage** :
+> **6 hubs** (06, Philosophie analytique, Philosophie du langage, Logique, Philosophie de l'esprit,
+> Philosophie politique) et **4 concepts** (Langage, Idée innée, Tabula rasa, Liberté) ; **10 liens
+> penseurs** (Descartes, Leibniz, Platon, Locke, Foucault, Marx, Proudhon, Rousseau, Russell, Dewey).
+> **Effet de bord traité** : `E_Concepts/Tabula_Rasa.md` portait un corps corrompu par de la
+> traduction automatique (« l 'image », « des gifts », « Les pending », « hoses-activement », titre
+> « Voir aussi » dupliqué) — corps réécrit en français (51 → 53 l.), sans changer la thèse, et lien
+> Chomsky ajouté. **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 418 fichiers / 7 542 liens /
+> 0 cassé ; bidirectionnalité **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md`
+> **693 l.** ; couverture œuvre ↔ penseur **88/166 (53 %)**. Compteurs README corrigés (149→150
+> penseurs ; 141→142 ; 417→418 fichiers ; 7 499→7 542 liens ; 691→693 l. d'INDEX ; 88/165→88/166).
+> **Suite** : fiche d'œuvre *Syntactic Structures* (1957) ou *Manufacturing Consent* (1988, avec
+> E. S. Herman).
 > Dernière mise à jour : **2026-11-13** — **Fiche d'œuvre *Le Pragmatisme* (James, 1907) créée.**
 > William James (1842-1910) était le dernier auteur majeur de la série S1 encore sans œuvre : sa
 > fiche ne pointait que vers *Démocratie et éducation* (Dewey). Création de
