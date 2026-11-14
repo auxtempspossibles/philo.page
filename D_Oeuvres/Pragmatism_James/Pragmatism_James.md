@@ -95,10 +95,10 @@ L'ouvrage se compose d'une **Préface** (p. vii-viii) et de **huit conférences*
 ## Notes de lecture
 
 - ⚠️ **Le livre est un recueil de conférences, pas un traité** : les huit lectures se suivent mais ne forment pas un système ; la lecture III notamment (substance, matière, design, libre-arbitre) n'est reliée au reste que par la méthode.
-- La **question de la religion** est traitée deux fois, et non dans le même esprit : la lecture III (p. 85-126) est un examen des problèmes métaphysiques classiques par la méthode pragmatique ; la lecture VIII (p. 273-301) est une meditation sur le salut, le meilleur et le « melioristic type of theism ».
+- La **question de la religion** est traitée deux fois, et non dans le même esprit : la lecture III (p. 85-126) est un examen des problèmes métaphysiques classiques par la méthode pragmatique ; la lecture VIII (p. 273-301) est une méditation sur le salut, sur les conditions du monde et sur le « melioristic type of theism ».
 - **Attention à la lecture II** : la leçon de l'écureuil ne prouve pas que les controverses métaphysiques sont vaines par décret, elle montre qu'elles se dissolvent **une à une**, quand on précise les mots. C'est une thèse plus modeste que le slogan « le sens d'une idée est ses effets ».
 - La **leçon VI** est la plus technique et la plus souvent mal citée : la « cash-value » n'y est pas un critère de véracité mais l'**ensemble des conséquences pratiques** d'une croyance, ce qui ouvre la voie à toute la philosophie analytique du XXe siècle.
-- Les **deux colonnes** (p. 12) sont une caricature assumée : James les présente lui-même comme des « types » au sens des sehnsucht, non comme des classes.
+- Les **deux colonnes** (p. 12) sont une caricature assumée : James les présente comme des types de caractère (« two types of mental make-up »), non comme des classes de philosophes.
 
 ## Sources et éditions
 
@@ -111,7 +111,7 @@ L'ouvrage se compose d'une **Préface** (p. vii-viii) et de **huit conférences*
 
 - Auteur : [[C_Philosophes/William_James|William James]]
 - Période : [[06_Xxe_Siecle/periode|XXe siècle]]
-- Œuvres connexes : [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]] · [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|First Principles of Psychology]]
+- Œuvres connexes : [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]] · [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|First Principles (Spencer)]]
 
 ---
 *Créée le : 2026-11-13 (Série S1 — couverture œuvre ↔ penseur)*
