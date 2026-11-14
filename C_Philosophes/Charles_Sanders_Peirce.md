@@ -71,6 +71,7 @@
 - **Opposition · [[C_Philosophes/Richard_Rorty|Rorty]]** → la solidarité sans convergence finale ne retient qu'une moitié de Peirce.
 - **Filiation · [[C_Philosophes/John_Dewey|Dewey]], Royce** → les héritiers américains (pragmatisme, idéalisme).
 - **Influence · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'enquête pragmatiste appliquée à l'éducation : la suggestion devient hypothèse soumise à l'épreuve de l'expérience concrète.
+- **Influence · [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]]** (1907) → le livre qui popularise sa maxime et provoque la scission : Peirce rebaptise sa doctrine « pragmaticism » pour se distinguer du « pragmatism » de James et de Dewey.
 - **Continuité · Saussure** → l'autre fondateur de la sémiologie (voie européenne, dyadique).
 
 ## Hubs

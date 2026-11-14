@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 149 fiches de penseur, 87 œuvres et 104 concepts.
+> 11 disciplines, 149 fiches de penseur, 88 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 141 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 8 |
-| Œuvres (`D_Oeuvres/`) | 87 |
+| Œuvres (`D_Oeuvres/`) | 88 |
 | Concepts (`E_Concepts/`) | 104 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 141 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 8 auteurs contemporains |
-| `D_Oeuvres/` | 87 œuvres |
+| `D_Oeuvres/` | 88 œuvres |
 | `E_Concepts/` | 104 concepts |
 
 ## Les sept périodes
@@ -486,7 +486,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-87 fiches d'œuvres, classées alphabétiquement.
+88 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -555,6 +555,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Phenomenologie_perception_Merleau_Ponty/Phenomenologie_perception_Merleau_Ponty|Phénoménologie de la perception (*Phénoménologie de la perception*, 1945)]] — L 'ouvrage est la thèse qu 'Merleau-Ponty présente à Paris en 1945, et il
 - [[D_Oeuvres/Physique_Aristote/Physique_Aristote|Physique (*Peri physeos*, vers 350 av. J.-C.)]] — Le traité fait partie des textes qui fondent la science occidentale. Il s 'adresse
 - [[D_Oeuvres/Politique_Aristote/Politique_Aristote|La Politique (*Politikè*, vers 335 av. J.-C.)]] — L 'ouvrage est le dernier des traités d 'Aristote, et le plus novateur : il
+- [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme (*Pragmatism: A New Name for Some Old Ways of Thinking*, 1907)]] — Le problème qu'il affronte est celui d'une époque qui a produit deux doctrines incompatibles : le rationalisme
 - [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince (*Il Principe*, 1513)]] — Le texte est écrit en 1513, dans l 'entourage de César Borgia, et publié seulement en
 - [[D_Oeuvres/Principes_connaissance_humaine_Berkeley/Principes_connaissance_humaine_Berkeley|Les Principes de la connaissance humaine (*A Treatise concerning the Principles of Human Knowledge*, 1710)]] — Publié à Dublin en 1710, alors que Berkeley a vingt-cinq ans, le Traité paraît après les Nouvelles théories de
 - [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique (*Die Frage nach der Technik*, 1953)]] — La conférence est donnée en 1953 à l 'Académie des sciences de Hambourg, et

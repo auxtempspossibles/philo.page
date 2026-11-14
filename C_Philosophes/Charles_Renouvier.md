@@ -68,6 +68,7 @@
 - **Opposition · [[C_Philosophes/Victor_Cousin|Cousin]]** → l'éclectisme combattu comme philosophie officielle.
 - **Influence · [[C_Philosophes/Jules_Lequier|Lequier]]** → la liberté qui se fait, la foi comme acte.
 - **Continuité · [[C_Philosophes/William_James|William James]]** → le disciple américain inattendu : le droit de croire.
+- **Influence · [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]]** (1907) → la lecture III (p. 115-122) traite le libre-arbitre comme un problème cosmologique, en reprenant la thèse du postulat.
 - **Opposition · [[C_Philosophes/Bergson|Bergson]]** → voisin et rival sur la liberté, le temps et la méthode.
 - **Continuité · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]** → l'aile critique et finitiste du courant espiritualiste (voir la fiche de courant).
 - **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** → refus du monisme : les personnes ne sont pas des modes d'une substance.

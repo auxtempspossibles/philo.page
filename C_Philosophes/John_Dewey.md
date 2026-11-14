@@ -91,6 +91,7 @@
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (transition).
 - **Œuvre centrale** → [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]] (1916, texte vérifié).
+- **Œuvre de référence** → [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]] (1907, texte vérifié) → le manifeste que la Préface désigne comme « the foundation » du mouvement en Amérique ; l'instrumentalisme en prolonge la méthode.
 - **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]] (l'humain comme *participant*, non comme vainqueur).
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 

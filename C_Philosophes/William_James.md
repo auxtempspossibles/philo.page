@@ -64,6 +64,7 @@
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → l'attention au langage ordinaire et le refus des pseudo-problèmes métaphysiques.
 - **Influence · [[C_Philosophes/Osho|Osho]]** → il reprend à James le mot « océanique » pour dire sa propre expérience — et pour nommer son maître : la dissolution dans l'océan de l'existence.
 - **Influence · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'instrumentalisme psychologist prolonged en philosophie de l'éducation et de la démocratie.
+- **Œuvre centrale · [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]]** (1907) → le manifeste du mouvement : la vérité comme événement, la méthode comme instrument, la leçon de l'écureuil, le pluralisme de la lecture IV.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (transition).
