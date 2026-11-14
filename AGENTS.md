@@ -1,8 +1,11 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-14** — 7ᵉ session : **fiche Noam
-> Chomsky créée** (130 l., **9 citations collationnées** + 1 reproduite, 10 fiches receveuses), avec
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-14** — 8ᵉ session : **deux fiches
+> d'œuvre créées** (*L'Essence du christianisme*, Feuerbach, 117 l., **12 citations collationnées** ;
+> *Syntactic Structures*, Chomsky, 1957, **10 citations**) et **fiche Edward S. Herman créée**
+> (9ᵉ auteur contemporain), couverture œuvre ↔ penseur 53 % (90/167). Avant cela, 7ᵉ session :
+> **fiche Noam Chomsky créée** (130 l., **9 citations collationnées** + 1 reproduite, 10 fiches receveuses), avec
 > un effet de bord traité : `E_Concepts/Tabula_Rasa` portait un corps corrompu par de la traduction
 > automatique, réécrit en français. Avant cela, 6ᵉ session : **fiche d'œuvre *Le Pragmatisme*
 > (James, 1907) créée** (119 l., 13 citations collationnées sur le texte intégral Gutenberg PG 5116
@@ -29,6 +32,42 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-14 (8ᵉ session — deux fiches d'œuvre + Edward S. Herman)
+
+- **Ce qui a été fait** : les **deux chantiers ouverts** par la 7ᵉ session ont été livrés en même temps.
+  1. **S1 — `D_Oeuvres/Essence_du_christianisme_Feuerbach/`** (117 l., **12 citations collationnées
+     mot à mot**) : texte intégral de la **traduction française de 1864** (Joseph Roy, « avec
+     autorisation de l'auteur », A. Lacroix, Verboeckhoven & Cie, Paris), collationné sur le
+     fac-similé Internet Archive de 407 pages, **pagination imprimée reconstituée et vérifiée**
+     (offset constant *page imprimée = page du fac-similé − 11*). Les **33 sous-pages** Wikisource
+     ont été téléchargées et retypées localement (qualité de relecture 100 %).
+  2. **`D_Oeuvres/Syntactic_Structures_Chomsky/`** (**10 citations**) : le livre est sous copyright —
+     aucune édition imprimée n'est librement accessible. La collation a porté sur la **couche texte
+     de la 2e édition Mouton de Gruyter 2002** (introduction de D. W. Lightfoot) numérisée par
+     Internet Archive, **dont la pagination des chapitres est celle de 1957** (offset folio = page
+     PDF − 17, vérifié sur 9 pages).
+  3. **Fiche Edward S. Herman** (`F_Auteurs_Contemporains/Edward_S_Herman.md`, 9ᵉ auteur
+     contemporain) : **6 citations collationnées** sur « The Propaganda Model Revisited »
+     (1994 ; reedition Jus Semper 2020) + 1 reproduite via *The Independent*.
+- **Divergence majeure corrigée** : Herman est né le **7 avril 1925** et mort le **11 novembre 2017**
+  (Penn Valley, Pennsylvanie) — la date « 1938-2020 » qui circule dans les résumés est fausse.
+  Il n'était **pas** à l'UMass Amherst mais **professeur émérite de finance à la Wharton School**
+  (Université de Pennsylvanie), où il entre en 1958.
+- **Maillage et retours posés** : `Feuerbach`, `Karl_Marx` et `Friedrich_Engels` pointent vers
+  l'œuvre de Feuerbach (retours exigés) ; `Noam_Chomsky` pointe vers *Syntactic Structures* et vers
+  la fiche Herman, et la fiche Herman pointe vers Chomsky (**réciprocité** posée) ; `Langage` liste
+  désormais *Syntactic Structures* ; `05_XIXe_Siecle/periode` et `07_Contemporain/periode` complétés.
+- **Effet de bord traité** : la fiche `Noam_Chomsky.md` annonçait « aucune fiche d'œuvre » — la
+  mention est remplacée par la liste des œuvres restantes (*Manufacturing Consent*).
+- **Couverture** : œuvre ↔ penseur **88/166 → 90/167 (53 %)** ; 77 penseurs sans œuvre.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **421 fichiers / 7 608
+  liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ; `citation_check`
+  **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**697 l.**).
+- **Ce qui reste** : `Manufacturing Consent` (1988) — l'œuvre d'œuvre de Herman : le livre n'est pas
+  librement accessible, et son traitement exigerait de trancher (ou d'expliciter) le débat
+  Srebrenica/Rwanda, que le coffre ne tranche pas. Restent aussi 4 œuvres de S1 :
+  `Giordano_Bruno` (it), `Jean_Bodin` (fr), `Schelling` (de), `Parmenide` (fragments grecs).
 
 ## ▶ Reprise — 2026-11-14 (7ᵉ session — fiche Noam Chomsky)
 

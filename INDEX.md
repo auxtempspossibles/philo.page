@@ -1,15 +1,15 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 150 fiches de penseur, 88 œuvres et 104 concepts.
+> 11 disciplines, 151 fiches de penseur, 90 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 142 |
-| Auteurs contemporains (`F_Auteurs_Contemporains/`) | 8 |
-| Œuvres (`D_Oeuvres/`) | 88 |
+| Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
+| Œuvres (`D_Oeuvres/`) | 90 |
 | Concepts (`E_Concepts/`) | 104 |
 
 ## Navigation rapide
@@ -43,8 +43,8 @@
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 142 fiches de penseur |
-| `F_Auteurs_Contemporains/` | 8 auteurs contemporains |
-| `D_Oeuvres/` | 88 œuvres |
+| `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
+| `D_Oeuvres/` | 90 œuvres |
 | `E_Concepts/` | 104 concepts |
 
 ## Les sept périodes
@@ -184,6 +184,7 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
+- [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
 - [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
 - [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
@@ -481,6 +482,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
+- [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
 - [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
@@ -488,7 +490,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-88 fiches d'œuvres, classées alphabétiquement.
+90 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -519,6 +521,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|L'Enquête sur l'entendement humain (*An Enquiry Concerning Human Understanding*, 1748)]] — Le Traité de la nature humaine (1739-1740) était, selon Hume lui-même, tombé mort-né de la presse …. En 1748, 
 - [[D_Oeuvres/Essai_entendement_Locke/Essai_entendement_Locke|Essai sur l'entendement humain (*An Essay Concerning Human Understanding*, 1689)]] — L 'essai paraît en 1689 et fut pendant vingt ans le grand livre de l 'é|Empirisme anglais.
 - [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Les Essais (Michel de Montaigne, 1580-1588)]] — Les Essais sont le livre le plus personnel de la Renaissance : Montaigne y écrit sur tout —
+- [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme (*Das Wesen des Christentums*, 1841)]] — Le livre paraît en 1841, au moment où la gauche hégélienne achève de tuer …le christianisme : après la Phänome
 - [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque (*Ethica Nicomachea*, ~350 av. J.-C.)]] — Qu'est-ce que le bonheur, et comment le vivre ? Aristote enseigne au Lycée une éthique du
 - [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|L'Éthique (*Ethica ordine geometrica demonstrata*, 1677)]] — Publiée après la mort de Spinoza en 1677, l'Éthique est écrite selon l'ordre géométrique : définitions, axiome
 - [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps (*Sein und Zeit*, 1927)]] — Publié en 1927 dans le Jahrbuch für Philosophie und phänomenologische Forschung de Husserl, Sein und Zeit est 
@@ -570,6 +573,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|La Somme théologique (*Summa Theologiae*, 1265-1274)]] — Comment concilier la foi chrétienne et la raison aristotélicienne, alors que la Physique et
 - [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence (*Superintelligence: Paths, Dangers, Strategies*, 2014)]] — L 'ouvrage est écrit à la demande de la fondation Methuselah, qui cherchait un
 - [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir (*Surveiller et punir*, 1975)]] — L 'ouvrage paraît en 1975, et il est le premier livre de Foucault à appliquer
+- [[D_Oeuvres/Syntactic_Structures_Chomsky/Syntactic_Structures_Chomsky|*Syntactic Structures* (1957)]] — En 1957, la linguistique dominante est distributionnelle : on décrit les langues par des distributions de phon
 - [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|Technique et temps (Simondon, 1958)]] — (1952-1955, publié en fragments à partir de 1958). Il y ouvre un chantier que la philosophie
 - [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice (*A Theory of Justice*, 1971)]] — L 'ouvrage paraît en 1971 et se présente comme une réponse à l 'utilitarisme, dont il
 - [[D_Oeuvres/Totalite_et_Infini_Levinas/Totalite_et_Infini_Levinas|Totalité et Infini (*Totalité et Infini*, 1961)]] — Publié en 1961, l 'ouvrage répond à une accusation précise : la philosophie occidentale

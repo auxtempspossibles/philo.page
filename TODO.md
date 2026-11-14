@@ -3,6 +3,29 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-14** — **Deux fiches d'œuvre créées + fiche Edward S. Herman.**
+> Les deux chantiers ouverts par la session précédente (S1 « *L'Essence du christianisme* » et la
+> boucle Chomsky) sont livrés : `D_Oeuvres/Essence_du_christianisme_Feuerbach/` (117 l., **12
+> citations collationnées mot à mot** sur la **traduction française de 1864** — Joseph Roy, A.
+> Lacroix, Verboeckhoven & Cie, Paris ; fac-similé Internet Archive de 407 pages, **pagination
+> imprimée vérifiée** par offset constant *page imprimée = page du fac-similé − 11*) ;
+> `D_Oeuvres/Syntactic_Structures_Chomsky/` (115 l., **10 citations** : 2 déjà collationnées sur le
+> texte primaire, 8 relevées sur la **couche texte de la 2e éd. Mouton de Gruyter 2002**, dont la
+> pagination des chapitres est celle de 1957 — offset folio = page PDF − 17, vérifié sur 9 pages) ;
+> et `F_Auteurs_Contemporains/Edward_S_Herman.md` (9ᵉ auteur contemporain, **6 citations
+> collationnées** sur « The Propaganda Model Revisited », 1994/reedition 2020, + 1 reproduite).
+> **Divergence corrigée** : Herman est né en **1925** et mort en **2017** (Wharton, Pennsylvanie) —
+> la date « 1938-2020 » qui circule dans les résumés est fausse. **Maillage** : retours exigés posés
+> dans `Feuerbach`, `Karl_Marx`, `Friedrich_Engels` (œuvre Feuerbach) et `Noam_Chomsky` (Chomsky ↔
+> Herman, réciprocité) ; `Langage` liste *Syntactic Structures* ; périodes 05 et 07 complétées.
+> **Effet de bord traité** : la mention « aucune fiche d'œuvre » de `Noam_Chomsky.md` est remplacée
+> par la liste des œuvres restantes. **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 421
+> fichiers / 7 608 liens / 0 cassé ; bidirectionnalité **OK** ; profondeur 0 ; citations 0/0 ;
+> artefacts 0 ; `INDEX.md` **697 l.** ; couverture œuvre ↔ penseur **90/167 (53 %)**.
+> **Suite** : `Manufacturing Consent` (1988) — texte non librement accessible et débat
+> Srebrenica/Rwanda à expliciter ; restent 4 œuvres de S1 (`Giordano_Bruno`, `Jean_Bodin`,
+> `Schelling`, `Parmenide`) et les 4 creusements restants (`Malebranche` 86 l., `Nicolas_de_Cues`
+> 91 l., `Xenophon` 85 l., `Robert_Owen` 88 l., inchangés depuis septembre).
 > Dernière mise à jour : **2026-11-14** — **Fiche Noam Chomsky créée (`10192da`, `C_Philosophes/Noam_Chomsky.md`, 130 l.).**
 > Chomsky (1928-) était le **seul absent** du « top 20 des philosophes » de Charles Murray reproduit
 > dans une image : 19 des 20 noms avaient déjà leur fiche (Bouddha, Shankara et Confucius vivant dans
