@@ -91,6 +91,7 @@ Le XXIe voit l'émergence d'une **philosophie de la [[E_Concepts/Nature/Nature|n
 - **Démocrité délibérative et post-démocratie** : crise des institutions, montée du populisme.
 - **Justice globale** : frontières, migration, justice pour les non-citoyens (héritiers de Rawls critiqués).
 - **Le [[E_Concepts/Pouvoir/Pouvoir|pouvoir]] sans état** : réseaux, plateformes, capital-network (Hard & Negri).
+- **[[C_Philosophes/Friedrich_Hayek|Hayek]]** : l'**ordre spontané** et la **règle de droit** comme horizon du libéralisme contemporain — la « révolution conservatrice » des années 1980, puis le débat sur le « néolibéralisme ».
 
 ## Figures contemporaines
 

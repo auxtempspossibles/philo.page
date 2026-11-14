@@ -17,7 +17,7 @@ La justice est le principe qui organise l'attribution des biens, droits et devoi
 - **Antiquité** — [[C_Philosophes/Platon\|Platon]] : la justice est l'harmonie de l'âme et de la cité, où chacun fait ce qui lui revient. [[C_Philosophes/Aristote\|Aristote]] : la justice comme vertu parfaite, fondement de la cité. La justice distributive attribue selon le mérite ; la corrective corrige les inégalités.
 - **Modernité** — [[C_Philosophes/Jean_Jacques_Rousseau\|Jean-Jacques Rousseau]] : la justice est l'expression de la volonté générale, qui vise l'intérêt commun. [[C_Philosophes/Rawls\|Rawls]] : « la justice comme équité » — deux principes : (1) liberté égale pour tous, (2) inégalités autorisées seulement si elles profitent aux moins favorisés (principe de différence).
 - **XIXe siècle** — [[C_Philosophes/John_Stuart_Mill\|John Stuart Mill]] : la justice est un **sentiment moral** et une **partie de l'utilité** ; elle se distingue par la revendication d'un droit et par la sanction sociale, non par un principe indépendant du bonheur (*L'Utilitarisme*, chap. V).
-- **XXe siècle** — [[C_Philosophes/Karl_Marx\|Karl Marx]] : la justice bourgeoise est une superstructure idéologique ; la vraie justice est l'abolition des classes. [[C_Philosophes/Levinas\|Levinas]] : la justice naît avec **le tiers** — dès qu'un troisième entre, la comparaison, la mesure et l'institution deviennent nécessaires ; la justice corrige l'asymétrie du face-à-face sans l'abolir.
+- **XXe siècle** — [[C_Philosophes/Karl_Marx\|Karl Marx]] : la justice bourgeoise est une superstructure idéologique ; la vraie justice est l'abolition des classes. [[C_Philosophes/Levinas\|Levinas]] : la justice naît avec **le tiers** — dès qu'un troisième entre, la comparaison, la mesure et l'institution deviennent nécessaires ; la justice corrige l'asymétrie du face-à-face sans l'abolir. [[C_Philosophes/Friedrich_Hayek|Hayek]] : la « justice sociale » comme **mirage** — dans un ordre spontané, la répartition des fruits n'est le résultat d'aucune intention distributive ; l'exiger reviendrait à reconstruire la société par la raison (le « cheval de Troie » du totalitarisme, *Law, Legislation and Liberty*, vol. 2, 1976, p. 136).
 
 ## Le problème
 
@@ -25,6 +25,7 @@ La justice est le principe qui organise l'attribution des biens, droits et devoi
 - **Rawls** — voile d'ignorance, deux principes : liberté égale pour tous, et inégalités justes seulement si elles bénéficient aux plus défavorisés (principe de différence).
 - **Nozick** — la justice est une histoire d'acquisitions justes (titres), non un modèle de distribution ; l'État redistributeur violerait les droits.
 - **Capacités** — Sen et Nussbaum : ce qui compte n'est pas seulement les ressources, mais ce que les personnes peuvent réellement faire et être.
+- **Hayek** — la justice distributive comme promesse impossible : dans un ordre spontané, aucune répartition n'est « juste » au sens d'un modèle, et la « justice sociale » est le « cheval de Troie » par lequel le totalitarisme est entré (*Law, Legislation and Liberty*, vol. 2, 1976).
 
 ## Les formes de justice
 

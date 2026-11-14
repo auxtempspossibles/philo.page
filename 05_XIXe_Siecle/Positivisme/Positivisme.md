@@ -55,7 +55,7 @@ Le courant se divise sur la place de la liberté face à la science :
 - **La philosophie des sciences** : Mach (empiriocriticisme), puis le **Cercle de Vienne** (néopositivisme, héritier de la logique de Mill).
 - **La littérature** : Zola (*Le Roman expérimental*) fait du roman un **laboratoire** ; Flaubert, Brunetière, Lanson ; la critique universitaire (Barthes, Genette) en descend.
 - **L'histoire** : l'École des **Annales** (Febvre, Bloch), Bourdieu (**habitus**), Foucault — tous formés contre ou avec Taine.
-- **Le libéralisme du XXe** : Hayek, Berlin (négatif/positif), Rawls ; le féminisme (Beauvoir) ; l'utilitarisme contemporain (Singer, Parfit).
+- **Le libéralisme du XXe** : [[C_Philosophes/Friedrich_Hayek|Hayek]], Berlin (négatif/positif), Rawls ; le féminisme (Beauvoir) ; l'utilitarisme contemporain (Singer, Parfit).
 - **Les adversaires** : catholiques (*Aeterni Patris*, 1879), marxistes (idéologie bourgeoise), Nietzsche — qui raille l'histoire « momifiée » et voit dans Mill « l'idéologie du dernier homme ».
 - **Renan** (science des religions, positivisme spiritualiste) et **Spencer** (évolutionnisme) : pas encore de fiches dans `C_Philosophes/`.
 

@@ -71,6 +71,8 @@
 > « Si l'argent vient au monde, selon Augier, avec des taches de sang naturel sur une joue, le capital arrive de la tête aux pieds, ruisselant de sang et de boue, par tous les pores. » — *Das Kapital*, Buch I, Kap. 24 (MEW 23, S.788) · [(attesté)](https://de.wikipedia.org/wiki/Urspr%C3%BCngliche_Akkumulation) — *accumulation primitive.*
 
 ## Liens avec d'autres philosophes
+
+- **Opposition · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → le « problème du calcul socialiste » : sans marché, ni prix, ni profits, nul ne peut comparer les moyens de production (*The Road to Serfdom*, 1944, p. 30 n. 1). La controverse porte sur la nature de la crise du capitalisme et sur la méthode, non sur la fin de l'exploitation.
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** — Marx « renverse » la dialectique hégélienne : ce n'est pas l'idée qui se déploie mais le prolétariat dans les rapports de production. La « mystique spéculative » devient critique de l'idéologie.
 - **Filiation · [[C_Philosophes/Feuerbach|Feuerbach]]** — Héritier et critique : le matérialisme de Feuerbach est contemplatif ; Marx y ajoute la praxis transformatrice.
 - **Filiation · [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]]** (1841) → l'ouvrage que les *Thèses sur Feuerbach* (1845) prolongent : Feuerbach ramène l'aliénation à sa source religieuse, Marx la déplace vers les rapports de production (thèse XI).
