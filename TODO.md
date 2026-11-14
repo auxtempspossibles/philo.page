@@ -3,6 +3,31 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-13** — **Fiche d'œuvre *Le Pragmatisme* (James, 1907) créée.**
+> William James (1842-1910) était le dernier auteur majeur de la série S1 encore sans œuvre : sa
+> fiche ne pointait que vers *Démocratie et éducation* (Dewey). Création de
+> [`D_Oeuvres/Pragmatism_James/Pragmatism_James.md`](./D_Oeuvres/Pragmatism_James/Pragmatism_James.md)
+> (**119 l.**) : **13 citations collationnées mot à mot** sur le texte intégral de Project Gutenberg
+> (PG 5116) **et** collationnées sur l'**exemplaire imprimé** Longmans, Green & Co. (1907, « New
+> impression » 1908 numérisée par Internet Archive), dont la **pagination exacte** est donnée —
+> les huit conférences, p. 3 à 301. Structure de l'œuvre relevée sur le **sommaire imprimé**
+> (p. x-xii), sous-titres et cotes de pages compris.
+> **Maillage** : 5 liens penseurs (James, Peirce, Dewey, Rorty, Renouvier — retours posés dans les
+> cinq fiches), 2 concepts (`Vérité`, `Méthode` — retours posés), 4 disciplines, 1 période ;
+> **7 liens entrants**. Postérité sourcée SEP (« William James », Goodman, rév. 2021-11-03 ; « Charles
+> Sanders Peirce », rév. 2021-02-11).
+> **Divergence signalée** : le sommaire imprimé porte « **A** Pragmatism's Conception of Truth »
+> (lecture VI, p. xii) là où la transcription Gutenberg donne « Pragmatism's Conception of Truth ».
+> **Décision de gabarit (prise)** : les **98** fiches sans `## Postérité` (90 dans `C_Philosophes/`,
+> 8 dans `F_Auteurs_Contemporains/` — le chiffre de 86 annoncé dans les docs était périmé) sont
+> **documentées comme assumées** dans [PLAN](./PLAN) §18.5.4 : ce n'est pas une dette de profondeur
+> (`depth_metrics` → 0 sous seuil).
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 417 fichiers / 7 499 liens / 0 cassé ;
+> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **691 l.** ; couverture œuvre ↔ penseur
+> **88/165 (53 %)** — 77 penseurs sans œuvre. Compteurs README corrigés (87→88 œuvres ;
+> 416→417 fichiers ; 7 470→7 499 liens ; 690→691 l. d'INDEX ; 52→53 %).
+> **Suite** : série S1, **5 œuvres restantes** — `Feuerbach` (*L'Essence du christianisme*, fr),
+> `Giordano_Bruno`, `Jean_Bodin`, `Schelling`, `Parmenide`.
 > Dernière mise à jour : **2026-11-12** — **Fiche Jack Kerouac créée (`a7c5d89`).**
 > Kerouac (1922-1969) était **absent du coffre** : une seule mention de son nom, dans la fiche
 > d'œuvre *Une saison en enfer* (Rimbaud). Création de
@@ -403,19 +428,21 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 - **File** : 12 œuvres, rangs 26-60, ordre des liens entrants mesurés sur `C_Philosophes` (comptage
   **remesuré le 05-11**, forme enracinée `[[C_Philosophes/…]]`) — détail et ordre dans
   [PLAN](./PLAN) §18.5.2.
-- **Fait : 5/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
+- **Fait : 7/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
   `Apophthegmes_Diogene` (02-11), `Nouveau_Christianisme` (05-11),
-  `Les_Origines_de_la_France_contemporaine` (05-11).
-- **Reste : 7** — `Herbert_Spencer` et `William_James` (Gutenberg), `Feuerbach` (fr *Essence du
-  christianisme*), `Giordano_Bruno` (it, éd. Gentile déjà localisée), `Jean_Bodin` (fr *Six Livres
-  de la République*), puis `Schelling` (allemand) et `Parmenide` (fragments grecs) à traiter par
-  sources secondaires assumées.
+  `Les_Origines_de_la_France_contemporaine` (05-11), `First_Principles_Spencer` (05-11),
+  `Pragmatism_James` (13-11).
+- **Reste : 5** — `Feuerbach` (fr *Essence du christianisme*), `Giordano_Bruno` (it, éd. Gentile déjà
+  localisée), `Jean_Bodin` (fr *Six Livres de la République*), puis `Schelling` (allemand) et
+  `Parmenide` (fragments grecs) à traiter par sources secondaires assumées.
 - **Règle de sortie par œuvre** : citations collationnées mot à mot sur le texte primaire, statut
   explicite (attesté / rapporté / non vérifié), maillage retour dans la fiche du penseur, 3 liens
   entrants au minimum, et les cinq garde-fous à 0 (`verify_links`, `--bidirectional`,
   `depth_metrics`, `citation_check`, `artifact_check`) avant commit.
 - **Suite possible** : creusements restants (`Malebranche`, `Nicolas_de_Cues`, `Robert_Owen`,
-  `Xenophon`) puis normalisation du gabarit des 86 fiches sans `## Postérité`.
+  `Xenophon`) — **la normalisation du gabarit `## Postérité` est désormais documentée comme assumée**
+  dans [PLAN](./PLAN) §18.5.4 : 98 fiches sur 163 (90 dans `C_Philosophes/`, 8 dans
+  `F_Auteurs_Contemporains/`) en sont dépourvues, sans dette de profondeur.
 
 > ### ✅ K1 (clos) (backlog §5) : Philo de la technique / IA
 >

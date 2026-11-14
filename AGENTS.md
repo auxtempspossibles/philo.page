@@ -1,8 +1,12 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-12** — 5ᵉ session : **fiche Jack
-> Kerouac créée** (écrivain beat, 112 l., 4 citations collationnées + 3 reproduites par des sources
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-13** — 6ᵉ session : **fiche d'œuvre
+> *Le Pragmatisme* (James, 1907) créée** (119 l., 13 citations collationnées sur le texte intégral
+> Gutenberg PG 5116 **et** sur l'exemplaire imprimé 1907, pagination vérifiée page par page),
+> couverture œuvre ↔ penseur 52 % → 53 %. Décision de gabarit : les 98 fiches sans `## Postérité`
+> sont documentées comme assumées.
+> Avant cela, 5ᵉ session : **fiche Jack Kerouac créée** (écrivain beat, 112 l., 4 citations collationnées + 3 reproduites par des sources
 > secondaires, 8 hubs, 4 liens penseurs), avec un effet de bord traité : la fiche `Arthur_Rimbaud`
 > est passée de 52 à 81 l. pour rester au-dessus de la cible de profondeur (7 → 8 citations).
 > Avant cela, 4ᵉ session : **fiche Osho créée** (guru indien du XXe, 120 l., 3 citations collationnées
@@ -22,6 +26,37 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-13 (6ᵉ session — fiche d'œuvre *Le Pragmatisme*, William James)
+
+- **Ce qui a été fait** : la série S1 (« les œuvres des penseurs qui n'en ont pas ») s'est pursuit
+  par **une œuvre**, avec collation mot à mot : `D_Oeuvres/Pragmatism_James/Pragmatism_James.md`
+  (**119 l.**, *Pragmatism*, 1907) — **13 citations collationnées**. James (1842-1910) était le
+  dernier auteur majeur de la file encore sans œuvre : sa fiche ne pointait que vers l'œuvre de
+  Dewey. **Maillage** : 5 liens penseurs (James, Peirce, Dewey, Rorty, Renouvier — **retours posés
+  dans les 5 fiches**), 2 concepts (`Vérité`, `Méthode` — retours posés), 4 disciplines, 1 période ;
+  **7 liens entrants**. Couverture œuvre ↔ penseur **52 % → 53 % (88/165)**.
+- **Méthode à retenir — la double collation** : la transcription Gutenberg (PG 5116) donne le texte
+  mais **aucune pagination** ; le scan Internet Archive (`pragmatismanewna00jameuoft`) donne la
+  pagination mais son OCR est fautif (« veri-fication », « ysdid-ation », « can not ») et son ordre
+  de lecture entre les deux colonnes de la p. 12 est incohérent. La voie qui fonctionne :
+  **collationner sur la transcription, paginer sur l'OCR, puis vérifier les folios sur l'image** de
+  l'exemplaire — l'offset `feuille = page + 15` a été confirmé sur 5 pages avant d'être utilisé pour
+  les 13 citations. Cela a permis de corriger une attribution : « The trail of the human serpent is
+  thus over everything » est en **lecture II, p. 64**, pas en lecture I.
+- **Divergence signalée** : le sommaire **imprimé** porte « **A** Pragmatism's Conception of Truth »
+  (lecture VI, p. xii) ; la transcription Gutenberg donne « Pragmatism's Conception of Truth ».
+- **Décision de gabarit** : les fiches sans `## Postérité` sont **documentées comme assumées**
+  (`PLAN.md` §18.5.4) — **98** au total (90 dans `C_Philosophes/`, 8 dans
+  `F_Auteurs_Contemporains/`), et non 86 comme l'annonçaient les docs. `depth_metrics` → 0 sous
+  seuil : la section est un plus éditorial, pas un critère de profondeur.
+- **Chiffres périmés corrigés** : le « 5/12 » de la série S1 était faux — `First_Principles_Spencer`
+  (`b064418`, 05-11) couvrait déjà Spencer. Le décompte réel est **7/12**, et **5 œuvres restent**.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 417 fichiers / 7 499 liens /
+  0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+  `artifact_check` 0 ; `build_index --check` à jour (691 l.) ; couverture **88/165 (53 %)**.
+- **Suite** : série S1, **5 œuvres restantes** — `Feuerbach` (*L'Essence du christianisme*, fr),
+  `Giordano_Bruno` (it), `Jean_Bodin` (fr), `Schelling` (allemand), `Parmenide` (fragments grecs).
 
 ## ▶ Reprise — 2026-11-12 (5ᵉ session — fiche Jack Kerouac)
 
