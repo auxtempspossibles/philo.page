@@ -99,6 +99,7 @@ Le XXIe voit l'émergence d'une **philosophie de la [[E_Concepts/Nature/Nature|n
 | **Achille Mbembe** | l 'Afropeu : la condition postcoloniale du sujet, la souveraineté et la publication de l 'image | [Mbembe](../F_Auteurs_Contemporains/Achille_Mbembe) |
 | **Aimé Césaire** | la Négritude : le cri contre l 'enfermement colonial, et l 'éducation comme tâche | [Césaire](../F_Auteurs_Contemporains/Aime_Cesaire) |
 | **Donna Haraway** | le cyborg, le perspectivisme et la critique de l 'anthropocentrisme ; l 'attention à la multiplicité | [Haraway](../F_Auteurs_Contemporains/Donna_Haraway) |
+| **Edward S. Herman** | le « modèle de propagande » : les médias comme institution économique, les cinq filtres, l'asymétrie de traitement comme preuve | [Herman](../F_Auteurs_Contemporains/Edward_S_Herman) |
 | **Martha Nussbaum** | les capabilités, l 'empathie et la dignité de l 'intellect : la philosophie normative de la justice | [Nussbaum](../F_Auteurs_Contemporains/Martha_Nussbaum) |
 | **Peter Sloterdijk** | les « sphères » : la condition humaine comme vie en cocons, la traversée de l 'épreuve et de l 'air | [Sloterdijk](../F_Auteurs_Contemporains/Peter_Sloterdijk) |
 | **Slavoj Žižek** | la critique de l'idéologie, la lecture lacanienne de Hegel et le « communisme qualifié » | [Žižek](../F_Auteurs_Contemporains/Slavoj_Zizek) |
