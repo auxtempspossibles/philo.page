@@ -83,6 +83,10 @@ La philosophie analytique est dominante dans le monde anglo-saxon. Elle se conce
 | **Wittgenstein** | Comment le langage structure-t-il notre pensée ? |
 | **Rawls** | Quelles institutions sont justes dans une société pluraliste ? |
 
+### Le tournant cognitif
+
+Contre le béhaviorisme, [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] (né en 1928) replace l'esprit au centre des sciences du langage : la grammaire générative (*Syntactic Structures*, 1957) décrit une faculté innée qui engendre une infinité de phrases à partir d'un ensemble fini de règles. Sa critique de *Verbal Behavior* de Skinner (1959) est l'un des actes de naissance des sciences cognitives ; le débat de 1971 avec Foucault sur la « nature humaine » a fixé l'opposition entre rationalisme et historicisme.
+
 ### Le tournant linguistique et son versant français
 
 Le langage n'est pas seulement l'objet de la philosophie analytique : il devient, en France, le lieu où se reformulent l'inconscient, l'écriture et le pouvoir.

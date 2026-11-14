@@ -50,6 +50,7 @@ knowledge n'est plus un matériau de l'esprit, mais une **règle** de constituti
 ## Postérité
 
 - [[C_Philosophes/Leibniz|Leibniz]] sauve l'innéisme en le déplaçant vers la **virtualité** : les idées sont des dispositions de l'esprit, comme les veines du marbre déterminent la figure du bloc (paraphrase).
+- [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] réactive l'innéisme au XXᵉ siècle sous la forme de la **Grammaire Universelle** : la faculté de langage serait une dotation biologique de l'espèce, dont les principes précèdent l'expérience — l'enfant acquiert une grammaire complexe à partir de données trop pauvres pour l'expliquer (la « pauvreté du stimulus », dite « problème de Platon »).
 - L'**empirisme** devient la position dominante au XVIIIᵉ siècle : Hume, puis l'*Ideologie* de Condillac ; la « genèse du savoir » de Piaget (l'enfant construit les notions) (paraphrase).
 - Les **sciences cognitives** ont rouvert le débat : les **concepts** et les **catégories** de la perception semblent avoir une part innée (the "nativist" vs "empiricist" debate on concept acquisition) (paraphrase).
 - La **philosophie de l'esprit** contemporaine redécouvre le problème sous la forme des « concepts » : le *concept* de la nature humaine est-il inné, ou construit ? (paraphrase).
@@ -64,7 +65,7 @@ knowledge n'est plus un matériau de l'esprit, mais une **règle** de constituti
 
 - Concepts : [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Raison/Raison|Raison]] · [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]] · [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] · [[E_Concepts/Forme/Forme|Forme]]
 - Œuvres : [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la raison pure]] · [[D_Oeuvres/Essai_entendement_Locke/Essai_entendement_Locke|Essai sur l'entendement humain]]
-- Penseurs : [[C_Philosophes/Descartes|Descartes]] · [[C_Philosophes/Leibniz|Leibniz]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/John_Locke|Locke]] · [[C_Philosophes/Condillac|Condillac]] · [[C_Philosophes/Platon|Platon]]
+- Penseurs : [[C_Philosophes/Descartes|Descartes]] · [[C_Philosophes/Leibniz|Leibniz]] · [[C_Philosophes/Noam_Chomsky|Chomsky]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/John_Locke|Locke]] · [[C_Philosophes/Condillac|Condillac]] · [[C_Philosophes/Platon|Platon]]
 - Disciplines : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
 
 ---

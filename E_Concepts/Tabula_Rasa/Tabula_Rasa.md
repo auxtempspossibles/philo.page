@@ -24,28 +24,30 @@ et fait de l'éducation le principal agent de la formation de l'esprit.
 
 ## La thèse et sa portée
 
-Locke formule l 'image au livre II de l *Essai sur l 'entendement humain* : l 'esprit humain
-est, au départ, une **toile vierge** (*white paper*, ou *tabula rasa*), sur laquelle rien
-n 'est encore écrit. Toute idée y entre par l 'expérience — la sensation d 'abord, la
-réflexion ensuite — et aucune idée n 'est imprimée dès la naissance (paraphrase).
+Locke formule l'image au livre II de l'*Essai sur l'entendement humain* : l'esprit humain est, au
+départ, une **toile vierge** (*white paper*, ou *tabula rasa*), sur laquelle rien n'est encore
+écrit. Toute idée y entre par l'expérience — la sensation d'abord, la réflexion ensuite — et aucune
+idée n'est imprimée dès la naissance (paraphrase).
 
 La thèse a trois conséquences (paraphrase) :
 
-- **L 'expérience comme source** — le sens, la couleur, la-goûter, le chaud, le froid sont fournis par la sensation ; la différence, la solidité, le mouvement, la pensée abstraite le sont par la réflexion sur ces perceptions.
-- **L 'innéisme nié** — l 'esprit n 'a ni idée, ni principe, ni tendance innée à la connaissance ; les principes de la connaissance sont des règles, non des gifts.
-- **Le perfectibilisme** — l 'esprit est une matière actively travaillée, ce qui fonde la possibilité de l 'éducation et de la transformation de l 'homme par l 'habitude.
+- **L'expérience comme source** — les couleurs, les saveurs, le chaud et le froid sont fournis par la sensation ; la différence, la solidité, le mouvement et la pensée abstraite le sont par la réflexion sur ces perceptions.
+- **L'innéisme nié** — l'esprit n'a ni idée, ni principe, ni tendance innée à la connaissance ; les principes de la connaissance sont des règles acquises, non des dons de la nature.
+- **Le perfectibilisme** — l'esprit est une matière activement travaillée, ce qui fonde la possibilité de l'éducation et de la transformation de l'homme par l'habitude.
 
 ## Les objections
 
-- **De Molyneux** : si l 'esprit est une toile vierge, comment un aveugle de naissance acquerrait-il les idées de la couleur et de la lumière ? La réponse de Locke (la suggestion, non la démonstration) est devenue un classique de la philosophie de l 'esprit.
-- **Les pending** : Leibniz objecte que la notion d 'une âme « vide » est metaphysiquement impossible ; Kant montre que le sens n 'est pas passively reçu mais hoses-activement formé (paraphrase).
-- **L 'empirisme** : la thèse est un fait de l 'expérience, non une thèse philosophique : ce sont les âmes, non la table rase, qui la rendent plausible (paraphrase).
-## Voir aussi## Voir aussi
+- **De Molyneux** : si l'esprit est une toile vierge, comment un aveugle de naissance acquerrait-il les idées de la couleur et de la lumière ? La réponse de Locke (la suggestion, non la démonstration) est devenue un classique de la philosophie de l'esprit.
+- **Leibniz** : la notion d'une âme « vide » est métaphysiquement impossible ; Kant montre que le sens n'est pas passivement reçu mais activement formé (paraphrase).
+- **La critique nativiste** — [[C_Philosophes/Noam_Chomsky\|Chomsky]] : si l'esprit était une page blanche, l'acquisition du langage resterait inexplicable ; la « pauvreté du stimulus » impose au contraire une dotation innée (la Grammaire Universelle).
+
+## Voir aussi
 
 - Concepts : [[E_Concepts/Idee_innee/Idee_innee\|Idée innée]] · [[E_Concepts/Connaissance/Connaissance\|Connaissance]]
 - Œuvres : [[D_Oeuvres/Essai_entendement_Locke/Essai_entendement_Locke|Essai sur l entendement humain]]
-- Penseurs : [[C_Philosophes/John_Locke\|Locke]] · [[C_Philosophes/Condillac\|Condillac]]
+- Penseurs : [[C_Philosophes/John_Locke\|Locke]] · [[C_Philosophes/Condillac\|Condillac]] · [[C_Philosophes/Noam_Chomsky\|Chomsky]]
 - Disciplines : [[B_Disciplines/Epistemologie/Epistemologie\|Épistémologie]]
 
 ---
 *Créée le : 2026-09-14*
+*Réparée le : 2026-11-14 — le corps de la fiche (thèse, conséquences, objections) contenait des fragments corrompus de traduction automatique (« l 'image », « la-goûter », « des gifts », « Les pending », « hoses-activement », titre « Voir aussi » dupliqué) ; il a été réécrit en français, sans changer la thèse, et le lien vers Chomsky a été ajouté à l'occasion de la fiche Chomsky.*

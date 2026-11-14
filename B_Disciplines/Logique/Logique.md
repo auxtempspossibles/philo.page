@@ -27,6 +27,7 @@ s'arrête ce que le langage peut dire sans se contredire ?
 
 - [[C_Philosophes/Russell|Russell]] : le **logisme** — vouloir fonder les mathématiques sur la logique seule (avec Whitehead, les *Principia Mathematica*) ; rigueur formelle comme remède au flou philosophique.
 - [[C_Philosophes/Wittgenstein|Wittgenstein]] : la **logique du langage** — la proposition comme image de la réalité par partage de la forme logique (jeune *Tractatus*) ; puis la logique vue comme usage (vieille philosophie du langage) ; tracer la limite de ce qui se dit clairement.
+- [[C_Philosophes/Noam_Chomsky|Chomsky]] : la **hiérarchie de Chomsky** (1956) — les grammaires formelles classées en quatre types emboîtés, des grammaires à états finis aux grammaires non restreintes ; ce classement relie la théorie des langages formels, l'informatique théorique et la compilation.
 
 ## Voir aussi
 

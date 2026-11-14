@@ -26,6 +26,7 @@ Le courant se partage en deux traditions qui se sont longtemps ignorées :
 * **L'inconscient est structuré comme un langage** — Lacan : le sujet n'est pas la cause du langage mais son **effet** ; le signifiant commande au sujet et le divise.
 * **Déconstruction** — Derrida : la *différance* interdit toute présence pleine du sens ; la métaphysique occidentale est un **logocentrisme** qui privilégie la parole vive sur l'écriture.
 * **Langage et pouvoir** — Deleuze (avec Guattari) : le langage n'est pas seulement informatif mais **prescriptif** (le « mot d'ordre ») ; il fait agencement avec le désir et le social.
+* **Grammaire et faculté de langage** — [[C_Philosophes/Noam_Chomsky|Chomsky]] : la syntaxe s'autonomise du sens et de l'usage statistique ; une langue est un ensemble infini de phrases engendré par des règles finies, et l'acquisition de ces règles suppose une dotation innée (la « pauvreté du stimulus »).
 
 ## Figures
 
@@ -36,6 +37,7 @@ Le courant se partage en deux traditions qui se sont longtemps ignorées :
 | **Jacques Lacan** | 1901–1981 | [[06_Xxe_Siecle/Lacan/Lacan\|Lacan]] | langage et inconscient, signifiant, sujet divisé |
 | **Jacques Derrida** | 1930–2004 | [[06_Xxe_Siecle/Derrida/Derrida\|Derrida]] | différance, déconstruction, critique du logocentrisme |
 | **Gilles Deleuze** | 1925–1995 | [[06_Xxe_Siecle/Deleuze/Deleuze\|Deleuze]] | langage comme agencement d'énonciation, le mot d'ordre |
+| **Noam Chomsky** | 1928– | [[C_Philosophes/Noam_Chomsky\|Chomsky]] | grammaire générative, universaux, critique du béhaviorisme |
 
 ## Héritage
 

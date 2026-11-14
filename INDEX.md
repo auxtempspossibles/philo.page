@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 149 fiches de penseur, 88 œuvres et 104 concepts.
+> 11 disciplines, 150 fiches de penseur, 88 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 141 |
+| Fiches de penseur (`C_Philosophes/`) | 142 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 8 |
 | Œuvres (`D_Oeuvres/`) | 88 |
 | Concepts (`E_Concepts/`) | 104 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 141 fiches de penseur |
+| `C_Philosophes/` | 142 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 8 auteurs contemporains |
 | `D_Oeuvres/` | 88 œuvres |
 | `E_Concepts/` | 104 concepts |
@@ -221,6 +221,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Marc_Aurele|Marc Aurèle]] — Né à Rome en 121, Marcus Annius Verus est adopté en 138 par Antonin le Pieux, sur la volonté d'Hadrien. Il mon
 - [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
+- [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] — Naissance : 7 décembre 1928 à Philadelphie (Pennsylvanie, États-Unis) — Avram Noam Chomsky, fils d'immigrants 
 - [[C_Philosophes/Osho|Osho]] — Naissance : 11 décembre 1931, à Kuchwada (village du district de Raisen, Madhya Pradesh, Inde) — orthographié 
 - [[C_Philosophes/Paul_Verlaine|Paul Verlaine]] — Naissance : 30 mars 1844, Metz
 - [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Naissance : 20 juillet 1304, Arezzo (Toscane, Italie)
@@ -329,7 +330,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-141 fiches, classées alphabétiquement.
+142 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -422,6 +423,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Nicolas_Gomez_Davila|Nicolás Gómez Dávila (dit « Don Colacho »)]] — Naissance : 18 mai 1913 à Bogotá (Colombie), dans une famille de l'élite bogotanaise ; sa mère descendait d'An
 - [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Naissance : 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
+- [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] — Naissance : 7 décembre 1928 à Philadelphie (Pennsylvanie, États-Unis) — Avram Noam Chomsky, fils d'immigrants 
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
 - [[C_Philosophes/Osho|Osho]] — Naissance : 11 décembre 1931, à Kuchwada (village du district de Raisen, Madhya Pradesh, Inde) — orthographié 
 - [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
