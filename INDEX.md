@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 151 fiches de penseur, 90 œuvres et 104 concepts.
+> 11 disciplines, 152 fiches de penseur, 90 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 142 |
+| Fiches de penseur (`C_Philosophes/`) | 143 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 90 |
 | Concepts (`E_Concepts/`) | 104 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 142 fiches de penseur |
+| `C_Philosophes/` | 143 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 90 œuvres |
 | `E_Concepts/` | 104 concepts |
@@ -155,6 +155,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 
 - [[C_Philosophes/Camus|Albert Camus]] — Naissance : 7 novembre 1913, Mondovi (aujourd'hui Dréan), département d'Oran, Algérie française
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
+- [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
@@ -331,7 +332,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-142 fiches, classées alphabétiquement.
+143 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -369,6 +370,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
+- [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Naissance : 15 février 1564 à Pise, dans le duché de Florence — attesté (SEP, révision 2025 ; Britannica, 2026
 - [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie

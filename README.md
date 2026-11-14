@@ -4,7 +4,7 @@
 
 > **Point d'entrée** : la table des matières complète du coffre est dans
 > [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 11 disciplines,
-> 151 fiches de penseur, 90 œuvres et 104 concepts, tous liens vérifiés.
+> 152 fiches de penseur, 90 œuvres et 104 concepts, tous liens vérifiés.
 > `INDEX.md` est **généré** par [`scripts/build_index.py`](./scripts/build_index.py) :
 > après toute création de fiche, relancer `python3 scripts/build_index.py`.
 
@@ -131,13 +131,13 @@ python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tou
 | Critère | État vérifié |
 |---|---|
 | Porte de qualité | ✅ **ouverte** — `scripts/quality_gate.py`, rejouée à chaque push et à chaque PR par `.github/workflows/quality.yml` |
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 421 fichiers, **7 608 liens**, 0 cassé |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 422 fichiers, **7 645 liens**, 0 cassé |
 | Bidirectionnalité des hubs | ✅ **0** retour manquant |
 | Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
 | `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
 | `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
-| `build_index.py --check` | ✅ `INDEX.md` à jour — **697 lignes**, **généré** par `scripts/build_index.py` |
-| Couverture œuvre ↔ penseur | **90 / 167 (53 %)** — 77 penseurs sans œuvre liée |
+| `build_index.py --check` | ✅ `INDEX.md` à jour — **699 lignes**, **généré** par `scripts/build_index.py` |
+| Couverture œuvre ↔ penseur | **91 / 168 (54 %)** — 77 penseurs sans œuvre liée |
 | Couverture concept ↔ œuvre | ✅ **104 / 104 (100 %)** |
 | Forces faibles (≤ 2 liens entrants) | ⚠️ **5** œuvres à 1 ou 2 liens entrants (câblées depuis leur auteur) |
 | Orphelins (0 lien entrant) | ✅ **0** |

@@ -3,6 +3,23 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-14** — **Fiche Friedrich Hayek créée (`C_Philosophes/Friedrich_Hayek.md`, 122 l.).**
+> Hayek était **absent du coffre** — 5 mentions en passing dans 4 fichiers, aucune fiche, aucune
+> entrée d'`INDEX.md`. **9 citations collationnées mot à mot** : *The Road to Serfdom* (1944, éd.
+> Routledge, **7 passages** : p. 19, 30 n. 1, 36, 37, 54, 75, 84 n. 1 — chaque page relue sur
+> l'image du fac-similé, offset *page imprimée = page du scan − 9*) et « The Use of Knowledge in
+> Society » (*AER* 35/4, 1945, **2 passages** : p. 519 et 526) ; **1 reproduite par source
+> secondaire** (le « cheval de Troie », *Law, Legislation and Liberty* vol. 2, 1976, p. 136, via
+> Johnston 1997 p. 82 et Sowell 2007 p. 149). **Divergence signalée** : Hayek écrit « the
+> *aspiration* for social justice » ; la formule virale dit « the *concept* of 'social justice' ».
+> **Effet de bord traité** : la filiation **Spencer → Hayek** reste au statut « rapporté » —
+> 0 mention de Spencer dans les deux textes collationnés — et le lien est désormais sourcé des
+> deux côtés. **Maillage** : 6 hubs + 3 concepts, **retours exigés posés dans les 9** ; 5
+> réciprocités de penseurs (Mill, Spencer, Rawls, Dewey, Marx). **Mesures** : `quality_gate.py` →
+> **PORTE OUVERTE** ; 422 fichiers / 7 645 liens / 0 cassé ; bidirectionnalité **OK** ; profondeur 0 ;
+> citations 0/0 ; artefacts 0 ; `INDEX.md` **699 l.** ; couverture œuvre ↔ penseur **91/168 (54 %)**.
+> **Suite** : la fiche d'œuvre ***The Road to Serfdom*** (1944) — texte **intégralement libre**, donc
+> collationnable — et **Mises**, toujours absent : l'école autrichienne reste un trou structurel.
 > Dernière mise à jour : **2026-11-14** — **Deux fiches d'œuvre créées + fiche Edward S. Herman.**
 > Les deux chantiers ouverts par la session précédente (S1 « *L'Essence du christianisme* » et la
 > boucle Chomsky) sont livrés : `D_Oeuvres/Essence_du_christianisme_Feuerbach/` (117 l., **12

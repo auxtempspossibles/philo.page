@@ -1,7 +1,10 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-14** — 8ᵉ session : **deux fiches
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-14** — 9ᵉ session : **fiche
+> Friedrich Hayek créée** (122 l., **9 citations collationnées mot à mot** sur *The Road to
+> Serfdom* et « The Use of Knowledge in Society », couverture œuvre ↔ penseur 53 % → **54 %**).
+> Avant cela, 8ᵉ session : **deux fiches
 > d'œuvre créées** (*L'Essence du christianisme*, Feuerbach, 117 l., **12 citations collationnées** ;
 > *Syntactic Structures*, Chomsky, 1957, **10 citations**) et **fiche Edward S. Herman créée**
 > (9ᵉ auteur contemporain), couverture œuvre ↔ penseur 53 % (90/167). Avant cela, 7ᵉ session :
@@ -32,6 +35,39 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-14 (9ᵉ session — fiche Friedrich Hayek)
+
+- **Ce qui a été fait** : **fiche `C_Philosophes/Friedrich_Hayek.md`** (**122 l.**), créée après
+  vérification que Hayek était **absent du coffre** : 5 mentions en passant, dans 4 fichiers, aucune
+  fiche, aucune entrée d'`INDEX.md`. **9 citations collationnées mot à mot** :
+  *The Road to Serfdom* (1944, éd. Routledge — **7 passages** : p. 19, 30 n. 1, 36, 37, 54, 75,
+  84 n. 1) et « The Use of Knowledge in Society » (*AER* 35/4, 1945 — **2 passages** : p. 519 et
+  526), plus **1 citation reproduite par source secondaire** (le « cheval de Troie »,
+  *Law, Legislation and Liberty*, vol. 2, 1976, p. 136, via Johnston 1997 p. 82 et Sowell 2007 p. 149).
+- **Méthode — la double collation** : le texte intégral de *The Road to Serfdom* est **librement
+  téléchargeable** (Internet Archive, `in.ernet.dli.2015.97402`) ; le `_djvu.xml` donne la pagination
+  (offset constant **page imprimée = page du scan − 9**, feuille *n* = scan *n+1*), mais l'OCR est
+  bruité (« Rule op Law », « Misea ») : **chaque citation retenue a été relue sur l'image de la page**
+  (feuilles 27, 38, 44, 45, 62, 83, 92). Le passage de la p. 30 est en **note 1**, non dans le corps
+  du texte — précision conservée dans la fiche.
+- **Divergence signalée** : la formule de Hayek est « the **aspiration** for social justice has been
+  the Trojan Horse… » ; la formule virale (« the **concept** of 'social justice'… ») est une
+  banalisation qui déplace le mot — les deux versions sont consignées.
+- **Effet de bord traité** : la filiation **Spencer → Hayek** était affirmée comme « rapportée »
+  dans `Herbert_Spencer` et dans la fiche d'œuvre *First Principles* ; la collation ne trouve
+  **aucune mention de Spencer** dans les deux textes de Hayek (0 occurrence) — le statut « rapporté »
+  est **conservé et justifié**, et le lien est désormais sourcé des deux côtés.
+- **Maillage** : **6 hubs** (06, 07, Positivisme, Philosophie politique, Épistémologie) et **3
+  concepts** (Justice, Liberté, Connaissance) — **retours exigés posés dans les 9** ; **5
+  réciprocités de penseurs** (Mill, Spencer, Rawls, Dewey, Marx).
+- **Couverture** : œuvre ↔ penseur **90/167 (53 %) → 91/168 (54 %)** ; 77 penseurs sans œuvre.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **422 fichiers / 7 645
+  liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ; `citation_check`
+  **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**699 l.**).
+- **Ce qui reste** : la fiche d'œuvre ***The Road to Serfdom*** (1944) — le texte est
+  **intégralement libre**, la fiche est réalisable avec collation mot à mot ; et **Mises**, le
+  mentor, toujours absent du coffre : l'école autrichienne reste un trou structurel.
 
 ## ▶ Reprise — 2026-11-14 (8ᵉ session — deux fiches d'œuvre + Edward S. Herman)
 
