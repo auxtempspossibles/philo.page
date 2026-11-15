@@ -962,9 +962,10 @@ du procès romain).
    `First_Principles_Spencer` (`b064418`, 05-11), que le décompte de cette liste n'intégrait pas :
    **le « 5/12 » des docs était donc déjà faux avant cette session**. Couverture **51 % → 53 %**
    (88/165), **77** penseurs sans œuvre.
-   *Reste : **5 œuvres** pour boucler S1 — `Feuerbach` (fr *Essence du christianisme*),
-   `Giordano_Bruno` (it), `Jean_Bodin` (fr), puis `Schelling` (allemand) et `Parmenide` (fragments
-   grecs) à traiter par sources secondaires assumées.*
+   **Fait le 15-11 (8/12)** : `Essence_du_christianisme_Feuerbach` (1841, **117 l.**, **15 citations
+   collationnées**) — voir §25. Couverture **53 % → 53 %** (89/165), **76** penseurs sans œuvre.
+   *Reste : **4 œuvres** pour boucler S1 — `Giordano_Bruno` (it), `Jean_Bodin` (fr), puis
+   `Schelling` (allemand) et `Parmenide` (fragments grecs) à traiter par sources secondaires assumées.*
 3. **Creusements restants** : le filtre dur (≤ 92 l., sans `Postérité`, inchangée depuis
    septembre) ne laisse que `Malebranche` (87), `Nicolas_de_Cues` (92), `Robert_Owen` (88),
    `Xenophon` (86) — à confirmer par `git log -1` avant d'écrire.
@@ -1210,3 +1211,51 @@ fiche cite le sommaire imprimé et signale l'écart.
 
 **Suite** : série S1, **5 œuvres restantes** — `Feuerbach` (*L'Essence du christianisme*, fr),
 `Giordano_Bruno` (it), `Jean_Bodin` (fr), `Schelling` (allemand), `Parmenide` (fragments grecs).
+
+---
+
+## 25. SESSION 2026-11-15 — création de la fiche d'œuvre *L'Essence du christianisme* (Feuerbach)
+
+Feuerbach (1804-1872) était le penseur le plus cité de la file S1 qui restait sans œuvre : sa fiche
+renvoie à *Essence* paragraphe par paragraphe, sans qu'aucune fiche d'œuvre n'existe. La session applique la règle de
+sortie de la série (une œuvre par session, citations collationnées mot à mot sur le texte primaire).
+
+| Élément | Contenu |
+|---|---|
+| `D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach.md` | **117 l.** ; **15 citations collationnées mot à mot** |
+| Source primaire | édition française de **1864** (Paris, Librairie internationale, A. Lacroix, Verboeckhoven & Cie), traduite de l'allemand **par Joseph Roy, avec autorisation de l'auteur** ; numérisée par Wikisource (`Feuerbach - Essence du Christianisme, 1864.pdf`, 407 pages de scan), transcription **proofread de niveau 4** dans l'espace `Page:` |
+| Pagination | relevée sur les **en-têtes de page** du même exemplaire : Préface p. I-XIX, Introduction p. 21-58, 1ʳᵉ partie p. 59-224, 2ᵉ partie p. 225-320, Notes p. 321-396 ; décalage constant `folio = scan − 11` |
+| Structure | les 28 chapitres avec leurs cotes de page, relevés sur le sommaire et les ouvertures de chapitre |
+| Maillage | 4 liens penseurs (Feuerbach, Marx, Engels, Hegel) **avec retours posés dans les 4 fiches** ; 4 concepts (`Aliénation`, `Conscience`, `Matière`, `Idée`) **avec retours posés** ; 3 disciplines ; 1 période |
+| Postérité | sourcée SEP : « Ludwig Feuerbach » (Todd Gooch, première publication 2013-12-09, révision substantive 2023-09-20) |
+
+**Méthode à retenir — le scan paginé proofread.** Pour un ouvrage ancien, la source la plus fiable
+n'est pas le texte brut mais les **pages `Page:`** d'une transcription proofread : chaque page y porte
+son folio dans l'en-tête `{{nr|…}}`, et l'OCR y est relu par un humain. La reconstruction du livre
+(407 pages) et l'extraction des folios se font par l'API MediaWiki (un lot de 25 pages par requête) ;
+la double vérification des folios (recto `{{nr|N|tête}}` / verso `{{nr||tête|N}}`) est indispensable,
+sinon la pagination est décalée d'une page sur les folios pairs.
+
+**Trouvaille de session** : la Préface de la seconde édition, collatée p. XIV, porte « La religion est
+le rêve de l'esprit humain » — l'exact pendant français de la citation allemande « Die Religion ist
+der Traum des menschlichen Geistes » que la fiche de l'auteur donnait comme **attestée** dans la même
+préface (1843). Les deux versions se vérifient donc l'une l'autre ; c'est un gain de collation, pas
+une coïncidence.
+
+**Divergence signalée** : l'édition française collationnée ajoute au texte allemand de 1841 la
+**Préface de la seconde édition** (1843) et un appareil de **Notes** (p. 321-396) ; les cotes de page
+sont donc celles de l'exemplaire français, non de l'original.
+
+**Effet de bord traité** : le lien vers `E_Concepts/Idee/Idee` a porté le concept à **8 citations**,
+donc sa cible de profondeur de 30 à 45 lignes ; la fiche n'en comptait que 35. Elle a été complétée
+dans le même lot (35 → 57 l.) par un **cinquième sens de l'Idée** — l'« idée mystique de l'espèce »
+de Feuerbach (p. 288) — et par une section « pièges de lecture ». C'est la troisième occurrence du
+piège de profondeur (après `Isaac_Newton` et `Determinisme`).
+
+**Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 418 fichiers / 7 523 liens /
+0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+`artifact_check` 0 ; `build_index --check` à jour (692 l.) ; couverture œuvre ↔ penseur
+**89/165 (53 %)**, 76 penseurs sans œuvre.
+
+**Suite** : série S1, **4 œuvres restantes** — `Giordano_Bruno` (it), `Jean_Bodin` (fr),
+`Schelling` (allemand), `Parmenide` (fragments grecs).

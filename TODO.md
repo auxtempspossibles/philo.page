@@ -3,6 +3,30 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-15** — **Fiche d'œuvre *L'Essence du christianisme* (Feuerbach, 1841) créée.**
+> Feuerbach (1804-1872) était le penseur le plus cité de la file S1 encore sans œuvre : sa fiche
+> renvoie à *Essence* sans qu'aucune fiche d'œuvre n'existe. Création de
+> [`D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach.md`](./D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach.md)
+> (**117 l.**) : **15 citations collationnées mot à mot** sur l'édition française de **1864**
+> (Paris, Librairie internationale, trad. **Joseph Roy**, « avec autorisation de l'auteur »),
+> numérisée par Wikisource et transcrite en **proofread de niveau 4** (407 pages de scan) : la
+> **pagination** (Préface p. I-XIX, Introduction p. 21-58, 1ʳᵉ partie p. 59-224, 2ᵉ partie p. 225-320,
+> Notes p. 321-396) est relevée sur les en-têtes de page, et les **28 chapitres** avec leurs cotes.
+> **Maillage** : 4 liens penseurs (Feuerbach, Marx, Engels, Hegel — retours posés dans les 4
+> fiches), 4 concepts (`Aliénation`, `Conscience`, `Matière`, `Idée` — retours posés), 3 disciplines,
+> 1 période. Postérité sourcée SEP (« Ludwig Feuerbach », Gooch, rév. 2023-09-20).
+> **Trouvaille** : la Préface porte p. XIV « La religion est le rêve de l'esprit humain » — l'exact
+> pendant français de la citation allemande que la fiche de l'auteur donnait comme attestée.
+> **Divergence signalée** : l'édition française ajoute au texte allemand de 1841 la Préface de la
+> seconde édition (1843) et les Notes finales ; les cotes sont celles de l'exemplaire français.
+> **Effet de bord traité** : le lien vers `E_Concepts/Idee/Idee` a porté le concept à 8 citations
+> (cible 30 → 45 l.) ; la fiche a été complétée de **35 à 57 l.** (cinquième sens de l'Idée).
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 418 fichiers / 7 523 liens / 0 cassé ;
+> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **692 l.** ; couverture œuvre ↔ penseur
+> **89/165 (53 %)** — 76 penseurs sans œuvre. Compteurs README corrigés (88→89 œuvres ;
+> 417→418 fichiers ; 7 499→7 523 liens ; 691→692 l. d'INDEX).
+> **Suite** : série S1, **4 œuvres restantes** — `Giordano_Bruno`, `Jean_Bodin`, `Schelling`,
+> `Parmenide`.
 > Dernière mise à jour : **2026-11-13** — **Fiche d'œuvre *Le Pragmatisme* (James, 1907) créée.**
 > William James (1842-1910) était le dernier auteur majeur de la série S1 encore sans œuvre : sa
 > fiche ne pointait que vers *Démocratie et éducation* (Dewey). Création de
@@ -428,13 +452,13 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 - **File** : 12 œuvres, rangs 26-60, ordre des liens entrants mesurés sur `C_Philosophes` (comptage
   **remesuré le 05-11**, forme enracinée `[[C_Philosophes/…]]`) — détail et ordre dans
   [PLAN](./PLAN) §18.5.2.
-- **Fait : 7/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
+- **Fait : 8/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
   `Apophthegmes_Diogene` (02-11), `Nouveau_Christianisme` (05-11),
   `Les_Origines_de_la_France_contemporaine` (05-11), `First_Principles_Spencer` (05-11),
-  `Pragmatism_James` (13-11).
-- **Reste : 5** — `Feuerbach` (fr *Essence du christianisme*), `Giordano_Bruno` (it, éd. Gentile déjà
-  localisée), `Jean_Bodin` (fr *Six Livres de la République*), puis `Schelling` (allemand) et
-  `Parmenide` (fragments grecs) à traiter par sources secondaires assumées.
+  `Pragmatism_James` (13-11), `Essence_du_christianisme_Feuerbach` (15-11).
+- **Reste : 4** — `Giordano_Bruno` (it, éd. Gentile déjà localisée), `Jean_Bodin` (fr *Six Livres
+  de la République*), puis `Schelling` (allemand) et `Parmenide` (fragments grecs) à traiter par
+  sources secondaires assumées.
 - **Règle de sortie par œuvre** : citations collationnées mot à mot sur le texte primaire, statut
   explicite (attesté / rapporté / non vérifié), maillage retour dans la fiche du penseur, 3 liens
   entrants au minimum, et les cinq garde-fous à 0 (`verify_links`, `--bidirectional`,

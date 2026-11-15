@@ -1,7 +1,11 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-13** — 6ᵉ session : **fiche d'œuvre
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-15** — 7ᵉ session : **fiche d'œuvre
+> *L'Essence du christianisme* (Feuerbach, 1841) créée** (117 l., 15 citations collationnées sur
+> l'édition française de 1864, transcription Wikisource proofread, pagination relevée sur l'exemplaire),
+> couverture œuvre ↔ penseur 89/165 (53 %).
+> Avant cela, 6ᵉ session : **fiche d'œuvre
 > *Le Pragmatisme* (James, 1907) créée** (119 l., 13 citations collationnées sur le texte intégral
 > Gutenberg PG 5116 **et** sur l'exemplaire imprimé 1907, pagination vérifiée page par page),
 > couverture œuvre ↔ penseur 52 % → 53 %. Décision de gabarit : les 98 fiches sans `## Postérité`
@@ -26,6 +30,37 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-15 (7ᵉ session — fiche d'œuvre *L'Essence du christianisme*, Feuerbach)
+
+- **Ce qui a été fait** : la série S1 s'est pursuit par **une œuvre**, avec collation mot à mot :
+  `D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach.md`
+  (**117 l.**, *L'Essence du christianisme*, 1841) — **15 citations collationnées**. Feuerbach
+  (1804-1872) était le penseur le plus cité de la file encore sans œuvre. **Maillage** : 4 liens
+  penseurs (Feuerbach, Marx, Engels, Hegel — **retours posés dans les 4 fiches**), 4 concepts
+  (`Aliénation`, `Conscience`, `Matière`, `Idée` — retours posés), 3 disciplines, 1 période.
+  Couverture œuvre ↔ penseur **53 % (89/165)**.
+- **Méthode à retenir — le scan paginé proofread** : pour un ouvrage ancien, la source la plus fiable
+  n'est pas le texte brut mais les **pages `Page:`** d'une transcription proofread (niveau 4) : chaque
+  page porte son folio dans l'en-tête `{{nr|…}}`. Reconstruction par l'API MediaWiki (lots de 25
+  pages), et **double vérification des folios** : recto `{{nr|N|tête}}` / verso `{{nr||tête|N}}` —
+  sans cela la pagination est décalée d'une page sur les folios pairs (offset constant ici :
+  `folio = scan − 11`).
+- **Trouvaille** : la Préface de la seconde édition porte p. XIV « La religion est le rêve de l'esprit
+  humain » — l'exact pendant français de la citation allemande « Die Religion ist der Traum des
+  menschlichen Geistes », que la fiche de l'auteur donnait comme **attestée** dans cette même
+  préface (1843). Les deux versions se vérifient l'une l'autre.
+- **Divergence signalée** : l'édition française collationnée (1864) ajoute au texte allemand de 1841
+  la Préface de la seconde édition et les Notes finales (p. 321-396) ; les cotes sont celles de
+  l'exemplaire français.
+- **Effet de bord traité** : le lien vers `E_Concepts/Idee/Idee` a porté le concept à 8 citations
+  (cible 30 → 45 l.) alors qu'il n'en comptait que 35 → complété à **57 l.** (cinquième sens de
+  l'Idée). **Troisième occurrence** du piège de profondeur (après `Isaac_Newton`, `Determinisme`).
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 418 fichiers / 7 523 liens /
+  0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+  `artifact_check` 0 ; `build_index --check` à jour (692 l.) ; couverture **89/165 (53 %)**.
+- **Suite** : série S1, **4 œuvres restantes** — `Giordano_Bruno` (it), `Jean_Bodin` (fr),
+  `Schelling` (allemand), `Parmenide` (fragments grecs).
 
 ## ▶ Reprise — 2026-11-13 (6ᵉ session — fiche d'œuvre *Le Pragmatisme*, William James)
 
