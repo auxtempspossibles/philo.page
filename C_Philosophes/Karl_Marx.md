@@ -72,7 +72,7 @@
 
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** — Marx « renverse » la dialectique hégélienne : ce n'est pas l'idée qui se déploie mais le prolétariat dans les rapports de production. La « mystique spéculative » devient critique de l'idéologie.
-- **Filiation · [[C_Philosophes/Feuerbach|Feuerbach]]** — Héritier et critique : le matérialisme de Feuerbach est contemplatif ; Marx y ajoute la praxis transformatrice.
+- **Filiation · [[C_Philosophes/Feuerbach|Feuerbach]]** — Héritier et critique : le matérialisme de Feuerbach est contemplatif ; Marx y ajoute la praxis transformatrice. Œuvre visée : [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]] (1841).
 - **Collaboration · [[C_Philosophes/Friedrich_Engels|Engels]]** — Co-auteur du *Manifeste*, de l'*Idéologie allemande* et de l'*Anti-Dühring* ; éditeur posthume du *Capital*.
 - **Influence · Rousseau** — Critique de la propriété privée et de l'inégalité dans le *Discours*.
 - **Influence · Épicure** — Dissertation de doctorat sur l'atomisme et le clinamen ; la liberté individuelle comme déclinaison du clinamen.

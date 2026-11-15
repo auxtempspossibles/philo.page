@@ -94,6 +94,7 @@
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
 - **Concept** → [[E_Concepts/Alienation/Alienation|Aliénation]].
+- **Œuvre centrale** → [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]] (1841, texte vérifié) : le livre où la théologie est ramenée à l'anthropologie.
 
 ## Concepts associés
 - **Gattungswesen** — Être générique et intersubjectif ; l’espèce n’est pas une simple somme d’individus.

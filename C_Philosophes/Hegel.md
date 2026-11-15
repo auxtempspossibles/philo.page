@@ -83,7 +83,7 @@
 - **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** — La volonté générale, le contrat ; Hegel reprend mais dépasse : la volonté abstraite de Rousseau est dépassée par la volonté éthique de l'État.
 - **Continuité · Hölderlin** — Ami du Tübinger ; l'idéal esthétique et la beauté comme manifestation de l'Absolu.
 - **Opposition · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** — Critique de la subjectivité : l'existence précède le système, la foi est saut qualitatif.
-- **Opposition · [[C_Philosophes/Feuerbach|Feuerbach]]** — Critique matérialiste : la théologie est l'anthropologie inversée ; l'aliénation religieuse.
+- **Opposition · [[C_Philosophes/Feuerbach|Feuerbach]]** — Critique matérialiste : la théologie est l'anthropologie inversée ; l'aliénation religieuse. Œuvre visée : [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]] (1841), qui attaque la prétention hégélienne à réconcilier religion et philosophie.
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** — Le « renversement » matérialiste : la dialectique est dans les rapports de production, non dans l'idée.
 - **Opposition · [[C_Philosophes/Schopenhauer|Schopenhauer]]** — Critique de la rationalité hégélienne ; la volonté comme chose en soi.
 - **Continuité · [[C_Philosophes/Husserl|Husserl]]** — La phénoménologie reprend la méthode de la *Phénoménologie* hégélienne.

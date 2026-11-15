@@ -43,7 +43,7 @@ puissance par ce qui s 'en est fait (paraphrase).
 
 - Penseurs : [[C_Philosophes/Karl_Marx|Karl Marx]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Descartes|Descartes]]
 - Concepts : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Forme/Forme|Forme]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Matiere/Matiere|Matière]] · [[E_Concepts/Nature/Nature|Nature]]
-- Œuvres : [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] · [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]] · [[D_Oeuvres/Leviathan_Hobbes/Leviathan_Hobbes|Léviathan]] · [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]] · [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]]
+- Œuvres : [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] · [[D_Oeuvres/De_Anima_Aristote/De_Anima_Aristote|De l'âme]] · [[D_Oeuvres/Leviathan_Hobbes/Leviathan_Hobbes|Léviathan]] · [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]] · [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]] · [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]]
 
 ---
 *Enrichie le : 2026-10-20 (P15 — 21 → 33 l. ; le couple hylè/morphè et la caractère de la matière comme puissance d'être sont présentés comme reconstitutions d'après la fiche d'Aristote du corpus.)*

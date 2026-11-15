@@ -74,7 +74,7 @@
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → collaboration de quarante ans, co-auteur, financeur, éditeur posthume des livres II et III du *Capital*
 - **Influence · [[C_Philosophes/Hegel|Hegel]]** → la dialectique reprise, retournée et « matérialisée » (les trois lois de l'*Anti-Dühring* systématisent Hegel)
-- **Continuité · [[C_Philosophes/Feuerbach|Feuerbach]]** → le bilan de 1886 (*Ludwig Feuerbach*) : Hegel idéaliste, Feuerbach matérialiste mais sans dialectique, Marx et Engels achèvent le mouvement
+- **Continuité · [[C_Philosophes/Feuerbach|Feuerbach]]** → le bilan de 1886 (*Ludwig Feuerbach*) : Hegel idéaliste, Feuerbach matérialiste mais sans dialectique, Marx et Engels achèvent le mouvement. Œuvre visée : [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]] (1841).
 - **Influence · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → influence sur *L'origine de la famille* (genèse de l'inégalité, critique de la propriété) réinterprétée par l'anthropologie de Morgan
 - **Opposition · [[C_Philosophes/Saint_Simon|Saint-Simon]], [[C_Philosophes/Charles_Fourier|Fourier]], [[C_Philosophes/Robert_Owen|Owen]]** → les « utopistes » honorés mais dépassés (socialisme scientifique contre utopique)
 - **Opposition · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → l'écrit où Saint-Simon fait du christianisme une morale de l'amélioration de la classe la plus pauvre ; Engels range cette œuvre parmi les socialismes utopiques (*Socialisme utopique et socialisme scientifique*, 1880).

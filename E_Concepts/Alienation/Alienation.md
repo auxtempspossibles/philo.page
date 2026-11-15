@@ -41,7 +41,7 @@ Feuerbach explique la religion par la projection : l'homme se représente ses pr
 
 - Courant : [[05_XIXe_Siecle/Marxisme/Marxisme\|Matérialisme et socialisme]]
 - Concepts : [[E_Concepts/Dialectique/Dialectique\|Dialectique]] · [[B_Disciplines/Existentialisme/Existentialisme\|Existentialisme]] (désespoir)
-- Œuvres : [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l Esprit]]
+- Œuvres : [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l Esprit]] · [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]]
 
 ---
 *Créée le : 2026-09-07*
