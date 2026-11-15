@@ -56,7 +56,7 @@ Ces trois enseignements — équilibre, choix rationnel sous incertitude, répon
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Bien/Bien\|Bien]] · [[E_Concepts/Dignite_Homme/Dignite_Homme\|Dignité de l'homme]] · [[E_Concepts/Responsabilite/Responsabilite\|Responsabilité]]
-- Œuvres : [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]] · [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]]
+- Œuvres : [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]] · [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice]] · [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|La Route du servage]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]]
 - Penseurs : [[C_Philosophes/Platon\|Platon]] · [[C_Philosophes/Aristote\|Aristote]] · [[C_Philosophes/Rawls\|Rawls]] · [[C_Philosophes/Jean_Jacques_Rousseau\|Jean-Jacques Rousseau]] · [[C_Philosophes/Levinas\|Levinas]] · [[C_Philosophes/John_Stuart_Mill\|John Stuart Mill]] · [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]]
 
 ---

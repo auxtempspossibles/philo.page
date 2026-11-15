@@ -82,7 +82,7 @@
 
 ## Liens avec d'autres philosophes
 
-- **Citation · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → la note 1 de la page 19 de *The Road to Serfdom* (1944) cite Dewey, « Liberty and Social Control » (*The Social Frontier*, novembre 1935, p. 41) : « the demand for liberty is demand for power ». Dewey est la charnière que Hayek refuse — et qu'il cite précisément pour cela.
+- **Citation · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → la note 1 de la page 19 de *The Road to Serfdom* (1944) cite Dewey, « Liberty and Social Control » (*The Social Frontier*, novembre 1935, p. 41) : « the demand for liberty is demand for power ». Dewey est la charnière que Hayek refuse — et qu'il cite précisément pour cela. → Œuvre : [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|*The Road to Serfdom*]] (1944).
 - **Filiation · [[C_Philosophes/Charles_Sanders_Peirce|Peirce]]** → le pragmatisme, dont Dewey reconnaît la dette pour ses vues madures, tout en en instrumentant la méthode.
 - **Influence · [[C_Philosophes/William_James|James]]** → les *Principes de psychologie* (1890) lui donnent « une direction et une qualité nouvelles » ; il prolonge le fonctiorialisme en philosophie de l'éducation.
 - **Influence · [[C_Philosophes/Hegel|Hegel]]** → la synthèse sujet/objet, matière/esprit, divin/humain comme « immense libération » — mais le « dépôt hégélien permanent » de sa maturité reste débattu.

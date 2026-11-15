@@ -95,7 +95,7 @@
 
 ## Liens avec d'autres philosophes
 
-- **Continuité · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → il cite *On Liberty* dès l'Introduction de *The Road to Serfdom* (1944, p. 5) et *Principles of Political Economy* (ch. VIII, p. 84, n. 1) : Hayek retient la doctrine des limites de l'intervention, et la formule sur « un petit nombre d'hommes pesant tout le monde dans la balance » est une reprise quasi littérale de Mill (*Principles of Political Economy*, Bk. I, ch. II, § 4).
+- **Continuité · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → il cite *On Liberty* dès l'Introduction de *The Road to Serfdom* (1944, p. 5) et *Principles of Political Economy* (ch. VIII, p. 84, n. 1) : Hayek retient la doctrine des limites de l'intervention, et la formule sur « un petit nombre d'hommes pesant tout le monde dans la balance » est une reprise quasi littérale de Mill (*Principles of Political Economy*, Bk. I, ch. II, § 4). → Œuvre : [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|*The Road to Serfdom*]] (1944).
 - **Influence · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]** (1875-1894) → la logique inductive appliquée à l'histoire : Taine transforme *Le Positivisme anglais* en méthode d'explication documentaire.
 - **Période · [[05_XIXe_Siecle/periode|XIXe siècle]]** → Fiche de contexte : utilitarisme anglais (Bentham, Mill), positivisme, libéralisme victorien.
 - **Filiation · Bentham** → Le maître et le fondateur de l'utilitarisme. Mill reprend le « plus grand bonheur » comme critère, mais en **corrige** l'hédonisme quantitatif (qualité des plaisirs, distinction qualitative). [Fiche Bentham absente du dossier `C_Philosophes/`.]

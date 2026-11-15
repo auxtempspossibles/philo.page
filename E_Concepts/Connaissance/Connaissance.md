@@ -52,7 +52,7 @@ Ces trois enseignements — synthèse, pratique, collectivité — transforment 
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Maieutique/Maieutique]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Observation/Observation\|Observation]]
-- Œuvres : [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]] · [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|les Pensées]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]]
+- Œuvres : [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]] · [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|La Route du servage]] · [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|les Pensées]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Hume\|Hume]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Wittgenstein\|Wittgenstein]] · [[C_Philosophes/Lachelier|Lachelier]]
 
 ---
