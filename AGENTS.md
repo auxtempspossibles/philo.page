@@ -3,7 +3,8 @@
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
 > quoi que ce soit dans le vault. Dernière révision : **2026-11-14** — 9ᵉ session : **fiche
 > Friedrich Hayek créée** (122 l., **9 citations collationnées mot à mot** sur *The Road to
-> Serfdom* et « The Use of Knowledge in Society », couverture œuvre ↔ penseur 53 % → **54 %**).
+> Serfdom* et « The Use of Knowledge in Society », couverture œuvre ↔ penseur 53 % → **54 %**),
+> puis **fiche d'œuvre *The Road to Serfdom*** (214 l., **16 citations collationnées mot à mot**).
 > Avant cela, 8ᵉ session : **deux fiches
 > d'œuvre créées** (*L'Essence du christianisme*, Feuerbach, 117 l., **12 citations collationnées** ;
 > *Syntactic Structures*, Chomsky, 1957, **10 citations**) et **fiche Edward S. Herman créée**
@@ -35,6 +36,45 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-14 (10ᵉ session — fiche d'œuvre *The Road to Serfdom*)
+
+- **Ce qui a été fait** : **fiche `D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek.md`**
+  (**214 l.**), 2ᵉ lot de la journée, après la fiche Hayek. **16 citations collationnées mot à
+  mot** sur l'exemplaire intégral de la **1re édition Routledge de 1944** (fac-similé Internet
+  Archive `in.ernet.dli.2015.97402`, 190 pages de scan) : Préface p. v et vi · ch. I p. 9 ·
+  ch. II p. 19 · ch. III p. 30 n. 1 · ch. IV p. 36 · ch. V p. 43 · ch. VI p. 54 · ch. VII p. 75 ·
+  ch. VIII p. 84 n. 1 · ch. IX p. 90 · ch. X p. 101 · ch. XI p. 114 · ch. XII p. 125 ·
+  ch. XV p. 165 · Conclusion p. 177. **Chaque page a été relue sur l'image** du fac-similé.
+- **Méthode — le sommaire imprimé fait foi** : l'OCR du sommaire donnait « 33 » pour le début
+  du ch. IV ; l'**image imprimée donne 32**. La structure (15 chapitres + Introduction p. 1 +
+  Conclusion p. 177 + Note bibliographique p. 179 + Index p. 181) est reprise du sommaire imprimé
+  vérifié sur l'image (p. vii-viii).
+- **Piège majeur — le foliotage n'est pas régulier** : le décalage entre page du scan et page
+  imprimée vaut **9** jusqu'à la p. ~154, puis **7** à partir de la p. ~163 (deux feuilles
+  manquent dans la numérisation). L'affirmation « décalage constant de 9 » portée par la fiche
+  Hayek de la 9ᵉ session est **corrigée dans les deux fiches** : aucune pagination n'est déduite
+  par calcul, elle est lue sur l'image.
+- **Vérifié aussi** : la page de titre (« First Published March 1944 », réimpressions d'avril et
+  de juin 1944, « Popular Edition » d'octobre 1944, dédicace « To the Socialists of All
+  Parties ») et la signature de la Préface (« London School of Economics, Cambridge, December,
+  1943 ») — l'ouvrage est le premier jet de l'article « Freedom and the Economic System »
+  (*Contemporary Review*, avril 1938 ; reprint en *Public Policy Pamphlets*, University of
+  Chicago Press, 1939).
+- **Maillage** : **5 réciprocités de penseurs** exigées par le garde-fou de bidirectionnalité
+  (Mill, Dewey, Spencer, Rawls, Marx ; le retour dans la fiche Hayek datait de la 9ᵉ session) ;
+  **4 concepts** enrichis (Justice, Liberté, Connaissance, Pouvoir), qui listent désormais
+  l'œuvre dans leur rubrique « Œuvres ».
+- **Couverture** : œuvre ↔ penseur **91/168 (54 %)** — le compteur ne bouge pas parce que Hayek
+  était **déjà compté** à la 9ᵉ session par un lien depuis la fiche d'œuvre *First Principles*
+  (faux positif du sens de lecture) ; il a désormais une œuvre **réelle**, et le total des œuvres
+  passe de 90 à **91**.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **423 fichiers / 7 680
+  liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ; `citation_check`
+  **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**700 l.**).
+- **Ce qui reste** : **Mises**, toujours absent — l'école autrichienne reste un trou structurel ;
+  et les 4 œuvres de S1 (`Giordano_Bruno` it, `Jean_Bodin` fr, `Schelling` de, `Parmenide`
+  fragments grecs).
 
 ## ▶ Reprise — 2026-11-14 (9ᵉ session — fiche Friedrich Hayek)
 

@@ -3,6 +3,25 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-14** — **Fiche d'œuvre *The Road to Serfdom* créée (`D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek.md`, 214 l.).**
+> 2ᵉ lot de la journée, après la fiche Hayek. **16 citations collationnées mot à mot** sur la
+> **1re édition Routledge de 1944** (fac-similé Internet Archive `in.ernet.dli.2015.97402`,
+> 190 pages) : Préface p. v-vi, ch. I p. 9, II p. 19, III p. 30 n. 1, IV p. 36, V p. 43, VI p. 54,
+> VII p. 75, VIII p. 84 n. 1, IX p. 90, X p. 101, XI p. 114, XII p. 125, XV p. 165, Conclusion
+> p. 177 — **chaque page relue sur l'image**. **Piège majeur** : le décalage scan → page imprimée
+> vaut 9 jusqu'à la p. ~154 puis 7 après la p. ~163 (deux feuilles manquent dans la
+> numérisation) — l'affirmation « décalage constant » de la fiche Hayek est **corrigée dans les
+> deux fiches** ; l'OCR du sommaire donnait « 33 » pour le ch. IV, l'image imprimée donne
+> **32**. **Vérifié aussi** : page de titre (première publication mars 1944, dédicace « To the
+> Socialists of All Parties ») et signature de la Préface (décembre 1943, LSE). **Maillage** :
+> 5 réciprocités de penseurs exigées par le garde-fou (Mill, Dewey, Spencer, Rawls, Marx) ;
+> 4 concepts enrichis (Justice, Liberté, Connaissance, Pouvoir). **Mesures** : `quality_gate.py`
+> → **PORTE OUVERTE** ; 423 fichiers / 7 680 liens / 0 cassé ; bidirectionnalité **OK** ;
+> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **700 l.** ; couverture œuvre ↔ penseur
+> **91/168 (54 %)** — Hayek était déjà compté par un faux positif (lien depuis *First Principles*),
+> il a désormais une œuvre réelle ; œuvres 90 → **91**.
+> **Suite** : **Mises**, toujours absent — l'école autrichienne reste un trou structurel ; restent
+> les 4 œuvres de S1 (`Giordano_Bruno`, `Jean_Bodin`, `Schelling`, `Parmenide`).
 > Dernière mise à jour : **2026-11-14** — **Fiche Friedrich Hayek créée (`C_Philosophes/Friedrich_Hayek.md`, 122 l.).**
 > Hayek était **absent du coffre** — 5 mentions en passing dans 4 fichiers, aucune fiche, aucune
 > entrée d'`INDEX.md`. **9 citations collationnées mot à mot** : *The Road to Serfdom* (1944, éd.
