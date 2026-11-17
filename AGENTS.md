@@ -1,10 +1,14 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-15** — 11ᵉ session : **fiche d'œuvre
-> *L'Essence du christianisme* (Feuerbach, 1841) créée puis fusionnée** (148 l., **22 citations
-> collationnées** sur l'édition française de 1864, transcription Wikisource proofread, pagination
-> relevée sur l'exemplaire), couverture œuvre ↔ penseur 53 %.
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-16** — 12ᵉ session : **fiche d'œuvre
+> *Dialoghi metafisici* (Giordano Bruno, 1584) créée** (141 l., **16 citations collationnées mot à
+> mot** sur l'exemplaire imprimé de l'édition Gentile, Laterza, 1925 ; pagination établie par trois
+> sources concordantes — `pagelist`, `scandata.xml` d'IA, folio transcrit — et vérifiée sur l'image
+> ; 3 défauts de la transcription Wikisource, non proofread, corrigés d'après l'imprimé).
+> Avant cela, 11ᵉ session : **fiche d'œuvre *L'Essence du christianisme* (Feuerbach, 1841) créée puis
+> fusionnée** (148 l., **22 citations collationnées** sur l'édition française de 1864, transcription
+> Wikisource proofread, pagination relevée sur l'exemplaire), couverture œuvre ↔ penseur 53 %.
 > Avant cela, 10ᵉ session : **fiche d'œuvre *The Road to Serfdom* (Hayek, 1944) créée** (214 l., 16 citations collationnées).
 > Avant cela, 9ᵉ session : **fiche Friedrich Hayek créée** (122 l., 9 citations collationnées mot à mot).
 > Avant cela, 8ᵉ session : **deux fiches d'œuvre créées** (*L'Essence du christianisme*, Feuerbach,
@@ -36,6 +40,48 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-16 (12ᵉ session — fiche d'œuvre *Dialoghi metafisici*, Giordano Bruno)
+
+- **Ce qui a été fait** : la série S1 s'est pursuit par une **œuvre** — les trois dialogues
+  métaphysiques de Bruno (*La cena de le ceneri*, *De la causa, principio e uno*, *De l'infinito,
+  universo e mondi*, tous publiés **à Londres en 1584**) forment le volume des *Dialoghi
+  metafisici*. Création de
+  `D_Oeuvres/Giordano_Bruno/Giordano_Bruno.md` (**141 l.**) — **16 citations collationnées mot à
+  mot** sur l'**exemplaire imprimé** de l'**édition Giovanni Gentile**, *Dialoghi metafisici*,
+  *Opere italiane* I, Bari, Laterza, **1925** (2ᵉ édition revue et augmentée ; Internet Archive
+  `bruno-dialoghi-metafisici`, 448 feuilles ; retranscrit sur Wikisource italien).
+  **Maillage** : retour dans la fiche de Bruno ; **6 concepts** (`Apeiron`, `Moteur_immobile`,
+  `Causalite`, `Les_quatre_causes`, `Matiere`, `Espace` — retours posés) ; **2 disciplines**
+  (Métaphysique, Ontologie) ; **2 courants** (Humanisme, Science) ; la période (03_Renaissance).
+- **Méthode à retenir — la pagination sans gabarit `{{nr}}`** : les pages `Pagina:` de Bruno ne
+  portent **aucun** gabarit de folio (contrairement à Feuerbach). La page imprimée a été établie
+  par **trois sources concordantes** — le `pagelist` de l'`Indice:` (`23=1`, soit **scan − 22**), le
+  `scandata.xml` d'Internet Archive (**420/420 pages conformes**) et le folio transcrit en tête de
+  page (**233 pages sur 448, toutes conformes**) — puis **vérifiée sur l'image** pour chacune des
+  16 pages citées. ⚠️ Les **pages d'ouverture de dialogue ne portent pas de folio imprimé**
+  (p. 247, p. 338) : leur pagination repose sur le `pagelist` et le `scandata`, pas sur une lecture.
+- **Piège majeur — la transcription n'est pas proofread** : les pages `Pagina:` de Bruno sont de
+  **niveau 1**. La collation a donc été faite **sur l'imprimé** : trois défauts de la transcription
+  ont été corrigés (« si » → « **sii** possibile », p. 100 ; virgule parasite, p. 204 ; « **il**
+  spacio » → « **lo** spacio », p. 338) — ce dernier **était repris dans la fiche de l'auteur, qui a
+  été corrigée le même jour**. La transcription accentue en outre systématiquement « piú », « puó »
+  pour « più », « può ».
+- **Divergence signalée** : l'exemplaire collationné est l'édition de **1925** (notes de Gentile,
+  Préface p. V-XXIII, Appendice p. 419-426), non les éditions de 1584 ; les cotes sont celles de
+  l'exemplaire.
+- **Effet de bord — 3 faux positifs de couverture** : la fiche d'œuvre mentionne **Cues, Ficin et
+  Parménide** ; le garde-fou de bidirectionnalité a imposé trois réciproques, ce qui les fait
+  compter comme « ayant une œuvre liée » alors qu'ils n'en ont pas. Le compteur passe à
+  **95/168 (56 %)** ; la couverture **réelle** est **92/168 (55 %)** — documenté dans le README,
+  le TODO et la fiche d'œuvre. C'est la **deuxième occurrence** du piège du sens de lecture
+  (après Hayek, compté via *First Principles*).
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **424 fichiers /
+  7 721 liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ;
+  `citation_check` **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**701 l.**) ;
+  couverture œuvre ↔ penseur **95/168 (56 %)** dont 3 faux positifs ; **92** œuvres.
+- **Suite** : série S1, **3 œuvres restantes** — `Jean_Bodin` (fr), `Schelling` (allemand),
+  `Parmenide` (fragments grecs).
 
 ## ▶ Reprise — 2026-11-15 (11ᵉ session — fiche d'œuvre *L'Essence du christianisme*, Feuerbach — fusionnée)
 

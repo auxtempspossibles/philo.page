@@ -3,6 +3,32 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-16** — **Fiche d'œuvre *Dialoghi metafisici* (Giordano Bruno, 1584) créée.**
+> Les trois dialogues métaphysiques de Bruno (*La cena de le ceneri*, *De la causa, principio e uno*,
+> *De l'infinito, universo e mondi*) forment le volume des *Dialoghi metafisici* ; la fiche de l'auteur
+> renvoyait à ces trois ouvrages sans qu'aucune fiche d'œuvre n'existe. Création de
+> [`D_Oeuvres/Giordano_Bruno/Giordano_Bruno.md`](./D_Oeuvres/Giordano_Bruno/Giordano_Bruno.md)
+> (**141 l.**) : **16 citations collationnées mot à mot** sur l'**exemplaire imprimé** de l'édition
+> **Giovanni Gentile**, *Dialoghi metafisici*, *Opere italiane* I, Bari, Laterza, **1925**
+> (2ᵉ édition revue et augmentée), numérisé par Internet Archive (`bruno-dialoghi-metafisici`,
+> 448 feuilles) et retranscrit sur Wikisource italien. **Pagination imprimée = scan − 22**, établie
+> par **trois sources concordantes** (pagelist de l'`Indice:` ; `scandata.xml` d'IA, **420/420** ;
+> folio transcrit en tête de page), puis **vérifiée sur l'image pour chacune des 16 pages citées**.
+> **Méthode** : la transcription de Wikisource est de **niveau 1** (non proofread) et porte des
+> défauts que seul l'imprimé corrige — « si » → « **sii** » (p. 100), virgule parasite (p. 204),
+> « **il** spacio » → « **lo** spacio » (p. 338, **erreur reprise dans la fiche de l'auteur et
+> corrigée le même jour**) — et accentue systématiquement « piú », « puó » pour « più », « può ».
+> Une citation **chevauche une charnière de page** (p. 269→270).
+> **Maillage** : retour dans la fiche de Bruno ; 6 concepts (`Apeiron`, `Moteur_immobile`,
+> `Causalite`, `Les_quatre_causes`, `Matiere`, `Espace` — retours posés) ; 2 disciplines
+> (Métaphysique, Ontologie) ; 2 courants (Humanisme, Science) ; la période (03_Renaissance).
+> **Effet de bord** : les mentions de Cues, Ficin et Parménide dans la fiche d'œuvre ont imposé
+> 3 réciproques — et **3 faux positifs de couverture** (aucun n'a d'œuvre propre) : le compteur
+> passe à **95/168** alors que la couverture réelle est **92/168 (55 %)**.
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 424 fichiers / 7 721 liens / 0 cassé ;
+> bidirectionnalité **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **701 l.** ;
+> couverture œuvre ↔ penseur **95/168 (56 %)** — dont 3 faux positifs.
+> **Suite** : série S1, **3 œuvres restantes** — `Jean_Bodin`, `Schelling`, `Parmenide`.
 > Dernière mise à jour : **2026-11-15** — **Fiche d'œuvre *L'Essence du christianisme* (Feuerbach, 1841) créée puis fusionnée.**
 > Feuerbach (1804-1872) était le penseur le plus cité de la file S1 encore sans œuvre : sa fiche
 > renvoie à *Essence* sans qu'aucune fiche d'œuvre n'existe. Création de
@@ -539,13 +565,13 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 - **File** : 12 œuvres, rangs 26-60, ordre des liens entrants mesurés sur `C_Philosophes` (comptage
   **remesuré le 05-11**, forme enracinée `[[C_Philosophes/…]]`) — détail et ordre dans
   [PLAN](./PLAN) §18.5.2.
-- **Fait : 8/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
+- **Fait : 9/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
   `Apophthegmes_Diogene` (02-11), `Nouveau_Christianisme` (05-11),
   `Les_Origines_de_la_France_contemporaine` (05-11), `First_Principles_Spencer` (05-11),
-  `Pragmatism_James` (13-11), `Essence_du_christianisme_Feuerbach` (15-11).
-- **Reste : 4** — `Giordano_Bruno` (it, éd. Gentile déjà localisée), `Jean_Bodin` (fr *Six Livres
-  de la République*), puis `Schelling` (allemand) et `Parmenide` (fragments grecs) à traiter par
-  sources secondaires assumées.
+  `Pragmatism_James` (13-11), `Essence_du_christianisme_Feuerbach` (15-11),
+  `Giordano_Bruno` (*Dialoghi metafisici*, 16-11).
+- **Reste : 3** — `Jean_Bodin` (fr *Six Livres de la République*), puis `Schelling` (allemand) et
+  `Parmenide` (fragments grecs) à traiter par sources secondaires assumées.
 - **Règle de sortie par œuvre** : citations collationnées mot à mot sur le texte primaire, statut
   explicite (attesté / rapporté / non vérifié), maillage retour dans la fiche du penseur, 3 liens
   entrants au minimum, et les cinq garde-fous à 0 (`verify_links`, `--bidirectional`,
