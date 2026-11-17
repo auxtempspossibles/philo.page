@@ -93,6 +93,7 @@
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
+- **Œuvre centrale** → [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]] (1841) → l'analyse anthropologique du christianisme dont la thèse XI de [[C_Philosophes/Karl_Marx|Marx]] fait le point de départ de la critique de la praxis.
 - **Concept** → [[E_Concepts/Alienation/Alienation|Aliénation]].
 - **Œuvre centrale** → [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]] (1841, texte vérifié) : le livre où la théologie est ramenée à l'anthropologie.
 

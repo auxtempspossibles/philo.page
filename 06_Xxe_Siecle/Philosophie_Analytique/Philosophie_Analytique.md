@@ -27,6 +27,7 @@ Le projet central est la clarification : la philosophie doit être une activité
 * [[C_Philosophes/Russell|Russell]] : *Mystère de la philosophie*, logique, théorie des descriptions.
 * [[C_Philosophes/Wittgenstein|Wittgenstein]] : *Tractatus*, *Investigations philosophiques*, limites du langage.
 * [[C_Philosophes/Kuhn|Thomas Kuhn]] : *Structure des révolutions scientifiques* (1962) — les paradigmes et les crises ; la philosophie des sciences au contact de l 'histoire.
+* [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] : la grammaire générative et la critique du béhaviorisme — le langage comme faculté innée, l'esprit comme objet scientifique (voir aussi la philosophie du langage).
 
 ## Héritage
 

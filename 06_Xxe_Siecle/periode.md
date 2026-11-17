@@ -83,6 +83,10 @@ La philosophie analytique est dominante dans le monde anglo-saxon. Elle se conce
 | **Wittgenstein** | Comment le langage structure-t-il notre pensée ? |
 | **Rawls** | Quelles institutions sont justes dans une société pluraliste ? |
 
+### Le tournant cognitif
+
+Contre le béhaviorisme, [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] (né en 1928) replace l'esprit au centre des sciences du langage : la grammaire générative (*Syntactic Structures*, 1957) décrit une faculté innée qui engendre une infinité de phrases à partir d'un ensemble fini de règles. Sa critique de *Verbal Behavior* de Skinner (1959) est l'un des actes de naissance des sciences cognitives ; le débat de 1971 avec Foucault sur la « nature humaine » a fixé l'opposition entre rationalisme et historicisme.
+
 ### Le tournant linguistique et son versant français
 
 Le langage n'est pas seulement l'objet de la philosophie analytique : il devient, en France, le lieu où se reformulent l'inconscient, l'écriture et le pouvoir.
@@ -106,6 +110,7 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 | **Hannah Arendt** | 1906–1975 | [C_Philosophes/Hannah_Arendt.md](../C_Philosophes/Hannah_Arendt) | Banalité du mal, espace public, pluralité |
 | **Michel Foucault** | 1926–1984 | [C_Philosophes/Foucault.md](../C_Philosophes/Foucault) | Pouvoir/savoir, biopolitique, dispositifs |
 | **Nicolás Gómez Dávila** | 1913–1994 | [C_Philosophes/Nicolas_Gomez_Davila.md](../C_Philosophes/Nicolas_Gomez_Davila) | Critique réactionnaire de la modernité et de la démocratie ; théologie politique, scolies |
+| **Friedrich Hayek** | 1899–1992 | [C_Philosophes/Friedrich_Hayek.md](../C_Philosophes/Friedrich_Hayek) | Ordre spontané, règle de droit, le « mirage de la justice sociale » |
 | **Slavoj Žižek** | 1949– | [F_Auteurs_Contemporains/Slavoj_Zizek.md](../F_Auteurs_Contemporains/Slavoj_Zizek) | Critique de l'idéologie, lecture lacanienne de Hegel et de Marx, « communisme qualifié » |
 
 ### Le débat central : pouvoir vs liberté
@@ -114,6 +119,7 @@ Le XXe siècle voit l'émergence d'une **philosophie politique** engagée, confr
 |---|---|
 | **Arendt** | Comment préserver l'espace public face au totalitarisme ? |
 | **Foucault** | Comment le pouvoir produit-il des sujets et du savoir ? |
+| **Hayek** | Comment la règle de droit peut-elle contenir le pouvoir discrétionnaire ? |
 
 ## V — Sciences, technique, information (1930–1970)
 

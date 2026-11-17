@@ -25,6 +25,7 @@ distinct du corps, ou ne font-ils qu'un seul réel ?
 ## Le XXe : l'esprit comme machine
 
 - [[C_Philosophes/Norbert_Wiener|Wiener]] : la **boucle de rétroaction** et la « boîte noire » — l'esprit décrit comme système de contrôle et de communication, la téléologie sans intention ; le fonctionnalisme et les sciences cognitives naissent dans son sillage (et contre lui).
+- [[C_Philosophes/Noam_Chomsky|Chomsky]] : la **faculté de langage** comme organe mental inné — l'esprit n'est pas une machine béhavioriste qui répond à des stimuli, mais un système de règles intériorisées ; sa critique de Skinner (1959) est l'un des actes de naissance des sciences cognitives et de l'hypothèse modulariste.
 - [[C_Philosophes/Osho|Osho]] : le **mental comme mécanisme de survie** — l'esprit est ici l'appareil qui rejoue le passé, et non la source : le « mental » n'a aucune capacité propre pour la joie, il ne fait que penser à la joie (attribué, Fox 2002, pp. 3-4).
 
 ## Voir aussi

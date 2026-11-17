@@ -3,30 +3,117 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
-> Dernière mise à jour : **2026-11-15** — **Fiche d'œuvre *L'Essence du christianisme* (Feuerbach, 1841) créée.**
+> Dernière mise à jour : **2026-11-15** — **Fiche d'œuvre *L'Essence du christianisme* (Feuerbach, 1841) créée puis fusionnée.**
 > Feuerbach (1804-1872) était le penseur le plus cité de la file S1 encore sans œuvre : sa fiche
 > renvoie à *Essence* sans qu'aucune fiche d'œuvre n'existe. Création de
 > [`D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach.md`](./D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach.md)
-> (**117 l.**) : **15 citations collationnées mot à mot** sur l'édition française de **1864**
+> (**148 l.**) : **22 citations collationnées mot à mot** sur l'édition française de **1864**
 > (Paris, Librairie internationale, trad. **Joseph Roy**, « avec autorisation de l'auteur »),
 > numérisée par Wikisource et transcrite en **proofread de niveau 4** (407 pages de scan) : la
 > **pagination** (Préface p. I-XIX, Introduction p. 21-58, 1ʳᵉ partie p. 59-224, 2ᵉ partie p. 225-320,
 > Notes p. 321-396) est relevée sur les en-têtes de page, et les **28 chapitres** avec leurs cotes.
+> **Fusion** : une session concurrente avait créé sa propre fiche du même ouvrage, collatée sur la
+> **même source** (offset `folio = scan − 11`) — les deux versions ont été **fusionnées en une seule
+> fiche à 22 citations** (15 + 7 uniques), structure complète et postérité sourcée SEP conservées.
+> Les 22 citations ont été **revérifiées mot à mot** après fusion : **22/22 présentes une seule
+> fois**, dont deux qui chevauchent une charnière de page (p. 29→30 et p. 59→60).
 > **Maillage** : 4 liens penseurs (Feuerbach, Marx, Engels, Hegel — retours posés dans les 4
-> fiches), 4 concepts (`Aliénation`, `Conscience`, `Matière`, `Idée` — retours posés), 3 disciplines,
-> 1 période. Postérité sourcée SEP (« Ludwig Feuerbach », Gooch, rév. 2023-09-20).
+> fiches), 6 concepts (`Aliénation`, `Conscience`, `Matière`, `Idée`, `Mystère`, `Histoire` — retours
+> posés), 4 disciplines, 1 période, 1 courant. Postérité sourcée SEP (« Ludwig Feuerbach », Gooch,
+> rév. 2023-09-20).
 > **Trouvaille** : la Préface porte p. XIV « La religion est le rêve de l'esprit humain » — l'exact
 > pendant français de la citation allemande que la fiche de l'auteur donnait comme attestée.
 > **Divergence signalée** : l'édition française ajoute au texte allemand de 1841 la Préface de la
-> seconde édition (1843) et les Notes finales ; les cotes sont celles de l'exemplaire français.
+> seconde édition (1843) et les Notes finales ; les cotes sont celles de l'exemplaire français. Le
+> **titre du ch. XIII est tronqué dans l'imprimé** (« LE MYSTÈRE DE LA PREMIÈRE ») — cité tel quel.
 > **Effet de bord traité** : le lien vers `E_Concepts/Idee/Idee` a porté le concept à 8 citations
 > (cible 30 → 45 l.) ; la fiche a été complétée de **35 à 57 l.** (cinquième sens de l'Idée).
-> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 418 fichiers / 7 523 liens / 0 cassé ;
-> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **692 l.** ; couverture œuvre ↔ penseur
-> **89/165 (53 %)** — 76 penseurs sans œuvre. Compteurs README corrigés (88→89 œuvres ;
-> 417→418 fichiers ; 7 499→7 523 liens ; 691→692 l. d'INDEX).
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 423 fichiers / 7 688 liens / 0 cassé ;
+> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **700 l.** ; couverture œuvre ↔ penseur
+> **91/168 (54 %)** — 77 penseurs sans œuvre. Compteurs README corrigés (91 œuvres ;
+> 152 fiches de penseur (143 + 9) ; 423 fichiers ; 7 688 liens ; 700 l. d'INDEX ; 91/168).
 > **Suite** : série S1, **4 œuvres restantes** — `Giordano_Bruno`, `Jean_Bodin`, `Schelling`,
 > `Parmenide`.
+> Dernière mise à jour : **2026-11-14** — **Fiche d'œuvre *The Road to Serfdom* créée (`D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek.md`, 214 l.).**
+> 2ᵉ lot de la journée, après la fiche Hayek. **16 citations collationnées mot à mot** sur la
+> **1re édition Routledge de 1944** (fac-similé Internet Archive `in.ernet.dli.2015.97402`,
+> 190 pages) : Préface p. v-vi, ch. I p. 9, II p. 19, III p. 30 n. 1, IV p. 36, V p. 43, VI p. 54,
+> VII p. 75, VIII p. 84 n. 1, IX p. 90, X p. 101, XI p. 114, XII p. 125, XV p. 165, Conclusion
+> p. 177 — **chaque page relue sur l'image**. **Piège majeur** : le décalage scan → page imprimée
+> vaut 9 jusqu'à la p. ~154 puis 7 après la p. ~163 (deux feuilles manquent dans la
+> numérisation) — l'affirmation « décalage constant » de la fiche Hayek est **corrigée dans les
+> deux fiches** ; l'OCR du sommaire donnait « 33 » pour le ch. IV, l'image imprimée donne
+> **32**. **Vérifié aussi** : page de titre (première publication mars 1944, dédicace « To the
+> Socialists of All Parties ») et signature de la Préface (décembre 1943, LSE). **Maillage** :
+> 5 réciprocités de penseurs exigées par le garde-fou (Mill, Dewey, Spencer, Rawls, Marx) ;
+> 4 concepts enrichis (Justice, Liberté, Connaissance, Pouvoir). **Mesures** : `quality_gate.py`
+> → **PORTE OUVERTE** ; 423 fichiers / 7 680 liens / 0 cassé ; bidirectionnalité **OK** ;
+> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **700 l.** ; couverture œuvre ↔ penseur
+> **91/168 (54 %)** — Hayek était déjà compté par un faux positif (lien depuis *First Principles*),
+> il a désormais une œuvre réelle ; œuvres 90 → **91**.
+> **Suite** : **Mises**, toujours absent — l'école autrichienne reste un trou structurel ; restent
+> les 4 œuvres de S1 (`Giordano_Bruno`, `Jean_Bodin`, `Schelling`, `Parmenide`).
+> Dernière mise à jour : **2026-11-14** — **Fiche Friedrich Hayek créée (`C_Philosophes/Friedrich_Hayek.md`, 122 l.).**
+> Hayek était **absent du coffre** — 5 mentions en passing dans 4 fichiers, aucune fiche, aucune
+> entrée d'`INDEX.md`. **9 citations collationnées mot à mot** : *The Road to Serfdom* (1944, éd.
+> Routledge, **7 passages** : p. 19, 30 n. 1, 36, 37, 54, 75, 84 n. 1 — chaque page relue sur
+> l'image du fac-similé, offset *page imprimée = page du scan − 9*) et « The Use of Knowledge in
+> Society » (*AER* 35/4, 1945, **2 passages** : p. 519 et 526) ; **1 reproduite par source
+> secondaire** (le « cheval de Troie », *Law, Legislation and Liberty* vol. 2, 1976, p. 136, via
+> Johnston 1997 p. 82 et Sowell 2007 p. 149). **Divergence signalée** : Hayek écrit « the
+> *aspiration* for social justice » ; la formule virale dit « the *concept* of 'social justice' ».
+> **Effet de bord traité** : la filiation **Spencer → Hayek** reste au statut « rapporté » —
+> 0 mention de Spencer dans les deux textes collationnés — et le lien est désormais sourcé des
+> deux côtés. **Maillage** : 6 hubs + 3 concepts, **retours exigés posés dans les 9** ; 5
+> réciprocités de penseurs (Mill, Spencer, Rawls, Dewey, Marx). **Mesures** : `quality_gate.py` →
+> **PORTE OUVERTE** ; 422 fichiers / 7 645 liens / 0 cassé ; bidirectionnalité **OK** ; profondeur 0 ;
+> citations 0/0 ; artefacts 0 ; `INDEX.md` **699 l.** ; couverture œuvre ↔ penseur **91/168 (54 %)**.
+> **Suite** : la fiche d'œuvre ***The Road to Serfdom*** (1944) — texte **intégralement libre**, donc
+> collationnable — et **Mises**, toujours absent : l'école autrichienne reste un trou structurel.
+> Dernière mise à jour : **2026-11-14** — **Deux fiches d'œuvre créées + fiche Edward S. Herman.**
+> Les deux chantiers ouverts par la session précédente (S1 « *L'Essence du christianisme* » et la
+> boucle Chomsky) sont livrés : `D_Oeuvres/Essence_du_christianisme_Feuerbach/` (117 l., **12
+> citations collationnées mot à mot** sur la **traduction française de 1864** — Joseph Roy, A.
+> Lacroix, Verboeckhoven & Cie, Paris ; fac-similé Internet Archive de 407 pages, **pagination
+> imprimée vérifiée** par offset constant *page imprimée = page du fac-similé − 11*) ;
+> `D_Oeuvres/Syntactic_Structures_Chomsky/` (115 l., **10 citations** : 2 déjà collationnées sur le
+> texte primaire, 8 relevées sur la **couche texte de la 2e éd. Mouton de Gruyter 2002**, dont la
+> pagination des chapitres est celle de 1957 — offset folio = page PDF − 17, vérifié sur 9 pages) ;
+> et `F_Auteurs_Contemporains/Edward_S_Herman.md` (9ᵉ auteur contemporain, **6 citations
+> collationnées** sur « The Propaganda Model Revisited », 1994/reedition 2020, + 1 reproduite).
+> **Divergence corrigée** : Herman est né en **1925** et mort en **2017** (Wharton, Pennsylvanie) —
+> la date « 1938-2020 » qui circule dans les résumés est fausse. **Maillage** : retours exigés posés
+> dans `Feuerbach`, `Karl_Marx`, `Friedrich_Engels` (œuvre Feuerbach) et `Noam_Chomsky` (Chomsky ↔
+> Herman, réciprocité) ; `Langage` liste *Syntactic Structures* ; périodes 05 et 07 complétées.
+> **Effet de bord traité** : la mention « aucune fiche d'œuvre » de `Noam_Chomsky.md` est remplacée
+> par la liste des œuvres restantes. **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 421
+> fichiers / 7 608 liens / 0 cassé ; bidirectionnalité **OK** ; profondeur 0 ; citations 0/0 ;
+> artefacts 0 ; `INDEX.md` **697 l.** ; couverture œuvre ↔ penseur **90/167 (53 %)**.
+> **Suite** : `Manufacturing Consent` (1988) — texte non librement accessible et débat
+> Srebrenica/Rwanda à expliciter ; restent 4 œuvres de S1 (`Giordano_Bruno`, `Jean_Bodin`,
+> `Schelling`, `Parmenide`) et les 4 creusements restants (`Malebranche` 86 l., `Nicolas_de_Cues`
+> 91 l., `Xenophon` 85 l., `Robert_Owen` 88 l., inchangés depuis septembre).
+> Dernière mise à jour : **2026-11-14** — **Fiche Noam Chomsky créée (`10192da`, `C_Philosophes/Noam_Chomsky.md`, 130 l.).**
+> Chomsky (1928-) était le **seul absent** du « top 20 des philosophes » de Charles Murray reproduit
+> dans une image : 19 des 20 noms avaient déjà leur fiche (Bouddha, Shankara et Confucius vivant dans
+> `A_Grege_Traditions/`). Une seule mention de son nom existait dans le coffre, dans `Foucault`
+> (le débat de 1971). **9 citations collationnées** (*Syntactic Structures*, Mouton 1957, ch. 2,
+> § 2.3, p. 15, deux passages ; « A Review of B. F. Skinner's *Verbal Behavior* », *Language* 35/1,
+> 1959 ; *The Responsibility of Intellectuals*, *NYRB*, 1967 ; « Notes on Anarchism », 1970 ; débat
+> Foucault, 22 octobre 1971, deux passages ; préface à Faurisson, 1980 ; « What Makes Mainstream
+> Media Mainstream », 1997) + **1 reproduite par l'IEP** (Berwick & Chomsky 2016). **Maillage** :
+> **6 hubs** (06, Philosophie analytique, Philosophie du langage, Logique, Philosophie de l'esprit,
+> Philosophie politique) et **4 concepts** (Langage, Idée innée, Tabula rasa, Liberté) ; **10 liens
+> penseurs** (Descartes, Leibniz, Platon, Locke, Foucault, Marx, Proudhon, Rousseau, Russell, Dewey).
+> **Effet de bord traité** : `E_Concepts/Tabula_Rasa.md` portait un corps corrompu par de la
+> traduction automatique (« l 'image », « des gifts », « Les pending », « hoses-activement », titre
+> « Voir aussi » dupliqué) — corps réécrit en français (51 → 53 l.), sans changer la thèse, et lien
+> Chomsky ajouté. **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 418 fichiers / 7 542 liens /
+> 0 cassé ; bidirectionnalité **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md`
+> **693 l.** ; couverture œuvre ↔ penseur **88/166 (53 %)**. Compteurs README corrigés (149→150
+> penseurs ; 141→142 ; 417→418 fichiers ; 7 499→7 542 liens ; 691→693 l. d'INDEX ; 88/165→88/166).
+> **Suite** : fiche d'œuvre *Syntactic Structures* (1957) ou *Manufacturing Consent* (1988, avec
+> E. S. Herman).
 > Dernière mise à jour : **2026-11-13** — **Fiche d'œuvre *Le Pragmatisme* (James, 1907) créée.**
 > William James (1842-1910) était le dernier auteur majeur de la série S1 encore sans œuvre : sa
 > fiche ne pointait que vers *Démocratie et éducation* (Dewey). Création de

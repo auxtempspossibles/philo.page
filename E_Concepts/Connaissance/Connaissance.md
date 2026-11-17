@@ -16,7 +16,7 @@ La connaissance est le rapport entre un sujet cognitif et un objet connu. Elle s
 
 - **Antiquité** — [[C_Philosophes/Platon\|Platon]] : la connaissance vraie porte sur les Formes éternelles, pas sur les choses sensibles. La connaissance est réminiscence (anamnesis) de ce que l'âme a vu dans le monde intelligible.
 - **Modernité** — [[C_Philosophes/Descartes\|Descartes]] : la connaissance certaine est fondée sur le « je pense » comme première certitude. Connaissance a priori par la raison pure. [[C_Philosophes/Hume\|Hume]] : la connaissance se réduit aux impressions et aux idées qui en dérivent. Il n'y a pas de connaissance a priori de rapports de choses. [[C_Philosophes/Kant\|Kant]] : la connaissance est la synthèse de l'intuition sensible et des catégories de l'entendement. « Les pensées sans contenu sont vides, les intuitions sans concepts sont aveugles. » (*Méditations*, II)
-- **XXe siècle** — [[C_Philosophes/Wittgenstein\|Wittgenstein]] : les limites de ma langue sont les limites de mon monde. La connaissance est jouée dans des jeux linguistiques.
+- **XXe siècle** — [[C_Philosophes/Wittgenstein\|Wittgenstein]] : les limites de ma langue sont les limites de mon monde. La connaissance est jouée dans des jeux linguistiques. [[C_Philosophes/Friedrich_Hayek\|Hayek]] : le **savoir dispersé** — le savoir utile est local, dispersé et fréquemment contradictoire, jamais « donné » à un esprit unique ; le prix et le marché comme système de communication de ce savoir entre agents qui ne connaissent pas (« The Use of Knowledge in Society », 1945, p. 519).
 
 ## Le problème de la définition
 
@@ -52,7 +52,7 @@ Ces trois enseignements — synthèse, pratique, collectivité — transforment 
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Verite/Verite\|Vérité]] · [[E_Concepts/Raison/Raison\|Raison]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique]] · [[E_Concepts/Maieutique/Maieutique]] · [[E_Concepts/Scepticisme/Scepticisme\|Scepticisme]] · [[E_Concepts/Observation/Observation\|Observation]]
-- Œuvres : [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]] · [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|les Pensées]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]]
+- Œuvres : [[D_Oeuvres/Essais_Montaigne/Essais_Montaigne|Essais]] · [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|La Route du servage]] · [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|les Pensées]] · [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action]]
 - Penseurs : [[C_Philosophes/Descartes\|Descartes]] · [[C_Philosophes/Hume\|Hume]] · [[C_Philosophes/Kant\|Kant]] · [[C_Philosophes/Wittgenstein\|Wittgenstein]] · [[C_Philosophes/Lachelier|Lachelier]]
 
 ---

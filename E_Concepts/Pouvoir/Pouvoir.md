@@ -89,7 +89,7 @@ grammaire-là.
 
 ## Voir aussi
 - Penseurs : [[A_Grege_Traditions/Chinoise/Han_Feizi|Han Feizi]] · [[C_Philosophes/Mikhail_Bakunin|Mikhaïl Bakounine]] · [[F_Auteurs_Contemporains/Slavoj_Zizek|Žižek]] (l'idéologie et la face obscène de la loi)
-- Œuvres : [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les Choses]] · [[D_Oeuvres/Espace_public_Habermas/Espace_public_Habermas|L'Espace public]]
+- Œuvres : [[D_Oeuvres/Mots_et_choses_Foucault/Mots_et_choses_Foucault|Les Mots et les Choses]] · [[D_Oeuvres/Espace_public_Habermas/Espace_public_Habermas|L'Espace public]] · [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|La Route du servage]]
 
 - Concepts voisins : [[E_Concepts/Souverainete/Souverainete|Souveraineté]] · [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]].
 - Courants : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme]] (liberté contre pouvoir).

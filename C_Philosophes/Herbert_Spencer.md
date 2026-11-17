@@ -55,7 +55,7 @@
 - **Contre Thomas Hill Green et le *New Liberalism*** : refus de la liberté positive et de l'État protecteur — le débat sur le rôle de l'État est le grand clivage du libéralisme britannique.
 - **Contre Marx** : deux réponses opposées au paupérisme — la lutte des classes et la socialisation chez Marx, la sélection et le non-interventionnisme chez Spencer.
 - **Avec Nietzsche** : mépris réciproque (Nietzsche raille l'« anglomanie » et le moralisme utilitaire), mais convergence paradoxale sur l'aristocratie des forts.
-- **Postérité politique** : Sumner et le darwinisme social américain, puis la **revival libertarienne** des années 1970-1980 (Hayek le cite, les courants anti-étatistes le revendiquent).
+- **Postérité politique** : Sumner et le darwinisme social américain, puis la **revival libertarienne** des années 1970-1980 ([[C_Philosophes/Friedrich_Hayek|Hayek]] en est le représentant principal ; **statut : rapporté** — la filiation n'a pas été vérifiée sur les textes de Hayek, qui ne mentionnent pas Spencer).
 
 ## Portée et limites
 
@@ -66,6 +66,8 @@
 - Limite morale : le « darwinisme social » a servi à légitimer le racisme, l'eugénisme et l'impérialisme ; Spencer doit être lu dans ce contexte, sans lui attribuer tout ce qui s'en réclame.
 
 ## Liens avec d'autres philosophes
+
+- **Continuité · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → l'anti-étatisme spencérien (l'invisible main, les institutions comme produit de l'évolution) et l'*ordre spontané* hayekien se prolongent l'un l'autre. **Statut : rapporté** — la collation du 2026-11-14 sur *The Road to Serfdom* et « The Use of Knowledge in Society » ne trouve aucune mention de Spencer (0 occurrence) ; la filiation n'est donc pas attestée sur les textes primaires. → Œuvre : [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|*The Road to Serfdom*]] (1944).
 - **Influence · [[C_Philosophes/John_Stuart_Mill|Mill]]** → l'utilitarisme prolongé puis dépassé par l'évolutionnisme.
 - **Opposition · [[C_Philosophes/Comte|Comte]]** → admiré (la sociologie) puis critiqué (l'étatisme et le culte de l'Humanité).
 - **Opposition · [[C_Philosophes/Thomas_Hill_Green|Green]]** → la liberté positive et l'État protecteur contre le laissez-faire.

@@ -1,15 +1,21 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-15** — 7ᵉ session : **fiche d'œuvre
-> *L'Essence du christianisme* (Feuerbach, 1841) créée** (117 l., 15 citations collationnées sur
-> l'édition française de 1864, transcription Wikisource proofread, pagination relevée sur l'exemplaire),
-> couverture œuvre ↔ penseur 89/165 (53 %).
-> Avant cela, 6ᵉ session : **fiche d'œuvre
-> *Le Pragmatisme* (James, 1907) créée** (119 l., 13 citations collationnées sur le texte intégral
-> Gutenberg PG 5116 **et** sur l'exemplaire imprimé 1907, pagination vérifiée page par page),
-> couverture œuvre ↔ penseur 52 % → 53 %. Décision de gabarit : les 98 fiches sans `## Postérité`
-> sont documentées comme assumées.
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-15** — 11ᵉ session : **fiche d'œuvre
+> *L'Essence du christianisme* (Feuerbach, 1841) créée puis fusionnée** (148 l., **22 citations
+> collationnées** sur l'édition française de 1864, transcription Wikisource proofread, pagination
+> relevée sur l'exemplaire), couverture œuvre ↔ penseur 53 %.
+> Avant cela, 10ᵉ session : **fiche d'œuvre *The Road to Serfdom* (Hayek, 1944) créée** (214 l., 16 citations collationnées).
+> Avant cela, 9ᵉ session : **fiche Friedrich Hayek créée** (122 l., 9 citations collationnées mot à mot).
+> Avant cela, 8ᵉ session : **deux fiches d'œuvre créées** (*L'Essence du christianisme*, Feuerbach,
+> 117 l., 12 citations ; *Syntactic Structures*, Chomsky, 1957, 10 citations) et **fiche Edward S.
+> Herman créée** (9ᵉ auteur contemporain). Avant cela, 7ᵉ session : **fiche Noam Chomsky créée**
+> (130 l., 9 citations collationnées + 1 reproduite), avec un effet de bord traité :
+> `E_Concepts/Tabula_Rasa` portait un corps corrompu par la traduction automatique, réécrit en français.
+> Avant cela, 6ᵉ session : **fiche d'œuvre *Le Pragmatisme* (James, 1907) créée** (119 l., 13 citations
+> collationnées sur le texte intégral Gutenberg PG 5116 **et** sur l'exemplaire imprimé 1907,
+> pagination vérifiée page par page), couverture œuvre ↔ penseur 52 % → 53 %. Décision de gabarit :
+> les 98 fiches sans `## Postérité` sont documentées comme assumées.
 > Avant cela, 5ᵉ session : **fiche Jack Kerouac créée** (écrivain beat, 112 l., 4 citations collationnées + 3 reproduites par des sources
 > secondaires, 8 hubs, 4 liens penseurs), avec un effet de bord traité : la fiche `Arthur_Rimbaud`
 > est passée de 52 à 81 l. pour rester au-dessus de la cible de profondeur (7 → 8 citations).
@@ -31,15 +37,25 @@
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
 
-## ▶ Reprise — 2026-11-15 (7ᵉ session — fiche d'œuvre *L'Essence du christianisme*, Feuerbach)
+## ▶ Reprise — 2026-11-15 (11ᵉ session — fiche d'œuvre *L'Essence du christianisme*, Feuerbach — fusionnée)
 
 - **Ce qui a été fait** : la série S1 s'est pursuit par **une œuvre**, avec collation mot à mot :
   `D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach.md`
-  (**117 l.**, *L'Essence du christianisme*, 1841) — **15 citations collationnées**. Feuerbach
+  (**148 l.**, *L'Essence du christianisme*, 1841) — **22 citations collationnées**. Feuerbach
   (1804-1872) était le penseur le plus cité de la file encore sans œuvre. **Maillage** : 4 liens
-  penseurs (Feuerbach, Marx, Engels, Hegel — **retours posés dans les 4 fiches**), 4 concepts
-  (`Aliénation`, `Conscience`, `Matière`, `Idée` — retours posés), 3 disciplines, 1 période.
-  Couverture œuvre ↔ penseur **53 % (89/165)**.
+  penseurs (Feuerbach, Marx, Engels, Hegel — **retours posés dans les 4 fiches**), 6 concepts
+  (`Aliénation`, `Conscience`, `Matière`, `Idée`, `Mystère`, `Histoire` — retours posés),
+  4 disciplines, 1 période, 1 courant.
+  Couverture œuvre ↔ penseur **54 % (91/168)**.
+- **Fusion de deux sessions concurrentes** : une autre session avait créé, en parallèle, sa propre
+  fiche du **même ouvrage**, collatée sur **la même source** (édition française de 1864, même offset
+  `folio = scan − 11`). Les deux versions ont été **fusionnées en une seule fiche à 22 citations**
+  (15 + 7 uniques) : la structure complète — y compris le ch. XIX, que seule ma version listait —
+  et la postérité sourcée SEP sont conservées. Les **22 citations** ont été **revérifiées mot à
+  mot** contre le corpus paginé après fusion : **22/22 présentes une seule fois** ; deux d'entre
+  elles chevauchent une charnière de page (p. 29→30 et p. 59→60), ce qui est signalé dans la fiche.
+  Trois écarts typographiques résiduels ont été corrigés (`l'on` → `l’on`, `"objectivé"` → `“objectivé”`,
+  et la pagination de la citation des bornes de l'espèce : p. 29 → **p. 29-30**).
 - **Méthode à retenir — le scan paginé proofread** : pour un ouvrage ancien, la source la plus fiable
   n'est pas le texte brut mais les **pages `Page:`** d'une transcription proofread (niveau 4) : chaque
   page porte son folio dans l'en-tête `{{nr|…}}`. Reconstruction par l'API MediaWiki (lots de 25
@@ -56,11 +72,152 @@
 - **Effet de bord traité** : le lien vers `E_Concepts/Idee/Idee` a porté le concept à 8 citations
   (cible 30 → 45 l.) alors qu'il n'en comptait que 35 → complété à **57 l.** (cinquième sens de
   l'Idée). **Troisième occurrence** du piège de profondeur (après `Isaac_Newton`, `Determinisme`).
-- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 418 fichiers / 7 523 liens /
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 423 fichiers / 7 688 liens /
   0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
-  `artifact_check` 0 ; `build_index --check` à jour (692 l.) ; couverture **89/165 (53 %)**.
+  `artifact_check` 0 ; `build_index --check` à jour (700 l.) ; couverture **91/168 (54 %)**.
 - **Suite** : série S1, **4 œuvres restantes** — `Giordano_Bruno` (it), `Jean_Bodin` (fr),
   `Schelling` (allemand), `Parmenide` (fragments grecs).
+## ▶ Reprise — 2026-11-14 (10ᵉ session — fiche d'œuvre *The Road to Serfdom*)
+
+- **Ce qui a été fait** : **fiche `D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek.md`**
+  (**214 l.**), 2ᵉ lot de la journée, après la fiche Hayek. **16 citations collationnées mot à
+  mot** sur l'exemplaire intégral de la **1re édition Routledge de 1944** (fac-similé Internet
+  Archive `in.ernet.dli.2015.97402`, 190 pages de scan) : Préface p. v et vi · ch. I p. 9 ·
+  ch. II p. 19 · ch. III p. 30 n. 1 · ch. IV p. 36 · ch. V p. 43 · ch. VI p. 54 · ch. VII p. 75 ·
+  ch. VIII p. 84 n. 1 · ch. IX p. 90 · ch. X p. 101 · ch. XI p. 114 · ch. XII p. 125 ·
+  ch. XV p. 165 · Conclusion p. 177. **Chaque page a été relue sur l'image** du fac-similé.
+- **Méthode — le sommaire imprimé fait foi** : l'OCR du sommaire donnait « 33 » pour le début
+  du ch. IV ; l'**image imprimée donne 32**. La structure (15 chapitres + Introduction p. 1 +
+  Conclusion p. 177 + Note bibliographique p. 179 + Index p. 181) est reprise du sommaire imprimé
+  vérifié sur l'image (p. vii-viii).
+- **Piège majeur — le foliotage n'est pas régulier** : le décalage entre page du scan et page
+  imprimée vaut **9** jusqu'à la p. ~154, puis **7** à partir de la p. ~163 (deux feuilles
+  manquent dans la numérisation). L'affirmation « décalage constant de 9 » portée par la fiche
+  Hayek de la 9ᵉ session est **corrigée dans les deux fiches** : aucune pagination n'est déduite
+  par calcul, elle est lue sur l'image.
+- **Vérifié aussi** : la page de titre (« First Published March 1944 », réimpressions d'avril et
+  de juin 1944, « Popular Edition » d'octobre 1944, dédicace « To the Socialists of All
+  Parties ») et la signature de la Préface (« London School of Economics, Cambridge, December,
+  1943 ») — l'ouvrage est le premier jet de l'article « Freedom and the Economic System »
+  (*Contemporary Review*, avril 1938 ; reprint en *Public Policy Pamphlets*, University of
+  Chicago Press, 1939).
+- **Maillage** : **5 réciprocités de penseurs** exigées par le garde-fou de bidirectionnalité
+  (Mill, Dewey, Spencer, Rawls, Marx ; le retour dans la fiche Hayek datait de la 9ᵉ session) ;
+  **4 concepts** enrichis (Justice, Liberté, Connaissance, Pouvoir), qui listent désormais
+  l'œuvre dans leur rubrique « Œuvres ».
+- **Couverture** : œuvre ↔ penseur **91/168 (54 %)** — le compteur ne bouge pas parce que Hayek
+  était **déjà compté** à la 9ᵉ session par un lien depuis la fiche d'œuvre *First Principles*
+  (faux positif du sens de lecture) ; il a désormais une œuvre **réelle**, et le total des œuvres
+  passe de 90 à **91**.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **423 fichiers / 7 680
+  liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ; `citation_check`
+  **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**700 l.**).
+- **Ce qui reste** : **Mises**, toujours absent — l'école autrichienne reste un trou structurel ;
+  et les 4 œuvres de S1 (`Giordano_Bruno` it, `Jean_Bodin` fr, `Schelling` de, `Parmenide`
+  fragments grecs).
+
+## ▶ Reprise — 2026-11-14 (9ᵉ session — fiche Friedrich Hayek)
+
+- **Ce qui a été fait** : **fiche `C_Philosophes/Friedrich_Hayek.md`** (**122 l.**), créée après
+  vérification que Hayek était **absent du coffre** : 5 mentions en passant, dans 4 fichiers, aucune
+  fiche, aucune entrée d'`INDEX.md`. **9 citations collationnées mot à mot** :
+  *The Road to Serfdom* (1944, éd. Routledge — **7 passages** : p. 19, 30 n. 1, 36, 37, 54, 75,
+  84 n. 1) et « The Use of Knowledge in Society » (*AER* 35/4, 1945 — **2 passages** : p. 519 et
+  526), plus **1 citation reproduite par source secondaire** (le « cheval de Troie »,
+  *Law, Legislation and Liberty*, vol. 2, 1976, p. 136, via Johnston 1997 p. 82 et Sowell 2007 p. 149).
+- **Méthode — la double collation** : le texte intégral de *The Road to Serfdom* est **librement
+  téléchargeable** (Internet Archive, `in.ernet.dli.2015.97402`) ; le `_djvu.xml` donne la pagination
+  (offset constant **page imprimée = page du scan − 9**, feuille *n* = scan *n+1*), mais l'OCR est
+  bruité (« Rule op Law », « Misea ») : **chaque citation retenue a été relue sur l'image de la page**
+  (feuilles 27, 38, 44, 45, 62, 83, 92). Le passage de la p. 30 est en **note 1**, non dans le corps
+  du texte — précision conservée dans la fiche.
+- **Divergence signalée** : la formule de Hayek est « the **aspiration** for social justice has been
+  the Trojan Horse… » ; la formule virale (« the **concept** of 'social justice'… ») est une
+  banalisation qui déplace le mot — les deux versions sont consignées.
+- **Effet de bord traité** : la filiation **Spencer → Hayek** était affirmée comme « rapportée »
+  dans `Herbert_Spencer` et dans la fiche d'œuvre *First Principles* ; la collation ne trouve
+  **aucune mention de Spencer** dans les deux textes de Hayek (0 occurrence) — le statut « rapporté »
+  est **conservé et justifié**, et le lien est désormais sourcé des deux côtés.
+- **Maillage** : **6 hubs** (06, 07, Positivisme, Philosophie politique, Épistémologie) et **3
+  concepts** (Justice, Liberté, Connaissance) — **retours exigés posés dans les 9** ; **5
+  réciprocités de penseurs** (Mill, Spencer, Rawls, Dewey, Marx).
+- **Couverture** : œuvre ↔ penseur **90/167 (53 %) → 91/168 (54 %)** ; 77 penseurs sans œuvre.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **422 fichiers / 7 645
+  liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ; `citation_check`
+  **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**699 l.**).
+- **Ce qui reste** : la fiche d'œuvre ***The Road to Serfdom*** (1944) — le texte est
+  **intégralement libre**, la fiche est réalisable avec collation mot à mot ; et **Mises**, le
+  mentor, toujours absent du coffre : l'école autrichienne reste un trou structurel.
+
+## ▶ Reprise — 2026-11-14 (8ᵉ session — deux fiches d'œuvre + Edward S. Herman)
+
+- **Ce qui a été fait** : les **deux chantiers ouverts** par la 7ᵉ session ont été livrés en même temps.
+  1. **S1 — `D_Oeuvres/Essence_du_christianisme_Feuerbach/`** (117 l., **12 citations collationnées
+     mot à mot**) : texte intégral de la **traduction française de 1864** (Joseph Roy, « avec
+     autorisation de l'auteur », A. Lacroix, Verboeckhoven & Cie, Paris), collationné sur le
+     fac-similé Internet Archive de 407 pages, **pagination imprimée reconstituée et vérifiée**
+     (offset constant *page imprimée = page du fac-similé − 11*). Les **33 sous-pages** Wikisource
+     ont été téléchargées et retypées localement (qualité de relecture 100 %).
+  2. **`D_Oeuvres/Syntactic_Structures_Chomsky/`** (**10 citations**) : le livre est sous copyright —
+     aucune édition imprimée n'est librement accessible. La collation a porté sur la **couche texte
+     de la 2e édition Mouton de Gruyter 2002** (introduction de D. W. Lightfoot) numérisée par
+     Internet Archive, **dont la pagination des chapitres est celle de 1957** (offset folio = page
+     PDF − 17, vérifié sur 9 pages).
+  3. **Fiche Edward S. Herman** (`F_Auteurs_Contemporains/Edward_S_Herman.md`, 9ᵉ auteur
+     contemporain) : **6 citations collationnées** sur « The Propaganda Model Revisited »
+     (1994 ; reedition Jus Semper 2020) + 1 reproduite via *The Independent*.
+- **Divergence majeure corrigée** : Herman est né le **7 avril 1925** et mort le **11 novembre 2017**
+  (Penn Valley, Pennsylvanie) — la date « 1938-2020 » qui circule dans les résumés est fausse.
+  Il n'était **pas** à l'UMass Amherst mais **professeur émérite de finance à la Wharton School**
+  (Université de Pennsylvanie), où il entre en 1958.
+- **Maillage et retours posés** : `Feuerbach`, `Karl_Marx` et `Friedrich_Engels` pointent vers
+  l'œuvre de Feuerbach (retours exigés) ; `Noam_Chomsky` pointe vers *Syntactic Structures* et vers
+  la fiche Herman, et la fiche Herman pointe vers Chomsky (**réciprocité** posée) ; `Langage` liste
+  désormais *Syntactic Structures* ; `05_XIXe_Siecle/periode` et `07_Contemporain/periode` complétés.
+- **Effet de bord traité** : la fiche `Noam_Chomsky.md` annonçait « aucune fiche d'œuvre » — la
+  mention est remplacée par la liste des œuvres restantes (*Manufacturing Consent*).
+- **Couverture** : œuvre ↔ penseur **88/166 → 90/167 (53 %)** ; 77 penseurs sans œuvre.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **421 fichiers / 7 608
+  liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ; `citation_check`
+  **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**697 l.**).
+- **Ce qui reste** : `Manufacturing Consent` (1988) — l'œuvre d'œuvre de Herman : le livre n'est pas
+  librement accessible, et son traitement exigerait de trancher (ou d'expliciter) le débat
+  Srebrenica/Rwanda, que le coffre ne tranche pas. Restent aussi 4 œuvres de S1 :
+  `Giordano_Bruno` (it), `Jean_Bodin` (fr), `Schelling` (de), `Parmenide` (fragments grecs).
+
+## ▶ Reprise — 2026-11-14 (7ᵉ session — fiche Noam Chomsky)
+
+- **Ce qui a été fait** : Chomsky (1928-) était **absent du coffre** — une seule mention de son nom,
+  dans `C_Philosophes/Foucault.md` (le débat de 1971). Création de `C_Philosophes/Noam_Chomsky.md`
+  (**130 l.**), avec **9 citations collationnées** (*Syntactic Structures*, Mouton 1957, ch. 2, § 2.3,
+  p. 15, deux passages ; revue de Skinner, *Language* 35/1, 1959 ; *The Responsibility of Intellectuals*,
+  *NYRB*, 1967 ; *Notes on Anarchism*, 1970 ; débat Foucault, 1971, deux passages ; préface Faurisson,
+  1980 ; « What Makes Mainstream Media Mainstream », 1997) + **1 reproduite par l'IEP** (Berwick &
+  Chomsky 2016). Maillage : **6 hubs** (06, Philosophie analytique, Philosophie du langage, Logique,
+  Philosophie de l'esprit, Philosophie politique) et **4 concepts** (Langage, Idée innée, Tabula rasa,
+  Liberté) ; **10 liens penseurs** (Descartes, Leibniz, Platon, Locke, Foucault, Marx, Proudhon,
+  Rousseau, Russell, Dewey).
+- **Origine de la commande** : une image reprenant le « top 20 des philosophes » de Charles Murray
+  (*Human Accomplishment*). **19 des 20 noms étaient déjà fichés** ; Bouddha (`Siddhartha_Gautama`),
+  Shankara et Confucius vivent dans `A_Grege_Traditions/` (53, 71 et 56 l.) — présents, mais hors du
+  seuil de profondeur de 80 l., qui ne s'applique qu'à `C_Philosophes/`.
+- **Effet de bord traité** : `E_Concepts/Tabula_Rasa.md` contenait un corps corrompu (fragments de
+  traduction automatique : « l 'image », « la-goûter », « des gifts », « Les pending »,
+  « hoses-activement », titre `## Voir aussi` dupliqué) que **`artifact_check.py` ne détecte pas** —
+  corps réécrit en français sans changer la thèse (51 → 53 l.), lien Chomsky ajouté. Nouveau piège :
+  **les artefacts de traduction ne sont pas couverts par le garde-fou mécanique.**
+- **Divergences signalées** : mariage 1947 (IEP) ou 1949 (notices concordantes) ; « mémoire de licence
+  1951 » (IEP) alors que la maîtrise est de 1951 ; l'IEP cite *Why Only Us* en 2017, le livre est de 2016.
+- **Concurrence de session** : `origin/main` avait avancé de 3 commits (fiche *Le Pragmatisme*,
+  `ba7f5ce`) pendant ce travail ; rebasage sur `06a6216`, conflits résolus sur `INDEX.md` (régénéré),
+  `AGENTS.md`, `README.md`, `TODO.md` et `PLAN.md` — les deux journaux sont conservés, les compteurs
+  remesurés sur l'arbre fusionné (418 fichiers, 7 542 liens, 88/166).
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` 418 fichiers / 7 542 liens /
+  0 cassé / 0 fuite ; `--bidirectional` OK ; `depth_metrics` 0 ; `citation_check` 0/0 ;
+  `artifact_check` 0 ; `build_index --check` à jour (693 l.) ; couverture œuvre ↔ penseur
+  **88/166 (53 %)**.
+- **Ce qui reste** : aucune fiche d'œuvre liée à Chomsky. Candidats : *Syntactic Structures* (1957),
+  *Manufacturing Consent* (1988, co-signé avec Edward S. Herman, non fiché).
 
 ## ▶ Reprise — 2026-11-13 (6ᵉ session — fiche d'œuvre *Le Pragmatisme*, William James)
 

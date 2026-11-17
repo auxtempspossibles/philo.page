@@ -68,6 +68,8 @@
 - Limite : le refus d'un principe de différence mondial laisse la justice globale dans l'impensé, alors que les inégalités transnationales sont devenues le fait majeur de notre temps.
 
 ## Liens avec d'autres philosophes
+
+- **Opposition · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → le « mirage de la justice sociale » (*Law, Legislation and Liberty*, vol. 2, 1976, p. 136) : pour Hayek, un ordre spontané ne peut garantir l'égalité des positions de départ ; l'exiger suppose de reconstruire la société par la raison. Rawls (1955) en revanche construit une procédure qui rend cette garantie pensable. → Œuvre : [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|*The Road to Serfdom*]] (1944).
 - **Influence · [[C_Philosophes/Kant|Kant]]** → structure déontologique : les personnes comme fins, le contrat comme procédure d'universalisation.
 - **Continuité · [[C_Philosophes/John_Locke|Locke]]** → droits naturels et consentement, mais lus dans une optique égalitaire et procédurale.
 - **Continuité · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → le contrat social comme source de légitimité ; la volonté générale devient raison publique.

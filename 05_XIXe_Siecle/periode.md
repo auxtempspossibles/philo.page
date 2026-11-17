@@ -107,7 +107,7 @@ Le XIXe siècle voit l'émergence du **socialisme** comme philosophie politique 
 
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Ludwig Feuerbach** | 1804–1872 | [C_Philosophes/Feuerbach.md](../C_Philosophes/Feuerbach) | *L'Essence du christianisme* ; matérialisme naturaliste ; critique de Hegel |
+| **Ludwig Feuerbach** | 1804–1872 | [C_Philosophes/Feuerbach.md](../C_Philosophes/Feuerbach) | [*L'Essence du christianisme*](D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach) ; matérialisme naturaliste ; critique de Hegel |
 | **Pierre-Joseph Proudhon** | 1809–1865 | [C_Philosophes/Proudhon.md](../C_Philosophes/Proudhon) | *Qu'est-ce que la propriété ?* ; mutuellisme ; « la propriété, c'est le vol » |
 | **Karl Marx** | 1818–1883 | [C_Philosophes/Karl_Marx.md](../C_Philosophes/Karl_Marx) | *Le Capital* ; matérialisme historique ; critique de l'économie politique |
 | **Friedrich Engels** | 1820–1895 | [C_Philosophes/Friedrich_Engels](../C_Philosophes/Friedrich_Engels) | *Anti-Dühring* ; *Socialisme utopique et socialisme scientifique* |

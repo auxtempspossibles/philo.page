@@ -48,7 +48,7 @@ La question est celle de la **loi** : quelle loi unique s'applique aussi bien à
 - **La philosophie synthétique** — l'axe du livre : *The Principles of Biology* (1864-1867), *The Principles of Psychology* (1855 et 1870-1872), *The Principles of Sociology* (1876-1896) et *The Principles of Ethics* (1879-1893) ; la série se ferme en 1896 (SEP).
 - **La sociologie** — c'est là que l'impact de Spencer est le plus durable (SEP) ; l'analogie société-organisme nourrit la sociologie naissante et sera discutée par Durkheim, qui en critique le biologisme.
 - **La réception critique** — la lecture « darwiniste sociale » de Spencer a été fixationnée par Richard Hofstadter (*Social Darwinism in American Thought*, 1955) ; G. E. Moore (*Principia Ethica*, 1903) lui reproche une confusion entre le « plus apte » et le « bon », confusion que la SEP qualifie d'erronée (SEP).
-- **Le libéralisme politique** — son anti-étatisme a nourri la revival libertarienne des années 1970-1980 ; **statut : rapporté**, la filiation n'a pas été vérifiée sur les textes de Hayek.
+- **Le libéralisme politique** — son anti-étatisme a nourri la revival libertarienne des années 1970-1980, [[C_Philosophes/Friedrich_Hayek|Hayek]] en étant le représentant principal ; **statut : rapporté**, la filiation n'a pas été vérifiée sur les textes de Hayek — collation du 2026-11-14 : 0 mention de Spencer dans *The Road to Serfdom* et dans « The Use of Knowledge in Society ».
 
 ## Liens avec d'autres fiches
 

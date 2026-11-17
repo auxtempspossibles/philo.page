@@ -4,7 +4,7 @@
 
 > **Point d'entrée** : la table des matières complète du coffre est dans
 > [`INDEX.md`](./INDEX.md) — 7 périodes, 8 traditions, 11 disciplines,
-> 149 fiches de penseur, 89 œuvres et 104 concepts, tous liens vérifiés.
+> 152 fiches de penseur, 91 œuvres et 104 concepts, tous liens vérifiés.
 > `INDEX.md` est **généré** par [`scripts/build_index.py`](./scripts/build_index.py) :
 > après toute création de fiche, relancer `python3 scripts/build_index.py`.
 
@@ -131,26 +131,26 @@ python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tou
 | Critère | État vérifié |
 |---|---|
 | Porte de qualité | ✅ **ouverte** — `scripts/quality_gate.py`, rejouée à chaque push et à chaque PR par `.github/workflows/quality.yml` |
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 418 fichiers, **7 523 liens**, 0 cassé |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 423 fichiers, **7 688 liens**, 0 cassé |
 | Bidirectionnalité des hubs | ✅ **0** retour manquant |
 | Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
 | `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
 | `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
-| `build_index.py --check` | ✅ `INDEX.md` à jour — **692 lignes**, **généré** par `scripts/build_index.py` |
-| Couverture œuvre ↔ penseur | **89 / 165 (53 %)** — 76 penseurs sans œuvre liée |
+| `build_index.py --check` | ✅ `INDEX.md` à jour — **700 lignes**, **généré** par `scripts/build_index.py` |
+| Couverture œuvre ↔ penseur | **91 / 168 (54 %)** — 77 penseurs sans œuvre liée |
 | Couverture concept ↔ œuvre | ✅ **104 / 104 (100 %)** |
-| Forces faibles (≤ 2 liens entrants) | ⚠️ **5** œuvres à 1 seul lien entrant (câblées depuis leur auteur) |
+| Forces faibles (≤ 2 liens entrants) | ⚠️ **5** œuvres à 1 ou 2 liens entrants (câblées depuis leur auteur) |
 | Orphelins (0 lien entrant) | ✅ **0** |
 | Penseurs invisibles dans l 'index | ✅ **0** |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
-| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **149** fiches de penseur (141 + 8 auteurs contemporains) · **89** œuvres · **104** concepts |
+| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **152** fiches de penseur (143 + 9 auteurs contemporains) · **91** œuvres · **104** concepts |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
 | Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
 | Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |
 
 > La dette de profondeur est soldée (série P1→P21), la dette de structure l 'est aussi
 > (série Q1→Q4 pour la couche œuvres, série R1→R7 pour l 'ossature complète).
-> **Reste ouvert** : 76 fiches de penseur sur 165 n 'ont aucune œuvre liée — c 'est un
+> **Reste ouvert** : 77 fiches de penseur sur 168 n 'ont aucune œuvre liée — c 'est un
 > arbitrage de priorisation (la série R a traité les 25 penseurs les plus cites), et non
 > une dette bloquante ; la suite possible est la série S1 sur les rangs 26 à 60.
 > Détail : [PLAN](./PLAN) §15-§21 et [GOAL](./GOAL).
@@ -164,7 +164,7 @@ python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tou
 
 - [ ] 100 % des penseurs fondamentaux ≥ 85 lignes — ⚠️ 14 fiches de penseur sur 148 sous 85 lignes (0 sous le seuil de `depth_metrics`) ; item non validé, la sélection des « fondamentaux » n'est pas outillée
 - [x] 90 % des concepts centraux ≥ 40 lignes — ✅ **91 %** (93 sur 102)
-- [x] 90 % des œuvres fondamentales ≥ 70 lignes — ✅ **99 %** (86 sur 87)
+- [x] 90 % des œuvres fondamentales ≥ 70 lignes — ✅ **99 %** (89 sur 90)
 - [x] `verify_links.py` : **0 lien cassé**, 0 fuite `wiki/`
 - [x] Bidirectionnalité à z dette (hors `Shankara→Plotin`, voulue) — ✅ **0** retour manquant
 - [x] `citation_check.py` : **0 erreur, 0 avertissement**

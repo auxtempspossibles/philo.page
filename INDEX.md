@@ -1,15 +1,15 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 149 fiches de penseur, 89 œuvres et 104 concepts.
+> 11 disciplines, 152 fiches de penseur, 91 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 141 |
-| Auteurs contemporains (`F_Auteurs_Contemporains/`) | 8 |
-| Œuvres (`D_Oeuvres/`) | 89 |
+| Fiches de penseur (`C_Philosophes/`) | 143 |
+| Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
+| Œuvres (`D_Oeuvres/`) | 91 |
 | Concepts (`E_Concepts/`) | 104 |
 
 ## Navigation rapide
@@ -42,9 +42,9 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 141 fiches de penseur |
-| `F_Auteurs_Contemporains/` | 8 auteurs contemporains |
-| `D_Oeuvres/` | 89 œuvres |
+| `C_Philosophes/` | 143 fiches de penseur |
+| `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
+| `D_Oeuvres/` | 91 œuvres |
 | `E_Concepts/` | 104 concepts |
 
 ## Les sept périodes
@@ -155,6 +155,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 
 - [[C_Philosophes/Camus|Albert Camus]] — Naissance : 7 novembre 1913, Mondovi (aujourd'hui Dréan), département d'Oran, Algérie française
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
+- [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
@@ -184,6 +185,7 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
+- [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
 - [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
 - [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
@@ -221,6 +223,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Marc_Aurele|Marc Aurèle]] — Né à Rome en 121, Marcus Annius Verus est adopté en 138 par Antonin le Pieux, sur la volonté d'Hadrien. Il mon
 - [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
+- [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] — Naissance : 7 décembre 1928 à Philadelphie (Pennsylvanie, États-Unis) — Avram Noam Chomsky, fils d'immigrants 
 - [[C_Philosophes/Osho|Osho]] — Naissance : 11 décembre 1931, à Kuchwada (village du district de Raisen, Madhya Pradesh, Inde) — orthographié 
 - [[C_Philosophes/Paul_Verlaine|Paul Verlaine]] — Naissance : 30 mars 1844, Metz
 - [[C_Philosophes/Petrarque|Pétrarque (Francesco Petrarca)]] — Naissance : 20 juillet 1304, Arezzo (Toscane, Italie)
@@ -329,7 +332,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-141 fiches, classées alphabétiquement.
+143 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -367,6 +370,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
+- [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Naissance : 15 février 1564 à Pise, dans le duché de Florence — attesté (SEP, révision 2025 ; Britannica, 2026
 - [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
@@ -422,6 +426,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Nicolas_Gomez_Davila|Nicolás Gómez Dávila (dit « Don Colacho »)]] — Naissance : 18 mai 1913 à Bogotá (Colombie), dans une famille de l'élite bogotanaise ; sa mère descendait d'An
 - [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Naissance : 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
+- [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] — Naissance : 7 décembre 1928 à Philadelphie (Pennsylvanie, États-Unis) — Avram Noam Chomsky, fils d'immigrants 
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
 - [[C_Philosophes/Osho|Osho]] — Naissance : 11 décembre 1931, à Kuchwada (village du district de Raisen, Madhya Pradesh, Inde) — orthographié 
 - [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
@@ -479,6 +484,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
+- [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
 - [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
@@ -486,7 +492,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-89 fiches d'œuvres, classées alphabétiquement.
+91 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -561,6 +567,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Principes_connaissance_humaine_Berkeley/Principes_connaissance_humaine_Berkeley|Les Principes de la connaissance humaine (*A Treatise concerning the Principles of Human Knowledge*, 1710)]] — Publié à Dublin en 1710, alors que Berkeley a vingt-cinq ans, le Traité paraît après les Nouvelles théories de
 - [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique (*Die Frage nach der Technik*, 1953)]] — La conférence est donnée en 1953 à l 'Académie des sciences de Hambourg, et
 - [[D_Oeuvres/Republique_Platon/Republique_Platon|La République (*Politeia*, v. 380-375 av. J.-C.)]] — Écrit après la défaite d'Athènes dans la guerre du Péloponnèse (404) et le procès de Socrate (399), La Républi
+- [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|La Route du servage (*The Road to Serfdom*, 1944)]] — Écrit à la London School of Economics pendant la guerre et daté de décembre 1943, publié chez
 - [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action (*Science in Action*, 1987)]] — L 'ouvrage paraît en anglais en 1987, et en français en 2005. Il est le résultat
 - [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe (Beauvoir, 1949)]] — Publié en 1949, Le Deuxième Sexe affronte une question que la philosophie avait laissée en
 - [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation (*Simulacres et Simulation*, 1981)]] — Publié en 1981, après La Société de consommation (1970) et Pour une critique de l'économie politique du signe 
@@ -569,6 +576,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|La Somme théologique (*Summa Theologiae*, 1265-1274)]] — Comment concilier la foi chrétienne et la raison aristotélicienne, alors que la Physique et
 - [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence (*Superintelligence: Paths, Dangers, Strategies*, 2014)]] — L 'ouvrage est écrit à la demande de la fondation Methuselah, qui cherchait un
 - [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir (*Surveiller et punir*, 1975)]] — L 'ouvrage paraît en 1975, et il est le premier livre de Foucault à appliquer
+- [[D_Oeuvres/Syntactic_Structures_Chomsky/Syntactic_Structures_Chomsky|*Syntactic Structures* (1957)]] — En 1957, la linguistique dominante est distributionnelle : on décrit les langues par des distributions de phon
 - [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|Technique et temps (Simondon, 1958)]] — (1952-1955, publié en fragments à partir de 1958). Il y ouvre un chantier que la philosophie
 - [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice (*A Theory of Justice*, 1971)]] — L 'ouvrage paraît en 1971 et se présente comme une réponse à l 'utilitarisme, dont il
 - [[D_Oeuvres/Totalite_et_Infini_Levinas/Totalite_et_Infini_Levinas|Totalité et Infini (*Totalité et Infini*, 1961)]] — Publié en 1961, l 'ouvrage répond à une accusation précise : la philosophie occidentale
