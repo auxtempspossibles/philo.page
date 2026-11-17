@@ -63,7 +63,7 @@ Trois familles de réponses s'organisent aujourd'hui (paraphrase) :
 
 - Penseurs : [[C_Philosophes/Hume|Hume]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Spinoza|Spinoza]] · [[C_Philosophes/Isaac_Newton|Isaac Newton]] · [[C_Philosophes/Laplace|Laplace]]
 - Concepts : [[E_Concepts/Determinisme/Determinisme|Déterminisme]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]] · [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]]
-- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]]
+- Œuvres : [[D_Oeuvres/Essai_connaissance_Hume/Essai_connaissance_Hume|Essai sur la connaissance humaine]] · [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]]
 
 ---
 *Enrichie le : 2026-10-20 (P14 — 20 → 68 l. ; la décomposition en quatre questions, l'analyse huméenne, la deuxième analogie et les trois problèmes classiques sont présentées comme reconstitutions d'après les fiches de Hume, de Kant, d'Aristote et de Spinoza du corpus.)*

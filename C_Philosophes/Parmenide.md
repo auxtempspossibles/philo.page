@@ -66,6 +66,7 @@
 - **Continuité · [[C_Philosophes/Platon|Platon]]** → l'être intelligible et immuable contre le sensible : le « parricide » du *Sophiste* permet de sauver les apparences sans renoncer à l'être ; l'ontologie occidentale tient dans cet héritage.
 - **Filiation · [[C_Philosophes/Aristote|Aristote]]** → la réponse technique : puissance et acte, privation, mouvement — contre l'immobilité de l'être, mais en gardant le principe de non-contradiction.
 - **Zénon d'Élée** *(fiche à créer)* → l'arme apologétique : les paradoxes tiennent le devenir en échec (la flèche, Achille) ; l'Éléatisme devient une **école**.
+- **Reprise · [[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → Bruno lit le « un » parménidien comme l'« uno, infinito, immobile » et signale l'**incertitude** de son intention (« riferita da non assai fidel relatore ») : voir [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici*]] (*De la causa* V, p. 254, et sa note 2).
 
 ## Hubs
 - **Période** → [[01_Antiquite/periode|Antiquité]] — section I (Pré-socratiques : l'être contre le devenir).

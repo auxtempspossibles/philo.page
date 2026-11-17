@@ -76,7 +76,7 @@ La Renaissance prépare la **révolution scientifique** du XVIIe siècle par :
 | **Érasme** (Erasmus) | 1466–1536 | [C_Philosophes/Erasme.md](../C_Philosophes/Erasme) | *Éloge de la Folie* ; humanisme chrétien ; adages |
 | **Thomas More** | 1478–1535 | [C_Philosophes/Thomas_More.md](../C_Philosophes/Thomas_More) | *Utopie* ; humanisme politique |
 | **Michel de Montaigne** | 1533–1592 | [C_Philosophes/Montaigne.md](../C_Philosophes/Montaigne) | *Essais* ; scepticisme ; « Que sais-je ? » |
-| **Giordano Bruno** | 1548–1600 | [C_Philosophes/Giordano_Bruno.md](../C_Philosophes/Giordano_Bruno) | Univers infini ; pluralité des mondes ; cosmologie |
+| **Giordano Bruno** | 1548–1600 | [C_Philosophes/Giordano_Bruno.md](../C_Philosophes/Giordano_Bruno) | Univers infini ; pluralité des mondes ; cosmologie ([[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici*]]) |
 | **Galilée** (Galileo Galilei) | 1564–1642 | [C_Philosophes/Galilee.md](../C_Philosophes/Galilee) | Méthode expérimentale ; mathématisation de la nature ; *Dialogue sur les deux grands systèmes du monde* |
 
 ### Philosophie politique

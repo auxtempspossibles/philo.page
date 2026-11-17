@@ -40,7 +40,7 @@ C'est dans le témoignage de Simplicius (DK 12 A 9 / B 1) que se lit la phrase l
 - **Politique de la limite** — la thématique de l'injustice et de la réparation « selon l'ordre du temps » donne au concept une portée éthique : ce qui excède sa mesure doit payer — un argument que la pensée écologique de la **limite** réinvestit aujourd'hui (cf. [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]]).
 
 ## Voir aussi
-- Œuvres : [[D_Oeuvres/Physique_Aristote/Physique_Aristote|Physique]]
+- Œuvres : [[D_Oeuvres/Physique_Aristote/Physique_Aristote|Physique]] · [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]]
 
 - Concepts voisins : [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]] · [[E_Concepts/Justice/Justice|Justice]] (la *dikè* cosmique).
 - Période : [[01_Antiquite/periode|Antiquité]] (§I — Les Pré-socratiques, ligne Anaximandre).

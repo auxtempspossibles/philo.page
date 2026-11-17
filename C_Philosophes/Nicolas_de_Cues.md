@@ -56,7 +56,7 @@
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → Cues mise sur l'ignorance docte et la conjecture, Descartes sur la certitude claire et distincte ; point de contraste, non filiation directe
 - **Opposition · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → auteur critiqué dans *De docta ignorantia* (la raison thomiste trop confiante) mais aussi lecteur
 - **Continuité · Copernic** → l'univers infini prépare l'héliocentrisme
-- **Continuité · [[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → univers infini, pluralité des mondes
+- **Continuité · [[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → univers infini, pluralité des mondes ; Bruno pousse plus loin l'infinité positive de Cues dans ses [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici*]] (*De la causa, principio e uno* et *De l'infinito, universo e mondi*, 1584)
 - **Continuité · [[C_Philosophes/Galilee|Galilée]]** → la mathématisation de la nature
 
 ## Hubs

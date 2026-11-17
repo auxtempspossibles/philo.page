@@ -39,6 +39,7 @@ La science de la Renaissance fonde la révolution scientifique du XVIIe siècle 
 * **Période** : [[03_Renaissance/periode|Renaissance]].
 * **Discipline** : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 * **Concepts** : [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Observation/Observation|Observation]].
+* **Œuvres** : [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]].
 
 ---
 *Créée le : 2026-09-14*

@@ -142,7 +142,7 @@ psychologie rationnelle (*Ontologia*, 1730). D'où deux usages qu'il faut distin
 - Périodes : [[01_Antiquite/periode|Antiquité]] · [[02_Moyen_Age/periode|Moyen Âge]] · [[04_Modernite/periode|Modernité]] · [[06_Xxe_Siecle/periode|XXe siècle]]
 - Concepts : [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] · [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]] · [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]] · [[E_Concepts/Neant/Neant|Néant]] · [[E_Concepts/Causalite/Causalite|Causalité]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]]
 - Disciplines : [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Logique/Logique|Logique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]]
-- Œuvres : [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique (Aristote)]] · [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et Temps]] · [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la raison pure]]
+- Œuvres : [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique (Aristote)]] · [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et Temps]] · [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la raison pure]] · [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]]
 
 ---
 *Créée le : 2026-10-20*

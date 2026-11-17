@@ -56,6 +56,7 @@ métaphysique comme discipline.
 - Périodes : [[01_Antiquite/Socrate_Platon_Aristote/periode]] · [[02_Moyen_Age/periode]] · [[04_Modernite/periode]] · [[06_Xxe_Siecle/periode]]
 - Disciplines : [[B_Disciplines/Ontologie/Ontologie|Ontologie]]
 - Concepts : [[E_Concepts/Substance_ousia/Substance_ousia]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes]] · [[E_Concepts/Teleologie/Teleologie]] · [[E_Concepts/Etre/Etre]] · [[E_Concepts/Argument_ontologique/Argument_ontologique]]
+- Œuvres : [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]]
 
 ---
 *Créée le : 2026-09-12*

@@ -67,7 +67,7 @@ dans les cas particuliers — l'organisme, l'œuvre, l'action (paraphrase).
 
 - Concepts : [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] · [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]] · [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]] · [[E_Concepts/Causalite/Causalite|Causalité]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]]
 - Penseurs : [[C_Philosophes/Aristote|Aristote]] · [[C_Philosophes/Platon|Platon]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Galilee|Galilée]] · [[C_Philosophes/Isaac_Newton|Isaac Newton]]
-- Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Summa theologiae]] · [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]]
+- Œuvres : [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|Summa theologiae]] · [[D_Oeuvres/Metaphysique_Aristote/Metaphysique_Aristote|Métaphysique]] · [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]]
 
 ---
 *Enrichie le : 2026-10-20 (P11 — 26 → 73 l. ; les quatre questions et l'exemple de l'homme sont présentés comme reconstitutions d'après la *Métaphysique* Γ 2 et la fiche d'Aristote du corpus ; la question de la finalité dans les sciences du vivant est signalée comme paraphrase.)*
