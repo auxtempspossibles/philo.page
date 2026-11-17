@@ -167,7 +167,20 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   moteur de recherche. **Corollaire utile** : l'éditeur donne parfois le **repère de chapitre** de
   l'extrait (ici « *Excerpts from: The Book of Secrets, Chapter 33* ») — ce qui permet une
   localisation exacte, là où le reste du texte primaire reste inaccessible.
+- **Le folio d'une transcription Wikisource proofread est imbriqué — et caché dans le `<noinclude>`**
+  (2026-11-16, *L'Essence du christianisme*). Le gabarit de folio n'est pas `{{nr|N}}` mais
+  `{{nr|N|{{pc|essence du christianisme}}|}}` (recto) ou `{{nr||{{pc|…}}|N}}` (verso). Deux pièges
+  se combinent : (1) un `split("|")` naïf **coupe le gabarit imbriqué** et renvoie un folio
+  parasite (« essence du christianisme }} ») — il faut découper sur `|` **à profondeur 0** ;
+  (2) le `{{nr|…}}` est souvent **à l'intérieur du `<noinclude>`**, donc l'extraction doit précéder
+  le nettoyage du wikitext, sinon le folio disparaît. En prime, une **page de titre de partie**
+  (ouverture de partie) n'a **pas** de folio imprimé : son numéro se déduit de l'offset, pas du
+  gabarit. Corollaire : **l'ordre du scan est porté par le titre** de la page (`…pdf/N`), pas par
+  le `pageid` — trier les `pageid` mélange le livre et produit une pagination fausse.
+  **Vérification** : `folio = scan − 11` doit tenir sur *toutes* les pages du corps, pas sur deux
+  ou trois témoins.
 - **Ne pas retirer le worktree qui est le répertoire de travail de la session** (2026-11-06). La
+
   convention du dépôt veut que le worktree de session soit retiré **en fin de session** — mais
   le retirer **pendant** la session supprime le répertoire de travail de l'agent : plus aucune
   commande ne s'exécute (« Working directory does not exist »). Faire le retrait **en tout
