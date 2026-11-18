@@ -3,6 +3,24 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-18** — **Hannah Arendt : citation de *La Vie de l'esprit* collationnée ; notice de l'œuvre corrigée.**
+> La citation virale « The sad truth of the matter… » a été collationnée mot à mot sur l'édition
+> en un volume de *The Life of the Mind* (Harcourt Brace Jovanovich) : **chap. III (« What Makes Us
+> Think? »), § 18 (« The two-in-one »), p. 180** — la phrase y est **entre parenthèses** et le point
+> tombe à l'intérieur ; la référence qui circule (« 3ᵉ partie, chap. 18 ») confond chapitre et section.
+> La fiche [`C_Philosophes/Hannah_Arendt.md`](./C_Philosophes/Hannah_Arendt.md) passe de **87 à
+> 108 l.** : section « La Vie de l'esprit : un livre interrompu » (Gifford Lectures 1973-1974, plan
+> en deux volumes, mort du 4 décembre 1975, page de titre « Part III » et ses deux épigraphes —
+> Lucain et Goethe — retrouvée dans la machine à écrire, édition de Mary McCarthy), idée 11 « le
+> deux-en-un », **3 citations collationnées** (p. 4, 180, 185) et 2 notes de lecture (la parenthèse ;
+> la question de la neutralité).
+> **Correction** : la table des œuvres annonçait « Pensée, volonté, jugement » — le *Jugement* n'a
+> **jamais été écrit** ; la divergence 1977/1978 sur les deux volumes est signalée, non tranchée.
+> **Effet de bord** : `E_Concepts/Conscience` reçoit Arendt (« la conscience comme savoir avec soi »)
+> et la réciproque est posée dans la fiche.
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; 424 fichiers / 7 725 liens / 0 cassé ;
+> profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` à jour (**701 l.**) ; couverture
+> œuvre ↔ penseur **95/168 (56 %)**.
 > Dernière mise à jour : **2026-11-16** — **Fiche d'œuvre *Dialoghi metafisici* (Giordano Bruno, 1584) créée.**
 > Les trois dialogues métaphysiques de Bruno (*La cena de le ceneri*, *De la causa, principio e uno*,
 > *De l'infinito, universo e mondi*) forment le volume des *Dialoghi metafisici* ; la fiche de l'auteur

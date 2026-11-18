@@ -1,7 +1,9 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-16** — 12ᵉ session : **fiche d'œuvre
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-18** — 13ᵉ session : **citation de
+> *La Vie de l'esprit* (Arendt) collationnée** (vol. I, chap. III, § 18, p. 180), section « un livre
+> interrompu », notice de l'œuvre corrigée (le *Jugement* n'a jamais été écrit). Avant cela, 12ᵉ session : **fiche d'œuvre
 > *Dialoghi metafisici* (Giordano Bruno, 1584) créée** (141 l., **16 citations collationnées mot à
 > mot** sur l'exemplaire imprimé de l'édition Gentile, Laterza, 1925 ; pagination établie par trois
 > sources concordantes — `pagelist`, `scandata.xml` d'IA, folio transcrit — et vérifiée sur l'image
@@ -40,6 +42,31 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-18 (13ᵉ session — Hannah Arendt, *La Vie de l'esprit*)
+
+- **Ce qui a été fait** : `C_Philosophes/Hannah_Arendt.md` (**87 → 108 l.**). La citation qui circule
+  (« The sad truth of the matter is that most evil is done by people who never made up their
+  minds… ») a été **collationnée mot à mot** sur l'édition en un volume de *The Life of the Mind*
+  (Harcourt Brace Jovanovich) : **vol. I, chap. III (« What Makes Us Think? »), § 18 (« The
+  two-in-one »), p. 180** — page **relue à l'image**. **3 citations** au total (p. 4, 180, 185) et la
+  phrase de McCarthy sur la feuille retrouvée dans la machine à écrire (p. 242, relue à l'image).
+- **Deux pièges consignés** (`VERIFICATION.md`) : (1) la référence virale « 3ᵉ partie, chap. 18 »
+  **confond chapitre et section** — le volume I n'a pas de troisième partie, il a **quatre
+  chapitres** subdivisés en paragraphes numérotés ; (2) la phrase est **entre parenthèses** dans le
+  texte, avec le point à l'intérieur — détachée et ponctuée, elle change de statut (concession →
+  aphorisme), et c'est ainsi qu'elle est devenue un slogan.
+- **Correction effective** : la table des œuvres portait « Pensée, volonté, jugement » et datait
+  l'ouvrage de 1978. Le *Jugement* **n'a jamais été écrit** : il reste une page de titre
+  (« THE LIFE OF THE MIND / Part III ») et **deux épigraphes** (Lucain, *Pharsale* I, 128 — « diis »
+  sur la page, « deis » dans les éditions ; Goethe, *Faust* II, v. 11404-11407). La divergence
+  1977/1978 sur les deux volumes est **signalée, non tranchée** (copyright « 1978, 1977 » ; notices
+  divisées).
+- **Maillage** : `E_Concepts/Conscience` gagne une entrée arendtienne (« la conscience comme savoir
+  avec soi ») et la réciproque dans la fiche ; idée 11 « le deux-en-un » ; section « La Vie de
+  l'esprit : un livre interrompu ».
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; **424 fichiers / 7 725 liens / 0 cassé** ;
+  bidirectionnalité **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` à jour (701 l.).
 
 ## ▶ Reprise — 2026-11-16 (12ᵉ session — fiche d'œuvre *Dialoghi metafisici*, Giordano Bruno)
 

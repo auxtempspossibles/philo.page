@@ -186,6 +186,18 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   commande ne s'exécute (« Working directory does not exist »). Faire le retrait **en tout
   dernier geste**, et savoir le rattraper : un `write` dans ce chemin recrée l'arborescence
   (il crée ses parents) et rend la main.
+- **Chapitre et section confondus dans une citation virale** (2026-11-18). La citation
+  d'Arendt « The sad truth of the matter… » circule avec la référence « 3ᵉ partie, chap. 18
+  ("The two-in-one") ». Le volume I de *The Life of the Mind* n'a **pas** de troisième partie :
+  il est découpé en chapitres I-IV, eux-mêmes subdivisés en paragraphes numérotés — la référence
+  exacte est **chap. III (« What Makes Us Think? »), § 18, p. 180**. « Chapitre 3, section 18 »
+  a été recopié comme « 3ᵉ partie, chap. 18 ». Vérifier la **hiérarchie réelle** sur le sommaire
+  imprimé avant de recopier une référence, même (surtout) quand elle a l'air précise.
+- **Une citation sortie de ses parenthèses change de statut** (2026-11-18). La phrase d'Arendt
+  est, dans le texte, **entre parenthèses** et son point tombe à l'intérieur : c'est une
+  concession latérale, pas une thèse. Les citations qui la donnent détachée, avec un point final
+  ajouté, en font un aphorisme — et c'est ainsi qu'elle est devenue un slogan. **Noter la
+  ponctuation de l'original** quand elle porte le sens, et le dire dans la fiche.
 
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 
