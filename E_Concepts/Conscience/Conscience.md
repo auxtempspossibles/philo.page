@@ -17,6 +17,7 @@ La **conscience** est ce par quoi quelque chose « apparaît » à quelqu'un. Ma
 
 - **La conscience cognitive** — le fait d'être présent à soi-même et au monde : c'est celle de Descartes, de Husserl, de la phénoménologie.
 - **La conscience morale** — le fait de se juger, de rougir, d'être interpellé par sa propre faute : elle n'est pas un degré supplémentaire de connaissance de soi, mais un **jugement** qui ne se laisse ni suspendre ni recevoir de preuve (position kantienne : la conscience morale, *Gewissen*, n'est pas une proposition, mais un verdict intérieur qui ne peut se taire — paraphrase).
+- **La conscience comme « savoir avec soi »** — Arendt (*La Vie de l'esprit*, I, chap. III, § 18) : la conscience n'est pas un tribunal qui jugerait de l'extérieur, c'est l'effet de la dualité du penser — je ne peux pas me contredire sans me brouiller avec moi-même (voir [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]).
 - La confusion des deux est un lieu commun : on peut être parfaitement conscient de ses états et avoir une conscience morale retournée contre soi.
 
 ## Conscience et inconscient
@@ -59,7 +60,7 @@ La conscience n'est pas transparente à elle-même : la **mauvaise foi** n'est p
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Descartes|Descartes]] · [[C_Philosophes/Husserl|Husserl]] · [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Karl_Marx|Marx]] · [[C_Philosophes/Levinas|Levinas]] · [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] · [[C_Philosophes/Ravaisson|Ravaisson]]
+- Penseurs : [[C_Philosophes/Descartes|Descartes]] · [[C_Philosophes/Husserl|Husserl]] · [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Karl_Marx|Marx]] · [[C_Philosophes/Levinas|Levinas]] · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] · [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] · [[C_Philosophes/Ravaisson|Ravaisson]]
 - Concepts : [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]] · [[E_Concepts/Inconscient/Inconscient|Inconscient]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Angoissee/Angoissee|Angoisse]] · [[E_Concepts/Neant/Neant|Néant]] · [[E_Concepts/Authenticite/Authenticite|Authenticité]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]]
 - Œuvres : [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation]] · [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l Esprit]] · [[D_Oeuvres/Phenomenologie_perception_Merleau_Ponty/Phenomenologie_perception_Merleau_Ponty|Phénoménologie de la perception]] · [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence]] · [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]]
 - Courants : [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA & transhumanisme]]
