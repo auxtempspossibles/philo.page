@@ -199,6 +199,24 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   ajouté, en font un aphorisme — et c'est ainsi qu'elle est devenue un slogan. **Noter la
   ponctuation de l'original** quand elle porte le sens, et le dire dans la fiche.
 
+- **La pagination imprimée d'un exemplaire ancien peut être discontinue — et l'index final ne la répare
+  pas** (2026-11-24). Sur l'exemplaire de 1576 des *Six Livres de la République* (Bodin ; BnF Gallica
+  `btv1b86268103`), la loi **page imprimée = scan − 20** a été vérifiée sur 14 pages, mais **six pages
+  portent un folio qui ne suit pas la suite** : le scan 134 porte le folio « **115** » pour un texte que la
+  *Table des matières* renvoie à la p. **134**, et les scans 290-291 portent les folios « **258-259** »,
+  insérés entre les p. 268 (scan 288) et 273 (scan 293). Les deux cas ont été **vérifiés sur l'image** : le
+  folio fautif est bien **imprimé tel quel** — ce n'est donc pas un simple artefact de transcription.
+  **Règle** : (1) lire le folio **sur l'image**, ne jamais le déduire d'un offset ni d'un gabarit transcrit ;
+  (2) croiser avec l'index final, excellent instrument de navigation (renvois paginés) mais dont la
+  pagination peut être elle-même en désaccord avec l'imprimé ; (3) ne pas traiter une page mal foliotée
+  comme la preuve d'une pagination continue. Ici, les **12 citations retenues** sont hors des pages
+  atypiques : leur folio a été lu sur l'image.
+- **La transcription Wikisource peut être modernisée page par page** (2026-11-24). Sur le même ouvrage, la
+  *Préface* et le *Sommaire des chapitres* sont transcrits en **français moderne** (« gouvernement »,
+  « sujets », « Xénophon ») tandis que le corps du texte garde l'orthographe de 1576 (« gouuernement »,
+  « ſujets », « Xénophon ») : les niveaux de relecture sont **1** sur 467 pages sur 500. Une transcription
+  « lisible » n'est donc pas une transcription fidèle : **collationner sur l'imprimé**, comme pour Bruno.
+
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 
 > Le provider par défaut est **`ollama`** (`~/.pi/agent/web-search.json`, `searchProvider`). Il

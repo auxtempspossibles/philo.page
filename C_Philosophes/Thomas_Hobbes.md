@@ -74,7 +74,7 @@
 
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/John_Locke|Locke]]** → réponse (droits naturels et résistance contre absolutisme).
-- **Continuité · [[C_Philosophes/Jean_Bodin|Bodin]]** → la souveraineté indivisible, radicalisée et laïcisée.
+- **Continuité · [[C_Philosophes/Jean_Bodin|Bodin]]** → la souveraineté indivisible, radicalisée et laïcisée : Hobbes cite Bodin par son nom (*The Elements of Law*, 1640, II.8.7) et approuve l'opinion que la souveraineté ne se peut diviser ([[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]], livre II, ch. I, f. 229 : « les marques de souueraineté sont indiuisables »).
 - **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → continuité (matérialisme, contrat social), avec un désaccord sur la liberté de penser.
 - **Opposition · [[C_Philosophes/Aristote|Aristote]]** → opposition (homme naturellement social vs homme naturellement politique).
 - **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → même contrat, souveraineté opposée : représentation contre volonté générale.

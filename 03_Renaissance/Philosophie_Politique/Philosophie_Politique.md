@@ -29,7 +29,7 @@ Trois ruptures :
 
 * [[C_Philosophes/Machiavel|Machiavel]] : *Le Prince*, *Discours sur Tite-Live*, raison d’État, républicanisme.
 * [[C_Philosophes/Thomas_More|Thomas More]] : *Utopie*, critique de la propriété privée, humanisme politique.
-* [[C_Philosophes/Jean_Bodin|Jean Bodin]] : *Les Six Livres de la République*, souveraineté absolue et perpétuelle, théorie du climat.
+* [[C_Philosophes/Jean_Bodin|Jean Bodin]] : [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]], souveraineté absolue et perpétuelle, théorie du climat.
 * [[C_Philosophes/Pietro_Pomponazzi|Pietro Pomponazzi]] : *De l'immortalité de l'âme* (1516) — l 'affaire Pomponazzi » et la thèse de la mortality de l 'âme ; la philosophie naturelle face au décret pontifical.
 
 ## Héritage
@@ -42,6 +42,7 @@ La Renaissance fonde la modernité politique : séparation fait/valeur, souverai
 * **Courant voisin** : [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 * **Discipline** : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 * **Concepts** : [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d’État]] · [[E_Concepts/Souverainete/Souverainete|Souveraineté]] · [[E_Concepts/Utopie/Utopie|Utopie]].
+* **Œuvres** : [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]] (Bodin).
 
 ---
 *Créée le : 2026-09-14*

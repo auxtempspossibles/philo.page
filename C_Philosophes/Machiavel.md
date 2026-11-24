@@ -82,7 +82,7 @@ Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présente
 - **Continuité · [[C_Philosophes/Thomas_More|Thomas More]]** → *Utopia* (1516) et le *Prince* sont deux réponses humanistes à la crise des princes ; aucune lecture directe du *Prince* par More ni critique personnelle n'est attestée.
 - **Opposition · Francesco Guicciardini** → ami et correspondant de Machiavel, mais auteur d'une autre lecture de la crise ; ce n'est pas son « continuateur cynique ».
 - **Continuité · [[C_Philosophes/Francis_Bacon|Francis Bacon]]** → Bacon cite l'éloge de Machiavel et transforme l'observation des actes en méthode d'enquête ; il ne se contente pas de répéter ses formules.
-- **Continuité · [[C_Philosophes/Jean_Bodin|Jean Bodin]]** → Bodin apprécie Machiavel dans sa méthode historique, puis formalise la souveraineté et le droit dans un cadre juridique différent.
+- **Continuité · [[C_Philosophes/Jean_Bodin|Jean Bodin]]** → Bodin apprécie Machiavel dans sa méthode historique, puis formalise la souveraineté et le droit dans un cadre juridique différent ([[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]], 1576 : la raison d'État subordonnée à la justice et à la loi naturelle).
 - **Continuité · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → la peur, la conservation de soi et l'art de gouverner sont repris dans une philosophie du contrat et du corps politique.
 - **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → Rousseau refuse la leçon du tyran et fait du *Prince* une révélation de la duplicité monarchique.
 - **Continuité · [[C_Philosophes/Montesquieu|Montesquieu]]** → les constitutions, les pouvoirs et les limites du pouvoir prolongent l'analyse sans répéter le modèle du prince victorieux.

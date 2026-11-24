@@ -40,7 +40,7 @@ contrat social.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Raison_dEtat/Raison_dEtat\|Raison d'État]] · [[E_Concepts/Liberte/Liberte\|Liberté]] · [[E_Concepts/Justice/Justice\|Justice]]
-- Œuvres : [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]] · [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]]
+- Œuvres : [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social]] · [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]] · [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]]
 - Penseurs : [[C_Philosophes/Jean_Bodin\|Jean Bodin]] · [[C_Philosophes/Machiavel\|Machiavel]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 

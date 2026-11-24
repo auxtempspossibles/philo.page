@@ -45,7 +45,7 @@ règle au nom de la règle (voir [[E_Concepts/Souverainete/Souverainete|Souverai
 ## Voir aussi## Voir aussi
 
 - Concepts : [[E_Concepts/Souverainete/Souverainete\|Souveraineté]] · [[E_Concepts/Justice/Justice\|Justice]]
-- Œuvres : [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]]
+- Œuvres : [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince]] · [[D_Oeuvres/Utopie_Thomas_More/Utopie_Thomas_More|Utopie]] · [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]]
 - Penseurs : [[C_Philosophes/Machiavel\|Machiavel]] · [[C_Philosophes/Jean_Bodin\|Jean Bodin]] · [[A_Grege_Traditions/Chinoise/Han_Feizi|Han Feizi]]
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique\|Philosophie politique]]
 

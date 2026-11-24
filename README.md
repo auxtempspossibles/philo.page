@@ -131,19 +131,19 @@ python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tou
 | Critère | État vérifié |
 |---|---|
 | Porte de qualité | ✅ **ouverte** — `scripts/quality_gate.py`, rejouée à chaque push et à chaque PR par `.github/workflows/quality.yml` |
-| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 424 fichiers, **7 721 liens**, 0 cassé |
+| `verify_links.py` : 0 lien cassé, 0 fuite `wiki/` | ✅ 425 fichiers, **7 756 liens**, 0 cassé |
 | Bidirectionnalité des hubs | ✅ **0** retour manquant |
 | Profondeur : 0 fiche sous le seuil | ✅ **TOTAL sous seuil : 0** (penseurs, œuvres, concepts) |
 | `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
 | `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
-| `build_index.py --check` | ✅ `INDEX.md` à jour — **701 lignes**, **généré** par `scripts/build_index.py` |
-| Couverture œuvre ↔ penseur | **95 / 168 (56 %)** — 73 penseurs sans œuvre liée (⚠️ **3 faux positifs** : Cues, Ficin et Parménide ne sont comptés que parce que la fiche d'œuvre *Dialoghi metafisici* les mentionne ; la couverture réelle est **92 / 168 (55 %)**) |
+| `build_index.py --check` | ✅ `INDEX.md` à jour — **702 lignes**, **généré** par `scripts/build_index.py` |
+| Couverture œuvre ↔ penseur | **96 / 168 (57 %)** — 72 penseurs sans œuvre liée (⚠️ **3 faux positifs** : Cues, Ficin et Parménide ne sont comptés que parce que la fiche d'œuvre *Dialoghi metafisici* les mentionne ; la couverture réelle est **93 / 168 (55 %)**) |
 | Couverture concept ↔ œuvre | ✅ **104 / 104 (100 %)** |
 | Forces faibles (≤ 2 liens entrants) | ⚠️ **5** œuvres à 1 ou 2 liens entrants (câblées depuis leur auteur) |
 | Orphelins (0 lien entrant) | ✅ **0** |
 | Penseurs invisibles dans l 'index | ✅ **0** |
 | Doublons de fiches penseurs | ✅ 0 (doublon Kierkegaard fusionné) |
-| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **152** fiches de penseur (143 + 9 auteurs contemporains) · **92** œuvres · **104** concepts |
+| Périmètre | ✅ 7 périodes · 8 traditions · 11 disciplines · **152** fiches de penseur (143 + 9 auteurs contemporains) · **93** œuvres · **104** concepts |
 | Concept `Angoisse` scindé | ✅ `Angoissee` (catégorie technique) / `Angoisse_existentielle` (grille des 8 troubles) |
 | Concepts clés créés cette année | ✅ `Alterite` (Levinas), `Teotl` (Mesoamérique) |
 | Citations inventées | ✅ aucune : les citations sont sourcées, les reformulations étiquetées « (paraphrase) » |

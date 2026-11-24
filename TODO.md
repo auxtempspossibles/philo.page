@@ -3,6 +3,27 @@
 > **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
 > — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+> Dernière mise à jour : **2026-11-24** — **Fiche d'œuvre *Les Six Livres de la République* (Jean Bodin, 1576) créée.**
+> La série S1 s'est poursuivi par une œuvre : `D_Oeuvres/Jean_Bodin/Jean_Bodin.md` (**161 l.**), *Les Six Livres de la République* —
+> **1re édition française, Paris, Jacques du Puys, 1576** (exemplaire BnF **Gallica `btv1b86268103`**, réhôté par Internet Archive
+> `LesSixLivresDeLaRpublique` et Wikimedia Commons). **12 citations collationnées mot à mot**, chacune relue **sur l'image de la
+> page**, chaque folio lu sur l'image. **Méthode** : la transcription Wikisource (500 pages `Page:`) est de **niveau 1** (467 sur 500 non
+> proofread) et **mêle une orthographe modernisée** (préface et Sommaire en français moderne) : elle a servi à **localiser** les passages,
+> jamais à les collationner ; la **Table des matières** finale (f. 761-780, ~2 700 entrées paginées) a servi d'instrument de navigation.
+> **Piège majeur** : la pagination imprimée de cet exemplaire est **discontinue** — six pages portent un folio qui ne suit pas la suite, deux
+> cas vérifiés sur l'image (le scan 134 porte le folio « 115 » pour un texte que l'index renvoie à la p. 134 ; les scans 290-291 portent les
+> folios « 258-259 », insérés entre les p. 268 et 273) : tout folio doit être lu sur l'image. **Correction** : la fiche de l'auteur citait la
+> définition de la souveraineté en « livre I, ch. 1 » — elle est au **livre I, ch. IX, f. 125** (les éditions tardives la citent en « I, 8 »,
+> d'après SEP/McRae 1962) ; le livre I de 1576 compte **11 chapitres**, les éditions tardives 10. **Structure** : 6 livres et 39 chapitres relevés
+> sur le **Sommaire imprimé** ; les divisions sont données par les **titres courants** (au verso « DE LA REPVBLIQVE », au recto « LIVRE PREMIER. »,
+> « LIVRE SECOND. », …). **Maillage** : retour dans la fiche de l'auteur ; **5 concepts** (`Souverainete`, `Justice`, `Raison_dEtat`, `Liberte`,
+> `Nature` — retours posés) ; **2 courants** (Philosophie_Politique, Humanisme) ; **2 disciplines** (Philosophie_Politique, Epistemologie) ; la
+> période (03_Renaissance) ; **4 réciprocités de penseurs** imposées par le garde-fou (Machiavel, Hobbes, Montesquieu, Rousseau — posées dans
+> leurs fiches ; **aucun faux positif de couverture** ajouté, ces quatre penseurs ayant déjà une œuvre). **Mesures** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **425 fichiers / 7 756 liens / 0 cassé / 0 fuite** ;
+`--bidirectional` **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `build_index --check` à jour (**702 l.**) ;
+couverture œuvre ↔ penseur **96/168 (57 %)** — dont les **3 faux positifs** déjà connus (couverture réelle
+**93/168 (55 %)**) ; **93** œuvres ; **104** concepts.
+> **Suite** : série S1, **2 œuvres restantes** — `Schelling` (allemand), `Parmenide` (fragments grecs), à traiter par sources secondaires assumées.
 > Dernière mise à jour : **2026-11-18** — **Hannah Arendt : citation de *La Vie de l'esprit* collationnée ; notice de l'œuvre corrigée.**
 > La citation virale « The sad truth of the matter… » a été collationnée mot à mot sur l'édition
 > en un volume de *The Life of the Mind* (Harcourt Brace Jovanovich) : **chap. III (« What Makes Us

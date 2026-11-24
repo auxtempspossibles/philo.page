@@ -77,7 +77,7 @@ Les *Lettres persanes* restent le premier grand **essai satirique** des Lumière
 - **Continuité · [[C_Philosophes/Aristote|Aristote]]** → la typologie des gouvernements (république / monarchie / despotisme) reprise et modernisée
 - **Influence · [[C_Philosophes/John_Locke|Locke]]** → la séparation des pouvoirs (Locke distingue déjà législatif et exécutif ; Montesquieu ajoute la puissance de juger) et la [[E_Concepts/Liberte/Liberte|liberté]] comme droit
 - **Continuité · [[C_Philosophes/Machiavel|Machiavel]]** → l'observation sans morale du pouvoir et l'analyse des régimes
-- **Opposition · [[C_Philosophes/Jean_Bodin|Bodin]]** → la [[E_Concepts/Souverainete/Souverainete|souveraineté]] indivisible : Montesquieu lui oppose le pouvoir partagé et la sécurité juridique
+- **Opposition · [[C_Philosophes/Jean_Bodin|Bodin]]** → la [[E_Concepts/Souverainete/Souverainete|souveraineté]] indivisible : Montesquieu lui oppose le pouvoir partagé et la sécurité juridique ; la théorie du climat, elle, est reprise de Bodin ([[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]], livre V, ch. I, f. 543 : les « naturelles inclinations des peuples »)
 - **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → critique de l'absolutisme et de l'État leviathan
 - **Continuité · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → contemporains ; Montesquieu défend la représentation et le droit constitutionnel que Rousseau radicalise par la souveraineté populaire inaliénable — divergences sur la représentation
 - **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → contemporains des Lumières ; Montesquieu plus modéré et plus juriste, Voltaire plus polémiste

@@ -1,7 +1,12 @@
 # AGENTS.md — reprise du vault Philo
 
 > Point d'entrée pour un agent (ou un humain) qui reprend ce dépôt. À lire **avant** d'écrire
-> quoi que ce soit dans le vault. Dernière révision : **2026-11-18** — 13ᵉ session : **citation de
+> quoi que ce soit dans le vault. Dernière révision : **2026-11-24** — 14ᵉ session : **fiche d'œuvre
+> *Les Six Livres de la République* (Jean Bodin, 1576) créée** (161 l., **12 citations collationnées mot à
+> mot** sur l'exemplaire imprimé de la 1re édition Paris, Jacques du Puys — BnF Gallica `btv1b86268103` ;
+> **pagination discontinue** : six folios ne suivent pas la suite, deux vérifiés à l'image ; la référence
+> de la définition de la souveraineté **corrigée** dans la fiche de l'auteur : livre I, **ch. IX**, f. 125,
+> non « I, 1 »). Avant cela, 13ᵉ session : **citation de
 > *La Vie de l'esprit* (Arendt) collationnée** (vol. I, chap. III, § 18, p. 180), section « un livre
 > interrompu », notice de l'œuvre corrigée (le *Jugement* n'a jamais été écrit). Avant cela, 12ᵉ session : **fiche d'œuvre
 > *Dialoghi metafisici* (Giordano Bruno, 1584) créée** (141 l., **16 citations collationnées mot à
@@ -42,6 +47,40 @@
 > le 29-10 (`943bb61`, `21a2009`, `2af8e51`, `0fbcfe5`, `db4d37a`, `ab220e8`, `c091d5c`, `2996136`).
 > **Les 37 fiches sont auditées** : 24 corrigées, 13 conformes (`PLAN.md` §18.4). **Le « 39 retours
 > manquants » est périmé : la mesure est à 0 depuis `6932b84`.**
+
+## ▶ Reprise — 2026-11-24 (14ᵉ session — fiche d'œuvre *Les Six Livres de la République*, Jean Bodin)
+
+- **Ce qui a été fait** : `D_Oeuvres/Jean_Bodin/Jean_Bodin.md` (**161 l.**), *Les Six Livres de la
+  République*, **1re édition française, Paris, Jacques du Puys, 1576** (BnF **Gallica `btv1b86268103`**,
+  réhôté par Internet Archive `LesSixLivresDeLaRpublique` et Wikimedia Commons). **12 citations
+  collationnées mot à mot**, chacune relue **sur l'image de la page**, chaque folio lu sur l'image.
+- **Méthode** : la transcription Wikisource (500 pages `Page:`) est de **niveau 1** (467 sur 500 non
+  proofread) et **mêle une orthographe modernisée** (la Préface et le *Sommaire* sont en français moderne,
+  le corps du texte en orthographe de 1576) : elle a servi à **localiser** les passages, **jamais à les
+  collationner**. La **Table des matières** finale (f. 761-780, ~2 700 entrées paginées) a servi
+  d'instrument de navigation. Collation faite sur l'image, comme pour Bruno.
+- **Piège majeur — pagination imprimée discontinue** : la loi **page imprimée = scan − 20** a été vérifiée
+  sur 14 pages, mais **six pages portent un folio qui ne suit pas la suite** ; deux cas vérifiés à
+  l'image : le **scan 134 porte le folio « 115 »** pour un texte que l'index renvoie à la p. **134**, et
+  les **scans 290-291 portent les folios « 258-259 »**, insérés entre les p. 268 (scan 288) et 273
+  (scan 293). Le folio fautif est **imprimé tel quel**. Règle : **lire le folio sur l'image**, croiser
+  avec l'index final sans lui faire confiance pour la pagination.
+- **Correction** : la fiche de l'auteur citait la définition de la souveraineté en « livre I, ch. 1 » —
+  elle est au **livre I, ch. IX, f. 125** en 1576 (les éditions tardives la citent en « I, 8 », d'après
+  SEP/McRae 1962 ; le livre I compte 11 chapitres en 1576, 10 ensuite). Corrigée dans les deux fiches.
+- **Structure** : 6 livres, 39 chapitres, relevés sur le **Sommaire imprimé** ; divisions données par les
+  **titres courants** (verso « DE LA REPVBLIQVE », recto « LIVRE PREMIER. », « LIVRE SECOND. », …).
+- **Maillage** : retour dans la fiche de l'auteur ; **5 concepts** (`Souverainete`, `Justice`,
+  `Raison_dEtat`, `Liberte`, `Nature` — retours posés) ; **2 courants** (Philosophie_Politique,
+  Humanisme) ; **2 disciplines** (Philosophie_Politique, Epistemologie) ; la période (03_Renaissance) ;
+  **4 réciprocités de penseurs** imposées par le garde-fou (Machiavel, Hobbes, Montesquieu, Rousseau) —
+  **aucun faux positif de couverture** ajouté, ces quatre ayant déjà une œuvre.
+- **Garde-fous** : `quality_gate.py` → **PORTE OUVERTE** ; `verify_links` **425 fichiers / 7 756 liens /
+  0 cassé / 0 fuite** ; `--bidirectional` **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ;
+  `build_index --check` à jour (**702 l.**) ; couverture œuvre ↔ penseur **96/168 (57 %)** dont
+  3 faux positifs (réelle **93/168 (55 %)**) ; **93** œuvres.
+- **Suite** : série S1, **2 œuvres restantes** — `Schelling` (allemand), `Parmenide` (fragments grecs), à
+  traiter par sources secondaires assumées ; **Mises** toujours absent.
 
 ## ▶ Reprise — 2026-11-18 (13ᵉ session — Hannah Arendt, *La Vie de l'esprit*)
 

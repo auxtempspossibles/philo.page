@@ -14,6 +14,10 @@ ma connaissance atteint-elle le réel, s'arrêtant parfois à l'apparence ?
 
 - [[C_Philosophes/Socrate|Socrate]] : le point de départ de toute épistémologie — « je sais que je ne rien » n'est pas une modestie, mais une méthode : reconnaître son ignorance comme condition de savoir. La **maïutique** (faire naître le savoir dans l'âme), l'**examen de vie**, l'**intellectualisme moral** (la vertu est connaissance). Sa dialectique, reprise par Platon, monte du savoir vers le vrai (cf. *dialectique*).
 
+## La Renaissance : la comparaison comme méthode
+
+- [[C_Philosophes/Jean_Bodin|Jean Bodin]] : la connaissance du droit et de l'histoire par la **comparaison** — comparer les lois et les coustumes de tous les peuples pour en tirer la meilleure, et faire des « naturelles inclinations des peuples » le principe d'accommodement d'un droit positif ([[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]], livre V, f. 543). Une **science politique** qui se veut mathématique — le mot est de Bodin.
+
 ## La Modernité : le tournant épistémologique
 
 - [[C_Philosophes/Descartes|Descartes]] : fondateur de l'épistémologie moderne — le **doute méthodique** jusqu'au cogito, les quatre règles du *Discours de la Méthode*, un idéal de rationnel de science certaine.

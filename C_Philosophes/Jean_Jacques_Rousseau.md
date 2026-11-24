@@ -84,6 +84,7 @@ Rousseau est **l'un des rares philosophes des Lumières à retourner la critique
 - **Amitié puis rupture · [[C_Philosophes/Diderot|Diderot]]** → collaboration à l'*Encyclopédie*, puis divergence sur le matérialisme, le théâtre, la nature humaine
 - **Opposition · [[C_Philosophes/Voltaire|Voltaire]]** → duel intellectuel : civilisation, progrès et tolérance (Voltaire) contre nature, innocence et république (Rousseau)
 - **Influence · [[C_Philosophes/Machiavel|Machiavel]]** → république, vertu civique, petites cités, danger de la corruption
+- **Héritier · [[C_Philosophes/Jean_Bodin|Bodin]]** → la souveraineté comme attribut du corps politique : Rousseau inverse Bodin en transférant la souveraineté du prince au peuple ([[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]], livre I, ch. IX, f. 125 ; livre II, ch. I, f. 229, l'impossibilité de la constitution mêlée)
 - **Héritier · [[C_Philosophes/Kant|Kant]]** → autonomie morale, respect de la loi, obligation universelle
 - **Héritier · [[C_Philosophes/Hegel|Hegel]]** → volonté générale, lien entre particularité et universalité
 - **Héritier · [[C_Philosophes/Karl_Marx|Marx]]** → critique de la propriété privée, aliénation sociale

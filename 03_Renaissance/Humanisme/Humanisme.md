@@ -50,7 +50,7 @@ L'humanisme ouvre la Modernité : autonomie de l'homme, liberté de conscience, 
 * **Courants voisins** : [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[03_Renaissance/Science/Science|Science]].
 * **Disciplines** : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 * **Concepts** : [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] · [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] · [[E_Concepts/Utopie/Utopie|Utopie]].
-* **Œuvres** : [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]].
+* **Œuvres** : [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici* (Bruno)]] · [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]] (Bodin).
 
 ---
 *Créée le : 2026-09-14*

@@ -83,6 +83,7 @@ La Renaissance prépare la **révolution scientifique** du XVIIe siècle par :
 | Philosophe | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Nicolas Machiavel** | 1469–1527 | [C_Philosophes/Machiavel.md](../C_Philosophes/Machiavel) | *Le Prince* ; *Discours sur Tite-Live* ; raison d'État ; républicanisme |
+| **Jean Bodin** | 1529/30–1596 | [C_Philosophes/Jean_Bodin.md](../C_Philosophes/Jean_Bodin) | La souveraineté comme puissance absolue et perpétuelle ; les marques de souveraineté indivisibles ; la comparaison des trois formes de République ([[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]]) |
 
 ## Avant / Après
 

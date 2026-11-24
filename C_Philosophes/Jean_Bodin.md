@@ -16,6 +16,8 @@
 | *Colloquium heptaplomeres* | 1593, posthume | Dialogue sur la tolérance entre sept religions |
 | *Universae naturae theatrum* | 1596 | Synthèse de philosophie naturelle |
 
+→ **Fiche d'œuvre** : les *Six Livres de la République* (1576, 1re éd. Paris, Jacques du Puys) sont collationnés dans [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]] (**12 citations collationnées mot à mot**, chaque folio lu sur l'image de l'exemplaire ; BnF Gallica `btv1b86268103`).
+
 ## Idées clés
 1. **Souveraineté** — « puissance absolue et perpétuelle d'une République » ; premier concept moderne de souveraineté étatique, laïque et limitée seulement par la loi naturelle et divine.
 2. **Théorie quantitative de la monnaie** — lien entre quantité de monnaie en circulation et niveau des prix (avant Bodin, l'inflation était attribuée aux monopoles).
@@ -26,7 +28,7 @@
 
 ## Idées clés — développement
 
-- **La définition de la République** : « droit gouvernement de plusieurs ménages et de ce qui leur est commun, avec puissance souveraine » (*Les Six Livres de la République*, I) — l'État est pensé à partir de la famille, et le pouvoir est un *droit*, non une force.
+- **La définition de la République** : « droit gouvernement de plusieurs ménages et de ce qui leur est commun, avec puissance souveraine » (*Les Six Livres de la République*, livre I, ch. I, f. 1 de l'édition de 1576) — l'État est pensé à partir de la famille, et le pouvoir est un *droit*, non une force.
 - **Souveraineté absolue mais limitée** : le souverain n'est pas lié par ses propres lois (il peut les modifier), mais il est lié par la **loi naturelle et divine**, par les contrats qu'il a passés et par les lois fondamentales du royaume.
 - **État et gouvernement** : Bodin distingue la **forme de l'État** (monarchie, aristocratie, démocratie) et le **mode de gouvernement** — un État monarchique peut être administré démocratiquement, ce qui ouvre la voie à l'analyse des régimes mixtes.
 - **Le problème de l'obéissance** : la souveraineté exclut le droit de résistance des sujets (contre les monarchomaques) ; seule une tyrannie manifeste et la violation de la loi divine autorisent la désobéissance, et la question reste prudente.
@@ -43,7 +45,15 @@
 - **Il a influencé :** Thomas Hobbes, Montesquieu, droit public moderne
 
 ## Citations marquantes
-> « La souveraineté est la puissance absolue et perpétuelle d’une République » — *Les Six Livres de la République*, I, 1
+> « LA souueraineté est la puissance absolue & perpétuelle d'vne Republique, que les Latins appellent maiesté, les Grecs ἀνεκρατ ἐξουσίαν, & νυπερὰν ἀρχὴν, & κύριον πολίτευμα. » — *Les Six Livres de la République*, **livre I, ch. IX**, f. 125 (1576). **Statut : collationnée** (2026-11-24, folio lu sur l'image de l'exemplaire de 1576). ⚠️ La référence « I, 1 » que portait cette fiche était **fausse** : la définition est au chapitre IX du livre I dans l'édition de 1576 ; les éditions tardives la citent en « I, 8 » (SEP, d'après McRae 1962) — voir [[D_Oeuvres/Jean_Bodin/Jean_Bodin|la fiche d'œuvre]].
+
+> « REPVBLIQVE est vn droit gouuernement de plusieurs menages, & de ce qui leur est commun, auec puissance souueraine. » — *Les Six Livres de la République*, livre I, ch. I, f. 1. **Statut : collationnée** (2026-11-24, folio lu sur l'image).
+
+> « attendu que les marques de souueraineté sont indiuisables » — *Les Six Livres de la République*, livre II, ch. I, f. 229. **Statut : collationnée** (2026-11-24, folio lu sur l'image) : c'est l'argument qui interdit la constitution mêlée et fonde le refus du droit de résistance.
+
+> « Nous auons dit, que le tyran est celuy, qui de sa propre authorité, se fait prince souuerain, sans election, ny droit successif, ny sort, ny iuste guerre, ny vocation speciale de Dieu. » — *Les Six Livres de la République*, livre II, ch. V, f. 253. **Statut : collationnée** (2026-11-24, folio lu sur l'image).
+
+> « car en ce cas le Prince franchist, & brise les bornes sacrées de la loy de Dieu & de nature » — *Les Six Livres de la République*, livre III, ch. IIII, f. 337. **Statut : collationnée** (2026-11-24, folio lu sur l'image) : la limite du souverain se transmet à l'officier.
 
 ## Positions et débats
 
@@ -98,3 +108,4 @@
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipédia / SEP*
 *Audit fusion : 2026-10-29 — sections réinjectées relues ; citation datée du livre I, ch. 1 ; « Machiavel » précisé en « lu et critiqué » (cf. *Positions et débats*).*
+*Fact-check : 2026-11-24 (fiche d'œuvre *Les Six Livres de la République*) — la collation sur l'image de l'exemplaire de 1576 (Paris, Jacques du Puys ; BnF Gallica `btv1b86268103`) a **corrigé la référence de la définition de la souveraineté** : elle se trouve au **livre I, ch. IX, f. 125**, et non au livre I, ch. 1 — les éditions tardives la citent en « I, 8 ». **12 citations collationnées mot à mot** ont été ajoutées. ⚠️ **Piège de collation propre à cet exemplaire** : sa pagination imprimée est discontinue (le scan 134 porte le folio « 115 » pour un texte que la Table des matières renvoie à la p. 134 ; les scans 290-291 portent les folios « 258-259 » insérés entre les p. 268 et 273) — tout folio doit donc être lu sur l'image. La transcription Wikisource est de niveau 1 et mêle une orthographe modernisée : elle n'a pas servi de base. Voir [[D_Oeuvres/Jean_Bodin/Jean_Bodin|la fiche d'œuvre]].*
