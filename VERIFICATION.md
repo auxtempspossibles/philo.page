@@ -217,6 +217,19 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   « ſujets », « Xénophon ») : les niveaux de relecture sont **1** sur 467 pages sur 500. Une transcription
   « lisible » n'est donc pas une transcription fidèle : **collationner sur l'imprimé**, comme pour Bruno.
 
+- **« The job was not started » n'est pas un échec de contenu** (2026-11-24). Le run GitHub
+  Actions peut échouer **sans que le job ait jamais tourné** : l'annotation « *The job was not
+  started because recent account payments have failed or your spending limit needs to be
+  increased* » vient de la **facturation du compte**, pas du dépôt. Le diagnostic se fait sur
+  `gh run view <id>` (section *Annotations*) — pas sur le log du job, qui n'existe pas. Vérifier
+  le garde-fou **en local sur l'arbre exact poussé** avant de conclure à un défaut de contenu.
+  **Contournement retenu pour ce coffre** : un runner self-hosted sur le Zotac
+  (`zotac-philo-1`, étiquette `philo-ci`, installé par `scripts/setup-ci-runner.sh`) — les
+  minutes GitHub-hosted ne sont pas consommées. ⚠️ **Rappel** : un runner self-hosted sert **un
+  seul dépôt** ; ceux de RIF (Mac Studio ×6, Zotac ×2) sont enregistrés sur `soloofboom/rif` et
+  **ne peuvent pas** exécuter le job du coffre, même avec un `runs-on` qui correspond à leurs
+  étiquettes.
+
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 
 > Le provider par défaut est **`ollama`** (`~/.pi/agent/web-search.json`, `searchProvider`). Il
