@@ -1625,6 +1625,12 @@ tourne **que** si le Zotac est allumé et connecté. Le filet de sécurité imm�
 périmée** reste à faire de côté : une fois le compte réglé, on peut revenir à `ubuntu-latest` ou
 garder le self-hosted (plus robuste, gratuit).
 
-**À faire une fois le compte réglé** : vérifier que le runner self-hosted n'a pas été désactivé
-par la suspension du compte (GitHub peut geler Actions sur les dépôts privés en cas de
-suspension pour impayé) — c'est la première chose à confirmer au prochain push.
+**Résultat (vérifié le 2026-11-24)** : le push `d04d8cc` a déclenché le job, qui a **démarré**
+(pour la première fois depuis le blocage) et s'est terminé **vert en 55 s**, avec
+`Runner name: 'zotac-philo-1'` et `Current runner version: '2.338.2'`. La flotte RIF est intacte :
+les 8 runners de `soloofboom/rif` sont toujours en ligne, et les deux runners Zotac de RIF sont
+libres. **La voie self-hosted contourne donc bien le blocage de facturation** — la suspension du
+compte ne gèle pas les dépôts privés pour les runners self-hosted.
+
+**À faire une fois le compte réglé** : décider s'on garde le self-hosted (gratuit, mais dépendant
+de l'allumage du Zotac) ou si on revient à `ubuntu-latest` (minutes, mais plus standard).

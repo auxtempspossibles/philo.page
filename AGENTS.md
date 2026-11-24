@@ -79,6 +79,13 @@
   0 cassé / 0 fuite** ; `--bidirectional` **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ;
   `build_index --check` à jour (**702 l.**) ; couverture œuvre ↔ penseur **96/168 (57 %)** dont
   3 faux positifs (réelle **93/168 (55 %)**) ; **93** œuvres.
+- **Effet de bord traité — CI** : le job « Porte de qualité » échouait **sans jamais démarrer**
+  (« the job was not started because recent account payments have failed ») : le coffre est privé
+  et la CI tournait sur `ubuntu-latest` (minutes GitHub-hosted). Bascule sur un **runner
+  self-hosted** : `zotac-philo-1` (étiquette `philo-ci`) sur le **Zotac**, installé par le nouveau
+  `scripts/setup-ci-runner.sh` ; les runners RIF (Mac Studio ×6, Zotac ×2) sont **intacts** —
+  un runner self-hosted sert **un seul dépôt**. Push `d04d8cc` : job **vert en 55 s** sur
+  `zotac-philo-1`. Voir `PLAN.md` §31.
 - **Suite** : série S1, **2 œuvres restantes** — `Schelling` (allemand), `Parmenide` (fragments grecs), à
   traiter par sources secondaires assumées ; **Mises** toujours absent.
 

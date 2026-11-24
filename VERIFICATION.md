@@ -229,6 +229,9 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   seul dépôt** ; ceux de RIF (Mac Studio ×6, Zotac ×2) sont enregistrés sur `soloofboom/rif` et
   **ne peuvent pas** exécuter le job du coffre, même avec un `runs-on` qui correspond à leurs
   étiquettes.
+  **Vérifié le 2026-11-24** : la voie self-hosted **contourne effectivement le blocage** — le job
+  a démarré et s'est terminé vert en 55 s (`Runner name: 'zotac-philo-1'`). La suspension de
+  compte ne gèle donc pas les dépôts privés pour les runners self-hosted.
 
 ## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
 
