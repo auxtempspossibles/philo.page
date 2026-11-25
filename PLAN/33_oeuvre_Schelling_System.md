@@ -1,0 +1,123 @@
+# 33. SESSION 2026-11-25 — création de la fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800)
+
+> Section de session. L'état courant est dans [`NOW.md`](../NOW.md) ; la file vivante dans
+> [`PLAN.md`](../PLAN.md). Commit de contenu : **`eda589f`**.
+
+**Ce qui a été fait.** Série **S1, 11ᵉ œuvre sur 12** : `D_Oeuvres/System_des_transzendentalen_
+Idealismus_Schelling/` (**342 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G.
+Cotta, 1800**. Schelling était le premier des deux derniers candidats de S1 (rang 26-60, 6 liens
+entrants mesurés le 05-11, `PLAN/18_dette_de_fusion.md` §18.5.2).
+
+## 33.1 Le diagnostic de S1 était faux — et c'est le résultat principal
+
+`PLAN.md` et `NOW.md` écrivaient : « Schelling (de) et Parmenide (grec), **sources secondaires
+assumées** (le primaire n'est pas librement collationnable) ». **Pour Schelling, c'est faux.**
+L'édition de 1800 est numérisée **page à page, domaine public** (Internet Archive
+`bub_gb_pNcAAAAAcAAJ_2`, licence CC-PD-M 1.0, 516 pages, exemplaire Bayer. Staatsbibliothek ;
+`jp2.zip` accessible en requêtes **Range**, donc extraction d'une seule page sans télécharger
+326 Mo). La fiche est donc faite **sur le primaire**, avec **19 citations collationnées mot à mot** —
+le précédent « Feuerbach 0/6 » (`PLAN/18` §18.5.1) ne s'applique **pas** ici.
+
+**À en tirer une règle** : avant d'écrire « le primaire n'est pas atteignable », chercher
+l'**originale numérisée** sur Internet Archive (`advancedsearch.php` + `metadata`) plutôt que
+l'édition moderne sous embargo. Un avis de faisabilité **daté de six semaines** dans un doc de file
+est une hypothèque, pas un fait (règle 6 : tout chiffre se remesure — ici, tout *diagnostic*).
+
+## 33.2 Méthode — mapping des folios établi, puis vérifié
+
+Le volume a une garde (2 f.), des liminaires en romains (**I-XV**, dont la *Vorrede*), puis un corps
+en arabes **1-485**, plus un feuillet de *Druckfehler*. **Page imprimée = fichier − 21** :
+
+- loi **contrôlée sur 29 feuillets lus sur l'image**, dont les six titres de section
+  (f. 1, 24, 63, 80, 322, 445, 452), la note finale (f. 479) et la dernière page du corps (f. 485) ;
+- la table automatique `page_numbers.json` (483 folios arabes) était **cohérente avec ce décalage**,
+  ce qui n'a servi que de présomption pour viser juste — jamais de source de citation.
+
+**Deux pièges rencontrés, consignés dans la fiche :**
+
+1. **Le f. 462 manque à la numérisation** : la séquence passe de `…_0482.jp2` (f. 461) à
+   `…_0483.jp2` (**f. 463**). La formule du génie est sur le f. 463 (lu sur l'image), donc aucune
+   citation n'est affectée — mais le trou est écrit, pour qu'on ne « retrouve » pas ce folio.
+2. **L'OCR de Fraktur n'est pas un texte** : l'objet lit systématiquement `Willen` pour `Wissen`
+   et rend méconnaissable la distinction ⟨ß⟩ / ⟨ſs⟩. Il a servi à **localiser**. Les points de
+   graphie qui portent le sens (*transscendentale* avec **tréma** au f. 475 ; *mus* pour *muss* aux
+   f. 444 et 484, fautes d'impression **recopiées telles quelles** ; *intellectuell* et non
+   *intellektuell* au f. 51) ont été tranchés sur des **rogages en résolution native** (2 500 px),
+   l'échelle de 1 800 px used for reading étant insuffisante.
+
+## 33.3 Correspondance d'éditions (la précaution utile)
+
+La littérature schellingienne cite les ***Sämmtliche Werke*** (SW), pas l'originale (OA) — le
+point est confirmé par l'article de langue allemande, qui ajoute que la pagination des éditions
+modernes est « parfaitement inusitée ». Contrôlé ici **sur un seul point** : la table de folios de
+la réimpression du Bd. 3 (Cotta **1858**, IA `11916770`, 689 p.) donne **627** à la page du double
+*organon*/*document*, ce qui reproduit **exactement** la citation de la SEP (« SW I/3, p. 627 ») et
+correspond à notre **f. 475** → décalage **OA + 152 = SW**, **non vérifié comme constant**, et
+écrit comme tel dans la fiche. Les SW = 1ʳᵉ Abteilung 10 vol. + 2ᵉ Abteilung 4 vol.,
+Stuttgart/Augsburg 1856-1861, édités par **K. F. A. Schelling** (le fils) ; remaniement
+**M. Schröter**, 6 + 6 vol., Munich, 1927 ss.
+
+## 33.4 Fact-check d'une citation virale — la formule qu'on lit partout
+
+**« L'art est l'organon de la philosophie »**, sans référence, est la formule que la fiche de
+l'auteur donnait comme citation du *Système*. **Elle est réductrice, et la fiche de l'auteur ne
+disait pas où.** Collationnée : « la Kunst das einzige wahre und ewige **Organon zugleich und
+Document** der Philosophie » (f. 475). Le second terme est décisif : l'art ne fournit pas seulement
+la faculté de saisir le savoir, il en **laisse une trace** que la philosophie ne peut pas produire
+extérieurement. **Conséquence appliquée** : la formule collationnée remplace l'abrégée dans
+`C_Philosophes/Schelling.md`, qui mentionne désormais la perte de sens du résumé usuel.
+
+**Négatif de fact-check** : la formule « **La nature est l'esprit visible, l'esprit la nature
+invisible** » — attribuée par la fiche de l'auteur à *Mon système en propositions* — n'a **aucune
+occurrence** dans les 485 feuillets du livre de 1800 (recherche sur l'OCR + lecture des pages
+concernées) : elle n'est donc **pas** chargée sur cette fiche, et l'attribution existante passe au
+statut *attribuée*. Idem pour « Le monde est le miroir de l'absolu » et « Le mal est la condition
+de la liberté », désormais marquées **non collationnées**.
+
+## 33.5 Maillage posé
+
+- Retour dans la fiche de l'auteur : tableau des œuvres, ligne « **Fiche détaillée** », Hubs
+  (œuvre centrale + 2 disciplines).
+- **7 concepts** reliés **avec leur loci** : Intuition (f. 51), Das_absolute_Ich (f. 46, 49),
+  Tathandlung (f. 49, 310), Inconscient (f. 463, 475), Teleologie (f. 444), Nature (f. 19),
+  Liberte (f. 484).
+- **2 disciplines** : Esthetique (une entrée Schelling ajoutée à « Le XIXe : l'art et la vérité »,
+  qui n'en avait aucune) et Epistemologie.
+- **Courant** : `05_XIXe_Siecle/Idealisme/Idealisme.md` — la ligne **1800** de son tableau pointe
+  maintenant sur l'œuvre.
+- **4 réciprocités de penseurs** imposées par le garde-fou : Fichte, Hegel, Kant, Bergson — chaque
+  retour dit **pourquoi** (départ de la *Wissenschaftslehre* ; le modèle des époques repris par la
+  *Phénoménologie* ; le problème laissé par la 3ᵉ *Critique* ; la nature comme vie).
+- ⚠️ **Écart de nommage assumé** : S1 listait `D_Oeuvres/Schelling/` ; la fiche porte le **titre**
+  (`System_des_transzendentalen_Idealismus_Schelling`), comme la plupart des fiches d'œuvre. La
+  fiche Bodin, créée la veille, porte le **nom de l'auteur** — les deux conventions coexistent ;
+  celui qui reprendra `Parmenide` choisira **une** règle et la consignera ici.
+
+## 33.6 Mesures
+
+| | avant | après |
+|---|---|---|
+| fichiers (verify_links) | 425 | **426** |
+| liens `[[ ]]` | 7 762 | **7 806** (+44) |
+| œuvres (fiches) | 93 | **94** |
+| concepts | 104 | 104 |
+| couverture œuvre ↔ penseur | 96/168 (57 %) | **97/168 (57 %)** |
+| penseurs sans œuvre | 72 | **71** |
+
+`quality_gate.py` → **PORTE OUVERTE (7/7)** (lancée **avant** le commit) : 0 lien cassé, 0 fuite,
+0 retour manquant, 0 fiche sous seuil, 0 erreur/0 avertissement de citation, 0 artefact, INDEX.md à
+jour, casse exacte. **Commit `eda589f`, poussé** ; CI self-hosted `zotac-philo-1`.
+
+## 33.7 Ce qui reste ouvert
+
+1. **S1, dernière œuvre** : `Parmenide` (fragments DK 28 B 1-19, grec). Attention déjà notée :
+   la couverture compte un **faux positif** pour Parménide (mention dans la fiche Bruno) — la vraie
+   fiche doit **remplacer** ce comptage, pas s'y ajouter. **Même question à reposer** : les fragments
+   de Diels-Kranz sont-ils atteignables librement (la version numérisée de DK, ou une édition
+   source en ligne) ? Le « sources secondaires assumées » de S1 est **tombé** pour Schelling.
+2. **Le dossier d'édition reste ouvert** : rien dans les sources consultées n'affirme que Schelling
+   ait retiré ou fait réimprimer le *System* ; la fiche dit « à contrôler » au lieu de répéter une
+   affirmation non sourcée.
+3. **Creusements** (§18.5.3) : `Malebranche` (86 l., git 09-13) et `Xenophon` (85 l., git 09-15).
+4. **Cure `TODO.md`** : 92 798 o à la mesure d'hier, blocs « Dernière mise à jour » empilés —
+   non bloquant (non injecté).

@@ -37,3 +37,4 @@
 - [`30_oeuvre_Six_Livres_Bodin.md`](./30_oeuvre_Six_Livres_Bodin.md) — SESSION 2026-11-24 — création de la fiche d'œuvre *Les Six Livres de la République* (Jean Bodin)  (4,590 o)
 - [`31_infra_CI_self_hosted.md`](./31_infra_CI_self_hosted.md) — INFRA — CI sur runner self-hosted (2026-11-24)  (3,508 o)
 - [`32_docs_AGENTS_injection.md`](./32_docs_AGENTS_injection.md) — SESSION 2026-11-24 (docs) — `AGENTS.md` sous le budget d'injection : journal sorti vers `JOURNAL.md`  (2,751 o)
+- [`33_oeuvre_Schelling_System.md`](./33_oeuvre_Schelling_System.md) — SESSION 2026-11-25 — création de la fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800)  (8481 o)

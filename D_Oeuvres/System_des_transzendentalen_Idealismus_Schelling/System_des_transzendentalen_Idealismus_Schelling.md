@@ -227,8 +227,7 @@ pour la structure du volume, la numérisation de l'édition Cotta de 1858 (voir 
   1801 plus que ce livre, comme le note la fiche [[C_Philosophes/Hegel|Hegel]].
 - **L'esthétique comme lieu de la vérité**. La formule du f. 475 — l'art seul *organon* **et**
   *document* — est la thèse fondatrice de l'esthétique idéaliste allemande, et le point d'appui de
-  la réception romantique (les frères Schlegel et Novalis, que Schelling cotoyait à Iéna, selon la
-  SEP). Elle passe de là à la question du **symbole**, puis aux lectures contemporaines de
+  la réception romantique (les frères Schlegel et Novalis, qu'il fréquentait à Iéna (SEP)). Elle passe de là à la question du **symbole**, puis aux lectures contemporaines de
   l'art-abstrait (Klee, Kandinsky, déjà signalées dans la fiche de l'auteur).
 - **L'inconscient**. Ce que le livre met en place — une activité **inconsciente** qui produit et ne
   se sait pas, et dont le produit excède l'intention — est l'ancêtre revendiqué d'une lignée que la
@@ -241,13 +240,14 @@ pour la structure du volume, la numérisation de l'édition Cotta de 1858 (voir 
   lieux où la philosophie de la liberté (1809) et, après elle, la polémique contre le rationalisme
   hégélien prennent leur amorce ; la réception française et le personnalisme (via
   [[C_Philosophes/Bergson|Bergson]] : la nature comme vie) en sont un autre prolongement.
-- **Le destin du texte**. Livre de la **jeunesse** (1800), jamais repris ni révisé par Schelling
-  comme ses écrits de la période d'identité : il est resté dans le commerce **par la seule édition
-  des *Sämmtliche Werke*** (1856–1861, puis le remaniement de Manfred Schröter à partir de 1927),
-  ce qui explique que la citation standard (et celle de la SEP) passe par la pagination **SW** et
-  non par celle de 1800. ⚠️ **À contrôler** : je n'ai trouvé dans aucune source consultée
-  d'affirmation explicite sur un retrait ou une non-réimpression du texte par l'auteur ; le
-  dossier est ouvert.
+- **Le destin du texte**. Le livre a été **réimprimé dans les *Sämmtliche Werke*** — vérifié ici
+  matériellement : le **Bd. 3** de la 1ʳᵉ Abteilung (Cotta, **1858**) le contient, et sa table de
+  folios (numérisation `11916770`) donne **627** à la page de l'*Organon* — notre f. 475 — le volume
+  s'achevant au folio **668** (il comprend aussi l'*Entwurf* et un écrit polémique ajouté). C'est par là qu'il est resté dans le commerce,
+  puis par le remaniement de **Manfred Schröter** (Munich, 1927 ss.) : d'où une citation standard
+  en pagination **SW** (celle de la SEP), jamais en 1800. ⚠️ **Dossier ouvert** : aucune des sources
+  consultées ne dit si Schelling a **revu** le texte pour cette réimpression, ni s'il l'a retiré ou
+  laissé tomber à un moment ; **ne pas l'affirmer** sans un témoin d'édition.
 
 ## Points de vigilance
 
@@ -265,8 +265,9 @@ pour la structure du volume, la numérisation de l'édition Cotta de 1858 (voir 
   qui va de la **sensation** (f. 100) au **vouloir** (f. 277, f. 310). L'art y est l'organe parce
   qu'il est le **seul lieu où l'inconscient devient objectif**, non parce que la philosophie serait
   un chapitre de l'histoire de l'art.
-- ⚠️ **Le système se dit complémentaire, non supérieur**. La *Vorrede* (f. [VIII–X]) et la note *
-  du f. 5 renvoient à l'*Entwurf eines Systems der Natur-Philosophie* : le livre se présente comme
+- ⚠️ **Le système se dit complémentaire, non supérieur**. La note * du **f. 5** (collationnée) renvoie à l'*Entwurf eines Systems der
+  Natur-Philosophie*, et la *Vorrede* (f. **VI** collationné) présente le livre comme le *Gegenstück*
+  de la philosophie de la nature : le livre se présente comme
   *nothwendiges Gegenstück* — le pendant **nécessaire** de la philosophie de la nature. Le lire
   comme un abandon de la *Naturphilosophie* est un contresens.
 - ⚠️ **L'*Einleitung* seule est sûre en main** : la littérature secondaire (ici l'article

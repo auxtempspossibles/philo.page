@@ -15,6 +15,7 @@
 
 | Date | Session | Contenu |
 |---|---|---|
+| 2026-11-25 | 16ᵉ | Fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800) |
 | 2026-11-24 | 14ᵉ | Fiche d'œuvre *Les Six Livres de la République* (Jean Bodin) |
 | 2026-11-18 | 13ᵉ | Hannah Arendt, *La Vie de l'esprit* — citation collationnée |
 | 2026-11-16 | 12ᵉ | Fiche d'œuvre *Dialoghi metafisici* (Giordano Bruno) |
@@ -39,7 +40,54 @@
 
 ---
 
-## Sessions et archive récente (2026-10-28 → 2026-11-24)
+## Sessions et archive récente (2026-10-28 → 2026-11-25)
+
+### ▶ Reprise — 2026-11-25 (16ᵉ session — fiche d'œuvre *Système de l'idéalisme transcendantal*, Schelling)
+
+- **Ce qui a été fait** : `D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/`
+  (**342 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G. Cotta, 1800** —
+  **19 citations collationnées mot à mot sur l'imprimé**, chaque folio lu sur l'image. Série S1 :
+  **11ᵉ œuvre sur 12**. Commit **`eda589f`** (poussé) ; détail de session :
+  [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md).
+- **Le résultat qui compte n'est pas la fiche, c'est l'infirmation.** La file disait : « Schelling
+  (de) et Parmenide (grec), **sources secondaires assumées** — le primaire n'est pas librement
+  collationnable ». C'était **faux** : l'originale de 1800 est numérisée page à page, **domaine
+  public** (Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, 516 p., CC-PD-M), et son `jp2.zip` est
+  adressable par **requêtes Range** — on extrait une page sans télécharger 326 Mo. Un avis de
+  faisabilité vieux de six semaines est une **hypothèque**, pas un fait. La règle 6 (« tout chiffre
+  se remesure ») doit se lire : **tout énoncé d'un doc se remesure**, y compris un diagnostic.
+- **Le mapping des folios, cette fois, a été établi puis vérifié** : `page imprimée = fichier − 21`,
+  contrôlé sur **29 feuillets lus sur l'image**, dont les six titres de section (f. 1, 24, 63, 80,
+  322, 445, 452), la note finale (f. 479) et la dernière page (f. 485). La table automatique
+  `page_numbers.json` (483 folios) était d'accord — elle n'a servi qu'à viser juste.
+- **Deux pièges nouveaux, à réutiliser** : (1) **un folio manquant à la numérisation** — le f. 462
+  saute (…_0482 = f. 461, …_0483 = f. 463) ; aucune citation n'en dépend, et le trou est écrit dans
+  la fiche pour qu'on ne le « retrouve » jamais. (2) **l'OCR Google de Fraktur aveugle sur la
+  graphie** : `Willen` pour `Wissen`, ⟨ß⟩ et ⟨ſs⟩ indiscernables à 1 800 px — les points qui portent
+  le sens (*transscendentale* avec **tréma** au f. 475 ; *mus* pour *muss*, f. 444 et 484, fautes
+  d'impression recopiées ; *intellectuell*, non *intellektuell*, f. 51) n'ont été tranchés qu'après
+  rogage en **résolution native** (2 500 px).
+- **L'appareil d'édition comme source d'erreur** : la littérature cite les *Sämmtliche Werke*, pas
+  l'originale. Vérifié **sur un seul point** — la table de folios du Bd. 3 (Cotta 1858, IA
+  `11916770`) donne **627** à la page du double *organon*/*document*, ce qui reproduit la citation
+  de la SEP (« SW I/3, p. 627 ») et correspond à notre f. 475. Décalage OA + 152 = SW **non
+  généralisé** : c'est écrit dans la fiche.
+- **Une citation virale reprise à l'envers** : « L'art est l'organon de la philosophie », sans
+  référence, est **réducteur** — la formule collationnée dit « *Organon zugleich und Document* »
+  (f. 475), et le *document* est l'argument (l'art laisse la trace que la philosophie ne peut
+  représenter extérieurement). La fiche de l'auteur porte maintenant la formule collationnée.
+  **Négatif noté** : « La nature est l'esprit visible, l'esprit la nature invisible » n'a **aucune
+  occurrence** dans les 485 feuillets du livre — attribution à *Mon système en propositions*
+  maintenue telle quelle mais marquée *attribuée*, et la formule **non** chargée sur cette œuvre.
+- **Mesures après lot** : `quality_gate.py` → **PORTE OUVERTE (7/7)** ; **426 fichiers /
+  7 806 liens** (+44) / 0 cassé / 0 fuite ; bidirectionnalité OK ; profondeur 0 ; citations 0/0 ;
+  artefacts 0 ; INDEX **703 l.** ; couverture **97/168 (57 %)**, réelle **94/168 (56 %)** ;
+  **94** œuvres ; **104** concepts ; **71** penseurs sans œuvre.
+- **Reste** : S1, dernière œuvre — **`Parmenide`** (fragments DK 28 B 1-19) : reposer **d'abord** la
+  question de l'accès au primaire ; trancher la **règle de nommage** (S1 écrivait `D_Oeuvres/
+  Schelling/`, la fiche porte le titre, Bodin porte l'auteur) ; puis les creusements `Malebranche`
+  (86 l.) et `Xenophon` (85 l.).
+
 
 ### ▶ Reprise — 2026-11-24 (14ᵉ session — fiche d'œuvre *Les Six Livres de la République*, Jean Bodin)
 

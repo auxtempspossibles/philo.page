@@ -7,10 +7,12 @@
 > dans [`JOURNAL.md`](./JOURNAL.md) ; le **registre** dans [`TODO.md`](./TODO.md) ; les pièges et
 > la méthode de vérification dans [`VERIFICATION.md`](./VERIFICATION.md).
 >
-> Dernière révision : **2026-11-24** — (1) restructuration : les blocs de reprise et les archives
-> de septembre sont sortis vers `JOURNAL.md`, `AGENTS.md` repasse sous le budget d'injection ;
-> (2) **lecture par section** : `NOW.md` + `PLAN/` remplacent le plan-journal (32 § déplacées
-> inchangées). **Aucun fait de fond modifié.**
+> Dernière révision : **2026-11-25** — un **piège nouveau** est ajouté (« un avis de faisabilité
+> n'est pas un fait » : vérifier l'accessibilité du primaire avant de retenir des sources
+> secondaires), et l'état de la série S1 est **retiré** de ce fichier (il ne doit jamais porter un
+> décompte : c'est `NOW.md`). Les 24-11 : sortie du journal vers `JOURNAL.md`, passage à la
+> **lecture par section** (`NOW.md` + `PLAN/`, 32 § déplacées inchangées). **Aucun fait de fond
+> modifié.**
 
 ## Ce qu'est ce dépôt
 
@@ -81,8 +83,8 @@ wc -l <fiche>                                        # taille d'une fiche
   règle dans [`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.4).
 - **Trous assumés** : `Mises` absent (l'école autrichienne reste un trou structurel) ;
   *Manufacturing Consent* non traité (texte non libre, débat à expliciter).
-- **Série S1** : 10/12 œuvres faites, **2 restantes** (Schelling, Parménide, sources secondaires
-  assumées) — le détail chiffré et à jour est dans [`NOW.md`](./NOW.md).
+- **Série S1** (œuvres ↔ penseurs) : il **reste une œuvre** à créer — `Parmenide`. Le décompte,
+  la couverture et les faux positifs connus se lisent dans [`NOW.md`](./NOW.md), jamais ici.
 
 ## Règles non négociables
 
@@ -168,6 +170,13 @@ L'orchestration tourne en **batches** plutôt qu'en continu : un **worktree jeta
 - **Homonymes** : vérifier avant de lier (`Melvil` Dewey ≠ `John` Dewey ; « Spencer » dans Darwin
   désigne Lord Spencer).
 - **Un chiffre lu dans un doc n'est pas un fait** : le remesurer (règle 6).
+- **Un avis de faisabilité n'est pas un fait non plus** (2026-11-25). La file marquait Schelling et
+  Parménide « sources secondaires assumées, primaire non librement collationnable » : pour
+  **Schelling c'était faux** — l'originale de 1800 est numérisée page à page, domaine public
+  (Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, 516 p., CC-PD-M, pages accessibles par requêtes
+  `Range`). **Avant de retenir le secondaire pour une œuvre**, chercher l'**originale** sur
+  Internet Archive (`advancedsearch.php` + `metadata`), y compris en langue source ; consigner le
+  résultat de la recherche, positif ou négatif.
 - **La tête d'un fichier n'est pas un compteur** : la ligne « Dernière révision » d'un doc ne
   garantit pas que le bas du fichier soit à jour. Après une **journée à deux sessions
   concurrentes** (le 24-11 : Bodin sur `origin`, docs en local), tout bloc « État actuel » est
