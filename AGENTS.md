@@ -1,13 +1,16 @@
 # AGENTS.md — vault Philo : point d'entrée
 
 > À lire **avant** d'écrire dans le coffre. Ce fichier ne garde que ce qui est **stable** : ce
-> qu'est le dépôt, où lire, comment vérifier, les règles. Le **journal des sessions** et les
-> archives sont dans [`JOURNAL.md`](./JOURNAL.md) ; la **file de travail** dans [`PLAN.md`](./PLAN.md) ;
-> le **registre d'avancement** dans [`TODO.md`](./TODO.md).
+> qu'est le dépôt, où lire, comment vérifier, les règles. **L'état et la file se lisent dans
+> [`NOW.md`](./NOW.md)** (60 secondes) puis [`PLAN.md`](./PLAN.md) ; le détail d'une session est
+> dans `PLAN/NN_*.md` (une § = un fichier, jamais dans `PLAN.md`) ; le **journal** des sessions
+> dans [`JOURNAL.md`](./JOURNAL.md) ; le **registre** dans [`TODO.md`](./TODO.md) ; les pièges et
+> la méthode de vérification dans [`VERIFICATION.md`](./VERIFICATION.md).
 >
-> Dernière révision : **2026-11-24** — restructuration : les 13 blocs de reprise et les archives de
-> septembre sont sortis vers `JOURNAL.md` (contenu repris mot pour mot), `AGENTS.md` repasse sous le
-> budget d'injection de contexte. **Aucun fait de fond modifié.**
+> Dernière révision : **2026-11-24** — (1) restructuration : les blocs de reprise et les archives
+> de septembre sont sortis vers `JOURNAL.md`, `AGENTS.md` repasse sous le budget d'injection ;
+> (2) **lecture par section** : `NOW.md` + `PLAN/` remplacent le plan-journal (32 § déplacées
+> inchangées). **Aucun fait de fond modifié.**
 
 ## Ce qu'est ce dépôt
 
@@ -20,17 +23,22 @@ logiciel : les livrables sont des fiches Markdown **reliées entre elles** et **
 
 ## Ordre de lecture au démarrage
 
-| Fichier | Rôle |
-|---|---|
-| [`README.md`](./README.md) | Arborescence et conventions de nommage |
-| [`PLAN.md`](./PLAN.md) | **Quoi faire maintenant** : chantier, file d'attente, structure cible, checklist de sortie |
-| [`TODO.md`](./TODO.md) | Registre d'avancement et historique détaillé |
-| [`VERIFICATION.md`](./VERIFICATION.md) | Sourcer, chercher en ligne, pièges connus, accessibilité réelle des sources |
-| [`JOURNAL.md`](./JOURNAL.md) | Journal des sessions passées et archives (daté : chiffres historiques) |
-| [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) | Gabarit de fiche + taxonomie des quatre relations |
-| [`C_Philosophes/Platon.md`](./C_Philosophes/Platon.md), [`Aristote.md`](./C_Philosophes/Aristote.md) | Modèles d'une fiche **creusée** (référence de fait) |
+| # | Fichier | Rôle | À lire quand |
+|---|---|---|---|
+| 1 | [`NOW.md`](./NOW.md) | **État mesuré du jour** : porte, chiffres, file immédiate, dernier lot. ~3 Ko | **toujours, d'abord** |
+| 2 | `AGENTS.md` (ce fichier) | Règles stables, commandes, conventions, pièges | toujours, une fois |
+| 3 | [`PLAN.md`](./PLAN.md) | **File vivante** seule : quoi faire, dans quel ordre, critères de sortie | quand on choisit un lot |
+| 4 | [`PLAN/`](./PLAN/README.md) | Les **32 sections** du plan, une par fichier (blockers clos, sessions, dettes) | **uniquement sur demande nominative** (« relis PLAN/18 ») |
+| 5 | [`JOURNAL.md`](./JOURNAL.md) | Récit des sessions, en tête = la plus récente (chiffres **datés**) | quand on raconte une session |
+| 6 | [`TODO.md`](./TODO.md) | Registre d'avancement, historique détaillé, hashes de commit | pour retrouver un hash |
+| 7 | [`VERIFICATION.md`](./VERIFICATION.md) | Sourcer, chercher en ligne, accessibilité réelle, pièges détaillés | avant d'écrire du factuel |
+| 8 | [`README.md`](./README.md) | Arborescence, conventions de nommage, badges | en cas de doute de structure |
+| — | [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) | Gabarit + taxonomie des quatre relations | à chaque fiche neuve |
+| — | [`C_Philosophes/Platon.md`](./C_Philosophes/Platon.md), [`Aristote.md`](./C_Philosophes/Aristote.md) | Modèles d'une fiche **creusée** | en référence de fait |
 
-Ne pas charger le coffre entier : cibler par `INDEX.md`, `PLAN.md` et des mesures ciblées.
+**La règle de contexte** : la reprise d'une session coûte **NOW.md + ce fichier + PLAN.md**
+(~15 Ko). Tout le reste se demande : une section `PLAN/NN_*.md`, une fiche, un `git log`. Ne
+jamais charger le coffre entier ; cibler par `NOW.md`, `INDEX.md` et des mesures ponctuelles.
 
 ## Commandes utiles
 
@@ -58,27 +66,23 @@ wc -l <fiche>                                        # taille d'une fiche
 > ⚠️ **La porte ne vérifie pas la véracité des faits** : un garde-fou mécanique voit un lien cassé,
 > pas une formule inventée ni une localisation fausse. Le contrôle humain reste nécessaire.
 
-## État actuel (mesuré le 2026-11-24, après rebasage des deux sessions du jour)
+## État actuel
 
-- **Porte ouverte** : 425 fichiers, 7 762 liens, 0 cassé, 0 fuite ; `INDEX.md` 702 l. ;
-  profondeur 0 sous seuil ; citations 0/0 ; artefacts 0.
-- **Couverture œuvre ↔ penseur : 96/168 (57 %)** — dont **3 faux positifs** (Nicolas de Cues,
-  Marsile Ficin, Parménide, comptés parce qu'une fiche d'œuvre les mentionne). Couverture réelle
-  **93/168 (55 %)** ; 72 penseurs sans œuvre ; **93** fiches d'œuvre.
-- **Dernière session de fond** (2026-11-24, 14ᵉ) : fiche d'œuvre *Les Six Livres de la République*
-  (Bodin, 1576), 161 l., 12 citations collationnées sur l'imprimé Gallica. Récit : `JOURNAL.md` ;
-  détail : `PLAN.md` §30. La même journée, une session docs (ci-dessus) et l'infra CI (§31) ont
-  travaillé en parallèle puis été **rebasées**.
-- **File immédiate** (série S1, `PLAN.md` §18.5.2) : **2 fiches d'œuvre** — `Schelling` (de) et
-  `Parmenide` (fragments grecs), à traiter **par sources secondaires assumées** ; puis
-  **4 creusements** — `Malebranche` 86 l. (git 09-13), `Xenophon` 85 l. (git 09-15),
-  `Robert_Owen` 88 l. (git 11-05), `Nicolas_de_Cues` 91 l. (git 11-16) — les deux derniers ont déjà
-  bougé : **à recouper par `git log -1` avant d'écrire** (piège du faux positif).
+> **Ne pas dupliquer l'état ici** : depuis le 2026-11-24, l'état mesuré du jour vit dans
+> [`NOW.md`](./NOW.md) (porte, chiffres, file, dernier lot) et la file dans
+> [`PLAN.md`](./PLAN.md). Cette section ne garde que ce qui **ne change pas d'une session à
+> l'autre** — les décisions et les trous assumés. **Un chiffre d'état lu ici est un risque de
+> péremption** (cf. piège « la tête d'un fichier n'est pas un compteur ») : le remesurer.
+
+- **Décisions acquises** : l'audit des 37 fiches de la fusion `5ce4129` est clos (24 corrigées,
+  13 conformes, [`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.4) ; le
+  « 39 retours manquants » est périmé (0 depuis `6932b84`) ; les fiches sans `## Postérité` sont
+  un **choix assumé** (98 fiches), pas une dette de profondeur ([`PLAN/24`](./PLAN/24_oeuvre_Pragmatism_James.md),
+  règle dans [`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.4).
 - **Trous assumés** : `Mises` absent (l'école autrichienne reste un trou structurel) ;
   *Manufacturing Consent* non traité (texte non libre, débat à expliciter).
-- **Décisions acquises** : l'audit des 37 fiches de la fusion `5ce4129` est clos (24 corrigées,
-  13 conformes, `PLAN.md` §18.4) ; le « 39 retours manquants » est périmé (0 depuis `6932b84`) ;
-  les fiches sans `## Postérité` sont un **choix assumé** (98 fiches), pas une dette de profondeur.
+- **Série S1** : 10/12 œuvres faites, **2 restantes** (Schelling, Parménide, sources secondaires
+  assumées) — le détail chiffré et à jour est dans [`NOW.md`](./NOW.md).
 
 ## Règles non négociables
 
@@ -117,9 +121,16 @@ wc -l <fiche>                                        # taille d'une fiche
   parallèles.
 - Historique **linéaire sur `main`** ; pousser après chaque lot (`git push origin main`) ; **ne pas
   réécrire l'histoire** (pas de `--force`).
-- **Où consigner une session** : `PLAN.md` (§ daté) pour le chantier, `TODO.md` pour le registre,
+- **Où consigner une session (depuis 2026-11-24)** : **une session = un fichier**
+  `PLAN/NN_<sujet>.md` (NN = numéro d'ordre, jamais réutilisé) — plus jamais une `## N.` ajoutée
+  dans `PLAN.md`, qui ne garde **que la file vivante** (~8 Ko max). Puis : `NOW.md` à jour avec
+  les chiffres **remesurés après la fusion**, `TODO.md` pour le registre et le hash,
   `JOURNAL.md` (en tête) pour le récit. `AGENTS.md` ne s'édite que si une **règle**, une
-  **convention** ou l'**état actuel** change — pas pour y ajouter un bloc de reprise.
+  **convention** ou un **trou assumé** change — jamais pour l'état du jour, jamais pour un bloc
+  de reprise.
+- **Deux sessions le même jour** : les deux fichiers `PLAN/NN_*.md` coexistent ; au rebasage,
+  celui qui arrive second **ne re-numérote pas** l'autre — il prend le numéro suivant. Consigner
+  la collision dans la section, pas dans un commit de docs.
 
 ## Cadence de batches (depuis 2026-09-20)
 

@@ -30,8 +30,15 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules",
-             "copilot", ".copilot")
-DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md")
+             "copilot", ".copilot", "PLAN")
+# Documentation de méthode (hors contenu du coffre) : son méta-texte *parle*
+# des garde-fous (cite « hmm », « ??? », des attributions) et n'est pas une
+# fiche. Depuis la restructuration « lecture par section » (2026-11-24) :
+# NOW.md à la racine + le dossier PLAN/ (une § = un fichier) sont exclus, comme
+# depth_metrics exclut déjà DOCS_ROOT. Les archives PLAN/NN_*.md ne sont pas
+# du contenu vérifiable : elles décrivent le travail, pas la philosophie.
+DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md",
+        "NOW.md", "JOURNAL.md", "VERIFICATION.md", "AGENTS.md")
 
 # Termes non latins employés à bon escient (fiches de tradition, symbolisme).
 ALLOW = {

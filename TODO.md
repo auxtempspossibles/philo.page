@@ -1,8 +1,25 @@
 # TODO — Projet Philo
 
-> **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [PLAN](./PLAN)**
-> — il dit quoi faire maintenant, dans quel ordre, avec les critères de sortie. Ce fichier garde l'historique.
+> **Source de vérité** du projet (registre d'avancement). **Pour reprendre le travail : [NOW.md](./NOW.md)**
+> — l'état mesuré du jour, puis [PLAN.md](./PLAN.md) pour la file. Les anciennes sections du plan
+> sont archivées **une par fichier** dans [`PLAN/`](./PLAN/README.md) (à lire sur demande nominative).
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
+>
+> **Dernière mise à jour : 2026-11-24 (docs, 2ᵉ temps)** — **restructuration « lecture par
+> section ».** La reprise coûtait la lecture de `PLAN.md` (136 100 o, journal de 33 § empilées
+> depuis le 05-11, sans sommaire ni numérotation stable). Créé **`NOW.md`** (3 030 o, état mesuré
+> du jour, point de reprise) ; réduit **`PLAN.md`** à la file vivante (**3 751 o**, ×36 plus
+> léger) ; extrait les **33 sections** dans **`PLAN/NN_*.md`** (une § = un fichier, texte
+> inchangé, index dans `PLAN/README.md`) ; `AGENTS.md` renumérote l'ordre de lecture 1→8 et
+> inscrit la règle « **une session = un fichier, jamais une § dans `PLAN.md`** ». **Reprise
+> = NOW + AGENTS + PLAN ≈ 20 Ko** contre ~148 Ko. Effet de bord traité : `artifact_check` et
+> `citation_check` parcouraient `PLAN/` et `NOW.md` comme du contenu (faux positifs de
+> méta-texte : les tics `hmm`/`???` *nommés* dans `PLAN/17`, une citation *rapportée* dans
+> `PLAN/20`) → exclusions `SKIP_DIRS += PLAN`, `DOCS += NOW/JOURNAL/VERIFICATION/AGENTS` ;
+> **compteurs de référence inchangés** (425 fichiers / 7 762 liens ; couverture 96/168 ;
+> profondeur 0). `quality_gate.py` → **PORTE OUVERTE** (7/7, rejouée + scripts isolés).
+> Détail : [`PLAN/32_docs_AGENTS_injection.md`](./PLAN/32_docs_AGENTS_injection.md).
+>
 > Dernière mise à jour : **2026-11-24** — **Fiche d'œuvre *Les Six Livres de la République* (Jean Bodin, 1576) créée.**
 > La série S1 s'est poursuivi par une œuvre : `D_Oeuvres/Jean_Bodin/Jean_Bodin.md` (**161 l.**), *Les Six Livres de la République* —
 > **1re édition française, Paris, Jacques du Puys, 1576** (exemplaire BnF **Gallica `btv1b86268103`**, réhôté par Internet Archive

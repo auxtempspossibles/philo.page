@@ -97,6 +97,16 @@
 - **Fusion des deux branches du 24-11** : la session docs et la session Bodin ont travaillé en
   parallèle ; au rebasage, le §30 de la session docs devient **§32** dans `PLAN.md` (§30 Bodin,
   §31 CI, §32 docs), et le bloc 14ᵉ session est versé ici **en tête du journal**.
+- **Second temps (même session docs) — la « lecture par section ».** La cure d'`AGENTS.md` ne
+  résolvait que l'injection, pas la **navigation** : reprendre le coffre coûtait la lecture de
+  `PLAN.md` (136 100 o de journal en 33 § sans sommaire). Créé **`NOW.md`** (3 Ko, l'état mesuré
+  du jour) ; réduit `PLAN.md` à la **file vivante seule** (3 751 o) ; extrait les **33 sections**
+  dans `PLAN/NN_*.md` (une § = un fichier, texte inchangé). Règle posée dans `AGENTS.md` :
+  *une session = un fichier `PLAN/NN_*.md`, jamais une § dans `PLAN.md`*. **Reprise ≈ 20 Ko**
+  (NOW + AGENTS + PLAN) contre ~148 Ko. Effet de bord : `artifact_check`/`citation_check`
+  traitaient `PLAN/` et `NOW.md` comme du contenu (faux positifs de méta-texte) → exclusions
+  ajoutées aux **scripts**, pas aux archives ; **compteurs de référence inchangés**
+  (425 fichiers / 7 762 liens, couverture 96/168). Détail : `PLAN/32_docs_AGENTS_injection.md`.
 
 ### ▶ Reprise — 2026-11-18 (13ᵉ session — Hannah Arendt, *La Vie de l'esprit*)
 
