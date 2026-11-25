@@ -13,13 +13,15 @@
 | *Lettres philosophiques sur le dogmatisme et le criticisme* | 1795 | Critique et dogmatisme |
 | *Idées pour une philosophie de la nature* | 1797 | Premier grand ouvrage de **philosophie de la nature** |
 | *Du monde de l'âme* | 1798 | Psychologie rationnelle |
-| *Système de l'idéalisme transcendental* | 1800 | Le plus grand système schellingien, l'art comme organon de la philosophie |
+| [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|*Système de l'idéalisme transcendental*]] | 1800 | Le plus grand système schellingien : l'art comme **organon** **et** *document* de la philosophie (f. 475 de l'éd. de 1800) |
 | *Exposition de mon système de philosophie* | 1801 | La philosophie de l'**Identité** |
 | *Recherches philosophiques sur l'essence de la liberté humaine* | 1809 | Le grand texte sur la **liberté** et le **mal** |
 | *Philosophie et religion* | 1804 | Critique de la religion hégélienne |
 | *Philosophie de la mythologie* (Leçons) | posth. 1857 | Mythologie et révélation |
 | *Philosophie de la révélation* (Leçons) | posth. 1858 | Le **positif** dans la philosophie |
 | *Mon système en propositions* (manuscrit) | posth. | Résumé de la philosophie de l'identité |
+
+- **Fiche détaillée :** [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (1800) — 19 citations collationnées sur l'édition de Tübingen, structure des six *Hauptabschnitte*, correspondance avec la pagination des *Sämmtliche Werke*.
 
 ## Idées clés
 1. **La philosophie de la nature** — La nature n'est pas un simple produit du Moi (Fichte) ni un pur mécanisme (Newton) : elle est un **déploiement** de l'Absolu. La nature a une **intériorité**, des **forces**, des **lois**. C'est l'un des textes fondateurs du **Romantisme** et de la **philosophie romantique** de la nature (Schelling, Goethe, Novalis).
@@ -42,10 +44,10 @@
 - **Il a influencé :** **Hegel** (l'absolu, le système), **Kierkegaard** (la subjectivité, la liberté), **Schopenhauer** (la volonté, mais contre Schelling), **Nietzsche** (la critique de la culture), **Heidegger** (la critique de la métaphysique), la **philosophie française** (Cousin, Ravaisson, Schérer), la **théosophie** et l'**anthroposophie** (Rudolf Steiner, lecteur de Schelling), **Bergson** (l'intuition, l'évolution créatrice), la **philosophie processuelle** (Whitehead), la **philosophie de la nature** (autour de Klee, Kandinsky, les **Bauhaus**), l'**éthique environnementale** contemporaine
 
 ## Citations marquantes
-> « L'art est l'organon de la philosophie. » — *Système de l'idéalisme transcendental*
-> « La nature est l'esprit visible, l'esprit est la nature invisible. » — *Mon système en propositions*
-> « Le monde est le miroir de l'absolu. » — *Exposition de mon système*
-> « Le mal est la condition de la liberté. » — *Recherches sur l'essence de la liberté humaine*
+> « L'art est le seul véritable et éternel **organon en même temps que document** de la philosophie. » — [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|*Système de l'idéalisme transcendantal*]], livre VI, f. 475 de l'édition de 1800 (**collationnée**, 2026-11-25) ; la formule abrégée « l'art est l'organe de la philosophie » en est un résumé, elle perd le *document*.
+> « La nature est l'esprit visible, l'esprit est la nature invisible. » — *Mon système en propositions* ⚠️ *(attribuée ; **aucune occurrence de ce type n'a été trouvée dans le* Système *de 1800 collationné le 2026-11-25** — ne pas la charger sur ce livre)*
+> « Le monde est le miroir de l'absolu. » — *Exposition de mon système* ⚠️ *(attribuée, non collationnée)*
+> « Le mal est la condition de la liberté. » — *Recherches sur l'essence de la liberté humaine* ⚠️ *(reformulée, non collationnée sur l'imprimé de 1809)*
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Platon|Platon]]** → l'idée, l'art comme imitation
@@ -69,6 +71,8 @@
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
+- **Œuvre centrale** → [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (1800).
+- **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]] (l'art comme *organon*) · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (l'accord de l'objectif et du subjectif).
 ## Notes personnelles
 Schelling est **le plus romantique** des idéalistes allemands. C'est lui qui développe la **philosophie de la nature**, l'**esthétique romantique**, la **philosophie de la mythologie** et de la **révélation**. Son influence sur la culture allemande (Goethe, Hölderlin, les frères Schlegel, les frères Grimm, Novalis) est **immense**.
 

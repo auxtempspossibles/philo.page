@@ -80,7 +80,7 @@ question écologique.
 
 - **Watsuji Tetsurō** — la philosophie du climat (*Kitakyū'shū*) : le milieu naturel n 'est pas un décor, c 'est la condition de l 'existence humaine, et non un objet de maîtrise (paraphrase).
 ## Voir aussi
-- Œuvres : [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature]] · [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]] · [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]]
+- Œuvres : [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (la nature « poésie originaire, encore inconsciente, de l'esprit », f. 19) · [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature]] · [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]] · [[D_Oeuvres/Jean_Bodin/Jean_Bodin|*Les Six Livres de la République*]]
 - Penseurs : [[C_Philosophes/Boutroux|Boutroux]] · [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji Tetsurō]] · [[E_Concepts/Teotl/Teotl|Teotl]]
 
 - Concepts voisins : [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] · [[E_Concepts/Teleologie/Teleologie|Téléologie]].

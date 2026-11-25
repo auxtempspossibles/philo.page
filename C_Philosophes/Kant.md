@@ -73,6 +73,7 @@
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Œuvre centrale** → [[D_Oeuvres/Critique_Raison_Pure_Kant/Critique_Raison_Pure_Kant|Critique de la Raison pure]] (conditions de la connaissance)
 - **Œuvre** → [[D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant|Critique de la faculté de juger]] (jugement réfléchissant, finalité sans but)
+- **Œuvre en aval** → [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (Schelling, 1800) — le problème laissé par la troisième *Critique* (nature et liberté) est celui que ce livre prétend résoudre ; la téléologie du livre V (f. 444) en est l'héritière directe.
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]

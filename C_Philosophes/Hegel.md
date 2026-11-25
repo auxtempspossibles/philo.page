@@ -100,6 +100,7 @@
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
 - **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+- **Œuvre en amont** → [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (Schelling, 1800) — le modèle des « époques » de la conscience que la *Phénoménologie de l'esprit* reprend et transforme (SEP ; cf. la fiche de l'œuvre).
 - **Discipline** → [[B_Disciplines/Ontologie/Ontologie|L'ontologie]]
 - **Auteur** → [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]]
 - **Auteur** → [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]

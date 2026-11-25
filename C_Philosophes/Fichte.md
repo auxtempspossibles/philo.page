@@ -99,6 +99,7 @@
 - **Moi absolu** → [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das_absolute_Ich]].
 - **Idéalisme subjectif** → [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idealisme_subjectif]].
 - **Tathandlung** → [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]].
+- **Œuvre en face** → [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (Schelling, 1800) — le livre part explicitement de la *Wissenschaftslehre* et s'en écarte : le « Moi pur acte » (f. 49) y devient le point de départ d'une série d'époques qui aboutit à l'art.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]].
 - **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — la lettre ouverte de Jacobi (1799) accuse la *Wissenschaftslehre* d'aboutir au nihilisme.

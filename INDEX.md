@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 152 fiches de penseur, 93 œuvres et 104 concepts.
+> 11 disciplines, 152 fiches de penseur, 94 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 143 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
-| Œuvres (`D_Oeuvres/`) | 93 |
+| Œuvres (`D_Oeuvres/`) | 94 |
 | Concepts (`E_Concepts/`) | 104 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 143 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
-| `D_Oeuvres/` | 93 œuvres |
+| `D_Oeuvres/` | 94 œuvres |
 | `E_Concepts/` | 104 concepts |
 
 ## Les sept périodes
@@ -492,7 +492,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-93 fiches d'œuvres, classées alphabétiquement.
+94 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -579,6 +579,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Superintelligence_Bostrom/Superintelligence_Bostrom|Superintelligence (*Superintelligence: Paths, Dangers, Strategies*, 2014)]] — L 'ouvrage est écrit à la demande de la fondation Methuselah, qui cherchait un
 - [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir (*Surveiller et punir*, 1975)]] — L 'ouvrage paraît en 1975, et il est le premier livre de Foucault à appliquer
 - [[D_Oeuvres/Syntactic_Structures_Chomsky/Syntactic_Structures_Chomsky|*Syntactic Structures* (1957)]] — En 1957, la linguistique dominante est distributionnelle : on décrit les langues par des distributions de phon
+- [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal (1800) — F. W. J. Schelling]] — En 1800, Schelling a vingt-cinq ans et il est déjà professeur à Iéna. Le livre qu'il publie chez
 - [[D_Oeuvres/Technique_et_temps_Simondon/Technique_et_temps_Simondon|Technique et temps (Simondon, 1958)]] — (1952-1955, publié en fragments à partir de 1958). Il y ouvre un chantier que la philosophie
 - [[D_Oeuvres/Theorie_justice_Rawls/Theorie_justice_Rawls|Théorie de la justice (*A Theory of Justice*, 1971)]] — L 'ouvrage paraît en 1971 et se présente comme une réponse à l 'utilitarisme, dont il
 - [[D_Oeuvres/Totalite_et_Infini_Levinas/Totalite_et_Infini_Levinas|Totalité et Infini (*Totalité et Infini*, 1961)]] — Publié en 1961, l 'ouvrage répond à une accusation précise : la philosophie occidentale

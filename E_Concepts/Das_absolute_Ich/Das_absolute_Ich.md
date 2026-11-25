@@ -60,7 +60,7 @@ l 'agentivité (paraphrase).
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]] · [[E_Concepts/Tathandlung/Tathandlung\|Tathandlung]]
-- Œuvres : [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]]
+- Œuvres : [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]] · [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (le Moi « absolument rien hors du penser », f. 46 ; l'inconditionné qui ne peut devenir chose, f. 49)
 
 ---
 *Créée le : 2026-09-11*

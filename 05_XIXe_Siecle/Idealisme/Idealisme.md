@@ -32,7 +32,7 @@ Les idéalistes acceptent le primat du sujet, mais refusent la limite : tout ce 
 | Étape | Philosophe | Déplacement décisif |
 |---|---|---|
 | 1794 | [[C_Philosophes/Fichte|Fichte]] | La chose en soi est rejetée : le **Moi** pose le Non-Moi (le monde). L'idéalisme devient **subjectif** et pratique. |
-| 1800 | [[C_Philosophes/Schelling|Schelling]] | Contre Fichte : la Nature n'est pas un obstacle mais l'**Esprit inconscient**. L'Absolu est **identité** du subjectif et de l'objectif. |
+| 1800 | [[C_Philosophes/Schelling|Schelling]] — [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|*Système de l'idéalisme transcendantal*]] | Contre Fichte : la Nature n'est pas un obstacle mais l'**Esprit inconscient**. L'Absolu est **identité** du subjectif et de l'objectif. |
 | 1807 | [[C_Philosophes/Hegel|Hegel]] | Contre Schelling (« la nuit où toutes les vaches sont noires ») : l'Absolu n'est pas une identité indifférenciée mais le **résultat** d'un processus — la dialectique de l'Esprit dans l'histoire. |
 
 ## Le moteur : la dialectique

@@ -84,7 +84,7 @@
 - **Contre-courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (la critique de la science comme épuisement du réel ; et le positivisme républicain qu'il fissure).
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]] (fiche créée) ; à relier à [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] par la ligne de la technique.
 - **Concepts** → [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Intuition/Intuition|Intuition]].
-- **Œuvres** → [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener)]] (chapitre « temps newtonien et bergsonien »).
+- **Œuvres** → [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]] · [[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics (Wiener)]] (chapitre « temps newtonien et bergsonien ») · [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (Schelling, 1800 — la ligne romantique de la nature comme vie, cf. [[C_Philosophes/Schelling|Schelling]]).
 - **Mémoire** → [[E_Concepts/Memoire/Memoire|Mémoire]] — la mémoire comme conservation du passé dans le présent.
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la durée réelle contre le temps spatialisé.
 

@@ -50,7 +50,7 @@ La question devient alors celle de l'**articulation** : le conscient est-il un s
 
 - Penseurs : [[C_Philosophes/Freud|Freud]] · [[C_Philosophes/Jung|Jung]] · [[C_Philosophes/Lacan|Lacan]] · [[F_Auteurs_Contemporains/Slavoj_Zizek|Žižek]] (l'inconscient comme « savoir qui ne se sait pas »)
 - Concepts : [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Reve/Reve|Rêve]] · [[E_Concepts/Refoulement/Refoulement|Refoulement]]
-- Œuvres : [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]] · [[D_Oeuvres/Une_saison_en_enfer_Rimbaud/Une_saison_en_enfer_Rimbaud|Une saison en enfer]]
+- Œuvres : [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (l'inconscient « dans l'agir et le produire », f. 475 ; l'œuvre d'art comme « infinité inconsciente », f. 463) · [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]] · [[D_Oeuvres/Une_saison_en_enfer_Rimbaud/Une_saison_en_enfer_Rimbaud|Une saison en enfer]]
 
 ---
 *Créée le : 2026-10-13 (K6 — concept lié à Conscience)*

@@ -45,7 +45,7 @@ le sujet est pure activité — et constitue le moteur dynamique de l'idéalisme
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich\|Das_absolute_Ich]] · [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif\|Idealisme_subjectif]]
-- Œuvres : [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices]] · [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]]
+- Œuvres : [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (« le Moi est pur acte, pur faire », f. 49 ; l'élévation de l'intelligence « par une action absolue », f. 310) · [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices]] · [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]]
 
 ---
 *Créée le : 2026-09-11*

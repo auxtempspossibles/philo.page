@@ -39,7 +39,7 @@ revient en philosophie de la biologie et de l'écologie.
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Eudaimonia/Eudaimonia\|Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu\|Juste_milieu]] · [[E_Concepts/Les_quatre_causes/Les_quatre_causes\|Les_quatre_causes]] · [[E_Concepts/Moteur_immobile/Moteur_immobile\|Moteur_immobile]] · [[E_Concepts/Substance_ousia/Substance_ousia\|Substance_ousia]] · [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes\|Theorie des_Formes]] · [[E_Concepts/Zoon_politikon/Zoon_politikon\|Zoon_politikon]]
-- Œuvres : [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]]
+- Œuvres : [[D_Oeuvres/Monadologie_Leibniz/Monadologie_Leibniz|Monadologie]] · [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (le principe de toute téléologie : la nature comme produit « final sans être produit par une fin », f. 444)
 - Penseurs : [[C_Philosophes/Boutroux|Boutroux]]
 - Périodes : [[04_Modernite/periode\|Modernité]] (Galilée et Newton : le finalisme écarté de la physique moderne)
 

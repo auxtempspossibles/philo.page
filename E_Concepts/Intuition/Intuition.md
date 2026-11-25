@@ -39,7 +39,7 @@ Chez [[C_Philosophes/Bergson|Bergson]], l'**intuition** est une **méthode**, no
 - Penseur : [[C_Philosophes/Bergson|Bergson]]
 - Concepts : [[E_Concepts/Duree/Duree|Durée]] · [[E_Concepts/Elan_vital/Elan_vital|Élan vital]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Verite/Verite|Vérité]]
 - Penseurs : [[C_Philosophes/Ravaisson|Ravaisson]]
-- Œuvres : [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation]] · [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractatus logico-philosophicus]] · [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Canzoniere]] · [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]] · [[D_Oeuvres/Phenomenologie_perception_Merleau_Ponty/Phenomenologie_perception_Merleau_Ponty|Phénoménologie de la perception]]
+- Œuvres : [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|Système de l'idéalisme transcendantal]] (l'**intuition intellectuelle**, « organe de toute pensée transcendantale », f. 51) · [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation]] · [[D_Oeuvres/Tractatus_Wittgenstein/Tractatus_Wittgenstein|Tractatus logico-philosophicus]] · [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Canzoniere]] · [[D_Oeuvres/Grundlage_Fichte/Grundlage_Fichte|Fondement de toute la doctrine de la science]] · [[D_Oeuvres/Phenomenologie_perception_Merleau_Ponty/Phenomenologie_perception_Merleau_Ponty|Phénoménologie de la perception]]
 - Courant : [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]
 - Œuvre : [[D_Oeuvres/Matiere_et_memoire_Bergson/Matiere_et_memoire_Bergson|Matière et mémoire]]
 
