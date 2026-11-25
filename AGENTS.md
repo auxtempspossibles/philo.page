@@ -17,8 +17,11 @@
 ## Ce qu'est ce dépôt
 
 Un **vault de connaissance philosophique** (Obsidian, liens inter-fiches `[[ ]]`) : **152 fiches de
-penseur** (143 dans `C_Philosophes/` + 9 dans `F_Auteurs_Contemporains/`), **93 fiches d'œuvre**,
-**104 concepts**, des fiches de période, de courant et de discipline. Ce n'est pas un projet
+penseur** (143 dans `C_Philosophes/` + 9 dans `F_Auteurs_Contemporains/`), des **fiches d'œuvre**
+une par dossier de `D_Oeuvres/`, des **concepts** un par dossier de `E_Concepts/`, des fiches de
+période, de courant et de discipline. **Cette phrase ne porte volontairement aucun compteur** :
+les chiffres exacts se mesurent (`ls -d D_Oeuvres/*/ | wc -l`, `quality_gate.py`) et se lisent dans
+[`NOW.md`](./NOW.md). Ce n'est pas un projet
 logiciel : les livrables sont des fiches Markdown **reliées entre elles** et **sourcées**.
 
 `INDEX.md` est la table des matières **générée** (`build_index.py`) : ne pas l'éditer à la main.
@@ -27,7 +30,7 @@ logiciel : les livrables sont des fiches Markdown **reliées entre elles** et **
 
 | # | Fichier | Rôle | À lire quand |
 |---|---|---|---|
-| 1 | [`NOW.md`](./NOW.md) | **État mesuré du jour** : porte, chiffres, file immédiate, dernier lot. ~3 Ko | **toujours, d'abord** |
+| 1 | [`NOW.md`](./NOW.md) | **État mesuré du jour** : porte, chiffres, file immédiate, dernier lot (~4 Ko) | **toujours, d'abord** |
 | 2 | `AGENTS.md` (ce fichier) | Règles stables, commandes, conventions, pièges | toujours, une fois |
 | 3 | [`PLAN.md`](./PLAN.md) | **File vivante** seule : quoi faire, dans quel ordre, critères de sortie | quand on choisit un lot |
 | 4 | [`PLAN/`](./PLAN/README.md) | Les **32 sections** du plan, une par fichier (blockers clos, sessions, dettes) | **uniquement sur demande nominative** (« relis PLAN/18 ») |
@@ -39,7 +42,8 @@ logiciel : les livrables sont des fiches Markdown **reliées entre elles** et **
 | — | [`C_Philosophes/Platon.md`](./C_Philosophes/Platon.md), [`Aristote.md`](./C_Philosophes/Aristote.md) | Modèles d'une fiche **creusée** | en référence de fait |
 
 **La règle de contexte** : la reprise d'une session coûte **NOW.md + ce fichier + PLAN.md**
-(~15 Ko). Tout le reste se demande : une section `PLAN/NN_*.md`, une fiche, un `git log`. Ne
+(mesuré 2026-11-25 : **25 Ko**, dont 15 Ko pour ce fichier — s'il grossit, sortir l'état vers
+`NOW.md` au lieu d'ajouter ici). Tout le reste se demande : une section `PLAN/NN_*.md`, une fiche, un `git log`. Ne
 jamais charger le coffre entier ; cibler par `NOW.md`, `INDEX.md` et des mesures ponctuelles.
 
 ## Commandes utiles
@@ -51,6 +55,8 @@ python3 scripts/verify_links.py --bidirectional      # retours manquants côté 
 python3 scripts/verify_links.py --bidirectional D_Oeuvres   # périmètre restreint
 python3 scripts/build_index.py [--check]             # régénère / vérifie INDEX.md
 python3 scripts/rank_philosophes.py --max-lines 100  # file d'attente (à recouper avec PLAN.md)
+python3 scripts/coverage_authors.py                  # couverture AU SENS STRICT (auteur déclaré)
+python3 scripts/ia_page.py <identIA> <N°fichier> out.png   # une page d'un imprimé, sans télécharger
 wc -l <fiche>                                        # taille d'une fiche
 ```
 
@@ -79,12 +85,14 @@ wc -l <fiche>                                        # taille d'une fiche
 - **Décisions acquises** : l'audit des 37 fiches de la fusion `5ce4129` est clos (24 corrigées,
   13 conformes, [`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.4) ; le
   « 39 retours manquants » est périmé (0 depuis `6932b84`) ; les fiches sans `## Postérité` sont
-  un **choix assumé** (98 fiches), pas une dette de profondeur ([`PLAN/24`](./PLAN/24_oeuvre_Pragmatism_James.md),
+  un **choix assumé** (les mesurer : `grep -L "## Postérité" C_Philosophes/*.md | wc -l`), pas une
+  dette de profondeur ([`PLAN/24`](./PLAN/24_oeuvre_Pragmatism_James.md),
   règle dans [`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.4).
 - **Trous assumés** : `Mises` absent (l'école autrichienne reste un trou structurel) ;
   *Manufacturing Consent* non traité (texte non libre, débat à expliciter).
 - **Série S1** (œuvres ↔ penseurs) : il **reste une œuvre** à créer — `Parmenide`. Le décompte,
-  la couverture et les faux positifs connus se lisent dans [`NOW.md`](./NOW.md), jamais ici.
+  la couverture (et son **double sens**, voir `scripts/coverage_authors.py`) se lisent dans
+  [`NOW.md`](./NOW.md), jamais ici.
 
 ## Règles non négociables
 
@@ -156,7 +164,13 @@ L'orchestration tourne en **batches** plutôt qu'en continu : un **worktree jeta
 - Le filtre « déjà creusé ? » (`## Postérité` + ≥ 12 idées) donne des **faux positifs** : des fiches
   creusées puis compactées réapparaissent en tête du classement. Croiser avec `PLAN.md` et git.
 - **Faux positifs de couverture** : une fiche d'œuvre qui *mentionne* un penseur impose une
-  réciproque et le fait compter comme « ayant une œuvre ».
+  réciproque (garde-fou `--bidirectional`) **et le fait compter comme « ayant une œuvre »** par
+  `coverage_report.py`. Le compteur de la porte est donc un compteur de **maillage**, pas
+  d'œuvres fichées : mesuré le 2026-11-25, **97/168 liés** mais seulement **85/168 (51 %)** dont
+  l'œuvre est **déclarée auteur** — 12 penseurs sont comptés sur simple mention. **Lancer
+  `scripts/coverage_authors.py` avant d'annoncer une couverture**, et ne jamais écrire un chiffre
+  de « faux positifs » sans l'avoir mesuré (les docs portaient « 3 », qui n'était que le solde de
+  la fiche Bruno).
 - **Une fusion peut défaire un fact-check** : réinjecter d'anciennes sections réintroduit des
   affirmations retirées, et le pied `Fact-check` reste en place ; une telle date n'est pas une
   garantie.

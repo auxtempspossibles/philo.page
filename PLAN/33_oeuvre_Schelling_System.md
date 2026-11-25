@@ -108,7 +108,42 @@ de la liberté », désormais marquées **non collationnées**.
 0 retour manquant, 0 fiche sous seuil, 0 erreur/0 avertissement de citation, 0 artefact, INDEX.md à
 jour, casse exacte. **Commit `eda589f`, poussé** ; CI self-hosted `zotac-philo-1`.
 
-## 33.7 Ce qui reste ouvert
+## 33.7 Reprise de la documentation (même session, commit docs)
+
+La fiche posée, la documentation a été **remesurée** plutôt que complétée — et deux erreurs de doc
+sont tombées :
+
+1. **La couverture avait un faux sens.** `NOW.md`, `PLAN.md` et `README.md` écrivaient « **3 faux
+   positifs** (Cues, Ficin, Parménide via la fiche Bruno) : réelle **93/168 (55 %)** ». Ce chiffre
+   n'était **que le solde de la fiche Bruno**, pas une mesure. `coverage_report.py` compte un
+   penseur dès qu'une fiche d'œuvre le **lie** — et une fiche lie ce qu'elle **mentionne** (la
+   réciproque est exigée par `--bidirectional`). Le nouveau **`scripts/coverage_authors.py`**
+   sépare les deux sens, sur le même critère que les gardes-fous : un penseur n'est couvert **au
+   sens strict** que si une fiche d'œuvre le **déclare dans son champ `Auteur :`** (défaut : la
+   ligne d'en-tête « la fiche de l'auteur vit dans… », qui couvre les deux fiches sans champ).
+   **Mesure : 97/168 liés · 85/168 (51 %) auteurs déclarés · 12 comptés sur mention** — dont, outre
+   les trois connus, **Fourier, Proudhon, Owen, Renouvier, Peirce, Rorty, Arendt, Newton, Thalès**.
+   Anselme et **Engels** en sont **exclus** : ils sont **déclarés co-auteurs** par les fiches qui
+   les lient — la déclaration fait foi, pas le titre de la fiche.
+   ⚠️ **Effet sur la file** : la fiche de Parménide **ne fera pas monter** le compteur de la porte
+   (elle est déjà comptée) ; elle **corrige le sens**. C'est écrit dans `NOW.md` et `PLAN.md`.
+2. **« 92 œuvres » était le chiffre du bandeau README**, resté en arrière de deux lots, et la
+   table d'état datait du 06-11. `README.md` est ramené aux mesures d'aujourd'hui (426 fichiers,
+   7 806 liens, INDEX 703 l., 94 œuvres, 152 penseurs, les trois pourcentages de la checklist A7
+   recalculés : penseurs < 85 l. = 14 sur 152, concepts ≥ 40 l. = 97 sur 104, œuvres ≥ 70 l. =
+   93 sur 94), et son ordre de lecture aligné sur la reprise réelle (`NOW` en tête, `PLAN/` en
+   archives, `VERIFICATION` nommé) ; le lien qui pointait sur « `PLAN.md` §3 » pointe désormais
+   `PLAN/03_conventions_liens.md`.
+
+**Deux instruments ajoutés** (aucun n'est un garde-fou de la porte, pour l'instant — arbitrage
+ouvert dans `PLAN.md`) : `scripts/coverage_authors.py` (ci-dessus) et `scripts/ia_page.py`, qui
+extrait **une page** d'un imprimé d'Internet Archive par requêtes `Range` — la voie qui a rendu
+Schelling collationnable. Le script est **éprouvé sur cette machine** : testé sur `bub_gb_pNcAAAAAcAAJ_2`
+page 0040 → f. 19 rendu. Deux pièges d'implémentation y sont consignés dans l'aide : HEAD sur
+`/download/<id>/<f>.zip` répond **404** sur les miroirs (passer par `/metadata`, sonder la taille
+par `Range: bytes=0-0`), et ffmpeg ne décode pas JP2 — d'où `sips`.
+
+## 33.8 Ce qui reste ouvert
 
 1. **S1, dernière œuvre** : `Parmenide` (fragments DK 28 B 1-19, grec). Attention déjà notée :
    la couverture compte un **faux positif** pour Parménide (mention dans la fiche Bruno) — la vraie

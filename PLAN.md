@@ -23,17 +23,20 @@
 [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md).
 ⚠️ **Le motif prévu (« sources secondaires assumées ») est tombé** : l'originale allemande est
 librement collationnable (Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, CC-PD-M, 516 p.). Couverture
-**96/168 → 97/168 (57 %)**, toujours **3 faux positifs** (réelle **94/168, 56 %**) ; **94** fiches
+**96/168 → 97/168 (57 %)** au compteur de la porte — qui compte aussi les **mentions** :
+au sens strict (**auteur déclaré**), la couverture est **85/168 (51 %)**, soit **12** penseurs
+comptés à tort, dont Parménide. Mesure : `python3 scripts/coverage_authors.py`. **94** fiches
 d'œuvre ; **71** penseurs sans œuvre.
 
 Reste **1 fiche d'œuvre**, et **une question à reposer avant d'écrire** :
 
 | # | Œuvre cible | Langue | Approche |
 |---|---|---|---|
-| 1 | `D_Oeuvres/Parmenide/` — fragments DK 28 B 1-19 | grec | **(a) vérifier d'abord l'atteignabilité du primaire** (éditions en ligne, DK numérisé, Wikisource gr.) — le motif « secondaire assumé » ne se retient qu'après cette recherche, consignée ; sinon édition DK citée via secondaire, statut écrit au pied de fiche. **(b)** Parmenide compte déjà comme **faux positif** de couverture (mention chez Bruno) : la vraie fiche doit **remplacer** ce comptage, pas s'y ajouter |
+| 1 | `D_Oeuvres/Parmenide/` — fragments DK 28 B 1-19 | grec | **(a) vérifier d'abord l'atteignabilité du primaire** (éditions en ligne, DK numérisé, Wikisource gr.) — le motif « secondaire assumé » ne se retient qu'après cette recherche, **consignée dans la section de session**, positive ou négative (précédent : Schelling, `PLAN/33` §33.1). Protocole et scripts : `VERIFICATION.md` § « Collationner un imprimé numérisé ». **(b)** Parménide est **déjà compté** comme couvert (simple mention dans la fiche Bruno) : la fiche **ne montera pas** le compteur de la porte, elle **corrige le sens** du chiffre — le dire dans la fiche et dans `coverage_report` |
 
 **À trancher au passage** : S1 écrivait `D_Oeuvres/Schelling/` ; la fiche créée porte le **titre**.
-Bodin (24-11) porte le **nom de l'auteur**. Choisir **une** règle de nommage pour `Parmenide`.
+Bodin (24-11) porte le **nom de l'auteur**. Choisir **une** règle de nommage pour `Parmenide` et
+l'inscrire dans `AGENTS.md` (une convention, jamais un état).
 
 ### Creusements (§18.5.3, recoupé `git log -1` le 24-11)
 
@@ -49,16 +52,26 @@ Bodin (24-11) porte le **nom de l'auteur**. Choisir **une** règle de nommage po
 - *Manufacturing Consent* : texte non libre + débat Srebrenica/Rwanda que le coffre ne tranche pas.
 - CI : le runner `zotac-philo-1` suppose le Zotac **allumé** ; la décision « self-hosted vs retour
   à `ubuntu-latest` quand le compte sera réglé » est notée dans [`PLAN/31_infra_CI_self_hosted.md`](./PLAN/31_infra_CI_self_hosted.md).
-- Cure `TODO.md` (92 798 o, blocs « Dernière mise à jour » empilés) : **non bloquant** (non
+- Cure `TODO.md` (98 774 o, blocs « Dernière mise à jour » empilés) : **non bloquant** (non
   injecté), même traitement possible que `PLAN.md` si on le veut.
 - **Dossier ouvert** (consigné dans la fiche d'œuvre) : aucune source consultée n'affirme que
   Schelling ait retiré ou fait réimprimer le *System* de 1800 — ne pas répéter cette affirmation.
+- **Le compteur de couverture a deux sens** (mesuré 25-11, `scripts/coverage_authors.py`) :
+  **97/168** liés par une fiche d'œuvre, **85/168** dont l'œuvre est **déclarée auteur** ; 12
+  penseurs sont comptés sur simple **mention**. La porte n'affiche que le premier. **Arbitrage
+  ouvert** : ajouter la ligne stricte à `quality_gate.py` (sortie `[INFO]`), ou la garder hors
+  porte comme instrument de lecture ?
+- **Deux fiches d'œuvre n'ont pas de ligne `Auteur :` normative** (`Principes_connaissance_humaine_
+  Berkeley`, `Discorsi_Galilee`) — leur auteur n'est nommé que dans l'en-tête « la fiche de
+  l'auteur vit dans ». Mineur, mais c'est ce qui rend le comptage strict dépendant d'un
+  correctif dans `coverage_authors.py`.
 
 ## Sortie de lot (checklist, inchangée)
 
 ```bash
 python3 scripts/quality_gate.py        # doit sortir OUVERTE avant le commit
 python3 scripts/build_index.py         # si une fiche est créée
+python3 scripts/coverage_authors.py    # si une œuvre est créée : le compteur strict bouge-t-il ?
 # un lot = un commit ; hash reporté dans TODO.md ; file ci-dessus mise à jour ;
 # récit en tête de JOURNAL.md ; état mesuré dans NOW.md.
 ```

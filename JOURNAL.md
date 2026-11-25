@@ -83,6 +83,17 @@
   7 806 liens** (+44) / 0 cassé / 0 fuite ; bidirectionnalité OK ; profondeur 0 ; citations 0/0 ;
   artefacts 0 ; INDEX **703 l.** ; couverture **97/168 (57 %)**, réelle **94/168 (56 %)** ;
   **94** œuvres ; **104** concepts ; **71** penseurs sans œuvre.
+- **Reprise de la documentation dans la foulée** (même session) : `README.md` était resté à
+  « **92 œuvres** » et à un état de qualité daté du 06-11 ; la table est ramenée aux mesures du
+  jour (426 fichiers / 7 806 liens / INDEX 703 l. / 94 œuvres / 152 penseurs, checklist A7
+  recalculée) et son ordre de lecture aligné sur `NOW → AGENTS → PLAN`. Surtout : l'expression
+  « **3 faux positifs** », reprise dans quatre docs, n'était que le solde de la fiche Bruno —
+  `scripts/coverage_authors.py` mesure le vrai écart : **12** penseurs comptés sur simple mention,
+  **85/168 (51 %)** au sens strict. Anselme et Engels en sont exclus (co-auteurs **déclarés**) :
+  la déclaration d'auteur fait foi, pas le titre de la fiche. Second instrument ajouté :
+  `scripts/ia_page.py` (une page d'un imprimé d'Internet Archive par requêtes `Range`) — la voie
+  qui a rendu Schelling collationnable, éprouvée sur `bub_gb_pNcAAAAAcAAJ_2` p. 0040 → f. 19.
+  Détail : [`PLAN/33`](./PLAN/33_oeuvre_Schelling_System.md) §33.7.
 - **Reste** : S1, dernière œuvre — **`Parmenide`** (fragments DK 28 B 1-19) : reposer **d'abord** la
   question de l'accès au primaire ; trancher la **règle de nommage** (S1 écrivait `D_Oeuvres/
   Schelling/`, la fiche porte le titre, Bodin porte l'auteur) ; puis les creusements `Malebranche`

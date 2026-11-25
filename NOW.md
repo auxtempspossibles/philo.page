@@ -4,7 +4,7 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-11-25, 02h42** (`git log -1` = `eda589f`) — ne dater ce fichier qu'ainsi,
+> Mesuré sur disque : **2026-11-25, 03h20** (porte relancée sur `57cb994`) — ne dater ce fichier qu'ainsi,
 > avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un chiffre d'un doc).
 
 ## Porte de qualité
@@ -22,7 +22,7 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
 | Penseurs | **152** (143 `C_Philosophes/` + 9 `F_Auteurs_Contemporains/`) |
 | Œuvres | **94** fiches d'œuvre |
 | Concepts | **104** |
-| Couverture œuvre ↔ penseur | **97/168 (57 %)** — dont les **3 mêmes faux positifs** (Cues, Ficin, Parménide, comptés via la fiche Bruno) : réelle **94/168 (56 %)** ; **71** penseurs sans œuvre. Le dernier lot de S1 doit faire passer **Parménide** de faux positif à vraie fiche |
+| Couverture œuvre ↔ penseur | **97/168 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/168 (51 %)** ; **71** penseurs sans œuvre liée. Mesure : `python3 scripts/coverage_authors.py` |
 
 ## Où on est rendu
 
@@ -41,23 +41,29 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
 
 ## File immédiate
 
-1. **S1, la dernière œuvre** — `Parmenide` (fragments DK 28 B 1-19, grec). Deux choses à faire avant
-   d'écrire : (a) **reposer la question de l'accès au primaire** — le motif « secondaire assumé »
-   vient de tomber pour Schelling, il est peut-être faux ici aussi (éditations en ligne, DK
-   numérisé, Wikisource gr.) ; (b) Parménide compte aujourd'hui comme **faux positif de couverture**
-   (mention dans la fiche Bruno) — la vraie fiche doit **remplacer** ce comptage, pas s'y ajouter.
-2. **Creusements** — `Malebranche` 86 l. (git 09-13), `Xenophon` 85 l. (git 09-15) ; *pas*
+1. **S1, la dernière œuvre** — `Parmenide` (fragments DK 28 B 1-19, grec), **deux préalables** :
+   (a) **reposer la question de l'accès au primaire** — le motif « secondaire assumé » vient de
+   tomber pour Schelling, il est peut-être faux ici aussi (éditations en ligne, DK numérisé,
+   Wikisource gr.) ; consigner la recherche, positive ou négative. (b) Parménide est **déjà compté**
+   comme couvert (simple mention dans la fiche Bruno) : la fiche **ne montera pas** le compteur de
+   la porte, elle **corrige le sens** du chiffre — l'écrire au pied de fiche.
+2. **Choix de nomenclature à trancher** — S1 écrivait `D_Oeuvres/Schelling/`, la fiche créée porte
+   le **titre** ; Bodin (24-11) porte le **nom de l'auteur**. Décider **une** règle pour `Parmenide`
+   et la consigner dans `AGENTS.md` (c'est une convention, pas un état).
+3. **Creusements** — `Malebranche` 86 l. (git 09-13), `Xenophon` 85 l. (git 09-15) ; *pas*
    `Robert_Owen`/`Nicolas_de_Cues` : faux positifs du filtre, touchés en novembre.
-3. **Choix de nomenclature à trancher** — S1 écrivait `D_Oeuvres/Schelling/`, la fiche porte le
-   titre (`System_des_transzendentalen_Idealismus_Schelling`) ; Bodin, créé la veille, porte le nom
-   de l'auteur. Décider **une** règle pour `Parmenide` et la consigner.
-4. **Option** — même cure pour `TODO.md` (92 798 o de blocs empilés ; non injecté, donc non bloquant).
+4. **Le compteur de couverture, désormais double** — `coverage_report.py` compte un penseur dès
+   qu'une fiche d'œuvre le **lie**, même pour le mentionner : **12** penseurs sont dans ce cas
+   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/168 (51 %)**. Arbitrage
+   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/168) ?
+5. **Option** — même cure pour `TODO.md` (98 774 o de blocs empilés ; non injecté, donc non bloquant).
 
 ## Les trois rituels qui protègent le coffre
 
 - **Un lot = un commit** (chiffres avant/après dans le message, hash dans `TODO.md`), porte lancée
   **avant** de committer, push après chaque lot.
 - **Une session = `PLAN/NN_<sujet>.md` + cette page à jour** — plus jamais une § ajoutée à `PLAN.md`.
-- **Tout chiffre se remesure** (`wc -l`, `git log -1`, `quality_gate.py`) : après une journée à
+- **Tout chiffre — et tout *diagnostic* — se remesure** (`wc -l`, `git log -1`,
+  `quality_gate.py`, `coverage_authors.py`) : après une journée à
   deux sessions parallèles, tout « État actuel » écrit sur l'une des branches est périmé par
   construction.

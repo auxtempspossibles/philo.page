@@ -217,6 +217,39 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   « ſujets », « Xénophon ») : les niveaux de relecture sont **1** sur 467 pages sur 500. Une transcription
   « lisible » n'est donc pas une transcription fidèle : **collationner sur l'imprimé**, comme pour Bruno.
 
+- **Le décalage page ↔ fichier est une loi à vérifier, pas une donnée** (2026-11-25). Sur le
+  *System des transcendentalen Idealismus* (Schelling, Tübingen 1800 ; IA `bub_gb_pNcAAAAAcAAJ_2`),
+  la loi est **page imprimée = fichier − 21** : garde (2 f.) + liminaires romains **I-XV**. Elle a
+  été **contrôlée sur 29 feuillets lus sur l'image**, dont les six titres de section, la note
+  finale (f. 479) et la dernière page du corps (f. 485) — et non supposée d'après la table de
+  folios. ⚠️ **La table automatique (`_page_numbers.json`) peut être parfaitement cohérente et ne
+  rien garantir** : elle est produite par le même OCR que le texte. Elle sert à **viser juste**,
+  jamais à citer.
+- **Une numérisation peut avoir un trou** (2026-11-25). Sur le même exemplaire, **le folio 462
+  manque** : la séquence passe de `…_0482.jp2` (f. 461) à `…_0483.jp2` (**f. 463**). Sans lecture
+  des folios sur l'image, le décalage continu aurait fait croire à une simple faute de
+  transcription au folio **462** — et l'on aurait cité une page qui n'existe pas dans cet
+  exemplaire. **Règle** : vérifier la **continuité de la séquence** (le fichier N doit porter le
+  folio N−offset, sans saut), et **écrire le trou dans la fiche** pour que le repreneur ne le
+  « retrouve » pas.
+- **L'OCR d'un caractère gothique n'est pas un texte — et n'est pas non plus une preuve de
+  graphie** (2026-11-25). L'OCR Google du *System* rend systématiquement `Willen` pour
+  `Wissen`, et **confond ⟨ß⟩ et ⟨ſs⟩** à la résolution de lecture (1 800 px de large) : une
+  distinction comme *transscendentale* (avec tréma, f. 475) vs *transcendantale* y est invisible.
+  Une faute d'impression (*mus* pour *muss*, f. 444 et 484) ne peut donc pas être distinguée
+  d'une faute d'OCR **sans montee en résolution**. **Recette** : rogner la **ligne** visée à
+  partir des coordonnées `<WORD coords=…>` du `_djvu.xml`, sur l'image **native** (2 500 px,
+  échelle 6-7×). Les coordonnées sont en **origine bas-gauche** (DjVu) : le haut d'une ligne est
+  le **y maximal**, et l'ordonnée ffmpeg est `H − y_top`.
+- **L'appareil d'édition est une source d'erreur distincte du texte** (2026-11-25). La
+  littérature schellingienne cite les ***Sämmtliche Werke*** (SW), pas l'édition originale (OA) :
+  la SEP donne « SW I/3, p. 627 » pour une page qui est le **f. 475** de 1800. Vérifié **sur un
+  seul point** (la réimpression Cotta 1858, IA `11916770`, dont la table de folios donne bien 627
+  au même contenu) : le décalage observé, **+152**, n'est **pas vérifié comme constant** et ne
+  doit **pas** servir à convertir d'autres pages. **Règle** : quand une source secondaire cite une
+  pagination d'édition, **nommer l'édition réellement ouverte** et borner la correspondance au
+  point contrôlé.
+
 - **« The job was not started » n'est pas un échec de contenu** (2026-11-24). Le run GitHub
   Actions peut échouer **sans que le job ait jamais tourné** : l'annotation « *The job was not
   started because recent account payments have failed or your spending limit needs to be
@@ -278,12 +311,19 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
 | `perseus.tufts.edu` · `gutenberg.org` · `archive.org` | ✅ | 200 (23 961 / 30 438 / 1 872 o en page d'accueil) |
 | `osho.com` · `shop.osho.com` | 🟡 | **403 en `curl`** (Cloudflare) — **atteignable par le navigateur intégré**, qui passe le challenge ; la bibliothèque de l'éditeur y publie des **extraits intégraux** de plusieurs livres (voir le piège du 2026-11-06) |
 
-### Les deux pièges qui produisent de faux « inaccessibles »
+### Les pièges qui produisent de faux « inaccessibles »
 
 1. **L'API MediaWiki est à `/w/api.php`, pas `/api.php`.** `/api.php` renvoie un **404 de 16
    octets** disant `File not found.` — pris pour un blocage d'hôte, il fait conclure à tort que tout
    le domaine est mort, et l'on renonce à un corpus qui existe. Toujours vérifier la **racine du
    site** (`/wiki/Hauptseite`, `/wiki/Wikisource:Accueil`) avant de déclarer un domaine inaccessible.
+0. **« Le primaire n'est pas librement collationnable » est une hypothèse, pas un fait — et il
+   faut la re-mesurer avant d'écrire une fiche en sources secondaires** (2026-11-25). La file du
+   coffre marquait Schelling et Parménide « sources secondaires assumées » ; pour **Schelling
+   c'était faux** — l'édition originale de 1800 est intégralement numérisée **domaine public** et
+   collationnable page à page (protocole ci-dessous). **Un avis de faisabilité vieux de six
+   semaines est un état du web, pas une propriété du texte.** Consigner dans la fiche, et dans la
+   section de session, la **recherche faite** (positives **et** négatives).
 2. **Une page-racine Wikisource est une coquille de navigation.** `Die Bestimmung des Menschen`
    (de.wikisource) rendu = **6 039 o** dont le menu (`Hauptseite … Pagine speciali`) fait l'essentiel
    : on le lit comme une page vide, puis comme un domaine inaccessible. **Le texte est dans les
@@ -303,7 +343,41 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
    m'ont rendu **0 octet** sur trois sous-pages qui contenaient pourtant du texte : **ne pas s'y
    fier**. Le **HTML rendu** est la seule voie éprouvée sur cette machine.
 
-### Corpora localisés pour la dette de revue (mesures du 28-09)
+### Collationner un imprimé numérisé : le protocole Internet Archive (mesuré le 2026-11-25)
+
+> C'est la voie qui a fait tomber le motif « Schelling : sources secondaires assumées ». Elle
+> marche pour **tout imprimé domaine public numérisé par Google** (la BnF/Gallica réhéberge
+> souvent le même exemplaire, mais l'API d'Archive est plus simple à adresser page à page).
+
+```bash
+# 1. TROUVER l'édition (pas l'article, pas la traduction) : advancedsearch renvoie identifier/year
+curl -s 'https://archive.org/advancedsearch.php?q=title%3A%28transcendentalen+Idealismus%29+AND+creator%3A%28schelling%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=20&output=json'
+
+# 2. VÉRIFIER LICENCE + FORMAT AVANT DE S'ENGAGER : access-restricted-item doit être absent,
+#    licenseurl = publicdomain ; la liste des fichiers dit si un _jp2.zip existe
+ curl -s 'https://archive.org/metadata/bub_gb_pNcAAAAAcAAJ_2'
+
+# 3. LOCALISER (jamais collationner) avec le texte OCR, et CARTOGRAPHIER les folios
+ wget 'https://archive.org/download/<id>/<id>_djvu.txt'          # prose OCR, une page par \f
+ wget 'https://archive.org/download/<id>/<id>_page_numbers.json' # leafNum -> pageNumber
+
+# 4. LIRE UNE PAGE, SANS TÉLÉCHARGER LE VOLUME : le _jp2.zip (ici 326 Mo) est adressable par
+#    Range. Le script du coffre fait le travail (central directory lu en fin de fichier, jp2 -> png) :
+python3 scripts/ia_page.py bub_gb_pNcAAAAAcAAJ_2 0040 page.png    # → f. 19 de l'originale (offset 21)
+#    ⚠️ le 2ᵉ argument est le Nᵒ du FICHIER (1-based), pas le folio : le folio se lit sur l'image.
+#    ⚠️ HEAD sur /download/<id>/<f>.zip répond 404 sur ces miroirs — le script passe par
+#       /metadata (server + dir) et sonde la taille par « Range: bytes=0-0 ».
+#    ⚠️ Le point d'entrée BookReader/BookReaderImages.php a échoué sur cette machine (0 octet reçu).
+
+# 5. COLLATIONNER : rogner la ligne à partir des coordonnées <WORD> du _djvu.xml, sur l'image
+#    native ; les y sont en origine BAS-GAUCHE -> y_ffmpeg = H - y_top.
+curl -O 'https://archive.org/download/<id>/<id>_djvu.xml' && ffmpeg -i page.png -vf "crop=iw:h:0:Y,scale=iw*6:-1:flags=lanczos" ligne.png
+```
+
+**Trois vérifications à faire avant d'écrire une citation** : (a) le **folio lu sur l'image** ;
+(b) la **continuité de la séquence** (un folio peut manquer : ici f. 462) ; (c) la **graphie** sur
+une image en résolution native si le point porte le sens (ß/ſs, trémas, fautes du compositeur).
+
 
 | Fiche | Édition nommée par la fiche | Corpus **atteint** | Volume |
 |---|---|---|---|
@@ -314,6 +388,42 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
 | `Feuerbach` | *L'Essence du christianisme* | 🟢 fr `Essence du Christianisme` + `Essence du christianisme/Deuxième partie/` — **33 sous-pages** (chap. 20 et suivants) | 22,6 Ko/chap. |
 | `Feuerbach` | *Thesen über Feuerbach* (Marx, 1845) | 🟢 de `Thesen über Feuerbach` (9 066 o) | — |
 | `Galilee` · `Taine` | — | non sondé ce jour (la revue le fera) ; Gallica reste la voie pour Taine | à mesurer |
+| **`Schelling`** | *System des transcendentalen Idealismus*, Tübingen, Cotta, **1800** | 🟢 **atteint et collationné** (2026-11-25) : IA `bub_gb_pNcAAAAAcAAJ_2`, exemplaire Bayer. Staatsbibliothek, **516 p., CC-PD-M** ; réimpression des SW **Bd. 3** (Cotta 1858) atteinte aussi : IA `11916770`, 689 p. | 698 Ko (OCR) · 326 Mo (jp2, adressable par Range) |
+
+### Ce que compte `coverage_report.py` — la « couverture » remesurée le 2026-11-25
+
+Le compteur **« œuvre ↔ penseur » de la porte compte un penseur dès qu'une fiche d'œuvre le
+*lie*** — or une fiche lie aussi les penseurs qu'elle **mentionne** (la réciproque est exigée par
+`verify_links --bidirectional`). **Ce n'est pas un compteur d'œuvres fichées.** Un second
+instrument, **`scripts/coverage_authors.py`**, sépare les deux sens (mesure du 2026-11-25 sur
+`eda589f`) :
+
+| Compteur | Valeur | Sens |
+|---|---|---|
+| `coverage_report.py` (porte, `[INFO]`) | **97 / 168 (57 %)** | lié par **au moins une** fiche d'œuvre |
+| `coverage_authors.py` (sens strict) | **85 / 168 (51 %)** | **déclaré auteur** d'au moins une fiche d'œuvre |
+| Écart | **12** | comptés sur **simple mention** |
+
+Les 12 : Charles Fourier, Proudhon, Robert Owen (liés par *Nouveau Christianisme*), Renouvier,
+Peirce, Richard Rorty (*Pragmatism*, *Démocratie et éducation*), Hannah Arendt (*Le Différend*,
+Lyotard), Newton (*Discorsi*, Galilée), Thales (*De l'âme*, Aristote), et **Ficin, Nicolas de
+Cues, Parménide** — les trois déjà connus, liés par les *Dialoghi* de Bruno.
+
+⚠️ **Deux cas qui ne sont PAS des faux positifs** : **Anselme de Cantorbery** et **Friedrich
+Engels** sont **déclarés co-auteurs** par les fiches qui les lient (*Cinquième Méditation*,
+*Le Capital*) — la déclaration d'auteur fait foi, pas le titre de la fiche. `D_Alembert` est de
+même déclaré aux côtés de Diderot.
+
+**Ce que ça change pour la file** : le chiffre « 3 faux positifs » que portaient `NOW.md`,
+`PLAN.md`, `README.md` et le bloc `TODO.md` était **le décompte de la seule fiche Bruno**, pas une
+mesure. Il est **retiré des docs** au profit du chiffre mesuré (12 / 85). ⚠️ **Et cela touche le
+travail restant** : créer la fiche des fragments de Parménide **ne fera pas monter** le compteur
+de la porte (le penseur y est déjà compté) — elle **corrige** le sens du chiffre.
+
+```bash
+python3 scripts/coverage_authors.py            # les deux compteurs + la liste des mentions
+python3 scripts/coverage_authors.py --json     # pour diff deux états
+```
 
 **Ce que ça change, concrètement** : pour `Machiavel`, les 12 citations sont collationnables **sur
 l'édition que la fiche nomme elle-même** — l'excuse de la « page citée d'une édition non ouverte »
