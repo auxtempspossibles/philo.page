@@ -160,7 +160,7 @@ fiche.
 
 > « Nous trouverons [cette identité] dans la légalité qui, **comme le tissu d'une main inconnue**, traverse le jeu libre du choix dans l'histoire. » — livre IV, f. 435. [« …so werden wir die Spur dieser ewigen und unveränderlichen Identität am ehesten in der Gesetzmäßigkeit finden, welche als das Gewebe einer unbekannten Hand durch das freye Spiel der Willkühr in der Geschichte sich hindurchzieht. »] **Statut : collationnée** (2026-11-25). *Suit l'alternative : fatalisme si l'on ne retient que l'inconscient, « système de l'absence totale de loi, vrai système de l'irréligion et de l'athéisme » si l'on ne retient que l'arbitre ; d'où « le système de la Providence, c'est-à-dire la religion au seul vrai sens du mot » (même f.).*
 
-> « Un tel produit doit être **la nature**, et c'est là précisément le **principe de toute téléologie**, en laquelle seule la solution du problème **posé** peut être cherchée. » — livre V, f. 444. [« Ein solches Product muſs die Natur seyn, und diefs eben ist das Princip aller Teleologie, in welcher allein die Auflösung des gegebenen Problems gesucht werden kann. »] **Statut : collationnée** (2026-11-25). ⚠️ L'imprimé porte bien *mus* (et non *muss*) : faute du compositeur, non corrigée ici.
+> « Un tel produit doit être **la nature**, et c'est là précisément le **principe de toute téléologie**, en laquelle seule la solution du problème **posé** peut être cherchée. » — livre V, f. 444. [« Ein solches Product muſs die Natur seyn, und diefs eben ist das Princip aller Teleologie, in welcher allein die Auflösung des gegebenen Problems gesucht werden kann. »] **Statut : collationnée** (2026-11-25). Le mot est bien *muſs* (« muss ») — vérifié en résolution native, mot à mot.
 
 > « L'œuvre d'art nous reflète l'identité de l'activité consciente et de l'activité inconsciente. Mais l'opposition des deux est **infinie**, et elle est levée sans aucune contribution de la liberté. Le caractère fondamental de l'œuvre d'art est donc une **infinité inconsciente**. » — livre VI, §2, f. 463. [« Das Kunstwerk reflectirt uns die Identität der bewussten und der bewusstlosen Thätigkeit. Aber der Gegensatz dieser beyden ist ein unendlicher, und er wird aufgehoben ohne alles Zuthun der Freyheit. Der Grundcharakter des Kunstwerks ist also eine bewusstlose Unendlichkeit. »] **Statut : collationnée** (2026-11-25). *Le même feuillet donne la formule du génie : « ce qui, pour l'esthétique, est la même chose que le Moi pour la philosophie ».*
 
@@ -215,6 +215,9 @@ fiche.
   ont été refaites en résolution native, l'échelle de 1800 px masquant les distinctions ⟨ß⟩/⟨ſs⟩).
 - **Graphie de l'imprimé** : les citations allemandes reproduisent l'orthographe de 1800 avec les
   régularisations suivantes, annoncées : **⟨ſ⟩ → ⟨s⟩** ; ⟨ß⟩ rendu là où l'imprimé compose ⟨ſs⟩.
+  **Exception assumée** : là où la distinction ⟨ſ⟩/⟨s⟩ fait le sens — *muſs* aux f. 444 et 484, mot
+  qu'on lit « mus » à basse résolution et qui a été transcrit de travers une première fois — la
+  forme de l'imprimé est conservée telle quelle.
   Le radical *Bewusst-* apparaît sous trois formes dans le volume (**bewusst-**, **bewust-**,
   **bewufst-**) ; *transcendental-* oscille entre un et deux ⟨s⟩ (*transscendental-*, et même *transscendentale* avec tréma au f. 475) et l'impression
   écrit *intellectuell* (non *intellektuell*) : la variation est celle de l'impression, non une distinction de sens ; les formes
