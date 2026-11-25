@@ -45,7 +45,7 @@
 ### ▶ Reprise — 2026-11-25 (16ᵉ session — fiche d'œuvre *Système de l'idéalisme transcendantal*, Schelling)
 
 - **Ce qui a été fait** : `D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/`
-  (**367 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G. Cotta, 1800** —
+  (**378 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G. Cotta, 1800** —
   **19 citations collationnées mot à mot sur l'imprimé**, chaque folio lu sur l'image. Série S1 :
   **11ᵉ œuvre sur 12**. Commit **`eda589f`** (poussé) ; détail de session :
   [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md).

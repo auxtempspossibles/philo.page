@@ -4,7 +4,7 @@
 > [`PLAN.md`](../PLAN.md). Commit de contenu : **`eda589f`**.
 
 **Ce qui a été fait.** Série **S1, 11ᵉ œuvre sur 12** : `D_Oeuvres/System_des_transzendentalen_
-Idealismus_Schelling/` (**367 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G.
+Idealismus_Schelling/` (**378 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G.
 Cotta, 1800**. Schelling était le premier des deux derniers candidats de S1 (rang 26-60, 6 liens
 entrants mesurés le 05-11, `PLAN/18_dette_de_fusion.md` §18.5.2).
 

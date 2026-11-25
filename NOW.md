@@ -30,7 +30,7 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
 ## Où on est rendu
 
 - **16ᵉ session (2026-11-25)** : fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling,
-  **Tübingen, Cotta, 1800**), **367 l.**, **19 citations collationnées sur l'imprimé** — l'édition
+  **Tübingen, Cotta, 1800**), **378 l.**, **19 citations collationnées sur l'imprimé** — l'édition
   originale, domaine public, sur Internet Archive (`bub_gb_pNcAAAAAcAAJ_2`). →
   [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md) · commit `eda589f`
 - **Résultat de fond de cette session** : le diagnostic de S1 — « Schelling et Parménide : sources

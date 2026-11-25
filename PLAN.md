@@ -19,7 +19,7 @@
 ### Série S1 — œuvres ↔ penseurs ([`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.2 — 11/12 faits)
 
 **Fait le 25-11 (11/12)** : `D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/`
-(**367 l.**, **19 citations collationnées sur l'imprimé de 1800**, commit `eda589f`) — voir
+(**378 l.**, **19 citations collationnées sur l'imprimé de 1800**, commit `eda589f`) — voir
 [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md).
 ⚠️ **Le motif prévu (« sources secondaires assumées ») est tombé** : l'originale allemande est
 librement collationnable (Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, CC-PD-M, 516 p.). Couverture
