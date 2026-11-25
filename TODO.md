@@ -24,6 +24,18 @@
 couverture œuvre ↔ penseur **96/168 (57 %)** — dont les **3 faux positifs** déjà connus (couverture réelle
 **93/168 (55 %)**) ; **93** œuvres ; **104** concepts.
 > **Suite** : série S1, **2 œuvres restantes** — `Schelling` (allemand), `Parmenide` (fragments grecs), à traiter par sources secondaires assumées.
+> Dernière mise à jour : **2026-11-24 (docs)** — **`AGENTS.md` allégé : le journal est sorti vers `JOURNAL.md`.**
+> Le fichier pesait 73 605 o pour un budget d'injection de 65 536 o : 11,5 % étaient tronqués à
+> chaque tour, à cause des 13 blocs « ▶ Reprise » empilés depuis le 06-11. `AGENTS.md` est ramené
+> à **10 742 o / 162 l.** (règles, ordre de lecture, commandes, conventions, pièges connus, état
+> actuel) ; les 13 blocs, l'archive du 28-10 et les sections de septembre sont repris **mot pour
+> mot** dans [`JOURNAL.md`](./JOURNAL.md) (65 455 o, 743 lignes vérifiées présentes). Aucun fait
+> modifié sur le fond.
+> **Les compteurs de ce bloc sont périmés** (mesurés avant le commit Bodin de la même journée) : **425 fichiers /
+> 7 756 liens**, couverture **96/168 (57 %)** — dont 3 faux positifs, réelle **93/168 (55 %)** —
+> **93** œuvres. Détail : [PLAN](./PLAN) §32. Même défaut encore ouvert : ce `TODO.md` empile les
+> blocs « Dernière mise à jour » ; la cure (registre court + historique vers `JOURNAL.md`) reste à
+> faire.
 > Dernière mise à jour : **2026-11-18** — **Hannah Arendt : citation de *La Vie de l'esprit* collationnée ; notice de l'œuvre corrigée.**
 > La citation virale « The sad truth of the matter… » a été collationnée mot à mot sur l'édition
 > en un volume de *The Life of the Mind* (Harcourt Brace Jovanovich) : **chap. III (« What Makes Us

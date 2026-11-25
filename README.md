@@ -73,8 +73,10 @@ Chaque dossier peut contenir :
 
 | Fichier | Rôle |
 |---|---|
+| [AGENTS](./AGENTS) | **Règles, conventions et état actuel** — à lire avant d'écrire (fichier court, non daté). |
 | [PLAN](./PLAN) | **Entrée. Quoi faire maintenant**, dans quel ordre, critères de sortie, pièges. |
 | [TODO](./TODO) | Source de vérité de l'avancement : phases 0→7, métriques, historique des commits. |
+| [JOURNAL](./JOURNAL) | Journal des sessions passées et archives de septembre (daté : chiffres historiques). |
 | [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE) | Modèle de fiche penseur + taxonomie des 4 relations (Filiation · Influence · Opposition · Continuité). |
 | [D_Oeuvres/_TEMPLATE](./D_Oeuvres/_TEMPLATE) | Modèle de fiche œuvre — à suivre à la lettre. |
 | [`scripts/verify_links.py`](./scripts/verify_links.py) | Gate avant tout commit. `--bidirectional <dossier>` vérifie les retours des hubs. |

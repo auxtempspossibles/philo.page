@@ -989,11 +989,23 @@ du procès romain).
    collationnées** sur l'édition Gentile, Laterza, 1925) — voir §26. Couverture **54 % → 56 %**
    (95/168) dont **3 faux positifs** (Cues, Ficin et Parménide ne sont comptés que parce que la
    fiche d'œuvre les mentionne) : la couverture réelle est **92/168 (55 %)**.
-   *Reste : **3 œuvres** pour boucler S1 — `Jean_Bodin` (fr), puis `Schelling` (allemand) et
-   `Parmenide` (fragments grecs) à traiter par sources secondaires assumées.*
+   **Fait le 24-11 (10/12)** : `D_Oeuvres/Jean_Bodin/Jean_Bodin.md` (*Les Six Livres de la
+   République*, **1re édition française, Paris, Jacques du Puys, 1576**, **161 l.**, **12 citations
+   collationnées mot à mot sur l'image** de l'exemplaire BnF Gallica `btv1b86268103`) — voir §30.
+   Au passage : la définition de la souveraineté est **livre I, ch. IX, f. 125** et non « I, 1 »
+   (corrigée dans la fiche de l'auteur). Couverture **95/168 → 96/168 (57 %)**, dont les 3 mêmes
+   faux positifs : réelle **93/168 (55 %)** ; **93** fiches d'œuvre ; **72** penseurs sans œuvre.
+   *Reste : **2 œuvres** pour boucler S1 — `Schelling` (allemand) et `Parmenide` (fragments
+   grecs), à traiter par sources secondaires assumées (le texte primaire n'est pas librement
+   atteignable en collation mot à mot).*
 3. **Creusements restants** : le filtre dur (≤ 92 l., sans `Postérité`, inchangée depuis
    septembre) ne laisse que `Malebranche` (87), `Nicolas_de_Cues` (92), `Robert_Owen` (88),
    `Xenophon` (86) — à confirmer par `git log -1` avant d'écrire.
+   **Recoupé le 24-11** (remesure `wc -l` + `git log -1`) : `Malebranche` **86 l.**, dernière
+   modif **2026-09-13** ; `Xenophon` **85 l.**, **2026-09-15** — les deux seules vraiment
+   inchangées depuis septembre, donc **les vraies candidates**. `Robert_Owen` 88 l. (**11-05**) et
+   `Nicolas_de_Cues` 91 l. (**11-16**) ont bougé en novembre : **faux positifs du filtre**, à ne
+   reprendre qu'avec une raison de fond, pas au seul compteur de lignes.
 4. **Hétérogénéité de gabarit** : 86 fiches sans `## Postérité` (les deux lignées n'avaient
    pas le même gabarit). Ce n'est **pas** une dette de profondeur ; décision à prendre —
    normaliser (coût élevé, gain faible) ou documenter comme assumé.
@@ -1634,3 +1646,38 @@ compte ne gèle pas les dépôts privés pour les runners self-hosted.
 
 **À faire une fois le compte réglé** : décider s'on garde le self-hosted (gratuit, mais dépendant
 de l'allumage du Zotac) ou si on revient à `ubuntu-latest` (minutes, mais plus standard).
+## 32. SESSION 2026-11-24 (docs) — `AGENTS.md` sous le budget d'injection : journal sorti vers `JOURNAL.md`
+
+**Le constat.** `AGENTS.md` pesait **73 605 octets** alors que le budget d'injection du contexte
+est de **65 536 octets** : **8 462 o (11,5 %) étaient tronqués à chaque tour**, en pleine archive
+de septembre. La cause était cumulative : depuis le 2026-11-06, chaque session ajoutait son bloc
+« ▶ Reprise » en tête du fichier — **13 blocs** et une archive périmée. Le fichier avait cessé
+d'être ce qu'un `AGENTS.md` doit être (des règles stables) pour devenir un journal.
+
+**Ce qui a été fait.** Séparation en deux fichiers, **sans perte de contenu** :
+- `AGENTS.md` (**73 605 → 10 742 o**, 893 → 162 l.) ne garde que le **stable** : ce qu'est le dépôt,
+  l'ordre de lecture, les commandes et la porte de qualité, les **8 règles**, les conventions de
+  fiche et de commit, la cadence de batches, les **pièges connus** (une ligne chacun, détail
+  renvoyé à `VERIFICATION.md`), et un **état actuel mesuré** avec la file immédiate.
+- `JOURNAL.md` (nouveau, **65 455 o**, 789 l.) reprend **mot pour mot** les 13 blocs de reprise,
+  l'archive du 28-10 et les quatre sections de septembre (743 lignes vérifiées présentes, 0
+  manquante), avec un sommaire daté en tête et un avertissement : les chiffres y sont **datés**.
+- Convention inscrite dans `AGENTS.md` : une session se consigne dans `PLAN.md` (§ daté),
+  `TODO.md` (registre) et `JOURNAL.md` (récit, en tête) ; `AGENTS.md` ne s'édite que si une
+  **règle**, une **convention** ou l'**état actuel** change.
+
+**Vérifications.** Porte de qualité relancée : **PORTE OUVERTE** ; `verify_links` **424 fichiers /
+7 725 liens / 0 cassé / 0 fuite** ; `--bidirectional` **OK** ; `depth_metrics` **0** ;
+`citation_check` **0/0** ; `artifact_check` **0** ; `build_index --check` à jour (**701 l.**) ;
+couverture **95/168 (56 %)**. Les scripts ne lisent que les racines du coffre + `INDEX.md` : ni
+`AGENTS.md` ni `JOURNAL.md` n'entrent dans les garde-fous, l'`INDEX` reste inchangé. `README.md`
+gagne les deux lignes manquantes de sa table « Reprendre le travail ».
+
+**Reste ouvert (même défaut, non traité ici).** `TODO.md` (87 322 o) empile les mêmes blocs
+« Dernière mise à jour » : il n'est **pas injecté**, donc non bloquant, mais la même cure
+(registre court + historique vers `JOURNAL.md`) reste à faire quand on voudra l'alléger.
+
+**Note de fusion (2026-11-24).** Cette session docs et la session Bodin (§30) ont travaillé
+**en parallèle** le même jour ; en rebasant le commit docs sur `main`, sa section §30 est
+**re-numérotée §32** pour ne pas entrer en collision avec le §30 de Bodin ni décaler le §31
+(CI self-hosted). Numérotation définitive de la journée : **§30 Bodin, §31 CI, §32 docs**.
