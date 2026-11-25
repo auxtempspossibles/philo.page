@@ -4,8 +4,11 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-11-25, 03h20** (porte relancée sur `57cb994`) — ne dater ce fichier qu'ainsi,
-> avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un chiffre d'un doc).
+> Mesuré sur disque : **2026-11-25, 03h20**, porte relancée sur `eda589f` — **dernier commit de
+> *contenu***. Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
+> se rapporte à l'état mesuré, pas au sommet de `main`** (sinon chaque commit docs la périmerait).
+> Ne dater ce fichier qu'ainsi, avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un
+> chiffre d'un doc).
 
 ## Porte de qualité
 
