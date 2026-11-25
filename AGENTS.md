@@ -138,6 +138,10 @@ wc -l <fiche>                                        # taille d'une fiche
   `JOURNAL.md` (en tête) pour le récit. `AGENTS.md` ne s'édite que si une **règle**, une
   **convention** ou un **trou assumé** change — jamais pour l'état du jour, jamais pour un bloc
   de reprise.
+- **Dater une page d'état par le dernier commit de *contenu*** (précisé 2026-11-25) : si
+  `NOW.md` se datait du sommet de `main`, chaque commit docs périmerait la page chargée de le
+  consigner — régression sans fin. `NOW.md` indique donc le commit de contenu mesuré et **nomme**
+  les commits docs postérieurs qui ne changent aucun compteur.
 - **Deux sessions le même jour** : les deux fichiers `PLAN/NN_*.md` coexistent ; au rebasage,
   celui qui arrive second **ne re-numérote pas** l'autre — il prend le numéro suivant. Consigner
   la collision dans la section, pas dans un commit de docs.
