@@ -45,7 +45,7 @@
 ### ▶ Reprise — 2026-11-25 (16ᵉ session — fiche d'œuvre *Système de l'idéalisme transcendantal*, Schelling)
 
 - **Ce qui a été fait** : `D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/`
-  (**342 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G. Cotta, 1800** —
+  (**367 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G. Cotta, 1800** —
   **19 citations collationnées mot à mot sur l'imprimé**, chaque folio lu sur l'image. Série S1 :
   **11ᵉ œuvre sur 12**. Commit **`eda589f`** (poussé) ; détail de session :
   [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md).
@@ -57,16 +57,22 @@
   faisabilité vieux de six semaines est une **hypothèque**, pas un fait. La règle 6 (« tout chiffre
   se remesure ») doit se lire : **tout énoncé d'un doc se remesure**, y compris un diagnostic.
 - **Le mapping des folios, cette fois, a été établi puis vérifié** : `page imprimée = fichier − 21`,
-  contrôlé sur **29 feuillets lus sur l'image**, dont les six titres de section (f. 1, 24, 63, 80,
-  322, 445, 452), la note finale (f. 479) et la dernière page (f. 485). La table automatique
-  `page_numbers.json` (483 folios) était d'accord — elle n'a servi qu'à viser juste.
-- **Deux pièges nouveaux, à réutiliser** : (1) **un folio manquant à la numérisation** — le f. 462
-  saute (…_0482 = f. 461, …_0483 = f. 463) ; aucune citation n'en dépend, et le trou est écrit dans
-  la fiche pour qu'on ne le « retrouve » jamais. (2) **l'OCR Google de Fraktur aveugle sur la
-  graphie** : `Willen` pour `Wissen`, ⟨ß⟩ et ⟨ſs⟩ indiscernables à 1 800 px — les points qui portent
-  le sens (*transscendentale* avec **tréma** au f. 475 ; *mus* pour *muss*, f. 444 et 484, fautes
-  d'impression recopiées ; *intellectuell*, non *intellektuell*, f. 51) n'ont été tranchés qu'après
-  rogage en **résolution native** (2 500 px).
+  contrôlé sur vingt pages de corps dont le folio est **imprimé**, plus les ouvertures de section
+  (f. 24, 445, 452, 479 — **sans folio imprimé** : déduites de l'offset). La table automatique
+  `page_numbers.json` était d'accord — elle n'a servi qu'à viser juste, jamais de preuve.
+- **L'OCR Google de Fraktur aveugle sur la graphie** : `Willen` pour `Wissen`, ⟨ß⟩ et ⟨ſs⟩
+  indiscernables à 1 800 px. Les points qui portent le sens (*transscendentale* au f. 475 ;
+  *intellectuell* et non *intellektuell* au f. 51) n'ont été tranchés qu'après rogage en
+  **résolution native** (2 500 px).
+- **Vérification du lot, après coup — trois erreurs à moi, corrigées** (voir
+  [`PLAN/33`](./PLAN/33_oeuvre_Schelling_System.md) §33.9). (1) J'avais annoncé « le f. 462 manque à
+  la numérisation » : **faux**, c'était l'écart entre l'index **0-based** de `page_numbers.json` et
+  les noms de fichiers **1-based** — la page existe, et neuf lectures de folios répartis dans le
+  volume donnent un décalage **constant (jp2 − 21)**. (2) J'avais écrit que les f. 444 et 484
+  portaient *mus* pour *muss*, « faute du compositeur » : **faux**, elles portent « muſs » — un mot
+  de trois lettres lu à 1 800 px fabrique une faute. (3) J'avais confondu les **n° d'items** (1., 2.)
+  avec les **§** du f. 1. Les trois sont corrigés dans la fiche, et les pièges correspondants
+  réécrits dans `VERIFICATION.md` — **un piège faux est plus nocif qu'aucun piège**.
 - **L'appareil d'édition comme source d'erreur** : la littérature cite les *Sämmtliche Werke*, pas
   l'originale. Vérifié **sur un seul point** — la table de folios du Bd. 3 (Cotta 1858, IA
   `11916770`) donne **627** à la page du double *organon*/*document*, ce qui reproduit la citation
@@ -89,7 +95,7 @@
   recalculée) et son ordre de lecture aligné sur `NOW → AGENTS → PLAN`. Surtout : l'expression
   « **3 faux positifs** », reprise dans quatre docs, n'était que le solde de la fiche Bruno —
   `scripts/coverage_authors.py` mesure le vrai écart : **12** penseurs comptés sur simple mention,
-  **85/168 (51 %)** au sens strict. Anselme et Engels en sont exclus (co-auteurs **déclarés**) :
+  **85/168 (50 %)** au sens strict. Anselme et Engels en sont exclus (co-auteurs **déclarés**) :
   la déclaration d'auteur fait foi, pas le titre de la fiche. Second instrument ajouté :
   `scripts/ia_page.py` (une page d'un imprimé d'Internet Archive par requêtes `Range`) — la voie
   qui a rendu Schelling collationnable, éprouvée sur `bub_gb_pNcAAAAAcAAJ_2` p. 0040 → f. 19.

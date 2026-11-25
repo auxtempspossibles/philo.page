@@ -45,7 +45,7 @@
 
 ## Citations marquantes
 > « L'art est le seul véritable et éternel **organon en même temps que document** de la philosophie. » — [[D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling|*Système de l'idéalisme transcendantal*]], livre VI, f. 475 de l'édition de 1800 (**collationnée**, 2026-11-25) ; la formule abrégée « l'art est l'organe de la philosophie » en est un résumé, elle perd le *document*.
-> « La nature est l'esprit visible, l'esprit est la nature invisible. » — *Mon système en propositions* ⚠️ *(attribuée ; **aucune occurrence de ce type n'a été trouvée dans le* Système *de 1800 collationné le 2026-11-25** — ne pas la charger sur ce livre)*
+> « La nature est l'esprit visible, l'esprit est la nature invisible. » — *Mon système en propositions* ⚠️ *(**attribuée, source non localisée** : cherchée sans succès le 2026-11-25 dans l'OCR du* Système *de 1800 et dans trois numérisations de la conférence de 1807 sur les arts plastiques — échecs d'OCR de Fraktur, donc pas des preuves d'absence ; **ne pas** la charger sur le* Système *de 1800)*
 > « Le monde est le miroir de l'absolu. » — *Exposition de mon système* ⚠️ *(attribuée, non collationnée)*
 > « Le mal est la condition de la liberté. » — *Recherches sur l'essence de la liberté humaine* ⚠️ *(reformulée, non collationnée sur l'imprimé de 1809)*
 

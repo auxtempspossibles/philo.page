@@ -4,7 +4,7 @@
 > [`PLAN.md`](../PLAN.md). Commit de contenu : **`eda589f`**.
 
 **Ce qui a été fait.** Série **S1, 11ᵉ œuvre sur 12** : `D_Oeuvres/System_des_transzendentalen_
-Idealismus_Schelling/` (**342 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G.
+Idealismus_Schelling/` (**367 l.**), *System des transcendentalen Idealismus*, **Tübingen, J. G.
 Cotta, 1800**. Schelling était le premier des deux derniers candidats de S1 (rang 26-60, 6 liens
 entrants mesurés le 05-11, `PLAN/18_dette_de_fusion.md` §18.5.2).
 
@@ -33,17 +33,19 @@ en arabes **1-485**, plus un feuillet de *Druckfehler*. **Page imprimée = fichi
 - la table automatique `page_numbers.json` (483 folios arabes) était **cohérente avec ce décalage**,
   ce qui n'a servi que de présomption pour viser juste — jamais de source de citation.
 
-**Deux pièges rencontrés, consignés dans la fiche :**
+**Deux pièges rencontrés — dont un que la vérification du lot a démenti :**
 
-1. **Le f. 462 manque à la numérisation** : la séquence passe de `…_0482.jp2` (f. 461) à
-   `…_0483.jp2` (**f. 463**). La formule du génie est sur le f. 463 (lu sur l'image), donc aucune
-   citation n'est affectée — mais le trou est écrit, pour qu'on ne « retrouve » pas ce folio.
+1. ~~**Le f. 462 manque à la numérisation**~~ — **FAUX, corrigé le 2026-11-25** (voir §33.9). Le
+   f. 462 **existe** (`…_0483.jp2`) : j'avais comparé l'**index 0-based** de `page_numbers.json`
+   avec des **noms de fichiers 1-based**, ce qui fabrique une page manquante. La fiche et les docs
+   portaient le « trou » ; il est retiré.
 2. **L'OCR de Fraktur n'est pas un texte** : l'objet lit systématiquement `Willen` pour `Wissen`
    et rend méconnaissable la distinction ⟨ß⟩ / ⟨ſs⟩. Il a servi à **localiser**. Les points de
-   graphie qui portent le sens (*transscendentale* avec **tréma** au f. 475 ; *mus* pour *muss* aux
-   f. 444 et 484, fautes d'impression **recopiées telles quelles** ; *intellectuell* et non
+   graphie qui portent le sens (*transscendentale* au f. 475 ; *intellectuell* et non
    *intellektuell* au f. 51) ont été tranchés sur des **rogages en résolution native** (2 500 px),
-   l'échelle de 1 800 px used for reading étant insuffisante.
+   l'échelle de 1 800 px étant insuffisante pour lire. ⚠️ C'est **précisément** là que la
+   vérification du lot a trouvé la faute suivante (§33.9) : j'avais écrit que les f. 444 et 484
+   portaient *mus* pour *muss*, « faute du compositeur » — les deux pages portent « muſs ».
 
 ## 33.3 Correspondance d'éditions (la précaution utile)
 
@@ -121,7 +123,7 @@ sont tombées :
    sépare les deux sens, sur le même critère que les gardes-fous : un penseur n'est couvert **au
    sens strict** que si une fiche d'œuvre le **déclare dans son champ `Auteur :`** (défaut : la
    ligne d'en-tête « la fiche de l'auteur vit dans… », qui couvre les deux fiches sans champ).
-   **Mesure : 97/168 liés · 85/168 (51 %) auteurs déclarés · 12 comptés sur mention** — dont, outre
+   **Mesure : 97/168 liés · 85/168 (50 %) auteurs déclarés · 12 comptés sur mention** — dont, outre
    les trois connus, **Fourier, Proudhon, Owen, Renouvier, Peirce, Rorty, Arendt, Newton, Thalès**.
    Anselme et **Engels** en sont **exclus** : ils sont **déclarés co-auteurs** par les fiches qui
    les lient — la déclaration fait foi, pas le titre de la fiche.
@@ -154,5 +156,36 @@ par `Range: bytes=0-0`), et ffmpeg ne décode pas JP2 — d'où `sips`.
    ait retiré ou fait réimprimer le *System* ; la fiche dit « à contrôler » au lieu de répéter une
    affirmation non sourcée.
 3. **Creusements** (§18.5.3) : `Malebranche` (86 l., git 09-13) et `Xenophon` (85 l., git 09-15).
-4. **Cure `TODO.md`** : 92 798 o à la mesure d'hier, blocs « Dernière mise à jour » empilés —
-   non bloquant (non injecté).
+4. **Cure `TODO.md`** : ~100 Ko, blocs « Dernière mise à jour » empilés — non bloquant (non
+   injecté). Mesurer avant d'écrire le chiffre : il a grossi deux fois dans la même journée.
+
+## 33.9 Vérification du lot (même session, après coup)
+
+Relu et re-mesuré après le commit, à la demande. **Quatre défauts trouvés — dont trois que j'avais
+introduits en croyant collationner**, et un qui touchait deux instruments :
+
+1. **« Le f. 462 manque à la numérisation » : FAUX.** Le f. 462 est là (`…_0483.jp2`). J'avais
+   comparé l'**index 0-based** (`page_numbers.json`) avec des **noms de fichiers 1-based**.
+   Vérifié depuis par neuf lectures de folios imprimés répartis dans le volume (jp2 25 → f. 4,
+   41 → 20, 100 → 79, 200 → 179, 300 → 279, 400 → 379, 484 → 463, 496 → 475, 506 → 485) : décalage
+   **constant, jp2 − 21**, aucun trou. Corrigé dans la fiche (piège + pied), ici, dans `JOURNAL`,
+   `TODO` et `VERIFICATION.md`.
+2. **« L'imprimé porte *mus* pour *muss* (faute du compositeur) » : FAUX.** Les f. 444 et 484
+   portent **« muſs »**, vérifié mot à mot en natif. J'avais inventé une faute d'impression en
+   lisant un mot de trois lettres à 1 800 px. Les deux transcriptions et la note sont corrigées.
+3. **Numéros de § confondus** : « §2, f. 1 » n'existe pas — les « 1. » et « 2. » du f. 1 sont des
+   paragraphes **à l'intérieur du §1**. Corrigé en « §1, n° 1 » et « §1, n° 2 » ; et le passage du
+   f. 19, que j'avais appelé « section A », est le **dernier paragraphe de la section dont le titre
+   est au f. 18** (« Vereinigungs-Punkt… »), le §4 commençant sur la même page.
+4. **Un folio lu de travers** — le **ʒ frakturiste** du f. 36 (A = A) se lit « 56 », et l'OCR
+   l'écrit ainsi : un folio qui contredit une loi de décalage constante est un **chiffre mal lu**
+   avant d'être une anomalie de pagination. Consigné dans la fiche.
+5. **Deux compteurs faux dans la documentation** : `coverage_authors.py` arrondissait (58 %) là où
+   `coverage_report.py` tronque (57 %) — deux instruments qui divergent d'un point sur la même
+   mesure ; alignés sur la troncature, ce qui fait passer le chiffre strict de 51 % à **50 %**
+   (85/168), corrigé dans les **huit** docs qui le portaient. Et `PLAN/` compte **34** fichiers de
+   section (la §0 + §1→§33), non 33.
+
+**Ce que ça laisse** : la fiche est vérifiée sur ses citations (19/19, folio lu sur l'image), et ses
+notes de méthode sont désormais **datées quand elles corrigent une erreur** — c'est le seul moyen
+qu'un repreneur sache qu'un « piège » a été faux.

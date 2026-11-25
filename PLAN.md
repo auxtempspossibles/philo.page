@@ -3,7 +3,7 @@
 > **Comment lire le plan du coffre (depuis 2026-11-24, lecture par section).**
 > - [`NOW.md`](./NOW.md) — l'**état mesuré du jour** : chiffres de la porte, file immédiate. **C'est ici qu'on reprend.**
 > - `PLAN.md` (ce fichier) — la **file vivante** uniquement. Il ne contient plus de journal de session.
-> - [`PLAN/`](./PLAN/README.md) — les **33 sections** de l'ancien plan, une par fichier, **inchangées**.
+> - [`PLAN/`](./PLAN/README.md) — les **34 fichiers de section** (la §0 — état d'octobre, périmé — et les §1→§33), une par fichier, **inchangées**.
 >   À lire **uniquement sur demande nominative** (« relis PLAN/18 »), jamais au démarrage.
 > - [`JOURNAL.md`](./JOURNAL.md) — le récit des sessions, en tête = la plus récente.
 > - [`TODO.md`](./TODO.md) — le registre d'avancement et son historique.
@@ -19,12 +19,12 @@
 ### Série S1 — œuvres ↔ penseurs ([`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.2 — 11/12 faits)
 
 **Fait le 25-11 (11/12)** : `D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/`
-(**342 l.**, **19 citations collationnées sur l'imprimé de 1800**, commit `eda589f`) — voir
+(**367 l.**, **19 citations collationnées sur l'imprimé de 1800**, commit `eda589f`) — voir
 [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md).
 ⚠️ **Le motif prévu (« sources secondaires assumées ») est tombé** : l'originale allemande est
 librement collationnable (Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, CC-PD-M, 516 p.). Couverture
 **96/168 → 97/168 (57 %)** au compteur de la porte — qui compte aussi les **mentions** :
-au sens strict (**auteur déclaré**), la couverture est **85/168 (51 %)**, soit **12** penseurs
+au sens strict (**auteur déclaré**), la couverture est **85/168 (50 %)**, soit **12** penseurs
 comptés à tort, dont Parménide. Mesure : `python3 scripts/coverage_authors.py`. **94** fiches
 d'œuvre ; **71** penseurs sans œuvre.
 

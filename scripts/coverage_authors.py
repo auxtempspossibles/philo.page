@@ -128,8 +128,12 @@ def main():
     print("COUVERTURE ŒUVRE ↔ PENSEUR — deux compteurs")
     print("=" * 66)
     print(f"  Penseurs du coffre ................ {total}")
-    print(f"  Porté par coverage_report.py ...... {len(linked)} ({100*len(linked)/total:.0f} %)  « lié par ≥ 1 fiche d'œuvre »")
-    print(f"  Au sens strict (déclaré auteur) ... {strict} ({100*strict/total:.0f} %)  « auteur d'une fiche d'œuvre »")
+    # même convention que coverage_report.py : division ENTIÈRE (57 %, pas 58 %) — deux instruments
+    # qui divergent d'un point sur la même mesure sont exactement le défaut que ce script traque.
+    print(f"  Porté par coverage_report.py ...... {len(linked)} "
+          f"({100 * len(linked) // max(1, total)} %)  « lié par ≥ 1 fiche d'œuvre »")
+    print(f"  Au sens strict (déclaré auteur) ... {strict} "
+          f"({100 * strict // max(1, total)} %)  « auteur d'une fiche d'œuvre »")
     print(f"  Écart — comptés sur simple mention  {len(false_pos)}")
     for f in false_pos:
         cards = sorted(c.split("/")[1] for c, s in by_card.items() if f in s)

@@ -33,7 +33,7 @@ logiciel : les livrables sont des fiches Markdown **reliées entre elles** et **
 | 1 | [`NOW.md`](./NOW.md) | **État mesuré du jour** : porte, chiffres, file immédiate, dernier lot (~4 Ko) | **toujours, d'abord** |
 | 2 | `AGENTS.md` (ce fichier) | Règles stables, commandes, conventions, pièges | toujours, une fois |
 | 3 | [`PLAN.md`](./PLAN.md) | **File vivante** seule : quoi faire, dans quel ordre, critères de sortie | quand on choisit un lot |
-| 4 | [`PLAN/`](./PLAN/README.md) | Les **32 sections** du plan, une par fichier (blockers clos, sessions, dettes) | **uniquement sur demande nominative** (« relis PLAN/18 ») |
+| 4 | [`PLAN/`](./PLAN/README.md) | Les **34 fichiers de section** (§0 → §33) du plan, un par fichier (blockers clos, sessions, dettes) | **uniquement sur demande nominative** (« relis PLAN/18 ») |
 | 5 | [`JOURNAL.md`](./JOURNAL.md) | Récit des sessions, en tête = la plus récente (chiffres **datés**) | quand on raconte une session |
 | 6 | [`TODO.md`](./TODO.md) | Registre d'avancement, historique détaillé, hashes de commit | pour retrouver un hash |
 | 7 | [`VERIFICATION.md`](./VERIFICATION.md) | Sourcer, chercher en ligne, accessibilité réelle, pièges détaillés | avant d'écrire du factuel |
@@ -170,7 +170,7 @@ L'orchestration tourne en **batches** plutôt qu'en continu : un **worktree jeta
 - **Faux positifs de couverture** : une fiche d'œuvre qui *mentionne* un penseur impose une
   réciproque (garde-fou `--bidirectional`) **et le fait compter comme « ayant une œuvre »** par
   `coverage_report.py`. Le compteur de la porte est donc un compteur de **maillage**, pas
-  d'œuvres fichées : mesuré le 2026-11-25, **97/168 liés** mais seulement **85/168 (51 %)** dont
+  d'œuvres fichées : mesuré le 2026-11-25, **97/168 liés** mais seulement **85/168 (50 %)** dont
   l'œuvre est **déclarée auteur** — 12 penseurs sont comptés sur simple mention. **Lancer
   `scripts/coverage_authors.py` avant d'annoncer une couverture**, et ne jamais écrire un chiffre
   de « faux positifs » sans l'avoir mesuré (les docs portaient « 3 », qui n'était que le solde de

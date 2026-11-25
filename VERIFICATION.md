@@ -225,19 +225,27 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   folios. ⚠️ **La table automatique (`_page_numbers.json`) peut être parfaitement cohérente et ne
   rien garantir** : elle est produite par le même OCR que le texte. Elle sert à **viser juste**,
   jamais à citer.
-- **Une numérisation peut avoir un trou** (2026-11-25). Sur le même exemplaire, **le folio 462
-  manque** : la séquence passe de `…_0482.jp2` (f. 461) à `…_0483.jp2` (**f. 463**). Sans lecture
-  des folios sur l'image, le décalage continu aurait fait croire à une simple faute de
-  transcription au folio **462** — et l'on aurait cité une page qui n'existe pas dans cet
-  exemplaire. **Règle** : vérifier la **continuité de la séquence** (le fichier N doit porter le
-  folio N−offset, sans saut), et **écrire le trou dans la fiche** pour que le repreneur ne le
-  « retrouve » pas.
+- **L'index 0-based et les noms de fichiers 1-based fabriquent une page manquante qui existe**
+  (2026-11-25 — erreur réellement commise, puis corrigée). Sur le même exemplaire,
+  `page_numbers.json` numérote les feuillets **à partir de 0** alors que les fichiers s'appellent
+  `<id>_0001.jp2`, `…_0002.jp2`… : `…_0483.jp2` est le feuillet **462**, non 463. En comparant un
+  **indice** avec des **noms de fichiers**, j'ai conclu que « le folio 462 manquait à la
+  numérisation » — et je l'ai écrit dans la fiche, `JOURNAL`, `TODO`, `PLAN/33` et ce fichier avant
+  de m'en apercevoir. **Le f. 462 existe** (lu sur l'image). **Règle** : ne jamais comparer un indice
+  à un nom de fichier ; **lire le folio imprimé** sur des pages réparties dans le volume et vérifier
+  que le décalage est **constant** — ici jp2 25 → f. 4, 41 → 20, 100 → 79, 200 → 179, 300 → 279,
+  400 → 379, 484 → 463, 496 → 475, 506 → 485. Neuf points de mesure valent mieux qu'un raisonnement.
 - **L'OCR d'un caractère gothique n'est pas un texte — et n'est pas non plus une preuve de
   graphie** (2026-11-25). L'OCR Google du *System* rend systématiquement `Willen` pour
   `Wissen`, et **confond ⟨ß⟩ et ⟨ſs⟩** à la résolution de lecture (1 800 px de large) : une
   distinction comme *transscendentale* (avec tréma, f. 475) vs *transcendantale* y est invisible.
-  Une faute d'impression (*mus* pour *muss*, f. 444 et 484) ne peut donc pas être distinguée
-  d'une faute d'OCR **sans montee en résolution**. **Recette** : rogner la **ligne** visée à
+  Une faute d'impression ne peut donc pas être distinguée d'une faute d'OCR **sans montée en
+  résolution** — et c'est l'erreur réellement commise le 2026-11-25 : j'ai écrit que le *System*
+  portait *mus* pour *muss* aux f. 444 et 484 (« faute du compositeur, recopiée telle quelle »),
+  alors que **les deux pages portent « muſs »**, vérifié mot à mot en natif. Sur un mot de trois
+  lettres, **la basse résolution invente une faute** : n'écrire un jugement de graphie qu'après
+  avoir rogné **le mot**, en natif, sur **chaque** occurrence.
+  **Recette** : rogner la **ligne** visée à
   partir des coordonnées `<WORD coords=…>` du `_djvu.xml`, sur l'image **native** (2 500 px,
   échelle 6-7×). Les coordonnées sont en **origine bas-gauche** (DjVu) : le haut d'une ligne est
   le **y maximal**, et l'ordonnée ffmpeg est `H − y_top`.
@@ -375,7 +383,9 @@ curl -O 'https://archive.org/download/<id>/<id>_djvu.xml' && ffmpeg -i page.png 
 ```
 
 **Trois vérifications à faire avant d'écrire une citation** : (a) le **folio lu sur l'image** ;
-(b) la **continuité de la séquence** (un folio peut manquer : ici f. 462) ; (c) la **graphie** sur
+(b) le **décalage, sur trois pages au moins** (lire le folio imprimé en début, au milieu et en fin de
+volume : l'index 0-based d'Internet Archive et les noms de fichiers 1-based décalent d'un cran et
+fabriquent une page manquante — piège du 2026-11-25) ; (c) la **graphie** sur
 une image en résolution native si le point porte le sens (ß/ſs, trémas, fautes du compositeur).
 
 
@@ -401,7 +411,7 @@ instrument, **`scripts/coverage_authors.py`**, sépare les deux sens (mesure du 
 | Compteur | Valeur | Sens |
 |---|---|---|
 | `coverage_report.py` (porte, `[INFO]`) | **97 / 168 (57 %)** | lié par **au moins une** fiche d'œuvre |
-| `coverage_authors.py` (sens strict) | **85 / 168 (51 %)** | **déclaré auteur** d'au moins une fiche d'œuvre |
+| `coverage_authors.py` (sens strict) | **85 / 168 (50 %)** | **déclaré auteur** d'au moins une fiche d'œuvre |
 | Écart | **12** | comptés sur **simple mention** |
 
 Les 12 : Charles Fourier, Proudhon, Robert Owen (liés par *Nouveau Christianisme*), Renouvier,

@@ -81,7 +81,7 @@ Chaque dossier peut contenir :
 | **[NOW](./NOW)** | **Entrée. État mesuré du jour** : porte, chiffres, file immédiate, dernier lot (~4 Ko). |
 | [AGENTS](./AGENTS) | **Règles, commandes, conventions, pièges** — ce qui **ne change pas** d'une session à l'autre. **Jamais l'état du jour.** |
 | [PLAN](./PLAN) | La **file vivante seule** (quoi faire, dans quel ordre). **Une session n'y ajoute jamais une §** : elle écrit `PLAN/NN_<sujet>.md`. |
-| [`PLAN/`](./PLAN/README.md) | Les **33 sections** d'archives, une par fichier — à lire **sur demande nominative** seulement. |
+| [`PLAN/`](./PLAN/README.md) | Les **34 fichiers de section** (§0 → §33) d'archives, une par fichier — à lire **sur demande nominative** seulement. |
 | [TODO](./TODO) | Registre d'avancement : blocs « Dernière mise à jour » datés, métriques, **hashes de commit**. |
 | [JOURNAL](./JOURNAL) | Récit des sessions, le plus récent en tête (daté : chiffres **historiques**). |
 | [VERIFICATION](./VERIFICATION) | Sourcer, chercher en ligne, **accessibilité réelle mesurée des corpus**, pièges de collation. |
@@ -149,7 +149,7 @@ python3 scripts/quality_gate.py    # « PORTE OUVERTE » (code 0) — rejoue tou
 | `citation_check.py` : 0 erreur, 0 avertissement | ✅ **0 / 0** — chaque citation porte sa source ou la mention « (paraphrase) » |
 | `artifact_check.py` : 0 artefact | ✅ **0** (fragments CJK/Cyrillique, jointures `mot.mot`, gras, tables, tics) |
 | `build_index.py --check` | ✅ `INDEX.md` à jour — **703 lignes**, **généré** par `scripts/build_index.py` |
-| Couverture œuvre ↔ penseur | **97 / 168 (57 %)** — 71 penseurs sans œuvre liée. ⚠️ **Deux sens à ne pas confondre** (`scripts/coverage_authors.py`) : le compteur de la porte compte tout penseur **lié** par une fiche d'œuvre, y compris sur **simple mention** — **12** sont dans ce cas (Ficin, Nicolas de Cues, **Parménide**, Fourier, Proudhon, Owen, Renouvier, Peirce, Rorty, Arendt, Newton, Thalès). **Au sens strict — auteur déclaré — : 85 / 168 (51 %).** ⚠️ Le chiffre de « 3 faux positifs » que portaient les docs n'était que le solde de la fiche Bruno, pas une mesure. |
+| Couverture œuvre ↔ penseur | **97 / 168 (57 %)** — 71 penseurs sans œuvre liée. ⚠️ **Deux sens à ne pas confondre** (`scripts/coverage_authors.py`) : le compteur de la porte compte tout penseur **lié** par une fiche d'œuvre, y compris sur **simple mention** — **12** sont dans ce cas (Ficin, Nicolas de Cues, **Parménide**, Fourier, Proudhon, Owen, Renouvier, Peirce, Rorty, Arendt, Newton, Thalès). **Au sens strict — auteur déclaré — : 85 / 168 (50 %).** ⚠️ Le chiffre de « 3 faux positifs » que portaient les docs n'était que le solde de la fiche Bruno, pas une mesure. |
 | Œuvres **dont le penseur n'a aucune fiche d'œuvre à son nom** | **94** fiches d'œuvre pour **85** auteurs déclarés (co-auctorités : Encyclopédie, *Le Capital*, *5ᵉ Méditation*) |
 | Couverture concept ↔ œuvre | ✅ **104 / 104 (100 %)** — toutes les notions sont atteintes par une fiche d'œuvre |
 | Forces faibles (≤ 2 liens entrants) | ⚠️ **5** œuvres à 1 ou 2 liens entrants, toutes câblées depuis leur auteur : *De l'esprit des lois*, *Ennéades*, *Le Mythe de Sisyphe*, *Novum Organum*, *Somme de logique* |

@@ -25,12 +25,12 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
 | Penseurs | **152** (143 `C_Philosophes/` + 9 `F_Auteurs_Contemporains/`) |
 | Œuvres | **94** fiches d'œuvre |
 | Concepts | **104** |
-| Couverture œuvre ↔ penseur | **97/168 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/168 (51 %)** ; **71** penseurs sans œuvre liée. Mesure : `python3 scripts/coverage_authors.py` |
+| Couverture œuvre ↔ penseur | **97/168 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/168 (50 %)** ; **71** penseurs sans œuvre liée. Mesure : `python3 scripts/coverage_authors.py` |
 
 ## Où on est rendu
 
 - **16ᵉ session (2026-11-25)** : fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling,
-  **Tübingen, Cotta, 1800**), **342 l.**, **19 citations collationnées sur l'imprimé** — l'édition
+  **Tübingen, Cotta, 1800**), **367 l.**, **19 citations collationnées sur l'imprimé** — l'édition
   originale, domaine public, sur Internet Archive (`bub_gb_pNcAAAAAcAAJ_2`). →
   [`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md) · commit `eda589f`
 - **Résultat de fond de cette session** : le diagnostic de S1 — « Schelling et Parménide : sources
@@ -57,7 +57,7 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
    `Robert_Owen`/`Nicolas_de_Cues` : faux positifs du filtre, touchés en novembre.
 4. **Le compteur de couverture, désormais double** — `coverage_report.py` compte un penseur dès
    qu'une fiche d'œuvre le **lie**, même pour le mentionner : **12** penseurs sont dans ce cas
-   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/168 (51 %)**. Arbitrage
+   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/168 (50 %)**. Arbitrage
    ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/168) ?
 5. **Option** — même cure pour `TODO.md` (100 387 o de blocs empilés ; non injecté, donc non bloquant).
 

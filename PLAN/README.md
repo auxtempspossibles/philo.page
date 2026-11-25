@@ -1,6 +1,9 @@
 # Archives des sections du plan
 
 > Une **section** de l'ancien `PLAN.md` = **un fichier**, numéroté, déplacé sans réécriture.
+> **34 fichiers** : la §0 (l'état d'octobre, périmé) puis les §1→§33. Compté sur disque le
+> 2026-11-25 — `ls PLAN | grep -c "^[0-9]"`. **Ne pas recopier ce nombre sans le remesurer** :
+> chaque session ajoute un fichier.
 > À lire **uniquement sur demande nominative** (une reprise cite `PLAN/30_…`).
 > Le contexte de démarrage se lit dans [`../NOW.md`](../NOW.md) — jamais ici.
 
