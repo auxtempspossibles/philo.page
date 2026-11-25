@@ -52,7 +52,7 @@ l'inscrire dans `AGENTS.md` (une convention, jamais un état).
 - *Manufacturing Consent* : texte non libre + débat Srebrenica/Rwanda que le coffre ne tranche pas.
 - CI : le runner `zotac-philo-1` suppose le Zotac **allumé** ; la décision « self-hosted vs retour
   à `ubuntu-latest` quand le compte sera réglé » est notée dans [`PLAN/31_infra_CI_self_hosted.md`](./PLAN/31_infra_CI_self_hosted.md).
-- Cure `TODO.md` (98 774 o, blocs « Dernière mise à jour » empilés) : **non bloquant** (non
+- Cure `TODO.md` (100 387 o, blocs « Dernière mise à jour » empilés) : **non bloquant** (non
   injecté), même traitement possible que `PLAN.md` si on le veut.
 - **Dossier ouvert** (consigné dans la fiche d'œuvre) : aucune source consultée n'affirme que
   Schelling ait retiré ou fait réimprimer le *System* de 1800 — ne pas répéter cette affirmation.

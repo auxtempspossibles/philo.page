@@ -56,7 +56,7 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
    qu'une fiche d'œuvre le **lie**, même pour le mentionner : **12** penseurs sont dans ce cas
    (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/168 (51 %)**. Arbitrage
    ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/168) ?
-5. **Option** — même cure pour `TODO.md` (98 774 o de blocs empilés ; non injecté, donc non bloquant).
+5. **Option** — même cure pour `TODO.md` (100 387 o de blocs empilés ; non injecté, donc non bloquant).
 
 ## Les trois rituels qui protègent le coffre
 
