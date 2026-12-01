@@ -300,6 +300,56 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
    citations : `fr.wikisource.org` répond en 200 avec un `User-Agent` d'usage (l'API `action=parse`
    sans UA renvoie 403). Les 7 citations de Plotin ont été vérifiées ainsi, sans saturer la session.
 
+## Collationner sur Wikisource : le piège du texte transclus (2026-12-01)
+
+**Le symptôme.** Chercher un passage d'un texte proofreadé avec `insource:` renvoie **0 résultat**,
+alors que la page existe et que le texte y est lisible à l'écran. C'est ce qui a fait écrire une
+fiche en annonçant « citations collationnées » **sans collation** (Dostoïevski, `4f518af`).
+
+**La cause.** Une page de chapitre n'a **pas de texte** : son wikitexte est une transclusion —
+`<pages index="Dostoïevski - Les Frères Karamazov, trad. Mongault, tome 1.djvu" from=256 to=266 />`.
+`insource:` cherche dans le wikitexte de l'espace **principal**, donc il ne voit rien. Le texte vit
+dans l'espace **`Page:`** (namespace **104**).
+
+**La preuve, mesurée :**
+
+```
+insource:"rends mon billet"                       → 0 hit        (trompeur : « le texte n'existe pas »)
+insource:"rends mon billet" & srnamespace=104     → 2 hits       (Page:…/265 et Page:…/236)
+```
+
+**La recette qui marche — et qui donne la page imprimée.** `action=parse&prop=text` rend le texte
+**transclus**, et le HTML contient les ancres de page de l'édition :
+`<span class="pagenum ws-pagenum" id="251">`. On obtient donc, pour chaque phrase, la **page
+imprimée**. Les bornes se contrôlent sur l'en-tête de la page de chapitre (ex. « p. 250-260 » pour
+les folios 256-266) : deux extrémités vérifiées ⇒ décalage constant.
+
+**L'outil, désormais dans le coffre :**
+
+```bash
+python3 scripts/collation.py dump --page "Les Frères Karamazov (trad. Henri Mongault)/V/04" \
+    --out .collation/karamazov_mongault_t1_V-04.txt      # texte + repères @@PAGE n@@
+python3 scripts/collation.py check --fiche C_Philosophes/Fiodor_Dostoievski.md --verbose
+python3 scripts/collation.py check-all                   # toutes les fiches du manifeste
+```
+
+- Les dumps sont **versionnés** dans `.collation/` : la collation est reproductible **hors ligne**,
+  sur le disque, sans réseau — ce qui est la seule preuve admise (règle 6).
+- Le manifeste [`.collation/SOURCES.json`](./.collation/SOURCES.json) dit **quelle source vaut pour
+  quelle fiche** et quelle édition chaque fichier transcrit.
+- `quality_gate.py` exécute `check-all` : c'est la **8ᵉ porte**. Un mot changé ou une page décalée
+  ferment la porte (testé en négatif : « morale » pour « vertu » → `✗ #2 INTROUVABLE` ; p. 250 au
+  lieu de 251 → `✗ #3 PAGE FAUSSE`, code 1).
+
+**Ce que le contrôle ne fait pas** : il ne dit pas que la citation est *pertinente*, ni qu'elle est
+bien de l'auteur (une réplique de personnage n'est pas la thèse de l'auteur), ni que l'édition est
+la bonne. Il dit seulement que le texte existe, **mot à mot**, à la page annoncée. C'est le minimum
+qui manquait.
+
+**Règle qui en découle** : une citation en bloc (`> « … »`) sans entrée dans le manifeste est un
+**trou de vérification**, pas une citation vérifiée. Le pied de fiche doit alors dire « non
+collationnée », et non « collationnée ».
+
 ## Accessibilité réelle des sources (remesurée le 2026-09-28)
 
 > `AGENTS.md` affirmait : « `zeno.org` et `de.wikisource.org` sont **inaccessibles** depuis cette
@@ -445,7 +495,12 @@ Barni, et le pied de fiche doit **nommer l'édition réellement ouverte** — à
 
 **État des providers et des modèles :**
 
-- `ollama` (search) : **configuré et bon** — index réel, et son scraper passe sur des pages qui
+- `ollama` (search) : **hors service depuis le 2026-12-01 — quota épuisé.** L'API hébergée renvoie
+  `402 Add usage credits` (et quelquefois une page HTML de péage en 200, ce qui dépayse : ce
+  n'est **pas** une réponse de recherche). Conséquence pratique : `web_search` est **inutilisable**
+  tant que le compte n'est pas crédité ; `fetch_content` et `curl` continuent de fonctionner et
+  suffisent à la collation. Ne pas conclure « la recherche ne trouve rien » : le provider n'a
+  simplement pas répondu. — Historique (2026-09-28) : `ollama` était alors **configuré et bon** — index réel, et son scraper passe sur des pages qui
   renvoient **403** en curl direct (`sacred-texts.com`). Ne pas retirer `"ollama"` de
   `fetchRouting.providers`.
 - `brave`, `openai` : **sans clé** → indisponibles. `parallel-mcp`, `duckduckgo`, `kimi`, `exa`,

@@ -49,7 +49,8 @@ jamais charger le coffre entier ; cibler par `NOW.md`, `INDEX.md` et des mesures
 ## Commandes utiles
 
 ```bash
-python3 scripts/quality_gate.py                      # PORTE UNIQUE — les 7 garde-fous, code 0/1
+python3 scripts/quality_gate.py                      # PORTE UNIQUE — les 8 garde-fous, code 0/1
+python3 scripts/collation.py check --fiche C_Philosophes/X.md   # citations mot à mot + page
 python3 scripts/verify_links.py                      # liens cassés + fuites wiki/
 python3 scripts/verify_links.py --bidirectional      # retours manquants côté hubs
 python3 scripts/verify_links.py --bidirectional D_Oeuvres   # périmètre restreint
@@ -120,6 +121,11 @@ wc -l <fiche>                                        # taille d'une fiche
   ajouté peut faire franchir un seuil à la fiche **cible** → compléter la cible dans le même lot.
 - Une citation n'est **collationnée** que si la page de l'édition réellement consultée est citée ;
   un extrait de recherche n'est pas une preuve, une page non ouverte ne se cite pas.
+- **« Collationné » se prouve, il ne s'affirme pas** : la fiche est déclarée dans
+  [`.collation/SOURCES.json`](./.collation/SOURCES.json) avec le texte source versionné, et
+  `scripts/collation.py check-all` doit passer — c'est la 8ᵉ porte de `quality_gate.py`. Une
+  recherche vide n'est **jamais** une preuve d'absence (cf. `VERIFICATION.md`, `insource:` et
+  les textes transclus).
 - Divergences de sources : **signalées, non tranchées** (édition, date, formulation virale).
 
 ## Un lot = un commit

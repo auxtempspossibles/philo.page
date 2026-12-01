@@ -1,0 +1,22 @@
+{
+  "_commentaire": [
+    "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
+    "reproductible hors ligne. Une entrée = une fiche dont les citations en bloc (« > … »)",
+    "doivent se retrouver MOT À MOT dans les fichiers listés, à la page annoncée.",
+    "Fichiers produits par `python3 scripts/collation.py dump --page <titre> --out <fichier>` ;",
+    "ne jamais éditer un dump à la main : le régénérer. quality_gate.py exécute ce contrôle",
+    "pour chaque fiche déclarée ici (porte 8)."
+  ],
+  "fiches": {
+    "C_Philosophes/Fiodor_Dostoievski.md": [
+      ".collation/karamazov_mongault_t1_II-06.txt",
+      ".collation/karamazov_mongault_t1_V-04.txt",
+      ".collation/karamazov_mongault_t1_V-05.txt"
+    ]
+  },
+  "editions": {
+    ".collation/karamazov_mongault_t1_II-06.txt": "Dostoïevski, Les Frères Karamazov, trad. Henri Mongault, NRF 1935 (1re éd. 1923), t. I, livre II ch. VI",
+    ".collation/karamazov_mongault_t1_V-04.txt": "idem, livre V ch. IV (« La révolte »)",
+    ".collation/karamazov_mongault_t1_V-05.txt": "idem, livre V ch. V (« Le Grand Inquisiteur »)"
+  }
+}

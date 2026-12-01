@@ -98,6 +98,22 @@ def porte_index(out):
     return False, "périmé — lancer build_index.py"
 
 
+def porte_collation(out):
+    """Citations collationnées : le texte doit se retrouver mot à mot dans la source versionnée,
+    à la page annoncée. Ne contrôle que les fiches déclarées dans `.collation/SOURCES.json`."""
+    if "Aucune fiche déclarée" in out:
+        return True, "aucune fiche déclarée"
+    # Plusieurs fiches peuvent être contrôlées : on additionne tous les résumés,
+    # sans quoi le premier (« 0 introuvable ») masquerait l'échec du second.
+    somme = lambda motif: sum(int(x) for x in re.findall(motif, out))
+    conforme = somme(r"(\d+) conforme")
+    introuv = somme(r"(\d+) introuvable")
+    fausses = somme(r"(\d+) page\(s\) fausse")
+    if introuv or fausses or "✗" in out:
+        return False, f"{introuv} introuvable(s) / {fausses} page(s) fausse(s)"
+    return True, f"{conforme} citation(s) conforme(s)"
+
+
 def porte_couverture(out):
     """Information : ne fait pas échouer la porte."""
     m = re.search(r"Couverture œuvre\s*↔\s*penseur\s*:\s*(\d+)/(\d+)\s*\((\d+)\s*%\)", out)
@@ -179,6 +195,7 @@ PORTES = [
     ("Artefacts de texte", ("artifact_check.py", ()), porte_artefacts),
     ("Index (INDEX.md)", ("build_index.py", ("--check",)), porte_index),
     ("Casse des liens (macOS ≠ Linux)", None, porte_casse),
+    ("Collation des citations", ("collation.py", ("check-all",)), porte_collation),
 ]
 
 INFORMATIONS = [

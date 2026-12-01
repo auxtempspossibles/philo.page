@@ -13,9 +13,10 @@
 ## Porte de qualité
 
 ```
-quality_gate.py  →  PORTE OUVERTE (7/7)
+quality_gate.py  →  PORTE OUVERTE (8/8)
   427 fichiers · 7 841 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
   profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 705 l. · casse exacte
+  collation 7/7 citations conformes (source versionnée dans .collation/)
 ```
 
 ## Chiffres du coffre
