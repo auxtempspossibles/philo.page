@@ -94,6 +94,7 @@
 ## Hubs
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité — Socrate, Platon, Aristote]]
 - **Œuvre centrale** → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]
+- **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Litterature/Litterature|Littérature]] (la critique de la poésie, livre X de la *République*).
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 

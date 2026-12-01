@@ -39,7 +39,7 @@ Les **pré-socratiques** sont les premiers penseurs grecs qui cherchent une **ex
 | **Anaximandre** | Ionienne | L'apeiron (l'illimité) | — |
 | **Anaximène** | Ionienne | L'air comme archè | — |
 | **Héraclite** | Éphèse | Le devenir ; tout coule (*panta rhei*) | [../C_Philosophes/Heraclite.md](../C_Philosophes/Heraclite) |
-| **Parménide** | Élée | L'être est un ; la raison contre les sens | [../C_Philosophes/Parmenide.md](../C_Philosophes/Parmenide) |
+| **Parménide** | Élée | L'être est un ; la raison contre les sens ([[D_Oeuvres/Parmenide/Parmenide|*Sur la nature*]]) | [../C_Philosophes/Parmenide.md](../C_Philosophes/Parmenide) |
 | **Empédocle** | Agrigente | Les quatre éléments + Amour et Discorde | [../C_Philosophes/Empedocle.md](../C_Philosophes/Empedocle) |
 | **Anaxagore** | Clazomènes | Le *nous* (intellect) comme principe | — |
 | **Démocrite** | Abdère | L'atomisme ; le vide et les atomes | — |

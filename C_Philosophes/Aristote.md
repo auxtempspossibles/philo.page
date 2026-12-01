@@ -103,6 +103,7 @@
 - **Courant (postérité hellénistique)** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|Épicurisme]] — hérite de l'eudémonisme aristotélicien (le bien comme fin) tout en rejetant sa téléologie et sa physique.
 - **Œuvre centrale** → [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (logique, syllogisme)
 - **Œuvre** → [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|Éthique à Nicomaque]] (eudaimonia, juste milieu)
+- **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]

@@ -71,6 +71,7 @@
 - **Période** → [[01_Antiquite/periode|Antiquité]] — section I (Pré-socratiques : tableau « l'un et le multiple », ligne du **pluralisme**).
 - **À venir en concepts** : `E_Concepts/Éléments` / `E_Concepts/Amour_et_Discorde` n'existent pas encore ; la physique d'Empédocle n'a pas de fiche concept, et le rapprochement avec l'écologie ([[C_Philosophes/Timothy_Morton|Morton]] et les éthiques animales) reste à écrire.
 - **Fiches sœurs** de la période : [[C_Philosophes/Thales|Thalès]], [[C_Philosophes/Heraclite|Héraclite]], [[C_Philosophes/Parmenide|Parménide]] — les quatre pôles du débat ionien-italique.
+- **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
 
 ## Concepts associés
 - **Archè / Apeiron** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — la réponse d'Empédocle à l'illimité : des **racines** déterminées en nombre fini, mues par deux forces (Amour et Discorde) — deux principes de natures différentes.

@@ -58,6 +58,7 @@
 > « Il est, sans commencement et sans fin, tout entier, unique, inébranlable et sans terme. » — fr. 8.3-5 (Simplicius)
 > « Il est maintenant tout ensemble, un et continu. » — fr. 8.5-6
 > « Ne laisse pas la coutume, née de l'expérience, te contraindre sur cette voie. » — fr. 7.3-4 (l'habitude et l'usage contre la raison)
+*Ces traductions viennent des éditions citées (Simplicius, Sextus, Clément, Plotin) — elles ne sont pas celles du texte Tannery collationné dans la fiche d'œuvre (`D_Oeuvres/Parmenide/Parmenide.md`).*
 
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/Heraclite|Héraclite]]** → le grand opposé : l'être un, immuable, continu, contre le devenir et la tension. Le débat **être/devenir** structure toute la philosophie grecque, et donc la nôtre.
@@ -73,7 +74,8 @@
 - **Discipline** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]] — l'être un, immobile et éternel : la première ontologie de l'Occident.
 - **Concepts** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — contre l'illimité d'Anaximandre : l'être est **borné** (*peras*), achevé, et la génération qui ferait naître l'être du non-être est impensable.
 - **Concept** → [[E_Concepts/Neant/Neant|Néant]] — le non-être n'est pas : la négation de l'être est impensable.
-- **À venir en concepts** : `E_Concepts/Etre` (à créer, ou homologue existant à rattacher), `E_Concepts/Un_et_multiple` — la question n'aura pas de fiche propre tant que ces entrées n'existent pas ; Zénon et Mélissos n'ont pas de fiche penseur.
+- **Concept** → [[E_Concepts/Etre/Etre|Être]] — l'être parménidien : la première ontologie de l'Occident. (Vérifié sur disque : `E_Concepts/Etre` existe, comme `E_Concepts/Neant`, lié ci-dessus ; la fiche d'œuvre aussi, ci-dessous.)
+- **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
 - **Fiches sœurs** : [[C_Philosophes/Thales|Thalès]] (Milet), [[C_Philosophes/Heraclite|Héraclite]] (Éphèse), [[C_Philosophes/Empedocle|Empédocle]] (Agrigente) — les quatre pôles du débat ionien-italique.
 
 ## Notes personnelles

@@ -15,12 +15,16 @@
     ],
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
+    ],
+    "D_Oeuvres/Parmenide/Parmenide.md": [
+      ".collation/parmenide_tannery_1887.txt"
     ]
   },
   "editions": {
     ".collation/karamazov_mongault_t1_II-06.txt": "Dostoïevski, Les Frères Karamazov, trad. Henri Mongault, NRF 1935 (1re éd. 1923), t. I, livre II ch. VI",
     ".collation/karamazov_mongault_t1_V-04.txt": "idem, livre V ch. IV (« La révolte »)",
     ".collation/karamazov_mongault_t1_V-05.txt": "idem, livre V ch. V (« Le Grand Inquisiteur »)",
-    ".collation/maslow_1943.txt": "A. H. Maslow, « A Theory of Human Motivation », Psychological Review 50(4), 1943, p. 370-396 — texte intégral (Classics in the History of Psychology, psychclassics.yorku.ca)"
+    ".collation/maslow_1943.txt": "A. H. Maslow, « A Theory of Human Motivation », Psychological Review 50(4), 1943, p. 370-396 — texte intégral (Classics in the History of Psychology, psychclassics.yorku.ca)",
+    ".collation/parmenide_tannery_1887.txt": "Parménide, Fragments (DK 28 B 1-19), trad. Paul Tannery, dans Pour l'histoire de la science hellène, Paris, Félix Alcan, 1887, p. 243-246 (Wikisource fr)"
   }
 }

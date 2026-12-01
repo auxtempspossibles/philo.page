@@ -70,6 +70,7 @@
 - **Concepts** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — le **feu** comme principe n'est pas une substance mais une **mesure** : « le soleil ne dépassera pas ses mesures » (fr. 94) reprend la *dikè* d'Anaximandre contre l'illimité.
 - **À venir en concepts** : `E_Concepts/Devenir` et `E_Concepts/Logos` (la fiche `E_Concepts/Verite` l'évoque, mais Éphèse n'a pas encore ses concepts) ; Anaximandre et Anaximène n'ont pas de fiche penseur.
 - **Fiches sœurs** de l'Antiquité ionienne et éléatique : [[C_Philosophes/Thales|Thalès]], [[C_Philosophes/Parmenide|Parménide]], [[C_Philosophes/Empedocle|Empédocle]].
+- **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
 
 ## Notes personnelles
 - Héraclite est **paradoxal et aphoristique** : la difficulté de lecture est elle-même un message (*logos* = cueillir) — à ne pas lire comme un traité, mais comme un ensemble de *formules* à faire résonner.
