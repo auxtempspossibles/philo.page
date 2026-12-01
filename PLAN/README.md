@@ -48,3 +48,4 @@
 - [`35_fiche_Dostoevsky.md`](./35_fiche_Dostoevsky.md) — SESSION 2026-11-30 — création de la fiche Fedor Dostoevsky  (4,481 o — réécrit le 2026-12-01)
 - [`37_fiche_Maslow.md`](./37_fiche_Maslow.md) — SESSION 2026-12-01 — fiche Maslow, déléguée à l'agent local  (5 522 o)
 - [`38_oeuvre_Parmenide.md`](./38_oeuvre_Parmenide.md) — SESSION 2026-12-01 — fiche d'œuvre Parménide, fin de la série S1  (5 732 o)
+- [`39_philo_page_licence_ci.md`](./39_philo_page_licence_ci.md) — SESSION 2026-12-01 — licence, CI sur ubuntu-latest, cure de `TODO.md`  (5 443 o)

@@ -17,6 +17,17 @@
 
 ## File courante — 2026-12-01 (mesuré : [NOW.md](./NOW.md))
 
+### Fait le 2026-12-01 — `philo.page` : licence et CI sûre ([`PLAN/39_philo_page_licence_ci.md`](./PLAN/39_philo_page_licence_ci.md))
+
+`bc22fc4` : `quality.yml` passe de `[self-hosted, philo-ci]` à **`ubuntu-latest`** — sur un dépôt
+public, un job `pull_request` sur runner auto-hébergé laisserait exécuter du code arbitraire sur la
+machine personnelle. Le commentaire qui justifiait le runner était **devenu faux** (`deploy-site`
+tourne déjà sur `ubuntu-latest` avec succès). `LICENSE` ajouté : **CC BY-SA 4.0** pour les fiches,
+**MIT** pour `scripts/` et `site/`. CI vérifiée verte sur `ubuntu-26.04` en 8 s.
+
+**Reste à l'owner** : passer le dépôt en public, activer GitHub Pages, pointer le DNS OVH. Et
+décider du sort de `notes/` et `strategie/` (8 fichiers suivis) qui deviendraient publics.
+
 ### Fait le 2026-12-01 — fiche d'œuvre Parménide, et S1 close ([`PLAN/38_oeuvre_Parmenide.md`](./PLAN/38_oeuvre_Parmenide.md))
 
 `D_Oeuvres/Parmenide/Parmenide.md` (**80 l.**, commit `3414ca4`) — fragments DK 28 B 1-19, **5
@@ -53,7 +64,7 @@ après Parménide).
 - *Manufacturing Consent* : texte non libre + débat Srebrenica/Rwanda que le coffre ne tranche pas.
 - CI : le runner `zotac-philo-1` suppose le Zotac **allumé** ; la décision « self-hosted vs retour
   à `ubuntu-latest` quand le compte sera réglé » est notée dans [`PLAN/31_infra_CI_self_hosted.md`](./PLAN/31_infra_CI_self_hosted.md).
-- ~~Cure `TODO.md`~~ **faite le 2026-12-01** : 112 582 → **35 546 o**, les 35 blocs historiques
+- ~~Cure `TODO.md`~~ **faite le 2026-12-01** : 112 582 → **33 770 o**, les 36 blocs historiques
   archivés dans `notes/TODO_historique_2026-12-01.md` (texte inchangé, vérifié ligne à ligne).
 - **Dossier ouvert** (consigné dans la fiche d'œuvre) : aucune source consultée n'affirme que
   Schelling ait retiré ou fait réimprimer le *System* de 1800 — ne pas répéter cette affirmation.

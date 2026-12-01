@@ -6,24 +6,11 @@
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
 >
 >
-> **Dernière mise à jour : 2026-12-01 (6ᵉ temps)** — **Cure de ce fichier : 112 582 → 35 546 o.**
-> Il empilait **35 blocs** « Dernière mise à jour » depuis le 2026-10-18 : **75 418 o** d'historique en tête d'un registre. Les blocs sont **archivés intacts** dans [`notes/TODO_historique_2026-12-01.md`](./notes/TODO_historique_2026-12-01.md) (630 lignes, vérifiées identiques à l'original ligne à ligne). `TODO.md` n'est pas injecté dans le contexte, donc ce n'était **pas bloquant** — mais toute recherche y coûtait la lecture de 646 lignes avant d'atteindre l'objectif du projet. Même cure que `AGENTS.md` le 2026-11-24 et `PLAN.md` le même jour.
+> **Dernière mise à jour : 2026-12-01 (7ᵉ temps)** — **`philo.page` prêt : licence, CI sur `ubuntu-latest`.**
+> `bc22fc4` : `quality.yml` quitte le runner auto-hébergé pour **`ubuntu-latest`** — sur un dépôt public, un job `pull_request` sur runner auto-hébergé laisserait n'importe qui exécuter du code sur la machine personnelle. Le commentaire qui justifiait ce runner (« paiements GitHub en échec ») était **devenu faux** : `deploy-site.yml` tourne sur `ubuntu-latest` avec succès depuis plusieurs commits. `LICENSE` ajouté (**475 l.**) : **CC BY-SA 4.0** pour les fiches et le contenu du coffre, **MIT** pour `scripts/` et `site/` — textes canoniques, aucun texte juridique inventé.
+> **Vérifié sur GitHub** : le job `Porte de qualité` tourne sur **ubuntu-26.04** et passe en **8 s** sur `bc22fc4`. `Publier sur philo.page` échoue toujours : GitHub Pages n'est pas activé.
+> **Reste à l'owner** : dépôt public, activation de Pages (source GitHub Actions), DNS OVH (`A` → 185.199.108-111.153, `www` → `soloofboom.github.io.`). Et une décision : `notes/` et `strategie/roadmap-monetisation.html` sont **suivis par git** et deviendraient publics (8 fichiers, 136 ko).
 >
-> **Dernière mise à jour : 2026-12-01 (5ᵉ temps)** — **Série S1 close : 12/12. Fiche d'œuvre Parménide.**
-> `D_Oeuvres/Parmenide/Parmenide.md` (**80 l.**, commit **`3414ca4`**) — fragments **DK 28 B 1-19**, **5 citations collationnées** sur la traduction **Paul Tannery** (*Pour l'histoire de la science hellène*, Paris, Félix Alcan, 1887, p. 243-246), versionnée dans `.collation/parmenide_tannery_1887.txt`.
-> **Le motif « sources secondaires assumées » est tombé, une deuxième fois.** La file le portait depuis octobre pour Parménide ; le primaire est librement collationnable sur Wikisource fr, avec ses ancres `pagenum`. Comme pour Schelling en 1800 : **un avis de faisabilité est une hypothèque, pas un fait**.
-> **Tannery n'est pas Diels-Kranz** : la fiche le dit deux fois. Tannery ne donne ni texte critique ni numérotation ; les « fr. » sont éditoriaux. Un passage chevauchant les pages 244-245 a été écarté plutôt que cité de travers.
-> **Trois corrections dans `C_Philosophes/Parmenide.md`** : `E_Concepts/Etre` n'est plus « à créer » (il existe, comme `Neant`) ; le lien vers l'œuvre est posé ; une ligne distingue les traductions citées (Simplicius, Sextus, Clément, Plotin) de celles du texte Tannery.
-> **Liens de retour** dans Héraclite, Platon, Aristote, Empédocle (exigés par la porte 2) ; `01_Antiquite/periode.md` porte le lien d'œuvre ; `INDEX.md` régénéré.
-> **Mesures** : `quality_gate.py` → **PORTE OUVERTE (8/8)** ; `verify_links` **429 fichiers / 7 875 liens / 0 cassé / 0 fuite / bidirectionnalité OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **708 l.** ; collation **15/15** ; couverture **99/170 (58 %)**, strict **86/170 (50 %)** — Parménide passe de « mention » à « auteur déclaré ».
-> **Le worker a refusé d'écrire une erreur du spec** : « Dioclès » comme témoin du poème (c'est un biographe stoïcien, pas un témoin de Parménide). Bonne façon de traiter un spec.
-
-> **Historique complet** : les 35 blocs « Dernière mise à jour » du 2026-10-18 au
-> 2026-11-25 sont archivés dans [`notes/TODO_historique_2026-12-01.md`](./notes/TODO_historique_2026-12-01.md)
-> (texte inchangé, extrait le 2026-12-01). Le récit des sessions est dans
-> [`JOURNAL.md`](./JOURNAL.md), en tête.
-
----
 ## 🎯 Objectif du projet
 
 Constituer une base de connaissances philosophique structurée et **liée entre elle**,

@@ -94,4 +94,5 @@ collationné.
 - **Creusements** : `Malebranche` (86 l.), `Xenophon` (85 l.).
 - **Le compteur de couverture à deux sens** : que la porte affiche aussi le strict.
 - ~~Cure de `TODO.md`~~ **faite dans la même journée** : 112 582 → 35 546 o, les 35 blocs
+- ~~Cure de `TODO.md`~~ **faite dans la même journée** : 112 582 → 33 770 o, les 36 blocs
   historiques archivés dans `notes/TODO_historique_2026-12-01.md` (texte inchangé).

@@ -4,8 +4,8 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-12-01**, porte relancée sur `3414ca4` — **dernier commit de
-> *contenu*** (fiche d'œuvre Parménide ; hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
+> Mesuré sur disque : **2026-12-01**, porte relancée sur `bc22fc4` — **dernier commit de
+> *contenu*** (licence + CI ; hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
 > se rapporte à l'état mesuré, pas au sommet de `main`** (sinon chaque commit docs la périmerait).
 > Ne dater ce fichier qu'ainsi, avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un
 > chiffre d'un doc).
@@ -30,6 +30,11 @@ quality_gate.py  →  PORTE OUVERTE (8/8)
 
 ## Où on est rendu
 
+- **20ᵉ session (2026-12-01)** : `philo.page` préparé — `quality.yml` sur **`ubuntu-latest`**
+  (self-hosted retiré : sur un dépôt public, une PR y exécuterait du code arbitraire), `LICENSE`
+  (CC BY-SA 4.0 + MIT), CI **verte sur ubuntu-26.04 en 8 s**. Et **cure de `TODO.md`** :
+  112 582 → **33 770 o**, 36 blocs historiques archivés dans `notes/TODO_historique_2026-12-01.md`.
+  → [`PLAN/39_philo_page_licence_ci.md`](./PLAN/39_philo_page_licence_ci.md) · commits `fd4869e`, `bc22fc4`
 - **19ᵉ session (2026-12-01)** : fiche d'œuvre `D_Oeuvres/Parmenide/Parmenide.md` — **80 l.**,
   fragments **DK 28 B 1-19**, **5 citations collationnées** sur la traduction **Paul Tannery**
   (*Pour l'histoire de la science hellène*, Alcan 1887, p. 243-246 : pages 243, 244, 244, 245,
@@ -75,19 +80,19 @@ quality_gate.py  →  PORTE OUVERTE (8/8)
 
 ## File immédiate
 
-1. **Nomenclature des œuvres à trancher** — 85 dossiers de `D_Oeuvres/` sur 95 finissent par le nom
-   de l'auteur (`Etre_Temps_Heidegger`), un seul porte l'auteur seul (`Jean_Bodin`), et
-   `Parmenide` porte le nom commun à l'auteur et à l'œuvre. Décider **une** règle et l'inscrire dans
-   `AGENTS.md` comme convention, avec l'exception nommée. Mesure : `ls -d D_Oeuvres/*/`.
-2. **Creusements** — `Malebranche` 86 l. (git 09-13), `Xenophon` 85 l. (git 09-15) ; *pas*
-   `Robert_Owen`/`Nicolas_de_Cues` : faux positifs du filtre, touchés en novembre.
-3. **Le compteur de couverture, désormais double** — `coverage_report.py` compte un penseur dès
-   qu'une fiche d'œuvre le **lie**, même pour le mentionner : **12** penseurs sont dans ce cas
-   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **86/170 (50 %)**. Arbitrage
-   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 99/170) ?
-4. **Cure de `TODO.md` faite le 2026-12-01** — les 35 blocs « Dernière mise à jour » (75 418 o) sont
-   archivés dans [`notes/TODO_historique_2026-12-01.md`](./notes/TODO_historique_2026-12-01.md) ;
-   `TODO.md` passe de 112 582 o à **35 546 o** sans une ligne de perdue.
+1. **`philo.page` — les trois actions de l'owner** : passer `soloofboom/Philo` en public, activer
+   GitHub Pages (source : GitHub Actions), pointer le DNS OVH (`A` → 185.199.108-111.153, `www` →
+   `soloofboom.github.io.`). La CI et la licence sont prêtes ; le job « Publier » échoue tant que
+   Pages n'est pas activé. Voir [`PLAN/roadmap/01`](./PLAN/roadmap/01_mise_en_ligne_github_pages.md).
+2. **Décision : `notes/` et `strategie/` deviendraient publics** (8 fichiers suivis, 136 ko) —
+   garder, sortir de l'historique, ou archiver hors dépôt.
+3. **Nomenclature des œuvres** — 85 dossiers de `D_Oeuvres/` sur 95 finissent par le nom de
+   l'auteur, un seul porte l'auteur seul, `Parmenide` porte le nom commun. Une règle à inscrire
+   dans `AGENTS.md`, exception nommée. Mesure : `ls -d D_Oeuvres/*/`.
+4. **Creusements** — `Malebranche` 86 l., `Xenophon` 85 l.
+5. **Le compteur de couverture à deux sens** — `coverage_report.py` compte un penseur dès qu'une
+   fiche d'œuvre le **lie** : **12** dans ce cas. Le strict (`coverage_authors.py`) donne
+   **86/170 (50 %)**. Arbitrage : que la porte affiche aussi le strict ?
 
 ## Les trois rituels qui protègent le coffre
 

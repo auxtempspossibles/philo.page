@@ -15,6 +15,7 @@
 
 | Date | Session | Contenu |
 |---|---|---|
+| 2026-12-01 | 20ᵉ | `philo.page` : licence, CI sur ubuntu-latest, et cure du registre `TODO.md` |
 | 2026-12-01 | 19ᵉ | Fiche d'œuvre Parménide : le primaire est collationnable, la série S1 est close à 12/12 |
 | 2026-12-01 | 18ᵉ | Fiche Abraham Maslow — reconnaissance par l'agent local, rédaction par un worker, collation sur l'article de 1943 |
 | 2026-12-01 | 17ᵉ (suite) | Vérification de la fiche Dostoïevski : 1 citation inventée, 1 passage découpé, 1 œuvre inexistante |
@@ -45,6 +46,25 @@
 ---
 
 ## Sessions et archive récente (2026-10-28 → 2026-12-01)
+
+### ▶ Reprise — 2026-12-01 (20ᵉ session — licence, CI sûre, et la cure de `TODO.md`)
+
+- **Deux commits** : **`fd4869e`** (cure de `TODO.md`) et **`bc22fc4`** (licence + CI). Récit
+  complet dans [`PLAN/39_philo_page_licence_ci.md`](./PLAN/39_philo_page_licence_ci.md).
+- **`TODO.md` : 112 582 → 35 546 o.** Il empilait **35 blocs** « Dernière mise à jour » depuis le
+  2026-10-18 — **75 418 o** d'historique en tête, le corps utile ne commençait qu'à la ligne 647.
+  Même défaut qu'`AGENTS.md` le 2026-11-24 et `PLAN.md` le même jour : **un fichier de référence
+  transformé en journal**, trois fois. Les blocs sont archivés intacts dans
+  `notes/TODO_historique_2026-12-01.md`, vérifiés identiques ligne à ligne (630 lignes).
+- **`philo.page`** : `quality.yml` passe sur `ubuntu-latest`. Le risque était réel — sur un dépôt
+  public, un job `pull_request` sur runner auto-hébergé laisse n'importe qui exécuter du code sur
+  la machine personnelle. Le commentaire qui justifiait ce runner (« paiements GitHub en échec »)
+  était **devenu faux** : `deploy-site.yml` tourne sur `ubuntu-latest` avec succès depuis plusieurs
+  commits. `LICENSE` ajouté (CC BY-SA 4.0 fiches, MIT scripts/site).
+- **Vérifié sur GitHub** : le job `Porte de qualité` tourne sur **ubuntu-26.04** et passe en 8 s sur
+  `bc22fc4`. `Publier sur philo.page` échoue toujours — Pages n'est pas activé, c'est attendu.
+- **La décision qui t'attend** : `notes/` (7 fichiers) et `strategie/roadmap-monetisation.html`
+  sont **suivis par git** et deviendraient publics. À garder, sortir, ou archiver ailleurs.
 
 ### ▶ Reprise — 2026-12-01 (19ᵉ session — fiche d'œuvre Parménide, et la fin de S1)
 
