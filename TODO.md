@@ -6,6 +6,10 @@
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
 >
 >
+> **Dernière mise à jour : 2026-12-01 (4ᵉ temps)** — **S1 se referme sauf Parménide ; état remis d'aplomb après trois sessions de retard.**
+> `TODO.md` §Priorités annonçait encore « fait 9/12, reste Bodin, Schelling, Parménide » : **Bodin (24-11) et Schelling (25-11) sont faits depuis**. Corrigé en **11/12, reste 1** — `Parmenide` (DK 28 B 1-19), après avoir reposé la question de l'accès au primaire (Schelling a montré qu'un avis de faisabilité périmé est une hypothèque).
+> `NOW.md` portait encore **97/169** et **85/169** dans « File immédiate » alors que le tableau de tête et la mesure du jour disent **97/170** et **85/170** : corrigé.
+>
 > **Dernière mise à jour : 2026-12-01 (3ᵉ temps)** — **Fiche Maslow : première délégation à l'agent local, et un lot sans PR.**
 > `C_Philosophes/Maslow.md` (**99 l.**, commit **`31f3262`**) — premier psychologue humaniste du coffre. Maillage : `06_Xxe_Siecle/periode.md` §V, `E_Concepts/Authenticite`, `E_Concepts/Eudaimonia` ; **`Inconscient` et le courant `Lacan` écartés** (Maslow est anti-freudien : y rattacher sa fiche serait un contresens).
 > **Source de collation versionnée** : `.collation/maslow_1943.txt` (**868 l.**, **27** pages repérées `@@PAGE n@@`), le texte intégral de « A Theory of Human Motivation » (*Psychological Review* 50.4, 1943, p. 370-396). Trois citations verbatim, pages **382**, **370**, **393** ; `collation.py check` → 3/3 conforme, 0 page fausse.
@@ -678,13 +682,15 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 - **File** : 12 œuvres, rangs 26-60, ordre des liens entrants mesurés sur `C_Philosophes` (comptage
   **remesuré le 05-11**, forme enracinée `[[C_Philosophes/…]]`) — détail et ordre dans
   [PLAN](./PLAN) §18.5.2.
-- **Fait : 9/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
+- **Fait : 11/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
   `Apophthegmes_Diogene` (02-11), `Nouveau_Christianisme` (05-11),
   `Les_Origines_de_la_France_contemporaine` (05-11), `First_Principles_Spencer` (05-11),
   `Pragmatism_James` (13-11), `Essence_du_christianisme_Feuerbach` (15-11),
-  `Giordano_Bruno` (*Dialoghi metafisici*, 16-11).
-- **Reste : 3** — `Jean_Bodin` (fr *Six Livres de la République*), puis `Schelling` (allemand) et
-  `Parmenide` (fragments grecs) à traiter par sources secondaires assumées.
+  `Giordano_Bruno` (*Dialoghi metafisici*, 16-11), `Jean_Bodin` (24-11),
+  `System_des_transzendentalen_Idealismus_Schelling` (25-11, **l'imprimé de 1800 s'est révélé
+  collationnable** : le motif « secondaires assumées » est tombé).
+- **Reste : 1** — `Parmenide` (fragments DK 28 B 1-19, grec), après avoir reposé la question de
+  l'accès au primaire (le précédent Schelling interdit de reconduire un avis périmé).
 - **Règle de sortie par œuvre** : citations collationnées mot à mot sur le texte primaire, statut
   explicite (attesté / rapporté / non vérifié), maillage retour dans la fiche du penseur, 3 liens
   entrants au minimum, et les cinq garde-fous à 0 (`verify_links`, `--bidirectional`,

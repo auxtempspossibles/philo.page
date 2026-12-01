@@ -78,8 +78,8 @@ quality_gate.py  →  PORTE OUVERTE (8/8)
    `Robert_Owen`/`Nicolas_de_Cues` : faux positifs du filtre, touchés en novembre.
 4. **Le compteur de couverture, désormais double** — `coverage_report.py` compte un penseur dès
    qu'une fiche d'œuvre le **lie**, même pour le mentionner : **12** penseurs sont dans ce cas
-   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/169 (50 %)**. Arbitrage
-   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/169) ?
+   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/170 (50 %)**. Arbitrage
+   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/170) ?
 5. **Option** — même cure pour `TODO.md` (100 387 o de blocs empilés ; non injecté, donc non bloquant).
 
 ## Les trois rituels qui protègent le coffre
