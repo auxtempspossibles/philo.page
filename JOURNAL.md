@@ -76,6 +76,18 @@
 - **Mesures** : `quality_gate.py` → **PORTE OUVERTE (7/7)** ; **427 fichiers / 7 833 liens** /
   0 cassé / 0 fuite ; `--bidirectional` OK ; citations 0/0 ; profondeur 0 ; INDEX **705 l.** ;
   fiche **116 l.** (contre 119).
+- **Approfondissement, même jour (`9e2c17a`)** : la fiche passe de 116 à **149 lignes**. La chaîne
+  de « tout est permis » est établie en trois étapes : II, VI, **p. 77** (rapporté par Mioussov),
+  V, V, **p. 278** (Ivan : « Soit, “tout est permis” du moment qu'on l'a dit. Je ne me rétracte
+  pas »), Sartre 1946 (qui ajoute « si Dieu n'existe pas »). **La phrase est du roman, la
+  condition est de Sartre** — la fiche le dit désormais en propre, avec une section dédiée.
+  7ᵉ citation ajoutée ; contrôle automatique : **7/7 verbatim, pages exactes**. Biographie étoffée
+  (funérailles, fils prodigue, traductions, 7ᵉ bataillon sibérien, Europe 1867-1871, discours sur
+  Pouchkine), section « Idées clés — développement », positions et débats complétés,
+  **6 fiches de concept** recevant le lien retour (Nihilisme, Liberté, Angoisse existentielle,
+  Aliénation, Altérité, Vérité), et le lien Soloviev qui dit enfin la réserve sur le nationalisme.
+- **Mesures après approfondissement** : **7 841 liens**, fiche **149 l.**, le reste inchangé
+  (PORTE OUVERTE 7/7).
 
 ### ▶ Reprise — 2026-11-30 (17ᵉ session — création de la fiche Dostoïevski)
 

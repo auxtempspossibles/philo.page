@@ -1,7 +1,8 @@
 # 35. SESSION 2026-11-30 — fiche Dostoïevski, puis vérification de cette fiche
 
 > Section de session. L'état courant est dans [`NOW.md`](../NOW.md) ; la file vivante dans
-> [`PLAN.md`](../PLAN.md). Commits : **`4f518af`** (création), **`2d447cb`** (vérification).
+> [`PLAN.md`](../PLAN.md). Commits : **`4f518af`** (création), **`2d447cb`** (vérification),
+> **`9e2c17a`** (approfondissement).
 
 **Ce qui a été fait.** La fiche manquante, attendue par trois fiches qui la mentionnaient en texte
 seul : `C_Philosophes/Fiodor_Dostoievski.md` (renommée depuis `Fedor_Dostoevsky.md`), 144ᵉ penseur
@@ -58,7 +59,36 @@ dans le texte mais dans la **méthode** : une fiche peut être juste et malhonn�
   libération le 14 février 1854 (en) ; mariage de 1857 donné au 6, au 7 ou au 15 février selon les
   notices.
 
-## 35.3 — Ce qui reste ouvert
+## 35.3 — L'approfondissement (`9e2c17a`, 2026-12-01)
+
+La fiche passe de 116 à **149 lignes**. Ce qui a été gagné, et qui n'était pas dans la version
+vérifiée :
+
+- **La chaîne de « tout est permis » est établie**, et elle est plus intéressante que la
+  correction de la veille. Le roman donne la phrase **deux fois** : II, VI, p. 77 (le raisonnement,
+  rapporté par Mioussov : « tout sera autorisé, même l'anthropophagie ») et V, V, **p. 278**, où
+  Ivan la reprend à son compte devant Aliocha (« Soit, “tout est permis” du moment qu'on l'a dit.
+  Je ne me rétracte pas »). Sartre, en 1946, ajoute la condition « si Dieu n'existe pas ». Donc :
+  la phrase est de Dostoïevski, la condition est de Sartre. La fiche le dit désormais en trois
+  lignes et une section dédiée.
+- **7ᵉ citation** (p. 278), et le contrôle automatique repasse : **7/7 verbatim, pages exactes**.
+- **Biographie étoffée** sur les notices fr et en : funérailles (plus de 60 000 personnes),
+  parabole du fils prodigue demandée avant de mourir, traductions de 1843-1844, mort du père
+  (apoplexie, 1839), 7ᵉ bataillon de ligne sibérien, noblesse rétablie en avril 1857, séjour
+  européen de 1867 à 1871 (Baden-Baden, Genève, *L'Idiot*, Milan, Florence, Dresde, retour le
+  8 juillet 1871), Sophia morte à trois mois, Lioubov, Alexeï, *Le Citoyen* en 1873, Académie et
+  Société slave en 1877, discours sur Pouchkine de juin 1880.
+- **Nouvelle section « Idées clés — développement »** (8 entrées) et section **« La formule “tout
+  est permis” — la chaîne exacte »**.
+- **Positions et débats** enrichis : pochvennitchestvo, fermeture du *Temps* en mai 1863,
+  surveillance policière à vie, antisémitisme du *Journal d'un écrivain* (statut : attesté comme
+  fait textuel ; interprétation disputée), lettre à Kovner de 1877.
+- **Six fiches de concept** reçoivent le lien retour (Nihilisme, Liberté, Angoisse existentielle,
+  Aliénation, Altérité, Vérité) ; l'aliénation de soi du *Double* est ajoutée à la fiche Aliénation.
+- **Vladimir_Soloviev** : le lien retour ne dit plus seulement l'amitié — il dit la réserve
+  ultérieure sur le nationalisme russe, que la fiche de Soloviev porte déjà par ailleurs.
+
+## 35.4 — Ce qui reste ouvert
 
 - Le **texte russe** n'a pas été consulté : les citations portent sur une traduction, et la fiche
   le dit en tête de la section « Citations marquantes ».
@@ -68,9 +98,10 @@ dans le texte mais dans la **méthode** : une fiche peut être juste et malhonn�
   telles dans la fiche, pas comme un manque silencieux.
 
 **Mesures** : `quality_gate.py` → **PORTE OUVERTE (7/7)** ; `verify_links` **427 fichiers /
-7 833 liens / 0 cassé / 0 fuite / 0 retour manquant / casse exacte** ; `citation_check`
+7 841 liens / 0 cassé / 0 fuite / 0 retour manquant / casse exacte** ; `citation_check`
 **0 erreur / 0 avertissement** ; `depth_metrics` **0 sous seuil** ; `INDEX.md` **705 l.** ;
 couverture œuvre ↔ penseur **97/169 (57 %)**, sans œuvre liée **72**.
 
-**Commits** : `4f518af` (création, partiellement fautive), `2d447cb` (vérification et correction).
+**Commits** : `4f518af` (création, partiellement fautive), `2d447cb` (vérification et correction),
+`9e2c17a` (approfondissement).
 Docs : commit docs séparé.

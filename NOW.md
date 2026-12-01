@@ -4,7 +4,7 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-12-01, 04h50 (EST)**, porte relancée sur `2d447cb` — **dernier commit de
+> Mesuré sur disque : **2026-12-01**, porte relancée sur `9e2c17a` — **dernier commit de
 > *contenu*** (hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
 > se rapporte à l'état mesuré, pas au sommet de `main`** (sinon chaque commit docs la périmerait).
 > Ne dater ce fichier qu'ainsi, avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un
@@ -14,7 +14,7 @@
 
 ```
 quality_gate.py  →  PORTE OUVERTE (7/7)
-  427 fichiers · 7 833 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
+  427 fichiers · 7 841 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
   profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 705 l. · casse exacte
 ```
 
@@ -29,11 +29,13 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
 
 ## Où on est rendu
 
-- **17ᵉ session (2026-11-30)** : fiche `C_Philosophes/Fiodor_Dostoievski.md` — **116 l.**,
-  **6 citations collationnées avec leur page** (Mongault, NRF 1935, t. I : p. 77, 78, 251, 259,
-  270, 272), biographie 1821-1881 (bagne d'Omsk, Sibérie 1849-1859), **15 œuvres**, **10 idées
-  clés**, §X de la période XIXe + Sartre/Camus/Soloviev. →
-  [`PLAN/35_fiche_Dostoevsky.md`](./PLAN/35_fiche_Dostoevsky.md) · commits `4f518af` puis `2d447cb`
+- **17ᵉ session (2026-11-30 → 2026-12-01)** : fiche `C_Philosophes/Fiodor_Dostoievski.md` —
+  **149 l.**, **7 citations collationnées avec leur page** (Mongault, NRF 1935, t. I : p. 77, 78,
+  251, 259, 270, 272, 278), biographie 1821-1881 (bagne d'Omsk, Europe 1867-1871), **17 œuvres**,
+  **10 idées clés + développement**, §X de la période XIXe, Sartre/Camus/Soloviev, **6 fiches de
+  concept** qui portent désormais le lien retour. →
+  [`PLAN/35_fiche_Dostoevsky.md`](./PLAN/35_fiche_Dostoevsky.md) · commits `4f518af`, `2d447cb`,
+  `9e2c17a`
 - **Résultat — et il est négatif sur mon propre travail** : la fiche a d'abord été écrite en
   annonçant « 5 citations collationnées » **sans que je les aie retrouvées**. La vérification a
   trouvé **une citation inventée** (§ Idées clés), **un passage découpé et donné dans l'ordre
@@ -42,9 +44,11 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
   Tout est corrigé ; un contrôle automatique vérifie désormais les 6 citations mot à mot et leur
   page (6/6). **Leçon** : une fiche peut être juste et malhonnête — « collationné » sans
   collation est un mensonge de méthode, pas une approximation.
-- **Résultat de fond** : la formule « Tout est permis si Dieu n'existe pas » a enfin sa source,
-  le Livre II, ch. VI, **p. 77** — propos d'Ivan **rapportés par Mioussov** : « tout sera
-  autorisé, même l'anthropophagie ». Sartre en fera un slogan en 1946.
+- **Résultat de fond** : la chaîne de « tout est permis » est établie en trois étapes sourcées —
+  II, VI, **p. 77** (Mioussov rapporte le raisonnement d'Ivan : « tout sera autorisé, même
+  l'anthropophagie »), V, V, **p. 278** (Ivan : « Soit, “tout est permis” du moment qu'on l'a dit.
+  Je ne me rétracte pas »), puis Sartre en 1946, qui ajoute la condition « si Dieu n'existe pas ».
+  La phrase est dans le roman ; c'est la **clause conditionnelle** qui est sartrienne.
 - **16ᵉ session (2026-11-25)** : fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling,
   **Tübingen, Cotta, 1800**), **378 l.**, **19 citations collationnées sur l'imprimé** — l'édition
   originale, domaine public, sur Internet Archive (`bub_gb_pNcAAAAAcAAJ_2`). →
