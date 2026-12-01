@@ -4,7 +4,7 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-11-25, 03h20**, porte relancée sur `eda589f` — **dernier commit de
+> Mesuré sur disque : **2026-11-30, 22h45 (EST)**, porte relancée sur `4f518af` — **dernier commit de
 > *contenu***. Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
 > se rapporte à l'état mesuré, pas au sommet de `main`** (sinon chaque commit docs la périmerait).
 > Ne dater ce fichier qu'ainsi, avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un
@@ -14,21 +14,24 @@
 
 ```
 quality_gate.py  →  PORTE OUVERTE (7/7)
-  426 fichiers · 7 806 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
-  profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 703 l. · casse exacte
+  427 fichiers · 7 831 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
+  profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 705 l. · casse exacte
 ```
 
 ## Chiffres du coffre
 
 | | |
 |---|---|
-| Penseurs | **152** (143 `C_Philosophes/` + 9 `F_Auteurs_Contemporains/`) |
+| Penseurs | **153** (144 `C_Philosophes/` + 9 `F_Auteurs_Contemporains/`) |
 | Œuvres | **94** fiches d'œuvre |
 | Concepts | **104** |
-| Couverture œuvre ↔ penseur | **97/168 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/168 (50 %)** ; **71** penseurs sans œuvre liée. Mesure : `python3 scripts/coverage_authors.py` |
+| Couverture œuvre ↔ penseur | **97/169 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/169 (50 %)** ; **72** penseurs sans œuvre liée (Dostoïevski compté sans œuvre, c'est la fiche d'auteur qui corrige le sens — pas le compteur). Mesure : `python3 scripts/coverage_authors.py` |
 
 ## Où on est rendu
 
+- **17ᵉ session (2026-11-30)** : fiche `C_Philosophes/Fedor_Dostoevsky.md` — **119 l.**, **5 citations collationnées** sur la traduction Mongault (1923, Livre V, ch. 4-5), biographie 1821-1881 (Sibérie 1849-1854), **16 œuvres majeures**, **10 idées clés**, maillage §X de la période XIXe + Sartre/Camus/Soloviev. →
+  [`PLAN/35_fiche_Dostoevsky.md`](./PLAN/35_fiche_Dostoevsky.md) · commit `4f518af`
+- **Résultat** : la formule « Tout est permis si Dieu n'existe pas » est une **contraction** d'un passage plus long (Livre II, Mioussov rapporte les paroles d'Ivan ; les termes centraux sont l'immortalité et la loi morale, pas Dieu seul) — désormais écrit dans la fiche de Dostoïevski, pas seulement dans celle de Sartre.
 - **16ᵉ session (2026-11-25)** : fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling,
   **Tübingen, Cotta, 1800**), **378 l.**, **19 citations collationnées sur l'imprimé** — l'édition
   originale, domaine public, sur Internet Archive (`bub_gb_pNcAAAAAcAAJ_2`). →
@@ -57,8 +60,8 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
    `Robert_Owen`/`Nicolas_de_Cues` : faux positifs du filtre, touchés en novembre.
 4. **Le compteur de couverture, désormais double** — `coverage_report.py` compte un penseur dès
    qu'une fiche d'œuvre le **lie**, même pour le mentionner : **12** penseurs sont dans ce cas
-   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/168 (50 %)**. Arbitrage
-   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/168) ?
+   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/169 (50 %)**. Arbitrage
+   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/169) ?
 5. **Option** — même cure pour `TODO.md` (100 387 o de blocs empilés ; non injecté, donc non bloquant).
 
 ## Les trois rituels qui protègent le coffre

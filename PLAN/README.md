@@ -1,9 +1,9 @@
 # Archives des sections du plan
 
 > Une **section** de l'ancien `PLAN.md` = **un fichier**, numéroté, déplacé sans réécriture.
-> **34 fichiers** : la §0 (l'état d'octobre, périmé) puis les §1→§33. Compté sur disque le
-> 2026-11-25 — `ls PLAN | grep -c "^[0-9]"`. **Ne pas recopier ce nombre sans le remesurer** :
-> chaque session ajoute un fichier.
+> **35 fichiers** : la §0 (l'état d'octobre, périmé) puis les §1→§33 et §35. Compté sur disque le
+> 2026-11-30 — `git ls-files PLAN | grep -c "\.md$"` (le §34 non committé, site en cours, est
+> exclu). **Ne pas recopier ce nombre sans le remesurer** : chaque session ajoute un fichier.
 > À lire **uniquement sur demande nominative** (une reprise cite `PLAN/30_…`).
 > Le contexte de démarrage se lit dans [`../NOW.md`](../NOW.md) — jamais ici.
 
@@ -41,3 +41,4 @@
 - [`31_infra_CI_self_hosted.md`](./31_infra_CI_self_hosted.md) — INFRA — CI sur runner self-hosted (2026-11-24)  (3,508 o)
 - [`32_docs_AGENTS_injection.md`](./32_docs_AGENTS_injection.md) — SESSION 2026-11-24 (docs) — `AGENTS.md` sous le budget d'injection : journal sorti vers `JOURNAL.md`  (2,751 o)
 - [`33_oeuvre_Schelling_System.md`](./33_oeuvre_Schelling_System.md) — SESSION 2026-11-25 — création de la fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800)  (8481 o)
+- [`35_fiche_Dostoevsky.md`](./35_fiche_Dostoevsky.md) — SESSION 2026-11-30 — création de la fiche Fedor Dostoevsky  (4,481 o)

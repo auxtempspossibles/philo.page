@@ -15,6 +15,7 @@
 
 | Date | Session | Contenu |
 |---|---|---|
+| 2026-11-30 | 17ᵉ | Fiche Fedor Dostoevsky (1821-1881) |
 | 2026-11-25 | 16ᵉ | Fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800) |
 | 2026-11-24 | 14ᵉ | Fiche d'œuvre *Les Six Livres de la République* (Jean Bodin) |
 | 2026-11-18 | 13ᵉ | Hannah Arendt, *La Vie de l'esprit* — citation collationnée |
@@ -41,6 +42,33 @@
 ---
 
 ## Sessions et archive récente (2026-10-28 → 2026-11-25)
+
+### ▶ Reprise — 2026-11-30 (17ᵉ session — fiche Fedor Dostoevsky)
+
+- **Ce qui a été fait** : `C_Philosophes/Fedor_Dostoevsky.md` (**119 l.**) — 144ᵉ penseur de
+  `C_Philosophes/`, 153ᵉ fiche penseur au total. Biographie vérifiée en ligne (1821-1881, Moscou →
+  Saint-Pétersbourg ; ingénierie Nikolayev ; arrestation Petrashevsky 1849, Sibérie 1849-1854 ;
+  mariages 1857 et 1867 ; 4 enfants dont Lyubov). **16 œuvres majeures**, **10 idées clés**, **5
+  citations collationnées** sur la traduction Mongault (Livre V, ch. 4-5 : *La Révolte* et *Le Grand
+  Inquisiteur*). → [`PLAN/35_fiche_Dostoevsky.md`](./PLAN/35_fiche_Dostoevsky.md) · commit **`4f518af`**.
+- **Le résultat qui compte** : la formule « Tout est permis si Dieu n'existe pas » est une
+  **contraction** d'un passage plus long. La fiche de Sartre la portait déjà comme « reprise et
+  transformation » ; la fiche de Dostoïevski ajoute ce que le vault n'avait pas écrit : que le
+  passage original parle d'**immortalité et de loi morale**, pas seulement de Dieu (Mioussov rapporte
+  les paroles d'Ivan ; les termes centraux sont « anthropophage » et « immortalité »). Cette
+  précision est à **porter dans les deux fiches** — Sartre garde sa formule comme attestée, mais le
+  contexte du passage original est désormais consigné dans la fiche de l'auteur.
+- **Maillage posé** : `05_XIXe_Siecle/periode.md` §X (ligne Dostoïevski + checklist `[x]`) ; Sartre
+  (2 passages + footer), Camus, Vladimir_Soloviev — tous les passages « Dostoïevski » retournés en
+  liens `[[C_Philosophes/Fedor_Dostoevsky|Dostoïevski]]`. 8 **concepts** reliés (Angoisse, Angoisse
+  existentielle, Libre arbitre, Liberté, Nihilisme, Authenticité, Mort, Conscience) + 2 **disciplines**
+  (Littérature, Éthique).
+- **Mesures après lot** : `quality_gate.py` → **PORTE OUVERTE (7/7)** ; **427 fichiers / 7 831 liens** /
+  0 cassé / 0 fuite ; `--bidirectional` **OK** ; profondeur 0 sous seuil ; citations 0/0 ; artefacts
+  0 ; INDEX **705 l.** ; couverture **97/169 (57 %)** (sans œuvre liée : 72).
+- **Ce qui reste** : le Livre II (Mioussov, anthropophagie) reste non paginé — le vault n'a pas de
+  fiche de livre et la division russe par chapitres n'est pas vérifiée ; les lectures postérieures
+  (Freud, Lacan) restent un chantier ouvert, pas une omission.
 
 ### ▶ Reprise — 2026-11-25 (16ᵉ session — fiche d'œuvre *Système de l'idéalisme transcendantal*, Schelling)
 
