@@ -4,8 +4,8 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-12-01**, porte relancée sur `31f3262` — **dernier commit de
-> *contenu*** (fiche Maslow ; hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
+> Mesuré sur disque : **2026-12-01**, porte relancée sur `3414ca4` — **dernier commit de
+> *contenu*** (fiche d'œuvre Parménide ; hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
 > se rapporte à l'état mesuré, pas au sommet de `main`** (sinon chaque commit docs la périmerait).
 > Ne dater ce fichier qu'ainsi, avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un
 > chiffre d'un doc).
@@ -14,9 +14,9 @@
 
 ```
 quality_gate.py  →  PORTE OUVERTE (8/8)
-  428 fichiers · 7 854 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
-  profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 707 l. · casse exacte
-  collation 10/10 citations conformes (sources versionnées dans .collation/)
+  429 fichiers · 7 875 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
+  profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 708 l. · casse exacte
+  collation 15/15 citations conformes (sources versionnées dans .collation/)
 ```
 
 ## Chiffres du coffre
@@ -24,12 +24,22 @@ quality_gate.py  →  PORTE OUVERTE (8/8)
 | | |
 |---|---|
 | Penseurs | **170** (145 `C_Philosophes/` + 9 `F_Auteurs_Contemporains/` + 16 traditions) |
-| Œuvres | **94** fiches d'œuvre |
+| Œuvres | **95** fiches d'œuvre |
 | Concepts | **104** |
-| Couverture œuvre ↔ penseur | **97/170 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/170 (50 %)** ; **73** penseurs sans œuvre liée. Maslow (01-12) et Dostoïevski entrent au dénominateur : la fiche d'auteur corrige le sens du chiffre, pas le compteur. Mesure : `python3 scripts/coverage_authors.py` |
+| Couverture œuvre ↔ penseur | **99/170 (58 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 86/170 (50 %)** ; **71** penseurs sans œuvre liée. Maslow (01-12) et Dostoïevski entrent au dénominateur : la fiche d'auteur corrige le sens du chiffre, pas le compteur. Mesure : `python3 scripts/coverage_authors.py` |
 
 ## Où on est rendu
 
+- **19ᵉ session (2026-12-01)** : fiche d'œuvre `D_Oeuvres/Parmenide/Parmenide.md` — **80 l.**,
+  fragments **DK 28 B 1-19**, **5 citations collationnées** sur la traduction **Paul Tannery**
+  (*Pour l'histoire de la science hellène*, Alcan 1887, p. 243-246 : pages 243, 244, 244, 245,
+  245). Liens de retour dans Héraclite, Platon, Aristote, Empédocle ; fiche penseur corrigée
+  (`E_Concepts/Etre` existait, la ligne « à créer » était fausse). **S1 close à 12/12.** →
+  [`PLAN/38_oeuvre_Parmenide.md`](./PLAN/38_oeuvre_Parmenide.md) · commit `3414ca4`
+- **18ᵉ session (2026-12-01)** : fiche `C_Philosophes/Maslow.md` — **99 l.**, premier psychologue
+  humaniste du coffre, **3 citations collationnées** sur le texte intégral de « A Theory of Human
+  Motivation » (1943, p. 382, 370, 393). La formule du marteau, absente du texte de 1943, n'est
+  pas citée. → [`PLAN/37_fiche_Maslow.md`](./PLAN/37_fiche_Maslow.md) · commit `31f3262`
 - **17ᵉ session (2026-11-30 → 2026-12-01)** : fiche `C_Philosophes/Fiodor_Dostoievski.md` —
   **149 l.**, **7 citations collationnées avec leur page** (Mongault, NRF 1935, t. I : p. 77, 78,
   251, 259, 270, 272, 278), biographie 1821-1881 (bagne d'Omsk, Europe 1867-1871), **17 œuvres**,
@@ -65,22 +75,17 @@ quality_gate.py  →  PORTE OUVERTE (8/8)
 
 ## File immédiate
 
-1. **S1, la dernière œuvre** — `Parmenide` (fragments DK 28 B 1-19, grec), **deux préalables** :
-   (a) **reposer la question de l'accès au primaire** — le motif « secondaire assumé » vient de
-   tomber pour Schelling, il est peut-être faux ici aussi (éditations en ligne, DK numérisé,
-   Wikisource gr.) ; consigner la recherche, positive ou négative. (b) Parménide est **déjà compté**
-   comme couvert (simple mention dans la fiche Bruno) : la fiche **ne montera pas** le compteur de
-   la porte, elle **corrige le sens** du chiffre — l'écrire au pied de fiche.
-2. **Choix de nomenclature à trancher** — S1 écrivait `D_Oeuvres/Schelling/`, la fiche créée porte
-   le **titre** ; Bodin (24-11) porte le **nom de l'auteur**. Décider **une** règle pour `Parmenide`
-   et la consigner dans `AGENTS.md` (c'est une convention, pas un état).
-3. **Creusements** — `Malebranche` 86 l. (git 09-13), `Xenophon` 85 l. (git 09-15) ; *pas*
+1. **Nomenclature des œuvres à trancher** — 85 dossiers de `D_Oeuvres/` sur 95 finissent par le nom
+   de l'auteur (`Etre_Temps_Heidegger`), un seul porte l'auteur seul (`Jean_Bodin`), et
+   `Parmenide` porte le nom commun à l'auteur et à l'œuvre. Décider **une** règle et l'inscrire dans
+   `AGENTS.md` comme convention, avec l'exception nommée. Mesure : `ls -d D_Oeuvres/*/`.
+2. **Creusements** — `Malebranche` 86 l. (git 09-13), `Xenophon` 85 l. (git 09-15) ; *pas*
    `Robert_Owen`/`Nicolas_de_Cues` : faux positifs du filtre, touchés en novembre.
-4. **Le compteur de couverture, désormais double** — `coverage_report.py` compte un penseur dès
+3. **Le compteur de couverture, désormais double** — `coverage_report.py` compte un penseur dès
    qu'une fiche d'œuvre le **lie**, même pour le mentionner : **12** penseurs sont dans ce cas
-   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **85/170 (50 %)**. Arbitrage
-   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 97/170) ?
-5. **Option** — même cure pour `TODO.md` (100 387 o de blocs empilés ; non injecté, donc non bloquant).
+   (mesuré). Le sens strict se lit avec `scripts/coverage_authors.py` — **86/170 (50 %)**. Arbitrage
+   ouvert : faut-il que la **porte** affiche les deux (elle n'affiche pour l'instant que 99/170) ?
+4. **Option** — même cure pour `TODO.md` (106 ko de blocs empilés ; non injecté, donc non bloquant).
 
 ## Les trois rituels qui protègent le coffre
 

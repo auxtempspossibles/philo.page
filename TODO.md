@@ -6,6 +6,15 @@
 > Structure de référence : [README](./README) · Modèle de fiche : [C_Philosophes/_TEMPLATE](./C_Philosophes/_TEMPLATE).
 >
 >
+> **Dernière mise à jour : 2026-12-01 (5ᵉ temps)** — **Série S1 close : 12/12. Fiche d'œuvre Parménide.**
+> `D_Oeuvres/Parmenide/Parmenide.md` (**80 l.**, commit **`3414ca4`**) — fragments **DK 28 B 1-19**, **5 citations collationnées** sur la traduction **Paul Tannery** (*Pour l'histoire de la science hellène*, Paris, Félix Alcan, 1887, p. 243-246), versionnée dans `.collation/parmenide_tannery_1887.txt`.
+> **Le motif « sources secondaires assumées » est tombé, une deuxième fois.** La file le portait depuis octobre pour Parménide ; le primaire est librement collationnable sur Wikisource fr, avec ses ancres `pagenum`. Comme pour Schelling en 1800 : **un avis de faisabilité est une hypothèque, pas un fait**.
+> **Tannery n'est pas Diels-Kranz** : la fiche le dit deux fois. Tannery ne donne ni texte critique ni numérotation ; les « fr. » sont éditoriaux. Un passage chevauchant les pages 244-245 a été écarté plutôt que cité de travers.
+> **Trois corrections dans `C_Philosophes/Parmenide.md`** : `E_Concepts/Etre` n'est plus « à créer » (il existe, comme `Neant`) ; le lien vers l'œuvre est posé ; une ligne distingue les traductions citées (Simplicius, Sextus, Clément, Plotin) de celles du texte Tannery.
+> **Liens de retour** dans Héraclite, Platon, Aristote, Empédocle (exigés par la porte 2) ; `01_Antiquite/periode.md` porte le lien d'œuvre ; `INDEX.md` régénéré.
+> **Mesures** : `quality_gate.py` → **PORTE OUVERTE (8/8)** ; `verify_links` **429 fichiers / 7 875 liens / 0 cassé / 0 fuite / bidirectionnalité OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ; `INDEX.md` **708 l.** ; collation **15/15** ; couverture **99/170 (58 %)**, strict **86/170 (50 %)** — Parménide passe de « mention » à « auteur déclaré ».
+> **Le worker a refusé d'écrire une erreur du spec** : « Dioclès » comme témoin du poème (c'est un biographe stoïcien, pas un témoin de Parménide). Bonne façon de traiter un spec.
+>
 > **Dernière mise à jour : 2026-12-01 (4ᵉ temps)** — **S1 se referme sauf Parménide ; état remis d'aplomb après trois sessions de retard.**
 > `TODO.md` §Priorités annonçait encore « fait 9/12, reste Bodin, Schelling, Parménide » : **Bodin (24-11) et Schelling (25-11) sont faits depuis**. Corrigé en **11/12, reste 1** — `Parmenide` (DK 28 B 1-19), après avoir reposé la question de l'accès au primaire (Schelling a montré qu'un avis de faisabilité périmé est une hypothèque).
 > `NOW.md` portait encore **97/169** et **85/169** dans « File immédiate » alors que le tableau de tête et la mesure du jour disent **97/170** et **85/170** : corrigé.
@@ -677,28 +686,19 @@ les conventions de nommage (pas d'accents dans les noms de dossiers, ordre alpha
 
 ## 🔜 Priorités (ordre d'exécution)
 
-### ▶ En cours — Série S1 : les œuvres des penseurs qui n'en ont pas (couverture 48 % → ~57 %)
+### ✅ Série S1 — CLOSE : les œuvres des penseurs qui n'en ont pas (12/12)
 
-- **File** : 12 œuvres, rangs 26-60, ordre des liens entrants mesurés sur `C_Philosophes` (comptage
-  **remesuré le 05-11**, forme enracinée `[[C_Philosophes/…]]`) — détail et ordre dans
-  [PLAN](./PLAN) §18.5.2.
-- **Fait : 11/12** — `Principes_connaissance_humaine_Berkeley` (31-10), `Discorsi_Galilee` (31-10),
-  `Apophthegmes_Diogene` (02-11), `Nouveau_Christianisme` (05-11),
+- **12 fiches d'œuvre en six semaines** : `Principes_connaissance_humaine_Berkeley` (31-10),
+  `Discorsi_Galilee` (31-10), `Apophthegmes_Diogene` (02-11), `Nouveau_Christianisme` (05-11),
   `Les_Origines_de_la_France_contemporaine` (05-11), `First_Principles_Spencer` (05-11),
   `Pragmatism_James` (13-11), `Essence_du_christianisme_Feuerbach` (15-11),
-  `Giordano_Bruno` (*Dialoghi metafisici*, 16-11), `Jean_Bodin` (24-11),
-  `System_des_transzendentalen_Idealismus_Schelling` (25-11, **l'imprimé de 1800 s'est révélé
-  collationnable** : le motif « secondaires assumées » est tombé).
-- **Reste : 1** — `Parmenide` (fragments DK 28 B 1-19, grec), après avoir reposé la question de
-  l'accès au primaire (le précédent Schelling interdit de reconduire un avis périmé).
-- **Règle de sortie par œuvre** : citations collationnées mot à mot sur le texte primaire, statut
-  explicite (attesté / rapporté / non vérifié), maillage retour dans la fiche du penseur, 3 liens
-  entrants au minimum, et les cinq garde-fous à 0 (`verify_links`, `--bidirectional`,
-  `depth_metrics`, `citation_check`, `artifact_check`) avant commit.
-- **Suite possible** : creusements restants (`Malebranche`, `Nicolas_de_Cues`, `Robert_Owen`,
-  `Xenophon`) — **la normalisation du gabarit `## Postérité` est désormais documentée comme assumée**
-  dans [PLAN](./PLAN) §18.5.4 : 98 fiches sur 163 (90 dans `C_Philosophes/`, 8 dans
-  `F_Auteurs_Contemporains/`) en sont dépourvues, sans dette de profondeur.
+  `Giordano_Bruno` (16-11), `Jean_Bodin` (24-11),
+  `System_des_transzendentalen_Idealismus_Schelling` (25-11), `Parmenide` (01-12).
+- **Deux fois, le motif « secondaires assumées » est tombé** (Schelling en 1800, Parménide en 1887) :
+  le primaire était collationnable. La leçon est consignée dans `VERIFICATION.md` et dans la file.
+- **Couverture** : de 48 % à **99/170 (58 %)** au maillage, **86/170 (50 %)** au sens strict.
+- **Suite** : creusements (`Malebranche`, `Xenophon`), arbitrage de nomenclature des œuvres,
+  affichage du compteur strict dans la porte. Voir `NOW.md` § « File immédiate ».
 
 > ### ✅ K1 (clos) (backlog §5) : Philo de la technique / IA
 >

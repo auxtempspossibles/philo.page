@@ -15,6 +15,7 @@
 
 | Date | Session | Contenu |
 |---|---|---|
+| 2026-12-01 | 19ᵉ | Fiche d'œuvre Parménide : le primaire est collationnable, la série S1 est close à 12/12 |
 | 2026-12-01 | 18ᵉ | Fiche Abraham Maslow — reconnaissance par l'agent local, rédaction par un worker, collation sur l'article de 1943 |
 | 2026-12-01 | 17ᵉ (suite) | Vérification de la fiche Dostoïevski : 1 citation inventée, 1 passage découpé, 1 œuvre inexistante |
 | 2026-11-30 | 17ᵉ | Fiche Fiodor Dostoïevski (1821-1881) |
@@ -44,6 +45,32 @@
 ---
 
 ## Sessions et archive récente (2026-10-28 → 2026-12-01)
+
+### ▶ Reprise — 2026-12-01 (19ᵉ session — fiche d'œuvre Parménide, et la fin de S1)
+
+- **Ce qui a été fait** : `D_Oeuvres/Parmenide/Parmenide.md` (**80 l.**, commit **`3414ca4`**) —
+  fragments **DK 28 B 1-19**, **5 citations collationnées** sur la traduction **Paul Tannery**
+  (*Pour l'histoire de la science hellène*, Félix Alcan, 1887, p. 243-246). Récit complet dans
+  [`PLAN/38_oeuvre_Parmenide.md`](./PLAN/38_oeuvre_Parmenide.md).
+- **Le motif « sources secondaires assumées » est tombé, une deuxième fois.** La file le portait
+  depuis octobre pour Parménide. Wikisource fr donne le texte avec ses ancres `pagenum` :
+  `collation.py dump` en a tiré 10 465 o et 4 repères de page. Le primaire était librement
+  collationnable, exactement comme l'imprimé de Schelling en 1800. **Un avis de faisabilité est une
+  hypothèque, pas un fait** — la leçon de `PLAN/33` se vérifie une seconde fois.
+- **Tannery n'est pas Diels-Kranz**, et la fiche le dit deux fois : Tannery ne donne ni texte
+  critique ni numérotation, les « fr. » sont éditoriaux. Un passage qui chevauchait les pages
+  244-245 (« Il n'a pas été et ne sera pas… ») a été **écarté** plutôt que cité de travers.
+- **Trois corrections dans la fiche penseur** : `E_Concepts/Etre` n'était plus « à créer » depuis
+  longtemps (il existe, comme `Neant`) ; le lien vers l'œuvre manquait ; et les citations de
+  Diels-Kranz/Simplicius n'étaient pas distinguées de celles du texte Tannery — une ligne en
+  italique le dit désormais.
+- **Le worker a refusé une erreur du spec** : j'y avais mis « Dioclès » parmi les témoins du
+  poème. Dioclès de Magnésie est un biographe stoïcien, pas un témoin de Parménide. Il a nommé les
+  vrais témoins. C'est la bonne façon de traiter un spec : l'exécuter, pas le réciter.
+- **S1 est close à 12/12** — la série ouverte en octobre est terminée. Couverture : **99/170
+  (58 %)** au maillage, **86/170 (50 %)** au sens strict. Parménide était compté sur simple mention
+  dans la fiche Bruno ; il est désormais **auteur déclaré**, ce que la file annonçait : la fiche ne
+  monte pas le chiffre par magie, elle en **corrige le sens**.
 
 ### ▶ Reprise — 2026-12-01 (18ᵉ session — fiche Maslow, et la première délégation à l'agent local)
 

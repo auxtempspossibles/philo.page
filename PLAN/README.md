@@ -1,7 +1,7 @@
 # Archives des sections du plan
 
 > Une **section** de l'ancien `PLAN.md` = **un fichier**, numéroté, déplacé sans réécriture.
-> **38 fichiers de section** : la §0 (l'état d'octobre, périmé) puis les §1→§37 (hors ce
+> **39 fichiers de section** : la §0 (l'état d'octobre, périmé) puis les §1→§38 (hors ce
 > `README.md`). Compté sur disque le 2026-12-01 — `ls PLAN/*.md | grep -v README.md | wc -l`.
 > **Ne pas recopier ce nombre sans le remesurer** : chaque session ajoute un fichier.
 > À lire **uniquement sur demande nominative** (une reprise cite `PLAN/30_…`).
@@ -45,3 +45,4 @@
 - [`35_fiche_Dostoevsky.md`](./35_fiche_Dostoevsky.md) — SESSION 2026-11-30 — création de la fiche Fedor Dostoevsky  (4,481 o — réécrit le 2026-12-01)
 - [`36_vision_dialectique_open_core.md`](./36_vision_dialectique_open_core.md) — Vision long terme : Open-Source vérifié, Proof-of-Collation & Harnais Dialectique (2026-12-01)  (19 505 o)
 - [`37_fiche_Maslow.md`](./37_fiche_Maslow.md) — SESSION 2026-12-01 — fiche Maslow, déléguée à l'agent local  (5 522 o)
+- [`38_oeuvre_Parmenide.md`](./38_oeuvre_Parmenide.md) — SESSION 2026-12-01 — fiche d'œuvre Parménide, fin de la série S1  (5 732 o)

@@ -3,7 +3,7 @@
 > **Comment lire le plan du coffre (depuis 2026-11-24, lecture par section).**
 > - [`NOW.md`](./NOW.md) — l'**état mesuré du jour** : chiffres de la porte, file immédiate. **C'est ici qu'on reprend.**
 > - `PLAN.md` (ce fichier) — la **file vivante** uniquement. Il ne contient plus de journal de session.
-> - [`PLAN/`](./PLAN/README.md) — les **38 fichiers de section** (la §0 — état d'octobre, périmé — et les §1→§37), une par fichier, **inchangées**.
+> - [`PLAN/`](./PLAN/README.md) — les **39 fichiers de section** (la §0 — état d'octobre, périmé — et les §1→§38), une par fichier, **inchangées**.
 >   À lire **uniquement sur demande nominative** (« relis PLAN/18 »), jamais au démarrage.
 > - [`JOURNAL.md`](./JOURNAL.md) — le récit des sessions, en tête = la plus récente.
 > - [`TODO.md`](./TODO.md) — le registre d'avancement et son historique.
@@ -16,6 +16,18 @@
 
 ## File courante — 2026-12-01 (mesuré : [NOW.md](./NOW.md))
 
+### Fait le 2026-12-01 — fiche d'œuvre Parménide, et S1 close ([`PLAN/38_oeuvre_Parmenide.md`](./PLAN/38_oeuvre_Parmenide.md))
+
+`D_Oeuvres/Parmenide/Parmenide.md` (**80 l.**, commit `3414ca4`) — fragments DK 28 B 1-19, **5
+citations collationnées** sur la traduction **Paul Tannery** (*Pour l'histoire de la science
+hellène*, Alcan 1887, p. 243-246). **Le motif « secondaires assumées » est tombé**, comme pour
+Schelling : le primaire est librement collationnable. Liens de retour dans Héraclite, Platon,
+Aristote, Empédocle. Couverture **99/170 (58 %)** au maillage, **86/170 (50 %)** au sens strict —
+Parménide passe de « mention » à « auteur déclaré ».
+
+**Série S1 close : 12/12.** Berkeley, Galilée, Diogène, Saint-Simon, Taine, Spencer, James,
+Feuerbach, Bruno, Bodin, Schelling, Parménide.
+
 ### Fait le 2026-12-01 — fiche Maslow ([`PLAN/37_fiche_Maslow.md`](./PLAN/37_fiche_Maslow.md))
 
 `C_Philosophes/Maslow.md` (**99 l.**, commit `31f3262`) — premier psychologue humaniste du coffre,
@@ -23,29 +35,8 @@ maillage période XXe + `Authenticite` + `Eudaimonia`, `Inconscient` et le coura
 **volontairement écartés** (contresens). Source de collation versionnée : le texte intégral de
 « A Theory of Human Motivation » (1943), 27 pages, 3 citations verbatim aux p. 382, 370, 393.
 La formule du marteau, absente du texte de 1943, **n'est pas citée**.
-Maslow n'a pas d'œuvre : il entre au dénominateur du compteur, qui **baisse** à 97/170 (57 %).
-
-### Série S1 — œuvres ↔ penseurs ([`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.2 — 11/12 faits)
-
-**Fait le 25-11 (11/12)** : `D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/`
-(**378 l.**, **19 citations collationnées sur l'imprimé de 1800**, commit `eda589f`) — voir
-[`PLAN/33_oeuvre_Schelling_System.md`](./PLAN/33_oeuvre_Schelling_System.md).
-⚠️ **Le motif prévu (« sources secondaires assumées ») est tombé** : l'originale allemande est
-librement collationnable (Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, CC-PD-M, 516 p.). Couverture
-**96/168 → 97/168 (57 %)** au compteur de la porte — qui compte aussi les **mentions** :
-au sens strict (**auteur déclaré**), la couverture est **85/168 (50 %)**, soit **12** penseurs
-comptés à tort, dont Parménide. Mesure : `python3 scripts/coverage_authors.py`. **94** fiches
-d'œuvre ; **71** penseurs sans œuvre.
-
-Reste **1 fiche d'œuvre**, et **une question à reposer avant d'écrire** :
-
-| # | Œuvre cible | Langue | Approche |
-|---|---|---|---|
-| 1 | `D_Oeuvres/Parmenide/` — fragments DK 28 B 1-19 | grec | **(a) vérifier d'abord l'atteignabilité du primaire** (éditions en ligne, DK numérisé, Wikisource gr.) — le motif « secondaire assumé » ne se retient qu'après cette recherche, **consignée dans la section de session**, positive ou négative (précédent : Schelling, `PLAN/33` §33.1). Protocole et scripts : `VERIFICATION.md` § « Collationner un imprimé numérisé ». **(b)** Parménide est **déjà compté** comme couvert (simple mention dans la fiche Bruno) : la fiche **ne montera pas** le compteur de la porte, elle **corrige le sens** du chiffre — le dire dans la fiche et dans `coverage_report` |
-
-**À trancher au passage** : S1 écrivait `D_Oeuvres/Schelling/` ; la fiche créée porte le **titre**.
-Bodin (24-11) porte le **nom de l'auteur**. Choisir **une** règle de nommage pour `Parmenide` et
-l'inscrire dans `AGENTS.md` (une convention, jamais un état).
+Maslow n'a pas d'œuvre : il entre au dénominateur du compteur (97/170 à ce moment-là ; 99/170
+après Parménide).
 
 ### Creusements (§18.5.3, recoupé `git log -1` le 24-11)
 
@@ -66,7 +57,7 @@ l'inscrire dans `AGENTS.md` (une convention, jamais un état).
 - **Dossier ouvert** (consigné dans la fiche d'œuvre) : aucune source consultée n'affirme que
   Schelling ait retiré ou fait réimprimer le *System* de 1800 — ne pas répéter cette affirmation.
 - **Le compteur de couverture a deux sens** (mesuré 01-12, `scripts/coverage_authors.py`) :
-  **97/170** liés par une fiche d'œuvre, **85/170** dont l'œuvre est **déclarée auteur** ; 12
+  **99/170** liés par une fiche d'œuvre, **86/170** dont l'œuvre est **déclarée auteur** ; 12
   penseurs sont comptés sur simple **mention**. La porte n'affiche que le premier. **Arbitrage
   ouvert** : ajouter la ligne stricte à `quality_gate.py` (sortie `[INFO]`), ou la garder hors
   porte comme instrument de lecture ?
@@ -88,6 +79,6 @@ python3 scripts/coverage_authors.py    # si une œuvre est créée : le compteur
 ## Archives & feuilles de route
 
 - Section `0. Où on est — en 6 lignes` (l'état d'octobre, périmé) → [`PLAN/00_etat_octobre.md`](./PLAN/00_etat_octobre.md).
-- Les §1→36 (blockers clos, sessions, infra CI, site `philo.page`, vision long terme) → [`PLAN/`](./PLAN/README.md).
+- Les §1→38 (blockers clos, sessions, infra CI, site `philo.page`, vision long terme) → [`PLAN/`](./PLAN/README.md).
 - **Feuilles de route produit / écosystème** : site public [`PLAN/34_site_philo_page.md`](./PLAN/34_site_philo_page.md) · vision Open-Source, Proof-of-Collation & Harnais Dialectique [`PLAN/36_vision_dialectique_open_core.md`](./PLAN/36_vision_dialectique_open_core.md).
 - Les blocs « ▶ Reprise » → [`JOURNAL.md`](./JOURNAL.md).
