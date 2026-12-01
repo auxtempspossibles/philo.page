@@ -3,7 +3,8 @@
 > **Comment lire le plan du coffre (depuis 2026-11-24, lecture par section).**
 > - [`NOW.md`](./NOW.md) — l'**état mesuré du jour** : chiffres de la porte, file immédiate. **C'est ici qu'on reprend.**
 > - `PLAN.md` (ce fichier) — la **file vivante** uniquement. Il ne contient plus de journal de session.
-> - [`PLAN/`](./PLAN/README.md) — les **39 fichiers de section** (la §0 — état d'octobre, périmé — et les §1→§38), une par fichier, **inchangées**.
+> - [`PLAN/roadmap/`](./PLAN/roadmap/README.md) — les **4 vrais plans produit & infra** (mise en ligne `philo.page`, curateur, MCP / harnais dialectique).
+> - [`PLAN/`](./PLAN/README.md) — les **38 archives de sessions** (§0→§35, §37→§38), une par fichier, **inchangées**.
 >   À lire **uniquement sur demande nominative** (« relis PLAN/18 »), jamais au démarrage.
 > - [`JOURNAL.md`](./JOURNAL.md) — le récit des sessions, en tête = la plus récente.
 > - [`TODO.md`](./TODO.md) — le registre d'avancement et son historique.
@@ -76,9 +77,9 @@ python3 scripts/coverage_authors.py    # si une œuvre est créée : le compteur
 # récit en tête de JOURNAL.md ; état mesuré dans NOW.md.
 ```
 
-## Archives & feuilles de route
+## Feuilles de route (`PLAN/roadmap/`) & archives
 
-- Section `0. Où on est — en 6 lignes` (l'état d'octobre, périmé) → [`PLAN/00_etat_octobre.md`](./PLAN/00_etat_octobre.md).
-- Les §1→38 (blockers clos, sessions, infra CI, site `philo.page`, vision long terme) → [`PLAN/`](./PLAN/README.md).
-- **Feuilles de route produit / écosystème** : site public [`PLAN/34_site_philo_page.md`](./PLAN/34_site_philo_page.md) · vision Open-Source, Proof-of-Collation & Harnais Dialectique [`PLAN/36_vision_dialectique_open_core.md`](./PLAN/36_vision_dialectique_open_core.md).
+- **Priorité immédiate (site live)** : [`PLAN/roadmap/01_mise_en_ligne_github_pages.md`](./PLAN/roadmap/01_mise_en_ligne_github_pages.md) (prolonge [`PLAN/34_site_philo_page.md`](./PLAN/34_site_philo_page.md)).
+- **Plans futurs (rangés pour plus tard)** : curateur & fact-check [`PLAN/roadmap/02_harnais_curateur_contributions.md`](./PLAN/roadmap/02_harnais_curateur_contributions.md) · graphe LLM-ready, MCP & Harnais Dialectique [`PLAN/roadmap/03_graphe_mcp_harnais_dialectique.md`](./PLAN/roadmap/03_graphe_mcp_harnais_dialectique.md) · synthèse globale [`PLAN/roadmap/00_vision_open_core.md`](./PLAN/roadmap/00_vision_open_core.md).
+- **Archives de sessions** : §0→§35, §37→§38 → [`PLAN/`](./PLAN/README.md) · section 0 (octobre, périmé) → [`PLAN/00_etat_octobre.md`](./PLAN/00_etat_octobre.md).
 - Les blocs « ▶ Reprise » → [`JOURNAL.md`](./JOURNAL.md).

@@ -1,8 +1,11 @@
-# Archives des sections du plan
+# Archives des sections de session (`PLAN/`)
 
-> Une **section** de l'ancien `PLAN.md` = **un fichier**, numéroté, déplacé sans réécriture.
-> **39 fichiers de section** : la §0 (l'état d'octobre, périmé) puis les §1→§38 (hors ce
-> `README.md`). Compté sur disque le 2026-12-01 — `ls PLAN/*.md | grep -v README.md | wc -l`.
+> **Les vrais plans produit & infra** (mise en ligne `philo.page`, harnais curateur, MCP & harnais
+> dialectique) vivent dans [**`PLAN/roadmap/`**](./roadmap/README.md) (4 plans séparés).
+>
+> Ce dossier plat rassemble uniquement les **archives de sessions** du coffre (une session = un
+> fichier numéroté) : **38 fichiers** (§0→§35, §37→§38 ; §36 déplacé dans `PLAN/roadmap/`).
+> Compté sur disque le 2026-12-01 — `ls PLAN/*.md | grep -v README.md | wc -l`.
 > **Ne pas recopier ce nombre sans le remesurer** : chaque session ajoute un fichier.
 > À lire **uniquement sur demande nominative** (une reprise cite `PLAN/30_…`).
 > Le contexte de démarrage se lit dans [`../NOW.md`](../NOW.md) — jamais ici.
@@ -43,6 +46,5 @@
 - [`33_oeuvre_Schelling_System.md`](./33_oeuvre_Schelling_System.md) — SESSION 2026-11-25 — création de la fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800)  (8481 o)
 - [`34_site_philo_page.md`](./34_site_philo_page.md) — Architecture & feuille de route de `philo.page` (2026-11-30)  (6 643 o)
 - [`35_fiche_Dostoevsky.md`](./35_fiche_Dostoevsky.md) — SESSION 2026-11-30 — création de la fiche Fedor Dostoevsky  (4,481 o — réécrit le 2026-12-01)
-- [`36_vision_dialectique_open_core.md`](./36_vision_dialectique_open_core.md) — Vision long terme : Open-Source vérifié, Proof-of-Collation & Harnais Dialectique (2026-12-01)  (19 505 o)
 - [`37_fiche_Maslow.md`](./37_fiche_Maslow.md) — SESSION 2026-12-01 — fiche Maslow, déléguée à l'agent local  (5 522 o)
 - [`38_oeuvre_Parmenide.md`](./38_oeuvre_Parmenide.md) — SESSION 2026-12-01 — fiche d'œuvre Parménide, fin de la série S1  (5 732 o)
