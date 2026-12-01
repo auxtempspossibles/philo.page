@@ -66,7 +66,7 @@
 > « L'existence précède l'essence. » — *L'Existentialisme est un humanisme*, conférence du 29 octobre 1945 (Gallimard, 1946, p. 17). **Statut : attesté.**
 > « L'homme est condamné à être libre. » — *L'Être et le Néant* (1943), conclusion de la quatrième partie (« Avoir, faire et être »). **Statut : attesté.** Traduction anglaise Barnes (1958), p. 555.
 > « L'enfer, c'est les autres. » — *Huis clos* (1944), acte V, sc. 5 (réplique de Garcin à Inès). **Statut : attesté.**
-> « Tout est permis si Dieu n'existe pas. » — *L'Existentialisme est un humanisme* (1946). La formule vient en réalité de [[C_Philosophes/Fedor_Dostoevsky|Dostoïevski]] (*Les Frères Karamazov*) que Sartre reprend et transforme. **Statut : attesté (reformulation sartrienne d'une formule antérieure).**
+> « Tout est permis si Dieu n'existe pas. » — *L'Existentialisme est un humanisme* (1946). La formule vient en réalité de [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]] (*Les Frères Karamazov*) que Sartre reprend et transforme. **Statut : attesté (reformulation sartrienne d'une formule antérieure).**
 > « L'homme n'est rien d'autre que ce qu'il se fait. » — *L'Être et le Néant* (1943) ; reprise dans *L'Existentialisme est un humanisme* (1946, p. 22). **Statut : attesté.**
 > « Nous sommes sur un plan où il y a uniquement des hommes. » — *L'Existentialisme est un humanisme* (1946, p. 36). **Statut : attesté.**
 > « Être mort, c'est être la proie des vivants. » — *L'Être et le Néant* (1943), trad. Barnes p. 543. **Statut : attesté.**
@@ -84,7 +84,7 @@
 - **Influence · Fanon** → Sartre préface *Les Damnés de la terre* (1961) : « le tiers monde se découvre et se parle par cette voix ». Fanon prolonge l'engagement sartrien en l'enracinant dans la violence coloniale.
 - **Opposition · Levinas** → Dialogue au Collège philosophique ; *Totalité et infini* (1961) reproche à Sartre de privilégier l'ontologie sur l'éthique, le pour-soi sur le visage d'autrui. Critique prolongée dans *Autrement qu'être* (1974).
 - **Reprise · Derrida** → Débute en lisant Husserl *via* Sartre (mémoire sur *Le Problème de la genèse dans la philosophie de Husserl*, 1954). Sartre devient ensuite l'adversaire structuraliste à dépasser.
-- **Reprise · [[C_Philosophes/Fedor_Dostoevsky|Dostoïevski]]** → « Si Dieu n'existe pas, tout est permis » : formule que Sartre cite (d'Ivan Karamazov) au début de *L'Existentialisme est un humanisme* (1946, p. 26). Référence pivot du débat moderne sur la morale sans fondement théologique.
+- **Reprise · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]]** → « Si Dieu n'existe pas, tout est permis » : formule que Sartre cite (d'Ivan Karamazov) au début de *L'Existentialisme est un humanisme* (1946, p. 26). Référence pivot du débat moderne sur la morale sans fondement théologique.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
@@ -128,6 +128,6 @@
 
 ---
 *Créée le : 2026-09-06*
-*Mise à jour : 2026-09-20 — creusement : Postérité, 13 idées clés, 7 citations sourcées, correction date naissance (9 → 21 juin 1905) ; références à Levinas, Fanon, Derrida en texte seul (pas de fiche dans le vault pour ces penseurs, sauf Derrida : `06_Xxe_Siecle/Derrida/` est un dossier courant, pas une fiche philosophe). Dostoïevski est désormais fiché : `C_Philosophes/Fedor_Dostoevsky.md`.*
+*Mise à jour : 2026-09-20 — creusement : Postérité, 13 idées clés, 7 citations sourcées, correction date naissance (9 → 21 juin 1905) ; références à Levinas, Fanon, Derrida en texte seul (pas de fiche dans le vault pour ces penseurs, sauf Derrida : `06_Xxe_Siecle/Derrida/` est un dossier courant, pas une fiche philosophe). Dostoïevski est désormais fiché : `C_Philosophes/Fiodor_Dostoievski.md`.*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu), Britannica*
 *Fact-check (2026-09-20) : date de naissance 21 juin 1905 confirmée par Britannica et SEP ; date de décès 15 avril 1980 confirmée par les trois sources ; L'Être et le Néant 1943 et L'Existentialisme est un humanisme 1946 confirmés ; Critique de la raison dialectique 1960 confirmé ; Les Mots 1964 confirmé (publication Gallimard) ; Huis Clos 1944 (création)/1947 (publication) confirmé ; « l'enfer c'est les autres » attesté en acte V ; « existence précède essence » attesté p. 17. Reste à vérifier : les numéros de page exacts de la *Critique de la raison dialectique* (Pléiade Œuvres philosophiques, t. III, 2013 ?) — non consultés en ligne.*

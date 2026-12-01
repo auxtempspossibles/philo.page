@@ -128,9 +128,9 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
 - [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain [(SE
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
-- [[C_Philosophes/Fedor_Dostoevsky|Fedor Dostoevsky]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Russie)
 - [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
+- [[C_Philosophes/Fiodor_Dostoievski|Fiodor Dostoïevski]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Empire russe).
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
 - [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Naissance : 27 août 1770, Stuttgart (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
@@ -364,9 +364,9 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
 - [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Naissance : 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
-- [[C_Philosophes/Fedor_Dostoevsky|Fedor Dostoevsky]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Russie)
 - [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
+- [[C_Philosophes/Fiodor_Dostoievski|Fiodor Dostoïevski]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Empire russe).
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
 - [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, Londres (York House, demeure familiale près de Whitehall)
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis

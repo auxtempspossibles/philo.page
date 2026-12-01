@@ -40,7 +40,7 @@
 - Sophiologie, slavophilisme dépassé
 
 ## Influences
-- **À l'influence de :** Schelling (la dernière philosophie, la Révélation), Hegel (admiré puis critiqué), Schopenhauer, [[C_Philosophes/Fedor_Dostoevsky|Dostoïevski]] (l'ami), Platon et les Pères grecs
+- **À l'influence de :** Schelling (la dernière philosophie, la Révélation), Hegel (admiré puis critiqué), Schopenhauer, [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]] (l'ami), Platon et les Pères grecs
 - **Il a influencé :** Berdiaev, Boulgakov (la sophiologie), Florenski, les symbolistes (Blok et sa Dame Belle), toute la renaissance religieuse russe
 
 ## Citations marquantes
@@ -69,7 +69,7 @@
 - **Influence · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → le pessimisme traversé puis converti en tâche morale.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → le surhomme contre la divino-humanité ; l'Antéchrist comme réponse au maître.
 - **Opposition · [[C_Philosophes/Comte|Comte]]** → le positivisme et le culte de l'Humanité combattus comme religion sans Dieu.
-- **Continuité · [[C_Philosophes/Fedor_Dostoevsky|Dostoïevski]]** → l'ami, le frère en Dieu-humanité (l'idée russe partagée).
+- **Continuité · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]]** → l'ami, le frère en Dieu-humanité (l'idée russe partagée).
 - **Filiation · Berdiaev, Boulgakov, Florenski** → les héritiers sophiologues de la renaissance religieuse russe.
 
 ## Hubs
