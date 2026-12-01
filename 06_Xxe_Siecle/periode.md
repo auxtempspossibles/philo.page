@@ -130,6 +130,7 @@ Le XXe siècle invente une **troisième catégorie** du réel à côté de la ma
 | Penseur | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Norbert Wiener** | 1894–1964 | [C_Philosophes/Norbert_Wiener.md](../C_Philosophes/Norbert_Wiener) | **Cybernétique** (*Cybernetics*, 1948) : rétroaction, information, animal et machine ; la « seconde révolution industrielle » (*The Human Use of Human Beings*, 1950) ; le **Golem** et l'alignement (*God and Golem, Inc.*, 1964) ; le refus de 1947 (« A Scientist Rebels ») |
+| **Abraham Maslow** | 1908–1970 | [C_Philosophes/Maslow.md](../C_Philosophes/Maslow) | Psychologie humaniste ; hiérarchie des besoins, actualisation de soi |
 
 ## Avant / Après
 

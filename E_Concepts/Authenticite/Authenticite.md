@@ -25,6 +25,7 @@ menée « à la manière des autres », dans le anonymat de « on » (*das Man*)
 - **Sartre** — la mauvaise foi est la fuite devant la liberté ; l'authenticité consiste à reconnaître qu'on est responsable de ce qu'on fait de soi.
 - **Camus** — l'absurde assumé sans consolation : la lucidité est la forme moderne de l'authenticité.
 - **Charles Taylor** — l'éthique de l'authenticité est un idéal moral moderne, menacé par le relativisme et le narcissisme ; il faut la replacer dans un horizon de sens partagé.
+- **Maslow** — l'actualisation de soi : devenir ce que l'on peut être, non par un retour sur soi mais par l'accomplissement de ses potentialités ([[C_Philosophes/Maslow\|Maslow]]).
 
 ## Débats
 - **Authenticité ou sincérité ?** — la sincérité est la conformité à ce qu'on éprouve ; l'authenticité est la fidélité à ce qu'on est et à ce qu'on choisit d'être. Les deux peuvent entrer en conflit.

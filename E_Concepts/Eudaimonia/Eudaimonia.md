@@ -17,6 +17,7 @@ téléologie aristotélicienne.
 - [[C_Philosophes/Aristote\|Aristote]] : le but final de la vie est l'*eudaimonia*, atteint par l'exercice de la raison (*Éthique à Nicomaque*, ~340 av. J.-C.) ; « le bonheur dépend de nous-mêmes ».
 - [[C_Philosophes/Platon\|Platon]] : contrepoint — l'eudaimonia aristotélicienne se démarque de la théorie platonicienne des Formes.
 - [[C_Philosophes/Kant\|Kant]] : contradicteur moderne — sa morale déontologique (devoir) rejette l'eudemonisme comme fondement de la morale.
+- [[C_Philosophes/Maslow\|Maslow]] : la « vie bonne » traduite en psychologie — l'actualisation de soi comme floraison de ce que l'organisme peut devenir ; lecture naturaliste, sans téléologie cosmique.
 
 ## Le problème
 

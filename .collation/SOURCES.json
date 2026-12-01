@@ -12,11 +12,15 @@
       ".collation/karamazov_mongault_t1_II-06.txt",
       ".collation/karamazov_mongault_t1_V-04.txt",
       ".collation/karamazov_mongault_t1_V-05.txt"
+    ],
+    "C_Philosophes/Maslow.md": [
+      ".collation/maslow_1943.txt"
     ]
   },
   "editions": {
     ".collation/karamazov_mongault_t1_II-06.txt": "Dostoïevski, Les Frères Karamazov, trad. Henri Mongault, NRF 1935 (1re éd. 1923), t. I, livre II ch. VI",
     ".collation/karamazov_mongault_t1_V-04.txt": "idem, livre V ch. IV (« La révolte »)",
-    ".collation/karamazov_mongault_t1_V-05.txt": "idem, livre V ch. V (« Le Grand Inquisiteur »)"
+    ".collation/karamazov_mongault_t1_V-05.txt": "idem, livre V ch. V (« Le Grand Inquisiteur »)",
+    ".collation/maslow_1943.txt": "A. H. Maslow, « A Theory of Human Motivation », Psychological Review 50(4), 1943, p. 370-396 — texte intégral (Classics in the History of Psychology, psychclassics.yorku.ca)"
   }
 }
