@@ -18,6 +18,12 @@ Ollama **locale** expose le même service, gratuitement et sans clé :
 Le patch rend la base **configurable** (`ollamaBaseUrl` dans `~/.pi/agent/web-search.json`) ;
 sans configuration, le comportement d'origine est conservé à l'identique.
 
+**Ce patch est un secours, pas la solution principale.** La recherche qui marche sans rien
+patcher est **Exa MCP** (`provider: exa`, zéro clé, chemin amont de l'extension) ; c'est elle qui
+doit être primaire dans `searchRouting`, le local ne venant qu'en second. L'endpoint local
+`/api/experimental/web_search` n'est **pas documenté** par Ollama (la doc officielle ne connaît que
+`https://ollama.com/api/web_search`, avec clé) : il peut disparaître d'une version à l'autre.
+
 Idempotent : relancer le script ne réapplique rien (il vérifie avant). À relancer **après
 chaque mise à jour** de `pi-web-access` (l'extension vit dans `~/.pi/agent/npm/node_modules/`).
 

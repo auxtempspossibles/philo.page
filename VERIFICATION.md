@@ -520,7 +520,37 @@ Barni, et le pied de fiche doit **nommer l'édition réellement ouverte** — à
   par `localhost:11434/api/experimental/web_search` avec l'hôte **codé en dur** (ignore `OLLAMA_HOST`),
   en enregistrant ses **propres tools homonymes**. Désinstallé le 28-09.
 
-### Réparer `web_search` : instance Ollama locale (`scripts/patch_pi_web_access.py`)
+### Recherche web : la hiérarchie permanente (état 2026-12-01)
+
+| Rang | Voie | Clé ? | Statut |
+|---|---|---|---|
+| **1** | **Exa MCP zéro-config** (`provider: exa`) | **non** | **primaire** — chemin officiel de `pi-web-access`, vérifié le 2026-12-01 : résultats réels sans aucune clé (BnF, Wikisource, éditeurs) |
+| 2 | **Ollama en local** — `http://localhost:11434/api/experimental/web_search` | non | **secours** — passe par un patch (endpoint *expérimental*, non documenté) |
+| 3 | Ollama Cloud — `https://ollama.com/api/web_search` | oui | **hors service** : `402 Add usage credits`. Service **distinct** de l'inférence (24 000 requêtes de modèle/7 j et zéro crédit de recherche) |
+| 4 | Paquet officiel `@ollama/pi-web-search` | non | utilisable **mais** il enregistre un outil nommé `web_search`, **homonyme** de celui de `pi-web-access` → exige `toolNames` dans `pi-web-access` pour renommer. C'est la cause de son désinstallations le 2026-09-28 |
+
+**Ce que dit la documentation Ollama** (`docs.ollama.com/capabilities/web-search`) : l'API de
+recherche est `POST https://ollama.com/api/web_search`, **avec clé** — « A free Ollama account is
+required » — et `max_results` plafonné à 10. L'endpoint local `/api/experimental/web_search` n'y
+figure **pas** : c'est un endpoint expérimental, exploité par le paquet officiel ci-dessus, mais non
+garanti. D'où le classement : Exa d'abord (amont, durable), le local en secours.
+
+Configuration retenue (`~/.pi/agent/web-search.json`) — `searchProvider` **retiré**, car un provider
+unique l'emporte sur `searchRouting` :
+
+```json
+"searchRouting": {
+  "providers": ["exa", "ollama"],
+  "fallbackOn": ["quota", "transient", "network", "invalid-response"]
+},
+"ollamaBaseUrl": "http://localhost:11434"
+```
+
+Vérifié dans un processus neuf (extension chargée à la main) : la même requête donne
+`Provider: exa` et des résultats, sans clé. **Un redémarrage de pi est nécessaire** — sans quoi
+l'extension garde en mémoire l'ancien code et l'ancienne config (symptôme : la 402 continue).
+
+### Le patch du provider Ollama (`scripts/patch_pi_web_access.py`) — secours seulement
 
 L'extension `pi-web-access` (dans `~/.pi/agent/npm/node_modules/pi-web-access/`) appelait en dur
 `https://ollama.com/api/web_search`. Le patch rend la base configurable et bascule sur l'instance
