@@ -93,4 +93,5 @@ collationné.
   exception nommée.
 - **Creusements** : `Malebranche` (86 l.), `Xenophon` (85 l.).
 - **Le compteur de couverture à deux sens** : que la porte affiche aussi le strict.
-- **Cure de `TODO.md`** : 106 ko de blocs empilés, non injecté, non bloquant.
+- ~~Cure de `TODO.md`~~ **faite dans la même journée** : 112 582 → 35 546 o, les 35 blocs
+  historiques archivés dans `notes/TODO_historique_2026-12-01.md` (texte inchangé).

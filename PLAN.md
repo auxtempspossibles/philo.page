@@ -53,8 +53,8 @@ après Parménide).
 - *Manufacturing Consent* : texte non libre + débat Srebrenica/Rwanda que le coffre ne tranche pas.
 - CI : le runner `zotac-philo-1` suppose le Zotac **allumé** ; la décision « self-hosted vs retour
   à `ubuntu-latest` quand le compte sera réglé » est notée dans [`PLAN/31_infra_CI_self_hosted.md`](./PLAN/31_infra_CI_self_hosted.md).
-- Cure `TODO.md` (100 387 o, blocs « Dernière mise à jour » empilés) : **non bloquant** (non
-  injecté), même traitement possible que `PLAN.md` si on le veut.
+- ~~Cure `TODO.md`~~ **faite le 2026-12-01** : 112 582 → **35 546 o**, les 35 blocs historiques
+  archivés dans `notes/TODO_historique_2026-12-01.md` (texte inchangé, vérifié ligne à ligne).
 - **Dossier ouvert** (consigné dans la fiche d'œuvre) : aucune source consultée n'affirme que
   Schelling ait retiré ou fait réimprimer le *System* de 1800 — ne pas répéter cette affirmation.
 - **Le compteur de couverture a deux sens** (mesuré 01-12, `scripts/coverage_authors.py`) :
