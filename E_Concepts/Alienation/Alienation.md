@@ -14,6 +14,7 @@ asservir : l'homme adore ou sert sa propre création défigurée.
 - [[C_Philosophes/Feuerbach\|Feuerbach]] : l'aliénation **religieuse** — l'homme projette son essence générique (*Gattungswesen*) en Dieu ; « le secret de la théologie, c'est l'anthropologie ».
 - [[C_Philosophes/Karl_Marx\|Marx]] : l'aliénation du **travail** — le travailleur est aliéné par son produit, par le processus et par ses semblables (*Manuscrits de 1844*) ; à libérer par la **praxis**, non par la seule conscience.
 - [[C_Philosophes/Hegel\|Hegel]] : l'Esprit s'extériorise et se retrouve — l'aliénation comme moment surmonté (voir [[E_Concepts/Dialectique/Dialectique\|Dialectique]]).
+- [[C_Philosophes/Fiodor_Dostoievski\|Dostoïevski]] : l'aliénation **de soi** — le double qui prend la place du sujet (*Le Double*, 1846), et l'homme du sous-sol, étranger à ses propres actes comme à ses propres mots. Ce n'est pas l'aliénation par le travail ni par la religion, mais la division du moi.
 - **XXe siècle** — [[C_Philosophes/Sartre\|Sartre]] (*Saint Genet*), l'École de Francfort (matérialisme critique) : à développer.
 
 ## Les quatre formes de l'aliénation (Marx)

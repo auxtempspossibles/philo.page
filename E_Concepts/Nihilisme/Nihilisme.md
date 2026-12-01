@@ -105,7 +105,7 @@ Le mot est piégé : il sert autant à décrire qu'à disqualifier. D'où la né
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Gianni_Vattimo|Vattimo]] · [[C_Philosophes/Camus|Camus]] · [[C_Philosophes/Fichte|Fichte]] · [[C_Philosophes/Vladimir_Soloviev|Soloviev]] · [[C_Philosophes/Leon_Tolstoi|Tolstoï]] · [[C_Philosophes/Schopenhauer|Schopenhauer]]
+- Penseurs : [[C_Philosophes/Nietzsche|Nietzsche]] · [[C_Philosophes/Heidegger|Heidegger]] · [[C_Philosophes/Gianni_Vattimo|Vattimo]] · [[C_Philosophes/Camus|Camus]] · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]] · [[C_Philosophes/Fichte|Fichte]] · [[C_Philosophes/Vladimir_Soloviev|Soloviev]] · [[C_Philosophes/Leon_Tolstoi|Tolstoï]] · [[C_Philosophes/Schopenhauer|Schopenhauer]]
 - Concepts : [[E_Concepts/Neant/Neant|Néant]] · [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]]
 - Œuvres : [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la morale]] · [[D_Oeuvres/Mythe_de_Sisyphe_Camus/Mythe_de_Sisyphe_Camus|Le Mythe de Sisyphe]]
 - Courants : [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]]

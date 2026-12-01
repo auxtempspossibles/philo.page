@@ -69,7 +69,7 @@
 - **Influence · [[C_Philosophes/Schopenhauer|Schopenhauer]]** → le pessimisme traversé puis converti en tâche morale.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → le surhomme contre la divino-humanité ; l'Antéchrist comme réponse au maître.
 - **Opposition · [[C_Philosophes/Comte|Comte]]** → le positivisme et le culte de l'Humanité combattus comme religion sans Dieu.
-- **Continuité · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]]** → l'ami, le frère en Dieu-humanité (l'idée russe partagée).
+- **Continuité · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]]** → l'ami des dernières années, le frère en Dieu-humanité (l'idée russe partagée) ; mais Soloviev critiquera ensuite le nationalisme russe et la divinisation du peuple, que le *Discours sur Pouchkine* de 1880 avait portés à son comble.
 - **Filiation · Berdiaev, Boulgakov, Florenski** → les héritiers sophiologues de la renaissance religieuse russe.
 
 ## Hubs

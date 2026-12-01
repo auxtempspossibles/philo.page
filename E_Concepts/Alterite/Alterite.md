@@ -50,7 +50,7 @@ l 'irrecevabilité absolue).
 
 ## Voir aussi
 
-- Penseurs : [[C_Philosophes/Levinas|Levinas]] · [[C_Philosophes/Judith_Butler|Butler]] · [[C_Philosophes/Sartre|Sartre]]
+- Penseurs : [[C_Philosophes/Levinas|Levinas]] · [[C_Philosophes/Judith_Butler|Butler]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]]
 - Œuvres : [[D_Oeuvres/Totalite_et_Infini_Levinas/Totalite_et_Infini_Levinas|Totalité et Infini]] · [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]] · [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble]]
 - Concepts : [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]] · [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Differend/Differend|Différend]]
 - Période : [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]]
