@@ -1,0 +1,243 @@
+---
+import '../styles/global.css';
+import { CATEGORIES, GITHUB_REPO_URL } from '../lib/vault';
+
+interface Props {
+  title: string;
+  description?: string;
+  activeNav?: string;
+}
+
+const {
+  title,
+  description = 'Encyclopédie philosophique ouverte, sourcée et reliée — propulsée par GitHub.',
+  activeNav = '',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} — philo.page</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      (function () {
+        const stored = localStorage.getItem('philo-theme');
+        if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">φ</span>
+          <span>philo.page</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigation principale">
+          {CATEGORIES.slice(0, 6).map((cat) => (
+            <a
+              href={`/categorie/${cat.key}/`}
+              class={activeNav === cat.key ? 'active' : ''}
+            >
+              {cat.shortLabel}
+            </a>
+          ))}
+          <a href="/graphe/" class={activeNav === 'graphe' ? 'active' : ''}>
+            Graphe
+          </a>
+          <a href="/contribuer/" class={activeNav === 'contribuer' ? 'active' : ''}>
+            Contribuer (IA)
+          </a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="search-trigger" id="open-search" aria-label="Rechercher">
+            <span>Rechercher…</span>
+            <span class="kbd">⌘K</span>
+          </button>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Changer le thème" title="Mode clair / sombre">
+            ◐
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <strong>philo.page</strong> — Base de connaissances philosophiques maintenue sur{' '}
+        <a href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">GitHub</a> ·
+        <a href="/contribuer/">Protocole de contribution (humains &amp; IA)</a> ·
+        <a href="/api/corpus.json">API Corpus JSON</a> ·
+        <a href="/api/needs.json">Chantiers ouverts JSON</a>
+      </p>
+    </footer>
+
+    <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Recherche dans le corpus">
+      <div class="search-dialog">
+        <div class="search-input-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="search-modal-input"
+            placeholder="Chercher un penseur, une œuvre, un concept…"
+            autocomplete="off"
+          />
+          <span class="kbd">ESC</span>
+        </div>
+        <div class="search-results" id="search-results">
+          <p style="padding: 1rem; color: var(--text-muted); margin: 0; font-size: 0.9rem;">
+            Tapez un nom ou une notion (ex. Platon, Kant, Justice, Schelling…).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script is:inline>
+      (function () {
+        const themeBtn = document.getElementById('theme-toggle');
+        themeBtn?.addEventListener('click', () => {
+          const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          if (isDark) {
+            document.documentElement.removeAttribute('data-theme');
+            localStorage.setItem('philo-theme', 'light');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            localStorage.setItem('philo-theme', 'dark');
+          }
+        });
+
+        const modal = document.getElementById('search-modal');
+        const openBtn = document.getElementById('open-search');
+        const input = document.getElementById('search-modal-input');
+        const resultsEl = document.getElementById('search-results');
+        let indexCache = null;
+
+        function normalize(str) {
+          return (str || '')
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .toLowerCase();
+        }
+
+        async function loadIndex() {
+          if (indexCache) return indexCache;
+          const res = await fetch('/search-index.json');
+          indexCache = await res.json();
+          return indexCache;
+        }
+
+        function escapeHtml(str) {
+          return (str || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+        }
+
+        async function renderResults(query) {
+          const items = await loadIndex();
+          const q = normalize(query.trim());
+          if (!q) {
+            resultsEl.innerHTML =
+              '<p style="padding: 1rem; color: var(--text-muted); margin: 0; font-size: 0.9rem;">Tapez un nom ou une notion (ex. Platon, Kant, Justice, Schelling…).</p>';
+            return;
+          }
+
+          const terms = q.split(/\s+/).filter(Boolean);
+          const scored = [];
+          for (const item of items) {
+            const titleN = normalize(item.title);
+            const excerptN = normalize(item.excerpt);
+            const catN = normalize(item.categoryLabel);
+            let score = 0;
+            let allMatch = true;
+            for (const t of terms) {
+              if (titleN.startsWith(t)) score += 10;
+              else if (titleN.includes(t)) score += 6;
+              else if (catN.includes(t)) score += 3;
+              else if (excerptN.includes(t)) score += 2;
+              else {
+                allMatch = false;
+                break;
+              }
+            }
+            if (allMatch) scored.push({ item, score });
+          }
+
+          scored.sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, 'fr'));
+          const top = scored.slice(0, 18);
+
+          if (top.length === 0) {
+            resultsEl.innerHTML =
+              '<p style="padding: 1rem; color: var(--text-muted); margin: 0; font-size: 0.9rem;">Aucun résultat trouvé.</p>';
+            return;
+          }
+
+          resultsEl.innerHTML = top
+            .map(
+              ({ item }) => `
+              <a class="search-item" href="${item.url}">
+                <div class="search-item-top">
+                  <span class="search-item-title">${escapeHtml(item.title)}</span>
+                  <span class="pill">${escapeHtml(item.categoryLabel)}</span>
+                </div>
+                ${item.excerpt ? `<div class="search-item-excerpt">${escapeHtml(item.excerpt)}</div>` : ''}
+              </a>`
+            )
+            .join('');
+        }
+
+        function openModal(initialQuery) {
+          modal?.classList.add('open');
+          loadIndex();
+          if (input) {
+            if (typeof initialQuery === 'string') {
+              input.value = initialQuery;
+              renderResults(initialQuery);
+            }
+            setTimeout(() => input.focus(), 10);
+          }
+        }
+
+        function closeModal() {
+          modal?.classList.remove('open');
+        }
+
+        openBtn?.addEventListener('click', () => openModal());
+        modal?.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal();
+        });
+        input?.addEventListener('input', (e) => renderResults(e.target.value));
+
+        document.addEventListener('keydown', (e) => {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            if (modal?.classList.contains('open')) closeModal();
+            else openModal();
+          } else if (e.key === 'Escape') {
+            closeModal();
+          }
+        });
+
+        window.__openPhiloSearch = openModal;
+      })();
+    </script>
+  </body>
+</html>

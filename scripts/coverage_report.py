@@ -56,7 +56,7 @@ BUDGET = {
 # des matières).
 DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md",
         "INDEX.md")
-SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules")
+SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules", "site")
 
 
 def collect():

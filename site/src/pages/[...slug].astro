@@ -1,0 +1,196 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORIES, CATEGORY_BY_KEY, getVault, type CategoryKey, type VaultEntry } from '../lib/vault';
+
+export function getStaticPaths() {
+  const vault = getVault();
+  return vault.entries.map((entry) => ({
+    params: { slug: entry.slug },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: VaultEntry;
+}
+
+const { entry } = Astro.props;
+const vault = getVault();
+const catMeta = CATEGORY_BY_KEY[entry.category];
+
+// Group backlinks by category
+const backlinkGroups: Array<{ category: CategoryKey; label: string; items: VaultEntry[] }> = [];
+for (const cat of CATEGORIES) {
+  const items = entry.backlinkSlugs
+    .map((s) => vault.bySlug.get(s))
+    .filter((e): e is VaultEntry => Boolean(e && e.category === cat.key));
+  if (items.length > 0) {
+    backlinkGroups.push({ category: cat.key, label: cat.label, items });
+  }
+}
+
+// Direct connected links for the left sidebar (sorted by backlink importance)
+const allNeighborSlugs = Array.from(
+  new Set([...entry.outgoingSlugs, ...entry.backlinkSlugs])
+).filter((s) => s !== entry.slug && vault.bySlug.has(s));
+
+const directLinks = allNeighborSlugs
+  .map((s) => vault.bySlug.get(s)!)
+  .sort((a, b) => b.backlinkSlugs.length - a.backlinkSlugs.length || a.title.localeCompare(b.title, 'fr'))
+  .slice(0, 14)
+  .map((n) => ({
+    title: n.title,
+    url: n.url,
+    categoryLabel: CATEGORY_BY_KEY[n.category].shortLabel,
+    color: CATEGORY_BY_KEY[n.category].accent,
+  }));
+
+const graphFocusUrl = `/graphe/?focus=${encodeURIComponent(entry.slug)}`;
+---
+
+<BaseLayout
+  title={entry.title}
+  description={entry.excerpt || `${entry.title} — ${catMeta.label} sur philo.page`}
+  activeNav={entry.category}
+>
+  <div class="article-shell">
+    <!-- Left Sidebar: Direct Connections List & Link to Full Graph -->
+    <aside class="sidebar-left" aria-label="Connexions et métadonnées">
+      <div class="panel">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.65rem;">
+          <h2 class="panel-title" style="margin: 0;">Connexions ({allNeighborSlugs.length})</h2>
+        </div>
+
+        <a class="graph-cta-btn" href={graphFocusUrl}>
+          Explorer dans le graphe ↗
+        </a>
+
+        {directLinks.length > 0 ? (
+          <ul class="sidebar-links-list">
+            {directLinks.map((link) => (
+              <li>
+                <a href={link.url}>
+                  <span class="cat-dot" style={`background: ${link.color};`} aria-hidden="true"></span>
+                  <span>{link.title}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p style="margin: 0.5rem 0 0; color: var(--text-muted);">Aucun lien direct.</p>
+        )}
+
+        {allNeighborSlugs.length > directLinks.length && (
+          <p style="margin: 0.65rem 0 0; font-size: 0.78rem; color: var(--text-muted);">
+            + {allNeighborSlugs.length - directLinks.length} autres —{' '}
+            <a href={graphFocusUrl}>tout voir dans le graphe</a>
+          </p>
+        )}
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title">Maillage de la fiche</h2>
+        <dl class="infobox-list">
+          <div class="infobox-row">
+            <dt>Liens sortants</dt>
+            <dd>{entry.outgoingSlugs.length} fiches liées</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Rétroliens</dt>
+            <dd>{entry.backlinkSlugs.length} fiches pointent ici</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Volume</dt>
+            <dd>{entry.wordCount.toLocaleString('fr-FR')} mots ({entry.lineCount} l.)</dd>
+          </div>
+        </dl>
+      </div>
+    </aside>
+
+    <!-- Main Article -->
+    <article class="article-main">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a>
+        <span>/</span>
+        <a href={`/categorie/${entry.category}/`}>{catMeta.label}</a>
+        <span>/</span>
+        <span>{entry.title}</span>
+      </nav>
+
+      <header class="article-header">
+        <h1>{entry.title}</h1>
+        <div class="article-meta">
+          <span class="pill">{catMeta.shortLabel}</span>
+          {entry.verificationStatus === 'collated' && (
+            <span class="pill pill-collated">✓ {entry.verificationLabel}</span>
+          )}
+          {entry.verificationStatus === 'verified' && (
+            <span class="pill pill-verified">✓ {entry.verificationLabel}</span>
+          )}
+          <a
+            class="github-edit"
+            href={entry.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Voir / proposer une correction sur GitHub ↗
+          </a>
+        </div>
+      </header>
+
+      <div class="prose" set:html={entry.html} />
+
+      {backlinkGroups.length > 0 && (
+        <section class="backlinks-section" aria-labelledby="backlinks-heading">
+          <h2 id="backlinks-heading">
+            Ce qui mène ici ({entry.backlinkSlugs.length} rétrolien{entry.backlinkSlugs.length > 1 ? 's' : ''})
+          </h2>
+          <div class="backlinks-groups">
+            {backlinkGroups.map((group) => (
+              <div class="backlink-group">
+                <h3>{group.label} ({group.items.length})</h3>
+                <ul>
+                  {group.items.map((item) => (
+                    <li>
+                      <a href={item.url}>{item.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+    </article>
+
+    <!-- Right Sidebar: Infobox & TOC -->
+    <aside class="sidebar-right" aria-label="Repères et sommaire">
+      {entry.infobox.length > 0 && (
+        <div class="panel">
+          <h2 class="panel-title">Repères</h2>
+          <dl class="infobox-list">
+            {entry.infobox.map((row) => (
+              <div class="infobox-row">
+                <dt>{row.label}</dt>
+                <dd>{row.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      )}
+
+      {entry.toc.length > 0 && (
+        <div class="panel">
+          <h2 class="panel-title">Sommaire</h2>
+          <ul class="toc-list">
+            {entry.toc.map((item) => (
+              <li class={item.depth === 3 ? 'toc-depth-3' : ''}>
+                <a href={`#${item.id}`}>{item.text}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </aside>
+  </div>
+</BaseLayout>

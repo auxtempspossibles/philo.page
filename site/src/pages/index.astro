@@ -1,0 +1,163 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORIES, CATEGORY_BY_KEY, getVault } from '../lib/vault';
+
+const vault = getVault();
+
+// Featured entries: collated works + richest philosophers
+const featured = [
+  ...vault.entries
+    .filter((e) => e.verificationStatus === 'collated')
+    .sort((a, b) => b.lineCount - a.lineCount)
+    .slice(0, 4),
+  ...vault.byCategory.philosophes
+    .slice()
+    .sort((a, b) => b.backlinkSlugs.length - a.backlinkSlugs.length)
+    .slice(0, 4),
+];
+
+const parcours = [
+  {
+    title: '1. Antiquité grecque & romaine',
+    desc: 'De l’Académie d’Athènes au stoïcisme impérial : Platon, Aristote, Épictète, Sénèque et Marc Aurèle.',
+    links: [
+      { label: 'Période : Antiquité', url: '/01_Antiquite/periode/' },
+      { label: 'Platon', url: '/C_Philosophes/Platon/' },
+      { label: 'Aristote', url: '/C_Philosophes/Aristote/' },
+      { label: 'Épictète', url: '/C_Philosophes/Epictete/' },
+    ],
+  },
+  {
+    title: '2. Esthétique & Art',
+    desc: 'De la beauté sensible au jugement de goût et à l’œuvre d’art comme lieu de vérité.',
+    links: [
+      { label: 'Beauté / Esthétique', url: '/E_Concepts/Beaute_Esthetique/Beaute_Esthetique/' },
+      { label: 'Critique de la faculté de juger (Kant)', url: '/D_Oeuvres/Critique_Jugement_Kant/Critique_Jugement_Kant/' },
+      { label: 'Système de l’idéalisme transcendantal (Schelling)', url: '/D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling/' },
+    ],
+  },
+  {
+    title: '3. Éthique, Justice & Politique',
+    desc: 'Vertu, devoir, souveraineté et organisation de la cité juste.',
+    links: [
+      { label: 'Discipline : Éthique', url: '/B_Disciplines/Ethique/Ethique/' },
+      { label: 'Justice', url: '/E_Concepts/Justice/Justice/' },
+      { label: 'La République (Platon)', url: '/D_Oeuvres/Republique_Platon/Republique_Platon/' },
+      { label: 'Les Six Livres de la République (Bodin)', url: '/D_Oeuvres/Jean_Bodin/Jean_Bodin/' },
+    ],
+  },
+];
+---
+
+<BaseLayout title="Encyclopédie philosophique">
+  <div class="container">
+    <section class="hero">
+      <span class="hero-eyebrow">Encyclopédie ouverte · GitHub-native</span>
+      <h1>La philosophie, reliée et vérifiable.</h1>
+      <p>
+        Un corpus de philosophie structuré en réseau : penseurs, œuvres collationnées sur imprimé,
+        concepts, périodes et traditions du monde, maintenu sur GitHub avec zéro lien cassé.
+      </p>
+
+      <div class="hero-search">
+        <input
+          type="search"
+          id="hero-search-input"
+          placeholder="Rechercher parmi les 426 fiches (Platon, Spinoza, Justice, Kant…)"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="stats-bar">
+        <span><strong>{vault.stats.totalEntries}</strong> fiches</span>
+        <span>·</span>
+        <span><strong>{vault.stats.totalLinks.toLocaleString('fr-FR')}</strong> liens internes</span>
+        <span>·</span>
+        <span><strong>{vault.stats.philosophersCount}</strong> penseurs</span>
+        <span>·</span>
+        <span><strong>{vault.stats.worksCount}</strong> œuvres</span>
+        <span>·</span>
+        <span><strong>{vault.stats.conceptsCount}</strong> concepts</span>
+      </div>
+    </section>
+
+    <h2 class="section-title">Explorer le corpus</h2>
+    <div class="card-grid">
+      {CATEGORIES.map((cat) => (
+        <a class="card" href={`/categorie/${cat.key}/`}>
+          <div class="card-header">
+            <h3 class="card-title">{cat.label}</h3>
+            <span class="pill">{vault.byCategory[cat.key].length}</span>
+          </div>
+          <p class="card-desc">{cat.description}</p>
+        </a>
+      ))}
+    </div>
+
+    <h2 class="section-title">Trois parcours pour commencer</h2>
+    <div class="card-grid">
+      {parcours.map((p) => (
+        <div class="card" style="cursor: default;">
+          <h3 class="card-title" style="margin-bottom: 0.45rem;">{p.title}</h3>
+          <p class="card-desc" style="margin-bottom: 0.85rem;">{p.desc}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: auto;">
+            {p.links.map((l) => (
+              <a class="pill" href={l.url} style="color: var(--link);">
+                {l.label} →
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <h2 class="section-title">Fiches phares &amp; œuvres collationnées</h2>
+    <div class="card-grid">
+      {featured.map((entry) => (
+        <a class="card" href={entry.url}>
+          <div class="card-header">
+            <h3 class="card-title">{entry.title}</h3>
+            <span
+              class={`pill ${
+                entry.verificationStatus === 'collated'
+                  ? 'pill-collated'
+                  : entry.verificationStatus === 'verified'
+                  ? 'pill-verified'
+                  : ''
+              }`}
+            >
+              {CATEGORY_BY_KEY[entry.category].shortLabel}
+            </span>
+          </div>
+          <p class="card-desc">{entry.excerpt || 'Consulter la fiche complète et ses rétroliens.'}</p>
+        </a>
+      ))}
+    </div>
+
+    <section class="callout-banner">
+      <h2 style="font-family: var(--font-serif); margin: 0 0 0.4rem; font-size: 1.3rem;">
+        Contribuer &amp; accueillir des IA vérifiables
+      </h2>
+      <p style="margin: 0 0 0.85rem; color: var(--text-muted); max-width: 780px;">
+        <strong>philo.page</strong> utilise GitHub comme base de données. Chaque ajout — humain ou
+        proposé par une intelligence artificielle externe — passe par une Pull Request et la porte
+        de qualité (<code>quality_gate.py</code>) avant toute mise en ligne : sources primaires
+        exigées, zéro lien cassé, bidirectionnalité vérifiée.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.92rem; font-weight: 500;">
+        <a href="/contribuer/">Lire le protocole de contribution →</a>
+        <a href="/api/needs.json">Voir les chantiers ouverts (JSON) →</a>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    const heroInput = document.getElementById('hero-search-input');
+    heroInput?.addEventListener('focus', () => {
+      if (window.__openPhiloSearch) {
+        window.__openPhiloSearch(heroInput.value);
+        heroInput.blur();
+      }
+    });
+  </script>
+</BaseLayout>

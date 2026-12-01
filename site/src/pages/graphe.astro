@@ -1,0 +1,1367 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORIES } from '../lib/vault';
+---
+
+<BaseLayout
+  title="Graphe des connaissances"
+  description="Cartographie WebGL (Sigma.js + ForceAtlas2) des 425 fiches et 4 278 liens du corpus philosophique."
+  activeNav="graphe"
+>
+  <div class="graph-workspace">
+    <!-- Left Controls Panel -->
+    <aside class="graph-controls" aria-label="Contrôles du graphe">
+      <div class="gc-section">
+        <div class="gc-head">
+          <h1 class="gc-title">Cartographie</h1>
+          <span class="pill" id="graph-counter">Chargement…</span>
+        </div>
+
+        <div class="gc-search-wrap">
+          <input
+            type="search"
+            id="graph-search"
+            placeholder="Centrer sur une fiche (Platon, Justice…)"
+            autocomplete="off"
+          />
+          <div class="gc-search-dropdown" id="graph-search-dropdown"></div>
+        </div>
+      </div>
+
+      <div class="gc-section">
+        <div class="gc-label">Disposition</div>
+        <div class="segmented" role="group" aria-label="Mode de disposition">
+          <button type="button" class="seg-btn active" data-layout="fa2">ForceAtlas2</button>
+          <button type="button" class="seg-btn" data-layout="chronology">Chronologie</button>
+          <button type="button" class="seg-btn" data-layout="clusters">Familles</button>
+        </div>
+      </div>
+
+      <div class="gc-section">
+        <div class="gc-label">Plus court chemin</div>
+        <div class="path-inputs">
+          <div class="gc-search-wrap">
+            <input type="search" id="path-from" placeholder="De… (ex. Platon)" autocomplete="off" />
+            <div class="gc-search-dropdown" id="path-from-drop"></div>
+          </div>
+          <div class="gc-search-wrap">
+            <input type="search" id="path-to" placeholder="Vers… (ex. Deleuze)" autocomplete="off" />
+            <div class="gc-search-dropdown" id="path-to-drop"></div>
+          </div>
+        </div>
+        <div class="path-result hidden" id="path-result"></div>
+      </div>
+
+      <div class="gc-section">
+        <div class="gc-label">Voisinage autour du focus</div>
+        <div class="segmented" role="group" aria-label="Profondeur de focus">
+          <button type="button" class="seg-btn" data-depth="1">1 saut</button>
+          <button type="button" class="seg-btn" data-depth="2">2 sauts</button>
+          <button type="button" class="seg-btn active" data-depth="all">Tout</button>
+        </div>
+        <p class="gc-hint" id="focus-hint">Cliquez un nœud pour explorer son voisinage.</p>
+      </div>
+
+      <div class="gc-section">
+        <div class="gc-slider-row">
+          <label for="slider-degree">Connexions min.</label>
+          <span class="gc-val" id="val-degree">0</span>
+        </div>
+        <input type="range" id="slider-degree" min="0" max="40" step="1" value="0" />
+
+        <div class="gc-slider-row" style="margin-top: 0.65rem;">
+          <label for="slider-nodesize">Taille des cercles</label>
+          <span class="gc-val" id="val-nodesize">1.0×</span>
+        </div>
+        <input type="range" id="slider-nodesize" min="0.4" max="2.2" step="0.1" value="1.0" />
+
+        <div class="gc-slider-row" style="margin-top: 0.65rem;">
+          <label for="slider-edgeopacity">Opacité des liens</label>
+          <span class="gc-val" id="val-edgeopacity">14 %</span>
+        </div>
+        <input type="range" id="slider-edgeopacity" min="0" max="60" step="2" value="14" />
+
+        <div class="gc-slider-row" style="margin-top: 0.65rem;">
+          <label for="slider-labels">Densité des noms</label>
+          <span class="gc-val" id="val-labels">Équilibré</span>
+        </div>
+        <input type="range" id="slider-labels" min="0" max="10" step="1" value="4" />
+      </div>
+
+      <div class="gc-section">
+        <div class="gc-label" style="margin-bottom: 0.4rem;">Catégories</div>
+        <div class="gc-presets" style="margin-bottom: 0.6rem;">
+          <button type="button" class="mini-btn" id="preset-all">Tout</button>
+          <button type="button" class="mini-btn" id="preset-pw">Penseurs + Œuvres</button>
+          <button type="button" class="mini-btn" id="preset-pc">Penseurs + Concepts</button>
+        </div>
+        <div class="cat-checks" id="cat-checks">
+          {CATEGORIES.map((cat) => (
+            <label class="cat-check">
+              <input type="checkbox" value={cat.key} checked />
+              <span class="cat-dot" style={`background: ${cat.accent}; margin-top: 0;`}></span>
+              <span class="cat-check-name">{cat.shortLabel}</span>
+            </label>
+          ))}
+        </div>
+
+        <label class="cat-check" style="margin-top: 0.65rem; padding-top: 0.55rem; border-top: 1px solid var(--border); align-items: flex-start;">
+          <input type="checkbox" id="only-verified" style="margin-top: 0.18rem; flex-shrink: 0;" />
+          <span class="cat-check-name">Sources collationnées / vérifiées uniquement</span>
+        </label>
+      </div>
+    </aside>
+
+    <!-- Main Sigma WebGL Stage -->
+    <div class="graph-stage" id="graph-stage">
+      <div class="chrono-banner hidden" id="chrono-banner" aria-hidden="true">
+        <span>Antiquité</span>
+        <span>Moyen Âge</span>
+        <span>Renaissance</span>
+        <span>Modernité</span>
+        <span>XIXᵉ siècle</span>
+        <span>XXᵉ siècle</span>
+        <span>Contemporain</span>
+      </div>
+
+      <div id="sigma-container"></div>
+
+      <!-- Floating Camera Controls -->
+      <div class="graph-toolbar" aria-label="Outils de caméra">
+        <button type="button" id="btn-zoom-in" title="Zoomer">+</button>
+        <button type="button" id="btn-zoom-out" title="Dézoomer">−</button>
+        <button type="button" id="btn-fit" title="Recadrer">Recadrer</button>
+        <button type="button" id="btn-reset" title="Réinitialiser les filtres">Réinitialiser</button>
+      </div>
+
+      <!-- Floating Inspector Card -->
+      <aside class="graph-inspector hidden" id="graph-inspector" aria-label="Aperçu du nœud">
+        <div class="gi-head">
+          <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center;">
+            <span class="pill" id="gi-cat"></span>
+            <span class="pill pill-collated hidden" id="gi-verif"></span>
+          </div>
+          <button type="button" class="gi-close" id="gi-close" aria-label="Fermer">✕</button>
+        </div>
+        <h2 class="gi-title" id="gi-title"></h2>
+        <p class="gi-excerpt" id="gi-excerpt"></p>
+        <div class="gi-stats" id="gi-stats"></div>
+        <div style="display: flex; gap: 0.45rem;">
+          <a class="gi-open-btn" id="gi-open-btn" href="#" style="flex: 1;">Lire la fiche →</a>
+          <button type="button" class="gi-path-btn" id="gi-path-btn" title="Définir comme départ d'un chemin">
+            Chemin…
+          </button>
+        </div>
+        <div class="gi-neighbors-wrap">
+          <div class="gc-label" style="margin-bottom: 0.4rem;">Connexions directes</div>
+          <ul class="gi-neighbors" id="gi-neighbors"></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <style>
+    :global(.site-footer) {
+      display: none;
+    }
+
+    .graph-workspace {
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr);
+      height: calc(100vh - 57px);
+      overflow: hidden;
+    }
+
+    @media (max-width: 900px) {
+      .graph-workspace {
+        grid-template-columns: 1fr;
+        grid-template-rows: 46vh 1fr;
+      }
+      .graph-controls {
+        order: 2;
+        border-right: none !important;
+        border-top: 1px solid var(--border);
+      }
+    }
+
+    .graph-controls {
+      background: var(--bg-elevated);
+      border-right: 1px solid var(--border);
+      overflow-y: auto;
+      padding: 0.95rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      font-size: 0.85rem;
+    }
+
+    .gc-section {
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gc-section:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .gc-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .gc-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      margin: 0;
+    }
+
+    .gc-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 0.45rem;
+    }
+
+    .gc-hint {
+      margin: 0.4rem 0 0;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .gc-search-wrap {
+      position: relative;
+    }
+
+    .gc-search-wrap input {
+      width: 100%;
+      padding: 0.48rem 0.7rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.84rem;
+      outline: none;
+    }
+
+    .gc-search-wrap input:focus {
+      border-color: var(--accent);
+    }
+
+    .gc-search-dropdown {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(100% + 4px);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      box-shadow: var(--shadow-md);
+      max-height: 210px;
+      overflow-y: auto;
+      z-index: 40;
+      display: none;
+    }
+
+    .gc-search-dropdown.open {
+      display: block;
+    }
+
+    .gc-search-opt {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      width: 100%;
+      text-align: left;
+      padding: 0.42rem 0.6rem;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .gc-search-opt:hover {
+      background: var(--bg-subtle);
+    }
+
+    .path-inputs {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .path-result {
+      margin-top: 0.55rem;
+      padding: 0.55rem 0.65rem;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+      font-size: 0.8rem;
+      line-height: 1.45;
+    }
+
+    .path-result.hidden {
+      display: none;
+    }
+
+    .path-clear {
+      margin-top: 0.4rem;
+      border: none;
+      background: transparent;
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .segmented {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.25rem;
+      background: var(--bg-subtle);
+      padding: 0.2rem;
+      border-radius: 8px;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.77rem;
+      font-weight: 600;
+      padding: 0.38rem 0.25rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .seg-btn.active {
+      background: var(--bg-elevated);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gc-slider-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.2rem;
+      font-size: 0.81rem;
+    }
+
+    .gc-val {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    input[type='range'] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .gc-presets {
+      display: flex;
+      gap: 0.22rem;
+      flex-wrap: wrap;
+    }
+
+    .mini-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      font-size: 0.69rem;
+      padding: 0.14rem 0.38rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .mini-btn:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .cat-checks {
+      display: flex;
+      flex-direction: column;
+      gap: 0.32rem;
+    }
+
+    .cat-check {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      cursor: pointer;
+      font-size: 0.82rem;
+      user-select: none;
+    }
+
+    .cat-check input {
+      accent-color: var(--accent);
+    }
+
+    .graph-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    #sigma-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    .chrono-banner {
+      position: absolute;
+      top: 0.75rem;
+      left: 1rem;
+      right: 1rem;
+      z-index: 5;
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      pointer-events: none;
+      background: color-mix(in srgb, var(--bg-elevated) 85%, transparent);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.35rem 0.5rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .chrono-banner.hidden {
+      display: none;
+    }
+
+    .graph-toolbar {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      z-index: 10;
+      display: flex;
+      gap: 0.3rem;
+      background: color-mix(in srgb, var(--bg-elevated) 92%, transparent);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      padding: 0.28rem;
+      border-radius: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .graph-toolbar button {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.35rem 0.65rem;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .graph-toolbar button:hover {
+      background: var(--bg-subtle);
+      border-color: var(--border);
+    }
+
+    .graph-inspector {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      z-index: 15;
+      width: min(325px, calc(100% - 2rem));
+      max-height: calc(100% - 2rem);
+      overflow-y: auto;
+      background: color-mix(in srgb, var(--bg-elevated) 96%, transparent);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .graph-inspector.hidden {
+      display: none;
+    }
+
+    .gi-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .gi-close {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 0.95rem;
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+    }
+
+    .gi-close:hover {
+      background: var(--bg-subtle);
+      color: var(--text);
+    }
+
+    .gi-title {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      line-height: 1.25;
+      margin: 0;
+    }
+
+    .gi-excerpt {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .gi-stats {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+    }
+
+    .gi-open-btn {
+      display: block;
+      text-align: center;
+      padding: 0.52rem 0.8rem;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff !important;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none !important;
+    }
+
+    .gi-path-btn {
+      padding: 0.52rem 0.7rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .gi-path-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .gi-neighbors-wrap {
+      border-top: 1px solid var(--border);
+      padding-top: 0.6rem;
+    }
+
+    .gi-neighbors {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+      max-height: 205px;
+      overflow-y: auto;
+    }
+
+    .gi-neighbors button {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 0.22rem 0.35rem;
+      border-radius: 6px;
+      color: var(--text);
+      font-size: 0.81rem;
+      cursor: pointer;
+    }
+
+    .gi-neighbors button:hover {
+      background: var(--bg-subtle);
+      color: var(--accent);
+    }
+  </style>
+
+  <script>
+    import Graph from 'graphology';
+    import Sigma from 'sigma';
+    import forceAtlas2 from 'graphology-layout-forceatlas2';
+    import { bidirectional } from 'graphology-shortest-path/unweighted';
+
+    interface RawNode {
+      id: string;
+      title: string;
+      url: string;
+      category: string;
+      categoryLabel: string;
+      color: string;
+      excerpt: string;
+      degree: number;
+      outgoingCount: number;
+      backlinkCount: number;
+      periodIdx: number;
+      verificationStatus: string;
+    }
+
+    const CLUSTER_ORDER = [
+      'philosophes',
+      'oeuvres',
+      'concepts',
+      'periodes',
+      'disciplines',
+      'traditions',
+      'contemporains',
+    ];
+
+    function norm(s: string) {
+      return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    }
+
+    function shortGraphLabel(title: string): string {
+      // Remove verbose suffixes like "(concept)", "(discipline)", "(courant)", "(1781 / ...)" for clean canvas legibility
+      let cleaned = title
+        .replace(/\s*\((concept|discipline|courant|période|école|tradition)\)\s*$/i, '')
+        .replace(/\s*\([^)]{8,}\)\s*$/g, '')
+        .replace(/\s+—\s+.+$/, '')
+        .trim();
+      if (!cleaned) cleaned = title;
+      return cleaned.length > 26 ? cleaned.slice(0, 25).trimEnd() + '…' : cleaned;
+    }
+
+    function getThemePalette() {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      return {
+        isDark,
+        labelColor: isDark ? '#ece7de' : '#1c1b18',
+        backdropBg: isDark ? '#24221e' : '#ffffff',
+        backdropBorder: isDark ? '#4a453d' : '#d5ccbe',
+        backdropShadow: isDark ? 'rgba(0, 0, 0, 0.55)' : 'rgba(28, 27, 24, 0.16)',
+        edgeColor: isDark ? '#9a9285' : '#6e685f',
+        edgeHighlight: isDark ? '#e07a5f' : '#7c2d12',
+        pathColor: isDark ? '#f4a261' : '#b83214',
+      };
+    }
+
+    async function initSigmaGraph() {
+      const res = await fetch('/api/graph.json');
+      const data = await res.json();
+      const rawNodes: RawNode[] = data.nodes;
+
+      const graph = new Graph({ type: 'undirected', allowSelfLoops: false });
+
+      // Deterministic initial circular seed by category so ForceAtlas2 converges cleanly
+      rawNodes.forEach((n, i) => {
+        const catIdx = Math.max(0, CLUSTER_ORDER.indexOf(n.category));
+        const baseAngle = (catIdx / CLUSTER_ORDER.length) * Math.PI * 2;
+        const jitter = ((i * 2654435761) % 1000) / 1000;
+        const r = 30 + jitter * 55;
+        const angle = baseAngle + (jitter - 0.5) * 0.9;
+        graph.addNode(n.id, {
+          x: Math.cos(angle) * r,
+          y: Math.sin(angle) * r,
+          size: Math.max(2.6, Math.min(10.5, 2.4 + Math.sqrt(n.degree) * 1.15)),
+          label: shortGraphLabel(n.title),
+          color: n.color,
+          raw: n,
+        });
+      });
+
+      for (const l of data.links) {
+        if (graph.hasNode(l.source) && graph.hasNode(l.target) && !graph.hasEdge(l.source, l.target)) {
+          graph.addEdge(l.source, l.target, { size: 0.55 });
+        }
+      }
+
+      // Compute ForceAtlas2 layout synchronously once (airy philosophical archipelagos!)
+      forceAtlas2.assign(graph, {
+        iterations: 160,
+        settings: {
+          gravity: 0.75,
+          scalingRatio: 22,
+          barnesHutOptimize: true,
+          slowDown: 2,
+          adjustSizes: true,
+        },
+      });
+
+      // Store 3 precomputed layouts for silky smooth animated transitions
+      const layouts: Record<'fa2' | 'chronology' | 'clusters', Map<string, { x: number; y: number }>> = {
+        fa2: new Map(),
+        chronology: new Map(),
+        clusters: new Map(),
+      };
+
+      // 1. Save FA2 positions
+      graph.forEachNode((id, attrs) => {
+        layouts.fa2.set(id, { x: attrs.x, y: attrs.y });
+      });
+
+      // 2. Compute Chronology positions (7 spacious columns left-to-right)
+      const byEra: Map<number, string[]> = new Map();
+      graph.forEachNode((id, attrs) => {
+        const era = (attrs.raw as RawNode).periodIdx;
+        if (!byEra.has(era)) byEra.set(era, []);
+        byEra.get(era)!.push(id);
+      });
+      for (const [era, ids] of byEra.entries()) {
+        ids.sort((a, b) => (graph.getNodeAttribute(b, 'raw').degree) - (graph.getNodeAttribute(a, 'raw').degree));
+        ids.forEach((id, idx) => {
+          const cols = era >= 0 ? 4 : 12;
+          const col = idx % cols;
+          const row = Math.floor(idx / cols);
+          if (era >= 0) {
+            const baseX = (era - 3) * 95;
+            const x = baseX + (col - 1.5) * 18;
+            const y = 110 - row * 14;
+            layouts.chronology.set(id, { x, y });
+          } else {
+            const x = (col - 5.5) * 48;
+            const y = -160 - row * 16;
+            layouts.chronology.set(id, { x, y });
+          }
+        });
+      }
+
+      // 3. Compute Family clusters positions (well-separated islands)
+      const byCat: Map<string, string[]> = new Map();
+      graph.forEachNode((id, attrs) => {
+        const c = (attrs.raw as RawNode).category;
+        if (!byCat.has(c)) byCat.set(c, []);
+        byCat.get(c)!.push(id);
+      });
+      for (const [cat, ids] of byCat.entries()) {
+        const catIdx = Math.max(0, CLUSTER_ORDER.indexOf(cat));
+        const angle = (catIdx / CLUSTER_ORDER.length) * Math.PI * 2 - Math.PI / 2;
+        const cx = Math.cos(angle) * 230;
+        const cy = Math.sin(angle) * 195;
+        ids.sort((a, b) => (graph.getNodeAttribute(b, 'raw').degree) - (graph.getNodeAttribute(a, 'raw').degree));
+        ids.forEach((id, idx) => {
+          const r = idx === 0 ? 0 : 12 + Math.sqrt(idx) * 11.5;
+          const a = idx * 2.39996;
+          layouts.clusters.set(id, { x: cx + Math.cos(a) * r, y: cy + Math.sin(a) * r });
+        });
+      }
+
+      // State
+      let focusDepth: '1' | '2' | 'all' = 'all';
+      let minDegree = 0;
+      let nodeSizeScale = 1.0;
+      let edgeBaseOpacity = 0.14;
+      let onlyVerified = false;
+      const activeCats = new Set<string>(CLUSTER_ORDER);
+
+      let selectedNodeId: string | null = null;
+      let hoveredNodeId: string | null = null;
+      let pathFromId: string | null = null;
+      let pathToId: string | null = null;
+      let pathNodeSet = new Set<string>();
+      let pathEdgeSet = new Set<string>();
+      let focusAllowedSet: Set<string> | null = null;
+
+      let palette = getThemePalette();
+
+      function recomputeFocusSet() {
+        if (!selectedNodeId || focusDepth === 'all') {
+          focusAllowedSet = null;
+          return;
+        }
+        const set = new Set<string>([selectedNodeId]);
+        const ring1 = graph.neighbors(selectedNodeId);
+        for (const n of ring1) set.add(n);
+        if (focusDepth === '2') {
+          for (const n of ring1) {
+            for (const n2 of graph.neighbors(n)) set.add(n2);
+          }
+        }
+        focusAllowedSet = set;
+      }
+
+      function isNodeVisible(id: string): boolean {
+        if (id === selectedNodeId || pathNodeSet.has(id)) return true;
+        if (focusAllowedSet && !focusAllowedSet.has(id)) return false;
+        const raw = graph.getNodeAttribute(id, 'raw') as RawNode;
+        if (!activeCats.has(raw.category)) return false;
+        if (raw.degree < minDegree) return false;
+        if (onlyVerified && raw.verificationStatus === 'standard') return false;
+        return true;
+      }
+
+      const container = document.getElementById('sigma-container') as HTMLDivElement;
+
+      // Sigma v4 API: itemSizesReference: "screen" keeps circles crisp in px (never giant blobs!)
+      const renderer = new Sigma(graph, container, {
+        settings: {
+          itemSizesReference: 'screen',
+          minEdgeThickness: 0.4,
+          renderLabels: true,
+          renderEdgeLabels: false,
+          labelDensity: 0.32,
+          labelGridCellSize: 190,
+          labelRenderedSizeThreshold: 6,
+          stagePadding: 50,
+          enableNodeDrag: true,
+          antialiasNodes: true,
+          antialiasEdges: true,
+          minCameraRatio: 0.06,
+          maxCameraRatio: 3,
+        },
+        nodeReducer: (node, data) => {
+          const raw = graph.getNodeAttribute(node, 'raw') as RawNode;
+          const scaledSize = Math.max(1.8, data.size * nodeSizeScale);
+          const base = {
+            ...data,
+            size: scaledSize,
+            label: shortGraphLabel(raw.title),
+            labelColor: palette.labelColor,
+            labelFont: 'Inter, -apple-system, sans-serif',
+            labelSize: 11.5,
+            backdropColor: palette.backdropBg,
+            backdropBorderColor: palette.backdropBorder,
+            backdropBorderWidth: 1,
+            backdropCornerRadius: 6,
+            backdropPadding: 6,
+            backdropShadowColor: palette.backdropShadow,
+            backdropShadowBlur: 10,
+            visibility: 'visible' as 'visible' | 'hidden',
+            labelVisibility: 'auto' as 'auto' | 'visible' | 'hidden',
+            opacity: 1,
+            depth: 'nodes',
+            labelDepth: 'nodes',
+          };
+
+          if (!isNodeVisible(node)) {
+            return { ...base, visibility: 'hidden' as const, labelVisibility: 'hidden' as const };
+          }
+
+          const hasPath = pathNodeSet.size > 0;
+          if (hasPath) {
+            if (pathNodeSet.has(node)) {
+              return {
+                ...base,
+                label: raw.title,
+                highlighted: true,
+                labelVisibility: 'visible' as const,
+                backdropVisibility: 'visible' as const,
+                depth: 'topNodes',
+                labelDepth: 'topNodes',
+                size: Math.max(scaledSize * 1.35, 8),
+              };
+            }
+            return { ...base, opacity: 0.14, labelVisibility: 'hidden' as const };
+          }
+
+          const hasSelected = Boolean(selectedNodeId && graph.hasNode(selectedNodeId));
+          const hasHovered = Boolean(hoveredNodeId && graph.hasNode(hoveredNodeId));
+          const focusId = hasSelected ? selectedNodeId! : hoveredNodeId;
+
+          if (focusId) {
+            const isSelected = hasSelected && node === selectedNodeId;
+            const isHovered = hasHovered && node === hoveredNodeId;
+
+            if (isSelected || isHovered) {
+              return {
+                ...base,
+                label: raw.title,
+                highlighted: true,
+                labelVisibility: 'visible' as const,
+                backdropVisibility: 'visible' as const,
+                depth: 'topNodes',
+                labelDepth: 'topNodes',
+                zIndex: isSelected ? 10 : 9,
+                size: Math.max(scaledSize * 1.3, 7),
+              };
+            }
+            if (graph.areNeighbors(focusId, node) || (hasHovered && graph.areNeighbors(hoveredNodeId!, node))) {
+              return {
+                ...base,
+                labelVisibility: (graph.degree(focusId) <= 18 ? 'visible' : 'auto') as 'visible' | 'auto',
+                depth: 'topNodes',
+                labelDepth: 'topNodes',
+              };
+            }
+            return { ...base, opacity: 0.14, labelVisibility: 'hidden' as const };
+          }
+
+          return base;
+        },
+        edgeReducer: (edge, data) => {
+          const [s, t] = graph.extremities(edge);
+          if (!isNodeVisible(s) || !isNodeVisible(t)) {
+            return { ...data, visibility: 'hidden' as const };
+          }
+
+          const hasPath = pathNodeSet.size > 0;
+          if (hasPath) {
+            if (pathEdgeSet.has(edge)) {
+              return {
+                ...data,
+                visibility: 'visible' as const,
+                color: palette.pathColor,
+                opacity: 1,
+                size: 2.6,
+                depth: 'topEdges',
+              };
+            }
+            return { ...data, visibility: 'visible' as const, color: palette.edgeColor, opacity: 0.03, size: 0.45 };
+          }
+
+          const focusId = selectedNodeId || hoveredNodeId;
+          if (focusId) {
+            if (s === focusId || t === focusId) {
+              return {
+                ...data,
+                visibility: 'visible' as const,
+                color: palette.edgeHighlight,
+                opacity: 0.85,
+                size: 1.5,
+                depth: 'topEdges',
+              };
+            }
+            return { ...data, visibility: 'visible' as const, color: palette.edgeColor, opacity: 0.03, size: 0.45 };
+          }
+
+          return {
+            ...data,
+            visibility: edgeBaseOpacity === 0 ? ('hidden' as const) : ('visible' as const),
+            color: palette.edgeColor,
+            opacity: edgeBaseOpacity,
+            size: 0.55,
+          };
+        },
+      });
+
+      function updateCounter() {
+        let visN = 0;
+        let visE = 0;
+        const visSet = new Set<string>();
+        graph.forEachNode((id) => {
+          if (isNodeVisible(id)) {
+            visN++;
+            visSet.add(id);
+          }
+        });
+        graph.forEachEdge((_e, _a, s, t) => {
+          if (visSet.has(s) && visSet.has(t)) visE++;
+        });
+        const counterEl = document.getElementById('graph-counter');
+        if (counterEl) counterEl.textContent = `${visN} nœuds · ${visE} liens`;
+      }
+
+      function animateLayout(targetMode: 'fa2' | 'chronology' | 'clusters') {
+        const chronoBanner = document.getElementById('chrono-banner')!;
+        chronoBanner.classList.toggle('hidden', targetMode !== 'chronology');
+
+        const startPos = new Map<string, { x: number; y: number }>();
+        graph.forEachNode((id, attrs) => startPos.set(id, { x: attrs.x, y: attrs.y }));
+        const endPos = layouts[targetMode];
+        const startTime = performance.now();
+        const duration = 420;
+
+        function step(now: number) {
+          const t = Math.min(1, (now - startTime) / duration);
+          const ease = 1 - Math.pow(1 - t, 3);
+          graph.forEachNode((id) => {
+            const s = startPos.get(id)!;
+            const e = endPos.get(id)!;
+            graph.setNodeAttribute(id, 'x', s.x + (e.x - s.x) * ease);
+            graph.setNodeAttribute(id, 'y', s.y + (e.y - s.y) * ease);
+          });
+          renderer.refresh();
+          if (t < 1) requestAnimationFrame(step);
+          else renderer.getCamera().reset({ duration: 350 });
+        }
+        requestAnimationFrame(step);
+      }
+
+      // Inspector
+      const inspector = document.getElementById('graph-inspector')!;
+      const giCat = document.getElementById('gi-cat')!;
+      const giVerif = document.getElementById('gi-verif')!;
+      const giTitle = document.getElementById('gi-title')!;
+      const giExcerpt = document.getElementById('gi-excerpt')!;
+      const giStats = document.getElementById('gi-stats')!;
+      const giOpenBtn = document.getElementById('gi-open-btn') as HTMLAnchorElement;
+      const giPathBtn = document.getElementById('gi-path-btn') as HTMLButtonElement;
+      const giNeighbors = document.getElementById('gi-neighbors')!;
+      const focusHint = document.getElementById('focus-hint')!;
+
+      function focusNode(id: string | null, animate = true) {
+        selectedNodeId = id;
+        recomputeFocusSet();
+        updateCounter();
+
+        if (!id || !graph.hasNode(id)) {
+          inspector.classList.add('hidden');
+          focusHint.textContent = 'Cliquez un nœud pour explorer son voisinage.';
+          renderer.refresh();
+          return;
+        }
+
+        const raw = graph.getNodeAttribute(id, 'raw') as RawNode;
+        giCat.textContent = raw.categoryLabel;
+        if (raw.verificationStatus === 'collated') {
+          giVerif.textContent = '✓ Collationné';
+          giVerif.className = 'pill pill-collated';
+        } else if (raw.verificationStatus === 'verified') {
+          giVerif.textContent = '✓ Sourcé';
+          giVerif.className = 'pill pill-verified';
+        } else {
+          giVerif.className = 'pill hidden';
+        }
+
+        giTitle.textContent = raw.title;
+        giExcerpt.textContent = raw.excerpt || 'Aucun résumé extrait.';
+        giStats.textContent = `${raw.degree} connexions (${raw.outgoingCount} sortants · ${raw.backlinkCount} rétroliens)`;
+        giOpenBtn.href = raw.url;
+        focusHint.textContent = `Focus actif : ${raw.title}`;
+
+        const neighbors = graph
+          .neighbors(id)
+          .map((nid) => graph.getNodeAttribute(nid, 'raw') as RawNode)
+          .sort((a, b) => b.degree - a.degree);
+
+        giNeighbors.innerHTML = '';
+        for (const nb of neighbors.slice(0, 28)) {
+          const li = document.createElement('li');
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.innerHTML = `<span class="cat-dot" style="background:${nb.color};margin-top:0;"></span><span>${nb.title}</span>`;
+          btn.addEventListener('click', () => focusNode(nb.id, true));
+          li.appendChild(btn);
+          giNeighbors.appendChild(li);
+        }
+
+        inspector.classList.remove('hidden');
+        renderer.refresh();
+
+        if (animate) {
+          const framed = renderer.graphToFramedGraph({
+            x: graph.getNodeAttribute(id, 'x'),
+            y: graph.getNodeAttribute(id, 'y'),
+          });
+          renderer.getCamera().animate({ x: framed.x, y: framed.y, ratio: 0.35 }, { duration: 420 });
+        }
+      }
+
+      // Shortest path logic
+      const pathFromInput = document.getElementById('path-from') as HTMLInputElement;
+      const pathToInput = document.getElementById('path-to') as HTMLInputElement;
+      const pathResultEl = document.getElementById('path-result')!;
+
+      function computeShortestPath() {
+        pathNodeSet.clear();
+        pathEdgeSet.clear();
+        if (!pathFromId || !pathToId) {
+          pathResultEl.classList.add('hidden');
+          updateCounter();
+          renderer.refresh();
+          return;
+        }
+        const path = bidirectional(graph, pathFromId, pathToId);
+        if (!path || path.length === 0) {
+          pathResultEl.innerHTML = 'Aucun chemin trouvé entre ces deux fiches.';
+          pathResultEl.classList.remove('hidden');
+          renderer.refresh();
+          return;
+        }
+        for (let i = 0; i < path.length; i++) {
+          pathNodeSet.add(path[i]);
+          if (i < path.length - 1) {
+            const edge = graph.edge(path[i], path[i + 1]);
+            if (edge) pathEdgeSet.add(edge);
+          }
+        }
+        const labels = path
+          .map((id) => `<strong>${(graph.getNodeAttribute(id, 'raw') as RawNode).title}</strong>`)
+          .join(' → ');
+        pathResultEl.innerHTML = `<div>${path.length - 1} saut${path.length - 1 > 1 ? 's' : ''} : ${labels}</div><button type="button" class="path-clear" id="btn-clear-path">Effacer le chemin</button>`;
+        pathResultEl.classList.remove('hidden');
+        document.getElementById('btn-clear-path')?.addEventListener('click', () => {
+          pathFromId = null;
+          pathToId = null;
+          pathFromInput.value = '';
+          pathToInput.value = '';
+          computeShortestPath();
+        });
+        updateCounter();
+        renderer.refresh();
+      }
+
+      function bindAutocomplete(
+        input: HTMLInputElement,
+        dropdown: HTMLElement,
+        onPick: (node: RawNode) => void
+      ) {
+        input.addEventListener('input', () => {
+          const q = norm(input.value.trim());
+          if (!q) {
+            dropdown.classList.remove('open');
+            return;
+          }
+          const matches = rawNodes
+            .filter((n) => norm(n.title).includes(q))
+            .sort((a, b) => b.degree - a.degree)
+            .slice(0, 10);
+          dropdown.innerHTML = '';
+          for (const m of matches) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'gc-search-opt';
+            btn.innerHTML = `<span>${m.title}</span><span class="pill">${m.categoryLabel}</span>`;
+            btn.addEventListener('click', () => {
+              dropdown.classList.remove('open');
+              input.value = m.title;
+              onPick(m);
+            });
+            dropdown.appendChild(btn);
+          }
+          dropdown.classList.toggle('open', matches.length > 0);
+        });
+        document.addEventListener('click', (e) => {
+          if (!input.contains(e.target as Node) && !dropdown.contains(e.target as Node)) {
+            dropdown.classList.remove('open');
+          }
+        });
+      }
+
+      bindAutocomplete(
+        document.getElementById('graph-search') as HTMLInputElement,
+        document.getElementById('graph-search-dropdown')!,
+        (m) => {
+          activeCats.add(m.category);
+          const cb = document.querySelector(`#cat-checks input[value="${m.category}"]`) as HTMLInputElement | null;
+          if (cb) cb.checked = true;
+          focusNode(m.id, true);
+        }
+      );
+
+      bindAutocomplete(pathFromInput, document.getElementById('path-from-drop')!, (m) => {
+        pathFromId = m.id;
+        computeShortestPath();
+      });
+
+      bindAutocomplete(pathToInput, document.getElementById('path-to-drop')!, (m) => {
+        pathToId = m.id;
+        computeShortestPath();
+      });
+
+      giPathBtn.addEventListener('click', () => {
+        if (!selectedNodeId) return;
+        const raw = graph.getNodeAttribute(selectedNodeId, 'raw') as RawNode;
+        pathFromId = raw.id;
+        pathFromInput.value = raw.title;
+        pathToInput.focus();
+      });
+
+      // Sigma mouse events
+      renderer.on('enterNode', ({ node }) => {
+        hoveredNodeId = node;
+        container.style.cursor = 'pointer';
+        renderer.refresh();
+      });
+
+      renderer.on('leaveNode', () => {
+        hoveredNodeId = null;
+        container.style.cursor = 'default';
+        renderer.refresh();
+      });
+
+      renderer.on('clickNode', ({ node }) => {
+        focusNode(node, false);
+      });
+
+      renderer.on('doubleClickNode', ({ node, preventSigmaDefault }) => {
+        preventSigmaDefault();
+        const raw = graph.getNodeAttribute(node, 'raw') as RawNode;
+        window.location.href = raw.url;
+      });
+
+      renderer.on('clickStage', () => {
+        focusNode(null, false);
+      });
+
+      // Controls bindings
+      document.querySelectorAll('[data-layout]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-layout]').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          animateLayout(btn.getAttribute('data-layout') as any);
+        });
+      });
+
+      document.querySelectorAll('[data-depth]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-depth]').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          focusDepth = btn.getAttribute('data-depth') as any;
+          recomputeFocusSet();
+          updateCounter();
+          renderer.refresh();
+        });
+      });
+
+      const sliderDegree = document.getElementById('slider-degree') as HTMLInputElement;
+      const valDegree = document.getElementById('val-degree')!;
+      sliderDegree.addEventListener('input', () => {
+        minDegree = Number(sliderDegree.value);
+        valDegree.textContent = String(minDegree);
+        updateCounter();
+        renderer.refresh();
+      });
+
+      const sliderNodeSize = document.getElementById('slider-nodesize') as HTMLInputElement;
+      const valNodeSize = document.getElementById('val-nodesize')!;
+      sliderNodeSize.addEventListener('input', () => {
+        nodeSizeScale = Number(sliderNodeSize.value);
+        valNodeSize.textContent = `${nodeSizeScale.toFixed(1)}×`;
+        renderer.refresh();
+      });
+
+      const sliderEdgeOpacity = document.getElementById('slider-edgeopacity') as HTMLInputElement;
+      const valEdgeOpacity = document.getElementById('val-edgeopacity')!;
+      sliderEdgeOpacity.addEventListener('input', () => {
+        const pct = Number(sliderEdgeOpacity.value);
+        edgeBaseOpacity = pct / 100;
+        valEdgeOpacity.textContent = `${pct} %`;
+        renderer.refresh();
+      });
+
+      const sliderLabels = document.getElementById('slider-labels') as HTMLInputElement;
+      const valLabels = document.getElementById('val-labels')!;
+      function applyLabelDensity(v: number) {
+        // Always keep renderLabels true so selected, hovered & path nodes keep their forced label!
+        renderer.setSetting('renderLabels', true);
+        if (v === 0) {
+          renderer.setSetting('labelDensity', 0);
+          renderer.setSetting('labelRenderedSizeThreshold', 999);
+          valLabels.textContent = 'Focus seul';
+        } else {
+          renderer.setSetting('labelDensity', 0.1 + v * 0.08);
+          renderer.setSetting('labelGridCellSize', Math.max(95, 250 - v * 15));
+          renderer.setSetting('labelRenderedSizeThreshold', Math.max(0, 10 - v));
+          valLabels.textContent = v <= 3 ? 'Épuré' : v <= 6 ? 'Équilibré' : 'Dense';
+        }
+        renderer.refresh();
+      }
+      sliderLabels.addEventListener('input', () => applyLabelDensity(Number(sliderLabels.value)));
+
+      const catCheckboxes = Array.from(
+        document.querySelectorAll('#cat-checks input[type="checkbox"]')
+      ) as HTMLInputElement[];
+
+      function syncCats() {
+        activeCats.clear();
+        for (const cb of catCheckboxes) {
+          if (cb.checked) activeCats.add(cb.value);
+        }
+        updateCounter();
+        renderer.refresh();
+      }
+      catCheckboxes.forEach((cb) => cb.addEventListener('change', syncCats));
+
+      document.getElementById('preset-all')?.addEventListener('click', () => {
+        catCheckboxes.forEach((cb) => (cb.checked = true));
+        syncCats();
+      });
+      document.getElementById('preset-pw')?.addEventListener('click', () => {
+        catCheckboxes.forEach((cb) => (cb.checked = cb.value === 'philosophes' || cb.value === 'oeuvres' || cb.value === 'contemporains'));
+        syncCats();
+      });
+      document.getElementById('preset-pc')?.addEventListener('click', () => {
+        catCheckboxes.forEach((cb) => (cb.checked = cb.value === 'philosophes' || cb.value === 'concepts' || cb.value === 'contemporains'));
+        syncCats();
+      });
+
+      const onlyVerifEl = document.getElementById('only-verified') as HTMLInputElement;
+      onlyVerifEl.addEventListener('change', () => {
+        onlyVerified = onlyVerifEl.checked;
+        updateCounter();
+        renderer.refresh();
+      });
+
+      document.getElementById('gi-close')?.addEventListener('click', () => focusNode(null, false));
+      document.getElementById('btn-zoom-in')?.addEventListener('click', () => {
+        renderer.getCamera().zoomIn({ duration: 220 });
+      });
+      document.getElementById('btn-zoom-out')?.addEventListener('click', () => {
+        renderer.getCamera().zoomOut({ duration: 220 });
+      });
+      document.getElementById('btn-fit')?.addEventListener('click', () => {
+        renderer.getCamera().reset({ duration: 350 });
+      });
+      document.getElementById('btn-reset')?.addEventListener('click', () => {
+        minDegree = 0;
+        sliderDegree.value = '0';
+        valDegree.textContent = '0';
+        nodeSizeScale = 1.0;
+        sliderNodeSize.value = '1.0';
+        valNodeSize.textContent = '1.0×';
+        edgeBaseOpacity = 0.14;
+        sliderEdgeOpacity.value = '14';
+        valEdgeOpacity.textContent = '14 %';
+        sliderLabels.value = '4';
+        applyLabelDensity(4);
+        onlyVerified = false;
+        onlyVerifEl.checked = false;
+        focusDepth = 'all';
+        document.querySelectorAll('[data-depth]').forEach((b) =>
+          b.classList.toggle('active', b.getAttribute('data-depth') === 'all')
+        );
+        pathFromId = null;
+        pathToId = null;
+        pathFromInput.value = '';
+        pathToInput.value = '';
+        computeShortestPath();
+        catCheckboxes.forEach((cb) => (cb.checked = true));
+        syncCats();
+        focusNode(null, false);
+        renderer.getCamera().reset({ duration: 350 });
+      });
+
+      // Theme sync (light <-> dark)
+      const themeObs = new MutationObserver(() => {
+        palette = getThemePalette();
+        renderer.refresh();
+      });
+      themeObs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+      // Deep-link ?focus=...
+      const params = new URLSearchParams(window.location.search);
+      const focusSlug = params.get('focus');
+      updateCounter();
+      if (focusSlug && graph.hasNode(focusSlug)) {
+        focusDepth = '1';
+        document.querySelectorAll('[data-depth]').forEach((b) =>
+          b.classList.toggle('active', b.getAttribute('data-depth') === '1')
+        );
+        focusNode(focusSlug, true);
+      }
+    }
+
+    initSigmaGraph();
+  </script>
+</BaseLayout>

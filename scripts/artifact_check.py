@@ -30,7 +30,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules",
-             "copilot", ".copilot", "PLAN")
+             "copilot", ".copilot", "PLAN", "site")
 # Documentation de méthode (hors contenu du coffre) : son méta-texte *parle*
 # des garde-fous (cite « hmm », « ??? », des attributions) et n'est pas une
 # fiche. Depuis la restructuration « lecture par section » (2026-11-24) :

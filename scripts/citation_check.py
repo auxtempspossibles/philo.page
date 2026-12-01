@@ -31,7 +31,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules",
-             "copilot", ".copilot", "PLAN")
+             "copilot", ".copilot", "PLAN", "site")
 # Documentation de méthode, hors contenu vérifiable : NOW.md/JOURNAL.md à la
 # racine et le dossier PLAN/ (archives de sections, « une § = un fichier »
 # depuis 2026-11-24). Une citation en prose dans une archive de plan n'est pas

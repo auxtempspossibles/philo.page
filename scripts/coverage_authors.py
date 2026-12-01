@@ -32,7 +32,7 @@ MD = re.compile(r"\[([^\]]*)\]\(([^)]+)\)")
 DOCS = {"PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION.md", "VERIFICATION_TODO.md",
         "INDEX.md", "NOW.md", "JOURNAL.md", "AGENTS.md", "PUBLICATION.md", "A5_PLAN.md", "A6_PLAN.md"}
 SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules", "PLAN", "copilot",
-             "strategie", ".obsidian")
+             "strategie", ".obsidian", "site")
 
 
 def collect():

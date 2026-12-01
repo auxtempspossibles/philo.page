@@ -25,7 +25,7 @@ ROOTS = ["01_Antiquite", "02_Moyen_Age", "03_Renaissance", "04_Modernite",
          "05_XIXe_Siecle", "06_Xxe_Siecle", "07_Contemporain",
          "A_Grege_Traditions", "B_Disciplines", "C_Philosophes",
          "D_Oeuvres", "E_Concepts", "F_Auteurs_Contemporains"]
-SKIP_DIRS = {".git", "node_modules", "__pycache__"}
+SKIP_DIRS = {".git", "node_modules", "__pycache__", "site"}
 PHILO_DIR = "C_Philosophes"
 LINK_RE = re.compile(r"\[\[(.*?)\]\]")
 

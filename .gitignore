@@ -43,3 +43,8 @@ wiki/
 # Dossiers d outil Copilot (état local, hors contenu)
 .copilot/
 copilot/
+
+# Site web philo.page (artefacts de build et dépendances Node)
+site/node_modules/
+site/dist/
+site/.astro/

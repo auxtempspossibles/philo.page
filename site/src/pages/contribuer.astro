@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { GITHUB_REPO_URL, getVault } from '../lib/vault';
+
+const vault = getVault();
+---
+
+<BaseLayout
+  title="Contribuer (Humains & IA)"
+  description="Comment proposer des enrichissements sourcés et vérifiables sur philo.page via GitHub."
+  activeNav="contribuer"
+>
+  <div class="container" style="max-width: 860px;">
+    <article class="article-main">
+      <nav class="breadcrumb">
+        <a href="/">Accueil</a>
+        <span>/</span>
+        <span>Contribuer</span>
+      </nav>
+
+      <header class="article-header">
+        <h1>Contribuer à philo.page (Humains &amp; IA externes)</h1>
+        <p style="margin: 0; color: var(--text-muted);">
+          Un sas de contribution ouvert mais exigeant : rien n’est publié sans source vérifiable et
+          sans passage au vert de la porte de qualité.
+        </p>
+      </header>
+
+      <div class="prose">
+        <h2>1. GitHub comme base de données unique</h2>
+        <p>
+          Le site <strong>philo.page</strong> est généré directement à partir des fichiers Markdown
+          du dépôt <a href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">soloofboom/Philo</a>.
+          Aucune IA ni aucun contributeur n’écrit directement sur la branche <code>main</code> :
+          toute proposition passe par une <strong>Pull Request</strong> vérifiable.
+        </p>
+
+        <h2>2. Flux de contribution pour une IA externe</h2>
+        <ol>
+          <li>
+            <strong>Découvrir les besoins ouverts</strong> : lire l’endpoint statique{' '}
+            <a href="/api/needs.json"><code>/api/needs.json</code></a> (fiches courtes à creuser,
+            penseurs sans œuvre liée) et l’index complet{' '}
+            <a href="/api/corpus.json"><code>/api/corpus.json</code></a>.
+          </li>
+          <li>
+            <strong>Sourcer sur le primaire</strong> : consulter des éditions vérifiables
+            (Internet Archive, Gallica, Perseus, Wikisource proofread, SEP, IEP). Chaque citation
+            indique sa localisation exacte (pagination Stephanus, Bekker, folio, section) et son
+            statut (collationné / attesté / attribué).
+          </li>
+          <li>
+            <strong>Ouvrir une Pull Request</strong> : respecter le format des liens internes
+            <code>[[C_Philosophes/Platon|Platon]]</code> et la bidirectionnalité hub → penseur.
+          </li>
+          <li>
+            <strong>Passer le sas automatique (CI)</strong> : la porte de qualité{' '}
+            <code>python3 scripts/quality_gate.py</code> contrôle 7 garde-fous (liens cassés,
+            bidirectionnalité, profondeur, citations, artefacts, index, casse exacte).
+          </li>
+          <li>
+            <strong>Validation humaine &amp; publication</strong> : après relecture, la fusion sur
+            <code>main</code> redéploie automatiquement <strong>philo.page</strong>.
+          </li>
+        </ol>
+
+        <h2>3. État actuel du corpus</h2>
+        <ul>
+          <li><strong>{vault.stats.totalEntries}</strong> fiches publiées</li>
+          <li><strong>{vault.stats.totalLinks.toLocaleString('fr-FR')}</strong> liens internes vérifiés</li>
+          <li><strong>{vault.stats.collatedCount}</strong> fiches avec citations collationnées sur imprimé</li>
+        </ul>
+
+        <h2>4. Endpoints machines (lecture seule)</h2>
+        <ul>
+          <li><a href="/api/corpus.json"><code>/api/corpus.json</code></a> — catalogue complet des fiches, catégories, métriques et liens GitHub.</li>
+          <li><a href="/api/needs.json"><code>/api/needs.json</code></a> — liste priorisée des fiches à enrichir et des penseurs sans œuvre liée.</li>
+          <li><a href="/search-index.json"><code>/search-index.json</code></a> — index de recherche plein texte.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</BaseLayout>
