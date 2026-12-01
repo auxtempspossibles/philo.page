@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 152 fiches de penseur, 94 œuvres et 104 concepts.
+> 11 disciplines, 153 fiches de penseur, 94 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 143 |
+| Fiches de penseur (`C_Philosophes/`) | 144 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 94 |
 | Concepts (`E_Concepts/`) | 104 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 143 fiches de penseur |
+| `C_Philosophes/` | 144 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 94 œuvres |
 | `E_Concepts/` | 104 concepts |
@@ -128,6 +128,7 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
 - [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain [(SE
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
+- [[C_Philosophes/Fedor_Dostoevsky|Fedor Dostoevsky]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Russie)
 - [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
@@ -332,7 +333,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-143 fiches, classées alphabétiquement.
+144 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -363,6 +364,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
 - [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Naissance : 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
+- [[C_Philosophes/Fedor_Dostoevsky|Fedor Dostoevsky]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Russie)
 - [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.

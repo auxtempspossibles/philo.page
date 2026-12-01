@@ -172,6 +172,7 @@ Contre le **positivisme** qui achève le siècle, une ligne **spiritualiste** tr
 | Penseur | Période | Fiche | Apport principal |
 |---|---|---|---|
 | **Léon Tolstoï** | 1828–1910 | [C_Philosophes/Leon_Tolstoi.md](../C_Philosophes/Leon_Tolstoi) | Non-résistance au mal, anarchisme chrétien, critique de l'État, de la propriété et de l'art ; *Guerre et Paix* (1869), *Anna Karénine* (1877), *Le Royaume de Dieu est en vous* (1894) |
+| **Fedor Dostoevsky** | 1821–1881 | [C_Philosophes/Fedor_Dostoevsky.md](../C_Philosophes/Fedor_Dostoevsky) | L'homme de sous-sol, la théodicée des enfants, le Grand Inquisiteur ; *Notes de sous-sol* (1864), *Crime et Châtiment* (1866), *Les Démons* (1872), *Les Frères Karamazov* (1879-1880) |
 
 ## Avant / Après
 
@@ -204,6 +205,7 @@ Contre le **positivisme** qui achève le siècle, une ligne **spiritualiste** tr
 - [x] Fiche Charles Renouvier (1815-1903) (philosophie française) — [C_Philosophes/Charles_Renouvier](../C_Philosophes/Charles_Renouvier)
 - [x] Fiche Vladimir Soloviev (1853-1900) (philosophie russe) — [C_Philosophes/Vladimir_Soloviev](../C_Philosophes/Vladimir_Soloviev)
 - [x] Fiche Léon Tolstoï (1828-1910) (roman, non-résistance, anarchisme chrétien) — [C_Philosophes/Leon_Tolstoi](../C_Philosophes/Leon_Tolstoi) + §X
+- [x] Fiche Fedor Dostoevsky (1821-1881) (christianisme russe, théodicée, roman psychologique) — [C_Philosophes/Fedor_Dostoevsky](../C_Philosophes/Fedor_Dostoevsky) + §X
 - [x] Lien vers [`B_Disciplines/Philosophie_Politique/`](../B_Disciplines/Philosophie_Politique/) — Marx, Tocqueville
 - [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/) — Kierkegaard
 - [x] Lien vers [`E_Concepts/Histoire/`](../E_Concepts/Histoire/) — concept central du XIXe
