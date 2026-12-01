@@ -4,8 +4,8 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-12-01**, porte relancée sur `9e2c17a` — **dernier commit de
-> *contenu*** (hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
+> Mesuré sur disque : **2026-12-01**, porte relancée sur `31f3262` — **dernier commit de
+> *contenu*** (fiche Maslow ; hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
 > se rapporte à l'état mesuré, pas au sommet de `main`** (sinon chaque commit docs la périmerait).
 > Ne dater ce fichier qu'ainsi, avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un
 > chiffre d'un doc).
@@ -14,19 +14,19 @@
 
 ```
 quality_gate.py  →  PORTE OUVERTE (8/8)
-  427 fichiers · 7 841 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
-  profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 705 l. · casse exacte
-  collation 7/7 citations conformes (source versionnée dans .collation/)
+  428 fichiers · 7 854 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
+  profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 707 l. · casse exacte
+  collation 10/10 citations conformes (sources versionnées dans .collation/)
 ```
 
 ## Chiffres du coffre
 
 | | |
 |---|---|
-| Penseurs | **153** (144 `C_Philosophes/` + 9 `F_Auteurs_Contemporains/`) |
+| Penseurs | **170** (145 `C_Philosophes/` + 9 `F_Auteurs_Contemporains/` + 16 traditions) |
 | Œuvres | **94** fiches d'œuvre |
 | Concepts | **104** |
-| Couverture œuvre ↔ penseur | **97/169 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/169 (50 %)** ; **72** penseurs sans œuvre liée (Dostoïevski compté sans œuvre, c'est la fiche d'auteur qui corrige le sens — pas le compteur). Mesure : `python3 scripts/coverage_authors.py` |
+| Couverture œuvre ↔ penseur | **97/170 (57 %)** au compteur de la porte — mais c'est un compteur de **maillage** : **12** penseurs y sont comptés sur simple **mention**. **Au sens strict (auteur déclaré) : 85/170 (50 %)** ; **73** penseurs sans œuvre liée. Maslow (01-12) et Dostoïevski entrent au dénominateur : la fiche d'auteur corrige le sens du chiffre, pas le compteur. Mesure : `python3 scripts/coverage_authors.py` |
 
 ## Où on est rendu
 

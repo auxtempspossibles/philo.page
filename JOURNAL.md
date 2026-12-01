@@ -15,6 +15,7 @@
 
 | Date | Session | Contenu |
 |---|---|---|
+| 2026-12-01 | 18ᵉ | Fiche Abraham Maslow — reconnaissance par l'agent local, rédaction par un worker, collation sur l'article de 1943 |
 | 2026-12-01 | 17ᵉ (suite) | Vérification de la fiche Dostoïevski : 1 citation inventée, 1 passage découpé, 1 œuvre inexistante |
 | 2026-11-30 | 17ᵉ | Fiche Fiodor Dostoïevski (1821-1881) |
 | 2026-11-25 | 16ᵉ | Fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800) |
@@ -42,7 +43,39 @@
 
 ---
 
-## Sessions et archive récente (2026-10-28 → 2026-11-25)
+## Sessions et archive récente (2026-10-28 → 2026-12-01)
+
+### ▶ Reprise — 2026-12-01 (18ᵉ session — fiche Maslow, et la première délégation à l'agent local)
+
+- **Ce qui a été demandé** : comment déléguer la rédaction d'une fiche à l'agent local (Inkling 2
+  Mini, MLX 8-bit, 196 k de contexte), sur l'exemple d'Abraham Maslow. Commit : **`31f3262`** —
+  récit complet dans [`PLAN/37_fiche_Maslow.md`](./PLAN/37_fiche_Maslow.md).
+- **Ce qui a été produit** : `C_Philosophes/Maslow.md` (**99 l.**), une ligne dans
+  `06_Xxe_Siecle/periode.md` §V, une ligne dans `E_Concepts/Authenticite` et `E_Concepts/Eudaimonia`.
+  `Inconscient` et le courant `Lacan` **écartés volontairement** : Maslow est anti-freudien.
+- **La source** : `.collation/maslow_1943.txt` — le texte intégral de « A Theory of Human
+  Motivation » (*Psychological Review* 50.4, 1943, p. 370-396), **27 pages** repérées `@@PAGE n@@`,
+  déclaré dans `.collation/SOURCES.json`. Trois citations verbatim : p. **382** (« What a man can
+  be, he must be »), p. **370** (« a perpetually wanting animal »), p. **393** (« a satisfied need
+  is not a motivator »).
+- **Ce qui n'a pas été écrit** : « If the only tool you have is a hammer… ». La formule circule
+  comme du Maslow ; elle est **absente du texte de 1943** (`grep` : 0 occurrence). Elle n'est pas
+  citée, pas même avec un « attribué à » — citer une page qu'on n'a pas ouverte est ce que
+  `VERIFICATION.md` interdit.
+- **La méthode, en trois étages et trois critères** : (1) **agent local en lecture seule** — spec
+  de 8,4 k contenant l'inventaire complet du coffre pour qu'il ne puisse pas inventer un lien ;
+  sortie : placement, hubs, hubs à ne pas toucher, concepts manquants, statut supposé des
+  citations. (2) **contre-vérification par moi** — il affirmait « p. 382, vérifié » ; j'ai
+  téléchargé le texte, extrait les 27 pages, `grep`é les trois formules. C'est cette étape qui a
+  produit le fichier de collation, pas sa parole. (3) **rédaction par un worker `omp`** dans un
+  worktree isolé, spec de 8,5 k avec la source déposée à la racine et l'ordre de vérification.
+- **Erreur de ma part** : le commit a d'abord été poussé sur une **branche + PR #1**, alors que
+  `AGENTS.md` impose `git push origin main`, un lot = un commit, historique linéaire. `main` a été
+  avancé par fast-forward (`35e4e3d → 31f3262`), **aucun merge commit**, la PR s'est refermée
+  comme fusionnée. Le coffre n'a pas de gate de fusion : ne pas refaire.
+- **Effet sur le compteur** : Maslow n'a pas d'œuvre, il entre au **dénominateur** —
+  **97/170 (57 %)** au maillage, **85/170 (50 %)** au sens strict, **12** penseurs comptés sur
+  simple mention. Le ratio baisse d'un arrondi, c'est attendu.
 
 ### ▶ Reprise — 2026-12-01 (17ᵉ session, suite — vérification de la fiche Dostoïevski)
 
