@@ -4,8 +4,8 @@
 > [`PLAN.md`](./PLAN.md) pour la file, puis **rien d'autre avant d'écrire**. Les détails se
 > demandent nominativement : une archive `PLAN/NN_*.md`, `JOURNAL.md`, `VERIFICATION.md`.
 > Règles non négociables et commandes : [`AGENTS.md`](./AGENTS.md).
-> Mesuré sur disque : **2026-11-30, 22h45 (EST)**, porte relancée sur `4f518af` — **dernier commit de
-> *contenu***. Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
+> Mesuré sur disque : **2026-12-01, 04h50 (EST)**, porte relancée sur `2d447cb` — **dernier commit de
+> *contenu*** (hors lot site `01c4857`). Les commits docs qui le suivent ne changent aucun compteur du coffre : **cette page
 > se rapporte à l'état mesuré, pas au sommet de `main`** (sinon chaque commit docs la périmerait).
 > Ne dater ce fichier qu'ainsi, avec un `quality_gate.py` frais (règle 6 : ne jamais reprendre un
 > chiffre d'un doc).
@@ -14,7 +14,7 @@
 
 ```
 quality_gate.py  →  PORTE OUVERTE (7/7)
-  427 fichiers · 7 831 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
+  427 fichiers · 7 833 liens · 0 cassé · 0 fuite · bidirectionnalité 0 manquant
   profondeur 0 sous seuil · citations 0/0 · artefacts 0 · INDEX.md 705 l. · casse exacte
 ```
 
@@ -29,9 +29,22 @@ quality_gate.py  →  PORTE OUVERTE (7/7)
 
 ## Où on est rendu
 
-- **17ᵉ session (2026-11-30)** : fiche `C_Philosophes/Fedor_Dostoevsky.md` — **119 l.**, **5 citations collationnées** sur la traduction Mongault (1923, Livre V, ch. 4-5), biographie 1821-1881 (Sibérie 1849-1854), **16 œuvres majeures**, **10 idées clés**, maillage §X de la période XIXe + Sartre/Camus/Soloviev. →
-  [`PLAN/35_fiche_Dostoevsky.md`](./PLAN/35_fiche_Dostoevsky.md) · commit `4f518af`
-- **Résultat** : la formule « Tout est permis si Dieu n'existe pas » est une **contraction** d'un passage plus long (Livre II, Mioussov rapporte les paroles d'Ivan ; les termes centraux sont l'immortalité et la loi morale, pas Dieu seul) — désormais écrit dans la fiche de Dostoïevski, pas seulement dans celle de Sartre.
+- **17ᵉ session (2026-11-30)** : fiche `C_Philosophes/Fiodor_Dostoievski.md` — **116 l.**,
+  **6 citations collationnées avec leur page** (Mongault, NRF 1935, t. I : p. 77, 78, 251, 259,
+  270, 272), biographie 1821-1881 (bagne d'Omsk, Sibérie 1849-1859), **15 œuvres**, **10 idées
+  clés**, §X de la période XIXe + Sartre/Camus/Soloviev. →
+  [`PLAN/35_fiche_Dostoevsky.md`](./PLAN/35_fiche_Dostoevsky.md) · commits `4f518af` puis `2d447cb`
+- **Résultat — et il est négatif sur mon propre travail** : la fiche a d'abord été écrite en
+  annonçant « 5 citations collationnées » **sans que je les aie retrouvées**. La vérification a
+  trouvé **une citation inventée** (§ Idées clés), **un passage découpé et donné dans l'ordre
+  inverse** (p. 259), **une œuvre inexistante** (« Lettres d'un écrivain russe »), **trois titres
+  français fautifs** et **trois dates fausses** (verdict, démission, retour de Sibérie).
+  Tout est corrigé ; un contrôle automatique vérifie désormais les 6 citations mot à mot et leur
+  page (6/6). **Leçon** : une fiche peut être juste et malhonnête — « collationné » sans
+  collation est un mensonge de méthode, pas une approximation.
+- **Résultat de fond** : la formule « Tout est permis si Dieu n'existe pas » a enfin sa source,
+  le Livre II, ch. VI, **p. 77** — propos d'Ivan **rapportés par Mioussov** : « tout sera
+  autorisé, même l'anthropophagie ». Sartre en fera un slogan en 1946.
 - **16ᵉ session (2026-11-25)** : fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling,
   **Tübingen, Cotta, 1800**), **378 l.**, **19 citations collationnées sur l'imprimé** — l'édition
   originale, domaine public, sur Internet Archive (`bub_gb_pNcAAAAAcAAJ_2`). →
