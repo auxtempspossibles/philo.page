@@ -22,16 +22,14 @@ concurrency:
 jobs:
   porte-de-qualite:
     name: Porte de qualité
-    # Runner self-hosted : le coffre est privé et la CI GitHub-hosted
-    # (`ubuntu-latest`) n'a pas pu démarrer ("the job was not started because
-    # recent account payments have failed"). Un runner self-hosted ne consomme
-    # aucune minute. Il est rattaché à un seul dépôt : celui-ci a le sien,
-    # installé par `scripts/setup-ci-runner.sh` (runner `zotac-philo-1`,
-    # étiquette `philo-ci`) — les runners de RIF servent `soloofboom/rif` et ne
-    # peuvent pas exécuter ce job. Voir `PLAN.md` §31.
-    runs-on: [self-hosted, philo-ci]
-    # Si le runner est hors ligne, le job reste en file d'attente : on le coupe
-    # plutôt que de le laisser pendre indéfiniment.
+    # Retour à `ubuntu-latest` : sur un dépôt public, un job `pull_request`
+    # sur runner auto-hébergé laisserait n'importe qui exécuter du code sur
+    # la machine personnelle ; le runner `zotac-philo-1` supposait de plus
+    # que le Zotac soit allumé.
+    runs-on: ubuntu-latest
+    # Garde-fou de durée : un job qui pend plus de 15 min est coupé plutôt que
+    # laissé en file indéfiniment (valait pour le runner auto-hébergé, reste
+    # utile sur `ubuntu-latest` en cas de dépendance qui bloque).
     timeout-minutes: 15
     steps:
       - name: Récupérer le coffre
