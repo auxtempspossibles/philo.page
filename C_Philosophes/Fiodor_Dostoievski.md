@@ -61,14 +61,14 @@
 C'est le point où le coffre était le plus fragile, et il vaut d'être écrit en clair, avec les pages :
 
 1. **Livre II, ch. VI, p. 77** — Mioussov raconte qu'Ivan, cinq jours plus tôt, a soutenu devant des dames que sans la foi en l'immortalité « il n'y aura alors rien d'immoral ; tout sera autorisé, même l'anthropophagie ». Ce n'est pas encore la formule courte : c'est un raisonnement.
-2. **Livre V, ch. V, p. 278** — Aliocha résume : « C'est-à-dire que « tout est permis » n'est-ce pas ? » Ivan assume : « Ah, tu as saisi au vol ce mot, hier, qui a tant offensé Mioussov… Soit, « tout est permis » du moment qu'on l'a dit. Je ne me rétracte pas. »
+2. **Livre V, ch. V, p. 278** — Aliocha résume — « C'est-à-dire que “tout est permis” n'est-ce pas ? » — et Ivan assume : « Soit, “tout est permis” du moment qu'on l'a dit. Je ne me rétracte pas. »
 3. **1946** — Sartre, dans *L'Existentialisme est un humanisme*, en fait « Tout est permis si Dieu n'existe pas », en l'attribuant à Dostoïevski. La clause conditionnelle (« si Dieu n'existe pas ») est une **reformulation sartrienne** : le roman ne la joint pas à la formule.
 
 **Ce qu'il faut retenir :** la phrase « tout est permis » **est** dans le roman, et c'est Ivan qui la reprend à son compte — mais elle n'y est jamais liée à « si Dieu n'existe pas », et le raisonnement qui la fonde (p. 77) porte sur **l'immortalité**, pas sur l'existence de Dieu seule. C'est la contraction sartrienne, plus que la formule romanesque, qui a fait fortune.
 
 ## Positions et débats
 - **Contre le nihilisme russe** : *Les Démons* (1871-1872) met en scène les révolutionnaires de la fin des années 1860 ; Dostoïevski y voit une génération qui détruit sans fonder — thèse polémique, dirigée contre les héritiers de 1848 et contre Tourgueniev.
-- **Contre le positivisme et la raison instrumentale** : *Les Carnets du sous-sol* (1864) récusent l'idée que l'intérêt bien calculé fonde la conduite.
+- **Contre le positivisme et la raison instrumentale** : *Les Carnets du sous-sol* (1864) récuse l'idée que l'intérêt bien calculé fonde la conduite.
 - **Face aux occidentalistes** : après le bagne, il abandonne le socialisme utopique du cercle Petrachevski. *Le Temps* puis *L'Époque* défendent le **pochvennitchestvo**, « retour au sol » : ni slavophilie intégrale, ni occidentalisme, mais réconciliation de l'intelligentsia et du peuple.
 - **Le discours sur Pouchkine (juin 1880)** : il y expose la vocation universelle de la Russie, « le peuple qui porte Dieu » ; le succès est immense et le place au-dessus des camps. C'est aussi le point où sa pensée devient une religion nationale — d'où, après sa mort, la critique du nationalisme russe par [[C_Philosophes/Vladimir_Soloviev|Soloviev]], qui défend le droit des peuples.
 - **Face à Tolstoï** : les deux géants russes s'opposent par leur christianisme (Tolstoï : Sermon sur la montagne et non-résistance ; Dostoïevski : orthodoxie, liberté, souffrance rédemptrice). La comparaison est un lieu commun de la critique, pas une thèse de l'un ou de l'autre.
