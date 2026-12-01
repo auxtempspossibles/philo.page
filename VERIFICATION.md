@@ -495,12 +495,15 @@ Barni, et le pied de fiche doit **nommer l'édition réellement ouverte** — à
 
 **État des providers et des modèles :**
 
-- `ollama` (search) : **hors service depuis le 2026-12-01 — quota épuisé.** L'API hébergée renvoie
-  `402 Add usage credits` (et quelquefois une page HTML de péage en 200, ce qui dépayse : ce
-  n'est **pas** une réponse de recherche). Conséquence pratique : `web_search` est **inutilisable**
-  tant que le compte n'est pas crédité ; `fetch_content` et `curl` continuent de fonctionner et
-  suffisent à la collation. Ne pas conclure « la recherche ne trouve rien » : le provider n'a
-  simplement pas répondu. — Historique (2026-09-28) : `ollama` était alors **configuré et bon** — index réel, et son scraper passe sur des pages qui
+- `ollama` (search) : **réparé le 2026-12-01 en basculant sur l'instance locale** (voir ci-dessous).
+  L'API **hébergée** `https://ollama.com/api/web_search` renvoie `402 Add usage credits` — ce n'est
+  pas un bug : la recherche web hébergée est facturée séparément des requêtes de modèle (mesuré :
+  `/api/usage` compte ~24 000 requêtes de modèle sur 7 jours, et **zéro** crédit de recherche).
+  L'**instance locale** expose le même service, gratuitement et sans clé :
+  `POST http://localhost:11434/api/experimental/web_search` (200, résultats réels) et
+  `…/api/experimental/web_fetch`. L'extension `pi-web-access` codait l'URL hébergée en dur ; le
+  patch la rend configurable. **Piège** : la 402 arrive parfois sous forme d'une page HTML de
+  péage avec un code **200** — ce n'est pas une réponse de recherche. — Historique (2026-09-28) : `ollama` était alors « configuré et bon » — index réel, et son scraper passe sur des pages qui
   renvoient **403** en curl direct (`sacred-texts.com`). Ne pas retirer `"ollama"` de
   `fetchRouting.providers`.
 - `brave`, `openai` : **sans clé** → indisponibles. `parallel-mcp`, `duckduckgo`, `kimi`, `exa`,
@@ -516,6 +519,35 @@ Barni, et le pied de fiche doit **nommer l'édition réellement ouverte** — à
   `https://ollama.com/api/web_search` (hébergé, `OLLAMA_API_KEY`), le paquet `@ollama/pi-web-search`
   par `localhost:11434/api/experimental/web_search` avec l'hôte **codé en dur** (ignore `OLLAMA_HOST`),
   en enregistrant ses **propres tools homonymes**. Désinstallé le 28-09.
+
+### Réparer `web_search` : instance Ollama locale (`scripts/patch_pi_web_access.py`)
+
+L'extension `pi-web-access` (dans `~/.pi/agent/npm/node_modules/pi-web-access/`) appelait en dur
+`https://ollama.com/api/web_search`. Le patch rend la base configurable et bascule sur l'instance
+locale, sans clé ni crédits :
+
+```bash
+python3 scripts/patch_pi_web_access.py            # idempotent ; --dry-run, --revert
+# puis REDÉMARRER pi : l'extension est chargée en mémoire au démarrage
+```
+
+Ce qu'il change, en quatre points :
+
+1. `dist/index.js` : un résolveur `resolveOllamaSearchUrl()` lit `ollamaBaseUrl` /
+   `ollamaSearchPath` dans `~/.pi/agent/web-search.json` ; **sans configuration, comportement
+   d'origine** (`https://ollama.com/api/web_search`).
+2. **L'ordre d'initialisation compte** : le résolveur doit passer **après**
+   `CONFIG_PATH21 = getWebSearchConfigPath()`, sinon il lit un chemin `undefined` et retombe
+   silencieusement sur l'hébergé — c'est ce qui a fait échouer la première version du patch (le
+   symptôme était identique au bug d'origine : 402).
+3. `requireApiKey` rend une chaîne vide quand l'endpoint est local (le serveur local ignore
+   l'en-tête `Authorization` ; vérifié avec `Authorization: Bearer ` vide → 200).
+4. `ollama.ts` porte le même patch, en commentaire, pour la prochaine mise à jour.
+
+Vérifié de bout en bout **hors** du harness, en chargeant l'extension dans node et en appelant son
+outil `web_search` (provider `ollama`) : la requête « Mongault Frères Karamazov NRF 1935 » renvoie
+la notice BnF de l'édition de 1935. À refaire après chaque mise à jour de l'extension : le script
+détecte l'état et ne réapplique que ce qui manque.
 
 ## Skill `philo-verify`
 
