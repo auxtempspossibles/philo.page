@@ -3,7 +3,7 @@
 > **Comment lire le plan du coffre (depuis 2026-11-24, lecture par section).**
 > - [`NOW.md`](./NOW.md) — l'**état mesuré du jour** : chiffres de la porte, file immédiate. **C'est ici qu'on reprend.**
 > - `PLAN.md` (ce fichier) — la **file vivante** uniquement. Il ne contient plus de journal de session.
-> - [`PLAN/`](./PLAN/README.md) — les **34 fichiers de section** (la §0 — état d'octobre, périmé — et les §1→§33), une par fichier, **inchangées**.
+> - [`PLAN/`](./PLAN/README.md) — les **38 fichiers de section** (la §0 — état d'octobre, périmé — et les §1→§37), une par fichier, **inchangées**.
 >   À lire **uniquement sur demande nominative** (« relis PLAN/18 »), jamais au démarrage.
 > - [`JOURNAL.md`](./JOURNAL.md) — le récit des sessions, en tête = la plus récente.
 > - [`TODO.md`](./TODO.md) — le registre d'avancement et son historique.
@@ -14,7 +14,16 @@
 > dans `NOW.md`. Ce fichier ne doit **jamais** dépasser ~8 Ko : s'il grossit, c'est qu'un journal
 > y est retombé.
 
-## File courante — 2026-11-25 (mesuré : [NOW.md](./NOW.md))
+## File courante — 2026-12-01 (mesuré : [NOW.md](./NOW.md))
+
+### Fait le 2026-12-01 — fiche Maslow ([`PLAN/37_fiche_Maslow.md`](./PLAN/37_fiche_Maslow.md))
+
+`C_Philosophes/Maslow.md` (**99 l.**, commit `31f3262`) — premier psychologue humaniste du coffre,
+maillage période XXe + `Authenticite` + `Eudaimonia`, `Inconscient` et le courant `Lacan`
+**volontairement écartés** (contresens). Source de collation versionnée : le texte intégral de
+« A Theory of Human Motivation » (1943), 27 pages, 3 citations verbatim aux p. 382, 370, 393.
+La formule du marteau, absente du texte de 1943, **n'est pas citée**.
+Maslow n'a pas d'œuvre : il entre au dénominateur du compteur, qui **baisse** à 97/170 (57 %).
 
 ### Série S1 — œuvres ↔ penseurs ([`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.2 — 11/12 faits)
 
@@ -56,8 +65,8 @@ l'inscrire dans `AGENTS.md` (une convention, jamais un état).
   injecté), même traitement possible que `PLAN.md` si on le veut.
 - **Dossier ouvert** (consigné dans la fiche d'œuvre) : aucune source consultée n'affirme que
   Schelling ait retiré ou fait réimprimer le *System* de 1800 — ne pas répéter cette affirmation.
-- **Le compteur de couverture a deux sens** (mesuré 25-11, `scripts/coverage_authors.py`) :
-  **97/168** liés par une fiche d'œuvre, **85/168** dont l'œuvre est **déclarée auteur** ; 12
+- **Le compteur de couverture a deux sens** (mesuré 01-12, `scripts/coverage_authors.py`) :
+  **97/170** liés par une fiche d'œuvre, **85/170** dont l'œuvre est **déclarée auteur** ; 12
   penseurs sont comptés sur simple **mention**. La porte n'affiche que le premier. **Arbitrage
   ouvert** : ajouter la ligne stricte à `quality_gate.py` (sortie `[INFO]`), ou la garder hors
   porte comme instrument de lecture ?
@@ -76,8 +85,9 @@ python3 scripts/coverage_authors.py    # si une œuvre est créée : le compteur
 # récit en tête de JOURNAL.md ; état mesuré dans NOW.md.
 ```
 
-## Archives
+## Archives & feuilles de route
 
 - Section `0. Où on est — en 6 lignes` (l'état d'octobre, périmé) → [`PLAN/00_etat_octobre.md`](./PLAN/00_etat_octobre.md).
-- Les §1→33 (blockers clos, sessions L→R, dettes soldées, sessions 05-11→25-11, infra CI) → [`PLAN/`](./PLAN/README.md).
+- Les §1→36 (blockers clos, sessions, infra CI, site `philo.page`, vision long terme) → [`PLAN/`](./PLAN/README.md).
+- **Feuilles de route produit / écosystème** : site public [`PLAN/34_site_philo_page.md`](./PLAN/34_site_philo_page.md) · vision Open-Source, Proof-of-Collation & Harnais Dialectique [`PLAN/36_vision_dialectique_open_core.md`](./PLAN/36_vision_dialectique_open_core.md).
 - Les blocs « ▶ Reprise » → [`JOURNAL.md`](./JOURNAL.md).

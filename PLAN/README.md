@@ -1,9 +1,9 @@
 # Archives des sections du plan
 
 > Une **section** de l'ancien `PLAN.md` = **un fichier**, numéroté, déplacé sans réécriture.
-> **35 fichiers** : la §0 (l'état d'octobre, périmé) puis les §1→§33 et §35. Compté sur disque le
-> 2026-11-30 — `git ls-files PLAN | grep -c "\.md$"` (le §34 non committé, site en cours, est
-> exclu). **Ne pas recopier ce nombre sans le remesurer** : chaque session ajoute un fichier.
+> **38 fichiers de section** : la §0 (l'état d'octobre, périmé) puis les §1→§37 (hors ce
+> `README.md`). Compté sur disque le 2026-12-01 — `ls PLAN/*.md | grep -v README.md | wc -l`.
+> **Ne pas recopier ce nombre sans le remesurer** : chaque session ajoute un fichier.
 > À lire **uniquement sur demande nominative** (une reprise cite `PLAN/30_…`).
 > Le contexte de démarrage se lit dans [`../NOW.md`](../NOW.md) — jamais ici.
 
@@ -41,4 +41,7 @@
 - [`31_infra_CI_self_hosted.md`](./31_infra_CI_self_hosted.md) — INFRA — CI sur runner self-hosted (2026-11-24)  (3,508 o)
 - [`32_docs_AGENTS_injection.md`](./32_docs_AGENTS_injection.md) — SESSION 2026-11-24 (docs) — `AGENTS.md` sous le budget d'injection : journal sorti vers `JOURNAL.md`  (2,751 o)
 - [`33_oeuvre_Schelling_System.md`](./33_oeuvre_Schelling_System.md) — SESSION 2026-11-25 — création de la fiche d'œuvre *Système de l'idéalisme transcendantal* (Schelling, 1800)  (8481 o)
-- [`35_fiche_Dostoevsky.md`](./35_fiche_Dostoevsky.md) — SESSION 2026-11-30 — création de la fiche Fedor Dostoevsky  (4,481 o)
+- [`34_site_philo_page.md`](./34_site_philo_page.md) — Architecture & feuille de route de `philo.page` (2026-11-30)  (6 643 o)
+- [`35_fiche_Dostoevsky.md`](./35_fiche_Dostoevsky.md) — SESSION 2026-11-30 — création de la fiche Fedor Dostoevsky  (4,481 o — réécrit le 2026-12-01)
+- [`36_vision_dialectique_open_core.md`](./36_vision_dialectique_open_core.md) — Vision long terme : Open-Source vérifié, Proof-of-Collation & Harnais Dialectique (2026-12-01)  (19 505 o)
+- [`37_fiche_Maslow.md`](./37_fiche_Maslow.md) — SESSION 2026-12-01 — fiche Maslow, déléguée à l'agent local  (5 522 o)
