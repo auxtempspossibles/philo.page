@@ -6,12 +6,16 @@ interface Props {
   title: string;
   description?: string;
   activeNav?: string;
+  noindex?: boolean;
+  exactTitle?: boolean;
 }
 
 const {
   title,
   description = 'Encyclopédie philosophique ouverte, sourcée et reliée — propulsée par GitHub.',
   activeNav = '',
+  noindex = false,
+  exactTitle = false,
 } = Astro.props;
 ---
 
@@ -20,8 +24,9 @@ const {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{title} — philo.page</title>
+    <title>{exactTitle ? title : `${title} — philo.page`}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -58,6 +63,9 @@ const {
           <a href="/graphe/" class={activeNav === 'graphe' ? 'active' : ''}>
             Graphe
           </a>
+          <a href="/empreinte/" class={activeNav === 'empreinte' ? 'active' : ''}>
+            Empreinte
+          </a>
           <a href="/contribuer/" class={activeNav === 'contribuer' ? 'active' : ''}>
             Contribuer (IA)
           </a>
@@ -84,6 +92,7 @@ const {
         <strong>philo.page</strong> — Base de connaissances philosophiques maintenue sur{' '}
         <a href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">GitHub</a> ·
         <a href="/contribuer/">Protocole de contribution (humains &amp; IA)</a> ·
+        <a href="/empreinte/">Empreinte philo.page</a> ·
         <a href="/api/corpus.json">API Corpus JSON</a> ·
         <a href="/api/needs.json">Chantiers ouverts JSON</a>
       </p>

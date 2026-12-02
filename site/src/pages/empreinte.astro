@@ -1,0 +1,717 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getVault } from '../lib/vault';
+import { computeFootprint, type ScoringFamily } from '../lib/empreinte';
+
+const vault = getVault();
+const report = computeFootprint(vault);
+
+const familyTabs: Array<{ key: ScoringFamily | 'all'; label: string; count: number }> = [
+  ...report.summaries.map((s) => ({ key: s.family, label: s.label, count: s.count })),
+  { key: 'all', label: 'Toutes les fiches', count: report.totalEntries },
+];
+
+function tierClass(score: number): string {
+  if (score >= 80) return 'tier-major';
+  if (score >= 60) return 'tier-strong';
+  if (score >= 40) return 'tier-mid';
+  return 'tier-low';
+}
+---
+
+<BaseLayout
+  title="Empreinte philo.page"
+  description="Classement d'empreinte philosophique sur 100 calculé depuis le graphe du coffre Philo."
+  activeNav="empreinte"
+  exactTitle={true}
+>
+  <div class="container empreinte-page">
+    <header class="emp-header">
+      <div class="emp-eyebrow">
+        <span class="emp-badge">Indice du graphe · 100 % interne</span>
+        <span class="emp-meta">{report.totalEntries} fiches scorées · v{report.version}</span>
+      </div>
+      <h1>Empreinte philo.page</h1>
+      <p class="emp-lead">
+        Indice d’<strong>empreinte philosophique sur 100</strong>, calculé automatiquement pour
+        toutes les fiches du coffre à partir du graphe interne (liens, mentions, transversalité
+        disciplinaire, portée diachronique et écho indirect).
+      </p>
+    </header>
+
+    <section class="emp-summary-grid" aria-label="Synthèse par famille">
+      {report.summaries.map((sum) => (
+        <button
+          type="button"
+          class={`emp-summary-card${sum.family === 'penseurs' ? ' is-selected' : ''}`}
+          data-select-family={sum.family}
+        >
+          <div class="emp-summary-top">
+            <span class="emp-summary-label">{sum.label}</span>
+            <span class="emp-summary-count">{sum.count}</span>
+          </div>
+          {sum.topEntry && (
+            <div class="emp-summary-leader">
+              <span class="emp-leader-name">{sum.topEntry.title}</span>
+              <span class="emp-leader-score">{sum.topEntry.score.toFixed(1)}</span>
+            </div>
+          )}
+          <div class="emp-summary-foot">Médiane : {sum.median.toFixed(1)} / 100</div>
+        </button>
+      ))}
+    </section>
+
+    <details class="emp-formula-box">
+      <summary>Comment est calculée l’empreinte (100 % interne, zéro note manuelle) ?</summary>
+      <div class="emp-formula-body">
+        <p>
+          Chaque fiche est évaluée dans sa famille avec une <strong>normalisation logarithmique</strong>
+          <code>ln(1 + x) / ln(1 + x_max)</code> sur les compteurs à longue traîne, puis étalonnée
+          de sorte que le sommet de chaque famille se situe à <strong>98 / 100</strong>.
+        </p>
+        <ul>
+          <li>
+            <strong>Penseurs</strong> : 25 % liens entrants de pairs + 15 % mentions textuelles dans
+            le coffre + 20 % concepts reliés + 15 % disciplines couvertes + 10 % époques touchées +
+            10 % écho indirect à 2 sauts + 5 % œuvres reliées.
+          </li>
+          <li>
+            <strong>Concepts</strong> : 40 % penseurs liés pondérés par leur propre empreinte +
+            20 % œuvres reliées + 15 % époques traversées + 15 % concepts voisins + 10 % disciplines.
+          </li>
+          <li>
+            <strong>Œuvres</strong> : 30 % citations (liens + titres en italique dans le coffre) +
+            20 % penseurs reliés + 20 % concepts portés + 15 % époques de réception + 15 % empreinte
+            de l’auteur principal.
+          </li>
+          <li>
+            <strong>Disciplines &amp; Périodes</strong> : 35 % penseurs + 25 % concepts + 20 % œuvres
+            + 10 % liens entrants + 10 % portée diachronique.
+          </li>
+        </ul>
+        <p class="emp-formula-note">
+          Les données brutes restent disponibles en JSON à{' '}
+          <a href="/api/empreinte.json"><code>/api/empreinte.json</code></a> et reproductibles en
+          ligne de commande via <code>python3 scripts/empreinte.py</code>.
+        </p>
+      </div>
+    </details>
+
+    <section class="emp-controls" aria-label="Filtres et tri">
+      <div class="emp-tabs" role="tablist">
+        {familyTabs.map((tab) => (
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab.key === 'penseurs' ? 'true' : 'false'}
+            class={`emp-tab${tab.key === 'penseurs' ? ' active' : ''}`}
+            data-family={tab.key}
+          >
+            <span>{tab.label}</span>
+            <span class="emp-tab-count">{tab.count}</span>
+          </button>
+        ))}
+      </div>
+
+      <div class="emp-toolbar">
+        <input
+          type="search"
+          id="emp-search"
+          placeholder="Filtrer un penseur, un concept, une œuvre…"
+          autocomplete="off"
+        />
+        <select id="emp-sort" aria-label="Trier par">
+          <option value="score-desc">Empreinte (décroissante)</option>
+          <option value="score-asc">Empreinte (croissante)</option>
+          <option value="backlinks-desc">Liens entrants (décroissants)</option>
+          <option value="mentions-desc">Mentions texte (décroissantes)</option>
+          <option value="concepts-desc">Concepts liés (décroissants)</option>
+          <option value="epochs-desc">Époques (décroissantes)</option>
+          <option value="title-asc">Ordre alphabétique (A → Z)</option>
+        </select>
+        <span class="emp-shown" id="emp-shown"></span>
+        <a class="emp-json-link" href="/api/empreinte.json" target="_blank" rel="noopener">
+          JSON ↗
+        </a>
+      </div>
+    </section>
+
+    <div class="emp-table-wrap">
+      <table class="emp-table" id="emp-table">
+        <thead>
+          <tr>
+            <th class="col-rank">#</th>
+            <th class="col-title">Fiche</th>
+            <th class="col-score">Empreinte / 100</th>
+            <th class="col-num" title="Liens entrants [[...]] depuis d'autres fiches">Liens</th>
+            <th class="col-num" title="Penseurs reliés">Pairs</th>
+            <th class="col-num" title="Mentions textuelles (nom ou titre en italique)">Mentions</th>
+            <th class="col-num" title="Concepts reliés">Concepts</th>
+            <th class="col-num" title="Disciplines couvertes">Disc.</th>
+            <th class="col-num" title="Époques traversées (sur 7)">Époq.</th>
+          </tr>
+        </thead>
+        <tbody id="emp-tbody">
+          {report.entries.map((item) => {
+            const extraDetail =
+              item.family === 'penseurs'
+                ? `Écho 2 sauts : ${item.breakdown.hop2} penseurs · Œuvres : ${item.breakdown.works}`
+                : item.family === 'oeuvres' && item.breakdown.authorScore !== undefined
+                ? `Empreinte auteur : ${item.breakdown.authorScore.toFixed(1)} · Brut : ${item.rawScore.toFixed(1)}`
+                : `Œuvres liées : ${item.breakdown.works} · Brut : ${item.rawScore.toFixed(1)}`;
+            return (
+              <tr
+                class="emp-row"
+                data-family={item.family}
+                data-category={item.category}
+                data-title={item.title}
+                data-score={item.score}
+                data-backlinks={item.breakdown.backlinks}
+                data-mentions={item.breakdown.mentions}
+                data-concepts={item.breakdown.concepts}
+                data-epochs={item.breakdown.epochs}
+                style={item.family === 'penseurs' ? undefined : 'display: none;'}
+              >
+                <td class="col-rank">{item.familyRank}</td>
+                <td class="col-title">
+                  <a href={item.url} class="emp-entry-link">
+                    {item.title}
+                  </a>
+                  <span class="emp-cat-tag">{item.categoryLabel}</span>
+                  <div class="emp-submeta">{extraDetail}</div>
+                </td>
+                <td class="col-score">
+                  <div class={`emp-score-cell ${tierClass(item.score)}`}>
+                    <span class="emp-score-num">{item.score.toFixed(1)}</span>
+                    <div class="emp-bar-track" aria-hidden="true">
+                      <div class="emp-bar-fill" style={`width: ${Math.min(100, item.score)}%;`} />
+                    </div>
+                  </div>
+                </td>
+                <td class="col-num">{item.breakdown.backlinks}</td>
+                <td class="col-num">{item.breakdown.peerBacklinks}</td>
+                <td class="col-num">{item.breakdown.mentions > 0 ? item.breakdown.mentions : '—'}</td>
+                <td class="col-num">{item.breakdown.concepts}</td>
+                <td class="col-num">{item.breakdown.disciplines}</td>
+                <td class="col-num">{item.breakdown.epochs}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      const tbody = document.getElementById('emp-tbody');
+      const rows = Array.from(tbody ? tbody.querySelectorAll('.emp-row') : []);
+      const tabs = Array.from(document.querySelectorAll('.emp-tab'));
+      const summaryCards = Array.from(document.querySelectorAll('[data-select-family]'));
+      const searchInput = document.getElementById('emp-search');
+      const sortSelect = document.getElementById('emp-sort');
+      const shownEl = document.getElementById('emp-shown');
+
+      let activeFamily = 'penseurs';
+
+      function norm(str) {
+        return (str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+
+      function num(row, attr) {
+        return parseFloat(row.getAttribute(attr) || '0') || 0;
+      }
+
+      function applyFiltersAndSort() {
+        const q = norm(searchInput ? searchInput.value.trim() : '');
+        const sortBy = sortSelect ? sortSelect.value : 'score-desc';
+
+        const visible = [];
+        for (const row of rows) {
+          const fam = row.getAttribute('data-family');
+          const matchesFamily = activeFamily === 'all' || fam === activeFamily;
+          const matchesQuery = !q || norm(row.getAttribute('data-title')).includes(q);
+          if (matchesFamily && matchesQuery) {
+            row.style.display = '';
+            visible.push(row);
+          } else {
+            row.style.display = 'none';
+          }
+        }
+
+        visible.sort((a, b) => {
+          switch (sortBy) {
+            case 'score-asc':
+              return num(a, 'data-score') - num(b, 'data-score');
+            case 'backlinks-desc':
+              return num(b, 'data-backlinks') - num(a, 'data-backlinks') || num(b, 'data-score') - num(a, 'data-score');
+            case 'mentions-desc':
+              return num(b, 'data-mentions') - num(a, 'data-mentions') || num(b, 'data-score') - num(a, 'data-score');
+            case 'concepts-desc':
+              return num(b, 'data-concepts') - num(a, 'data-concepts') || num(b, 'data-score') - num(a, 'data-score');
+            case 'epochs-desc':
+              return num(b, 'data-epochs') - num(a, 'data-epochs') || num(b, 'data-score') - num(a, 'data-score');
+            case 'title-asc':
+              return (a.getAttribute('data-title') || '').localeCompare(b.getAttribute('data-title') || '', 'fr');
+            case 'score-desc':
+            default:
+              return num(b, 'data-score') - num(a, 'data-score') || num(b, 'data-backlinks') - num(a, 'data-backlinks');
+          }
+        });
+
+        const frag = document.createDocumentFragment();
+        visible.forEach((row, idx) => {
+          const rankCell = row.querySelector('.col-rank');
+          if (rankCell) rankCell.textContent = String(idx + 1);
+          frag.appendChild(row);
+        });
+        // Append hidden rows after visible so DOM stays consistent
+        for (const row of rows) {
+          if (row.style.display === 'none') frag.appendChild(row);
+        }
+        if (tbody) tbody.appendChild(frag);
+
+        if (shownEl) {
+          shownEl.textContent = `${visible.length} fiche${visible.length > 1 ? 's' : ''}`;
+        }
+      }
+
+      function setFamily(fam) {
+        activeFamily = fam;
+        tabs.forEach((t) => {
+          const isAct = t.getAttribute('data-family') === fam;
+          t.classList.toggle('active', isAct);
+          t.setAttribute('aria-selected', isAct ? 'true' : 'false');
+        });
+        summaryCards.forEach((c) => {
+          c.classList.toggle('is-selected', c.getAttribute('data-select-family') === fam);
+        });
+        applyFiltersAndSort();
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => setFamily(tab.getAttribute('data-family') || 'penseurs'));
+      });
+      summaryCards.forEach((card) => {
+        card.addEventListener('click', () => setFamily(card.getAttribute('data-select-family') || 'penseurs'));
+      });
+      searchInput?.addEventListener('input', applyFiltersAndSort);
+      sortSelect?.addEventListener('change', applyFiltersAndSort);
+
+      applyFiltersAndSort();
+    })();
+  </script>
+</BaseLayout>
+
+<style>
+  .empreinte-page {
+    max-width: 1180px;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+  }
+
+  .emp-header {
+    margin-bottom: 1.75rem;
+  }
+
+  .emp-eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .emp-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  }
+
+  .emp-meta {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+  }
+
+  .emp-header h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.15;
+    margin: 0 0 0.55rem;
+    letter-spacing: -0.015em;
+  }
+
+  .emp-lead {
+    margin: 0;
+    max-width: 780px;
+    color: var(--text-muted);
+    font-size: 1.02rem;
+  }
+
+  .emp-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .emp-summary-card {
+    text-align: left;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1rem;
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+    transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .emp-summary-card:hover {
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+  }
+
+  .emp-summary-card.is-selected {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);
+  }
+
+  .emp-summary-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.45rem;
+  }
+
+  .emp-summary-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+  }
+
+  .emp-summary-count {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+  }
+
+  .emp-summary-leader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .emp-leader-name {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .emp-leader-score {
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .emp-summary-foot {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .emp-formula-box {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.8rem 1.1rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .emp-formula-box summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--text);
+  }
+
+  .emp-formula-body {
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+
+  .emp-formula-body ul {
+    margin: 0.5rem 0;
+    padding-left: 1.25rem;
+  }
+
+  .emp-formula-body li {
+    margin-bottom: 0.35rem;
+  }
+
+  .emp-formula-note {
+    margin: 0.65rem 0 0;
+    font-size: 0.85rem;
+  }
+
+  .emp-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .emp-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .emp-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.42rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.14s ease;
+  }
+
+  .emp-tab:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .emp-tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  .emp-tab-count {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    opacity: 0.82;
+  }
+
+  .emp-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .emp-toolbar input[type='search'] {
+    flex: 1 1 240px;
+    padding: 0.55rem 0.85rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    background: var(--bg-elevated);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.92rem;
+  }
+
+  .emp-toolbar select {
+    padding: 0.55rem 0.75rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    background: var(--bg-elevated);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.88rem;
+  }
+
+  .emp-shown {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+  }
+
+  .emp-json-link {
+    font-size: 0.82rem;
+    font-family: var(--font-mono);
+    padding: 0.42rem 0.7rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+  }
+
+  .emp-json-link:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .emp-table-wrap {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .emp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+
+  .emp-table thead th {
+    text-align: left;
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    background: var(--bg-subtle);
+    padding: 0.7rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+
+  .emp-table tbody td {
+    padding: 0.65rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+
+  .emp-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .emp-table tbody tr:hover {
+    background: color-mix(in srgb, var(--bg-subtle) 55%, transparent);
+  }
+
+  .col-rank {
+    width: 48px;
+    text-align: right !important;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  .col-title {
+    min-width: 240px;
+  }
+
+  .emp-entry-link {
+    font-family: var(--font-serif);
+    font-size: 1.04rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .emp-entry-link:hover {
+    color: var(--accent);
+  }
+
+  .emp-cat-tag {
+    display: inline-block;
+    margin-left: 0.45rem;
+    font-size: 0.72rem;
+    padding: 0.08rem 0.45rem;
+    border-radius: 999px;
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+    vertical-align: middle;
+  }
+
+  .emp-submeta {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    margin-top: 0.12rem;
+  }
+
+  .col-score {
+    width: 175px;
+    min-width: 150px;
+  }
+
+  .emp-score-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .emp-score-num {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.92rem;
+    width: 42px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .emp-bar-track {
+    flex: 1;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--bg-subtle);
+    overflow: hidden;
+  }
+
+  .emp-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+  }
+
+  .tier-major .emp-score-num { color: var(--accent); }
+  .tier-major .emp-bar-fill { background: var(--accent); }
+
+  .tier-strong .emp-score-num { color: #2f6f4e; }
+  .tier-strong .emp-bar-fill { background: #2f6f4e; }
+  :global([data-theme='dark']) .tier-strong .emp-score-num { color: #68c493; }
+  :global([data-theme='dark']) .tier-strong .emp-bar-fill { background: #68c493; }
+
+  .tier-mid .emp-score-num { color: var(--link); }
+  .tier-mid .emp-bar-fill { background: var(--link); }
+
+  .tier-low .emp-score-num { color: var(--text-muted); }
+  .tier-low .emp-bar-fill { background: var(--border-strong); }
+
+  .col-num {
+    text-align: right !important;
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 780px) {
+    .emp-table thead th:nth-child(n + 5),
+    .emp-table tbody td:nth-child(n + 5) {
+      display: none;
+    }
+  }
+</style>
