@@ -6,6 +6,7 @@ interface Props {
   title: string;
   description?: string;
   activeNav?: string;
+  hasIntro?: boolean;
   noindex?: boolean;
   exactTitle?: boolean;
 }
@@ -14,6 +15,7 @@ const {
   title,
   description = 'Encyclopédie philosophique ouverte, sourcée et reliée — propulsée par GitHub.',
   activeNav = '',
+  hasIntro = false,
   noindex = false,
   exactTitle = false,
 } = Astro.props;
@@ -43,8 +45,8 @@ const {
       })();
     </script>
   </head>
-  <body>
-    <header class="site-header">
+  <body class={hasIntro ? 'has-intro' : undefined}>
+    <header class={`site-header${hasIntro ? ' header-over-intro' : ''}`}>
       <div class="header-inner">
         <a class="brand" href="/">
           <span class="brand-mark" aria-hidden="true">φ</span>

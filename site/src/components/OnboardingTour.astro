@@ -1,0 +1,679 @@
+---
+interface Props {
+  totalEntries: number;
+  totalLinks: number;
+}
+
+const { totalEntries, totalLinks } = Astro.props;
+---
+
+<!-- Bandeau discret de bienvenue au premier passage sur le landing -->
+<aside
+  class="onboarding-toast"
+  id="onboarding-toast"
+  role="region"
+  aria-label="Bienvenue — Visite guidée"
+  hidden
+>
+  <div class="toast-dot" aria-hidden="true">φ</div>
+  <div class="toast-text">
+    <strong>Bienvenue sur philo.page</strong>
+    <span>Envie d’un repérage rapide (5 étapes) vers les fonctions du site ?</span>
+  </div>
+  <div class="toast-actions">
+    <button type="button" class="toast-btn-start" id="toast-start-tour">Découvrir</button>
+    <button type="button" class="toast-btn-close" id="toast-dismiss" aria-label="Fermer l’invitation">
+      ×
+    </button>
+  </div>
+</aside>
+
+<!-- Couche Spotlight + Carte d'onboarding pointant vers les éléments réels -->
+<div
+  class="tour-layer"
+  id="onboarding-tour-layer"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="tour-title"
+  hidden
+>
+  <div class="tour-backdrop" id="tour-backdrop"></div>
+  <div class="tour-spotlight" id="tour-spotlight" aria-hidden="true"></div>
+
+  <div class="tour-popover" id="tour-popover">
+    <span class="tour-arrow" id="tour-arrow" aria-hidden="true"></span>
+
+    <div class="tour-top">
+      <span class="tour-badge" id="tour-badge">Étape 1 / 5</span>
+      <button type="button" class="tour-close" id="tour-close" aria-label="Fermer la visite guidée">
+        Fermer ×
+      </button>
+    </div>
+
+    <h3 class="tour-title" id="tour-title"></h3>
+    <p class="tour-body" id="tour-body"></p>
+
+    <div class="tour-extra" id="tour-extra" hidden></div>
+
+    <div class="tour-footer">
+      <div class="tour-dots" id="tour-dots" aria-hidden="true"></div>
+      <div class="tour-nav">
+        <button type="button" class="tour-btn-sec" id="tour-prev">Précédent</button>
+        <button type="button" class="tour-btn-pri" id="tour-next">Suivant →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Toast discret de première visite */
+  .onboarding-toast {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 65;
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 0.78rem;
+    padding: 0.78rem 0.95rem;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--bg-elevated) 92%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border-strong));
+    box-shadow: 0 14px 36px rgba(24, 18, 10, 0.16);
+    animation: toastIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .onboarding-toast[hidden] {
+    display: none;
+  }
+
+  @keyframes toastIn {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .toast-dot {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  .toast-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.12rem;
+    min-width: 0;
+  }
+
+  .toast-text strong {
+    font-size: 0.88rem;
+    color: var(--text);
+  }
+
+  .toast-text span {
+    font-size: 0.78rem;
+    line-height: 1.38;
+    color: var(--text-muted);
+  }
+
+  .toast-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-shrink: 0;
+  }
+
+  .toast-btn-start {
+    padding: 0.42rem 0.82rem;
+    border-radius: 999px;
+    border: none;
+    background: var(--accent);
+    color: #fffaf3;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.15s ease;
+  }
+
+  .toast-btn-start:hover {
+    filter: brightness(1.08);
+  }
+
+  .toast-btn-close {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .toast-btn-close:hover {
+    background: var(--bg-subtle);
+    color: var(--text);
+  }
+
+  @media (max-width: 560px) {
+    .onboarding-toast {
+      left: 0.85rem;
+      right: 0.85rem;
+      bottom: 0.85rem;
+      max-width: none;
+    }
+  }
+
+  /* Couche Spotlight */
+  .tour-layer {
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    pointer-events: auto;
+  }
+
+  .tour-layer[hidden] {
+    display: none;
+  }
+
+  .tour-backdrop {
+    position: fixed;
+    inset: 0;
+    background: transparent;
+    z-index: 1;
+  }
+
+  /* Découpe lumineuse autour de l'élément ciblé */
+  .tour-spotlight {
+    position: fixed;
+    z-index: 2;
+    border-radius: 12px;
+    pointer-events: none;
+    box-shadow:
+      0 0 0 9999px rgba(18, 15, 11, 0.56),
+      0 0 0 2.5px #e6a93b,
+      0 0 28px rgba(230, 169, 59, 0.48);
+    transition:
+      top 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      left 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      width 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      height 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Popover éditorial avec flèche directionnelle */
+  .tour-popover {
+    position: fixed;
+    z-index: 3;
+    width: min(370px, calc(100vw - 1.75rem));
+    background: var(--bg-elevated);
+    border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border-strong));
+    border-radius: 16px;
+    padding: 1.15rem 1.25rem 1.05rem;
+    box-shadow: 0 22px 54px rgba(15, 11, 6, 0.32);
+    transition:
+      top 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+      left 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.2s ease;
+  }
+
+  .tour-arrow {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: var(--bg-elevated);
+    border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border-strong));
+    transform: rotate(45deg);
+    pointer-events: none;
+  }
+
+  .tour-popover[data-placement='bottom'] .tour-arrow {
+    top: -7px;
+    border-right: none;
+    border-bottom: none;
+  }
+
+  .tour-popover[data-placement='top'] .tour-arrow {
+    bottom: -7px;
+    border-left: none;
+    border-top: none;
+  }
+
+  .tour-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .tour-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+  }
+
+  .tour-close {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0.2rem 0.4rem;
+    border-radius: 6px;
+  }
+
+  .tour-close:hover {
+    background: var(--bg-subtle);
+    color: var(--text);
+  }
+
+  .tour-title {
+    font-family: var(--font-serif);
+    font-size: 1.24rem;
+    font-weight: 600;
+    line-height: 1.22;
+    margin: 0 0 0.45rem;
+    color: var(--text);
+  }
+
+  .tour-body {
+    font-size: 0.89rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+    margin: 0 0 0.9rem;
+  }
+
+  .tour-extra {
+    margin-bottom: 0.9rem;
+  }
+
+  .tour-extra a,
+  .tour-extra button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--link);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    padding: 0.34rem 0.68rem;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .tour-extra a:hover,
+  .tour-extra button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .tour-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .tour-dots {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .tour-dots :global(.t-dot) {
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    transition: width 0.2s ease, background 0.2s ease;
+  }
+
+  .tour-dots :global(.t-dot.active) {
+    width: 18px;
+    background: var(--accent);
+  }
+
+  .tour-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .tour-btn-sec {
+    padding: 0.44rem 0.78rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: transparent;
+    color: var(--text);
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .tour-btn-sec:disabled {
+    opacity: 0.38;
+    cursor: default;
+  }
+
+  .tour-btn-pri {
+    padding: 0.46rem 0.92rem;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: #fffaf3;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .tour-btn-pri:hover {
+    filter: brightness(1.07);
+  }
+</style>
+
+<script is:inline define:vars={{ totalEntries, totalLinks }}>
+  (function () {
+    const STORAGE_KEY = 'philo-onboarding-seen-v1';
+    const toast = document.getElementById('onboarding-toast');
+    const toastStart = document.getElementById('toast-start-tour');
+    const toastDismiss = document.getElementById('toast-dismiss');
+
+    const layer = document.getElementById('onboarding-tour-layer');
+    const backdrop = document.getElementById('tour-backdrop');
+    const spotlight = document.getElementById('tour-spotlight');
+    const popover = document.getElementById('tour-popover');
+    const arrow = document.getElementById('tour-arrow');
+    const badgeEl = document.getElementById('tour-badge');
+    const titleEl = document.getElementById('tour-title');
+    const bodyEl = document.getElementById('tour-body');
+    const extraEl = document.getElementById('tour-extra');
+    const dotsEl = document.getElementById('tour-dots');
+    const prevBtn = document.getElementById('tour-prev');
+    const nextBtn = document.getElementById('tour-next');
+    const closeBtn = document.getElementById('tour-close');
+
+    if (!layer || !spotlight || !popover) return;
+
+    const steps = [
+      {
+        selector: '#hero-search-input',
+        fallbackSelector: '#open-search',
+        title: 'Recherche instantanée (⌘K)',
+        body: `Interrogez instantanément les ${totalEntries} fiches du corpus — par nom de penseur, titre d’œuvre ou concept. Accessible à tout moment via ⌘K (ou Ctrl+K).`,
+        action: { type: 'search', label: 'Essayer la recherche ⌕' },
+      },
+      {
+        selector: '#explore-corpus',
+        title: 'Les 7 grandes portes du corpus',
+        body: 'Explorez la philosophie par Penseurs, Œuvres fondatrices, Concepts clés, Périodes, Disciplines, Traditions du monde et Auteurs contemporains.',
+      },
+      {
+        selector: '.nav-links a[href="/graphe/"]',
+        fallbackSelector: '.site-header',
+        title: 'Cartographie WebGL & plus court chemin',
+        body: `Visualisez les ${totalLinks.toLocaleString('fr-FR')} liens du réseau en ForceAtlas2, basculez en vue Chronologie ou Familles, et tracez le plus court chemin entre deux philosophes (ex. Platon → Deleuze).`,
+        action: { type: 'link', href: '/graphe/', label: 'Ouvrir le Graphe →' },
+      },
+      {
+        selector: '#parcours-section',
+        title: 'Parcours guidés & sources collationnées',
+        body: 'Suivez un itinéraire thématique ou repérez les badges verts « collationné » : chaque citation est vérifiée mot à mot et page à page sur l’imprimé.',
+      },
+      {
+        selector: '#theme-toggle',
+        fallbackSelector: '.site-header',
+        title: 'Lecture jour / nuit & contribution ouverte',
+        body: 'Adaptez le confort de lecture en mode clair ou sombre, ou proposez des enrichissements sourcés via GitHub et la page Contribuer (humains & IA).',
+        action: { type: 'link', href: '/contribuer/', label: 'Voir le protocole de contribution →' },
+      },
+    ];
+
+    let currentIdx = 0;
+    let isOpen = false;
+    let positionTimer = 0;
+
+    function getTargetEl(step) {
+      let el = document.querySelector(step.selector);
+      if (el && el.getBoundingClientRect().width > 0 && el.getBoundingClientRect().height > 0) {
+        return el;
+      }
+      if (step.fallbackSelector) {
+        el = document.querySelector(step.fallbackSelector);
+      }
+      return el;
+    }
+
+    function positionStep(step) {
+      const target = getTargetEl(step);
+      if (!target) return;
+
+      const rect = target.getBoundingClientRect();
+      const pad = 8;
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+
+      // Spotlight limité au viewport pour éviter les cadres démesurés sur grandes grilles
+      const spotTop = Math.max(8, rect.top - pad);
+      const spotLeft = Math.max(8, rect.left - pad);
+      const spotRight = Math.min(vw - 8, rect.right + pad);
+      const spotBottom = Math.min(vh - 8, rect.bottom + pad);
+      const spotW = Math.max(36, spotRight - spotLeft);
+      const maxSpotH = Math.max(120, Math.min(vh * 0.52, vh - 260));
+      const spotH = Math.max(32, Math.min(spotBottom - spotTop, maxSpotH));
+
+      spotlight.style.top = `${spotTop}px`;
+      spotlight.style.left = `${spotLeft}px`;
+      spotlight.style.width = `${spotW}px`;
+      spotlight.style.height = `${spotH}px`;
+
+      // Placement intelligent du popover (dessous ou dessus selon la place restante)
+      const popRect = popover.getBoundingClientRect();
+      const popW = popRect.width || 350;
+      const popH = popRect.height || 210;
+      const gap = 16;
+
+      let placement = 'bottom';
+      let popTop = spotTop + spotH + gap;
+      if (popTop + popH > vh - 14 && spotTop - gap - popH > 14) {
+        placement = 'top';
+        popTop = spotTop - gap - popH;
+      } else if (popTop + popH > vh - 14) {
+        popTop = Math.max(14, vh - popH - 14);
+      }
+
+      const targetCenterX = spotLeft + spotW / 2;
+      let popLeft = targetCenterX - popW / 2;
+      popLeft = Math.max(14, Math.min(vw - popW - 14, popLeft));
+
+      popover.setAttribute('data-placement', placement);
+      popover.style.top = `${Math.round(popTop)}px`;
+      popover.style.left = `${Math.round(popLeft)}px`;
+
+      if (arrow) {
+        const arrowX = Math.max(20, Math.min(popW - 32, targetCenterX - popLeft - 6));
+        arrow.style.left = `${Math.round(arrowX)}px`;
+      }
+    }
+
+    function renderStep(idx) {
+      currentIdx = Math.max(0, Math.min(steps.length - 1, idx));
+      const step = steps[currentIdx];
+
+      badgeEl.textContent = `Étape ${currentIdx + 1} / ${steps.length}`;
+      titleEl.textContent = step.title;
+      bodyEl.textContent = step.body;
+
+      if (step.action) {
+        extraEl.hidden = false;
+        extraEl.innerHTML = '';
+        if (step.action.type === 'link') {
+          const a = document.createElement('a');
+          a.href = step.action.href;
+          a.textContent = step.action.label;
+          extraEl.appendChild(a);
+        } else if (step.action.type === 'search') {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = step.action.label;
+          b.addEventListener('click', () => {
+            closeTour(true);
+            if (window.__openPhiloSearch) window.__openPhiloSearch('');
+          });
+          extraEl.appendChild(b);
+        }
+      } else {
+        extraEl.hidden = true;
+        extraEl.innerHTML = '';
+      }
+
+      dotsEl.innerHTML = steps
+        .map((_, i) => `<span class="t-dot ${i === currentIdx ? 'active' : ''}"></span>`)
+        .join('');
+
+      prevBtn.disabled = currentIdx === 0;
+      nextBtn.textContent = currentIdx === steps.length - 1 ? 'Terminer ✓' : 'Suivant →';
+
+      const target = getTargetEl(step);
+      if (target) {
+        const rect = target.getBoundingClientRect();
+        const isStickyHeaderChild = Boolean(target.closest('.site-header'));
+        if (!isStickyHeaderChild && (rect.top < 88 || rect.bottom > window.innerHeight - 140)) {
+          const y = Math.max(0, window.scrollY + rect.top - 110);
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+        // Positionner immédiatement puis affiner après le scroll doux
+        requestAnimationFrame(() => positionStep(step));
+        clearTimeout(positionTimer);
+        positionTimer = setTimeout(() => positionStep(step), 380);
+      }
+    }
+
+    function openTour(startIdx = 0) {
+      hideToast();
+      isOpen = true;
+      layer.hidden = false;
+      document.querySelector('.site-header')?.classList.remove('header-over-intro');
+      renderStep(startIdx);
+      nextBtn?.focus();
+    }
+
+    function closeTour(markSeen = true) {
+      isOpen = false;
+      layer.hidden = true;
+      clearTimeout(positionTimer);
+      if (markSeen) {
+        try {
+          localStorage.setItem(STORAGE_KEY, '1');
+        } catch {}
+      }
+    }
+
+    function hideToast() {
+      if (toast) toast.hidden = true;
+    }
+
+    prevBtn?.addEventListener('click', () => renderStep(currentIdx - 1));
+    nextBtn?.addEventListener('click', () => {
+      if (currentIdx === steps.length - 1) closeTour(true);
+      else renderStep(currentIdx + 1);
+    });
+    closeBtn?.addEventListener('click', () => closeTour(true));
+    backdrop?.addEventListener('click', () => closeTour(true));
+
+    toastStart?.addEventListener('click', () => openTour(0));
+    toastDismiss?.addEventListener('click', () => {
+      hideToast();
+      try {
+        localStorage.setItem(STORAGE_KEY, '1');
+      } catch {}
+    });
+
+    window.addEventListener(
+      'resize',
+      () => {
+        if (isOpen) positionStep(steps[currentIdx]);
+      },
+      { passive: true }
+    );
+
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (isOpen) positionStep(steps[currentIdx]);
+      },
+      { passive: true }
+    );
+
+    document.addEventListener('keydown', (e) => {
+      if (!isOpen) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeTour(true);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        if (currentIdx === steps.length - 1) closeTour(true);
+        else renderStep(currentIdx + 1);
+      } else if (e.key === 'ArrowLeft' && currentIdx > 0) {
+        e.preventDefault();
+        renderStep(currentIdx - 1);
+      }
+    });
+
+    // Afficher le toast discret une seule fois lorsque l'utilisateur atteint le landing
+    const landing = document.getElementById('landing');
+    let toastShownOnce = false;
+    if (landing && toast) {
+      let alreadySeen = false;
+      try {
+        alreadySeen = localStorage.getItem(STORAGE_KEY) === '1';
+      } catch {}
+
+      if (!alreadySeen) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            if (toastShownOnce || isOpen) return;
+            if (entries[0]?.isIntersecting) {
+              toastShownOnce = true;
+              toast.hidden = false;
+              io.disconnect();
+            }
+          },
+          { threshold: 0.12 }
+        );
+        io.observe(landing);
+      }
+    }
+
+    window.__startPhiloOnboarding = openTour;
+  })();
+</script>

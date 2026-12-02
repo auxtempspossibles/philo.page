@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SunflowerIntro from '../components/SunflowerIntro.astro';
+import OnboardingTour from '../components/OnboardingTour.astro';
 import { CATEGORIES, CATEGORY_BY_KEY, getVault } from '../lib/vault';
 
 const vault = getVault();
@@ -49,8 +51,15 @@ const parcours = [
 ];
 ---
 
-<BaseLayout title="Encyclopédie philosophique">
-  <div class="container">
+<BaseLayout title="Encyclopédie philosophique" hasIntro={true}>
+  <SunflowerIntro
+    totalEntries={vault.stats.totalEntries}
+    totalLinks={vault.stats.totalLinks}
+    philosophersCount={vault.stats.philosophersCount}
+    worksCount={vault.stats.worksCount}
+  />
+
+  <div class="container" id="landing">
     <section class="hero">
       <span class="hero-eyebrow">Encyclopédie ouverte · GitHub-native</span>
       <h1>La philosophie, reliée et vérifiable.</h1>
@@ -63,7 +72,7 @@ const parcours = [
         <input
           type="search"
           id="hero-search-input"
-          placeholder="Rechercher parmi les 426 fiches (Platon, Spinoza, Justice, Kant…)"
+          placeholder={`Rechercher parmi les ${vault.stats.totalEntries} fiches (Platon, Spinoza, Justice, Kant…)`}
           autocomplete="off"
         />
       </div>
@@ -79,10 +88,21 @@ const parcours = [
         <span>·</span>
         <span><strong>{vault.stats.conceptsCount}</strong> concepts</span>
       </div>
+
+      <div class="hero-quick-actions">
+        <button type="button" class="hero-action-pill" id="hero-start-tour">
+          <span aria-hidden="true">✦</span>
+          <span>Visite guidée des fonctions</span>
+        </button>
+        <button type="button" class="hero-action-pill" id="hero-replay-intro">
+          <span aria-hidden="true">↑</span>
+          <span>Revoir l’intro</span>
+        </button>
+      </div>
     </section>
 
     <h2 class="section-title">Explorer le corpus</h2>
-    <div class="card-grid">
+    <div class="card-grid" id="explore-corpus">
       {CATEGORIES.map((cat) => (
         <a class="card" href={`/categorie/${cat.key}/`}>
           <div class="card-header">
@@ -94,7 +114,7 @@ const parcours = [
       ))}
     </div>
 
-    <h2 class="section-title">Trois parcours pour commencer</h2>
+    <h2 class="section-title" id="parcours-section">Trois parcours pour commencer</h2>
     <div class="card-grid">
       {parcours.map((p) => (
         <div class="card" style="cursor: default;">
@@ -151,12 +171,29 @@ const parcours = [
     </section>
   </div>
 
+  <OnboardingTour
+    totalEntries={vault.stats.totalEntries}
+    totalLinks={vault.stats.totalLinks}
+  />
+
   <script is:inline>
     const heroInput = document.getElementById('hero-search-input');
     heroInput?.addEventListener('focus', () => {
       if (window.__openPhiloSearch) {
         window.__openPhiloSearch(heroInput.value);
         heroInput.blur();
+      }
+    });
+
+    document.getElementById('hero-start-tour')?.addEventListener('click', () => {
+      if (window.__startPhiloOnboarding) {
+        window.__startPhiloOnboarding(0);
+      }
+    });
+
+    document.getElementById('hero-replay-intro')?.addEventListener('click', () => {
+      if (window.__replayPhiloIntro) {
+        window.__replayPhiloIntro();
       }
     });
   </script>

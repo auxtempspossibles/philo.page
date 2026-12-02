@@ -1,0 +1,915 @@
+---
+interface Props {
+  totalEntries: number;
+  totalLinks: number;
+  philosophersCount: number;
+  worksCount: number;
+}
+
+const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
+---
+
+<section class="intro-stage" id="sunflower-intro" aria-label="Introduction — Bienvenue sur philo.page">
+  <div class="intro-sticky">
+    <!-- Vidéo Flow optimisée (keyframes denses) pilotée au scroll -->
+    <div class="intro-media-wrap" id="intro-media-wrap" aria-hidden="true">
+      <video
+        id="sunflower-video"
+        class="intro-video"
+        src="/media/sunflowers-intro.mp4"
+        poster="/media/sunflowers-poster.jpg"
+        preload="auto"
+        muted
+        playsinline
+        disablepictureinpicture
+      ></video>
+      <div class="intro-scrim" id="intro-scrim"></div>
+    </div>
+
+    <!-- Voile final fondu exactement vers le fond du landing (--bg) -->
+    <div class="intro-veil" id="intro-veil" aria-hidden="true"></div>
+
+    <!-- Beat 1 : Titre zen posé dans le ciel aquarelle -->
+    <div class="intro-beat intro-beat-1" id="intro-beat-1">
+      <span class="intro-emblem">
+        <span class="intro-phi" aria-hidden="true">φ</span>
+        <span>philo.page</span>
+      </span>
+      <h1 class="intro-title">
+        Descendre dans le champ<br /><em>des idées.</em>
+      </h1>
+      <p class="intro-subtitle">
+        {totalEntries} fiches philosophiques, {totalLinks.toLocaleString('fr-FR')} liens vivants —
+        penseurs, œuvres collationnées et concepts reliés.
+      </p>
+
+      <button type="button" class="intro-scroll-cue" id="intro-scroll-cue">
+        <span class="cue-label">Défiler pour descendre</span>
+        <span class="cue-line" aria-hidden="true">
+          <span class="cue-dot"></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Beat 2 : Au cœur des tournesols — Bienvenue & repères des fonctions -->
+    <div class="intro-beat intro-beat-2" id="intro-beat-2" aria-hidden="true">
+      <div class="welcome-card">
+        <div class="welcome-head">
+          <span class="welcome-eyebrow">Bienvenue · Repères du site</span>
+          <h2 class="welcome-title">Quatre portes pour parcourir deux millénaires de pensée</h2>
+        </div>
+
+        <div class="welcome-features">
+          <button type="button" class="wf-item" data-intro-action="search">
+            <span class="wf-icon" aria-hidden="true">⌕</span>
+            <span class="wf-body">
+              <strong>Recherche instantanée <kbd>⌘K</kbd></strong>
+              <span>Accédez à tout penseur, œuvre ou concept en une frappe.</span>
+            </span>
+          </button>
+
+          <a class="wf-item" href="/graphe/">
+            <span class="wf-icon" aria-hidden="true">✦</span>
+            <span class="wf-body">
+              <strong>Cartographie WebGL</strong>
+              <span>Explorez le réseau des liens ou calculez un chemin entre deux philosophes.</span>
+            </span>
+          </a>
+
+          <button type="button" class="wf-item" data-intro-action="landing-parcours">
+            <span class="wf-icon" aria-hidden="true">◈</span>
+            <span class="wf-body">
+              <strong>{philosophersCount} penseurs &amp; {worksCount} œuvres</strong>
+              <span>Parcours thématiques et citations collationnées page à page sur l’imprimé.</span>
+            </span>
+          </button>
+
+          <a class="wf-item" href="/contribuer/">
+            <span class="wf-icon" aria-hidden="true">⑂</span>
+            <span class="wf-body">
+              <strong>Ouvert sur GitHub (Humains &amp; IA)</strong>
+              <span>Un corpus vivant, vérifié automatiquement par porte de qualité.</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="welcome-actions">
+          <button type="button" class="intro-btn-primary" id="intro-start-tour">
+            <span>Visite guidée des fonctions</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="intro-btn-ghost" id="intro-go-landing">
+            <span>Explorer librement</span>
+            <span aria-hidden="true">↓</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Micro-HUD discret : progression + passer l'intro -->
+    <div class="intro-hud" id="intro-hud">
+      <div class="intro-progress" aria-hidden="true">
+        <span class="prog-step active" data-step="0">
+          <span class="prog-dot"></span>
+          <span class="prog-label">Ciel</span>
+        </span>
+        <span class="prog-sep"></span>
+        <span class="prog-step" data-step="1">
+          <span class="prog-dot"></span>
+          <span class="prog-label">Tournesols</span>
+        </span>
+        <span class="prog-sep"></span>
+        <span class="prog-step" data-step="2">
+          <span class="prog-dot"></span>
+          <span class="prog-label">Accueil</span>
+        </span>
+      </div>
+
+      <button type="button" class="intro-skip" id="intro-skip-btn">
+        <span>Passer l’intro</span>
+        <span aria-hidden="true">↓</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<style>
+  .intro-stage {
+    position: relative;
+    height: 310vh;
+    width: 100%;
+    z-index: 5;
+  }
+
+  .intro-sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    width: 100%;
+    overflow: hidden;
+    isolation: isolate;
+    background: #f5eedb;
+  }
+
+  :global([data-theme='dark']) .intro-sticky {
+    background: #1a1713;
+  }
+
+  .intro-media-wrap {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    will-change: transform;
+  }
+
+  .intro-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+    transition: filter 0.35s ease;
+  }
+
+  /* En mode sombre, adoucir la luminosité façon crépuscule doré */
+  :global([data-theme='dark']) .intro-video {
+    filter: brightness(0.68) contrast(1.06) saturate(0.92);
+  }
+
+  /* Voile atmosphérique léger qui assure la lisibilité dans le champ */
+  .intro-scrim {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      ellipse 78% 68% at 50% 48%,
+      rgba(250, 246, 236, 0.24) 0%,
+      rgba(36, 26, 14, 0.16) 100%
+    );
+    opacity: 0;
+    will-change: opacity;
+  }
+
+  :global([data-theme='dark']) .intro-scrim {
+    background: radial-gradient(
+      ellipse 78% 68% at 50% 48%,
+      rgba(21, 20, 18, 0.28) 0%,
+      rgba(10, 9, 8, 0.56) 100%
+    );
+  }
+
+  /* Transition douce vers le fond exact du landing (--bg) */
+  .intro-veil {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      to top,
+      var(--bg) 0%,
+      color-mix(in srgb, var(--bg) 96%, transparent) 46%,
+      color-mix(in srgb, var(--bg) 88%, transparent) 100%
+    );
+    opacity: 0;
+    z-index: 6;
+    will-change: opacity;
+  }
+
+  /* Beats typographiques */
+  .intro-beat {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5.2rem 1.25rem 4.2rem;
+    z-index: 4;
+    will-change: opacity, transform;
+  }
+
+  /* Posé naturellement dans le ciel parchemin ouvert des premières secondes */
+  .intro-beat-1 {
+    justify-content: flex-start;
+    padding-top: clamp(5.4rem, 11.5vh, 8.8rem);
+    text-align: center;
+    pointer-events: none;
+  }
+
+  .intro-emblem {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.82rem;
+    border-radius: 999px;
+    background: rgba(252, 249, 241, 0.72);
+    border: 1px solid rgba(124, 45, 18, 0.16);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: #5b3a1a;
+    margin-bottom: 1.15rem;
+    box-shadow: 0 4px 18px rgba(72, 46, 16, 0.05);
+  }
+
+  :global([data-theme='dark']) .intro-emblem {
+    background: rgba(24, 21, 18, 0.68);
+    border-color: rgba(232, 171, 63, 0.28);
+    color: #f0cfa0;
+  }
+
+  .intro-phi {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--accent);
+  }
+
+  .intro-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.25rem, 5.2vw, 4.1rem);
+    font-weight: 400;
+    line-height: 1.07;
+    letter-spacing: -0.025em;
+    margin: 0 0 0.9rem;
+    color: #24190e;
+    text-shadow: 0 2px 26px rgba(252, 248, 236, 0.92);
+    max-width: 760px;
+  }
+
+  .intro-title em {
+    font-style: italic;
+    color: #7c3812;
+  }
+
+  :global([data-theme='dark']) .intro-title {
+    color: #f7f1e6;
+    text-shadow: 0 3px 26px rgba(10, 8, 6, 0.78);
+  }
+
+  :global([data-theme='dark']) .intro-title em {
+    color: #f2bc64;
+  }
+
+  .intro-subtitle {
+    font-size: clamp(0.95rem, 1.45vw, 1.1rem);
+    line-height: 1.55;
+    color: #463523;
+    max-width: 530px;
+    margin: 0;
+    text-shadow: 0 1px 18px rgba(252, 248, 236, 0.94);
+  }
+
+  :global([data-theme='dark']) .intro-subtitle {
+    color: #ddd2c3;
+    text-shadow: 0 2px 18px rgba(10, 8, 6, 0.78);
+  }
+
+  .intro-scroll-cue {
+    margin-top: clamp(1.4rem, 3.6vh, 2.5rem);
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    background: transparent;
+    border: none;
+    padding: 0.25rem 0.5rem;
+    color: #5a4227;
+    pointer-events: auto;
+    cursor: pointer;
+    font: inherit;
+  }
+
+  :global([data-theme='dark']) .intro-scroll-cue {
+    color: #e4d6be;
+  }
+
+  .cue-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    opacity: 0.9;
+    text-shadow: 0 1px 12px rgba(252, 248, 236, 0.9);
+  }
+
+  :global([data-theme='dark']) .cue-label {
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.75);
+  }
+
+  .cue-line {
+    position: relative;
+    width: 1px;
+    height: 42px;
+    background: linear-gradient(to bottom, currentColor, transparent);
+    opacity: 0.6;
+    overflow: hidden;
+  }
+
+  .cue-dot {
+    position: absolute;
+    top: -6px;
+    left: -2px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+    animation: cueFall 2.2s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+  }
+
+  @keyframes cueFall {
+    0% {
+      transform: translateY(0);
+      opacity: 0;
+    }
+    25% {
+      opacity: 1;
+    }
+    85% {
+      opacity: 0.8;
+    }
+    100% {
+      transform: translateY(46px);
+      opacity: 0;
+    }
+  }
+
+  /* Beat 2 : Carte de bienvenue au cœur du champ */
+  .intro-beat-2 {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(28px);
+  }
+
+  .intro-beat-2.interactive {
+    pointer-events: auto;
+  }
+
+  .welcome-card {
+    width: 100%;
+    max-width: 780px;
+    background: color-mix(in srgb, var(--bg-elevated) 86%, transparent);
+    backdrop-filter: blur(20px) saturate(1.18);
+    -webkit-backdrop-filter: blur(20px) saturate(1.18);
+    border: 1px solid color-mix(in srgb, var(--border-strong) 78%, transparent);
+    border-radius: 20px;
+    padding: clamp(1.35rem, 3vw, 2.15rem);
+    box-shadow:
+      0 24px 64px rgba(28, 20, 8, 0.22),
+      0 2px 10px rgba(28, 20, 8, 0.08);
+  }
+
+  :global([data-theme='dark']) .welcome-card {
+    background: rgba(24, 22, 19, 0.84);
+    border-color: rgba(232, 171, 63, 0.24);
+    box-shadow:
+      0 26px 72px rgba(0, 0, 0, 0.6),
+      inset 0 1px 0 rgba(255, 226, 168, 0.08);
+  }
+
+  .welcome-head {
+    text-align: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .welcome-eyebrow {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.11em;
+    color: var(--accent);
+    margin-bottom: 0.45rem;
+  }
+
+  .welcome-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.35rem, 2.7vw, 1.9rem);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0;
+    color: var(--text);
+  }
+
+  .welcome-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.35rem;
+  }
+
+  @media (max-width: 640px) {
+    .welcome-features {
+      grid-template-columns: 1fr;
+      gap: 0.55rem;
+    }
+  }
+
+  .wf-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    text-align: left;
+    padding: 0.82rem 0.92rem;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--bg) 78%, transparent);
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-decoration: none !important;
+    cursor: pointer;
+    font: inherit;
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+  }
+
+  .wf-item:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    background: var(--bg-elevated);
+  }
+
+  .wf-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 0.05rem;
+  }
+
+  .wf-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+    min-width: 0;
+  }
+
+  .wf-body strong {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+  }
+
+  .wf-body kbd {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    padding: 0.05rem 0.32rem;
+    border-radius: 4px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .wf-body span {
+    font-size: 0.8rem;
+    line-height: 1.42;
+    color: var(--text-muted);
+  }
+
+  .welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+  }
+
+  .intro-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.68rem 1.25rem;
+    border-radius: 999px;
+    border: none;
+    background: var(--accent);
+    color: #fffaf3;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 20px color-mix(in srgb, var(--accent) 32%, transparent);
+    transition: transform 0.16s ease, filter 0.16s ease;
+  }
+
+  .intro-btn-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.07);
+  }
+
+  .intro-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem 1.1rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: color-mix(in srgb, var(--bg-elevated) 78%, transparent);
+    color: var(--text);
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.16s ease, background 0.16s ease;
+  }
+
+  .intro-btn-ghost:hover {
+    border-color: var(--accent);
+    background: var(--bg-elevated);
+  }
+
+  /* Micro-HUD discret en bas */
+  .intro-hud {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 1.25rem;
+    padding: 0 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 7;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+
+  .intro-progress {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.36rem 0.78rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--bg-elevated) 78%, transparent);
+    border: 1px solid color-mix(in srgb, var(--border-strong) 70%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    font-size: 0.74rem;
+    color: var(--text-muted);
+  }
+
+  .prog-step {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.32rem;
+    opacity: 0.55;
+    transition: opacity 0.25s ease, color 0.25s ease;
+  }
+
+  .prog-step.active {
+    opacity: 1;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .prog-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .prog-step.active .prog-dot {
+    background: var(--accent);
+  }
+
+  .prog-sep {
+    width: 12px;
+    height: 1px;
+    background: var(--border-strong);
+  }
+
+  @media (max-width: 560px) {
+    .prog-label {
+      display: none;
+    }
+  }
+
+  .intro-skip {
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.42rem 0.92rem;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--border-strong) 74%, transparent);
+    background: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: var(--text);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+
+  .intro-skip:hover {
+    transform: translateY(-1px);
+    border-color: var(--accent);
+    background: var(--bg-elevated);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cue-dot {
+      animation: none;
+      opacity: 0.7;
+      top: 16px;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    const stage = document.getElementById('sunflower-intro');
+    const video = document.getElementById('sunflower-video');
+    const mediaWrap = document.getElementById('intro-media-wrap');
+    const scrim = document.getElementById('intro-scrim');
+    const beat1 = document.getElementById('intro-beat-1');
+    const beat2 = document.getElementById('intro-beat-2');
+    const veil = document.getElementById('intro-veil');
+    const hud = document.getElementById('intro-hud');
+    const progSteps = document.querySelectorAll('#intro-hud .prog-step');
+    const skipBtn = document.getElementById('intro-skip-btn');
+    const goLandingBtn = document.getElementById('intro-go-landing');
+    const startTourBtn = document.getElementById('intro-start-tour');
+    const scrollCue = document.getElementById('intro-scroll-cue');
+    const headerEl = document.querySelector('.site-header');
+
+    if (!stage || !video) return;
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function clamp(v, min, max) {
+      return v < min ? min : v > max ? max : v;
+    }
+
+    function smoothstep(edge0, edge1, x) {
+      const t = clamp((x - edge0) / (edge1 - edge0), 0, 1);
+      return t * t * (3 - 2 * t);
+    }
+
+    function computeScrollProgress() {
+      const rect = stage.getBoundingClientRect();
+      const scrollable = Math.max(1, stage.offsetHeight - window.innerHeight);
+      return clamp(-rect.top, 0, scrollable) / scrollable;
+    }
+
+    let videoDuration = 5.0;
+    let videoReady = false;
+    let pendingTime = null;
+
+    function applyVideoTime(targetTime) {
+      if (!videoReady || reducedMotion) return;
+      const safeTime = clamp(targetTime, 0, Math.max(0.05, videoDuration - 0.04));
+      if (video.seeking) {
+        pendingTime = safeTime;
+        return;
+      }
+      if (Math.abs(video.currentTime - safeTime) > 0.012) {
+        try {
+          video.currentTime = safeTime;
+        } catch {}
+      }
+    }
+
+    video.addEventListener('seeked', () => {
+      if (pendingTime !== null) {
+        const next = pendingTime;
+        pendingTime = null;
+        if (Math.abs(video.currentTime - next) > 0.012) {
+          try {
+            video.currentTime = next;
+          } catch {}
+        }
+      }
+    });
+
+    function onMetadataReady() {
+      if (Number.isFinite(video.duration) && video.duration > 0) {
+        videoDuration = video.duration;
+      }
+      videoReady = true;
+      video.pause();
+      applyVideoTime(clamp(smoothProgress / 0.86, 0, 1) * videoDuration);
+    }
+
+    if (video.readyState >= 1) {
+      onMetadataReady();
+    } else {
+      video.addEventListener('loadedmetadata', onMetadataReady, { once: true });
+    }
+
+    // Débloquer le décodeur iOS/Safari dès la première interaction tactile si nécessaire
+    let unlocked = false;
+    function unlockSafariVideo() {
+      if (unlocked || reducedMotion) return;
+      unlocked = true;
+      const playAttempt = video.play();
+      if (playAttempt && typeof playAttempt.then === 'function') {
+        playAttempt
+          .then(() => {
+            video.pause();
+            applyVideoTime(clamp(smoothProgress / 0.86, 0, 1) * videoDuration);
+          })
+          .catch(() => {});
+      }
+    }
+    window.addEventListener('touchstart', unlockSafariVideo, { once: true, passive: true });
+
+    let targetProgress = computeScrollProgress();
+    let smoothProgress = targetProgress;
+    let isVisible = true;
+
+    function updateScene(p) {
+      // Header translucide au sommet sur le ciel aquarelle, opaque dès la fin de l'intro
+      if (headerEl) {
+        if (p < 0.78) headerEl.classList.add('header-over-intro');
+        else headerEl.classList.remove('header-over-intro');
+      }
+
+      // Scrub fluide de la vidéo sur 0 → 86 % du scroll (descente complète des 5 secondes)
+      const videoFrac = clamp(p / 0.86, 0, 1);
+      applyVideoTime(videoFrac * videoDuration);
+
+      // Très léger zoom cinématographique en fin de descente
+      if (mediaWrap && !reducedMotion) {
+        const scale = 1 + smoothstep(0.62, 1, p) * 0.055;
+        mediaWrap.style.transform = `scale(${scale.toFixed(4)})`;
+      }
+
+      // Léger voile d'ambiance quand la carte de bienvenue apparaît au cœur des fleurs
+      if (scrim) {
+        const scrimAlpha = smoothstep(0.32, 0.52, p) * (1 - smoothstep(0.8, 0.96, p));
+        scrim.style.opacity = scrimAlpha.toFixed(3);
+      }
+
+      // Beat 1 : titre dans le ciel (0 → 0.25)
+      if (beat1) {
+        const b1Out = smoothstep(0.05, 0.26, p);
+        const b1Opacity = 1 - b1Out;
+        beat1.style.opacity = b1Opacity.toFixed(3);
+        beat1.style.transform = `translate3d(0, ${(-b1Out * 38).toFixed(1)}px, 0)`;
+        beat1.style.visibility = b1Opacity < 0.01 ? 'hidden' : 'visible';
+      }
+
+      // Beat 2 : carte bienvenue & 4 fonctions au cœur des tournesols (0.36 → 0.80)
+      if (beat2) {
+        const b2In = smoothstep(0.34, 0.49, p);
+        const b2Out = smoothstep(0.75, 0.9, p);
+        const b2Opacity = b2In * (1 - b2Out);
+        const dy = (1 - b2In) * 30 - b2Out * 26;
+        beat2.style.opacity = b2Opacity.toFixed(3);
+        beat2.style.transform = `translate3d(0, ${dy.toFixed(1)}px, 0)`;
+        const interactive = b2Opacity > 0.35;
+        beat2.classList.toggle('interactive', interactive);
+        beat2.setAttribute('aria-hidden', interactive ? 'false' : 'true');
+        beat2.style.visibility = b2Opacity < 0.01 ? 'hidden' : 'visible';
+      }
+
+      // Voile final fondu sur --bg (parchemin ou mode nuit)
+      if (veil) {
+        veil.style.opacity = smoothstep(0.78, 0.985, p).toFixed(3);
+      }
+
+      // Micro-HUD
+      if (hud) {
+        const hudFade = 1 - smoothstep(0.86, 0.98, p);
+        hud.style.opacity = hudFade.toFixed(3);
+        if (skipBtn) {
+          skipBtn.style.pointerEvents = hudFade > 0.15 ? 'auto' : 'none';
+        }
+      }
+
+      const activeStep = p < 0.30 ? 0 : p < 0.78 ? 1 : 2;
+      progSteps.forEach((el, idx) => {
+        el.classList.toggle('active', idx === activeStep);
+      });
+    }
+
+    function loop() {
+      requestAnimationFrame(loop);
+      if (!isVisible) return;
+
+      targetProgress = computeScrollProgress();
+      if (reducedMotion) {
+        smoothProgress = targetProgress;
+      } else {
+        const diff = targetProgress - smoothProgress;
+        if (Math.abs(diff) > 0.0003) {
+          smoothProgress += diff * 0.14;
+        } else {
+          smoothProgress = targetProgress;
+        }
+      }
+
+      updateScene(smoothProgress);
+    }
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        isVisible = entries[0]?.isIntersecting ?? true;
+        if (!isVisible && headerEl) {
+          headerEl.classList.remove('header-over-intro');
+        }
+      },
+      { threshold: 0.01 }
+    );
+    io.observe(stage);
+
+    function scrollToLanding(extraAction) {
+      const landing = document.getElementById('landing');
+      if (landing) {
+        landing.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+      }
+      if (typeof extraAction === 'function') {
+        setTimeout(extraAction, reducedMotion ? 80 : 680);
+      }
+    }
+
+    skipBtn?.addEventListener('click', () => scrollToLanding());
+    goLandingBtn?.addEventListener('click', () => scrollToLanding());
+
+    scrollCue?.addEventListener('click', () => {
+      const midTarget = stage.offsetTop + (stage.offsetHeight - window.innerHeight) * 0.58;
+      window.scrollTo({ top: midTarget, behavior: reducedMotion ? 'auto' : 'smooth' });
+    });
+
+    startTourBtn?.addEventListener('click', () => {
+      scrollToLanding(() => {
+        if (window.__startPhiloOnboarding) {
+          window.__startPhiloOnboarding(0);
+        }
+      });
+    });
+
+    document.querySelectorAll('[data-intro-action]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const action = btn.getAttribute('data-intro-action');
+        if (action === 'search') {
+          if (window.__openPhiloSearch) window.__openPhiloSearch('');
+        } else if (action === 'landing-parcours') {
+          const target =
+            document.getElementById('parcours-section') || document.getElementById('landing');
+          target?.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    window.__replayPhiloIntro = function () {
+      window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+    };
+
+    updateScene(smoothProgress);
+    requestAnimationFrame(loop);
+  })();
+</script>
