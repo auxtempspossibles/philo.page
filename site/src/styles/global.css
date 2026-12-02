@@ -493,8 +493,24 @@ a.pill:hover {
     grid-template-columns: minmax(0, 1fr) 240px;
     gap: 1.25rem;
   }
+  .article-main {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .sidebar-right {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
   .sidebar-left {
-    display: none;
+    grid-column: 1;
+    grid-row: 2;
+    position: static;
+    max-height: none;
+    overflow: visible;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    align-items: start;
   }
 }
 
@@ -505,13 +521,25 @@ a.pill:hover {
     padding: 1rem 0.9rem 3rem;
   }
   .sidebar-right {
+    grid-column: 1;
+    grid-row: auto;
     order: -1;
     position: static;
     max-height: none;
     overflow: visible;
   }
   .article-main {
+    grid-column: 1;
+    grid-row: auto;
+    order: 0;
     padding: 1.35rem 1.15rem;
+  }
+  .sidebar-left {
+    grid-column: 1;
+    grid-row: auto;
+    order: 2;
+    display: flex;
+    flex-direction: column;
   }
 }
 
