@@ -1,0 +1,494 @@
+#!/usr/bin/env python3
+"""
+Porte stricte de contribution (PR / fiches créées ou modifiées) — coffre Philo.
+
+Contrairement aux garde-fous globaux qui valident tout le corpus existant (429+ fiches),
+ce script impose le standard complet sur toute fiche créée ou substantiellement modifiée :
+  1. Schéma obligatoire selon le type (Penseur, Œuvre, Concept)
+  2. Section `## Sources` avec >= 2 URLs HTTPS distinctes dont >= 1 domaine autoritaire
+     (Wikipedia seule refusée)
+  3. Pied de vérification daté (`*Fact-check : AAAA-MM-JJ ...*`)
+  4. Maillage interne minimal (>= 3 wikilinks `[[...]]` dont >= 1 hub)
+  5. Citations en bloc (`>`) avec locus précis ou statut explicite ; interdiction
+     d'annoncer « collationné » sans entrée vérifiée dans `.collation/SOURCES.json`
+  6. Option `--check-urls` : vérification HTTP des URLs (bloque 404/410/DNS inexistant,
+     avertit sur 403/429/timeout anti-bot)
+
+Exemption intelligente en mode `--changed` :
+  Si une fiche existante (`M`) ne reçoit qu'un simple lien retour bidirectionnel (< 10 lignes
+  ajoutées, uniquement des lignes de lien `[[...]]` sans prose ni citation), elle n'est pas
+  bloquée rétroactivement pour l'absence d'une section `## Sources`. Toute fiche créée (`A`)
+  ou substantiellement modifiée passe 100 % des contrôles.
+
+Usage :
+  python3 scripts/pr_check.py --changed [--base origin/main] [--check-urls]
+  python3 scripts/pr_check.py C_Philosophes/Ma_Fiche.md [--check-urls]
+
+Code de sortie : 0 si OK, 1 si au moins une erreur.
+"""
+import argparse
+import json
+import os
+import re
+import socket
+import subprocess
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SOURCES_MANIFEST = os.path.join(ROOT, ".collation", "SOURCES.json")
+
+THINKER_DIRS = ("C_Philosophes/", "F_Auteurs_Contemporains/")
+WORK_DIR = "D_Oeuvres/"
+CONCEPT_DIR = "E_Concepts/"
+
+# Domaines de référence autoritaires (primaires + secondaires académiques reconnus)
+AUTHORITATIVE_DOMAINS = (
+    "plato.stanford.edu",
+    "iep.utm.edu",
+    "perseus.tufts.edu",
+    "archive.org",
+    "gallica.bnf.fr",
+    "wikisource.org",
+    "remacle.org",
+    "britannica.com",
+    "persee.fr",
+    "cairn.info",
+    "bnf.fr",
+    "wikidata.org",
+    "doi.org",
+    "philpapers.org",
+    "jstor.org",
+    "oxfordreference.com",
+    "loebclassics.com",
+    "topostext.org",
+    "gutenberg.org",
+    "classiques.uqac.ca",
+    "classiques.uqam.ca",
+    "universalis.fr",
+    "cnrtl.fr",
+    "marxists.org",
+    "nietzschesource.org",
+    "kant.korpora.org",
+    "spinozaweb.org",
+    "humeonline.org",
+    "cambridge.org",
+    "oup.com",
+    "academic.oup.com",
+)
+
+HUB_PREFIXES = (
+    "01_Antiquite/", "02_Moyen_Age/", "03_Renaissance/", "04_Modernite/",
+    "05_XIXe_Siecle/", "06_Xxe_Siecle/", "07_Contemporain/",
+    "A_Grege_Traditions/", "B_Disciplines/", "D_Oeuvres/", "E_Concepts/",
+)
+
+URL_RE = re.compile(r"https://[^\s)>\]\"']+")
+WIKILINK_RE = re.compile(r"\[\[([^\]|]+)(?:\\?\|[^\]]*)?\]\]")
+FACT_CHECK_RE = re.compile(r"\*Fact-check\s*:\s*\d{4}-\d{2}-\d{2}", re.IGNORECASE)
+AUTHOR_LINK_RE = re.compile(
+    r"Auteur\s*:\s*.*\[\[(?:C_Philosophes|F_Auteurs_Contemporains|A_Grege_Traditions)/",
+    re.IGNORECASE,
+)
+
+CITATION_STATUS_RE = re.compile(
+    r"(?:attesté|collationné|\(attribué|\(paraphrase\)|\(source non vérifiée|"
+    r"\(traduit|\(formule)",
+    re.IGNORECASE,
+)
+CITATION_LOCUS_RE = re.compile(
+    r"(?:\b\d{3,4}[a-e]\b|§\s*\d|\bfr\.\s*\d|\bfrag\.\s*\d|\bDK\s*\d|"
+    r"\blivre\s+[IVX\d]|\bchapitre\s+[IVX\d]|\bch\.\s*[IVX\d]|\bpartie\s+[IVX\d]|"
+    r"\bp\.\s*\d|\bt\.\s*[IVX\d]|\bLettre\s+[IVX\d]|\bAphorisme\s+\d|"
+    r"\bProp\.\s*\d|\bThèse\s+[IVX\d]|\b[IVX]+,\s*\d+)",
+    re.IGNORECASE,
+)
+COLLATION_CLAIM_RE = re.compile(r"(?<!non\s)(?<!pas\s)\bcollationn[ée]e?s?\b", re.IGNORECASE)
+
+UA = "philo-page-quality-gate/1.0 (+https://github.com/soloofboom/Philo)"
+
+
+def normalize_url(u):
+    return u.rstrip(".,;:)")
+
+
+def host_matches(host, domain):
+    host = host.lower().split(":")[0]
+    return host == domain or host.endswith("." + domain)
+
+
+def is_authoritative(url):
+    try:
+        host = urllib.parse.urlparse(url).netloc.lower()
+    except ValueError:
+        return False
+    return any(host_matches(host, d) for d in AUTHORITATIVE_DOMAINS)
+
+
+def is_wikipedia(url):
+    try:
+        host = urllib.parse.urlparse(url).netloc.lower()
+    except ValueError:
+        return False
+    return host_matches(host, "wikipedia.org")
+
+
+def load_collation_manifest():
+    if not os.path.isfile(SOURCES_MANIFEST):
+        return set()
+    try:
+        data = json.load(open(SOURCES_MANIFEST, encoding="utf-8"))
+        return set(data.get("fiches", {}).keys())
+    except (OSError, json.JSONDecodeError):
+        return set()
+
+
+def classify_fiche(rel):
+    rel = rel.replace(os.sep, "/")
+    if not rel.endswith(".md") or os.path.basename(rel) in ("_TEMPLATE.md", "README.md"):
+        return None
+    if rel.startswith(THINKER_DIRS):
+        return "thinker"
+    if rel.startswith(WORK_DIR):
+        return "work"
+    if rel.startswith(CONCEPT_DIR):
+        return "concept"
+    return None
+
+
+def parse_sections(text):
+    """Renvoie (liste des titres H2 en minuscules, dict {titre_h2: contenu})."""
+    sections = {}
+    order = []
+    cur = "_header"
+    buf = []
+    for line in text.splitlines():
+        if line.startswith("## "):
+            sections[cur] = "\n".join(buf)
+            cur = line[3:].strip()
+            order.append(cur)
+            buf = []
+        else:
+            buf.append(line)
+    sections[cur] = "\n".join(buf)
+    return order, sections
+
+
+def has_section_prefix(headers, *prefixes):
+    low = [h.lower() for h in headers]
+    return any(any(h.startswith(p.lower()) for p in prefixes) for h in low)
+
+
+def get_section_text(sections, *prefixes):
+    parts = []
+    for k, v in sections.items():
+        if any(k.lower().startswith(p.lower()) for p in prefixes):
+            parts.append(v)
+    return "\n".join(parts)
+
+
+def check_http_url(url, timeout=12):
+    """Retourne ('ok'|'warn'|'error', detail)."""
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return "ok", f"HTTP {resp.status}"
+    except urllib.error.HTTPError as e:
+        if e.code in (405, 403, 501):
+            # Certains serveurs (Wikisource, Britannica, Gallica) refusent HEAD mais acceptent GET
+            req_get = urllib.request.Request(
+                url, method="GET", headers={"User-Agent": UA, "Range": "bytes=0-1023"}
+            )
+            try:
+                with urllib.request.urlopen(req_get, timeout=timeout) as resp:
+                    return "ok", f"HTTP {resp.status}"
+            except urllib.error.HTTPError as e2:
+                if e2.code in (404, 410):
+                    return "error", f"HTTP {e2.code} (introuvable)"
+                if e2.code in (403, 429, 503):
+                    return "warn", f"HTTP {e2.code} (anti-bot / accès restreint)"
+                return "warn", f"HTTP {e2.code}"
+            except (urllib.error.URLError, socket.timeout, TimeoutError) as e2:
+                return "warn", f"réseau/timeout ({e2})"
+        if e.code in (404, 410):
+            return "error", f"HTTP {e.code} (introuvable)"
+        if e.code in (403, 429, 503):
+            return "warn", f"HTTP {e.code} (anti-bot / accès restreint)"
+        return "warn", f"HTTP {e.code}"
+    except urllib.error.URLError as e:
+        reason = e.reason
+        if isinstance(reason, socket.gaierror):
+            return "error", f"domaine inexistant ({reason})"
+        return "warn", f"réseau/timeout ({reason})"
+    except (socket.timeout, TimeoutError) as e:
+        return "warn", f"timeout ({e})"
+
+
+def check_citations_strict(rel, text, collated_fiches):
+    erreurs = []
+    lines = text.splitlines()
+    section = None
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("## "):
+            section = line[3:].strip()
+            i += 1
+            continue
+        if line.startswith(">") and section == "Citations marquantes":
+            start = i + 1
+            bloc = []
+            while i < len(lines) and lines[i].startswith(">"):
+                bloc.append(lines[i])
+                i += 1
+            corps = "\n".join(bloc)
+            if not CITATION_STATUS_RE.search(corps) and not CITATION_LOCUS_RE.search(corps):
+                erreurs.append((
+                    rel, start,
+                    "citation sans locus précis (Bekker/Stephanus/§/p./livre) ni statut explicite "
+                    "(attesté / collationné / attribué / paraphrase)",
+                ))
+            continue
+        i += 1
+
+    # Anti-mensonge de collation : si la fiche revendique « collationné(e) »,
+    # elle doit être déclarée dans .collation/SOURCES.json
+    if COLLATION_CLAIM_RE.search(text) and rel not in collated_fiches:
+        erreurs.append((
+            rel, 0,
+            "mention « collationné(e) » sans entrée dans .collation/SOURCES.json "
+            "(versionner la source primaire ou retirer l'affirmation)",
+        ))
+    return erreurs
+
+
+def check_fiche_full(rel, check_urls=False, collated_fiches=None, url_cache=None):
+    kind = classify_fiche(rel)
+    if not kind:
+        return [], []
+    if collated_fiches is None:
+        collated_fiches = load_collation_manifest()
+    if url_cache is None:
+        url_cache = {}
+
+    full = os.path.join(ROOT, rel)
+    text = open(full, encoding="utf-8").read()
+    erreurs, warnings = [], []
+
+    # 1. Titre H1
+    first_non_empty = next((l.strip() for l in text.splitlines() if l.strip()), "")
+    if not first_non_empty.startswith("# "):
+        erreurs.append((rel, 1, "titre principal '# ...' manquant en tête de fiche"))
+
+    # 2. Schéma de sections par type
+    headers, sections = parse_sections(text)
+    if kind == "thinker":
+        reqs = [
+            ("Biographie", ("Biographie",)),
+            ("Œuvres majeures", ("Œuvres majeures", "Œuvres", "Oeuvres")),
+            ("Idées clés", ("Idées clés", "Idées", "Thèses")),
+            ("Citations marquantes", ("Citations marquantes",)),
+            ("Liens avec d'autres philosophes", ("Liens", "Voir aussi")),
+            ("Sources", ("Sources",)),
+        ]
+    elif kind == "work":
+        reqs = [
+            ("Contexte et question", ("Contexte",)),
+            ("Thèse et idées clés", ("Thèse", "Idées clés")),
+            ("Citations marquantes", ("Citations marquantes",)),
+            ("Postérité", ("Postérité", "Réception")),
+            ("Sources", ("Sources",)),
+            ("Voir aussi", ("Voir aussi", "Liens")),
+        ]
+        if not AUTHOR_LINK_RE.search(text):
+            erreurs.append((rel, 0, "ligne normative 'Auteur : [[C_Philosophes/...]]' manquante"))
+    else:  # concept
+        reqs = [
+            ("Sources", ("Sources",)),
+            ("Voir aussi", ("Voir aussi", "Liens")),
+        ]
+
+    for label, prefixes in reqs:
+        if not has_section_prefix(headers, *prefixes):
+            erreurs.append((rel, 0, f"section obligatoire manquante : '## {label}'"))
+
+    # 3. Pied Fact-check daté
+    if not FACT_CHECK_RE.search(text):
+        erreurs.append((rel, 0, "pied de vérification manquant : '*Fact-check : AAAA-MM-JJ — ...*'"))
+
+    # 4. Sources HTTPS & domaine autoritaire
+    sources_text = get_section_text(sections, "Sources")
+    source_urls = sorted({normalize_url(u) for u in URL_RE.findall(sources_text)})
+    if len(source_urls) < 2:
+        erreurs.append((
+            rel, 0,
+            f"sources insuffisantes dans '## Sources' : {len(source_urls)} URL HTTPS trouvée(s) (minimum 2)",
+        ))
+    else:
+        auth_urls = [u for u in source_urls if is_authoritative(u)]
+        if all(is_wikipedia(u) for u in source_urls):
+            erreurs.append((rel, 0, "Wikipedia seule refusée : ajouter au moins une source primaire ou académique (SEP, IEP, Perseus, Archive, Gallica, Wikisource, Britannica…)"))
+        elif not auth_urls:
+            erreurs.append((
+                rel, 0,
+                "aucune URL de domaine de référence autoritaire dans '## Sources' "
+                "(ex. plato.stanford.edu, iep.utm.edu, perseus.tufts.edu, archive.org, gallica.bnf.fr, wikisource.org, britannica.com…)",
+            ))
+
+    # 5. Maillage interne minimal
+    links = [m.group(1).strip().rstrip("\\").strip() for m in WIKILINK_RE.finditer(text)]
+    links = [l for l in links if l and not l.startswith(("http://", "https://"))]
+    unique_links = set(links)
+    hub_links = [l for l in unique_links if l.startswith(HUB_PREFIXES)]
+    if len(unique_links) < 3:
+        erreurs.append((rel, 0, f"maillage interne insuffisant : {len(unique_links)} lien(s) [[...]] (minimum 3)"))
+    if not hub_links:
+        erreurs.append((rel, 0, "aucun lien vers un hub (période, discipline, concept, œuvre ou tradition)"))
+
+    # 6. Citations strictes + cohérence collation
+    erreurs.extend(check_citations_strict(rel, text, collated_fiches))
+
+    # 7. Vivacité HTTP des URLs (si --check-urls)
+    if check_urls:
+        all_urls = sorted({normalize_url(u) for u in URL_RE.findall(text)})
+        for u in all_urls:
+            if u not in url_cache:
+                url_cache[u] = check_http_url(u)
+            status, detail = url_cache[u]
+            if status == "error":
+                erreurs.append((rel, 0, f"URL morte ({detail}) : {u}"))
+            elif status == "warn":
+                warnings.append((rel, 0, f"URL non vérifiable en CI ({detail}) : {u}"))
+
+    return erreurs, warnings
+
+
+def git_changed_files(base_ref):
+    """Retourne une liste de (status, rel_path, added_lines) pour les fiches modifiées/ajoutées."""
+    # Diff contre base_ref (CI PR) ou contre HEAD + untracked (local)
+    entries = {}
+    if base_ref:
+        cmd = ["git", "diff", "--name-status", "--diff-filter=AM", f"{base_ref}...HEAD"]
+        proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+        if proc.returncode != 0:
+            # Fallback : diff direct si merge-base introuvable
+            cmd = ["git", "diff", "--name-status", "--diff-filter=AM", base_ref]
+            proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+        for line in proc.stdout.splitlines():
+            parts = line.split("\t", 1)
+            if len(parts) == 2:
+                entries[parts[1].strip()] = parts[0].strip()[0]
+    else:
+        # Local : changements index + working tree + fichiers non suivis
+        for cmd in (
+            ["git", "diff", "--name-status", "--diff-filter=AM", "HEAD"],
+            ["git", "ls-files", "--others", "--exclude-standard"],
+        ):
+            proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+            for line in proc.stdout.splitlines():
+                if "\t" in line:
+                    st, p = line.split("\t", 1)
+                    entries[p.strip()] = st.strip()[0]
+                elif line.strip():
+                    entries[line.strip()] = "A"
+
+    results = []
+    for rel, st in sorted(entries.items()):
+        if not classify_fiche(rel):
+            continue
+        if not os.path.isfile(os.path.join(ROOT, rel)):
+            continue
+        added = []
+        if st == "M":
+            diff_cmd = ["git", "diff", "-U0", f"{base_ref}...HEAD" if base_ref else "HEAD", "--", rel]
+            dproc = subprocess.run(diff_cmd, cwd=ROOT, capture_output=True, text=True)
+            for dl in dproc.stdout.splitlines():
+                if dl.startswith("+") and not dl.startswith("+++"):
+                    added.append(dl[1:])
+        results.append((st, rel, added))
+    return results
+
+
+def is_backlink_only_edit(added_lines):
+    """Vrai si l'édition sur une fiche existante consiste uniquement à ajouter 1–9 lignes de liens retour."""
+    non_empty = [l.strip() for l in added_lines if l.strip()]
+    if not non_empty or len(non_empty) >= 10:
+        return False
+    for l in non_empty:
+        if l.startswith(">"):
+            return False
+        if URL_RE.search(l):
+            return False
+        if COLLATION_CLAIM_RE.search(l):
+            return False
+        if l.startswith("#"):
+            continue
+        if "[[" not in l:
+            return False
+    return True
+
+
+def main(argv):
+    ap = argparse.ArgumentParser(description="Porte stricte sur les fiches créées ou modifiées (PR).")
+    ap.add_argument("files", nargs="*", help="Fiches précises à vérifier (mode strict complet)")
+    ap.add_argument("--changed", action="store_true", help="Vérifier les fiches ajoutées/modifiées dans git")
+    ap.add_argument("--base", default=None, help="Référence git de base pour --changed (ex. origin/main)")
+    ap.add_argument("--check-urls", action="store_true", help="Tester la vivacité HTTP des URLs (404/DNS bloquant)")
+    args = ap.parse_args(argv)
+
+    collated_fiches = load_collation_manifest()
+    url_cache = {}
+    erreurs, warnings = [], []
+    checked, skipped_backlink = 0, 0
+
+    targets = []
+    if args.files:
+        for f in args.files:
+            rel = os.path.relpath(os.path.abspath(f), ROOT).replace(os.sep, "/")
+            targets.append(("A", rel, []))
+    elif args.changed:
+        targets = git_changed_files(args.base)
+    else:
+        ap.print_help()
+        return 0
+
+    for st, rel, added in targets:
+        if st == "M" and is_backlink_only_edit(added):
+            skipped_backlink += 1
+            continue
+        checked += 1
+        e, w = check_fiche_full(rel, check_urls=args.check_urls,
+                                collated_fiches=collated_fiches, url_cache=url_cache)
+        erreurs.extend(e)
+        warnings.extend(w)
+
+    print("═" * 66)
+    print("PORTE STRICTE CONTRIBUTION (PR / FICHES MODIFIÉES)")
+    print("═" * 66)
+    print(f"Fiches contrôlées : {checked}  ·  Retours bidirectionnels seuls exemptés : {skipped_backlink}")
+    print(f"Erreurs : {len(erreurs)}  ·  Avertissements : {len(warnings)}")
+
+    if erreurs:
+        print("\nERREURS :")
+        for rel, lineno, msg in erreurs:
+            loc = f"{rel}:{lineno}" if lineno else rel
+            print(f"  {loc}  {msg}")
+    if warnings:
+        print("\nAVERTISSEMENTS :")
+        for rel, lineno, msg in warnings:
+            loc = f"{rel}:{lineno}" if lineno else rel
+            print(f"  {loc}  {msg}")
+
+    if not erreurs:
+        if checked == 0:
+            print("\nOK ✓ — aucune fiche de contenu à contrôler sur ce diff")
+        else:
+            print("\nOK ✓ — toutes les fiches contrôlées respectent le standard complet")
+        return 0
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

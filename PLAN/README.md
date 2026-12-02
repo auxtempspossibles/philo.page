@@ -14,7 +14,7 @@
 - [`01_blocker_B0.md`](./01_blocker_B0.md) — BLOCKER B0 — sécuriser avant tout ✅ CLOS (2026-10-03, `6242b6a` + `c314fdb` + `295c1ee`)  (1,057 o)
 - [`02_blocker_B1.md`](./02_blocker_B1.md) — BLOCKER B1 — refermer le maillage des courants neufs ✅ CLOS (2026-10-05)  (3,729 o)
 - [`03_conventions_liens.md`](./03_conventions_liens.md) — PIÈGE N°1 DE LA SAISON — les deux conventions de liens ✅ RÉSOLU (2026-10-05, `69ccadd`)  (1,152 o)
-- [`04_arbitrage_corpus.md`](./04_arbitrage_corpus.md) — ARBITRAGE — ✅ TRANCHÉ PAR JEAN-CHRISTOPHE le 2026-10-05 : **corpus d'abord**  (885 o)
+- [`04_arbitrage_corpus.md`](./04_arbitrage_corpus.md) — ARBITRAGE — ✅ TRANCHÉ le 2026-10-05 : **corpus d'abord**
 - [`05_backlog_corpus.md`](./05_backlog_corpus.md) — BACKLOG CORPUS — si la réponse est « corpus d'abord »  (3,853 o)
 - [`06_ce_quon_ne_fait_pas.md`](./06_ce_quon_ne_fait_pas.md) — Ce qu'on ne fait PAS  (573 o)
 - [`07_memo_technique.md`](./07_memo_technique.md) — Mémo technique  (1,246 o)

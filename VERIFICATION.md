@@ -51,10 +51,9 @@ Le couple qui tranche presque tout : **Perseus pour la référence, SEP pour l'i
    `(attribué, <source>)`, divergence de notices signalée dans la prose.
 4. **Consigner** le résultat en pied de fiche : `*Fact-check : <date> — vérifié : … ; reste à
    vérifier : …*`. Rien ne doit disparaître sous le tapis.
-5. **Reporter** dans [`TODO.md`](./TODO.md) (ligne « Dernière mise à jour » + entrée détaillée).
+5. **Soumettre** les corrections (dans une PR propre, avec les sources vérifiées dans la section `## Sources`).
 
-Un audit complet d'une fiche peut être délégué au skill **`philo-verify`** (voir plus bas) ;
-les points ci-dessus restent la référence si le skill n'est pas disponible.
+Ce document est autoportant : la procédure en 5 étapes et le tableau de sources suffisent à tout contributeur humain ou agent IA.
 
 ## Requêtes types (modèles à copier)
 
@@ -258,47 +257,21 @@ les points ci-dessus restent la référence si le skill n'est pas disponible.
   pagination d'édition, **nommer l'édition réellement ouverte** et borner la correspondance au
   point contrôlé.
 
-- **« The job was not started » n'est pas un échec de contenu** (2026-11-24). Le run GitHub
-  Actions peut échouer **sans que le job ait jamais tourné** : l'annotation « *The job was not
-  started because recent account payments have failed or your spending limit needs to be
-  increased* » vient de la **facturation du compte**, pas du dépôt. Le diagnostic se fait sur
-  `gh run view <id>` (section *Annotations*) — pas sur le log du job, qui n'existe pas. Vérifier
-  le garde-fou **en local sur l'arbre exact poussé** avant de conclure à un défaut de contenu.
-  **Contournement retenu pour ce coffre** : un runner self-hosted sur le Zotac
-  (`zotac-philo-1`, étiquette `philo-ci`, installé par `scripts/setup-ci-runner.sh`) — les
-  minutes GitHub-hosted ne sont pas consommées. ⚠️ **Rappel** : un runner self-hosted sert **un
-  seul dépôt** ; ceux de RIF (Mac Studio ×6, Zotac ×2) sont enregistrés sur `soloofboom/rif` et
-  **ne peuvent pas** exécuter le job du coffre, même avec un `runs-on` qui correspond à leurs
-  étiquettes.
-  **Vérifié le 2026-11-24** : la voie self-hosted **contourne effectivement le blocage** — le job
-  a démarré et s'est terminé vert en 55 s (`Runner name: 'zotac-philo-1'`). La suspension de
-  compte ne gèle donc pas les dépôts privés pour les runners self-hosted.
+- **« The job was not started » n'est pas un échec de contenu**. Un run GitHub Actions peut
+  échouer sans que le job ait démarré (limite de minutes ou incident de runner). Vérifier
+  l'annotation dans `gh run view <id>` et exécuter `python3 scripts/quality_gate.py` en local
+  sur l'arbre exact avant de conclure à un défaut de contenu.
 
-## Outils de recherche web de cette machine (état vérifié le 2026-09-28)
+## Discipline de recherche web (tous agents)
 
-> Le provider par défaut est **`ollama`** (`~/.pi/agent/web-search.json`, `searchProvider`). Il
-> n'est **pas** faible : il renvoie le **texte intégral scrapé** de chaque résultat, ce qui déborde
-> la coupure de sortie de l'outil et **enterre les URLs** (la ligne `Source: …` est en fin de bloc).
-> « La recherche ne marche pas » était presque toujours « la sortie a été tronquée ».
-
-**Discipline d'appel — à appliquer systématiquement :**
-
-1. `numResults` : **3** au plus, **une requête par call** (jamais `queries` × 5-6 : ~150 KB).
-2. `domainFilter: ["-archive.org", "-plzhalp.us", "-scrape.sacred-texts.com"]`. Un URL
-   `archive.org/stream/…` revient en **blob OCR d'environ 1 000 000 d'octets** (mesuré) — c'est ce
-   qui a détruit la sortie lors de la session du 28-09. `maxInlineContentChars` ne plafonne **pas**
-   les résultats de recherche : seule la coupure de l'harness (50 KB) s'applique.
-3. **Miroirs** : `sacred-texts.com` / `scrape.sacred-texts.com` / `sacred.plzhalp.us` sont la **même
-   page** — `numResults: 5` ≈ 2 pages uniques. Dédupliquer mentalement avant de conclure à un
-   « consensus des sources ».
-4. Les résultats complets sont **stockés** : relire par
-   `get_search_content(responseId, findText: "…")` plutôt que de se fier au bloc tronqué.
-5. **Séparation des rôles** : `source_check` pour **localiser** (liste d'URLs compacte),
-   `fetch_content` pour **prouver** (texte exact d'une URL), `web_search` pour **ouvrir des pistes**.
-   Un extrait de recherche n'est pas une preuve (règle 5 d'`AGENTS.md`).
-6. `curl` direct + `grep` **hors contexte** est la meilleure façon de collationner beaucoup de
-   citations : `fr.wikisource.org` répond en 200 avec un `User-Agent` d'usage (l'API `action=parse`
-   sans UA renvoie 403). Les 7 citations de Plotin ont été vérifiées ainsi, sans saturer la session.
+- **Séparer localiser et prouver** : une recherche web ouvre des pistes ; seule l'ouverture
+  effective de la page source (ou d'un fac-similé numérisé) prouve une citation ou une date.
+  Un extrait de résultat de recherche n'est jamais une preuve.
+- **Éviter les miroirs en doublon** (ex. clones de `sacred-texts.com`) : dédupliquer avant de
+  conclure à un consensus de deux sources indépendantes.
+- **Éviter d'aspirer des blobs OCR bruts** (`archive.org/stream/…`) : préférer les métadonnées
+  JSON + extraction page par page (`scripts/ia_page.py`) ou `curl` ciblé + `grep` sur le HTML
+  rendu (avec un `User-Agent` explicite pour les API MediaWiki / Wikisource).
 
 ## Collationner sur Wikisource : le piège du texte transclus (2026-12-01)
 
@@ -493,102 +466,6 @@ citation marquée « III » ne se vérifie donc **ni** contre l'édition alleman
 Barni, et le pied de fiche doit **nommer l'édition réellement ouverte** — à défaut, dire
 « reproduite par une source secondaire ».
 
-**État des providers et des modèles :**
-
-- `ollama` (search) : **réparé le 2026-12-01 en basculant sur l'instance locale** (voir ci-dessous).
-  L'API **hébergée** `https://ollama.com/api/web_search` renvoie `402 Add usage credits` — ce n'est
-  pas un bug : la recherche web hébergée est facturée séparément des requêtes de modèle (mesuré :
-  `/api/usage` compte ~24 000 requêtes de modèle sur 7 jours, et **zéro** crédit de recherche).
-  L'**instance locale** expose le même service, gratuitement et sans clé :
-  `POST http://localhost:11434/api/experimental/web_search` (200, résultats réels) et
-  `…/api/experimental/web_fetch`. L'extension `pi-web-access` codait l'URL hébergée en dur ; le
-  patch la rend configurable. **Piège** : la 402 arrive parfois sous forme d'une page HTML de
-  péage avec un code **200** — ce n'est pas une réponse de recherche. — Historique (2026-09-28) : `ollama` était alors « configuré et bon » — index réel, et son scraper passe sur des pages qui
-  renvoient **403** en curl direct (`sacred-texts.com`). Ne pas retirer `"ollama"` de
-  `fetchRouting.providers`.
-- `brave`, `openai` : **sans clé** → indisponibles. `parallel-mcp`, `duckduckgo`, `kimi`, `exa`,
-  `perplexity`, `serpapi`… : non configurés ; certains ne sont jamais choisis par `auto`.
-- `provider` en **tableau** (`["brave","exa"]`) : documenté comme valide, **refusé par le schéma
-  d'appel de cet harness** → un seul provider en chaîne par call.
-- `summaryModel` : `minimax/MiniMax-M2.7:low` (formats `provider/modèle[:réflexion]` ; suffixes
-  `off/minimal/low/medium/high/xhigh/max`). **Un `summaryModel` introuvable ne déclenche aucune
-  erreur** : le module retombe silencieusement sur un résumé déterministe, ce qui ressemble à un
-  provider « nul ». Après tout changement de modèle, **tester** avec `workflow: "auto-summary"`
-  et `numResults: 1`.
-- ⚠️ Deux chemins d'accès à Ollama coexistent et ne se ressemblent pas : l'outil intégré passe par
-  `https://ollama.com/api/web_search` (hébergé, `OLLAMA_API_KEY`), le paquet `@ollama/pi-web-search`
-  par `localhost:11434/api/experimental/web_search` avec l'hôte **codé en dur** (ignore `OLLAMA_HOST`),
-  en enregistrant ses **propres tools homonymes**. Désinstallé le 28-09.
-
-### Recherche web : la hiérarchie permanente (état 2026-12-01)
-
-| Rang | Voie | Clé ? | Statut |
-|---|---|---|---|
-| **1** | **Exa MCP zéro-config** (`provider: exa`) | **non** | **primaire** — chemin officiel de `pi-web-access`, vérifié le 2026-12-01 : résultats réels sans aucune clé (BnF, Wikisource, éditeurs) |
-| 2 | **Ollama en local** — `http://localhost:11434/api/experimental/web_search` | non | **secours** — passe par un patch (endpoint *expérimental*, non documenté) |
-| 3 | Ollama Cloud — `https://ollama.com/api/web_search` | oui | **hors service** : `402 Add usage credits`. Service **distinct** de l'inférence (24 000 requêtes de modèle/7 j et zéro crédit de recherche) |
-| 4 | Paquet officiel `@ollama/pi-web-search` | non | utilisable **mais** il enregistre un outil nommé `web_search`, **homonyme** de celui de `pi-web-access` → exige `toolNames` dans `pi-web-access` pour renommer. C'est la cause de son désinstallations le 2026-09-28 |
-
-**Ce que dit la documentation Ollama** (`docs.ollama.com/capabilities/web-search`) : l'API de
-recherche est `POST https://ollama.com/api/web_search`, **avec clé** — « A free Ollama account is
-required » — et `max_results` plafonné à 10. L'endpoint local `/api/experimental/web_search` n'y
-figure **pas** : c'est un endpoint expérimental, exploité par le paquet officiel ci-dessus, mais non
-garanti. D'où le classement : Exa d'abord (amont, durable), le local en secours.
-
-Configuration retenue (`~/.pi/agent/web-search.json`) — `searchProvider` **retiré**, car un provider
-unique l'emporte sur `searchRouting` :
-
-```json
-"searchRouting": {
-  "providers": ["exa", "ollama"],
-  "fallbackOn": ["quota", "transient", "network", "invalid-response"]
-},
-"ollamaBaseUrl": "http://localhost:11434"
-```
-
-Vérifié dans un processus neuf (extension chargée à la main) : la même requête donne
-`Provider: exa` et des résultats, sans clé. **Un redémarrage de pi est nécessaire** — sans quoi
-l'extension garde en mémoire l'ancien code et l'ancienne config (symptôme : la 402 continue).
-
-### Le patch du provider Ollama (`scripts/patch_pi_web_access.py`) — secours seulement
-
-L'extension `pi-web-access` (dans `~/.pi/agent/npm/node_modules/pi-web-access/`) appelait en dur
-`https://ollama.com/api/web_search`. Le patch rend la base configurable et bascule sur l'instance
-locale, sans clé ni crédits :
-
-```bash
-python3 scripts/patch_pi_web_access.py            # idempotent ; --dry-run, --revert
-# puis REDÉMARRER pi : l'extension est chargée en mémoire au démarrage
-```
-
-Ce qu'il change, en quatre points :
-
-1. `dist/index.js` : un résolveur `resolveOllamaSearchUrl()` lit `ollamaBaseUrl` /
-   `ollamaSearchPath` dans `~/.pi/agent/web-search.json` ; **sans configuration, comportement
-   d'origine** (`https://ollama.com/api/web_search`).
-2. **L'ordre d'initialisation compte** : le résolveur doit passer **après**
-   `CONFIG_PATH21 = getWebSearchConfigPath()`, sinon il lit un chemin `undefined` et retombe
-   silencieusement sur l'hébergé — c'est ce qui a fait échouer la première version du patch (le
-   symptôme était identique au bug d'origine : 402).
-3. `requireApiKey` rend une chaîne vide quand l'endpoint est local (le serveur local ignore
-   l'en-tête `Authorization` ; vérifié avec `Authorization: Bearer ` vide → 200).
-4. `ollama.ts` porte le même patch, en commentaire, pour la prochaine mise à jour.
-
-Vérifié de bout en bout **hors** du harness, en chargeant l'extension dans node et en appelant son
-outil `web_search` (provider `ollama`) : la requête « Mongault Frères Karamazov NRF 1935 » renvoie
-la notice BnF de l'édition de 1935. À refaire après chaque mise à jour de l'extension : le script
-détecte l'état et ne réapplique que ce qui manque.
-
-## Skill `philo-verify`
-
-Disponible localement dans `.agents/skills/philo-verify/` (`SKILL.md` + `research.sh`) : extraction
-des affirmations, requêtes filtrées, croisement des sources, **rapport avec scores de confiance et
-corrections suggérées**. C'est l'outil d'un audit complet (fait pour Platon le 2026-09-19 : 4
-corrections posées).
-
-⚠️ `.agents/` est **hors dépôt** (`.gitignore`) : si le skill n'est pas présent sur la machine, ce
-document suffit — la procédure en 5 étapes et le tableau de sources sont autoportants.
-
 ## Limites assumées
 
 - Une recherche qui ne donne rien ne prouve pas la fausseté : écrire « non vérifié », pas
@@ -596,13 +473,7 @@ document suffit — la procédure en 5 étapes et le tableau de sources sont aut
 - Les sources en ligne vieillissent (URL mortes) : privilégier Perseus/SEP/Britannica et citer
   l'**œuvre + référence**, qui restent valides même si le lien casse.
 - Le fact-check ne s'applique pas aux liens internes du vault : ceux-là sont du ressort de
-  `scripts/verify_links.py` (voir [`PLAN.md`](./PLAN.md)).
-- ⚠️ **Troisième angle mort de mesure (découvert le 2026-09-28) : « 0 lien cassé » ne couvre que les
-  wikilinks.** `scripts/verify_links.py` ne parse que `[[…]]` (un seul `re.compile` de chemin, aucun
-  motif markdown) : les **114** liens Markdown `[Titre](../C_Philosophes/X.md)` disséminés dans **13**
-  fiches de période (`05_XIXe_Siecle/periode.md` en porte 34, `04_Modernite` 20, `03_Renaissance` 11,
-  `06_Xxe_Siecle` 13, `02_Moyen_Age` 10, `07_Contemporain` 7…) sont **totalement ignorés** du contrôle
-  — et donc du compteur de 3288 liens, comme des **39 retours bidirectionnels**.
-  Remesuré manuellement ce jour (résolution des chemins) : **0 cassé** parmi eux — mais rien, dorénavant,
-  ne le garantira. **Ne donc pas écrire « le vault est sans lien cassé » sans préciser** : « sur les
-  wikilinks contrôlés par le script ».
+  `scripts/verify_links.py` et `scripts/hygiene_check.py`.
+- ⚠️ **Couverture des liens Markdown** : `scripts/verify_links.py` contrôle les wikilinks `[[…]]`,
+  tandis que `scripts/hygiene_check.py` contrôle les liens Markdown (ex. ``[Titre](../C_Philosophes/X.md)``)
+  dans les docs racine (et signale tout lien cassé). Les deux sont exécutés par `scripts/quality_gate.py`.

@@ -36,7 +36,8 @@ def collect(folder):
 # coffre ne comptent PAS comme des citations de fond (un index ne rend pas une
 # fiche plus profonde).
 DOCS_ROOT = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md",
-             "INDEX.md")
+             "INDEX.md", "AGENTS.md", "CONTRIBUTING.md", "VERIFICATION.md",
+             "NOW.md", "JOURNAL.md")
 
 
 def inbound_counts():

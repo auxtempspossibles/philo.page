@@ -1,10 +1,12 @@
 name: Qualité du coffre
 
-# La porte de qualité est le filet de sécurité du coffre : elle rejoue à chaque
-# push et à chaque PR les garde-fous du dépôt (liens, retours hub → penseur,
-# profondeur, citations, artefacts, index). Un push qui les casse est refusé.
-# Historique : ces contrôles n'étaient lancés qu'à la main — voir
-# `scripts/quality_gate.py` et `PLAN.md` §21.
+# Porte de qualité à deux étages :
+#   - Étage 1 (push + PR) : 9 garde-fous globaux sur tout le coffre
+#     (liens wikilinks, bidirectionnalité, profondeur, citations, artefacts,
+#      INDEX.md, casse macOS≠Linux, collation, hygiène/anti-fuites)
+#   - Étage 2 (PR uniquement) : porte stricte sur les fiches créées ou
+#     substantiellement modifiées (schéma, >= 2 sources HTTPS dont >= 1 autoritaire,
+#     vivacité HTTP, maillage minimal, statuts de citations)
 
 on:
   push:
@@ -22,26 +24,29 @@ concurrency:
 jobs:
   porte-de-qualite:
     name: Porte de qualité
-    # Retour à `ubuntu-latest` : sur un dépôt public, un job `pull_request`
-    # sur runner auto-hébergé laisserait n'importe qui exécuter du code sur
-    # la machine personnelle ; le runner `zotac-philo-1` supposait de plus
-    # que le Zotac soit allumé.
     runs-on: ubuntu-latest
-    # Garde-fou de durée : un job qui pend plus de 15 min est coupé plutôt que
-    # laissé en file indéfiniment (valait pour le runner auto-hébergé, reste
-    # utile sur `ubuntu-latest` en cas de dépendance qui bloque).
     timeout-minutes: 15
     steps:
       - name: Récupérer le coffre
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Installer Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Garde-fous (liens · profondeur · citations · artefacts · index)
+      - name: Porte globale (tout le coffre — 9 garde-fous)
+        if: github.event_name != 'pull_request'
         run: python3 scripts/quality_gate.py
 
+      - name: Porte complète PR (global + schéma, sources & vivacité HTTP)
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/quality_gate.py --changed --base "origin/${{ github.base_ref }}" --check-urls
+
       - name: Rapport de couverture (information)
-        run: python3 scripts/coverage_report.py >> "$GITHUB_STEP_SUMMARY"
+        run: |
+          python3 scripts/coverage_report.py >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          python3 scripts/coverage_authors.py >> "$GITHUB_STEP_SUMMARY"

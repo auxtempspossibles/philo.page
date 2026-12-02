@@ -108,7 +108,7 @@ de la liberté », désormais marquées **non collationnées**.
 
 `quality_gate.py` → **PORTE OUVERTE (7/7)** (lancée **avant** le commit) : 0 lien cassé, 0 fuite,
 0 retour manquant, 0 fiche sous seuil, 0 erreur/0 avertissement de citation, 0 artefact, INDEX.md à
-jour, casse exacte. **Commit `eda589f`, poussé** ; CI self-hosted `zotac-philo-1`.
+jour, casse exacte. **Commit `eda589f`, poussé** ; CI verte.
 
 ## 33.7 Reprise de la documentation (même session, commit docs)
 

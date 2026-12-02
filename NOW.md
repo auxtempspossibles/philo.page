@@ -75,22 +75,19 @@ quality_gate.py  →  PORTE OUVERTE (8/8)
   fait : **le remesurer** (règle 6, appliquée aux diagnostics et pas seulement aux compteurs).
 - **Jour précédent (24-11)** : fiche *Les Six Livres de la République* (Bodin, 1576, 12 citations sur
   Gallica) → [`PLAN/30`](./PLAN/30_oeuvre_Six_Livres_Bodin.md) ; docs en **lecture par section**
-  (`NOW.md` + `PLAN/`) → [`PLAN/32`](./PLAN/32_docs_AGENTS_injection.md) ; CI sur runner
-  self-hosted `zotac-philo-1` → [`PLAN/31`](./PLAN/31_infra_CI_self_hosted.md)
+  (`NOW.md` + `PLAN/`) → [`PLAN/32`](./PLAN/32_docs_AGENTS_injection.md) ; historique CI →
+  [`PLAN/31`](./PLAN/31_infra_CI_self_hosted.md)
 
 ## File immédiate
 
-1. **`philo.page` — les trois actions de l'owner** : passer `soloofboom/Philo` en public, activer
-   GitHub Pages (source : GitHub Actions), pointer le DNS OVH (`A` → 185.199.108-111.153, `www` →
-   `soloofboom.github.io.`). La CI et la licence sont prêtes ; le job « Publier » échoue tant que
-   Pages n'est pas activé. Voir [`PLAN/roadmap/01`](./PLAN/roadmap/01_mise_en_ligne_github_pages.md).
-2. **Décision : `notes/` et `strategie/` deviendraient publics** (8 fichiers suivis, 136 ko) —
-   garder, sortir de l'historique, ou archiver hors dépôt.
-3. **Nomenclature des œuvres** — 85 dossiers de `D_Oeuvres/` sur 95 finissent par le nom de
-   l'auteur, un seul porte l'auteur seul, `Parmenide` porte le nom commun. Une règle à inscrire
+1. **`philo.page` — mise en ligne** : passer `soloofboom/Philo` en public, activer GitHub Pages
+   (source : GitHub Actions), configurer le DNS vers GitHub Pages. Voir
+   [`PLAN/roadmap/01`](./PLAN/roadmap/01_mise_en_ligne_github_pages.md).
+2. **Nomenclature des œuvres** — 85 dossiers de `D_Oeuvres/` sur 95 finissent par le nom de
+   l'auteur, un seul porte l'auteur seul, `Parmenide` porte le nom commun. Une règle inscrite
    dans `AGENTS.md`, exception nommée. Mesure : `ls -d D_Oeuvres/*/`.
-4. **Creusements** — `Malebranche` 86 l., `Xenophon` 85 l.
-5. **Le compteur de couverture à deux sens** — `coverage_report.py` compte un penseur dès qu'une
+3. **Creusements** — `Malebranche` 86 l., `Xenophon` 85 l.
+4. **Le compteur de couverture à deux sens** — `coverage_report.py` compte un penseur dès qu'une
    fiche d'œuvre le **lie** : **12** dans ce cas. Le strict (`coverage_authors.py`) donne
    **86/170 (50 %)**. Arbitrage : que la porte affiche aussi le strict ?
 

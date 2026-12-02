@@ -1,28 +1,31 @@
 #!/usr/bin/env python3
 """
-Porte de qualité du coffre Philo — un seul commande, tous les garde-fous.
+Porte de qualité du coffre Philo — une seule commande, tous les garde-fous.
 
-Jusqu'ici les garde-fous se lançaient à la main, un par un, et rien n'empêchait de
-pousser avec un lien cassé ou un INDEX périmé. Ce script les enchaîne dans un ordre
-fixe et sort en code ≠ 0 dès qu'un seul échoue : c'est le point d'entrée unique,
-en local comme en intégration continue (`.github/workflows/quality.yml`).
+C'est le point d'entrée unique, en local comme en intégration continue
+(`.github/workflows/quality.yml`). Sort en code 0 si tout passe, 1 sinon.
 
-Portes (toutes doivent être au vert) :
-  1. verify_links.py                 0 lien cassé, 0 fuite wiki/
-  2. verify_links.py --bidirectional  0 retour hub → penseur manquant
+Étage 1 — Porte globale (toutes les fiches et docs) :
+  1. verify_links.py                 0 lien wikilink cassé, 0 fuite wiki/
+  2. verify_links.py --bidirectional 0 retour hub → penseur manquant
   3. depth_metrics.py                0 fiche sous son seuil de profondeur
   4. citation_check.py               0 erreur ET 0 avertissement
   5. artifact_check.py               0 artefact (caractère non latin, mot soudé…)
   6. build_index.py --check          INDEX.md à jour
+  7. casse des liens                 compatibilité macOS / Linux (sans sortir de ROOT)
+  8. collation.py check-all          citations collationnées conformes (.collation/)
+  9. hygiene_check.py                liens Markdown docs racine, nommage ASCII, 0 fuite
 
-Puis, en information (ne fait PAS échouer la porte) :
-  7. coverage_report.py              couverture structurelle du coffre
+Étage 2 — Porte stricte PR (activée avec `--changed`) :
+ 10. pr_check.py --changed           schéma, >= 2 sources HTTPS dont >= 1 autoritaire,
+                                     maillage minimal, statuts de citations, vivacité HTTP
+                                     (si `--check-urls`)
 
 Usage :
   python3 scripts/quality_gate.py [--verbose]
-
-Code de sortie : 0 si toutes les portes passent, 1 sinon.
+  python3 scripts/quality_gate.py --changed [--base origin/main] [--check-urls] [--verbose]
 """
+import argparse
 import os
 import re
 import subprocess
@@ -31,10 +34,11 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPTS = os.path.join(ROOT, "scripts")
 
-# Même périmètre que `verify_links.py` (racines du coffre + INDEX.md).
-RACINES = ["01_Antiquite", "02_Moyen_Age", "03_Renaissance", "04_Modernite", "05_XIXe_Siecle",
-            "06_Xxe_Siecle", "07_Contemporain", "A_Grege_Traditions", "B_Disciplines",
-            "C_Philosophes", "D_Oeuvres", "E_Concepts", "F_Auteurs_Contemporains"]
+RACINES = [
+    "01_Antiquite", "02_Moyen_Age", "03_Renaissance", "04_Modernite", "05_XIXe_Siecle",
+    "06_Xxe_Siecle", "07_Contemporain", "A_Grege_Traditions", "B_Disciplines",
+    "C_Philosophes", "D_Oeuvres", "E_Concepts", "F_Auteurs_Contemporains",
+]
 LIEN = re.compile(r"\[\[(.*?)\]\]")
 
 
@@ -99,12 +103,8 @@ def porte_index(out):
 
 
 def porte_collation(out):
-    """Citations collationnées : le texte doit se retrouver mot à mot dans la source versionnée,
-    à la page annoncée. Ne contrôle que les fiches déclarées dans `.collation/SOURCES.json`."""
     if "Aucune fiche déclarée" in out:
         return True, "aucune fiche déclarée"
-    # Plusieurs fiches peuvent être contrôlées : on additionne tous les résumés,
-    # sans quoi le premier (« 0 introuvable ») masquerait l'échec du second.
     somme = lambda motif: sum(int(x) for x in re.findall(motif, out))
     conforme = somme(r"(\d+) conforme")
     introuv = somme(r"(\d+) introuvable")
@@ -114,27 +114,56 @@ def porte_collation(out):
     return True, f"{conforme} citation(s) conforme(s)"
 
 
+def porte_hygiene(out):
+    n = number(out, r"Erreurs\s*:\s*(\d+)")
+    if n is None:
+        return False, "sortie illisible"
+    return (n == 0), "0 lien doc cassé / 0 fuite" if n == 0 else f"{n} erreur(s)"
+
+
+def porte_pr(out):
+    checked = number(out, r"Fiches contrôlées\s*:\s*(\d+)", 0)
+    err = number(out, r"Erreurs\s*:\s*(\d+)", 0)
+    warn = number(out, r"Avertissements\s*:\s*(\d+)", 0)
+    if err:
+        return False, f"{err} erreur(s) sur {checked} fiche(s)"
+    suffix = f", {warn} avert." if warn else ""
+    return True, f"{checked} fiche(s) conforme(s){suffix}"
+
+
 def porte_couverture(out):
-    """Information : ne fait pas échouer la porte."""
     m = re.search(r"Couverture œuvre\s*↔\s*penseur\s*:\s*(\d+)/(\d+)\s*\((\d+)\s*%\)", out)
     if not m:
         return "non mesurée"
     return f"{m.group(1)}/{m.group(2)} ({m.group(3)} %)"
 
 
+def porte_couverture_stricte(out):
+    tot = number(out, r"Penseurs du coffre[^0-9]*(\d+)")
+    m = re.search(r"Au sens strict[^0-9]*(\d+)\s*\((\d+)\s*%\)", out)
+    if not m:
+        return "non mesurée"
+    if tot:
+        return f"{m.group(1)}/{tot} ({m.group(2)} %)"
+    return f"{m.group(1)} ({m.group(2)} %)"
+
+
 def ecart_de_casse(abs_path):
-    """Renvoie (attendu, réel) si un composant du chemin ne correspond pas
+    """Renvoie (attendu, réel) si un composant relatif à ROOT ne correspond pas
     exactement au nom réellement écrit sur disque, sinon None.
 
-    Sur macOS le système de fichiers est **insensible à la casse** : un lien vers
-    `C_Philosophes/Zenon_de_kition` résout vers `Zenon_de_Kition.md` sans broncher,
-    et passe tous les garde-fous locaux. Sur Linux — donc en CI — le même lien est
-    cassé. Ce contrôle rend l'écart visible partout, sur la machine de travail
-    comme sur le runner.
+    Part toujours de ROOT (et jamais de '/') pour rester compatible avec les
+    environnements sandboxés où les répertoires parents ne sont pas listables.
     """
-    cur = os.sep
-    for part in abs_path.split(os.sep):
-        if not part:
+    try:
+        rel = os.path.relpath(os.path.abspath(abs_path), ROOT)
+    except ValueError:
+        return None
+    if rel.startswith(".."):
+        return None
+    cur = ROOT
+    for part in rel.split(os.sep):
+        if not part or part == ".":
             continue
         if not os.path.isdir(cur):
             return None
@@ -187,7 +216,7 @@ def porte_casse(_sortie=None):
     return True, "casse exacte"
 
 
-PORTES = [
+PORTES_GLOBALES = [
     ("Liens (cassés / fuites wiki/)", ("verify_links.py", ()), porte_liens),
     ("Retours hub → penseur", ("verify_links.py", ("--bidirectional",)), porte_bidirectionnel),
     ("Profondeur des fiches", ("depth_metrics.py", ()), porte_profondeur),
@@ -196,54 +225,73 @@ PORTES = [
     ("Index (INDEX.md)", ("build_index.py", ("--check",)), porte_index),
     ("Casse des liens (macOS ≠ Linux)", None, porte_casse),
     ("Collation des citations", ("collation.py", ("check-all",)), porte_collation),
+    ("Hygiène (docs, nommage, fuites)", ("hygiene_check.py", ()), porte_hygiene),
 ]
 
 INFORMATIONS = [
-    ("Couverture structurelle", ("coverage_report.py", ()), porte_couverture),
+    ("Couverture maillage (liens)", ("coverage_report.py", ()), porte_couverture),
+    ("Couverture stricte (auteurs)", ("coverage_authors.py", ()), porte_couverture_stricte),
 ]
 
 
 def main(argv):
-    verbose = "--verbose" in argv
+    ap = argparse.ArgumentParser(description="Porte de qualité du coffre Philo.")
+    ap.add_argument("--verbose", action="store_true", help="Afficher le détail de chaque script")
+    ap.add_argument("--changed", action="store_true",
+                    help="Activer la porte stricte PR sur les fiches créées/modifiées")
+    ap.add_argument("--base", default=None,
+                    help="Référence git de base pour --changed (ex. origin/main)")
+    ap.add_argument("--check-urls", action="store_true",
+                    help="Vérifier en HTTP les URLs des fiches contrôlées par --changed")
+    args = ap.parse_args(argv)
+
+    portes = list(PORTES_GLOBALES)
+    if args.changed:
+        pr_args = ["--changed"]
+        if args.base:
+            pr_args += ["--base", args.base]
+        if args.check_urls:
+            pr_args.append("--check-urls")
+        portes.append(("Porte stricte PR (schéma & sources)", ("pr_check.py", tuple(pr_args)), porte_pr))
+
     echecs = []
-    lignes = []
 
     print("=" * 78)
     print("PORTE DE QUALITÉ — coffre Philo")
     print("=" * 78)
 
-    for nom, tache, verificateur in PORTES:
+    for nom, tache, verificateur in portes:
         if tache is None:
             code, out = 0, ""
         else:
-            script, args = tache
-            code, out = run(script, args)
+            script, sargs = tache
+            code, out = run(script, sargs)
         ok, mesure = verificateur(out)
-        # Le code de retour du script prime : une porte peut être verte à l'écran
-        # alors que le script a rendu 1 (erreur non consignée dans son résumé).
         if code != 0 and ok:
             ok, mesure = False, f"code de retour {code}"
         marque = "OK  " if ok else "ÉCHEC"
         print(f"  [{marque}] {nom:38s} {mesure}")
-        lignes.append((nom, ok, mesure, out))
         if not ok:
             echecs.append(nom)
-        if verbose:
+            if not args.verbose and out.strip():
+                for l in out.splitlines()[:25]:
+                    print(f"         | {l}")
+        if args.verbose:
             for l in out.splitlines():
                 print(f"         | {l}")
 
     print("-" * 78)
-    for nom, (script, args), verificateur in INFORMATIONS:
-        code, out = run(script, args)
+    for nom, (script, sargs), verificateur in INFORMATIONS:
+        _, out = run(script, sargs)
         print(f"  [INFO] {nom:38s} {verificateur(out)}")
     print("-" * 78)
 
     if echecs:
         print(f"✗ PORTE FERMÉE — {len(echecs)} contrôle(s) en échec : {', '.join(echecs)}")
-        print("  Aucun push ne doit être fait tant que la porte est fermée.")
+        print("  Aucun push ni merge ne doit être fait tant que la porte est fermée.")
         return 1
 
-    print("✓ PORTE OUVERTE — tous les garde-fous sont au vert.")
+    print(f"✓ PORTE OUVERTE — tous les garde-fous ({len(portes)}/{len(portes)}) sont au vert.")
     return 0
 
 

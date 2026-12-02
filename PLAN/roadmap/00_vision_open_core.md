@@ -108,7 +108,7 @@ Toute citation ou affirmation datée prétendant au statut **attesté** dans une
 - Wikisource (niveau proofread ≥ 3) : `wikisource:<lang>:<page>@rev=<id>`
 - Encyclopédies de référence (pour le secondaire explicite) : `sep:<entry>#<section>`
 
-**Vérification automatisée en CI** (runner self-hosted `zotac-philo-1` ou worker dédié) :
+**Vérification automatisée en CI** (GitHub Actions ou worker dédié) :
 1. `scripts/verify_proofs.py` extrait les nouveaux reçus du `git diff`.
 2. Le runner **télécharge indépendamment** la page/image primaire à l'adresse déclarée (jamais
    d'image fournie par le contributeur).
@@ -224,7 +224,7 @@ Objectif : amorcer la communauté et tester la contribution par agents externes.
 - [ ] **L1.1 — Cadre légal & gouvernance** : choisir les licences (contenu + code), publier
   `CONTRIBUTING.md`, `CONTRIBUTING_AI.md` et `.github/PULL_REQUEST_TEMPLATE.md`.
 - [ ] **L1.2 — Sas CI complet** : brancher `verify_proofs.py` + audit cross-model sur les PRs
-  (runner `zotac-philo-1` ou GitHub Actions + Worker Cloudflare), avec badges `L0`/`L1`/`L2`
+  (GitHub Actions + Worker Cloudflare), avec badges `L0`/`L1`/`L2`
   affichés sur `philo.page`.
 - [ ] **L1.3 — Lancement du MCP Server + Skills open-source** (`philo-lookup`, `philo-debate`,
   `philo-contribute`) publiés sur npm / PyPI / registries de skills, liés depuis `philo.page`.
@@ -270,7 +270,7 @@ Objectif : premiers revenus récurrents *on the side* sans alourdir la maintenan
 
 ---
 
-## 9. Arbitrages ouverts à trancher par Jean-Christophe
+## 9. Arbitrages ouverts à trancher par le mainteneur
 
 1. **Nom & identité du produit** : garder l'ombrelle `philo.page` pour tout (biblio + harnais), ou
    séparer le bien commun (`philo.page`) de la marque produit du harnais (ex. *Agora*, *Dialectic*,

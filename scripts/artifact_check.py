@@ -38,7 +38,7 @@ SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules",
 # depth_metrics exclut déjà DOCS_ROOT. Les archives PLAN/NN_*.md ne sont pas
 # du contenu vérifiable : elles décrivent le travail, pas la philosophie.
 DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md",
-        "NOW.md", "JOURNAL.md", "VERIFICATION.md", "AGENTS.md")
+        "NOW.md", "JOURNAL.md", "VERIFICATION.md", "AGENTS.md", "CONTRIBUTING.md")
 
 # Termes non latins employés à bon escient (fiches de tradition, symbolisme).
 ALLOW = {

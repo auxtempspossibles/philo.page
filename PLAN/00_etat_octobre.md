@@ -44,9 +44,8 @@
 - **P4 clos** (`8a75c73`) : les 12 manquances préexistantes traitées (Kant ×7, Schopenhauer ×2,
   Beauvoir, Thomas d'Aquin) ; notes `06_Xxe_Siecle/{plan,Axe2_Intro}.md` archivées dans `notes/`.
   **Graphe à z dette** (rouvert par K1/K2, refermé le 2026-10-08) — seule reste `Shankara→Plotin`, asymétrie **voulue**, ne jamais corriger.
-- **Arbitrage §4 tranché (2026-10-05) : corpus d'abord.** La roadmap monétisation est **fusionnée
-  et commitée** (`strategie/roadmap-monetisation.html`, `737aaf5`) mais **non adoptée** ; le worktree
-  et la branche `feat/auto-20260930` sont supprimés.
+- **Arbitrage §4 tranché (2026-10-05) : corpus d'abord.** Priorité maintenue à l'enrichissement
+  du corpus ; le worktree et la branche `feat/auto-20260930` sont supprimés.
 - **K2 clos** (`dbbe3e0`, 2026-10-08) : les 9 concepts des 3 courants neufs de `07` sont fichés
   (`Différend`, `Modernite_liquide`, `Communs`, `Post-verite`, `Hyperobjet`, `Anthropocene`,
   `Performativite`, `Intersectionnalite`, `Heteronormativite`).

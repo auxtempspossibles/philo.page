@@ -1,8 +1,7 @@
 # Socratisme (concept)
 
 > **Note de concept** — le courant issu de l'enseignement de Socrate (« petits socratiques »).
-Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
-les synthèses de periodes dans `01`->`07` : pas de duplication, seulement des liens.
+> Les fiches des penseurs vivent dans `C_Philosophes/`, les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
 
 ## Le concept
 
@@ -38,6 +37,11 @@ d'autres formes, dans la méthode de Kant et dans l'ironie de Nietzsche (paraphr
 Le socratisme désigne donc un **héritage sans texte** : c'est ce qui le distingue de tous
 les autres courants, qui se transmettent par des écrits — et ce qui le rend, pour la
 philosophie, le point de départ de toute querelle sur l'autorité de la tradition (paraphrase).
+## Sources
+
+- [Stanford Encyclopedia of Philosophy — Socrates](https://plato.stanford.edu/entries/socrates/) — héritage socratique, méthode et disciples
+- [Internet Encyclopedia of Philosophy — Socrates](https://iep.utm.edu/socrates/) — courants issus de l'enseignement de Socrate et sources antiques
+
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Maieutique/Maieutique\|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique\|Ignorance_socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral\|Intellectualisme_moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie\|Examen_de_vie]] · [[E_Concepts/Question_socratique/Question_socratique\|Question_socratique]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience]]
@@ -45,3 +49,4 @@ philosophie, le point de départ de toute querelle sur l'autorité de la traditi
 
 ---
 *Créée le : 2026-09-10*
+*Fact-check : 2026-12-01 — vérifié : cadre général et sources de référence (SEP, IEP) ; reste à vérifier : distinctions entre écoles cyrénaïque, cynique et mégarique sur sources primaires*

@@ -14,9 +14,9 @@ Cible : choix automatique — sélectionne une candidate réelle dans PLAN.md (s
 ================================================================
 1. QUOI RECHERCHER (démarrage & cadrage)
 ================================================================
-- Lis d'abord dans le dépôt : NOW.md, AGENTS.md, PLAN.md, VERIFICATION.md et C_Philosophes/_TEMPLATE.md.
+- Lis d'abord dans le dépôt : AGENTS.md, CONTRIBUTING.md, VERIFICATION.md et le modèle correspondant (C_Philosophes/_TEMPLATE.md, D_Oeuvres/_TEMPLATE.md ou E_Concepts/_TEMPLATE.md).
 - Consulte https://philo.page/api/needs.json (besoins ouverts) et https://philo.page/api/corpus.json (catalogue complet pour éviter tout doublon ou homonyme, ex. Melvil Dewey ≠ John Dewey).
-- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR).
+- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR). Ne touche PAS aux fichiers de pilotage interne (NOW.md, PLAN.md, TODO.md, JOURNAL.md) pour éviter tout conflit de merge.
 - Avant d'écrire un lien interne [[...]], vérifie avec ls que le fichier cible existe réellement. Ne crée jamais de lien vers une fiche absente.
 
 ================================================================
@@ -39,17 +39,19 @@ Format et maillage du coffre :
 - Suis la structure de C_Philosophes/_TEMPLATE.md (modèles de référence : C_Philosophes/Platon.md et C_Philosophes/Aristote.md).
 - Utilise le format strict [[Dossier/Fiche|Libellé]] en respectant la CASSE EXACTE des chemins (sensible sur Linux/CI).
 - Bidirectionnalité obligatoire des hubs : si tu ajoutes un lien depuis un hub (D_Oeuvres, E_Concepts, B_Disciplines, périodes 01_..07_) vers un penseur, pose le lien retour dans la fiche du penseur.
+- Inclure obligatoirement une section ## Sources avec au moins 2 URLs HTTPS vérifiables dont >= 1 source autoritaire (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn…). Wikipedia seule est refusée.
 - Termine la fiche par un pied de vérification daté :
   *Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*
 
 ================================================================
-3. VÉRIFIER EN LOCAL (porte obligatoire)
+3. VÉRIFIER EN LOCAL (porte obligatoire à 2 étages)
 ================================================================
 - Si tu crées une nouvelle fiche, régénère d'abord l'index :
   python3 scripts/build_index.py
-- Lance ensuite la porte de qualité unique :
+- Lance ensuite la porte globale ET la porte stricte PR :
   python3 scripts/quality_gate.py
-- Le script DOIT afficher « PORTE OUVERTE » (8/8 garde-fous : liens cassés et fuites wiki/, bidirectionnalité hub → penseur, profondeur, citations, artefacts, INDEX.md, casse exacte, collation).
+  python3 scripts/quality_gate.py --changed --check-urls
+- Les deux commandes DOIVENT afficher « PORTE OUVERTE » (garde-fous globaux + schéma, sources HTTPS, vivacité HTTP, maillage, statuts de citations).
 - Ne soumets jamais une PR tant que la porte est fermée.
 
 ================================================================
@@ -240,10 +242,12 @@ Ne pousse JAMAIS directement sur main de soloofboom/Philo. Procède ainsi :
             avec la casse exacte, et la bidirectionnalité hub → penseur.
           </li>
           <li>
-            <strong>Passer le sas automatique (CI)</strong> : la porte de qualité{' '}
-            <code>python3 scripts/quality_gate.py</code> contrôle <strong>8 garde-fous</strong>{' '}
-            (liens cassés / fuites <code>wiki/</code>, bidirectionnalité, profondeur, citations,
-            artefacts, <code>INDEX.md</code>, casse exacte, collation des citations).
+            <strong>Passer le sas automatique (CI)</strong> : la porte de qualité à deux étages{' '}
+            <code>python3 scripts/quality_gate.py --changed --check-urls</code> contrôle{' '}
+            <strong>9 garde-fous globaux</strong> (liens, bidirectionnalité, profondeur, citations,
+            artefacts, <code>INDEX.md</code>, casse exacte, collation, hygiène) <strong>+ la porte
+            stricte PR</strong> (schéma, ≥ 2 sources HTTPS dont ≥ 1 autoritaire, vivacité HTTP,
+            maillage minimal, statuts de citations).
           </li>
           <li>
             <strong>Validation humaine &amp; publication</strong> : après relecture, la fusion sur
@@ -352,10 +356,10 @@ Ne pousse JAMAIS directement sur main de soloofboom/Philo. Procède ainsi :
           `================================================================`,
           `1. QUOI RECHERCHER (démarrage & cadrage)`,
           `================================================================`,
-          `- Lis d'abord dans le dépôt : NOW.md, AGENTS.md, PLAN.md, VERIFICATION.md et C_Philosophes/_TEMPLATE.md.`,
+          `- Lis d'abord dans le dépôt : AGENTS.md, CONTRIBUTING.md, VERIFICATION.md et le modèle correspondant (C_Philosophes/_TEMPLATE.md, D_Oeuvres/_TEMPLATE.md ou E_Concepts/_TEMPLATE.md).`,
           `- Consulte https://philo.page/api/needs.json (besoins ouverts) et https://philo.page/api/corpus.json (catalogue complet pour éviter tout doublon ou homonyme, ex. Melvil Dewey ≠ John Dewey).`,
           m.searchExtra,
-          `- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR).`,
+          `- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR). Ne touche PAS aux fichiers de pilotage interne (NOW.md, PLAN.md, TODO.md, JOURNAL.md) pour éviter tout conflit de merge.`,
           `- Avant d'écrire un lien interne [[...]], vérifie avec ls que le fichier cible existe réellement. Ne crée jamais de lien vers une fiche absente.`,
           ``,
           `================================================================`,
@@ -378,16 +382,18 @@ Ne pousse JAMAIS directement sur main de soloofboom/Philo. Procède ainsi :
           `- Suis la structure de C_Philosophes/_TEMPLATE.md (modèles de référence : C_Philosophes/Platon.md et C_Philosophes/Aristote.md).`,
           `- Utilise le format strict [[Dossier/Fiche|Libellé]] en respectant la CASSE EXACTE des chemins (sensible sur Linux/CI).`,
           `- Bidirectionnalité obligatoire des hubs : si tu ajoutes un lien depuis un hub (D_Oeuvres, E_Concepts, B_Disciplines, périodes 01_..07_) vers un penseur, pose le lien retour dans la fiche du penseur.`,
+          `- Inclure obligatoirement une section ## Sources avec au moins 2 URLs HTTPS vérifiables dont >= 1 source autoritaire (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn…). Wikipedia seule est refusée.`,
           `- Termine la fiche par un pied de vérification daté :`,
           `  *Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*`,
           ``,
           `================================================================`,
-          `3. VÉRIFIER EN LOCAL (porte obligatoire)`,
+          `3. VÉRIFIER EN LOCAL (porte obligatoire à 2 étages)`,
           `================================================================`,
           m.indexNote,
-          `- Lance la porte de qualité unique :`,
+          `- Lance la porte globale ET la porte stricte PR :`,
           `  python3 scripts/quality_gate.py`,
-          `- Le script DOIT afficher « PORTE OUVERTE » (8/8 garde-fous : liens cassés et fuites wiki/, bidirectionnalité hub → penseur, profondeur, citations, artefacts, INDEX.md, casse exacte, collation).`,
+          `  python3 scripts/quality_gate.py --changed --check-urls`,
+          `- Les deux commandes DOIVENT afficher « PORTE OUVERTE » (9 garde-fous globaux + porte stricte PR : schéma, sources HTTPS, vivacité HTTP, maillage, statuts de citations).`,
           `- Ne soumets jamais une PR tant que la porte est fermée.`,
           ``,
           `================================================================`,
@@ -404,7 +410,7 @@ Ne pousse JAMAIS directement sur main de soloofboom/Philo. Procède ainsi :
           `   git checkout -b ${branchName}`,
           ``,
           `3. Appliquer les modifications, vérifier que la porte est au vert :`,
-          `   python3 scripts/quality_gate.py`,
+          `   python3 scripts/quality_gate.py --changed --check-urls`,
           ``,
           `4. Créer un commit clair en français (avec chiffres avant/après et sources) :`,
           `   git add <fichiers-modifies>`,

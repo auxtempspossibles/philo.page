@@ -37,7 +37,7 @@ SKIP_DIRS = (".git", "notes", "wiki", "scripts", ".worktrees", "node_modules",
 # depuis 2026-11-24). Une citation en prose dans une archive de plan n'est pas
 # une dette de fond ; cf. le commentaire symétrique dans artifact_check.py.
 DOCS = ("PLAN.md", "TODO.md", "GOAL.md", "README.md", "VERIFICATION_TODO.md",
-        "NOW.md", "JOURNAL.md", "VERIFICATION.md", "AGENTS.md")
+        "NOW.md", "JOURNAL.md", "VERIFICATION.md", "AGENTS.md", "CONTRIBUTING.md")
 
 # Sections où une citation en prose est légitime (référence, traduction, repère).
 SECTIONS_CITE = ("Citations marquantes", "Sources et traductions", "Repères de lecture")

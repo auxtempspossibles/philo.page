@@ -674,7 +674,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Pouvoir/Pouvoir|Le pouvoir (concept)]] — Que signifie avoir du pouvoir …? Deux réponses structurent la philosophie politique :
 - [[E_Concepts/Progres/Progres|Le progrès (concept)]] — [[C_Philosophes/Comte\|Comte]] : la loi des trois états ; « le progrès pour but » (devise positiviste) ; inspi
 - [[E_Concepts/Psychopouvoir/Psychopouvoir|Le psychopouvoir (concept)]] — La généalogie du concept passe par trois étages :
-- [[E_Concepts/Question_socratique/Question_socratique|Question_socratique (concept)]] — Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+- [[E_Concepts/Question_socratique/Question_socratique|Question_socratique (concept)]] — La question socratique est le problème historiographique né du constat que Socrate n'a laissé aucun écrit : no
 - [[E_Concepts/Raison/Raison|La raison (concept)]] — La raison est la faculté humaine de penser, juger et raisonner. Elle se décline en plusieurs acceptions :
 - [[E_Concepts/Raison_dEtat/Raison_dEtat|La raison d'État (concept)]] — La raison d'État (ragione di stato) désigne l'exigence de sauvegarde de l'État, qui peut
 - [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux (concept)]] — Le réalisme des universaux est la position métaphysique selon laquelle les universaux — genres et
@@ -686,7 +686,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Scepticisme/Scepticisme|Le scepticisme (concept)]] — Le scepticisme est l'attitude qui suspend le jugement (epochè) faute de critère certain de
 - [[E_Concepts/Scolastique/Scolastique|Scolastique (concept)]] — La scolastique est le courant philosophico-théologique médiéval dont Anselme de Cantorbéry est
 - [[E_Concepts/Simulacre/Simulacre|Le simulacre (concept)]] — Le mot est platonicien : dans le Sophiste, l'image est divided en deux — l'icône, qui ressemble
-- [[E_Concepts/Socratisme/Socratisme|Socratisme (concept)]] — Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
+- [[E_Concepts/Socratisme/Socratisme|Socratisme (concept)]] — Le socratisme désigne le courant issu de l'enseignement de Socrate, suivi par ses disciples directs après sa m
 - [[E_Concepts/Souverainete/Souverainete|La souveraineté (concept)]] — La souveraineté est le pouvoir suprême, une, indivisible et perpétuel, qui fait d'un ensemble
 - [[E_Concepts/Substance_ousia/Substance_ousia|Substance ousia (concept)]] — La substance (ousia) est le concept central de la métaphysique d'Aristote : ce qui existe
 - [[E_Concepts/Surveillance/Surveillance|La surveillance (concept)]] — [[C_Philosophes/Foucault|Foucault]] (Surveiller et punir, 1975) fait du panoptique de Bentham le modèle de la 

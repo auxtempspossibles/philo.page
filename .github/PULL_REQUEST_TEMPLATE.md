@@ -6,15 +6,18 @@
 
 ## Sources primaires & vérifiabilité
 
-> Conformément à `VERIFICATION.md`, aucune citation ni attribution n'est acceptée sans source vérifiable.
+> Conformément à `AGENTS.md` et `VERIFICATION.md`, aucune fiche n'est acceptée sans sources vérifiables (`≥ 2` URLs HTTPS dont `≥ 1` source autoritaire ; Wikipedia seule refusée).
 
-- **Édition(s) / URL(s) consultée(s)** (Internet Archive, Gallica, Perseus, Wikisource proofread, SEP, IEP…) :
+- **Édition(s) / URL(s) réellement consultée(s)** (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource proofread, Remacle, Britannica, Persée, Cairn…) :
   - 
-- **Statut des citations ajoutées** : [ ] Collationnées sur imprimé · [ ] Attestées (Stephanus/Bekker/§) · [ ] Rapportées (`attribué`)
+  - 
+- **Statut des citations ajoutées** : [ ] Collationnées (`.collation/SOURCES.json`) · [ ] Attestées (Stephanus/Bekker/§/p.) · [ ] Rapportées (`attribué`) · [ ] Aucune citation ajoutée
 
 ## Liste de contrôle avant fusion
 
 - [ ] `python3 scripts/quality_gate.py` passe au vert (PORTE OUVERTE)
-- [ ] Tous les liens internes utilisent le format `[[Dossier/Fiche|Libellé]]` avec la casse exacte
+- [ ] `python3 scripts/quality_gate.py --changed --check-urls` passe au vert (schéma, sources, URLs, maillage, citations)
+- [ ] Tous les liens internes utilisent `[[Dossier/Fiche|Libellé]]` avec la casse exacte
 - [ ] Les retours bidirectionnels hub → penseur sont en place
-- [ ] `npm --prefix site run build` réussit sans erreur (si le site est modifié)
+- [ ] Aucun fichier de pilotage interne (`NOW.md`, `PLAN.md`, `TODO.md`, `JOURNAL.md`) n'est modifié dans cette PR
+- [ ] `npm --prefix site run build` réussit sans erreur (si `site/` est modifié)

@@ -5,18 +5,15 @@
 *.swp
 *~
 
-# IA tooling configs / state (hors sujet)
-# Bundles de plugins Harness locaux (état d'outil, hors contenu du vault)
+# IA tooling configs / state (hors contenu du vault)
 .dsh-plugins/
-# Exception : dsh-research-verify est un skill écrit à la main, pas de la config
-# d'outil — il est versionné pour ne pas rester sans sauvegarde.
-.agents/*
-!.agents/skills/
-.agents/skills/*
-!.agents/skills/dsh-research-verify/
+.agents/
 .claude/
 .obsidian/
 .opencode/
+.cursor/
+.codex/
+.gemini/
 
 # Python
 __pycache__/
@@ -26,18 +23,10 @@ __pycache__/
 # Worktrees git (autre arbre de travail, autre branche)
 .worktrees/
 
-# État local des goals pi (cache d'exécution, pas du contenu)
+# État local des outils d'exécution (cache, hors contenu)
 .pi/
 
-# Veille locale du dépôt (script + journal d'un watcher, état d'exécution)
-.philowatch.py
-.philowatch.log
-
-# Export wiki Karpathy (artefact généré, hors périmètre de vérification).
-# Retiré du suivi git le 2026-10-20 : rôle épuisé (conversion du 2026-09-11
-# exécutée), export figé au 2026-09-09, 6 semaines de retard sur le coffre.
-# Conservé en local ; récupérable par l'historique git (commit 3501cfc).
-# Le document de projet qui l'accompagnait est dans notes/liaison_plan_karpathy_wiki.md.
+# Export wiki externe (artefact généré, hors périmètre de vérification)
 wiki/
 
 # Dossiers d outil Copilot (état local, hors contenu)

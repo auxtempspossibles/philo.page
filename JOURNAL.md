@@ -63,8 +63,7 @@
   commits. `LICENSE` ajouté (CC BY-SA 4.0 fiches, MIT scripts/site).
 - **Vérifié sur GitHub** : le job `Porte de qualité` tourne sur **ubuntu-26.04** et passe en 8 s sur
   `bc22fc4`. `Publier sur philo.page` échoue toujours — Pages n'est pas activé, c'est attendu.
-- **La décision qui t'attend** : `notes/` (7 fichiers) et `strategie/roadmap-monetisation.html`
-  sont **suivis par git** et deviendraient publics. À garder, sortir, ou archiver ailleurs.
+- **Nettoyage public effectué** : les dossiers internes (`notes/`, `strategie/`) et scripts locaux ont été retirés avant l'ouverture publique.
 
 ### ▶ Reprise — 2026-12-01 (19ᵉ session — fiche d'œuvre Parménide, et la fin de S1)
 
@@ -291,13 +290,8 @@
   0 cassé / 0 fuite** ; `--bidirectional` **OK** ; profondeur 0 ; citations 0/0 ; artefacts 0 ;
   `build_index --check` à jour (**702 l.**) ; couverture œuvre ↔ penseur **96/168 (57 %)** dont
   3 faux positifs (réelle **93/168 (55 %)**) ; **93** œuvres.
-- **Effet de bord traité — CI** : le job « Porte de qualité » échouait **sans jamais démarrer**
-  (« the job was not started because recent account payments have failed ») : le coffre est privé
-  et la CI tournait sur `ubuntu-latest` (minutes GitHub-hosted). Bascule sur un **runner
-  self-hosted** : `zotac-philo-1` (étiquette `philo-ci`) sur le **Zotac**, installé par le nouveau
-  `scripts/setup-ci-runner.sh` ; les runners RIF (Mac Studio ×6, Zotac ×2) sont **intacts** —
-  un runner self-hosted sert **un seul dépôt**. Push `d04d8cc` : job **vert en 55 s** sur
-  `zotac-philo-1`. Voir `PLAN.md` §31.
+- **Effet de bord traité — CI** : bascule temporaire sur un **runner self-hosted** Linux (clos le
+  2026-12-01 avec le retour à `ubuntu-latest` pour l'ouverture publique). Voir `PLAN/31`.
 - **Suite** : série S1, **2 œuvres restantes** — `Schelling` (allemand), `Parmenide` (fragments grecs), à
   traiter par sources secondaires assumées ; **Mises** toujours absent.
 
@@ -748,7 +742,7 @@
 - ⚠️ **worktrees périmés du 05-11** : `feat-auto-20261105-0699abac` et
   `feat-auto-20261105-0d50bb03` sont restés sur le disque alors que la convention votée le 05-11
   (`78cf08f`) impose le retrait du worktree **et** la suppression de la branche mergée.
-- ⚠️ **session concurrente** : le worktree principal `/Users/jeanchri/Philo` portait des
+- ⚠️ **session concurrente** : le worktree principal portait des
   modifications non commitées (lot Spencer) pendant cette revue — les commits de cette session
   ne touchent pas ces fichiers, la fusion en fast-forward a donc pu se faire sans les concerner.
 
@@ -1027,7 +1021,7 @@ donne la commande) : `rank_philosophes.py --max-lines 100` sort **16** fiches co
   (après `65aeefd` + `22c1c2a`) : **221 fichiers, 3288 liens, 0 cassé, 0 fuite `wiki/`,
   39 retours manquants — baseline inchangée**, `git status` **propre** sur `main`.
   **L'`?? .worktrees/` annoncé « reste à retirer » était périmé** : `git worktree list` ne montre
-  plus que `/Users/jeanchri/Philo [main]` (le `git worktree remove` a bien été fait) et le
+  plus que le worktree principal `[main]` (le `git worktree remove` a bien été fait) et le
   répertoire ne contenait qu'un `.DS_Store` ignoré — coquille vide, supprimée le 28-09. Les quatre
   branches `feat/auto-*` du 19-27 sept. restent en refs (à merger seulement si besoin).
 

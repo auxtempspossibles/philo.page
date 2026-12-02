@@ -25,9 +25,7 @@ print(len(miss)); [print(s,"->",d) for s,d in miss]
 PY
 ```
 
-**Worktree traité (2026-10-05)** : `strategie/roadmap-monetisation.html` fusionné dans `main`
-(`737aaf5`), worktree `.worktrees/feat-auto-20260930-b223ea72` et branche `feat/auto-20260930-b223ea72`
-**supprimés**. `.worktrees/` reste au `.gitignore` (d'autres worktrees peuvent exister plus tard).
+**Worktrees** : `.worktrees/` reste au `.gitignore` (d'autres worktrees peuvent exister ponctuellement).
 
 ---
 

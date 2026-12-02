@@ -25,8 +25,7 @@ machine personnelle. Le commentaire qui justifiait le runner était **devenu fau
 tourne déjà sur `ubuntu-latest` avec succès). `LICENSE` ajouté : **CC BY-SA 4.0** pour les fiches,
 **MIT** pour `scripts/` et `site/`. CI vérifiée verte sur `ubuntu-26.04` en 8 s.
 
-**Reste à l'owner** : passer le dépôt en public, activer GitHub Pages, pointer le DNS OVH. Et
-décider du sort de `notes/` et `strategie/` (8 fichiers suivis) qui deviendraient publics.
+**Reste au mainteneur** : passer le dépôt en public, activer GitHub Pages, configurer le DNS de `philo.page`. Les fichiers internes (`notes/`, `strategie/`, scripts locaux) ont été retirés du dépôt.
 
 ### Fait le 2026-12-01 — fiche d'œuvre Parménide, et S1 close ([`PLAN/38_oeuvre_Parmenide.md`](./PLAN/38_oeuvre_Parmenide.md))
 
@@ -62,10 +61,8 @@ après Parménide).
 
 - `Mises` : toujours absent — trou structurel assumé de l'école autrichienne.
 - *Manufacturing Consent* : texte non libre + débat Srebrenica/Rwanda que le coffre ne tranche pas.
-- CI : le runner `zotac-philo-1` suppose le Zotac **allumé** ; la décision « self-hosted vs retour
-  à `ubuntu-latest` quand le compte sera réglé » est notée dans [`PLAN/31_infra_CI_self_hosted.md`](./PLAN/31_infra_CI_self_hosted.md).
-- ~~Cure `TODO.md`~~ **faite le 2026-12-01** : 112 582 → **33 770 o**, les 36 blocs historiques
-  archivés dans `notes/TODO_historique_2026-12-01.md` (texte inchangé, vérifié ligne à ligne).
+- CI : le workflow `.github/workflows/quality.yml` tourne intégralement sur `ubuntu-latest` (historique dans [`PLAN/31_infra_CI_self_hosted.md`](./PLAN/31_infra_CI_self_hosted.md)).
+- ~~Cure `TODO.md`~~ **faite le 2026-12-01** : 112 582 → **33 770 o**.
 - **Dossier ouvert** (consigné dans la fiche d'œuvre) : aucune source consultée n'affirme que
   Schelling ait retiré ou fait réimprimer le *System* de 1800 — ne pas répéter cette affirmation.
 - **Le compteur de couverture a deux sens** (mesuré 01-12, `scripts/coverage_authors.py`) :

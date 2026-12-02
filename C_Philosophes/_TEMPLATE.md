@@ -4,41 +4,42 @@
 - **Naissance :** [date et lieu]
 - **Décès :** [date et lieu]
 - **Contexte historique :** [période, événements marquants]
-- **Formation / Parcours :**
+- **Formation / Parcours :** [étapes clés, sources croisées]
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| [Œuvre 1] | [année] | [brève description] |
-| [Œuvre 2] | [année] | [brève description] |
+| *[Œuvre 1]* | [année] | [brève description] |
+| *[Œuvre 2]* | [année] | [brève description] |
 
 ## Idées clés
-1. **[Concept 1]** — explication
-2. **[Concept 2]** — explication
-3. **[Concept 3]** — explication
+1. **[Concept 1]** — [explication rattachée à une œuvre ou un locus]
+2. **[Concept 2]** — [explication]
+3. **[Concept 3]** — [explication]
 
 ## Courant / École philosophique
 - [Rattachement principal]
 - [Courants associés]
 
-## Influences
-- **A l'influence de :** [philosophes ou penseurs qui l'ont influencé]
-- **Il a influencé :** [philosophes ou penseurs qui lui doivent quelque chose]
-
 ## Citations marquantes
-> "[citation]" — [œuvre de provenance]
+> « [citation exacte] » — *[Œuvre]*, [livre/chapitre/§/Stephanus/Bekker ou édition + p. XX] (**Statut : attesté** ou **collationné**).
+> « [formule célèbre de seconde main] » — (attribué, [source ancienne + référence]).
 
 ## Liens avec d'autres philosophes
-- **Filiation · [[C_Philosophes/Philosophe_A|Philosophe A]]** → relation : maître/disciple, école, ancêtre revendiqué, héritage doctrinal direct.
+- **Filiation · [[C_Philosophes/Philosophe_A|Philosophe A]]** → relation : maître/disciple, école, héritage doctrinal direct.
 - **Influence · [[C_Philosophes/Philosophe_B|Philosophe B]]** → relation : dette ou empreinte intellectuelle, reprise transformée d'un concept.
 - **Opposition · [[C_Philosophes/Philosophe_C|Philosophe C]]** → relation : critique, réfutation, renversement, divergence.
 - **Continuité · [[C_Philosophes/Philosophe_D|Philosophe D]]** → relation : reprise thématique, héritage large, postérité interprétative.
+- **Période** → [[0X_Periode/periode|Période]]
+- **Discipline** → [[B_Disciplines/Discipline/Discipline|Discipline]]
+- **Concepts** → [[E_Concepts/Concept/Concept|Concept]]
 
-> Convention : tout penseur déjà fiché s'écrit en lien `[[C_Philosophes/<Fiche>|<Nom>]]` ; l'un des quatre types ouvre la ligne (le sens — reçu ou exercé — est dit par la prose). En fin de section viennent les hubs : `- **<Dossier>** → [[E_Concepts/<Dossier>/<Dossier>|<Dossier>]].`, puis `- **Période**` et `- **Courant**`.
+> Convention : tout penseur déjà fiché s'écrit en lien `[[C_Philosophes/<Fiche>|<Nom>]]` (casse exacte) ; l'un des quatre types ouvre la ligne. Poser les liens retour dans chaque hub lié (période, discipline, concept, œuvre).
 
-## Notes personnelles
-[tes réflexions, questions, liens avec d'autres dossiers]
+## Sources
+- [Stanford Encyclopedia of Philosophy — Nom](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+- [Source primaire — Titre (édition / archive)](https://...) — texte ou fac-similé consulté
 
 ---
-*Créée le : [date]*
-*Source de première ébauche : Wikipedia / SEP / IEP / autre*
+*Créée le : AAAA-MM-JJ*
+*Fact-check : AAAA-MM-JJ — vérifié : dates, œuvres, citations (sources ci-dessus) ; reste à vérifier : aucun / préciser*

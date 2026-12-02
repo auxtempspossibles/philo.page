@@ -10,7 +10,7 @@ conscience de sa propre possibilité sartrienne) et une **grille appliquée** (q
 concret, quel philosophe, quelle réponse). La grille était noyée dans la catégorie, et trois des huit
 philosophes de la grille (Épictète, Sénèque, Marc Aurèle) n'avaient **aucune fiche**.
 
-**Décision (Jean-Christophe, 2026-10-19) :** *séparer*. `Angoissee` est conservé tel quel pour la catégorie ;
+**Décision (mainteneur, 2026-10-19) :** *séparer*. `Angoissee` est conservé tel quel pour la catégorie ;
 `Angoisse_existentielle` prend la grille. Ficher d'abord, lier ensuite : les fiches manquantes sont créées
 avant d'être liées.
 

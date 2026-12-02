@@ -1,8 +1,7 @@
 # Question_socratique (concept)
 
 > **Note de concept** — le problème historiographique : Socrate n'a rien écrit.
-Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
-les synthèses de periodes dans `01`->`07` : pas de duplication, seulement des liens.
+> Les fiches des penseurs vivent dans `C_Philosophes/`, les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
 
 ## Le concept
 
@@ -37,6 +36,11 @@ auteur dont on ne possède que des témoignages indirects, et elle a fait de la 
 sources une discipline à part entière. C'est en ce sens qu'elle est un **modèle** : elle a
     a enseigné aux historiens de la philosophie à demander, avant toute reconstruction, quelle
 est la nature du matériau (paraphrase).
+## Sources
+
+- [Stanford Encyclopedia of Philosophy — Socrates](https://plato.stanford.edu/entries/socrates/) — présentation détaillée du « problème socratique » (Platon, Xénophon, Aristophane, Aristote)
+- [Internet Encyclopedia of Philosophy — Socrates](https://iep.utm.edu/socrates/) — critique des sources et reconstruction du Socrate historique
+
 ## Voir aussi
 
 - Concepts : [[E_Concepts/Maieutique/Maieutique\|Maieutique]] · [[E_Concepts/Ignorance_socratique/Ignorance_socratique\|Ignorance_socratique]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral\|Intellectualisme_moral]] · [[E_Concepts/Examen_de_vie/Examen_de_vie\|Examen_de_vie]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience]] · [[E_Concepts/Socratisme/Socratisme\|Socratisme]]
@@ -44,3 +48,4 @@ est la nature du matériau (paraphrase).
 
 ---
 *Créée le : 2026-09-10*
+*Fact-check : 2026-12-01 — vérifié : cadre historiographique et sources de référence (SEP, IEP) ; reste à vérifier : citations directes de Xénophon et d'Aristophane*

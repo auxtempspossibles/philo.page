@@ -13,11 +13,11 @@ Bonne nouvelle : **le site build déjà à 100 % sur GitHub Actions.**
 | Élément | État mesuré | Action requise |
 |---|---|---|
 | Build Astro (`site/`) + `quality_gate.py` | **AU VERT** (run `46750992581` sur `ff02435` : job `Build Astro (philo.page)` passé sur `ubuntu-latest`, artefact `github-pages` généré) | Aucune — prêt à déployer |
-| `.github/workflows/quality.yml` | **BLOQUEUR SÉCURITÉ** : déclenché sur `pull_request` avec `runs-on: [self-hosted, philo-ci]` (`zotac-philo-1`) | **Basculer sur `ubuntu-latest` AVANT de passer le dépôt en public** |
-| Licence (`LICENSE`) | Absente à la racine | Ajouter `LICENSE` avant l'ouverture publique |
-| Visibilité du dépôt `soloofboom/Philo` | `isPrivate: true` | Passer en **public** (nécessaire pour GitHub Pages gratuit et `ubuntu-latest` illimité) |
-| GitHub Pages (`soloofboom/Philo`) | Non activé (`GET /repos/soloofboom/Philo/pages` → HTTP `404`, seule cause d'échec du job `Publier sur philo.page`) | Activer GitHub Pages avec source **GitHub Actions** |
-| DNS de `philo.page` (registrar OVH Canada, `ns10.ovh.ca` / `dns10.ovh.ca`) | `A philo.page` → `213.186.33.5` (parking OVH), pas de `CNAME` pour `www.philo.page` | Pointer vers les IPs GitHub Pages + `www` → `soloofboom.github.io` |
+| `.github/workflows/quality.yml` | **FAIT** (`bc22fc4`) : basculé sur `runs-on: ubuntu-latest` | Vérifié au vert sur `ubuntu-latest` |
+| Licence (`LICENSE`) | **FAIT** (`bc22fc4`) : CC BY-SA 4.0 + MIT | Ajoutée à la racine |
+| Visibilité du dépôt `soloofboom/Philo` | À passer en **public** | Nécessaire pour GitHub Pages gratuit et `ubuntu-latest` illimité |
+| GitHub Pages (`soloofboom/Philo`) | Non activé (`GET /repos/soloofboom/Philo/pages` → HTTP `404`) | Activer GitHub Pages avec source **GitHub Actions** |
+| DNS de `philo.page` | À pointer vers GitHub Pages | Enregistrements `A` GitHub Pages + `CNAME` `www` → `soloofboom.github.io` |
 | `site/public/CNAME` & `site/astro.config.mjs` | Déjà configurés (`philo.page` et `site: 'https://philo.page'`) | Aucune |
 
 ---
@@ -25,11 +25,11 @@ Bonne nouvelle : **le site build déjà à 100 % sur GitHub Actions.**
 ## 2. Plan d'exécution étape par étape (dans l'ordre strict)
 
 ### Étape 1 — Sécuriser la CI avant d'ouvrir le dépôt (OBLIGATOIRE)
-> **Pourquoi en premier** : sur un dépôt **public**, un workflow déclenché sur `pull_request` qui tourne sur un runner **self-hosted** (`zotac-philo-1`) permettrait à n'importe qui d'exécuter du code arbitraire sur la machine personnelle en ouvrant une PR.
+> **Pourquoi en premier** : sur un dépôt **public**, un workflow déclenché sur `pull_request` qui tourne sur un runner **self-hosted** permettrait à n'importe qui d'exécuter du code arbitraire sur une machine privée en ouvrant une PR.
 
-- [ ] Modifier [`.github/workflows/quality.yml`](../../.github/workflows/quality.yml) : passer `runs-on: [self-hosted, philo-ci]` à `runs-on: ubuntu-latest`.
-- [ ] Vérifier qu'aucun secret, token ou fichier privé indésirable n'est suivi dans git (`git ls-files`, contrôle rapide de `notes/`, `strategie/`, `copilot/`).
-- [ ] Optionnel : désenregistrer ou stopper le service runner `zotac-philo-1` une fois `ubuntu-latest` validé sur `main`.
+- [x] Modifier [`.github/workflows/quality.yml`](../../.github/workflows/quality.yml) : passer à `runs-on: ubuntu-latest`.
+- [x] Vérifier qu'aucun secret, token ou fichier privé indésirable n'est suivi dans git (`git ls-files`).
+- [ ] Désenregistrer tout ancien runner self-hosted éventuel sur le dépôt.
 
 ### Étape 2 — Préparer le minimum open-source propre
 - [ ] Ajouter un fichier `LICENSE` à la racine (recommandé : **`CC-BY-SA 4.0`** pour les fiches philosophiques + **`MIT`** pour `scripts/` et `site/`).
@@ -43,19 +43,13 @@ Bonne nouvelle : **le site build déjà à 100 % sur GitHub Actions.**
 - [ ] Relancer le workflow `Déployer philo.page (GitHub Pages)` (`gh workflow run deploy-site.yml`).
 - [ ] Vérifier que le job `Publier sur philo.page` passe au vert.
 
-### Étape 4 — Configurer le DNS `philo.page` chez OVH Canada
-Dans l'espace client OVH (zone DNS de `philo.page`), supprimer l'enregistrement `A` de parking `213.186.33.5` et ajouter :
+### Étape 4 — Configurer le DNS `philo.page` chez le registrar
+Dans la zone DNS de `philo.page`, configurer les enregistrements GitHub Pages standards (voir la [documentation GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)) :
 
-| Type | Sous-domaine | Cible |
-|---|---|---|
-| `A` | *(vide / `@`)* | `185.199.108.153` |
-| `A` | *(vide / `@`)* | `185.199.109.153` |
-| `A` | *(vide / `@`)* | `185.199.110.153` |
-| `A` | *(vide / `@`)* | `185.199.111.153` |
-| `AAAA` *(optionnel IPv6)* | *(vide / `@`)* | `2606:50c0:8000::153`, `::153` (8001, 8002, 8003) |
-| `CNAME` | `www` | `soloofboom.github.io.` |
+- 4 enregistrements `A` (apex `@`) vers les IPs GitHub Pages officielles (`185.199.108.153` à `.111.153`)
+- 1 enregistrement `CNAME` `www` → `soloofboom.github.io.`
 
-- [ ] Vérifier la propagation DNS : `dig +short A philo.page` (doit retourner les 4 IPs `185.199.108–111.153`).
+- [ ] Vérifier la propagation DNS (`dig +short A philo.page`).
 - [ ] Dans `Settings → Pages`, confirmer `Custom domain : philo.page` puis cocher **Enforce HTTPS** dès que le certificat Let's Encrypt est émis (généralement 5 à 30 min après la propagation DNS).
 
 ### Étape 5 — Smoke-test de mise en ligne
@@ -73,7 +67,7 @@ Dans l'espace client OVH (zone DNS de `philo.page`), supprimer l'enregistrement 
 
 - `https://philo.page` est accessible publiquement en HTTPS.
 - Les deux workflows GitHub Actions (`Qualité du coffre` et `Déployer philo.page`) tournent 100 % sur `ubuntu-latest` et sont au vert sur `main`.
-- Le runner self-hosted `zotac-philo-1` n'est plus exposé aux PRs publiques.
+- Aucun runner self-hosted n'est exposé aux PRs publiques.
 
 ---
 

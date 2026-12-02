@@ -66,12 +66,8 @@ ubuntu-26.04, Azure)** et **réussit** en 8 secondes sur `bc22fc4`. Le job `Publ
 
 1. **Visibilité du dépôt** en public — action de l'owner.
 2. **Activation de GitHub Pages** (source : GitHub Actions) — action de l'owner.
-3. **DNS OVH de `philo.page`** : remplacer le `A 213.186.33.5` de parking par les quatre IPs
-   `185.199.108-111.153`, `www` → `soloofboom.github.io.` — action de l'owner.
-4. **`notes/` et `strategie/roadmap-monetisation.html` sont suivis par git** (8 fichiers, 136 ko)
-   et deviendraient **publics**. `notes/` contient des archives de plan et une note de recherche ;
-   `strategie/` contient une feuille de route de monétisation. Décision de l'owner : les garder,
-   les sortir de l'historique, ou les archiver hors dépôt.
+3. **DNS de `philo.page`** : configurer les enregistrements `A` GitHub Pages et `CNAME` `www` → `soloofboom.github.io.` — action du mainteneur.
+4. **Nettoyage avant passage en public** : les dossiers internes (`notes/`, `strategie/`) ont été retirés du dépôt avant l'ouverture publique.
 
 ## 39.4 — Mesures (après `bc22fc4`, sur `main`)
 

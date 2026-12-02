@@ -1,216 +1,102 @@
-# AGENTS.md — vault Philo : point d'entrée
+# AGENTS.md — Contrat unifié pour tout agent IA
 
-> À lire **avant** d'écrire dans le coffre. Ce fichier ne garde que ce qui est **stable** : ce
-> qu'est le dépôt, où lire, comment vérifier, les règles. **L'état et la file se lisent dans
-> [`NOW.md`](./NOW.md)** (60 secondes) puis [`PLAN.md`](./PLAN.md) ; le détail d'une session est
-> dans `PLAN/NN_*.md` (une § = un fichier, jamais dans `PLAN.md`) ; le **journal** des sessions
-> dans [`JOURNAL.md`](./JOURNAL.md) ; le **registre** dans [`TODO.md`](./TODO.md) ; les pièges et
-> la méthode de vérification dans [`VERIFICATION.md`](./VERIFICATION.md).
->
-> Dernière révision : **2026-11-25** — un **piège nouveau** est ajouté (« un avis de faisabilité
-> n'est pas un fait » : vérifier l'accessibilité du primaire avant de retenir des sources
-> secondaires), et l'état de la série S1 est **retiré** de ce fichier (il ne doit jamais porter un
-> décompte : c'est `NOW.md`). Les 24-11 : sortie du journal vers `JOURNAL.md`, passage à la
-> **lecture par section** (`NOW.md` + `PLAN/`, 32 § déplacées inchangées). **Aucun fait de fond
-> modifié.**
+> **À lire avant toute modification du dépôt.** Ce fichier définit le standard unique que **tout
+> agent IA** (Claude, Gemini, Codex, Cursor, OpenCode ou autre) doit appliquer sur ce dépôt public.
+> Pour le protocole détaillé de recherche et de collation : [`VERIFICATION.md`](./VERIFICATION.md).
+> Pour le guide de contribution GitHub : [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 
-## Ce qu'est ce dépôt
+## 1. Nature du dépôt et périmètre d'une PR
 
-Un **vault de connaissance philosophique** (Obsidian, liens inter-fiches `[[ ]]`) : **152 fiches de
-penseur** (143 dans `C_Philosophes/` + 9 dans `F_Auteurs_Contemporains/`), des **fiches d'œuvre**
-une par dossier de `D_Oeuvres/`, des **concepts** un par dossier de `E_Concepts/`, des fiches de
-période, de courant et de discipline. **Cette phrase ne porte volontairement aucun compteur** :
-les chiffres exacts se mesurent (`ls -d D_Oeuvres/*/ | wc -l`, `quality_gate.py`) et se lisent dans
-[`NOW.md`](./NOW.md). Ce n'est pas un projet
-logiciel : les livrables sont des fiches Markdown **reliées entre elles** et **sourcées**.
+**Philo** est un coffre de fiches philosophiques en Markdown (Obsidian + site statique
+[philo.page](https://philo.page)). Les livrables sont des fiches **reliées entre elles**,
+**sourcées** et **vérifiables**.
 
-`INDEX.md` est la table des matières **générée** (`build_index.py`) : ne pas l'éditer à la main.
+**Périmètre strict d'une Pull Request (1 PR = 1 sujet) :**
+- **Autorisé** :
+  - La fiche cible (penseur, œuvre ou concept)
+  - Les liens retour obligatoires dans les fiches liées (bidirectionnalité hub → penseur)
+  - Les sources de collation versionnées dans `.collation/` + [`.collation/SOURCES.json`](./.collation/SOURCES.json) si des citations sont collationnées
+  - [`INDEX.md`](./INDEX.md), **uniquement** régénéré par `python3 scripts/build_index.py` si une fiche est créée (ne jamais l'éditer à la main)
+- **Interdit dans une PR externe** :
+  - Ne jamais modifier `NOW.md`, `PLAN.md`, `TODO.md`, `JOURNAL.md` ni `PLAN/*` (réservés à la maintenance pour éviter les conflits de merge entre PRs)
+  - Ne jamais committer de fichiers d'outils locaux (`.agents/`, `.claude/`, `.cursor/`, `.obsidian/`), de chemins machine (`/Users/...`, `/home/...`) ni de clés/tokens
 
-## Ordre de lecture au démarrage
+## 2. Ordre de lecture au démarrage (contexte minimal)
 
-| # | Fichier | Rôle | À lire quand |
-|---|---|---|---|
-| 1 | [`NOW.md`](./NOW.md) | **État mesuré du jour** : porte, chiffres, file immédiate, dernier lot (~4 Ko) | **toujours, d'abord** |
-| 2 | `AGENTS.md` (ce fichier) | Règles stables, commandes, conventions, pièges | toujours, une fois |
-| 3 | [`PLAN.md`](./PLAN.md) | **File vivante** seule : quoi faire, dans quel ordre, critères de sortie | quand on choisit un lot |
-| 4 | [`PLAN/`](./PLAN/README.md) | Les **34 fichiers de section** (§0 → §33) du plan, un par fichier (blockers clos, sessions, dettes) | **uniquement sur demande nominative** (« relis PLAN/18 ») |
-| 5 | [`JOURNAL.md`](./JOURNAL.md) | Récit des sessions, en tête = la plus récente (chiffres **datés**) | quand on raconte une session |
-| 6 | [`TODO.md`](./TODO.md) | Registre d'avancement, historique détaillé, hashes de commit | pour retrouver un hash |
-| 7 | [`VERIFICATION.md`](./VERIFICATION.md) | Sourcer, chercher en ligne, accessibilité réelle, pièges détaillés | avant d'écrire du factuel |
-| 8 | [`README.md`](./README.md) | Arborescence, conventions de nommage, badges | en cas de doute de structure |
-| — | [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) | Gabarit + taxonomie des quatre relations | à chaque fiche neuve |
-| — | [`C_Philosophes/Platon.md`](./C_Philosophes/Platon.md), [`Aristote.md`](./C_Philosophes/Aristote.md) | Modèles d'une fiche **creusée** | en référence de fait |
+1. `AGENTS.md` (ce fichier)
+2. Le gabarit du type de fiche visé :
+   - Penseur : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) (modèles : [`Platon.md`](./C_Philosophes/Platon.md), [`Aristote.md`](./C_Philosophes/Aristote.md))
+   - Œuvre : [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md) (modèle : [`Parmenide.md`](./D_Oeuvres/Parmenide/Parmenide.md))
+   - Concept : [`E_Concepts/_TEMPLATE.md`](./E_Concepts/_TEMPLATE.md)
+3. [`VERIFICATION.md`](./VERIFICATION.md) avant d'écrire dates, citations ou attributions doctrinales
+4. Pour choisir une cible ou vérifier l'absence de doublon / homonyme : [`INDEX.md`](./INDEX.md), `python3 scripts/rank_philosophes.py --max-lines 100`, ou `https://philo.page/api/needs.json`
 
-**La règle de contexte** : la reprise d'une session coûte **NOW.md + ce fichier + PLAN.md**
-(mesuré 2026-11-25 : **25 Ko**, dont 15 Ko pour ce fichier — s'il grossit, sortir l'état vers
-`NOW.md` au lieu d'ajouter ici). Tout le reste se demande : une section `PLAN/NN_*.md`, une fiche, un `git log`. Ne
-jamais charger le coffre entier ; cibler par `NOW.md`, `INDEX.md` et des mesures ponctuelles.
+## 3. Les 8 règles non négociables
 
-## Commandes utiles
+1. **Ne jamais lier une fiche absente** — vérifier avec `ls` avant d'écrire un lien `[[Dossier/Fiche|Libellé]]`, en respectant la **casse exacte** (sensible sur Linux/CI).
+2. **Bidirectionnalité obligatoire des hubs** — tout lien depuis un hub (`D_Oeuvres/`, `E_Concepts/`, `B_Disciplines/`, périodes `01_..07_/periode.md`) vers une fiche de `C_Philosophes/` exige le lien retour dans la fiche penseur. L'asymétrie **entre penseurs** est voulue.
+3. **Nommage strict** — aucun accent ni espace dans les noms de fichiers et dossiers (`PascalCase` ou `_`). Pour `D_Oeuvres/`, la convention est `<Titre_Court>_<Auteur>/<Titre_Court>_<Auteur>.md` (exceptions consacrées conservées, ex. `Parmenide/`).
+4. **Sourcer ou se taire** — toute fiche créée ou modifiée comporte une section `## Sources` avec au moins **2 URLs HTTPS** vérifiables dont **≥ 1 source autoritaire** (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn, BnF, Wikidata, DOI, PhilPapers). **Wikipedia seule est refusée.**
+5. **Statut explicite de chaque citation** — tout bloc `>` dans `## Citations marquantes` porte :
+   - soit un **locus précis** (`Bekker`, `Stephanus`, `livre/chapitre/§/p./fr.`) et un statut (`attesté` ou `collationné`),
+   - soit une mention d'attribution de seconde main `(attribué, <source>)`,
+   - soit `(paraphrase)`.
+   **Interdits absolus** : inventer une citation, citer une page non ouverte, ou écrire « collationné(e) » sans entrée vérifiée dans `.collation/SOURCES.json`.
+6. **Signaler les divergences sans trancher** — dates disputées, éditions divergentes, formules virales apocryphes (toujours vérifier dans le texte source).
+7. **Zéro fuite personnelle ni secret** — aucun chemin système absolu, aucun token, aucune référence d'infrastructure privée.
+8. **Le disque est la seule preuve** — exécuter la porte de qualité complète avant tout commit ; ne jamais annoncer un chiffre sans l'avoir mesuré.
+
+## 4. Structure obligatoire des fiches (contrôlée en CI sur les PRs)
+
+| Type | Dossier | Sections & éléments obligatoires |
+|---|---|---|
+| **Penseur** | `C_Philosophes/` ou `F_Auteurs_Contemporains/` | `# Nom`, `## Biographie`, `## Œuvres majeures`, `## Idées clés`, `## Citations marquantes`, `## Liens avec d'autres philosophes`, `## Sources`, pied `*Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*` |
+| **Œuvre** | `D_Oeuvres/<Dossier>/` | `# Titre`, ligne `Auteur : [[C_Philosophes/...]]`, `## Contexte et question`, `## Thèse et idées clés`, `## Citations marquantes`, `## Postérité`, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
+| **Concept** | `E_Concepts/<Dossier>/` | `# Titre`, développement structuré, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
+
+- **Maillage minimal** sur toute fiche créée/modifiée : au moins **3 liens internes** `[[...]]` dont au moins **1 hub** (période, discipline, concept ou tradition).
+- **Profondeur** : pilotée par `scripts/depth_metrics.py` selon la centralité. Si un lien ajouté fait franchir un seuil à la fiche cible, la compléter dans le même lot.
+- **Collation** : si vous revendiquez une citation « collationnée », versionnez le texte source dans `.collation/` (via `scripts/collation.py dump` ou texte primaire vérifié), déclarez la fiche dans `.collation/SOURCES.json` et vérifiez `python3 scripts/collation.py check --fiche <chemin>`.
+
+## 5. Boucle de validation obligatoire
+
+Avant de committer et d'ouvrir la PR, exécuter dans l'ordre :
 
 ```bash
-python3 scripts/quality_gate.py                      # PORTE UNIQUE — les 8 garde-fous, code 0/1
-python3 scripts/collation.py check --fiche C_Philosophes/X.md   # citations mot à mot + page
-python3 scripts/verify_links.py                      # liens cassés + fuites wiki/
-python3 scripts/verify_links.py --bidirectional      # retours manquants côté hubs
-python3 scripts/verify_links.py --bidirectional D_Oeuvres   # périmètre restreint
-python3 scripts/build_index.py [--check]             # régénère / vérifie INDEX.md
-python3 scripts/rank_philosophes.py --max-lines 100  # file d'attente (à recouper avec PLAN.md)
-python3 scripts/coverage_authors.py                  # couverture AU SENS STRICT (auteur déclaré)
-python3 scripts/ia_page.py <identIA> <N°fichier> out.png   # une page d'un imprimé, sans télécharger
-wc -l <fiche>                                        # taille d'une fiche
+python3 scripts/build_index.py                         # si une fiche a été créée ou renommée
+python3 scripts/quality_gate.py                        # porte globale (9 contrôles sur tout le coffre)
+python3 scripts/quality_gate.py --changed --check-urls # porte stricte PR (schéma, sources, URLs, citations)
 ```
 
-> **La porte de qualité est le point d'entrée unique depuis le 2026-11-06.** Elle enchaîne
-> `verify_links`, `--bidirectional`, `depth_metrics`, `citation_check`, `artifact_check`,
-> `build_index --check` et un **contrôle de casse des liens**, et sort en code ≠ 0 dès que l'un
-> échoue. Elle est rejouée à **chaque push sur `main` et à chaque PR** par
-> `.github/workflows/quality.yml`. La lancer **avant** de committer, ne pas se contenter des
-> scripts pris isolément.
->
-> ⚠️ **La casse n'est pas décorative** : macOS ne distingue pas la casse des noms de fichiers, donc
-> un lien à la mauvaise casse passe tous les garde-fous locaux et casse le coffre sur Linux (3 cas
-> trouvés par la CI le 2026-11-06, vers `Zenon_de_Kition`).
->
-> ⚠️ **La porte ne vérifie pas la véracité des faits** : un garde-fou mécanique voit un lien cassé,
-> pas une formule inventée ni une localisation fausse. Le contrôle humain reste nécessaire.
+Pour tester une fiche précise sans diff git :
 
-## État actuel
+```bash
+python3 scripts/pr_check.py C_Philosophes/Ma_Fiche.md --check-urls
+```
 
-> **Ne pas dupliquer l'état ici** : depuis le 2026-11-24, l'état mesuré du jour vit dans
-> [`NOW.md`](./NOW.md) (porte, chiffres, file, dernier lot) et la file dans
-> [`PLAN.md`](./PLAN.md). Cette section ne garde que ce qui **ne change pas d'une session à
-> l'autre** — les décisions et les trous assumés. **Un chiffre d'état lu ici est un risque de
-> péremption** (cf. piège « la tête d'un fichier n'est pas un compteur ») : le remesurer.
+Si `site/` a été modifié, exécuter aussi :
 
-- **Décisions acquises** : l'audit des 37 fiches de la fusion `5ce4129` est clos (24 corrigées,
-  13 conformes, [`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.4) ; le
-  « 39 retours manquants » est périmé (0 depuis `6932b84`) ; les fiches sans `## Postérité` sont
-  un **choix assumé** (les mesurer : `grep -L "## Postérité" C_Philosophes/*.md | wc -l`), pas une
-  dette de profondeur ([`PLAN/24`](./PLAN/24_oeuvre_Pragmatism_James.md),
-  règle dans [`PLAN/18_dette_de_fusion.md`](./PLAN/18_dette_de_fusion.md) §18.5.4).
-- **Trous assumés** : `Mises` absent (l'école autrichienne reste un trou structurel) ;
-  *Manufacturing Consent* non traité (texte non libre, débat à expliciter).
-- **Série S1** (œuvres ↔ penseurs) : il **reste une œuvre** à créer — `Parmenide`. Le décompte,
-  la couverture (et son **double sens**, voir `scripts/coverage_authors.py`) se lisent dans
-  [`NOW.md`](./NOW.md), jamais ici.
+```bash
+npm --prefix site run build
+```
 
-## Règles non négociables
+Ne jamais ouvrir ni fusionner une PR tant que la porte est fermée (`code ≠ 0`). Remplir intégralement [`.github/PULL_REQUEST_TEMPLATE.md`](./.github/PULL_REQUEST_TEMPLATE.md).
 
-1. **Ne jamais créer ni lier une fiche qui n'existe pas** — vérifier avec `ls` avant d'écrire un
-   lien ; un lien vers une cible absente casse `verify_links.py`.
-2. **Bidirectionnalité des hubs** : tout `hub → penseur` (concept, discipline, période, œuvre) exige
-   le retour dans la fiche penseur. L'asymétrie **entre penseurs** est voulue : ne pas inventer de
-   réciproque.
-3. **Nommage** : pas d'accents dans les noms de dossiers, `camelCase`/`_`, ordre alphabétique.
-4. **Sourcer ou se taire** : chaque date, citation et attribution a un statut explicite — attesté
-   (référence Bekker/Stephanus/§), rapporté (`(attribué, <source>)`) ou non vérifié. Voir
-   [`VERIFICATION.md`](./VERIFICATION.md).
-5. **Ne pas inventer d'histoire** : une relation d'influence sans source ne s'écrit pas.
-6. **Le disque est la seule preuve** : mesurer (`wc -l`, `verify_links.py`, `[ -e ]`, `git log -1`)
-   avant d'annoncer un résultat.
-7. **Pas de batch de subagents sans accord explicite de Jean-Christophe.**
-8. **Vérifier en ligne quand on ajoute du factuel** : numéros Bekker, chronologies et attributions
-   de citations se contrôlent (Perseus, SEP, Britannica, Wikisource) — cf.
-   [`VERIFICATION.md`](./VERIFICATION.md).
+## 6. Pièges fréquents à éviter (détail : [`VERIFICATION.md`](./VERIFICATION.md))
 
-## Conventions d'une fiche
+- **Casse des liens (macOS ≠ Linux)** : un lien mal cassé passe localement sur macOS mais échoue sur Linux/CI ; la porte vérifie la casse exacte.
+- **Homonymes** : toujours vérifier l'identité (`Melvil Dewey` ≠ `John Dewey`, Lord Spencer ≠ Herbert Spencer).
+- **Citations virales apocryphes** : vérifier le texte primaire avant de citer (« Tout est permis » chez Dostoïevski, le marteau absent de Maslow 1943, etc.).
+- **Wikisource transclus** : `insource:` renvoie 0 sur un chapitre transclus (`<pages …/>`) ; utiliser `srnamespace=104` ou `scripts/collation.py dump` (`action=parse&prop=text`). Un « 0 résultat » n'est jamais une preuve d'absence.
+- **Accès au primaire** : ne jamais supposer qu'un texte primaire est indisponible sans vérifier Internet Archive (`scripts/ia_page.py`), Gallica, Perseus et Wikisource (y compris en langue originale).
+- **Couverture œuvre ↔ penseur** : `coverage_report.py` compte le maillage (incluant les simples mentions) ; `scripts/coverage_authors.py` mesure la couverture au sens strict (auteur déclaré).
 
-- Structure cible et checklist de sortie : `PLAN.md` ; gabarit : `_TEMPLATE.md`.
-- **Seuil de profondeur piloté par le nombre de citations** : `depth_metrics.py` fait foi. Un lien
-  ajouté peut faire franchir un seuil à la fiche **cible** → compléter la cible dans le même lot.
-- Une citation n'est **collationnée** que si la page de l'édition réellement consultée est citée ;
-  un extrait de recherche n'est pas une preuve, une page non ouverte ne se cite pas.
-- **« Collationné » se prouve, il ne s'affirme pas** : la fiche est déclarée dans
-  [`.collation/SOURCES.json`](./.collation/SOURCES.json) avec le texte source versionné, et
-  `scripts/collation.py check-all` doit passer — c'est la 8ᵉ porte de `quality_gate.py`. Une
-  recherche vide n'est **jamais** une preuve d'absence (cf. `VERIFICATION.md`, `insource:` et
-  les textes transclus).
-- Divergences de sources : **signalées, non tranchées** (édition, date, formulation virale).
+---
 
-## Un lot = un commit
+## Note de maintenance (réservée aux mainteneurs du dépôt)
 
-- Un creusement = **un commit**, message en français, avec les chiffres (lignes avant/après,
-  citations, liens) et l'état de `verify_links` ; reporter le hash dans `TODO.md` et mettre à jour
-  la file de `PLAN.md`.
-- Docs : **un seul commit docs** en fin de session, pour éviter les conflits entre tâches
-  parallèles.
-- Historique **linéaire sur `main`** ; pousser après chaque lot (`git push origin main`) ; **ne pas
-  réécrire l'histoire** (pas de `--force`).
-- **Où consigner une session (depuis 2026-11-24)** : **une session = un fichier**
-  `PLAN/NN_<sujet>.md` (NN = numéro d'ordre, jamais réutilisé) — plus jamais une `## N.` ajoutée
-  dans `PLAN.md`, qui ne garde **que la file vivante** (~8 Ko max). Puis : `NOW.md` à jour avec
-  les chiffres **remesurés après la fusion**, `TODO.md` pour le registre et le hash,
-  `JOURNAL.md` (en tête) pour le récit. `AGENTS.md` ne s'édite que si une **règle**, une
-  **convention** ou un **trou assumé** change — jamais pour l'état du jour, jamais pour un bloc
-  de reprise.
-- **Dater une page d'état par le dernier commit de *contenu*** (précisé 2026-11-25) : si
-  `NOW.md` se datait du sommet de `main`, chaque commit docs périmerait la page chargée de le
-  consigner — régression sans fin. `NOW.md` indique donc le commit de contenu mesuré et **nomme**
-  les commits docs postérieurs qui ne changent aucun compteur.
-- **Deux sessions le même jour** : les deux fichiers `PLAN/NN_*.md` coexistent ; au rebasage,
-  celui qui arrive second **ne re-numérote pas** l'autre — il prend le numéro suivant. Consigner
-  la collision dans la section, pas dans un commit de docs.
-
-## Cadence de batches (depuis 2026-09-20)
-
-L'orchestration tourne en **batches** plutôt qu'en continu : un **worktree jetable**
-(branche `feat/auto-YYYYMMDD-<hash>`) + **N workers en parallèle** (typiquement 5), un par fiche.
-
-- **Worker strictement hors périmètre** : ne modifie **que** sa fiche cible ; ne touche **jamais**
-  `TODO.md`/`PLAN.md`/les hubs ; ne crée aucune fiche. Il lit sa cible, `_TEMPLATE.md` et le
-  protocole de `PLAN.md`, puis passe `verify_links.py` (global et sur sa fiche).
-- **L'orchestrateur** fait le commit docs de consolidation, puis ferme le worktree
-  (`git worktree remove`) et, une fois la branche fusionnée, la supprime (`git branch -d`) — la
-  trace reste dans l'historique. **Ne pas l'avancer sur `main`** (`git branch -f`).
-- Le plan de contenu d'un worker peut être corrompu : **rien n'est retenu sans confirmation en
-  ligne**, et l'orchestrateur recontrôle lui-même 2-3 loci dans le texte primaire avant de commiter.
-- Limite connue : un worker qui rate son commit laisse un trou ; les retours bidirectionnels sont
-  parfois posés dans un commit de cleanup ultérieur.
-
-## Pièges connus (détail : [`VERIFICATION.md`](./VERIFICATION.md))
-
-- **Fiche annoncée creusée sur un compteur faux** → remesurer (`wc -l`, `git log -1`).
-- Le filtre « déjà creusé ? » (`## Postérité` + ≥ 12 idées) donne des **faux positifs** : des fiches
-  creusées puis compactées réapparaissent en tête du classement. Croiser avec `PLAN.md` et git.
-- **Faux positifs de couverture** : une fiche d'œuvre qui *mentionne* un penseur impose une
-  réciproque (garde-fou `--bidirectional`) **et le fait compter comme « ayant une œuvre »** par
-  `coverage_report.py`. Le compteur de la porte est donc un compteur de **maillage**, pas
-  d'œuvres fichées : mesuré le 2026-11-25, **97/168 liés** mais seulement **85/168 (50 %)** dont
-  l'œuvre est **déclarée auteur** — 12 penseurs sont comptés sur simple mention. **Lancer
-  `scripts/coverage_authors.py` avant d'annoncer une couverture**, et ne jamais écrire un chiffre
-  de « faux positifs » sans l'avoir mesuré (les docs portaient « 3 », qui n'était que le solde de
-  la fiche Bruno).
-- **Une fusion peut défaire un fact-check** : réinjecter d'anciennes sections réintroduit des
-  affirmations retirées, et le pied `Fact-check` reste en place ; une telle date n'est pas une
-  garantie.
-- **Transcription non proofread** (Wikisource niveau 1) : collationner sur l'**imprimé** (image) ;
-  pagination établie par `pagelist` + `scandata.xml` + folio transcrit, jamais par calcul quand le
-  folio manque ; les charnières de page se signalent.
-- **Référence virale fausse** : « chapitre » confondu avec « section », citation détachée de son
-  contexte et reponctuée (elle change alors de statut). Collationner et consigner la divergence.
-- **Artefacts de traduction automatique** non détectés par `artifact_check` : relire les corps
-  suspects (`Tabula_Rasa` en portait).
-- **Homonymes** : vérifier avant de lier (`Melvil` Dewey ≠ `John` Dewey ; « Spencer » dans Darwin
-  désigne Lord Spencer).
-- **Un chiffre lu dans un doc n'est pas un fait** : le remesurer (règle 6).
-- **Un avis de faisabilité n'est pas un fait non plus** (2026-11-25). La file marquait Schelling et
-  Parménide « sources secondaires assumées, primaire non librement collationnable » : pour
-  **Schelling c'était faux** — l'originale de 1800 est numérisée page à page, domaine public
-  (Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, 516 p., CC-PD-M, pages accessibles par requêtes
-  `Range`). **Avant de retenir le secondaire pour une œuvre**, chercher l'**originale** sur
-  Internet Archive (`advancedsearch.php` + `metadata`), y compris en langue source ; consigner le
-  résultat de la recherche, positif ou négatif.
-- **La tête d'un fichier n'est pas un compteur** : la ligne « Dernière révision » d'un doc ne
-  garantit pas que le bas du fichier soit à jour. Après une **journée à deux sessions
-  concurrentes** (le 24-11 : Bodin sur `origin`, docs en local), tout bloc « État actuel » est
-  **périmé par construction** : le remesurer sur l'arbre fusionné (`quality_gate.py`,
-  `coverage_report.py`, `wc -l`) et corriger le chiffre **après** la résolution du conflit, pas
-  avant. Même piège que le compteur de lignes lu dans un doc, mais sur les compteurs globaux.
-
-## Note d'environnement
-
-`.agents/`, `.claude/`, `.copilot/`, `.obsidian/`, `.opencode/` sont **hors dépôt** (`.gitignore`) :
-des outils peuvent y vivre (dont le skill `philo-verify`), mais ils ne sont pas versionnés — les
-documents ci-dessus sont autoportants. `copilot/` et `.copilot/` sont hors contenu (ignorés des
-scripts).
+Après fusion d'un lot sur `main`, le mainteneur met à jour l'état de pilotage :
+- [`NOW.md`](./NOW.md) (chiffres remesurés sur disque après fusion, datés du dernier commit de contenu)
+- [`PLAN.md`](./PLAN.md) (file vivante seule, ≤ 8 Ko ; les récits détaillés vont dans `PLAN/NN_<sujet>.md`)
+- [`JOURNAL.md`](./JOURNAL.md) (récit en tête) et [`TODO.md`](./TODO.md) (dernier bloc uniquement)
+- Ne jamais réécrire l'historique de `main` (`--force` interdit) ; garder un historique linéaire propre.
