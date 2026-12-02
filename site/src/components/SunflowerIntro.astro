@@ -30,7 +30,7 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
     <div class="intro-veil" id="intro-veil" aria-hidden="true"></div>
 
     <!-- Beat 1 : Titre zen posé dans le ciel aquarelle -->
-    <div class="intro-beat intro-beat-1" id="intro-beat-1">
+    <div class="intro-beat intro-beat-1 interactive" id="intro-beat-1">
       <span class="intro-emblem">
         <span class="intro-phi" aria-hidden="true">φ</span>
         <span>philo.page</span>
@@ -48,6 +48,19 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
         <span class="cue-line" aria-hidden="true">
           <span class="cue-dot"></span>
         </span>
+      </button>
+
+      <button
+        type="button"
+        class="intro-search-trigger"
+        id="intro-search-trigger"
+        aria-label="Rechercher dans le corpus (Cmd + K)"
+      >
+        <span class="intro-search-left">
+          <span class="intro-search-icon" aria-hidden="true">⌕</span>
+          <span class="intro-search-placeholder">Rechercher un penseur, une œuvre, un concept…</span>
+        </span>
+        <kbd class="intro-search-kbd">Cmd + K</kbd>
       </button>
     </div>
 
@@ -136,7 +149,7 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
 <style>
   .intro-stage {
     position: relative;
-    height: 310vh;
+    height: 235vh;
     width: 100%;
     z-index: 5;
   }
@@ -233,7 +246,7 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
   /* Posé naturellement dans le ciel parchemin ouvert des premières secondes */
   .intro-beat-1 {
     justify-content: flex-start;
-    padding-top: clamp(5.4rem, 11.5vh, 8.8rem);
+    padding-top: clamp(4.8rem, 10vh, 8.2rem);
     text-align: center;
     pointer-events: none;
   }
@@ -311,18 +324,128 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
   }
 
   .intro-scroll-cue {
-    margin-top: clamp(1.4rem, 3.6vh, 2.5rem);
+    margin-top: clamp(1.25rem, 3.2vh, 2.2rem);
     display: inline-flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.45rem;
     background: transparent;
     border: none;
     padding: 0.25rem 0.5rem;
     color: #5a4227;
-    pointer-events: auto;
+    pointer-events: none;
     cursor: pointer;
     font: inherit;
+  }
+
+  .intro-beat-1.interactive .intro-scroll-cue,
+  .intro-beat-1.interactive .intro-search-trigger {
+    pointer-events: auto;
+  }
+
+  /* Recherche translucide posée dans l'espace lumineux sous l'invitation au scroll */
+  .intro-search-trigger {
+    margin-top: clamp(1.2rem, 4.2vh, 2.8rem);
+    width: min(100%, 450px);
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.72rem 0.85rem 0.72rem 1.15rem;
+    border-radius: 999px;
+    background: rgba(252, 249, 241, 0.48);
+    border: 1px solid rgba(124, 45, 18, 0.16);
+    backdrop-filter: blur(12px) saturate(1.1);
+    -webkit-backdrop-filter: blur(12px) saturate(1.1);
+    box-shadow: 0 8px 28px rgba(72, 46, 16, 0.07);
+    color: #463523;
+    font: inherit;
+    cursor: pointer;
+    pointer-events: none;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+  }
+
+  .intro-search-trigger:hover,
+  .intro-search-trigger:focus-visible {
+    background: rgba(252, 249, 241, 0.74);
+    border-color: rgba(124, 45, 18, 0.34);
+    transform: translateY(-1px);
+    box-shadow: 0 12px 32px rgba(72, 46, 16, 0.12);
+    outline: none;
+  }
+
+  .intro-search-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.58rem;
+    min-width: 0;
+  }
+
+  .intro-search-icon {
+    font-size: 1rem;
+    line-height: 1;
+    color: rgba(90, 66, 39, 0.65);
+    flex-shrink: 0;
+  }
+
+  .intro-search-placeholder {
+    font-size: 0.9rem;
+    color: rgba(70, 53, 35, 0.74);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .intro-search-kbd {
+    font-family: var(--font-mono);
+    font-size: 0.73rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: rgba(124, 45, 18, 0.06);
+    border: 1px solid rgba(124, 45, 18, 0.12);
+    color: rgba(90, 66, 39, 0.54);
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .intro-search-trigger:hover .intro-search-kbd {
+    color: rgba(90, 66, 39, 0.78);
+    border-color: rgba(124, 45, 18, 0.22);
+  }
+
+  :global([data-theme='dark']) .intro-search-trigger {
+    background: rgba(24, 21, 18, 0.52);
+    border-color: rgba(232, 171, 63, 0.22);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.34);
+    color: #e6dac8;
+  }
+
+  :global([data-theme='dark']) .intro-search-trigger:hover,
+  :global([data-theme='dark']) .intro-search-trigger:focus-visible {
+    background: rgba(28, 24, 20, 0.76);
+    border-color: rgba(232, 171, 63, 0.42);
+  }
+
+  :global([data-theme='dark']) .intro-search-icon {
+    color: rgba(230, 218, 200, 0.62);
+  }
+
+  :global([data-theme='dark']) .intro-search-placeholder {
+    color: rgba(221, 210, 195, 0.72);
+  }
+
+  :global([data-theme='dark']) .intro-search-kbd {
+    background: rgba(255, 240, 210, 0.06);
+    border-color: rgba(232, 171, 63, 0.16);
+    color: rgba(230, 218, 200, 0.5);
+  }
+
+  :global([data-theme='dark']) .intro-search-trigger:hover .intro-search-kbd {
+    color: rgba(230, 218, 200, 0.78);
+    border-color: rgba(232, 171, 63, 0.3);
   }
 
   :global([data-theme='dark']) .intro-scroll-cue {
@@ -683,6 +806,7 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
     const goLandingBtn = document.getElementById('intro-go-landing');
     const startTourBtn = document.getElementById('intro-start-tour');
     const scrollCue = document.getElementById('intro-scroll-cue');
+    const searchTrigger = document.getElementById('intro-search-trigger');
     const headerEl = document.querySelector('.site-header');
 
     if (!stage || !video) return;
@@ -740,7 +864,7 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
       }
       videoReady = true;
       video.pause();
-      applyVideoTime(clamp(smoothProgress / 0.86, 0, 1) * videoDuration);
+      applyVideoTime(clamp(smoothProgress / 0.84, 0, 1) * videoDuration);
     }
 
     if (video.readyState >= 1) {
@@ -759,7 +883,7 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
         playAttempt
           .then(() => {
             video.pause();
-            applyVideoTime(clamp(smoothProgress / 0.86, 0, 1) * videoDuration);
+            applyVideoTime(clamp(smoothProgress / 0.84, 0, 1) * videoDuration);
           })
           .catch(() => {});
       }
@@ -771,43 +895,44 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
     let isVisible = true;
 
     function updateScene(p) {
-      // Header translucide au sommet sur le ciel aquarelle, opaque dès la fin de l'intro
+      // Header translucide au sommet sur le ciel aquarelle, opaque dès la transition vers l'accueil
       if (headerEl) {
         if (p < 0.78) headerEl.classList.add('header-over-intro');
         else headerEl.classList.remove('header-over-intro');
       }
 
-      // Scrub fluide de la vidéo sur 0 → 86 % du scroll (descente complète des 5 secondes)
-      const videoFrac = clamp(p / 0.86, 0, 1);
+      // Scrub fluide de la vidéo sur 0 → 84 % du scroll (descente complète des 5 secondes)
+      const videoFrac = clamp(p / 0.84, 0, 1);
       applyVideoTime(videoFrac * videoDuration);
 
       // Très léger zoom cinématographique en fin de descente
       if (mediaWrap && !reducedMotion) {
-        const scale = 1 + smoothstep(0.62, 1, p) * 0.055;
+        const scale = 1 + smoothstep(0.58, 0.96, p) * 0.055;
         mediaWrap.style.transform = `scale(${scale.toFixed(4)})`;
       }
 
       // Léger voile d'ambiance quand la carte de bienvenue apparaît au cœur des fleurs
       if (scrim) {
-        const scrimAlpha = smoothstep(0.32, 0.52, p) * (1 - smoothstep(0.8, 0.96, p));
+        const scrimAlpha = smoothstep(0.26, 0.44, p) * (1 - smoothstep(0.72, 0.88, p));
         scrim.style.opacity = scrimAlpha.toFixed(3);
       }
 
-      // Beat 1 : titre dans le ciel (0 → 0.25)
+      // Beat 1 : titre dans le ciel + recherche translucide (0 → 0.24)
       if (beat1) {
-        const b1Out = smoothstep(0.05, 0.26, p);
+        const b1Out = smoothstep(0.04, 0.24, p);
         const b1Opacity = 1 - b1Out;
         beat1.style.opacity = b1Opacity.toFixed(3);
         beat1.style.transform = `translate3d(0, ${(-b1Out * 38).toFixed(1)}px, 0)`;
+        beat1.classList.toggle('interactive', b1Opacity > 0.35);
         beat1.style.visibility = b1Opacity < 0.01 ? 'hidden' : 'visible';
       }
 
-      // Beat 2 : carte bienvenue & 4 fonctions au cœur des tournesols (0.36 → 0.80)
+      // Beat 2 : carte bienvenue & 4 fonctions au cœur des tournesols (0.28 → 0.86)
       if (beat2) {
-        const b2In = smoothstep(0.34, 0.49, p);
-        const b2Out = smoothstep(0.75, 0.9, p);
+        const b2In = smoothstep(0.28, 0.44, p);
+        const b2Out = smoothstep(0.7, 0.86, p);
         const b2Opacity = b2In * (1 - b2Out);
-        const dy = (1 - b2In) * 30 - b2Out * 26;
+        const dy = (1 - b2In) * 30 - b2Out * 28;
         beat2.style.opacity = b2Opacity.toFixed(3);
         beat2.style.transform = `translate3d(0, ${dy.toFixed(1)}px, 0)`;
         const interactive = b2Opacity > 0.35;
@@ -818,19 +943,19 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
 
       // Voile final fondu sur --bg (parchemin ou mode nuit)
       if (veil) {
-        veil.style.opacity = smoothstep(0.78, 0.985, p).toFixed(3);
+        veil.style.opacity = smoothstep(0.72, 0.93, p).toFixed(3);
       }
 
-      // Micro-HUD
+      // Micro-HUD (disparaît proprement avant l'arrivée du contenu)
       if (hud) {
-        const hudFade = 1 - smoothstep(0.86, 0.98, p);
+        const hudFade = 1 - smoothstep(0.74, 0.87, p);
         hud.style.opacity = hudFade.toFixed(3);
         if (skipBtn) {
           skipBtn.style.pointerEvents = hudFade > 0.15 ? 'auto' : 'none';
         }
       }
 
-      const activeStep = p < 0.30 ? 0 : p < 0.78 ? 1 : 2;
+      const activeStep = p < 0.26 ? 0 : p < 0.72 ? 1 : 2;
       progSteps.forEach((el, idx) => {
         el.classList.toggle('active', idx === activeStep);
       });
@@ -880,8 +1005,14 @@ const { totalEntries, totalLinks, philosophersCount, worksCount } = Astro.props;
     goLandingBtn?.addEventListener('click', () => scrollToLanding());
 
     scrollCue?.addEventListener('click', () => {
-      const midTarget = stage.offsetTop + (stage.offsetHeight - window.innerHeight) * 0.58;
+      const midTarget = stage.offsetTop + (stage.offsetHeight - window.innerHeight) * 0.56;
       window.scrollTo({ top: midTarget, behavior: reducedMotion ? 'auto' : 'smooth' });
+    });
+
+    searchTrigger?.addEventListener('click', () => {
+      if (window.__openPhiloSearch) {
+        window.__openPhiloSearch('');
+      }
     });
 
     startTourBtn?.addEventListener('click', () => {

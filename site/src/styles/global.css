@@ -111,8 +111,26 @@ body.has-intro .site-header.header-over-intro {
 }
 
 body.has-intro #landing {
-  scroll-margin-top: 3.8rem;
-  padding-top: 4.5rem;
+  position: relative;
+  z-index: 8;
+  margin-top: -36vh;
+  padding-top: 2.2rem;
+  scroll-margin-top: 3.6rem;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    color-mix(in srgb, var(--bg) 82%, transparent) 10vh,
+    var(--bg) 20vh,
+    var(--bg) 100%
+  );
+}
+
+body.has-intro #landing .container {
+  padding-top: 1.25rem;
+}
+
+body.has-intro #landing .hero {
+  margin-top: 0.75rem;
 }
 
 .hero-quick-actions {
@@ -928,13 +946,39 @@ a.pill:hover {
   display: block;
   padding: 0.65rem 0.85rem;
   border-radius: 8px;
+  border: 1px solid transparent;
   color: var(--text);
   text-decoration: none !important;
+  transition: background 0.12s ease, border-color 0.12s ease;
 }
 
 .search-item:hover,
-.search-item:focus {
+.search-item:focus,
+.search-item.active {
   background: var(--bg-subtle);
+  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
+}
+
+.search-item.active .search-item-title {
+  color: var(--accent);
+}
+
+.search-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.5rem 1rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg-subtle);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.search-footer > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
 }
 
 .search-item-top {

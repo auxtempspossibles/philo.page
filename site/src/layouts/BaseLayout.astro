@@ -109,13 +109,22 @@ const {
             id="search-modal-input"
             placeholder="Chercher un penseur, une œuvre, un concept…"
             autocomplete="off"
+            role="combobox"
+            aria-expanded="true"
+            aria-controls="search-results"
+            aria-autocomplete="list"
           />
           <span class="kbd">ESC</span>
         </div>
-        <div class="search-results" id="search-results">
+        <div class="search-results" id="search-results" role="listbox" aria-label="Résultats de recherche">
           <p style="padding: 1rem; color: var(--text-muted); margin: 0; font-size: 0.9rem;">
             Tapez un nom ou une notion (ex. Platon, Kant, Justice, Schelling…).
           </p>
+        </div>
+        <div class="search-footer" aria-hidden="true">
+          <span><span class="kbd">↑</span> <span class="kbd">↓</span> naviguer</span>
+          <span><span class="kbd">↵</span> ouvrir</span>
+          <span><span class="kbd">ESC</span> fermer</span>
         </div>
       </div>
     </div>
@@ -139,6 +148,35 @@ const {
         const input = document.getElementById('search-modal-input');
         const resultsEl = document.getElementById('search-results');
         let indexCache = null;
+        let activeIndex = -1;
+        let renderSeq = 0;
+
+        function getResultItems() {
+          return resultsEl ? Array.from(resultsEl.querySelectorAll('.search-item')) : [];
+        }
+
+        function setActiveIndex(nextIndex, shouldScroll) {
+          const items = getResultItems();
+          if (items.length === 0) {
+            activeIndex = -1;
+            input?.removeAttribute('aria-activedescendant');
+            return;
+          }
+          const len = items.length;
+          activeIndex = ((nextIndex % len) + len) % len;
+          items.forEach((el, idx) => {
+            const isActive = idx === activeIndex;
+            el.classList.toggle('active', isActive);
+            el.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          });
+          const activeEl = items[activeIndex];
+          if (activeEl) {
+            input?.setAttribute('aria-activedescendant', activeEl.id);
+            if (shouldScroll) {
+              activeEl.scrollIntoView({ block: 'nearest' });
+            }
+          }
+        }
 
         function normalize(str) {
           return (str || '')
@@ -163,9 +201,13 @@ const {
         }
 
         async function renderResults(query) {
+          const seq = ++renderSeq;
           const items = await loadIndex();
+          if (seq !== renderSeq) return;
           const q = normalize(query.trim());
           if (!q) {
+            activeIndex = -1;
+            input?.removeAttribute('aria-activedescendant');
             resultsEl.innerHTML =
               '<p style="padding: 1rem; color: var(--text-muted); margin: 0; font-size: 0.9rem;">Tapez un nom ou une notion (ex. Platon, Kant, Justice, Schelling…).</p>';
             return;
@@ -196,6 +238,8 @@ const {
           const top = scored.slice(0, 18);
 
           if (top.length === 0) {
+            activeIndex = -1;
+            input?.removeAttribute('aria-activedescendant');
             resultsEl.innerHTML =
               '<p style="padding: 1rem; color: var(--text-muted); margin: 0; font-size: 0.9rem;">Aucun résultat trouvé.</p>';
             return;
@@ -203,8 +247,8 @@ const {
 
           resultsEl.innerHTML = top
             .map(
-              ({ item }) => `
-              <a class="search-item" href="${item.url}">
+              ({ item }, idx) => `
+              <a class="search-item" id="search-option-${idx}" role="option" aria-selected="false" data-idx="${idx}" href="${item.url}">
                 <div class="search-item-top">
                   <span class="search-item-title">${escapeHtml(item.title)}</span>
                   <span class="pill">${escapeHtml(item.categoryLabel)}</span>
@@ -213,6 +257,8 @@ const {
               </a>`
             )
             .join('');
+          resultsEl.scrollTop = 0;
+          setActiveIndex(0, false);
         }
 
         function openModal(initialQuery) {
@@ -237,13 +283,50 @@ const {
         });
         input?.addEventListener('input', (e) => renderResults(e.target.value));
 
+        resultsEl?.addEventListener('mousemove', (e) => {
+          const itemEl = e.target.closest('.search-item');
+          if (!itemEl) return;
+          const idx = Number(itemEl.getAttribute('data-idx'));
+          if (Number.isInteger(idx) && idx !== activeIndex) {
+            setActiveIndex(idx, false);
+          }
+        });
+
         document.addEventListener('keydown', (e) => {
           if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
             e.preventDefault();
             if (modal?.classList.contains('open')) closeModal();
             else openModal();
-          } else if (e.key === 'Escape') {
+            return;
+          }
+
+          if (!modal?.classList.contains('open')) return;
+
+          if (e.key === 'Escape') {
+            e.preventDefault();
             closeModal();
+          } else if (e.key === 'ArrowDown') {
+            const items = getResultItems();
+            if (items.length === 0) return;
+            e.preventDefault();
+            setActiveIndex(activeIndex < 0 ? 0 : activeIndex + 1, true);
+          } else if (e.key === 'ArrowUp') {
+            const items = getResultItems();
+            if (items.length === 0) return;
+            e.preventDefault();
+            setActiveIndex(activeIndex < 0 ? items.length - 1 : activeIndex - 1, true);
+          } else if (e.key === 'Enter') {
+            const items = getResultItems();
+            const target = items[activeIndex >= 0 ? activeIndex : 0];
+            if (!target) return;
+            e.preventDefault();
+            const href = target.getAttribute('href');
+            if (!href) return;
+            if (e.metaKey || e.ctrlKey) {
+              window.open(href, '_blank', 'noopener');
+            } else {
+              window.location.href = href;
+            }
           }
         });
 
