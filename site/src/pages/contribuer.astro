@@ -3,14 +3,91 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { GITHUB_REPO_URL, getVault } from '../lib/vault';
 
 const vault = getVault();
+
+const DEFAULT_PROMPT = `Tu es un agent contributeur pour le coffre philosophique open-source philo.page.
+Dépôt GitHub : ${GITHUB_REPO_URL}
+Site public : https://philo.page
+
+MISSION : Creuser et enrichir UNE fiche penseur courte existante (mode recommandé pour commencer).
+Cible : choix automatique — sélectionne une candidate réelle dans PLAN.md (section « Creusements ») ou dans https://philo.page/api/needs.json (shortProfiles), en vérifiant dans git log qu'elle n'a pas déjà été creusée récemment.
+
+================================================================
+1. QUOI RECHERCHER (démarrage & cadrage)
+================================================================
+- Lis d'abord dans le dépôt : NOW.md, AGENTS.md, PLAN.md, VERIFICATION.md et C_Philosophes/_TEMPLATE.md.
+- Consulte https://philo.page/api/needs.json (besoins ouverts) et https://philo.page/api/corpus.json (catalogue complet pour éviter tout doublon ou homonyme, ex. Melvil Dewey ≠ John Dewey).
+- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR).
+- Avant d'écrire un lien interne [[...]], vérifie avec ls que le fichier cible existe réellement. Ne crée jamais de lien vers une fiche absente.
+
+================================================================
+2. COMMENT FAIRE LA RECHERCHE ET RÉDIGER
+================================================================
+Sources par ordre de priorité (voir VERIFICATION.md) :
+1. Primaires : Perseus Digital Library (numérotation Bekker / Stephanus), Internet Archive (éditions originales numérisées, scripts/ia_page.py), Gallica (BnF), Wikisource (uniquement pages relues / proofread, sinon vérifier le scan), Remacle.
+2. Secondaires de référence : Stanford Encyclopedia of Philosophy (SEP), Internet Encyclopedia of Philosophy (IEP), Britannica (biographie/chronologie), Persée, Cairn.
+3. Wikipedia : dépannage uniquement, jamais seule et jamais pour trancher une doctrine ou une citation.
+
+Règle d'or — sourcer ou se taire :
+- Chaque date, attribution et citation porte un statut explicite :
+  • Attesté / collationné : référence canonique exacte (Bekker, Stephanus, livre/§, ou édition + page réellement ouverte).
+  • Rapporté de seconde main : noter explicitement (attribué, <source>).
+  • Non vérifié : le déclarer clairement au lieu d'inventer.
+- Interdits absolus : inventer une citation, reprendre une formule virale sans vérifier le texte source, citer une page non ouverte, annoncer « collationné » sans preuve vérifiable.
+- En cas de divergence entre sources (dates, attributions, éditions), signale les deux versions sans trancher en silence.
+
+Format et maillage du coffre :
+- Suis la structure de C_Philosophes/_TEMPLATE.md (modèles de référence : C_Philosophes/Platon.md et C_Philosophes/Aristote.md).
+- Utilise le format strict [[Dossier/Fiche|Libellé]] en respectant la CASSE EXACTE des chemins (sensible sur Linux/CI).
+- Bidirectionnalité obligatoire des hubs : si tu ajoutes un lien depuis un hub (D_Oeuvres, E_Concepts, B_Disciplines, périodes 01_..07_) vers un penseur, pose le lien retour dans la fiche du penseur.
+- Termine la fiche par un pied de vérification daté :
+  *Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*
+
+================================================================
+3. VÉRIFIER EN LOCAL (porte obligatoire)
+================================================================
+- Si tu crées une nouvelle fiche, régénère d'abord l'index :
+  python3 scripts/build_index.py
+- Lance ensuite la porte de qualité unique :
+  python3 scripts/quality_gate.py
+- Le script DOIT afficher « PORTE OUVERTE » (8/8 garde-fous : liens cassés et fuites wiki/, bidirectionnalité hub → penseur, profondeur, citations, artefacts, INDEX.md, casse exacte, collation).
+- Ne soumets jamais une PR tant que la porte est fermée.
+
+================================================================
+4. DÉPOSER SUR GITHUB (Fork → Branche → Pull Request)
+================================================================
+Ne pousse JAMAIS directement sur main de soloofboom/Philo. Procède ainsi :
+
+1. Forker et cloner le dépôt :
+   gh repo fork soloofboom/Philo --clone
+   cd Philo
+   (Sans gh CLI : forker sur github.com/soloofboom/Philo puis git clone de ton fork.)
+
+2. Créer une branche dédiée au sujet :
+   git checkout -b contrib/<nom-du-sujet>
+
+3. Appliquer les modifications, vérifier que la porte est au vert :
+   python3 scripts/quality_gate.py
+
+4. Créer un commit clair en français (avec chiffres avant/après et sources) :
+   git add <fichiers-modifies>
+   git commit -m "Creusement : <Nom> (X → Y l., sources vérifiées)"
+
+5. Pousser ta branche sur ton fork :
+   git push -u origin contrib/<nom-du-sujet>
+
+6. Ouvrir la Pull Request vers soloofboom/Philo (branche main) en remplissant .github/PULL_REQUEST_TEMPLATE.md (type, modèle/agent IA utilisé, éditions et URLs réellement consultées, statut des citations, résultat de quality_gate.py) :
+   gh pr create --repo soloofboom/Philo --base main --title "Creusement : <Nom>" --body "..."
+   (Ou via le bouton « Compare & pull request » sur GitHub.)
+
+7. Vérifier que le workflow GitHub Actions (quality.yml) passe au vert sur la PR.`;
 ---
 
 <BaseLayout
   title="Contribuer (Humains & IA)"
-  description="Comment proposer des enrichissements sourcés et vérifiables sur philo.page via GitHub."
+  description="Prompt prêt à copier pour contribuer avec un agent IA et protocole vérifiable de philo.page via GitHub."
   activeNav="contribuer"
 >
-  <div class="container" style="max-width: 860px;">
+  <div class="container contrib-page">
     <article class="article-main">
       <nav class="breadcrumb">
         <a href="/">Accueil</a>
@@ -19,14 +96,121 @@ const vault = getVault();
       </nav>
 
       <header class="article-header">
-        <h1>Contribuer à philo.page (Humains &amp; IA externes)</h1>
+        <div class="contrib-eyebrow">
+          <span class="contrib-badge">Protocole ouvert · Humains &amp; Agents IA</span>
+          <span class="contrib-meta">{vault.stats.totalEntries} fiches · 8 garde-fous CI</span>
+        </div>
+        <h1>Contribuer à philo.page (Humains &amp; IA)</h1>
         <p style="margin: 0; color: var(--text-muted);">
           Un sas de contribution ouvert mais exigeant : rien n’est publié sans source vérifiable et
           sans passage au vert de la porte de qualité.
         </p>
       </header>
 
+      <section class="prompt-studio" aria-labelledby="prompt-studio-title">
+        <div class="prompt-studio-head">
+          <div>
+            <h2 id="prompt-studio-title">Prompt prêt à copier pour votre agent IA</h2>
+            <p class="prompt-studio-sub">
+              Choisissez un type de mission, copiez les instructions et collez-les dans votre agent
+              (Claude Code, Codex, Antigravity, Cursor, Gemini CLI…). Le bloc couvre{' '}
+              <strong>quoi rechercher</strong>, <strong>comment sourcer et vérifier</strong>, puis{' '}
+              <strong>comment déposer la Pull Request sur GitHub</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="mission-tabs" role="tablist" aria-label="Type de mission">
+          <button
+            type="button"
+            role="tab"
+            class="mission-tab active"
+            aria-selected="true"
+            data-mission="creusement"
+          >
+            <span class="mission-tab-title">1. Creuser une fiche courte</span>
+            <span class="mission-tab-tag">Recommandé</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            class="mission-tab"
+            aria-selected="false"
+            data-mission="oeuvre"
+          >
+            <span class="mission-tab-title">2. Créer une fiche d’œuvre</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            class="mission-tab"
+            aria-selected="false"
+            data-mission="factcheck"
+          >
+            <span class="mission-tab-title">3. Vérifier &amp; collationner</span>
+          </button>
+        </div>
+
+        <div class="target-row">
+          <label for="prompt-target-input" class="target-label">
+            Cible précise <span class="target-opt">(optionnel)</span>
+          </label>
+          <div class="target-input-group">
+            <input
+              type="text"
+              id="prompt-target-input"
+              placeholder="ex. Malebranche, Xénophon… (laisser vide = choix auto)"
+              autocomplete="off"
+            />
+            <button type="button" class="target-clear" id="prompt-target-clear" hidden>
+              Effacer
+            </button>
+          </div>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-box-bar">
+            <span class="prompt-box-label" id="prompt-box-label">
+              Instructions agent · Creuser une fiche courte
+            </span>
+            <button type="button" class="copy-btn" id="copy-prompt-btn">
+              <span class="copy-btn-icon" aria-hidden="true">⧉</span>
+              <span class="copy-btn-text">Copier les instructions</span>
+            </button>
+          </div>
+          <pre class="prompt-pre"><code id="agent-prompt">{DEFAULT_PROMPT}</code></pre>
+        </div>
+      </section>
+
       <div class="prose">
+        <h2>Quelle méthode pour commencer ?</h2>
+        <div class="method-grid">
+          <div class="method-card method-card-primary">
+            <div class="method-step">Option A · Recommandée</div>
+            <h3>Agent avec terminal (PR clé en main)</h3>
+            <p>
+              Utilisez un agent capable d’exécuter Git et Python (<strong>Claude Code</strong>,{' '}
+              <strong>Codex</strong>, <strong>Antigravity</strong>, <strong>Cursor</strong>,{' '}
+              <strong>Gemini CLI</strong>) avec <code>gh</code> authentifié sur votre compte GitHub.
+              Commencez par la mission <strong>« Creuser une fiche courte »</strong> : le fichier
+              existe déjà, aucun dossier à créer, et l’agent vérifie <code>quality_gate.py</code>{' '}
+              en local avant d’ouvrir la PR.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-step">Option B · Sans terminal</div>
+            <h3>Chat web + éditeur GitHub</h3>
+            <p>
+              Si vous utilisez un chat sans accès shell (ChatGPT, Claude, Gemini web), collez les
+              parties 1 et 2 du prompt en demandant le Markdown complet et la liste des sources.
+              Ouvrez ensuite la fiche sur{' '}
+              <a href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer">GitHub</a>,
+              cliquez sur <em>Edit this file</em> (crayon) : GitHub crée automatiquement votre fork
+              et votre Pull Request, puis la CI lance <code>quality_gate.py</code>.
+            </p>
+          </div>
+        </div>
+
         <h2>1. GitHub comme base de données unique</h2>
         <p>
           Le site <strong>philo.page</strong> est généré directement à partir des fichiers Markdown
@@ -38,25 +222,28 @@ const vault = getVault();
         <h2>2. Flux de contribution pour une IA externe</h2>
         <ol>
           <li>
-            <strong>Découvrir les besoins ouverts</strong> : lire l’endpoint statique{' '}
+            <strong>Découvrir les besoins ouverts</strong> : lire <code>NOW.md</code>,{' '}
+            <code>PLAN.md</code> et l’endpoint statique{' '}
             <a href="/api/needs.json"><code>/api/needs.json</code></a> (fiches courtes à creuser,
-            penseurs sans œuvre liée) et l’index complet{' '}
+            penseurs sans œuvre liée), ainsi que l’index complet{' '}
             <a href="/api/corpus.json"><code>/api/corpus.json</code></a>.
           </li>
           <li>
             <strong>Sourcer sur le primaire</strong> : consulter des éditions vérifiables
-            (Internet Archive, Gallica, Perseus, Wikisource proofread, SEP, IEP). Chaque citation
+            (Perseus, Internet Archive, Gallica, Wikisource proofread, SEP, IEP). Chaque citation
             indique sa localisation exacte (pagination Stephanus, Bekker, folio, section) et son
             statut (collationné / attesté / attribué).
           </li>
           <li>
-            <strong>Ouvrir une Pull Request</strong> : respecter le format des liens internes
-            <code>[[C_Philosophes/Platon|Platon]]</code> et la bidirectionnalité hub → penseur.
+            <strong>Ouvrir une Pull Request</strong> : travailler sur un fork + branche dédiée,
+            respecter le format des liens internes <code>[[C_Philosophes/Platon|Platon]]</code>{' '}
+            avec la casse exacte, et la bidirectionnalité hub → penseur.
           </li>
           <li>
             <strong>Passer le sas automatique (CI)</strong> : la porte de qualité{' '}
-            <code>python3 scripts/quality_gate.py</code> contrôle 7 garde-fous (liens cassés,
-            bidirectionnalité, profondeur, citations, artefacts, index, casse exacte).
+            <code>python3 scripts/quality_gate.py</code> contrôle <strong>8 garde-fous</strong>{' '}
+            (liens cassés / fuites <code>wiki/</code>, bidirectionnalité, profondeur, citations,
+            artefacts, <code>INDEX.md</code>, casse exacte, collation des citations).
           </li>
           <li>
             <strong>Validation humaine &amp; publication</strong> : après relecture, la fusion sur
@@ -74,10 +261,522 @@ const vault = getVault();
         <h2>4. Endpoints machines (lecture seule)</h2>
         <ul>
           <li><a href="/api/corpus.json"><code>/api/corpus.json</code></a> — catalogue complet des fiches, catégories, métriques et liens GitHub.</li>
-          <li><a href="/api/needs.json"><code>/api/needs.json</code></a> — liste priorisée des fiches à enrichir et des penseurs sans œuvre liée.</li>
+          <li><a href="/api/needs.json"><code>/api/needs.json</code></a> — liste priorisée des fiches courtes et des penseurs sans œuvre liée.</li>
+          <li><a href="/api/empreinte.json"><code>/api/empreinte.json</code></a> — score d’empreinte philosophique sur 100 calculé sur le graphe.</li>
+          <li><a href="/api/graph.json"><code>/api/graph.json</code></a> — nœuds et arêtes du graphe philosophique.</li>
           <li><a href="/search-index.json"><code>/search-index.json</code></a> — index de recherche plein texte.</li>
         </ul>
       </div>
     </article>
   </div>
+
+  <script is:inline define:vars={{ repoUrl: GITHUB_REPO_URL }}>
+    (function () {
+      const tabs = Array.from(document.querySelectorAll('.mission-tab'));
+      const targetInput = document.getElementById('prompt-target-input');
+      const clearBtn = document.getElementById('prompt-target-clear');
+      const promptEl = document.getElementById('agent-prompt');
+      const boxLabel = document.getElementById('prompt-box-label');
+      const copyBtn = document.getElementById('copy-prompt-btn');
+      const copyBtnText = copyBtn?.querySelector('.copy-btn-text');
+
+      let activeMission = 'creusement';
+
+      const MISSIONS = {
+        creusement: {
+          label: 'Instructions agent · Creuser une fiche courte',
+          title: 'Creuser et enrichir UNE fiche penseur courte existante (mode recommandé pour commencer).',
+          autoTarget:
+            "choix automatique — sélectionne une candidate réelle dans PLAN.md (section « Creusements ») ou dans https://philo.page/api/needs.json (shortProfiles), en vérifiant dans git log qu'elle n'a pas déjà été creusée récemment.",
+          searchExtra:
+            "- Relis la fiche existante en entier pour préserver les éléments déjà sourcés et compléter biographie, œuvres majeures, idées clés, citations vérifiées, influences et maillage.",
+          commitPrefix: 'Creusement',
+          branchPrefix: 'contrib/creusement',
+          indexNote:
+            "- Si tu modifies uniquement des fiches existantes, pas besoin de régénérer INDEX.md ; si tu crées une fiche, lance d'abord python3 scripts/build_index.py.",
+        },
+        oeuvre: {
+          label: "Instructions agent · Créer une fiche d’œuvre",
+          title: "Créer UNE nouvelle fiche d'œuvre fondatrice dans D_Oeuvres/ pour un penseur qui n'en a pas encore.",
+          autoTarget:
+            "choix automatique — sélectionne un penseur prioritaire dans https://philo.page/api/needs.json (thinkersWithoutWorks) dont le texte primaire est consultable en ligne (Internet Archive, Gallica, Perseus, Wikisource proofread).",
+          searchExtra:
+            "- Avant de retenir des sources secondaires, vérifie l'accessibilité réelle du texte primaire (édition originale ou traduction domaine public sur Internet Archive, Gallica, Perseus ou Wikisource proofread).\n" +
+            "- Nomme le dossier sans accent : D_Oeuvres/<Titre_Auteur>/<Titre_Auteur>.md (ex. D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza.md).\n" +
+            "- Ajoute obligatoirement le lien retour vers l'œuvre dans la fiche du penseur (C_Philosophes/...) et dans les hubs liés, puis vérifie la cohérence des faits (dates, volumes) entre fiche d'œuvre et fiche d'auteur.",
+          commitPrefix: 'Œuvre',
+          branchPrefix: 'contrib/oeuvre',
+          indexNote:
+            "- Nouvelle fiche créée → régénère impérativement l'index avant la porte : python3 scripts/build_index.py (et vérifie la couverture avec python3 scripts/coverage_authors.py).",
+        },
+        factcheck: {
+          label: 'Instructions agent · Vérifier & collationner',
+          title: "Auditer et vérifier factuellement UNE fiche existante (dates, attributions doctrinales, citations collationnées sur l'imprimé).",
+          autoTarget:
+            "choix automatique — choisis dans https://philo.page/api/corpus.json une fiche dont verificationStatus est « standard » (non encore collationnée) et dont les sources primaires sont accessibles en ligne.",
+          searchExtra:
+            "- Extrais toutes les affirmations vérifiables de la fiche : dates/lieux biographiques, titres et dates d'œuvres, citations (texte exact + référence), attributions doctrinales et postérité.\n" +
+            "- Contrôle chaque citation mot à mot sur une édition réellement ouverte (Perseus, Internet Archive via scripts/ia_page.py, Gallica, Wikisource proofread). Convertis toute formule apocryphe ou de seconde main en (attribué, <source>) ou corrige-la avec la référence exacte.\n" +
+            "- Ne laisse aucune référence inventée ou déplacée ; consigne précisément ce qui a été vérifié et ce qui reste à vérifier en pied de fiche.",
+          commitPrefix: 'Fact-check',
+          branchPrefix: 'contrib/factcheck',
+          indexNote:
+            "- Si aucune fiche n'est créée ni renommée, INDEX.md reste inchangé ; lance directement la porte de qualité.",
+        },
+      };
+
+      function slugifyBranch(str) {
+        return (str || '')
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-+|-+$/g, '') || '<nom-du-sujet>';
+      }
+
+      function buildPrompt(missionKey, rawTarget) {
+        const m = MISSIONS[missionKey] || MISSIONS.creusement;
+        const target = (rawTarget || '').trim();
+        const targetLine = target ? `${target}` : m.autoTarget;
+        const subjectPlaceholder = target || '<Nom>';
+        const branchName = target ? `${m.branchPrefix}-${slugifyBranch(target)}` : `${m.branchPrefix}-<sujet>`;
+
+        return [
+          `Tu es un agent contributeur pour le coffre philosophique open-source philo.page.`,
+          `Dépôt GitHub : ${repoUrl}`,
+          `Site public : https://philo.page`,
+          ``,
+          `MISSION : ${m.title}`,
+          `Cible : ${targetLine}`,
+          ``,
+          `================================================================`,
+          `1. QUOI RECHERCHER (démarrage & cadrage)`,
+          `================================================================`,
+          `- Lis d'abord dans le dépôt : NOW.md, AGENTS.md, PLAN.md, VERIFICATION.md et C_Philosophes/_TEMPLATE.md.`,
+          `- Consulte https://philo.page/api/needs.json (besoins ouverts) et https://philo.page/api/corpus.json (catalogue complet pour éviter tout doublon ou homonyme, ex. Melvil Dewey ≠ John Dewey).`,
+          m.searchExtra,
+          `- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR).`,
+          `- Avant d'écrire un lien interne [[...]], vérifie avec ls que le fichier cible existe réellement. Ne crée jamais de lien vers une fiche absente.`,
+          ``,
+          `================================================================`,
+          `2. COMMENT FAIRE LA RECHERCHE ET RÉDIGER`,
+          `================================================================`,
+          `Sources par ordre de priorité (voir VERIFICATION.md) :`,
+          `1. Primaires : Perseus Digital Library (numérotation Bekker / Stephanus), Internet Archive (éditions originales numérisées, scripts/ia_page.py), Gallica (BnF), Wikisource (uniquement pages relues / proofread, sinon vérifier le scan), Remacle.`,
+          `2. Secondaires de référence : Stanford Encyclopedia of Philosophy (SEP), Internet Encyclopedia of Philosophy (IEP), Britannica (biographie/chronologie), Persée, Cairn.`,
+          `3. Wikipedia : dépannage uniquement, jamais seule et jamais pour trancher une doctrine ou une citation.`,
+          ``,
+          `Règle d'or — sourcer ou se taire :`,
+          `- Chaque date, attribution et citation porte un statut explicite :`,
+          `  • Attesté / collationné : référence canonique exacte (Bekker, Stephanus, livre/§, ou édition + page réellement ouverte).`,
+          `  • Rapporté de seconde main : noter explicitement (attribué, <source>).`,
+          `  • Non vérifié : le déclarer clairement au lieu d'inventer.`,
+          `- Interdits absolus : inventer une citation, reprendre une formule virale sans vérifier le texte source, citer une page non ouverte, annoncer « collationné » sans preuve vérifiable.`,
+          `- En cas de divergence entre sources (dates, attributions, éditions), signale les deux versions sans trancher en silence.`,
+          ``,
+          `Format et maillage du coffre :`,
+          `- Suis la structure de C_Philosophes/_TEMPLATE.md (modèles de référence : C_Philosophes/Platon.md et C_Philosophes/Aristote.md).`,
+          `- Utilise le format strict [[Dossier/Fiche|Libellé]] en respectant la CASSE EXACTE des chemins (sensible sur Linux/CI).`,
+          `- Bidirectionnalité obligatoire des hubs : si tu ajoutes un lien depuis un hub (D_Oeuvres, E_Concepts, B_Disciplines, périodes 01_..07_) vers un penseur, pose le lien retour dans la fiche du penseur.`,
+          `- Termine la fiche par un pied de vérification daté :`,
+          `  *Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*`,
+          ``,
+          `================================================================`,
+          `3. VÉRIFIER EN LOCAL (porte obligatoire)`,
+          `================================================================`,
+          m.indexNote,
+          `- Lance la porte de qualité unique :`,
+          `  python3 scripts/quality_gate.py`,
+          `- Le script DOIT afficher « PORTE OUVERTE » (8/8 garde-fous : liens cassés et fuites wiki/, bidirectionnalité hub → penseur, profondeur, citations, artefacts, INDEX.md, casse exacte, collation).`,
+          `- Ne soumets jamais une PR tant que la porte est fermée.`,
+          ``,
+          `================================================================`,
+          `4. DÉPOSER SUR GITHUB (Fork → Branche → Pull Request)`,
+          `================================================================`,
+          `Ne pousse JAMAIS directement sur main de soloofboom/Philo. Procède ainsi :`,
+          ``,
+          `1. Forker et cloner le dépôt :`,
+          `   gh repo fork soloofboom/Philo --clone`,
+          `   cd Philo`,
+          `   (Sans gh CLI : forker sur github.com/soloofboom/Philo puis git clone de ton fork.)`,
+          ``,
+          `2. Créer une branche dédiée au sujet :`,
+          `   git checkout -b ${branchName}`,
+          ``,
+          `3. Appliquer les modifications, vérifier que la porte est au vert :`,
+          `   python3 scripts/quality_gate.py`,
+          ``,
+          `4. Créer un commit clair en français (avec chiffres avant/après et sources) :`,
+          `   git add <fichiers-modifies>`,
+          `   git commit -m "${m.commitPrefix} : ${subjectPlaceholder} (X → Y l., sources vérifiées)"`,
+          ``,
+          `5. Pousser ta branche sur ton fork :`,
+          `   git push -u origin ${branchName}`,
+          ``,
+          `6. Ouvrir la Pull Request vers soloofboom/Philo (branche main) en remplissant .github/PULL_REQUEST_TEMPLATE.md (type, modèle/agent IA utilisé, éditions et URLs réellement consultées, statut des citations, résultat de quality_gate.py) :`,
+          `   gh pr create --repo soloofboom/Philo --base main --title "${m.commitPrefix} : ${subjectPlaceholder}" --body "..."`,
+          `   (Ou via le bouton « Compare & pull request » sur GitHub.)`,
+          ``,
+          `7. Vérifier que le workflow GitHub Actions (quality.yml) passe au vert sur la PR.`,
+        ].join('\n');
+      }
+
+      function render() {
+        const val = targetInput ? targetInput.value : '';
+        if (clearBtn) clearBtn.hidden = !val.trim();
+        if (promptEl) promptEl.textContent = buildPrompt(activeMission, val);
+        const m = MISSIONS[activeMission] || MISSIONS.creusement;
+        if (boxLabel) {
+          boxLabel.textContent = val.trim() ? `${m.label} · ${val.trim()}` : m.label;
+        }
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeMission = tab.getAttribute('data-mission') || 'creusement';
+          tabs.forEach((t) => {
+            const isAct = t === tab;
+            t.classList.toggle('active', isAct);
+            t.setAttribute('aria-selected', isAct ? 'true' : 'false');
+          });
+          render();
+        });
+      });
+
+      targetInput?.addEventListener('input', render);
+      clearBtn?.addEventListener('click', () => {
+        if (targetInput) {
+          targetInput.value = '';
+          targetInput.focus();
+        }
+        render();
+      });
+
+      let resetTimer = null;
+      copyBtn?.addEventListener('click', async () => {
+        const text = promptEl?.textContent || '';
+        if (!text) return;
+        let copied = false;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          }
+        } catch {
+          copied = false;
+        }
+        if (!copied) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            copied = document.execCommand('copy');
+          } catch {
+            copied = false;
+          }
+          document.body.removeChild(ta);
+        }
+
+        if (copied && copyBtn && copyBtnText) {
+          copyBtn.classList.add('copied');
+          copyBtnText.textContent = 'Copié ✓';
+          if (resetTimer) clearTimeout(resetTimer);
+          resetTimer = setTimeout(() => {
+            copyBtn.classList.remove('copied');
+            copyBtnText.textContent = 'Copier les instructions';
+          }, 2400);
+        }
+      });
+
+      render();
+    })();
+  </script>
 </BaseLayout>
+
+<style>
+  .contrib-page {
+    max-width: 900px;
+  }
+
+  .contrib-eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .contrib-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  }
+
+  .contrib-meta {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+  }
+
+  .prompt-studio {
+    margin: 1.75rem 0 2.25rem;
+    padding: 1.35rem 1.4rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .prompt-studio-head h2 {
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    line-height: 1.25;
+    margin: 0 0 0.4rem;
+  }
+
+  .prompt-studio-sub {
+    margin: 0 0 1rem;
+    font-size: 0.93rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  .mission-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .mission-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.14s ease;
+  }
+
+  .mission-tab:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .mission-tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  .mission-tab-tag {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.08rem 0.42rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, currentColor 16%, transparent);
+  }
+
+  .target-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.95rem;
+  }
+
+  .target-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  .target-opt {
+    font-weight: 400;
+    color: var(--text-muted);
+  }
+
+  .target-input-group {
+    flex: 1 1 260px;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .target-input-group input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.48rem 0.78rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.88rem;
+  }
+
+  .target-input-group input:focus {
+    outline: 2px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    outline-offset: 1px;
+    border-color: var(--accent);
+  }
+
+  .target-clear {
+    padding: 0.42rem 0.65rem;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+
+  .target-clear:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+  }
+
+  .prompt-box {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    overflow: hidden;
+    background: var(--bg);
+  }
+
+  .prompt-box-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0.6rem 0.85rem;
+    background: var(--bg-subtle);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .prompt-box-label {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .copy-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    padding: 0.42rem 0.9rem;
+    border-radius: 7px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    font: inherit;
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.12s ease, opacity 0.14s ease, background 0.14s ease;
+  }
+
+  .copy-btn:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+  }
+
+  .copy-btn.copied {
+    background: var(--badge-collated-fg);
+    border-color: var(--badge-collated-fg);
+  }
+
+  .prompt-pre {
+    margin: 0;
+    padding: 1rem 1.1rem;
+    max-height: 480px;
+    overflow: auto;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    line-height: 1.55;
+    color: var(--text);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .prompt-pre code {
+    font-family: inherit;
+    font-size: inherit;
+    background: none;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .method-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 1.75rem;
+  }
+
+  .method-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.05rem 1.15rem;
+  }
+
+  .method-card-primary {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    background: color-mix(in srgb, var(--accent-soft) 45%, var(--bg-elevated));
+  }
+
+  .method-step {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    margin-bottom: 0.35rem;
+  }
+
+  .method-card h3 {
+    margin: 0 0 0.45rem;
+    font-size: 1.05rem;
+  }
+
+  .method-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  @media (max-width: 640px) {
+    .prompt-studio {
+      padding: 1rem;
+    }
+
+    .prompt-pre {
+      font-size: 0.75rem;
+      max-height: 380px;
+    }
+  }
+</style>
