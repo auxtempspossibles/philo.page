@@ -64,7 +64,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 - [[C_Philosophes/Platon|Platon]] — Naissance : vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère)
 - [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
 - [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
-- [[C_Philosophes/Socrate|Socrate]] — Naissance : vers 470/469 av. J.-C., Athènes (Britannica : vers 470 ; d'autres chronologies : 469), dème d'Alop
+- [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
 - [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
 - [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — Naissance : ~334 av. J.-C., Kition (Chypre) — cité phénicienne et grecque, port prospère du commerce méditerra
@@ -457,7 +457,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
-- [[C_Philosophes/Socrate|Socrate]] — Naissance : vers 470/469 av. J.-C., Athènes (Britannica : vers 470 ; d'autres chronologies : 469), dème d'Alop
+- [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
