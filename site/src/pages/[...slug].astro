@@ -398,59 +398,67 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
 
   {entry.toc.length >= 3 && (
     <>
-      <button
-        type="button"
-        class="mobile-toc-fab"
-        id="mobile-toc-fab"
-        aria-expanded="false"
-        aria-controls="mobile-toc-sheet"
-        aria-label="Ouvrir le sommaire de la fiche"
-      >
-        <svg
-          class="mobile-toc-fab-icon"
-          viewBox="0 0 18 18"
-          width="16"
-          height="16"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linecap="round"
-          aria-hidden="true"
+      <div class="mobile-toc-bar" id="mobile-toc-bar">
+        <button
+          type="button"
+          class="mobile-toc-trigger"
+          id="mobile-toc-trigger"
+          aria-expanded="false"
+          aria-controls="mobile-toc-panel"
+          aria-label="Ouvrir le sommaire de la fiche"
         >
-          <line x1="3" y1="4.5" x2="15" y2="4.5" />
-          <line x1="3" y1="9" x2="12.5" y2="9" />
-          <line x1="3" y1="13.5" x2="10.5" y2="13.5" />
-        </svg>
-        <span class="mobile-toc-fab-label" id="mobile-toc-fab-label">Sommaire</span>
-        <span class="mobile-toc-fab-count" id="mobile-toc-fab-count">
-          1/{entry.toc.length}
-        </span>
-      </button>
+          <span class="mobile-toc-trigger-left">
+            <svg
+              class="mobile-toc-icon"
+              viewBox="0 0 18 18"
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="2.5" y1="4.5" x2="15.5" y2="4.5" />
+              <line x1="2.5" y1="9" x2="12.5" y2="9" />
+              <line x1="2.5" y1="13.5" x2="10" y2="13.5" />
+            </svg>
+            <span class="mobile-toc-kicker">Sommaire</span>
+            <span class="mobile-toc-sep" aria-hidden="true">·</span>
+            <span class="mobile-toc-current" id="mobile-toc-current">
+              {entry.toc[0].text}
+            </span>
+          </span>
+          <span class="mobile-toc-trigger-right">
+            <span class="mobile-toc-count" id="mobile-toc-count">
+              1/{entry.toc.length}
+            </span>
+            <svg
+              class="mobile-toc-chevron"
+              viewBox="0 0 12 12"
+              width="12"
+              height="12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="2.5 4.5 6 8 9.5 4.5" />
+            </svg>
+          </span>
+        </button>
+      </div>
 
       <div class="mobile-toc-backdrop" id="mobile-toc-backdrop" hidden>
         <div
-          class="mobile-toc-sheet"
-          id="mobile-toc-sheet"
+          class="mobile-toc-panel"
+          id="mobile-toc-panel"
           role="dialog"
           aria-modal="true"
-          aria-labelledby="mobile-toc-title"
+          aria-label="Sommaire de la fiche"
         >
-          <div class="mobile-toc-handle" aria-hidden="true"></div>
-          <div class="mobile-toc-sheet-head">
-            <div class="mobile-toc-sheet-heading">
-              <h2 class="mobile-toc-sheet-title" id="mobile-toc-title">Sommaire</h2>
-              <p class="mobile-toc-sheet-subtitle">{entry.title}</p>
-            </div>
-            <button
-              type="button"
-              class="mobile-toc-close"
-              id="mobile-toc-close"
-              aria-label="Fermer le sommaire"
-            >
-              ×
-            </button>
-          </div>
-
           <nav class="mobile-toc-nav" aria-label="Sommaire de la fiche">
             <ul class="mobile-toc-list">
               {entry.toc.map((item) => (
@@ -468,7 +476,7 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
               <span aria-hidden="true">↑</span>
               <span>Haut de page</span>
             </button>
-            <a class="mobile-toc-action" href="#sources" data-mobile-toc-close-link>
+            <a class="mobile-toc-action" href="#sources">
               <span>Sources &amp; références</span>
             </a>
           </div>
@@ -477,18 +485,19 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
 
       <script is:inline>
         (function () {
-          const fab = document.getElementById('mobile-toc-fab');
-          const fabLabel = document.getElementById('mobile-toc-fab-label');
-          const fabCount = document.getElementById('mobile-toc-fab-count');
+          const bar = document.getElementById('mobile-toc-bar');
+          const trigger = document.getElementById('mobile-toc-trigger');
+          const currentLabel = document.getElementById('mobile-toc-current');
+          const countLabel = document.getElementById('mobile-toc-count');
           const backdrop = document.getElementById('mobile-toc-backdrop');
-          const sheet = document.getElementById('mobile-toc-sheet');
-          const closeBtn = document.getElementById('mobile-toc-close');
+          const panel = document.getElementById('mobile-toc-panel');
           const topBtn = document.getElementById('mobile-toc-top');
-          if (!fab || !backdrop || !sheet) return;
+          if (!bar || !trigger || !backdrop || !panel) return;
 
-          const mobileQuery = window.matchMedia('(max-width: 860px)');
+          const header = document.querySelector('.site-header');
           const drawer = document.querySelector('.article-mobile-drawer');
-          const links = Array.from(sheet.querySelectorAll('a[data-mobile-toc-id]'));
+          const mobileQuery = window.matchMedia('(max-width: 860px)');
+          const links = Array.from(panel.querySelectorAll('a[data-mobile-toc-id]'));
           const targets = links
             .map((link) => {
               const id = link.getAttribute('data-mobile-toc-id');
@@ -501,18 +510,33 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
           let isOpen = false;
           let activeIndex = 0;
 
-          function updateFabVisibility() {
-            if (!mobileQuery.matches || isOpen) {
-              fab.classList.remove('is-visible');
+          function syncOffsets() {
+            if (!mobileQuery.matches) return;
+            const headerH = header ? Math.round(header.getBoundingClientRect().height) : 53;
+            const barH = Math.round(bar.getBoundingClientRect().height) || 38;
+            document.documentElement.style.setProperty('--mobile-header-h', `${headerH}px`);
+            document.documentElement.style.setProperty('--mobile-toc-bar-h', `${barH}px`);
+          }
+
+          function updateBarVisibility() {
+            if (!mobileQuery.matches) {
+              bar.classList.remove('is-visible');
               return;
             }
-            const scrolledEnough = drawer ? !drawerVisible && window.scrollY > 120 : window.scrollY > 280;
-            fab.classList.toggle('is-visible', scrolledEnough);
+            const headerMenuOpen = header && header.classList.contains('mobile-menu-open');
+            if (headerMenuOpen) {
+              if (isOpen) closePanel(false);
+              bar.classList.remove('is-visible');
+              return;
+            }
+            const scrolledEnough = isOpen || (drawer ? !drawerVisible && window.scrollY > 120 : window.scrollY > 240);
+            bar.classList.toggle('is-visible', scrolledEnough);
           }
 
           function updateActiveSection() {
             if (!targets.length) return;
-            const threshold = 135;
+            const headerH = header ? header.getBoundingClientRect().height : 53;
+            const threshold = headerH + 68;
             let current = 0;
             for (let i = 0; i < targets.length; i++) {
               const rect = targets[i].el.getBoundingClientRect();
@@ -522,7 +546,7 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
                 break;
               }
             }
-            if (current === activeIndex && fabLabel && fabLabel.dataset.ready === '1') return;
+            if (current === activeIndex && currentLabel && currentLabel.dataset.ready === '1') return;
             activeIndex = current;
             targets.forEach((item, idx) => {
               const active = idx === activeIndex;
@@ -533,63 +557,60 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
                 item.link.removeAttribute('aria-current');
               }
             });
-            if (fabLabel) {
-              fabLabel.textContent = targets[activeIndex].text || 'Sommaire';
-              fabLabel.dataset.ready = '1';
+            if (currentLabel) {
+              currentLabel.textContent = targets[activeIndex].text || 'Sommaire';
+              currentLabel.dataset.ready = '1';
             }
-            if (fabCount) {
-              fabCount.textContent = `${activeIndex + 1}/${targets.length}`;
+            if (countLabel) {
+              countLabel.textContent = `${activeIndex + 1}/${targets.length}`;
             }
           }
 
-          function openSheet() {
+          function openPanel() {
             if (isOpen) return;
             isOpen = true;
+            syncOffsets();
             updateActiveSection();
+            bar.classList.add('is-open', 'is-visible');
             backdrop.hidden = false;
             requestAnimationFrame(() => backdrop.classList.add('is-open'));
-            fab.setAttribute('aria-expanded', 'true');
+            trigger.setAttribute('aria-expanded', 'true');
             document.body.style.overflow = 'hidden';
-            updateFabVisibility();
             const activeItem = targets[activeIndex];
             if (activeItem) {
               activeItem.link.scrollIntoView({ block: 'nearest' });
             }
-            if (closeBtn) closeBtn.focus();
           }
 
-          function closeSheet(restoreFocus) {
+          function closePanel(restoreFocus) {
             if (!isOpen) return;
             isOpen = false;
+            bar.classList.remove('is-open');
             backdrop.classList.remove('is-open');
             backdrop.hidden = true;
-            fab.setAttribute('aria-expanded', 'false');
+            trigger.setAttribute('aria-expanded', 'false');
             document.body.style.overflow = '';
-            updateFabVisibility();
-            if (restoreFocus) fab.focus();
+            updateBarVisibility();
+            if (restoreFocus) trigger.focus();
           }
 
-          fab.addEventListener('click', () => {
-            if (isOpen) closeSheet(true);
-            else openSheet();
+          trigger.addEventListener('click', () => {
+            if (isOpen) closePanel(false);
+            else openPanel();
           });
-
-          if (closeBtn) {
-            closeBtn.addEventListener('click', () => closeSheet(true));
-          }
 
           backdrop.addEventListener('click', (event) => {
-            if (event.target === backdrop) closeSheet(true);
+            if (event.target === backdrop) closePanel(true);
           });
 
-          sheet.addEventListener('click', (event) => {
+          panel.addEventListener('click', (event) => {
             const anchor = event.target.closest('a[href^="#"]');
-            if (anchor) closeSheet(false);
+            if (anchor) closePanel(false);
           });
 
           if (topBtn) {
             topBtn.addEventListener('click', () => {
-              closeSheet(false);
+              closePanel(false);
               const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
               window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
             });
@@ -598,15 +619,22 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
           document.addEventListener('keydown', (event) => {
             if (event.key === 'Escape' && isOpen) {
               event.preventDefault();
-              closeSheet(true);
+              closePanel(true);
             }
           });
+
+          if (header && 'MutationObserver' in window) {
+            new MutationObserver(() => {
+              syncOffsets();
+              updateBarVisibility();
+            }).observe(header, { attributes: true, attributeFilter: ['class'] });
+          }
 
           if (drawer && 'IntersectionObserver' in window) {
             const observer = new IntersectionObserver(
               (entries) => {
                 drawerVisible = entries[0].isIntersecting;
-                updateFabVisibility();
+                updateBarVisibility();
               },
               { threshold: 0 }
             );
@@ -621,20 +649,23 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
               ticking = true;
               requestAnimationFrame(() => {
                 ticking = false;
-                updateFabVisibility();
+                updateBarVisibility();
                 updateActiveSection();
               });
             },
             { passive: true }
           );
 
+          window.addEventListener('resize', syncOffsets, { passive: true });
           mobileQuery.addEventListener('change', () => {
-            if (!mobileQuery.matches && isOpen) closeSheet(false);
-            updateFabVisibility();
+            if (!mobileQuery.matches && isOpen) closePanel(false);
+            syncOffsets();
+            updateBarVisibility();
           });
 
+          syncOffsets();
           updateActiveSection();
-          updateFabVisibility();
+          updateBarVisibility();
         })();
       </script>
     </>
