@@ -1,8 +1,6 @@
 # Les Principes de la connaissance humaine (*A Treatise concerning the Principles of Human Knowledge*, 1710)
 
-> **Note d'œuvre** — synthèse d'un texte fondateur : contexte, thèse, structure, citations vérifiées, postérité.
-> La fiche de l'auteur vit dans [`../../C_Philosophes/George_Berkeley.md`](../../C_Philosophes/George_Berkeley.md),
-> les concepts dans [`../../E_Concepts/`](../../E_Concepts/) : pas de duplication, seulement des liens.
+Auteur : [[C_Philosophes/George_Berkeley|George Berkeley]]
 
 ## Contexte et question
 
