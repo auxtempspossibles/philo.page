@@ -66,6 +66,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 
 ## Concepts associés
 
+- **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — la bienveillance cosmopolite de l'*oikeiōsis* stoïcienne.
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — le temps qui se perd et la mort qui approche ; la *tranquillitas* comme réponse.
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — l'inquiétude antique, abordée comme dissipation et non comme vertige.
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — « tout le reste est d'emprunt, le temps seul est notre bien ».

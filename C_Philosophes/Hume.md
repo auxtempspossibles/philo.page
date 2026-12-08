@@ -88,6 +88,7 @@
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 
 ## Concepts associés
+- **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — vertu sociale approuvée immédiatement (*Enquête*, section II).
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
