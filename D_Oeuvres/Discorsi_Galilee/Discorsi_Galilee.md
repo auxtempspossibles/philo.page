@@ -1,8 +1,6 @@
 # Discours et démonstrations mathématiques sur deux nouvelles sciences (*Discorsi e dimostrazioni matematiche intorno a due nuove scienze*, 1638)
 
-> **Note d'œuvre** — synthèse d'un texte fondateur : contexte, thèse, structure, citations vérifiées, postérité.
-> La fiche de l'auteur vit dans [`../../C_Philosophes/Galilee.md`](../../C_Philosophes/Galilee.md),
-> les concepts dans [`../../E_Concepts/`](../../E_Concepts/) : pas de duplication, seulement des liens.
+Auteur : [[C_Philosophes/Galilee|Galilée]]
 
 ## Contexte et question
 

@@ -76,7 +76,8 @@ def fiche(rel):
     resume = ""
     for ligne in text.splitlines():
         s = ligne.strip()
-        if not s or s.startswith(("#", ">", "|", "-", "*", "---")):
+        # « Auteur : [[…]] » est normatif, pas un résumé de fiche.
+        if not s or s.startswith(("#", ">", "|", "-", "*", "---")) or re.match(r"^Auteurs?\s*:", s):
             continue
         if re.match(r"^\d+[.)]\s", s):
             continue
