@@ -58,6 +58,17 @@
 | **Œuvre** | `D_Oeuvres/<Dossier>/` | `# Titre`, ligne `Auteur : [[C_Philosophes/...]]`, `## Contexte et question`, `## Thèse et idées clés`, `## Citations marquantes`, `## Postérité`, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
 | **Concept** | `E_Concepts/<Dossier>/` | `# Titre`, développement structuré, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
 
+- **Format canonique de `## Sources`** (recommandé, rétrocompatible avec les fiches historiques) : le type de source en tête, le lien au plus près de la citation, la note d'usage en fin de ligne. Le site extrait cette section pour l'afficher en cartes avec boutons d'action ; `scripts/pr_check.py` reste tolérant aux anciens formats.
+
+  ```markdown
+  ## Sources
+  - **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
+- **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+- **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+- **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
+  ```
+
 - **Maillage minimal** sur toute fiche créée/modifiée : au moins **3 liens internes** `[[...]]` dont au moins **1 hub** (période, discipline, concept ou tradition).
 - **Rédaction destinée au lecteur public (zéro « cuisine interne »)** : ne jamais insérer d'encarts internes de gestion du coffre dans le corps d'une fiche (`> **Note d'œuvre** — …`, `> **Note de concept** — …`, « Les fiches vivent dans `C_Philosophes/`… pas de duplication », checklists `## À compléter`, remarques « À relier à `E_Concepts/…` ») ni de libellés de liens bruts exposant les dossiers (`[../C_Philosophes/Platon.md]`, `[C_Philosophes/]`). Toujours écrire des wikilinks avec libellé humain : `[[C_Philosophes/Platon|Platon]]`.
 - **Découplage coffre ↔ URLs publiques (`site/src/lib/vault.ts`)** : les préfixes de dossiers (`01_`–`07_`, `A_`–`F_`) restent dans le dépôt pour le tri Obsidian, mais le site publie automatiquement des URLs propres sans préfixes ni doublons (`/penseurs/platon/`, `/oeuvres/republique-platon/`, `/concepts/etre/`, `/disciplines/epistemologie/`, `/traditions/japonaise/dogen/`, `/periodes/antiquite/`) avec redirection automatique depuis les anciens chemins et filtrage de compatibilité des notes internes historiques.

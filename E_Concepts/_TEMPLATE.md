@@ -16,8 +16,11 @@
 
 ## Sources
 
-- [Stanford Encyclopedia of Philosophy / IEP — Entrée](https://plato.stanford.edu/entries/...) — définition et débats
-- [Source primaire ou référence académique](https://...) — passage ou édition consultée
+- **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
+- **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+- **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+- **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
 
 ## Voir aussi
 
