@@ -165,7 +165,7 @@ body.has-intro #landing .hero {
 }
 
 .header-inner {
-  max-width: 1380px;
+  max-width: 1580px;
   margin: 0 auto;
   padding: 0.7rem 1.25rem;
   display: flex;
@@ -777,11 +777,11 @@ a.pill:hover {
 
 /* Article 3-column encyclopedic layout */
 .article-shell {
-  max-width: 1380px;
+  max-width: 1580px;
   margin: 0 auto;
   padding: 1.5rem 1.25rem 4rem;
   display: grid;
-  grid-template-columns: 240px minmax(0, 1fr) 265px;
+  grid-template-columns: 230px minmax(0, 1fr) 255px;
   gap: 1.75rem;
   align-items: start;
 }
@@ -1021,7 +1021,7 @@ a.pill:hover {
   background: color-mix(in srgb, var(--accent-soft) 55%, var(--bg-subtle));
   border-radius: 0 8px 8px 0;
   font-family: var(--font-serif);
-  font-size: 1.08rem;
+  font-size: 1.15rem;
   line-height: 1.6;
   color: var(--text);
 }
@@ -1029,14 +1029,14 @@ a.pill:hover {
 /* Prose typography */
 .prose {
   font-family: var(--font-serif);
-  font-size: 1.08rem;
+  font-size: 1.15rem;
   line-height: 1.75;
   color: var(--text);
 }
 
 .prose h2 {
   font-family: var(--font-serif);
-  font-size: 1.48rem;
+  font-size: 1.55rem;
   margin: 2.1rem 0 0.75rem;
   padding-bottom: 0.3rem;
   border-bottom: 1px solid var(--border);
@@ -1045,7 +1045,7 @@ a.pill:hover {
 
 .prose h3 {
   font-family: var(--font-sans);
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   font-weight: 600;
   margin: 1.5rem 0 0.5rem;
   scroll-margin-top: 5rem;
