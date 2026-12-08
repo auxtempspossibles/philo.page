@@ -18,7 +18,7 @@
 3. **L'unité des opposés** — les contraires se définissent et se convertissent l'un en l'autre (chaud/froid, jour/nuit, vie/mort) : « le chemin qui monte et qui descend est un seul et même chemin » (fr. 60), « ils ne comprennent pas comment ce qui diverge est en accord avec soi-même : harmonie de tensions opposées, comme l'arc et la lyre » (fr. 51).
 4. **Le feu comme mesure** — le feu n'est pas une matière parmi d'autres mais le devenir lui-même et la **mesure** des échanges : « toutes choses sont échange contre feu et le feu échange contre toutes choses, comme l'or contre les marchandises » (fr. 90) ; « feu toujours vivant, s'allumant selon des mesures et s'éteignant selon des mesures » (fr. 30).
 5. **L'attention au commun** — comprendre le *logos* n'est pas une extase : c'est *s'ajuster* à ce qui est commun. « Les gens vivent comme s'ils avaient une pensée privée » (*idion phronoun*, fr. 2) — le désordre du monde est un **désordre de lecture**, et la physique est déjà une éthique.
-6. **La cité, la loi, la lutte** — fr. 114 : « ceux qui parlent avec intelligence doivent s'appuyer sur ce qui est commun à tous, comme une cité sur sa loi » (fr. 114). Mais la loi n'est pas la paix : « la guerre est commune, la justice est une lutte, et tout advient par lutte et nécessité » (fr. 80) ; « la guerre est mère de toutes choses et roi de toutes choses » (fr. 53).
+6. **La cité, la loi, la lutte** — fr. 114 : « ceux qui parlent avec intelligence doivent s'appuyer sur ce qui est commun à tous, comme une cité sur sa loi » (fr. 114). Mais la loi n'est pas la paix : « la guerre est commune, la justice est une lutte, et tout advient par lutte et nécessité » (fr. 80) ; « la guerre est père de toutes choses et roi de toutes choses » (fr. 53).
 7. **La profondeur de l'âme** — fr. 45 : « tu ne trouveras pas les limites de l'âme, tant son *logos* est profond » ; fr. 101 : « je me suis cherché moi-même ». Le sujet n'est pas donné, il est à explorer — la première formulation d'une **intériorité sans fond**.
 
 ## Courant / École philosophique
@@ -45,9 +45,9 @@
 
 ## Citations marquantes
 > « On ne peut pas entrer deux fois dans le même fleuve. » — fr. 91 (Plutarque, *Sur le "Connais-toi"*)
-> « Ce *logos*, qui est toujours vrai, les hommes sont incapables de le comprendre. » — fr. 1 (Clément d'Alexandrie, *Stromates* V, 14)
+> « Ce *logos*, qui est toujours vrai, les hommes sont incapables de le comprendre. » — fr. 1 (Sextus Empiricus, *Contre les mathématiciens* VII, 132 ; Clément d'Alexandrie, *Stromates* V, 14/104, transmet pour sa part le fr. 30)
 > « Écoutant non pas moi mais le *logos*, il est sage de reconnaître que tout est un. » — fr. 50 (Hippolyte, *Réfutation* IX)
-> « La guerre est mère de toutes choses et roi de toutes choses. » — fr. 53 (Hippolyte, *Réfutation* IX, 9)
+> « La guerre est père de toutes choses et roi de toutes choses. » — fr. 53 (Hippolyte, *Réfutation* IX, 9)
 > « La nature aime à se cacher. » — fr. 123 (Thémistius ; Proclus)
 > « Tu ne trouveras pas les limites de l'âme, tant son *logos* est profond. » — fr. 45 (D.L. IX, 7)
 
@@ -71,6 +71,7 @@
 - **À venir en concepts** : `E_Concepts/Devenir` et `E_Concepts/Logos` (la fiche `E_Concepts/Verite` l'évoque, mais Éphèse n'a pas encore ses concepts) ; Anaximandre et Anaximène n'ont pas de fiche penseur.
 - **Fiches sœurs** de l'Antiquité ionienne et éléatique : [[C_Philosophes/Thales|Thalès]], [[C_Philosophes/Parmenide|Parménide]], [[C_Philosophes/Empedocle|Empédocle]].
 - **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
+- **Œuvre** → [[D_Oeuvres/Fragments_Heraclite/Fragments_Heraclite|Fragments (DK 22 B)]]
 
 ## Notes personnelles
 - Héraclite est **paradoxal et aphoristique** : la difficulté de lecture est elle-même un message (*logos* = cueillir) — à ne pas lire comme un traité, mais comme un ensemble de *formules* à faire résonner.
@@ -81,7 +82,16 @@
 - **Le style comme thèse** : l'aphorisme n'est pas une maladresse. Dire le devenir avec des phrases *stables* serait une contradiction ; d'où la syntaxe tendue, les images (arc, lyre, fleuve, feu, jeu), et le refus du traité suivi.
 - **Pourquoi cette fiche compte dans K1** : la ligne Héraclite → Simondon est celle de la **tension féconde**. Le *palintonos* (fr. 51) et la métastabilité disent la même chose : la forme naît d'un déséquilibre, et un système qui veut la stabilité absolue se fige et meurt.
 
+## Sources
+
+- [Stanford Encyclopedia of Philosophy — Heraclitus (D. W. Graham)](https://plato.stanford.edu/entries/heraclitus/) — doctrine, fragments fluviaux, structure du livre, réception.
+- [Internet Encyclopedia of Philosophy — Heraclitus](https://iep.utm.edu/heraclit/) — numérotation DK, flux, opposés, feu.
+- [Paul Tannery, *Pour l'histoire de la science hellène*, ch. VII « Héraclite d'Éphèse » (1887), Wikisource fr](https://fr.wikisource.org/wiki/Pour_l%E2%80%99histoire_de_la_science_hell%C3%A8ne/7) — texte de collation des fragments, versionné dans `.collation/heraclite_tannery_1887.txt`.
+- [Perseus (TEI) — Plutarque, *De E apud Delphos*](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg090/tlg0007.tlg090.perseus-grc2.xml) — locus grec de B 91 (392b : « d'après Héraclite »).
+- Corpus de référence cité, non consulté en ligne ici : Diels-Kranz, *Die Fragmente der Vorsokratiker* ; Marcovich (éd.), *Eraclito* ; Mouraviev, *Heraclitea* ; Diogène Laërce IX ; Plutarque ; Sextus Empiricus.
+
 ---
 *Créée le : 2026-08-25*
 *Mise à jour : 2026-10-05 (enrichissement K1 ; fiche déplacée depuis `01_Antiquite/Pre_socratiques/`).*
-*Sources : Diels-Kranz, *Die Fragmente der Vorsokratiker* ; Marcovich (éd.), *Eraclito* ; Mouraviev, *Heraclitea* ; Diogène Laërce IX ; Plutarque ; Sextus Empiricus ; Stanford Encyclopedia of Philosophy (heraclitus).*
+*Mise à jour : 2026-12-08 (fr. 1 attribué à Sextus et non à Clément, qui transmet B 30 ; fr. 53 « père » et non « mère » ; section `## Sources` et renvoi vers la fiche d'œuvre).*
+*Fact-check : 2026-12-08 — vérifié : notices SEP et IEP ; cinq fragments (B 1, B 12, B 30, B 52, B 59-60) lus mot à mot sur la traduction Tannery 1887 et vérifiés dans `D_Oeuvres/Fragments_Heraclite/` ; *Cratyle* 402a et *De E* 392b lus en grec sur la TEI Perseus ; reste à vérifier : statut des traductions des fr. 2, 19, 34, 45, 51, 66, 90, 94, 101, 114, 121, 123, 126 (non collationnées), pagination des éditions Marcovich et Mouraviev.*

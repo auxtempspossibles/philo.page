@@ -19,6 +19,9 @@
     "D_Oeuvres/Parmenide/Parmenide.md": [
       ".collation/parmenide_tannery_1887.txt"
     ],
+    "D_Oeuvres/Fragments_Heraclite/Fragments_Heraclite.md": [
+      ".collation/heraclite_tannery_1887.txt"
+    ],
     "C_Philosophes/Schelling.md": [
       ".collation/schelling_organon_1800.txt",
       ".collation/schelling_ideen_einleitung_sw12.txt",
@@ -50,6 +53,7 @@
     ".collation/karamazov_mongault_t1_V-05.txt": "idem, livre V ch. V (« Le Grand Inquisiteur »)",
     ".collation/maslow_1943.txt": "A. H. Maslow, « A Theory of Human Motivation », Psychological Review 50(4), 1943, p. 370-396 — texte intégral (Classics in the History of Psychology, psychclassics.yorku.ca)",
     ".collation/parmenide_tannery_1887.txt": "Parménide, Fragments (DK 28 B 1-19), trad. Paul Tannery, dans Pour l'histoire de la science hellène, Paris, Félix Alcan, 1887, p. 243-246 (Wikisource fr)",
+    ".collation/heraclite_tannery_1887.txt": "Héraclite d'Éphèse, Fragments (DK 22 B), trad. Paul Tannery, dans Pour l'histoire de la science hellène, Paris, Félix Alcan, 1887, chapitre VII « Héraclite d'Éphèse », p. 168-200 ; les fragments p. 193-197 (Wikisource fr)",
     ".collation/schelling_organon_1800.txt": "F. W. J. Schelling, System des transcendentalen Idealismus, Tübingen, Cotta, 1800, f. 475 (numérisation IA bub_gb_pNcAAAAAcAAJ, Bayer. Staatsbibliothek ; OCR corrigé sur l'image)",
     ".collation/schelling_ideen_einleitung_sw12.txt": "Schelling, Ideen zu einer Philosophie der Natur (1797 ; éd. 1803), Einleitung — Sämmtliche Werke I/2, Cotta 1857, p. 56 (IA 10046891 ; OCR corrigé sur l'image, ſ → s)",
     ".collation/schelling_bruno_1802.txt": "Schelling, Bruno, oder über das göttliche und natürliche Princip der Dinge (1802) — Sämmtliche Werke I/4, Cotta 1859, p. 223 (IA 10046893 ; OCR corrigé sur l'image)",
