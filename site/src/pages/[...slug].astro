@@ -512,8 +512,8 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
 
           function syncOffsets() {
             if (!mobileQuery.matches) return;
-            const headerH = header ? Math.round(header.getBoundingClientRect().height) : 53;
-            const barH = Math.round(bar.getBoundingClientRect().height) || 38;
+            const headerH = header ? Math.floor(header.getBoundingClientRect().height) : 53;
+            const barH = Math.floor(bar.getBoundingClientRect().height) || 38;
             document.documentElement.style.setProperty('--mobile-header-h', `${headerH}px`);
             document.documentElement.style.setProperty('--mobile-toc-bar-h', `${barH}px`);
           }
@@ -575,7 +575,6 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
             backdrop.hidden = false;
             requestAnimationFrame(() => backdrop.classList.add('is-open'));
             trigger.setAttribute('aria-expanded', 'true');
-            document.body.style.overflow = 'hidden';
             const activeItem = targets[activeIndex];
             if (activeItem) {
               activeItem.link.scrollIntoView({ block: 'nearest' });
@@ -589,7 +588,6 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
             backdrop.classList.remove('is-open');
             backdrop.hidden = true;
             trigger.setAttribute('aria-expanded', 'false');
-            document.body.style.overflow = '';
             updateBarVisibility();
             if (restoreFocus) trigger.focus();
           }
@@ -602,6 +600,16 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
           backdrop.addEventListener('click', (event) => {
             if (event.target === backdrop) closePanel(true);
           });
+
+          backdrop.addEventListener(
+            'touchmove',
+            (event) => {
+              if (!event.target.closest('.mobile-toc-nav')) {
+                event.preventDefault();
+              }
+            },
+            { passive: false }
+          );
 
           panel.addEventListener('click', (event) => {
             const anchor = event.target.closest('a[href^="#"]');
@@ -628,6 +636,12 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
               syncOffsets();
               updateBarVisibility();
             }).observe(header, { attributes: true, attributeFilter: ['class'] });
+          }
+
+          if ('ResizeObserver' in window) {
+            const ro = new ResizeObserver(syncOffsets);
+            if (header) ro.observe(header);
+            ro.observe(bar);
           }
 
           if (drawer && 'IntersectionObserver' in window) {

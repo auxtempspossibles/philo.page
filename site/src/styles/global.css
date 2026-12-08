@@ -988,12 +988,13 @@ a.pill:hover {
 
   .mobile-toc-bar {
     position: fixed;
-    top: var(--mobile-header-h, 53px);
+    top: calc(var(--mobile-header-h, 53px) - 1px);
     left: 0;
     right: 0;
     z-index: 39;
     display: block;
-    background: color-mix(in srgb, var(--bg) 94%, transparent);
+    padding-top: 1px;
+    background: color-mix(in srgb, var(--bg) 96%, transparent);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border);
@@ -1095,7 +1096,7 @@ a.pill:hover {
 
   .mobile-toc-backdrop {
     position: fixed;
-    top: calc(var(--mobile-header-h, 53px) + var(--mobile-toc-bar-h, 38px));
+    top: calc(var(--mobile-header-h, 53px) + var(--mobile-toc-bar-h, 38px) - 2px);
     left: 0;
     right: 0;
     bottom: 0;
@@ -1104,6 +1105,8 @@ a.pill:hover {
     align-items: flex-start;
     justify-content: center;
     background: rgba(15, 14, 12, 0.38);
+    touch-action: none;
+    overscroll-behavior: contain;
     opacity: 0;
     transition: opacity 0.16s ease;
   }
@@ -1135,6 +1138,7 @@ a.pill:hover {
   .mobile-toc-nav {
     overflow-y: auto;
     overscroll-behavior: contain;
+    touch-action: pan-y;
     padding: 0.45rem 0.65rem;
     flex: 1 1 auto;
   }
