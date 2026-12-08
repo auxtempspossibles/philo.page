@@ -85,12 +85,12 @@ La **liberté** est le grand sujet de Schelling. C'est lui qui pose la question 
 L'**esthétique** de Schelling est l'un des **piliers** de la philosophie romantique. L'art n'est pas un « produit » de l'esprit, mais le **lieu** où l'absolu se montre. Cette thèse inspire **Hegel** (l'art comme « manifestation sensible de l'Idée »), **Schopenhauer** (la musique comme art suprême), **Nietzsche** (l'art comme « métaphysicien malgré soi »), **Heidegger** (l'œuvre d'art comme « vérité »), **Adorno** (la « promesse du bonheur » dans l'art), **Derrida** (la déconstruction du logocentrisme).
 
 ## Sources
-- F. W. J. Schelling, *System des transcendentalen Idealismus*, Tübingen, J. G. Cotta, 1800, f. 475 — exemplaire Bayer. Staatsbibliothek, [numérisation Internet Archive](https://archive.org/details/bub_gb_pNcAAAAAcAAJ_2)
-- F. W. J. Schelling, *Sämmtliche Werke*, 1ʳᵉ Abteilung, Bd. 2 (« 1797. 1798 »), Stuttgart/Augsburg, J. G. Cotta, 1857, p. 56 (*Ideen*, *Einleitung*) — [numérisation Internet Archive](https://archive.org/details/10046891)
-- F. W. J. Schelling, *Sämmtliche Werke*, 1ʳᵉ Abteilung, Bd. 4, Stuttgart/Augsburg, J. G. Cotta, 1859, p. 223 (*Bruno*) — [numérisation Internet Archive](https://archive.org/details/10046893)
-- F. W. J. Schelling, *Philosophische Untersuchungen über das Wesen der menschlichen Freiheit*, 2ᵉ éd., 1834, p. 58-59 — [numérisation Internet Archive](https://archive.org/details/11273739)
-- Stanford Encyclopedia of Philosophy, [« Friedrich Wilhelm Joseph von Schelling » (Andrew Bowie)](https://plato.stanford.edu/entries/schelling/)
-- Les textes collationnés sont versionnés dans `.collation/` et déclarés dans `.collation/SOURCES.json` (`python3 scripts/collation.py check --fiche C_Philosophes/Schelling.md`).
+
+- **Source primaire collationnée** — [F. W. J. Schelling, *System des transcendentalen Idealismus*, Tübingen, J. G. Cotta, 1800, f. 475 (exemplaire Bayer. Staatsbibliothek)](https://archive.org/details/bub_gb_pNcAAAAAcAAJ_2) — numérisation Internet Archive.
+- **Source primaire collationnée** — [F. W. J. Schelling, *Sämmtliche Werke*, 1ʳᵉ Abteilung, Bd. 2 (« 1797. 1798 »), Stuttgart/Augsburg, J. G. Cotta, 1857, p. 56 (*Ideen*, *Einleitung*)](https://archive.org/details/10046891) — numérisation Internet Archive.
+- **Source primaire collationnée** — [F. W. J. Schelling, *Sämmtliche Werke*, 1ʳᵉ Abteilung, Bd. 4, Stuttgart/Augsburg, J. G. Cotta, 1859, p. 223 (*Bruno*)](https://archive.org/details/10046893) — numérisation Internet Archive.
+- **Source primaire collationnée** — [F. W. J. Schelling, *Philosophische Untersuchungen über das Wesen der menschlichen Freiheit*, 2ᵉ éd., 1834, p. 58-59](https://archive.org/details/11273739) — numérisation Internet Archive.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy, « Friedrich Wilhelm Joseph von Schelling » (Andrew Bowie)](https://plato.stanford.edu/entries/schelling/) — notice doctrinale et bibliographie.
 
 ---
 *Fact-check : 2026-12-05 — vérifié : quatre citations mot à mot sur l'imprimé numérisé (organon f. 475 ; « nature visible » *Ideen* p. 56 ; *Bruno* p. 223 ; « Wurzel der Freiheit » p. 58-59), source réelle de la « nature visible » identifiée, échec documenté de « miroir de l'absolu » ; reste à vérifier : la 1ʳᵉ édition des *Ideen* (1797) pour la formule « nature visible », et la source imprimée de « miroir de l'absolu » si elle existe.*
