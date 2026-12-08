@@ -94,6 +94,7 @@
 - **Continuité · [[C_Philosophes/Husserl|Husserl]]** — La *caractéristique universelle* inspire la Phénoménologie dans son projet d'une langue formelle des essences (noèmes, noèses).
 - **Filiation · Whitehead** → La *process philosophy* (*Process and Reality*, 1929) est une reformulation contemporaine de la monadologie.
 - **Opposition · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) — section I : l'exigence leibnizienne d'une définition abstraite de tout terme est jugée formaliste — « rien de nouveau ne peut s'apprendre par l'analyse des définitions » ; Leibniz « revient au vieux formalisme logique ».
+- **Opposition · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — Leibniz accepte la critique malebranchiste de l'interaction transitive entre substances créées, mais remplace l'intervention perpétuelle de Dieu par l'harmonie préétablie (*Système nouveau*, 1695).
 
 ## Hubs
 

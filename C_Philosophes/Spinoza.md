@@ -61,6 +61,7 @@ Spinoza est le **pivot de la philosophie moderne** : pour Hegel, on ne peut phil
 - **Continuité · [[E_Concepts/Intuition/Intuition|Intuition]]** — La *scientia intuitiva* (troisième genre de connaissance) saisit les choses dans leur dépendance à la substance : antécédent direct de l'intuition bergsonienne.
 - **Continuité · Deleuze** — « Spinoza est le Christ de la philosophie. » Sa lecture de Spinoza dans *Spinoza : pratique philosophique* est fondamentale.
 - **Opposition · [[C_Philosophes/Levinas|Levinas]]** → le *conatus* retourné : le souci de soi (l'augmentation de puissance) est décentré par le souci-de-l'autre — la félicité spinoziste reste une culture du même, pas l'accueil de l'altérité.
+- **Opposition · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — l'étendue intelligible de Malebranche est l'idée infinie qui représente les corps, non l'étendue matérielle divisible : c'est contre le monisme spinoziste que Malebranche précise ce point (Éclaircissement X).
 
 - **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Ontologie** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]].

@@ -75,6 +75,7 @@
 - **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** — Partage le scepticisme face à la raison et l'importance des affects, mais Nietzsche va plus loin en transformant le scepticisme en généalogie morale et en affirmation de la puissance du *Will to Power*.
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** — La philosophie analytique reprend l'empirisme de Hume : les limites du langage sont les limites du monde (*Tractatus*). Wittgenstein (*De la certitude*) traite du socle des certitudes pratiques en dialogue implicite avec le problème humien.
 - **Opposition · Thomas Reid** — Chef de file de l'école écossaise du sens commun, Reid s'oppose directement à Hume en affirmant l'existence de faculty de perception immédiate de vérités premières (causalité, substance, monde extérieur), contre le bundle theory et le skepticisme humien.
+- **Opposition · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — la section VII de l'*Enquête* (1748) reprend l'analyse malebranchiste de l'absence de liaison nécessaire entre volonté et mouvement, mais l'étend à l'idée de cause divine.
 
 - **Période** → [[04_Modernite/periode|Modernité]]
 

@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 96 œuvres et 104 concepts.
+> 11 disciplines, 154 fiches de penseur, 97 œuvres et 104 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
-| Œuvres (`D_Oeuvres/`) | 96 |
+| Œuvres (`D_Oeuvres/`) | 97 |
 | Concepts (`E_Concepts/`) | 104 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
-| `D_Oeuvres/` | 96 œuvres |
+| `D_Oeuvres/` | 97 œuvres |
 | `E_Concepts/` | 104 concepts |
 
 ## Les sept périodes
@@ -496,7 +496,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-96 fiches d'œuvres, classées alphabétiquement.
+97 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -574,6 +574,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Principe_Machiavel/Principe_Machiavel|Le Prince (*Il Principe*, 1513)]] — Le texte est écrit en 1513, dans l 'entourage de César Borgia, et publié seulement en
 - [[D_Oeuvres/Principes_connaissance_humaine_Berkeley/Principes_connaissance_humaine_Berkeley|Les Principes de la connaissance humaine (*A Treatise concerning the Principles of Human Knowledge*, 1710)]] — Publié à Dublin en 1710, alors que Berkeley a vingt-cinq ans, le Traité paraît après les Nouvelles théories de
 - [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique (*Die Frage nach der Technik*, 1953)]] — La conférence est donnée en 1953 à l 'Académie des sciences de Hambourg, et
+- [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité (1674-1675) — Nicolas Malebranche]] — Publié en deux volumes à Paris chez André Pralard en 1674 (livres I à III) et 1675 (livres IV à VI), enrichi d
 - [[D_Oeuvres/Republique_Platon/Republique_Platon|La République (*Politeia*, v. 380-375 av. J.-C.)]] — Écrit après la défaite d'Athènes dans la guerre du Péloponnèse (404) et le procès de Socrate (399), La Républi
 - [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|La Route du servage (*The Road to Serfdom*, 1944)]] — Écrit à la London School of Economics pendant la guerre et daté de décembre 1943, publié chez
 - [[D_Oeuvres/Science_en_action_Latour/Science_en_action_Latour|La Science en action (*Science in Action*, 1987)]] — L 'ouvrage paraît en anglais en 1987, et en français en 2005. Il est le résultat

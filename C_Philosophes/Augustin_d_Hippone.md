@@ -77,6 +77,7 @@ L'augustinisme est l'un des courants les plus durables de l'histoire intellectue
 - **Continuité / dialogue · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → Thomas hérite de l'augustinisme mais tempère la grâce par la nature et la raison aristotélicienne ; la scolastique se construit entre ces deux pôles.
 - **Postérité · [[C_Philosophes/Heidegger|Heidegger]]** → Heidegger commente le livre XI des *Confessions* dans *Être et temps* ; la *distentio animi* annonce sa conception de la temporalité du Dasein.
 - **Continuité · [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]]** → héritier de la méthode *fides quaerens intellectum*.
+- **Postérité · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — la vision en Dieu et le « Maître intérieur » réinvestissent l'illumination augustinienne dans le cadre du dualisme cartésien (livre III, 2e partie, ch. VI).
 
 - **Courant** → [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]]
 - **Courant** → [[02_Moyen_Age/Patristique/Patristique|Patristique]]

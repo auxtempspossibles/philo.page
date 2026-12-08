@@ -11,7 +11,7 @@
 
 | Titre | Année | Notes |
 | --- | --- | --- |
-| *De la recherche de la vérité* | 1674 (1re éd., 2 vol.) | Œuvre maîtresse, 6 livres |
+| *[[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]* | 1674 (1re éd., 2 vol.) | Œuvre maîtresse, 6 livres |
 | *Conversations chrétiennes* | 1677 | Entretiens avec M. de Monbart sur la nature de la grâce et de la liberté |
 | *Traité de la nature et de la grâce* | 1680 | L'occasionnalisme en système |
 | *Éclaircissement* (à la *Recherche*) | 1678 | Réponses aux objections |

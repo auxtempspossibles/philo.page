@@ -106,6 +106,7 @@
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → le criticisme de Kant achève contre le dogmatisme berkeleyen ce que Berkeley avait contre le matérialisme.
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → critique de la substance étendue.
 - **Opposition · [[C_Philosophes/Thomas_Hobbes|Hobbes]]** → le matérialisme sans Dieu ni âme.
+- **Continuité · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — les *Principes* (1710) reprennent l'impuissance des corps et l'impossibilité de prouver par les sens l'existence de la matière, mais Berkeley rejette la vision en Dieu.
 - **Continuité · [[C_Philosophes/Francis_Bacon|Francis Bacon]]** → reprise critique du modèle baconien de l'induction dans le *Traité de l'entendement* — héritage doctrinal large, **pas** une filiation de maître à disciple (Bacon mort en 1626, 59 ans avant la naissance de Berkeley).
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]]
