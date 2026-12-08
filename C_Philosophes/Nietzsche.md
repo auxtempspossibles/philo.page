@@ -105,6 +105,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **la philosophie du climat, lue contre l 'avatar du temps présent** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
 - **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — le diagnostic de la dévaluation des valeurs suprêmes, et la question de son dépassement par la transvaluation.
 - **Généalogie** → [[E_Concepts/Genealogie/Genealogie|Généalogie]] — la méthode de la *Généalogie de la morale* : reconstituer la provenance et la fonction des valeurs, non leur essence.
+- **Joie** → [[E_Concepts/Joie/Joie|Joie]] — l'*amor fati* du *Gai Savoir* (§ 276) : la joie comme approbation de ce qui est.
 
 ## Notes personnelles
 - La sœur de Nietzsche, **Elisabeth Förster-Nietzsche**, a manipulé les manuscrits posthumes (notamment *La Volonté de Puissance*) pour les adapter à son antisémitisme et à l'idéologie nationaliste. Nietzsche lui-même était violemment hostile à l'antisémitisme de son époque.

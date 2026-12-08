@@ -71,6 +71,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — « tout le reste est d'emprunt, le temps seul est notre bien ».
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort comme part du voyage, non comme contingent.
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — le bonheur redéfini comme calme de l'âme.
+- **Joie** → [[E_Concepts/Joie/Joie|Joie]] — le *gaudium* de la lettre 23, « chose sérieuse », contre les *voluptates* et l'espoir.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme autogestion du jugement et des passions.
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — l'examen de soi quotidien, forme embryonnaire de l'introspection stoïcienne.
 - **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — la lettre à Lucilius comme exercice d'examen de sa propre dissipation.
