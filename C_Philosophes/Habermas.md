@@ -113,6 +113,7 @@
 - **Influence · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → la philosophie tardive et ses jeux de langage sont l'un des points de départ de sa philosophie du langage (Wikipédia DE).
 - **Opposition · [[C_Philosophes/Rawls|Rawls]]** → c'est **Rawls** qui donne la priorité au juste sur le bien, en écartant les conceptions du bien les plus particulières ; Habermas refuse cette hiérarchie et maintient l'articulation entre bien et justice, qu'il recharge par l'éthique de discussion (J. G. Finlayson, « Where the Right Gets in », cité par le SEP ; T. Hedrick, *Rawls and Habermas*, 2010).
 - **Influence · [[C_Philosophes/Schelling|Schelling]]** → sa thèse de 1954 porte sur l'ambivalence (« Zwiespältigkeit ») de la pensée de Schelling.
+- **Filiation · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → la « communauté illimitée de chercheurs » dont la section IV fait l'opinion finale converge vers la communauté idéale de communication (avec Apel, du pragmatisme transcendantal à l'éthique discursive).
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité (XVIIe-XIXe)]] (le terrain du *Diskurs der Moderne*).

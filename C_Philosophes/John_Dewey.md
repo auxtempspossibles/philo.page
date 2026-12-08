@@ -89,6 +89,7 @@
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → sa thèse de 1884 (*The Psychology of Kant*, perdue) critique Kant d'un point de vue idéaliste.
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** → le retour à Dewey (*Dewey's Metaphysics*, 1977 ; *Consequences of Pragmatism*, 1982) : le néopragmatisme.
 - **Influence · [[C_Philosophes/Habermas|Habermas]]** → le pragmatique transcendantal se nourrit du pragmatisme américain (Peirce, Mead, Dewey).
+- **Œuvre de référence · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → la maxime pragmatiste et l'arc doute → enquête → habitude que l'instrumentalisme de Dewey opérationnalise dans sa théorie de l'enquête (*Logic: The Theory of Inquiry*, 1938).
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (transition).

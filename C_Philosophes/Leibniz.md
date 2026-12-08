@@ -93,6 +93,7 @@
 - **Influence · [[C_Philosophes/Kant|Kant]]** → La Monadologie (1714) est une référence directe de la *Critique du jugement* (1790) : la finalité subjective, l'harmonie des fins. L'aperception transcendantale (*Critique de la raison pure*, §16) prolonge la distinction perception/aperception.
 - **Continuité · [[C_Philosophes/Husserl|Husserl]]** — La *caractéristique universelle* inspire la Phénoménologie dans son projet d'une langue formelle des essences (noèmes, noèses).
 - **Filiation · Whitehead** → La *process philosophy* (*Process and Reality*, 1929) est une reformulation contemporaine de la monadologie.
+- **Opposition · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) — section I : l'exigence leibnizienne d'une définition abstraite de tout terme est jugée formaliste — « rien de nouveau ne peut s'apprendre par l'analyse des définitions » ; Leibniz « revient au vieux formalisme logique ».
 
 ## Hubs
 

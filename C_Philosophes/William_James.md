@@ -65,6 +65,7 @@
 - **Influence · [[C_Philosophes/Osho|Osho]]** → il reprend à James le mot « océanique » pour dire sa propre expérience — et pour nommer son maître : la dissolution dans l'océan de l'existence.
 - **Influence · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → l'instrumentalisme psychologist prolonged en philosophie de l'éducation et de la démocratie.
 - **Œuvre centrale · [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]]** (1907) → le manifeste du mouvement : la vérité comme événement, la méthode comme instrument, la leçon de l'écureuil, le pluralisme de la lecture IV.
+- **Œuvre fondatrice · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → l'article que James rend célèbre dès 1898 et dont il fait la charte du pragmatisme en 1907, en en infléchissant la maxime vers les effets psychologiques de la croyance.
 
 ## Hubs
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (transition).

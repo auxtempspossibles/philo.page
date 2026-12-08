@@ -28,6 +28,10 @@
     "D_Oeuvres/System_des_transzendentalen_Idealismus_Schelling/System_des_transzendentalen_Idealismus_Schelling.md": [
       ".collation/schelling_system_1800.txt",
       ".collation/schelling_organon_1800.txt"
+    ],
+    "D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce.md": [
+      ".collation/peirce_idees_claires_1879.txt",
+      ".collation/peirce_ideas_clear_1878.txt"
     ]
   },
   "editions": {
@@ -40,6 +44,8 @@
     ".collation/schelling_ideen_einleitung_sw12.txt": "Schelling, Ideen zu einer Philosophie der Natur (1797 ; éd. 1803), Einleitung — Sämmtliche Werke I/2, Cotta 1857, p. 56 (IA 10046891 ; OCR corrigé sur l'image, ſ → s)",
     ".collation/schelling_bruno_1802.txt": "Schelling, Bruno, oder über das göttliche und natürliche Princip der Dinge (1802) — Sämmtliche Werke I/4, Cotta 1859, p. 223 (IA 10046893 ; OCR corrigé sur l'image)",
     ".collation/schelling_freiheit_1834.txt": "Schelling, Philosophische Untersuchungen über das Wesen der menschlichen Freiheit (1809), 2e éd. 1834, p. 58-59 (IA 11273739 ; OCR corrigé sur l'image)",
-    ".collation/schelling_system_1800.txt": "F. W. J. Schelling, System des transcendentalen Idealismus, Tübingen, J. G. Cotta, 1800 — exemplaire Bayer. Staatsbibliothek, numérisation Google / Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, CC-PD-M ; 18 passages sur 17 folios (f. VI, 1, 5, 6, 19, 36, 46, 49, 51, 310, 435, 444, 463, 474, 476, 480, 484), OCR corrigé sur l'image ; le f. 475 est dans schelling_organon_1800.txt"
+    ".collation/schelling_system_1800.txt": "F. W. J. Schelling, System des transcendentalen Idealismus, Tübingen, J. G. Cotta, 1800 — exemplaire Bayer. Staatsbibliothek, numérisation Google / Internet Archive `bub_gb_pNcAAAAAcAAJ_2`, CC-PD-M ; 18 passages sur 17 folios (f. VI, 1, 5, 6, 19, 36, 46, 49, 51, 310, 435, 444, 463, 474, 476, 480, 484), OCR corrigé sur l'image ; le f. 475 est dans schelling_organon_1800.txt",
+    ".collation/peirce_idees_claires_1879.txt": "C. S. Peirce, « La Logique de la science. — Deuxième partie : Comment rendre nos idées claires », Revue philosophique de la France et de l'étranger, Paris, G. Baillière, t. VII (4e année, n° 1), janvier 1879, p. 39-57 (Wikisource fr, transcription du fac-similé, repères de page 39-57)",
+    ".collation/peirce_ideas_clear_1878.txt": "C. S. Peirce, « Illustrations of the Logic of Science. — Second Paper. — How to Make Our Ideas Clear », Popular Science Monthly, New York, D. Appleton, vol. 12, janvier 1878, p. 286-302 (Wikisource en, transcription intégrale ; la page transcrite ne porte pas d'ancrages de page individuels)"
   }
 }
