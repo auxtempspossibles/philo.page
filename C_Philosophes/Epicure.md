@@ -98,6 +98,7 @@
 ## Concepts associés
 - **Ataraxie** → [[E_Concepts/Ataraxie/Ataraxie|Ataraxie]]
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] (définie par Épicure comme ataraxie + aponie, non comme bios theōrētikos)
+- **Joie** → [[E_Concepts/Joie/Joie|Joie]] (la *khara* du plaisir en mouvement : elle n'est pas la fin, qui est l'absence de trouble)
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] (justice comme contrat, non comme nature)
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] (le clinamen comme source de spontanéité)
 - **Substance (atomes)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance]]

@@ -89,6 +89,7 @@ Spinoza est le **pivot de la philosophie moderne** : pour Hegel, on ne peut phil
 ## Concepts associés
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
+- **Joie** → [[E_Concepts/Joie/Joie|Joie]] — la *laetitia* comme passage à une plus grande perfection, la *tristitia* comme diminution de la puissance d'agir (III, définitions des affections).
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]]
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Être** → [[E_Concepts/Etre/Etre|Être]]

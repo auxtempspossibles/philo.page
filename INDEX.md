@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 99 œuvres et 105 concepts.
+> 11 disciplines, 154 fiches de penseur, 99 œuvres et 106 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 99 |
-| Concepts (`E_Concepts/`) | 105 |
+| Concepts (`E_Concepts/`) | 106 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 99 œuvres |
-| `E_Concepts/` | 105 concepts |
+| `E_Concepts/` | 106 concepts |
 
 ## Les sept périodes
 
@@ -600,7 +600,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-105 fiches de concepts, classées alphabétiquement.
+106 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -650,6 +650,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Intentionnalite/Intentionnalite|L'intentionnalité (concept)]] — L'intentionnalité est la propriété de la conscience de toujours viser un objet : percevoir,
 - [[E_Concepts/Intersectionnalite/Intersectionnalite|L'intersectionnalité (concept)]] — Le terme est dû à Kimberlé Crenshaw, dans deux articles de 1989 et 1991, où il désigne
 - [[E_Concepts/Intuition/Intuition|L'intuition (concept)]] — Chez [[C_Philosophes/Bergson|Bergson]], l'intuition est une méthode, non un sentiment ni une faculté mystique 
+- [[E_Concepts/Joie/Joie|Joie (concept)]] — La joie est l'affect d'une existence qui s'accroît. Elle se distingue du plaisir passager par sa
 - [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu (concept)]] — Le juste milieu (mésotès) définit la vertu morale chez Aristote comme un  milieu entre deux
 - [[E_Concepts/Justice/Justice|La justice (concept)]] — La justice est le principe qui organise l'attribution des biens, droits et devoirs dans une communauté. Elle s
 - [[E_Concepts/Langage/Langage|Le langage (concept)]] — Le langage n'est plus, au XXe siècle, un simple véhicule de la pensée : il devient le
