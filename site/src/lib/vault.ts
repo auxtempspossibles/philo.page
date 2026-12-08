@@ -343,7 +343,9 @@ function platformForHost(host: string): PlatformMeta {
 function truncateLabel(text: string, max = 42): string {
   const clean = text.replace(/\s+/g, ' ').trim();
   if (clean.length <= max) return clean;
-  return clean.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+  const cut = clean.slice(0, max - 1);
+  const wordCut = cut.replace(/\s+\S*$/, '');
+  return (wordCut.length >= Math.floor(max * 0.55) ? wordCut : cut) + '…';
 }
 
 function urlTail(url: string): string {
@@ -405,7 +407,7 @@ function buildSourceLinks(refs: Array<{ url: string; text: string }>): SourceLin
     } else {
       label = `${meta.verb} ${meta.platform}`;
     }
-    label = truncateLabel(label);
+    label = truncateLabel(label, multi ? 42 : 54);
 
     const seen = labelCounts.get(label) || 0;
     labelCounts.set(label, seen + 1);
@@ -434,7 +436,7 @@ function classifySourceKind(
   if (bold.includes('primaire')) return 'primary';
   if (bold.includes('encyclop')) return 'encyclopedia';
   if (bold.includes('étude') || bold.includes('etude') || bold.includes('secondaire')) return 'study';
-  if (bold.includes('imprim') || bold.includes('papier') || bold.includes('édition') || bold.includes('edition')) {
+  if (bold.includes('imprim') || bold.includes('papier')) {
     return 'print';
   }
   if (links.length === 0) return 'print';

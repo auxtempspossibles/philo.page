@@ -63,10 +63,10 @@
   ```markdown
   ## Sources
   - **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
-- **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
-- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
-- **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
-- **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
+  - **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+  - **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+  - **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+  - **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
   ```
 
 - **Maillage minimal** sur toute fiche créée/modifiée : au moins **3 liens internes** `[[...]]` dont au moins **1 hub** (période, discipline, concept ou tradition).
