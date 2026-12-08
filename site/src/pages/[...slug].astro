@@ -395,5 +395,249 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
       )}
     </aside>
   </div>
+
+  {entry.toc.length >= 3 && (
+    <>
+      <button
+        type="button"
+        class="mobile-toc-fab"
+        id="mobile-toc-fab"
+        aria-expanded="false"
+        aria-controls="mobile-toc-sheet"
+        aria-label="Ouvrir le sommaire de la fiche"
+      >
+        <svg
+          class="mobile-toc-fab-icon"
+          viewBox="0 0 18 18"
+          width="16"
+          height="16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <line x1="3" y1="4.5" x2="15" y2="4.5" />
+          <line x1="3" y1="9" x2="12.5" y2="9" />
+          <line x1="3" y1="13.5" x2="10.5" y2="13.5" />
+        </svg>
+        <span class="mobile-toc-fab-label" id="mobile-toc-fab-label">Sommaire</span>
+        <span class="mobile-toc-fab-count" id="mobile-toc-fab-count">
+          1/{entry.toc.length}
+        </span>
+      </button>
+
+      <div class="mobile-toc-backdrop" id="mobile-toc-backdrop" hidden>
+        <div
+          class="mobile-toc-sheet"
+          id="mobile-toc-sheet"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="mobile-toc-title"
+        >
+          <div class="mobile-toc-handle" aria-hidden="true"></div>
+          <div class="mobile-toc-sheet-head">
+            <div class="mobile-toc-sheet-heading">
+              <h2 class="mobile-toc-sheet-title" id="mobile-toc-title">Sommaire</h2>
+              <p class="mobile-toc-sheet-subtitle">{entry.title}</p>
+            </div>
+            <button
+              type="button"
+              class="mobile-toc-close"
+              id="mobile-toc-close"
+              aria-label="Fermer le sommaire"
+            >
+              ×
+            </button>
+          </div>
+
+          <nav class="mobile-toc-nav" aria-label="Sommaire de la fiche">
+            <ul class="mobile-toc-list">
+              {entry.toc.map((item) => (
+                <li class={item.depth === 3 ? 'toc-depth-3' : ''}>
+                  <a href={`#${item.id}`} data-mobile-toc-id={item.id}>
+                    {item.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div class="mobile-toc-actions">
+            <button type="button" class="mobile-toc-action" id="mobile-toc-top">
+              <span aria-hidden="true">↑</span>
+              <span>Haut de page</span>
+            </button>
+            <a class="mobile-toc-action" href="#sources" data-mobile-toc-close-link>
+              <span>Sources &amp; références</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <script is:inline>
+        (function () {
+          const fab = document.getElementById('mobile-toc-fab');
+          const fabLabel = document.getElementById('mobile-toc-fab-label');
+          const fabCount = document.getElementById('mobile-toc-fab-count');
+          const backdrop = document.getElementById('mobile-toc-backdrop');
+          const sheet = document.getElementById('mobile-toc-sheet');
+          const closeBtn = document.getElementById('mobile-toc-close');
+          const topBtn = document.getElementById('mobile-toc-top');
+          if (!fab || !backdrop || !sheet) return;
+
+          const mobileQuery = window.matchMedia('(max-width: 860px)');
+          const drawer = document.querySelector('.article-mobile-drawer');
+          const links = Array.from(sheet.querySelectorAll('a[data-mobile-toc-id]'));
+          const targets = links
+            .map((link) => {
+              const id = link.getAttribute('data-mobile-toc-id');
+              const el = id ? document.getElementById(id) : null;
+              return el ? { id, el, link, text: (link.textContent || '').trim() } : null;
+            })
+            .filter(Boolean);
+
+          let drawerVisible = Boolean(drawer);
+          let isOpen = false;
+          let activeIndex = 0;
+
+          function updateFabVisibility() {
+            if (!mobileQuery.matches || isOpen) {
+              fab.classList.remove('is-visible');
+              return;
+            }
+            const scrolledEnough = drawer ? !drawerVisible && window.scrollY > 120 : window.scrollY > 280;
+            fab.classList.toggle('is-visible', scrolledEnough);
+          }
+
+          function updateActiveSection() {
+            if (!targets.length) return;
+            const threshold = 135;
+            let current = 0;
+            for (let i = 0; i < targets.length; i++) {
+              const rect = targets[i].el.getBoundingClientRect();
+              if (rect.top <= threshold) {
+                current = i;
+              } else {
+                break;
+              }
+            }
+            if (current === activeIndex && fabLabel && fabLabel.dataset.ready === '1') return;
+            activeIndex = current;
+            targets.forEach((item, idx) => {
+              const active = idx === activeIndex;
+              item.link.classList.toggle('is-active', active);
+              if (active) {
+                item.link.setAttribute('aria-current', 'location');
+              } else {
+                item.link.removeAttribute('aria-current');
+              }
+            });
+            if (fabLabel) {
+              fabLabel.textContent = targets[activeIndex].text || 'Sommaire';
+              fabLabel.dataset.ready = '1';
+            }
+            if (fabCount) {
+              fabCount.textContent = `${activeIndex + 1}/${targets.length}`;
+            }
+          }
+
+          function openSheet() {
+            if (isOpen) return;
+            isOpen = true;
+            updateActiveSection();
+            backdrop.hidden = false;
+            requestAnimationFrame(() => backdrop.classList.add('is-open'));
+            fab.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+            updateFabVisibility();
+            const activeItem = targets[activeIndex];
+            if (activeItem) {
+              activeItem.link.scrollIntoView({ block: 'nearest' });
+            }
+            if (closeBtn) closeBtn.focus();
+          }
+
+          function closeSheet(restoreFocus) {
+            if (!isOpen) return;
+            isOpen = false;
+            backdrop.classList.remove('is-open');
+            backdrop.hidden = true;
+            fab.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+            updateFabVisibility();
+            if (restoreFocus) fab.focus();
+          }
+
+          fab.addEventListener('click', () => {
+            if (isOpen) closeSheet(true);
+            else openSheet();
+          });
+
+          if (closeBtn) {
+            closeBtn.addEventListener('click', () => closeSheet(true));
+          }
+
+          backdrop.addEventListener('click', (event) => {
+            if (event.target === backdrop) closeSheet(true);
+          });
+
+          sheet.addEventListener('click', (event) => {
+            const anchor = event.target.closest('a[href^="#"]');
+            if (anchor) closeSheet(false);
+          });
+
+          if (topBtn) {
+            topBtn.addEventListener('click', () => {
+              closeSheet(false);
+              const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+              window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+            });
+          }
+
+          document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && isOpen) {
+              event.preventDefault();
+              closeSheet(true);
+            }
+          });
+
+          if (drawer && 'IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(
+              (entries) => {
+                drawerVisible = entries[0].isIntersecting;
+                updateFabVisibility();
+              },
+              { threshold: 0 }
+            );
+            observer.observe(drawer);
+          }
+
+          let ticking = false;
+          window.addEventListener(
+            'scroll',
+            () => {
+              if (ticking) return;
+              ticking = true;
+              requestAnimationFrame(() => {
+                ticking = false;
+                updateFabVisibility();
+                updateActiveSection();
+              });
+            },
+            { passive: true }
+          );
+
+          mobileQuery.addEventListener('change', () => {
+            if (!mobileQuery.matches && isOpen) closeSheet(false);
+            updateFabVisibility();
+          });
+
+          updateActiveSection();
+          updateFabVisibility();
+        })();
+      </script>
+    </>
+  )}
 </BaseLayout>
 )}

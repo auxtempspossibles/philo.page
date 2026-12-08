@@ -973,6 +973,272 @@ a.pill:hover {
   font-size: 0.8rem;
 }
 
+/* Mobile floating TOC (≤ 860px only) */
+.mobile-toc-fab,
+.mobile-toc-backdrop {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .mobile-toc-fab {
+    position: fixed;
+    right: 1rem;
+    bottom: calc(1rem + env(safe-area-inset-bottom));
+    z-index: 45;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: calc(100vw - 2rem);
+    padding: 0.62rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: color-mix(in srgb, var(--bg-elevated) 94%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 0.83rem;
+    font-weight: 600;
+    line-height: 1.2;
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.15s ease;
+  }
+
+  .mobile-toc-fab.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .mobile-toc-fab:hover,
+  .mobile-toc-fab:focus-visible {
+    border-color: var(--accent);
+    outline: none;
+  }
+
+  .mobile-toc-fab-icon {
+    flex-shrink: 0;
+    color: var(--accent);
+  }
+
+  .mobile-toc-fab-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 48vw;
+  }
+
+  .mobile-toc-fab-count {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-muted);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.12rem 0.45rem;
+  }
+
+  .mobile-toc-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 55;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: rgba(15, 14, 12, 0.48);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    opacity: 0;
+    transition: opacity 0.18s ease;
+  }
+
+  .mobile-toc-backdrop[hidden] {
+    display: none;
+  }
+
+  .mobile-toc-backdrop.is-open {
+    opacity: 1;
+  }
+
+  .mobile-toc-sheet {
+    width: 100%;
+    max-width: 560px;
+    max-height: 78dvh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-elevated);
+    border-top: 1px solid var(--border);
+    border-radius: 16px 16px 0 0;
+    box-shadow: var(--shadow-md);
+    padding: 0.5rem 0 max(0.85rem, env(safe-area-inset-bottom));
+    transform: translateY(20px);
+    transition: transform 0.2s ease;
+  }
+
+  .mobile-toc-backdrop.is-open .mobile-toc-sheet {
+    transform: translateY(0);
+  }
+
+  .mobile-toc-handle {
+    width: 36px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: 0 auto 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .mobile-toc-sheet-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.25rem 1.1rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+
+  .mobile-toc-sheet-heading {
+    min-width: 0;
+  }
+
+  .mobile-toc-sheet-title {
+    margin: 0;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-muted);
+  }
+
+  .mobile-toc-sheet-subtitle {
+    margin: 0.2rem 0 0;
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mobile-toc-close {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text);
+    font-size: 1.2rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .mobile-toc-close:hover,
+  .mobile-toc-close:focus-visible {
+    border-color: var(--accent);
+    color: var(--accent);
+    outline: none;
+  }
+
+  .mobile-toc-nav {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0.65rem 0.75rem;
+    flex: 1 1 auto;
+  }
+
+  .mobile-toc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .mobile-toc-list a {
+    display: block;
+    padding: 0.5rem 0.7rem;
+    border-radius: 8px;
+    border-left: 2px solid transparent;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+
+  .mobile-toc-list .toc-depth-3 {
+    padding-left: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .mobile-toc-list a:hover {
+    color: var(--text);
+    background: var(--bg-subtle);
+    text-decoration: none;
+  }
+
+  .mobile-toc-list a.is-active {
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-left-color: var(--accent);
+    font-weight: 600;
+  }
+
+  .mobile-toc-actions {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.7rem 1rem 0;
+    border-top: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+
+  .mobile-toc-action {
+    flex: 1 1 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.55rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .mobile-toc-action:hover,
+  .mobile-toc-action:focus-visible {
+    border-color: var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+    outline: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-toc-fab,
+  .mobile-toc-backdrop,
+  .mobile-toc-sheet {
+    transition: none;
+  }
+}
+
 /* Article Main */
 .article-main {
   min-width: 0;
@@ -1166,6 +1432,7 @@ a.pill:hover {
   margin-top: 2.5rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
+  scroll-margin-top: 5rem;
 }
 
 .sources-head {
