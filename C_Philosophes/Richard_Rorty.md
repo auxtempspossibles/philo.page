@@ -61,6 +61,7 @@
 - **Opposition · [[C_Philosophes/Foucault|Foucault]]** → critique et réforme libérale contre généalogie du pouvoir sans espoir social.
 - **Continuité · [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]]** (1916) → le livre que le néopragmatisme reprend comme point de départ.
 - **Continuité · [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]]** (1907) → le manifeste du mouvement que le néopragmatisme rehablite contre le naturalisme.
+- **Continuité (critique) · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → Rorty retient de la section IV la solidarité d'enquête comme source de l'objectivité, mais rejette la convergence finale « prédestinée » de la communauté des chercheurs.
 
 ## Hubs
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].

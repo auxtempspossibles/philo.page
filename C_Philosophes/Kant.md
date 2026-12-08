@@ -68,6 +68,7 @@
 - **Rejet · [[C_Philosophes/Fichte|Fichte]]** — supprime la chose en soi : du criticisme à l'idéalisme subjectif du Moi pur ([[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idéalisme subjectif]], [[E_Concepts/Tathandlung/Tathandlung|Tathandlung]], [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das absolute Ich]]) ; [[E_Concepts/Eudaimonia/Eudaimonia|eudémonisme]] et [[E_Concepts/Idee_innee/Idee_innee|idées innées]] écartés par la morale du devoir.
 - **Continuité · [[C_Philosophes/Rawls|Rawls]]** — Réactive la notion d'impératif catégorique dans sa théorie de la justice : les principes doivent être universalisables.
 - **Reprise · [[C_Philosophes/Heidegger|Heidegger]]** — Interprète et dépasse la Critique de la Raison pure dans une herméneutique de la facticité et une analytique de l'existence (Dasein).
+- **Postérité · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) — l'anti-cartésianisme peircien prend appui sur la troisième Critique : la clarté conceptuelle ne se joue pas dans l'intuition mais dans les effets pratiques concevables ; Kant reste la référence contre laquelle se pense la logique « à priori » critiquée en section I.
 
 ## Hubs
 - **Période** → [[04_Modernite/periode|Modernité]]

@@ -11,7 +11,7 @@
 |---|---|---|
 | *Questions concernant certaines facultés attribuées à l'homme* | 1868 | Anti-cartésianisme : pas d'intuition, pas d'introspection pure |
 | *La fixation de la croyance* | 1877 | Doute-croyance ; les quatre méthodes |
-| *Comment rendre nos idées claires* | 1878 | La maxime pragmatiste |
+| [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|*Comment rendre nos idées claires*]] | 1878 | La maxime pragmatiste (version française de 1879 citée par Peirce comme autorisée) |
 | *Devinette de l'énigme* | 1887-1888 | Tychisme, synéchisme, agapisme |
 | *Ce qu'est le pragmatisme* | 1905 | Le « pragmaticisme » contre le pragmatisme de James |
 | *L'argument négligé pour la réalité de Dieu* | 1908 | La religion comme instinct rationnel |
