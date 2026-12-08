@@ -184,7 +184,9 @@ const parcours = [
     heroInput?.addEventListener('focus', () => {
       if (window.__openPhiloSearch) {
         window.__openPhiloSearch(heroInput.value);
-        heroInput.blur();
+        // La modale prend le focus dans le geste ; blurer ici fermerait le clavier
+        // que le tap vient d'ouvrir sur iOS (d'où le deuxième tap nécessaire).
+        if (document.activeElement === heroInput) heroInput.blur();
       }
     });
 
