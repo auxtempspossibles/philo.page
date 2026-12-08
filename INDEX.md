@@ -202,7 +202,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Charles_Baudelaire|Charles Baudelaire]] — Naissance : 9 avril 1821, Paris
 - [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
 - [[C_Philosophes/Epictete|Épictète]] — Né vers 50 à Hiérapolis en Phrygie (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mi
-- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, Londres (York House, demeure familiale près de Whitehall)
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
@@ -369,7 +369,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
 - [[C_Philosophes/Fiodor_Dostoievski|Fiodor Dostoïevski]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Empire russe).
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
-- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, Londres (York House, demeure familiale près de Whitehall)
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
