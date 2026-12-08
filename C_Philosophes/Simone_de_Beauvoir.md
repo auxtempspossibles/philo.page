@@ -1,94 +1,80 @@
 # Simone de Beauvoir
 
 ## Biographie
-- **Naissance :** 9 janvier 1908, Paris
-- **Décès :** 14 avril 1986, Paris
-- **Contexte historique :** Deux guerres mondiales, décolonisation, mouvements féministes des années 1960-70
-- **Formation / Parcours :** Élève à l'École Normale Supérieure de Sèvres (première femme admissible). Premier au concours d'agrégation de philosophie en 1929 (devançant Sartre, deuxième). Enseigne au lycée Molière, puis au lycée Jeanne-d'Arc. Compagne de Sartre (relation ouverte). Membre du mouvement de libération des femmes (MLF).
+- **Naissance :** 9 janvier 1908, Paris.
+- **Décès :** 14 avril 1986, Paris.
+- **Contexte historique :** Deux guerres mondiales, décolonisation et mobilisations féministes de l'après-guerre.
+- **Formation / Parcours :** Formée à la philosophie à la Sorbonne, elle réussit l'agrégation en 1929, à 21 ans, derrière Jean-Paul Sartre. Elle enseigne jusqu'en 1943, puis se consacre à l'écriture. En 1945, elle participe avec Sartre, Merleau-Ponty et d'autres à la fondation de la revue *Les Temps modernes*. En 1970, elle signe le « Manifeste des 343 », pétition en faveur du droit à l'avortement.
+- **Repères de publication :** *Pour une morale de l'ambiguïté* paraît en 1947 ; *Le Deuxième Sexe* en 1949 ; *La Vieillesse* en 1970. Ces essais jalonnent le passage de l'éthique existentialiste à l'analyse des oppressions et de l'âge.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
-|---|---|---|
-| L'Invitée | 1943 | Premier roman, existentialisme appliqué à la fiction |
-| Pour une morale de l'ambiguïté | 1947 | Fondement de son éthique existentialiste : liberté située, responsabilité, projets concrets |
-| Le Deuxième Sexe | 1949 | Œuvre fondatrice du féminisme moderne ; analyse de la construction historique de la féminité |
-| Tous les hommes sont mortels | 1946 | Roman philosophique sur l'immortalité, le temps, l'engagement et le sens de l'existence |
-| La force des choses | 1963 | Tome autobiographique sur les années 1944-1962 : engagement politique, décolonisation, vieillissement |
-| Une mort très douce | 1964 | Récit sur la maladie et la mort de sa mère ; réflexion sur le corps, la vieillesse et l'accompagnement |
-| La Vieillesse | 1970 | Analyse de la condition des vieux ; suite thématique du Deuxième Sexe appliquée au vieillissement |
-| Mémoires d'une fille rangée (4 vol.) | 1958-1972 | Autobiographie, de l'enfance à la Libération |
-| Les Belles Images | 1966 | Roman sur les rapports de pouvoir et la représentation |
+|---|---:|---|
+| *L'Invitée* | 1943 | Roman qui met à l'épreuve la coexistence des libertés et la relation à autrui. |
+| *Pour une morale de l'ambiguïté* | 1947 | Essai d'éthique existentialiste sur la liberté, la responsabilité et les autres. |
+| *Le Deuxième Sexe* | 1949 | Enquête historique et philosophique sur la situation des femmes et leur constitution en Autre. |
+| *Les Mandarins* | 1954 | Roman sur les choix intellectuels et politiques de l'après-guerre. |
+| *Mémoires d'une jeune fille rangée* | 1958 | Premier volume de son autobiographie. |
+| *La Force des choses* | 1963 | Récit autobiographique de l'après-guerre et de ses engagements. |
+| *Une mort très douce* | 1964 | Récit de la maladie et de la mort de sa mère. |
+| *La Vieillesse* | 1970 | Étude de la condition des personnes âgées, de ses dimensions sociales et matérielles. |
 
 ## Idées clés
-1. **« On ne naît pas femme : on le devient. »** — La féminité n'est pas une essence naturelle mais une construction sociale et historique. Le « Deuxième Sexe » désigne la position de la femme comme l'Autre par rapport à l'homme (le Sujet absolu).
-2. **L'Altérité** — Inspirée de Hegel et Sartre : l'homme s'est posé comme Sujet absolu, faisant de la femme l'Altérité absolue. Cette relation d'aliénation est au cœur de l'oppression féminine.
-3. **La situation et la liberté** — Les femmes sont « situées » (économiquement, socialement, biologiquement) mais restent libres de se saisir comme sujets. La liberté s'exerce dans la situation, pas contre elle.
-4. **Transcendance et immanence** — Beauvoir reprend la distinction de Hegel. La transcendance est le mouvement par lequel un sujet se projette vers des buts, agit sur le monde et se dépasse. L'immanence est l'enfermement dans la répétition, la passivité et la nature. La société assigne traditionnellement la transcendance aux hommes et l'immanence aux femmes ; l'émancipation consiste à reconquérir la transcendance pour toute conscience.
-5. **L'éthique de l'ambiguïté** — L'être humain est à la fois liberté et facticité, transcendance et immanence. L'éthique consiste à assumer cette ambiguïté sans se tromper sur soi-même (mauvaise foi). Contrairement à Sartre, Beauvoir refuse l'opposition rigide entre pour-soi et en-soi ; elle cherche une morale des projets concrets, de l'engagement et de la solidarité.
-6. **La solidarité** — Ma liberté ne se conquiert jamais seule : elle dépend de celle des autres. L'oppression d'un groupe limite la liberté de tous. Cette dimension collective distingue sa morale de l'ambiguïté d'un existentialisme purement individualiste.
-7. **La maternité comme situation** — La grossesse et la maternité ne sont pas des destins naturels mais des situations que les femmes peuvent choisir d'assumer comme projet ou refuser.
-8. **Le vieillissement** — Dans *La Vieillesse* et *Une mort très douce*, Beauvoir montre que la vieillesse est aussi une construction sociale : le vieil homme devient l'Autre, rejeté par une société qui ne veut plus voir la finitude du corps. La dignité du sujet âgé exige qu'on le reconnaisse dans sa transcendance malgré la dépendance croissante.
-9. **L'engagement et l'écriture** — Beauvoir refuse la séparation entre vie, pensée et action. Romancière, essayiste, autobiographe et militante, elle transforme chaque genre en véhicule philosophique : le récit personnel devient analyse de la situation, le roman une expérimentation morale, l'essai politique une prolongation de l'éthique de l'ambiguïté.
+1. **La liberté située** — La liberté n'est ni toute-puissante ni annulée par les conditions matérielles : elle se déploie dans une situation, au moyen de projets concrets. Dans [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe]], Beauvoir analyse comment l'éducation, le travail et les institutions limitent les possibilités offertes aux femmes sans les réduire à un destin naturel. Cette approche rejoint la réflexion sur la [[E_Concepts/Liberte/Liberte|liberté]].
+2. **Ambiguïté de l'existence** — L'humain est à la fois facticité — corps, passé, conditions reçues — et transcendance, c'est-à-dire capacité de se projeter. Dans *Pour une morale de l'ambiguïté*, l'éthique ne supprime pas cette tension : elle demande de l'assumer plutôt que de se réfugier dans des valeurs prétendument absolues ou dans le « sérieux » qui décharge le sujet de sa responsabilité. Ce refus de fuir sa situation rejoint le concept d'[[E_Concepts/Authenticite/Authenticite|authenticité]].
+3. **Vouloir sa liberté avec celle des autres** — La liberté ne se réalise pas dans l'isolement. Les projets humains s'inscrivent dans un monde partagé et dépendent des possibilités ouvertes à autrui ; l'oppression compromet donc la liberté et l'action de celles et ceux qu'elle assujettit. Cette exigence engage une pratique de solidarité, pas seulement une adhésion abstraite à la liberté.
+4. **Immanence et transcendance** — Beauvoir décrit l'assignation historique des femmes à la répétition domestique et à l'immanence, tandis que les hommes sont reconnus comme sujets de projets et de dépassement. Il s'agit d'une organisation sociale et politique, non d'une différence de nature qui rendrait cette répartition inévitable.
+5. **La femme comme Autre** — Dans *Le Deuxième Sexe*, la femme est construite comme l'Autre relatif d'un homme posé comme sujet et mesure de l'universel. Beauvoir reprend la question hégélienne de la reconnaissance, mais étudie la stabilité historique de cette asymétrie et les conditions matérielles qui l'entretiennent. Cette assignation est une forme d'[[E_Concepts/Alienation/Alienation|aliénation]].
+6. **Devenir et situation** — La formule du devenir ne nie pas le corps : elle récuse l'idée qu'une biologie suffirait à expliquer une existence. Le corps prend sens dans une situation historique, sociale et vécue.
+7. **Vieillesse et altérité** — *La Vieillesse* examine la manière dont les sociétés marginalisent les personnes âgées, notamment par la dépendance économique et la perte de reconnaissance. Beauvoir y prolonge l'analyse des rapports entre condition imposée, corps vécu et possibilités d'agir, au croisement de la [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|philosophie politique]] et de l'éthique.
+8. **Une philosophie écrite dans plusieurs genres** — Essais, romans et autobiographies sont chez Beauvoir des formes complémentaires d'examen de l'expérience, des choix et des rapports de pouvoir. Sa pensée ne se limite donc pas à *Le Deuxième Sexe* ni à un système abstrait détaché des situations vécues.
+9. **Enquête historique** — Dans *Le Deuxième Sexe*, Beauvoir confronte les discours biologiques, psychanalytiques et matérialistes à des récits, des mythes et des expériences vécues. Cette méthode vise à comprendre comment une situation se constitue, plutôt qu'à déduire l'existence des femmes d'une cause unique.
+10. **Universalité en débat** — La portée générale de son analyse de « la femme » a été discutée, notamment au regard des différences de classe, de race et d'histoire coloniale. La méthode de la situation permet de poser la question de l'universel sans tenir pour identiques les expériences de toutes les femmes.
 
 ## Courant / École philosophique
-- **Existentialisme** (avec Sartre) → [[B_Disciplines/Existentialisme/Existentialisme\|Existentialisme]]
-- **Féminisme existentialiste** (courant qu'elle a fondé)
-- **Philosophies de l'engagement**
-- **Éthique** → [[B_Disciplines/Ethique/Ethique\|Éthique]]
+- **Existentialisme** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
+- **Éthique** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Féminisme existentialiste** et philosophie de l'engagement → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]].
+- **Existentialisme du XXe siècle** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme (XXe siècle)]].
 
 ## Période
-- **XXe siècle** → [[06_Xxe_Siecle/periode\|XXe siècle]]
+- **XXe siècle** → [[06_Xxe_Siecle/periode|XXe siècle]]
 
 ## Concepts liés
-- **Liberté** → [[E_Concepts/Liberte/Liberte\|Liberté]]
-- **Authenticité** → [[E_Concepts/Authenticite/Authenticite\|Authenticité]]
-
-## Influences
-- **A l'influence de :** Hegel (maître/esclave), Sartre (liberté, mauvaise foi), Kierkegaard (angoisse)
-- **Elle a influencé :** Betty Friedan, Kate Millett, les féministes de la deuxième vague, Judith Butler (qui critique sa conception de l'« essence » féminine)
-
-## Citations marquantes
-> « On ne naît pas femme : on le devient. » — Le Deuxième Sexe
-> « L'on ne naît pas femme, on le devient. Aucun destin biologique, aucune force économique, ne crée à part le genre humain la femelle esclave. » — Le Deuxième Sexe
-> « La femme est définie et différenciée par rapport à l'homme ; celui-ci se pose comme sujet, l'autre comme objet. » — Le Deuxième Sexe
-> « Ma liberté, en affirmant la sienne, se trouve justifiée. » — Pour une morale de l'ambiguïté
-> « Il faut vouloir vivre pour vivre, et il faut agir pour vouloir vivre. » — Pour une morale de l'ambiguïté
-> « Le temps qui coule m'emporte sans que je puisse le retenir ; je suis ce temps perpétuellement recommencé. » — La force des choses
-
-## Liens avec d'autres philosophes
-- **Continuité · [[Sartre\|Sartre]]** → Compagne et interlocutrice philosophique. Partage l'existentialisme mais développe une éthique de l'ambiguïté plus riche et une attention aux situations concrètes (femme, vieillesse). Différence : Sartre se concentre sur la liberté abstraite, Beauvoir sur la liberté située et la solidarité.
-- **Contemporain · [[Camus\|Camus]]** → Proche du cercle existentialiste parisien ; même époque, même engagement dans la presse (*Combat*) et les débats moraux de l'après-guerre. Différence : Camus pense l'absurde et la révolte, Beauvoir l'altérité et l'émancipation.
-- **Contemporain · [[Merleau-Ponty\|Merleau-Ponty]]** → Collègue et ami au sein de la revue *Les Temps modernes*. Merleau-Ponty, comme Beauvoir, insiste sur le corps et la situation, contre le dualisme sartrien pur de la conscience.
-- **Influence · [[Hegel\|Hegel]]** → La dialectique maître/esclave est réinterprétée par Beauvoir pour l'analyse de la relation hommes/femmes et la distinction transcendance/immanence.
-- **Opposition · [[Judith_Butler\|Judith Butler]]** → Critique Beauvoir pour son essentialisme implicite (elle parle d'une « expérience féminine » universelle). Butler développe l'idée que le genre est performatif, pas seulement construit.
-- **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]]** → la critique du regard qui assigne l'autre et de l'aliénation qu'il produit, dans deux contextes d'oppression.
-- **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → la situation concrète contre l'abstraction des droits, dans une inspiration libérale.
-
-## Hubs
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
-- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]].
-- **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme (XXe, courant)]].
-- **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
-- **Œuvre** → [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe]] (« on ne naît pas femme, on le devient », l'Altérité).
-
-## Concepts associés
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]]
-- **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]]
-- **Être** → [[E_Concepts/Etre/Etre|Être]]
-- **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
+- **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]]
 
-## Notes personnelles
-- **Le Deuxième Sexe** a été censuré aux États-Unis à sa publication (1953). C'est l'un des livres les plus importants du XXe siècle pour la pensée féministe.
-- La relation avec Sartre était **ouverte** (relations sexuelles multiples, mais engagement moral partagé). Beauvoir théorise cette ouverture dans ses romans et ses mémoires.
-- Elle a aussi écrit sur la **vieillesse** (*La Vieillesse*, 1970), un livre puissant sur la manière dont la société rejette les vieux, peu connu comparé au *Deuxième Sexe* mais analytiquement continu avec lui.
-- Le concept de **« situation »** est crucial : contrairement à l'idée reçue sur l'existentialisme comme « liberté absolue », Beauvoir insiste sur le fait que la liberté s'exerce toujours dans une situation concrète (classe, genre, âge, époque).
-- **Pour une morale de l'ambiguïté** est sa contribution propre à l'[[B_Disciplines/Ethique/Ethique\|éthique]] : pas de valeurs transcendantes, mais une exigence de cohérence entre le projet libre et le respect de la liberté d'autrui.
-- **Tous les hommes sont mortels** explore, sous forme romanesque, la question de l'immortalité : un homme neuf qui vit plusieurs siècles finit par perdre le sens de l'engagement et de la nouveauté. L'ouvrage illustre que la mort et la finitude sont des conditions de la signification des projets.
-- **La force des choses** et **Une mort très douce** prolongent la méthode autobiographique : analyser une expérience vécue pour en dégager des structures générales de l'oppression, du vieillissement et de la relation au proche mourant.
-- **Postérité** : sa pensée reste centrale dans les études de genre, l'éthique féministe, la philosophie politique de la solidarité et la critique des âgismes. Son débat avec Judith Butler sur le statut du corps et du genre continue d'alimenter la théorie queer et l'anthropologie philosophique.
+## Influences et postérité
+- **Hegel** — La dialectique de la reconnaissance éclaire l'analyse de l'Autre ; Beauvoir insiste sur les conditions historiques qui maintiennent l'asymétrie entre les sexes.
+- **Sartre** — Proche et interlocuteur, il partage avec elle le vocabulaire existentialiste. Beauvoir développe toutefois une éthique et une analyse de la liberté attentive aux situations sociales et à l'oppression.
+- **Merleau-Ponty** — La phénoménologie du corps et de la perception constitue un contexte intellectuel important pour penser l'existence incarnée et située.
+- **Judith Butler** — Dans *Gender Trouble* (1990), Butler reprend la formule du devenir tout en critiquant les présupposés qui pourraient maintenir un sujet « femme » stable et universel ; sa théorie de la performativité déplace ainsi la question de la construction du genre.
+- **Réception féministe** — *Le Deuxième Sexe* nourrit les féminismes de l'après-guerre. Ses généralisations et la place limitée accordée aux expériences des femmes non blanches et des classes populaires ont aussi fait l'objet de critiques féministes et postcoloniales.
+- **Écriture et action** — Son engagement public, notamment autour du droit à l'avortement, prolonge sa thèse selon laquelle les libertés se jouent dans des conditions concrètes et collectives.
+
+## Citations marquantes
+> « On ne naît pas femme : on le devient. » — *Le Deuxième Sexe*, tome II, « Formation », chapitre I, « Enfance » (paraphrase de la traduction française, formulation couramment citée ; l'original est « On ne naît pas femme : on le devient »).
+
+> Beauvoir soutient qu'une liberté ne s'accomplit authentiquement qu'en s'étendant à travers la liberté des autres. — *Pour une morale de l'ambiguïté*, troisième partie, chapitre II, « Liberté et libération » (paraphrase).
+
+> La condition des personnes âgées est produite aussi par l'organisation sociale et économique, et non par la seule dégradation biologique. — *La Vieillesse*, première partie, chapitre I (paraphrase).
+
+## Liens avec d'autres philosophes
+- **Continuité · [[Sartre|Jean-Paul Sartre]]** → partage l'existentialisme, mais Beauvoir élabore une réflexion propre sur la liberté située, l'oppression et la dépendance réciproque des libertés.
+- **Contexte phénoménologique · [[Merleau-Ponty|Maurice Merleau-Ponty]]** → interlocuteur des débats de l'après-guerre et collaborateur des *Temps modernes* ; leurs travaux accordent une place centrale à l'existence incarnée.
+- **Influence critique · [[Hegel|G. W. F. Hegel]]** → la reconnaissance et la dialectique du maître et de l'esclave sont des ressources pour analyser l'altérité, retravaillées à partir de l'histoire des rapports entre les sexes.
+- **Postérité critique · [[Judith_Butler|Judith Butler]]** → reprend et déplace le problème du devenir en analysant la production répétée des normes de genre.
+- **Œuvre** → [[D_Oeuvres/Second_Sexe_Beauvoir/Second_Sexe_Beauvoir|Le Deuxième Sexe]].
+- **Concept** → [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]].
+
+## Sources
+- [Stanford Encyclopedia of Philosophy — Simone de Beauvoir](https://plato.stanford.edu/entries/beauvoir/) — biographie, existentialisme, éthique, féminisme et réception.
+- [Internet Encyclopedia of Philosophy — Simone de Beauvoir](https://iep.utm.edu/simone-de-beauvoir/) — biographie, œuvres et présentation doctrinale.
+- [Simone de Beauvoir, *The Second Sex*, trad. H. M. Parshley (1949)](https://uberty.org/wp-content/uploads/2015/09/1949_simone-de-beauvoir-the-second-sex.pdf) — traduction anglaise numérisée ; l'édition française de référence reste à préciser pour les paginations.
+- [Simone de Beauvoir, *The Ethics of Ambiguity*, troisième partie, chapitre II](https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm) — texte anglais consulté pour le repère du passage sur la liberté et autrui.
+- [Simone de Beauvoir — Encyclopaedia Britannica](https://www.britannica.com/biography/Simone-de-Beauvoir) — repères biographiques et bibliographiques.
 
 ---
-*Créée le : 2026-07-25*
-*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Fact-check : 2026-12-08 — vérifié : dates biographiques, agrégation, fondation des Temps modernes, engagements féministes, œuvres et repères doctrinaux (SEP, IEP, sources primaires indiquées) ; reste à vérifier : paginations des éditions françaises des citations et références détaillées à l'édition de* La Vieillesse *.*
