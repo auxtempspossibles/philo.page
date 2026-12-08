@@ -45,6 +45,9 @@
       ".collation/montesquieu_esprit_lois_L2_C1.txt",
       ".collation/montesquieu_esprit_lois_L3_C9.txt",
       ".collation/tocqueville_da_1848_II4_C6.txt"
+    ],
+    "D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek.md": [
+      ".collation/road_to_serfdom_1944.txt"
     ]
   },
   "editions": {
@@ -66,6 +69,7 @@
     ".collation/malebranche_recherche_livre6_1842.txt": "Malebranche, De la recherche de la vérité, Livre VI (De la méthode) — Œuvres de Malebranche, texte établi par Jules Simon, Paris, Charpentier, 1842, p. 456-607 (Wikisource fr, transcription du fac-similé, repères de page 456-607)",
     ".collation/montesquieu_esprit_lois_L2_C1.txt": "Montesquieu, De l'esprit des lois, éds Frères Garnier (Paris), 1777, livre II ch. I (« De la nature des trois divers gouvernemens »), p. 15-16 (Wikisource fr, transcription de l'édition 1777)",
     ".collation/montesquieu_esprit_lois_L3_C9.txt": "Montesquieu, De l'esprit des lois, éds Frères Garnier (Paris), 1777, livre III ch. IX (« Du principe du gouvernement despotique »), p. 53-54 (Wikisource fr, édition Garnier 1777)",
-    ".collation/tocqueville_da_1848_II4_C6.txt": "Tocqueville, De la démocratie en Amérique, Pagnerre (Paris), 1848, t. 4, quatrième partie ch. VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre » = livre II, partie IV, ch. 6), p. 309-319 (Wikisource fr)"
+    ".collation/tocqueville_da_1848_II4_C6.txt": "Tocqueville, De la démocratie en Amérique, Pagnerre (Paris), 1848, t. 4, quatrième partie ch. VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre » = livre II, partie IV, ch. 6), p. 309-319 (Wikisource fr)",
+    ".collation/road_to_serfdom_1944.txt": "F. A. Hayek, The Road to Serfdom, George Routledge & Sons, Londres, première édition, mars 1944 — fac-similé Internet Archive in.ernet.dli.2015.97402 (190 feuilles de scan) ; transcription faite page par page SUR L'IMAGE (scripts/ia_page.py), feuilles 5, 6, 17, 27, 38, 44, 51, 62, 83, 92, 98, 109, 122, 133, 171-172, 183 ; folios v, vi, 9, 19, 30, 36, 43, 54, 75, 84, 90, 101, 114, 125, 165-166, 177 ; pages liminaires romaines non indexables par collation.py. Le texte du corps est transcrit intégralement pour chaque page citée ; les notes de bas de page citées le sont aussi."
   }
 }
