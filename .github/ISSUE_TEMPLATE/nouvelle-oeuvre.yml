@@ -39,4 +39,4 @@ body:
         - [ ] `## Sources` au format canonique (`- **Type** — [Auteur, *Titre*, édition](https://...) — note`) avec ≥ 2 URLs HTTPS dont ≥ 1 autoritaire ; citations avec locus/statut (ou collationnées dans `.collation/`)
         - [ ] `INDEX.md` régénéré par `python3 scripts/build_index.py`
         - [ ] `python3 scripts/source_check.py <fiche>` + `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
-        - [ ] PR liée avec `Closes #<numéro>` (sans modifier `PLAN.md`)
+        - [ ] PR liée avec `Closes #<numéro>`

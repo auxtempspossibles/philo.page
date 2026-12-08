@@ -40,4 +40,4 @@ body:
         - [ ] Statut ou locus explicite sur chaque citation `>` ; aucun encart interne ni lien brut
         - [ ] `INDEX.md` régénéré par `python3 scripts/build_index.py`
         - [ ] `python3 scripts/source_check.py <fiche>` + `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
-        - [ ] PR liée avec `Closes #<numéro>` (sans modifier `PLAN.md`)
+        - [ ] PR liée avec `Closes #<numéro>`

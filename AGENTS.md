@@ -22,7 +22,6 @@
   - Les sources de collation versionnées dans `.collation/` + [`.collation/SOURCES.json`](./.collation/SOURCES.json) si des citations sont collationnées
   - [`INDEX.md`](./INDEX.md), **uniquement** régénéré par `python3 scripts/build_index.py` si une fiche est créée (ne jamais l'éditer à la main)
 - **Interdit dans un lot** :
-  - Ne jamais modifier `PLAN.md` sans consigne explicite du mainteneur (pour éviter les conflits de fusion)
   - Ne jamais committer de fichiers d'outils locaux (`.agents/`, `.claude/`, `.cursor/`, `.obsidian/`), de chemins machine (`/Users/...`, `/home/...`) ni de clés/tokens
 
 ## 2. Ordre de lecture au démarrage (contexte minimal)
@@ -131,4 +130,4 @@ pas une erreur de contenu. Pour un verdict propre, cloner la branche
 
 ## Note de maintenance (réservée aux mainteneurs du dépôt)
 
-Après fusion d'un lot sur `main`, le mainteneur met à jour [`PLAN.md`](./PLAN.md) si les chantiers ouverts évoluent (toujours à partir de chiffres remesurés sur disque) et garde un historique linéaire propre (`--force` interdit sans décision explicite).
+Après fusion d'un lot sur `main`, le mainteneur suit les chantiers ouverts via les GitHub Issues (`agent-ready`) et garde un historique linéaire propre (`--force` interdit sans décision explicite).

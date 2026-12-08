@@ -45,4 +45,4 @@ body:
         - [ ] Statut ou locus explicite sur chaque citation (`attesté`, `collationné`, `attribué`, `paraphrase`)
         - [ ] Pied `*Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*` à jour
         - [ ] `python3 scripts/source_check.py <fiche>` + `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
-        - [ ] PR liée avec `Closes #<numéro>` (sans modifier `PLAN.md`)
+        - [ ] PR liée avec `Closes #<numéro>`

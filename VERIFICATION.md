@@ -2,10 +2,10 @@
 
 > Comment vérifier ce qui est écrit dans le vault, et où chercher quand une affirmation
 > n'est pas déjà sourcée. À lire avant tout **creusement** de fiche
-> (cf. [`PLAN.md`](./PLAN.md)) et avant tout commit qui ajoute des dates, des citations
+> (cf. les GitHub Issues `agent-ready`) et avant tout commit qui ajoute des dates, des citations
 > ou des attributions doctrinales.
-> Dernière révision : **2026-09-28** (accessibilité réelle des sources remesurée ; deux pièges de
-> mesure produisaient de faux « inaccessibles » — voir la section dédiée plus bas).
+> Dernière révision : **2026-12-02** (protocole fixe de recherche, détection des faux 200 via
+> `scripts/source_check.py` et pièges mesurés sur Wikisource, Perseus et Internet Archive).
 
 ## Règle d'or
 

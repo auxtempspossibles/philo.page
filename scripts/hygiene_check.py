@@ -4,7 +4,7 @@ Contrôle d'hygiène globale du dépôt Philo (dépôt public).
 
 Contrôles bloquants :
   1. Liens Markdown [libellé](cible) valides dans la documentation racine
-     (README.md, AGENTS.md, CONTRIBUTING.md, VERIFICATION.md, PLAN.md)
+     (README.md, AGENTS.md, CONTRIBUTING.md, VERIFICATION.md)
   2. Nommage ASCII sans espaces ni accents dans les 13 racines du coffre
   3. Zéro fuite de données personnelles, chemins locaux absolus (/Users/<nom>,
      /home/<nom>), secrets/tokens ou marqueurs d'infrastructure privée
@@ -28,7 +28,7 @@ RACINES = (
 )
 
 ROOT_DOCS = (
-    "README.md", "AGENTS.md", "CONTRIBUTING.md", "VERIFICATION.md", "PLAN.md",
+    "README.md", "AGENTS.md", "CONTRIBUTING.md", "VERIFICATION.md",
 )
 
 TRACKED_DOT_DIRS = {".github", ".collation"}

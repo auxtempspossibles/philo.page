@@ -5,7 +5,7 @@
 **Philo** est un coffre open-source de fiches philosophiques en Markdown (compatible Obsidian et publié sur **[philo.page](https://philo.page)**) : reliées entre elles par wikilinks `[[...]]`, sourcées, et vérifiées en continu par une porte de qualité automatisée.
 
 - **Table des matières complète** : [`INDEX.md`](./INDEX.md) *(générée automatiquement par [`scripts/build_index.py`](./scripts/build_index.py))*
-- **Périmètre actuel** : **7 périodes** · **8 traditions** · **11 disciplines** · **154 fiches de penseur** (`145` dans `C_Philosophes/` + `9` dans `F_Auteurs_Contemporains/`) · **95 œuvres** · **104 concepts**
+- **Périmètre actuel** : **7 périodes** · **8 traditions** · **11 disciplines** · **154 fiches de penseur** (`145` dans `C_Philosophes/` + `9` dans `F_Auteurs_Contemporains/`) · **99 œuvres** · **105 concepts**
 - **Contribuer (humains & agents IA)** : [`CONTRIBUTING.md`](./CONTRIBUTING.md) · [`AGENTS.md`](./AGENTS.md) · [`VERIFICATION.md`](./VERIFICATION.md)
 - **Initiateur & direction** : **Jean Chri** ([auxtempspossibles](https://github.com/auxtempspossibles))
 - **Licences** : [`LICENSE`](./LICENSE) — **CC BY-SA 4.0** pour le contenu philosophique · **MIT** pour `scripts/` et `site/`
@@ -74,6 +74,7 @@ Toute contribution passe par **Fork → branche dédiée → Pull Request** et d
 
 ```bash
 python3 scripts/build_index.py                         # uniquement si une fiche a été créée
+python3 scripts/source_check.py <fiche-modifiee>       # vérifie le contenu HTTP des sources primaires
 python3 scripts/quality_gate.py                        # porte globale (tout le coffre)
 python3 scripts/quality_gate.py --changed --check-urls # porte stricte sur les fiches modifiées
 ```
@@ -107,6 +108,7 @@ La CI (`.github/workflows/quality.yml`) exécute une **porte à deux étages** �
 | [`scripts/coverage_report.py`](./scripts/coverage_report.py) | Couverture structurelle du graphe, orphelins, forces faibles |
 | [`scripts/coverage_authors.py`](./scripts/coverage_authors.py) | Couverture œuvre ↔ penseur au sens strict (auteur déclaré vs simple mention) |
 | [`scripts/rank_philosophes.py`](./scripts/rank_philosophes.py) | Classement des fiches courtes prioritaires à creuser |
+| [`scripts/source_check.py`](./scripts/source_check.py) | Vérification du contenu réel (`<title>`) des URLs de sources primaires (détecte les faux HTTP 200) |
 | [`scripts/ia_page.py`](./scripts/ia_page.py) | Extraction d'une page d'imprimé sur Internet Archive sans télécharger tout le volume |
 | [`scripts/empreinte.py`](./scripts/empreinte.py) | Calcul CLI du score d'empreinte philosophique sur 100 |
 
@@ -119,7 +121,6 @@ La CI (`.github/workflows/quality.yml`) exécute une **porte à deux étages** �
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Guide de contribution (humains & agents IA) |
 | [`AGENTS.md`](./AGENTS.md) | Contrat opérationnel unifié pour les agents IA |
 | [`VERIFICATION.md`](./VERIFICATION.md) | Protocole de fact-checking, sources et collation |
-| [`PLAN.md`](./PLAN.md) | Chantiers éditoriaux et techniques ouverts |
 
 ---
 

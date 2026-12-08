@@ -67,7 +67,6 @@ Chaque PR est vérifiée automatiquement par `.github/workflows/quality.yml` sur
    - La/les fiches cibles + les retours bidirectionnels
    - `.collation/` si vous collationnez des citations
    - Régénérer `INDEX.md` avec `python3 scripts/build_index.py` si vous créez une fiche
-   - **Ne touchez pas** à `PLAN.md` (pour éviter les conflits de merge).
 4. **Lancer la porte de qualité complète en local** :
    ```bash
    python3 scripts/source_check.py <fiche-modifiee>       # vérifie le contenu des URLs de sources primaires

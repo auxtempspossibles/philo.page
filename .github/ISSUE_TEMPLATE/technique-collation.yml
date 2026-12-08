@@ -32,4 +32,4 @@ body:
         ### Validation avant PR
         - [ ] `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
         - [ ] Si `site/` est modifié : `npm --prefix site run build` réussit sans erreur
-        - [ ] PR liée avec `Closes #<numéro>` (sans modifier `PLAN.md`)
+        - [ ] PR liée avec `Closes #<numéro>`

@@ -295,7 +295,7 @@ def check_public_cleanliness(rel, text):
             erreurs.append((
                 rel, lineno,
                 "section interne '## À compléter' interdite dans une fiche publique "
-                "(consigner les chantiers ouverts dans PLAN.md ou sur GitHub Issues)",
+                "(consigner les chantiers ouverts sur GitHub Issues)",
             ))
         for m in RAW_FOLDER_LINK_LABEL_RE.finditer(line):
             label = m.group(1)

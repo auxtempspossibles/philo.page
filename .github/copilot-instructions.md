@@ -8,7 +8,7 @@ Avant toute modification dans ce dépôt, lire impérativement :
 
 ## Règles critiques à ne jamais violer
 
-- **1 PR = 1 sujet** (un penseur, une œuvre, un concept ou une tâche technique ciblée). Ne jamais modifier `PLAN.md` dans une PR de contenu.
+- **1 PR = 1 sujet** (un penseur, une œuvre, un concept ou une tâche technique ciblée).
 - **Zéro lien inventé, casse exacte** : vérifier chaque cible `[[Dossier/Fiche|Libellé]]` sur disque avant de l'écrire ; assurer les retours bidirectionnels hub → penseur.
 - **Zéro citation inventée** : chaque bloc `>` doit porter un locus précis (`Bekker`, `Stephanus`, livre/§/p.) ou un statut explicite (`attesté`, `collationné`, `attribué`, `paraphrase`). Ne jamais écrire « collationné » sans entrée vérifiée dans `.collation/SOURCES.json`.
 - **Sources obligatoires au format canonique** : `## Sources` avec au moins **2 URLs HTTPS** vérifiables dont **≥ 1 source autoritaire** (SEP, IEP, Perseus, Internet Archive, Gallica, Wikisource proofread, Remacle, Britannica, Persée, Cairn, BnF, Wikidata, DOI, PhilPapers). Utiliser le format structuré reconnu par le site (type en tête, lien au plus près de la citation, note d'usage en fin de ligne) :
