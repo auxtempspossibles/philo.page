@@ -56,7 +56,7 @@
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → la prolétarisation et l'aliénation sont repensées à partir de la mémoire et des technologies.
 - **Continuité · [[C_Philosophes/Nick_Bostrom|Bostrom]]** → dialogue critique sur l'IA et les risques existentiels : Stiegler insiste sur les conditions sociales et politiques de la technique, non sur la seule sécurité.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]]
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] (critique de la modernité)
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]]

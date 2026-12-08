@@ -62,7 +62,7 @@
 - **Continuité · [[C_Philosophes/Bruno_Latour|Latour]]** → la science comme pratique collective et négociée (prolongement radical, en partie contre Kuhn).
 - **Opposition · Karl Popper** → le falsificationnisme contre la science normale (Popper non fiché : pas de lien).
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]].
 - **Courant** → philosophie des sciences · post-positivisme · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] (méthode).
 - **Œuvre** → [[D_Oeuvres/Structure_Revolutions_Kuhn/Structure_Revolutions_Kuhn|La Structure des révolutions scientifiques]].

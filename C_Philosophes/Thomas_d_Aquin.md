@@ -82,7 +82,7 @@ Thomas est le **synthétiseur par excellence** de la philosophie aristotélicien
 - **Aristote** → [[C_Philosophes/Aristote|Aristote]] (le « Philosophe »).
 - **Œuvre** → [[D_Oeuvres/Summa_Theologiae_Thomas/Summa_Theologiae_Thomas|La Somme théologique]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Ethique]]

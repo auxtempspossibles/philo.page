@@ -86,12 +86,6 @@ L'ouvrage se compose d'une **Préface** (p. vii-viii) et de **huit conférences*
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** → le néopragmatisme qui reprend le livre comme point de départ.
 - **Influence · [[C_Philosophes/Charles_Renouvier|Renouvier]]** → la thèse du libre-arbitre comme postulat, que la lecture III (p. 115-122) traite comme un problème cosmologique.
 
-## Hubs
-
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] (le livre paraît en 1907).
-- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Logique/Logique|Logique]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
-- **Concept** → [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]].
-
 ## Notes de lecture
 
 - ⚠️ **Le livre est un recueil de conférences, pas un traité** : les huit lectures se suivent mais ne forment pas un système ; la lecture III notamment (substance, matière, design, libre-arbitre) n'est reliée au reste que par la méthode.
@@ -111,6 +105,8 @@ L'ouvrage se compose d'une **Préface** (p. vii-viii) et de **huit conférences*
 
 - Auteur : [[C_Philosophes/William_James|William James]]
 - Période : [[06_Xxe_Siecle/periode|XXe siècle]]
+- Disciplines : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Logique/Logique|Logique]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
+- Concepts : [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]]
 - Œuvres connexes : [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]] · [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|First Principles (Spencer)]]
 
 ---

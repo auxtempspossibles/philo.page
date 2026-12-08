@@ -108,13 +108,6 @@ L'édition française collationnée (Paris, Librairie internationale, 1864 ; tra
 - **Influence · [[C_Philosophes/Friedrich_Engels|Friedrich Engels]]** → son *Ludwig Feuerbach et la fin de la philosophie classique allemande* (1888) fait de Feuerbach le terme de comparaison du matérialisme marxiste.
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** → la thèse que la religion et la philosophie partagent une même vérité est l'adversaire direct du livre.
 
-## Hubs
-
-- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] (le livre paraît en 1841).
-- **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
-- **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
-- **Concept** → [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Matiere/Matiere|Matière]] · [[E_Concepts/Idee/Idee|Idée]] · [[E_Concepts/Mystere/Mystere|Mystère]] · [[E_Concepts/Histoire/Histoire|Histoire]].
-
 ## Notes de lecture
 
 - ⚠️ **La thèse est une thèse, pas un constat d'historien** : Feuerbach écrit en 1841, dans le feu de la Querelle des *Hallische Jahrbücher* (1839) ; son « athéisme » est un acte de lutte, et non une description froide d'un fait accompli.
@@ -139,7 +132,8 @@ L'édition française collationnée (Paris, Librairie internationale, 1864 ; tra
 - Auteur : [[C_Philosophes/Feuerbach|Ludwig Feuerbach]]
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]]
 - Courant : [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]]
-- Concepts : [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Mystere/Mystere|Mystère]] · [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Idee/Idee|Idée]]
+- Concepts : [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Mystere/Mystere|Mystère]] · [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Idee/Idee|Idée]] · [[E_Concepts/Matiere/Matiere|Matière]] · [[E_Concepts/Histoire/Histoire|Histoire]]
+- Disciplines : [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - Œuvres connexes : [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]] — les *Grundsätze der Philosophie der Zukunft* (1843) ne sont pas encore une œuvre du coffre
 
 ---

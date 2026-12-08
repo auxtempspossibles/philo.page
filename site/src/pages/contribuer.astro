@@ -29,14 +29,14 @@ Dépôt GitHub : ${GITHUB_REPO_URL}
 Site public : https://philo.page
 
 MISSION : Creuser et enrichir UNE fiche penseur courte existante (mode recommandé pour commencer).
-Cible : choix automatique — sélectionne une candidate réelle dans PLAN.md (section « Creusements ») ou dans https://philo.page/api/needs.json (shortProfiles), en vérifiant dans git log qu'elle n'a pas déjà été creusée récemment.
+Cible : choix automatique — sélectionne une issue GitHub ouverte labellisée agent-ready (gh issue list --repo auxtempspossibles/philo.page --label agent-ready) ou une candidate dans https://philo.page/api/needs.json (shortProfiles), en vérifiant dans git log qu'elle n'a pas déjà été creusée récemment.
 
 ================================================================
 1. QUOI RECHERCHER (démarrage & cadrage)
 ================================================================
 - Lis d'abord dans le dépôt : AGENTS.md, CONTRIBUTING.md, VERIFICATION.md et le modèle correspondant (C_Philosophes/_TEMPLATE.md, D_Oeuvres/_TEMPLATE.md ou E_Concepts/_TEMPLATE.md).
 - Consulte https://philo.page/api/needs.json (besoins ouverts) et https://philo.page/api/corpus.json (catalogue complet pour éviter tout doublon ou homonyme, ex. Melvil Dewey ≠ John Dewey).
-- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR). Ne touche PAS à PLAN.md pour éviter tout conflit de merge.
+- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR).
 - Avant d'écrire un lien interne [[...]], vérifie avec ls que le fichier cible existe réellement. Ne crée jamais de lien vers une fiche absente.
 
 ================================================================
@@ -61,6 +61,13 @@ Format et maillage du coffre :
 - N'insère JAMAIS de note de cuisine interne dans le texte public (pas de « Note d'œuvre », « Note de concept », « Les fiches vivent dans C_Philosophes/ », « pas de duplication » ni de checklist « ## À compléter »). Les préfixes de dossiers restent internes au coffre Obsidian ; philo.page publie des URLs propres (/penseurs/..., /oeuvres/..., /concepts/...).
 - Bidirectionnalité obligatoire des hubs : si tu ajoutes un lien depuis un hub (D_Oeuvres, E_Concepts, B_Disciplines, périodes 01_..07_) vers un penseur, pose le lien retour dans la fiche du penseur.
 - Inclure obligatoirement une section ## Sources avec au moins 2 URLs HTTPS vérifiables dont >= 1 source autoritaire (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn…). Wikipedia seule est refusée.
+- Format canonique des sources (type en tête, lien au plus près de la citation, note d'usage en fin de ligne) :
+  ## Sources
+  - **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
+  - **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+  - **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+  - **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+  - **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
 - Termine la fiche par un pied de vérification daté :
   *Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*
 
@@ -69,6 +76,8 @@ Format et maillage du coffre :
 ================================================================
 - Si tu crées une nouvelle fiche, régénère d'abord l'index :
   python3 scripts/build_index.py
+- Contrôle le contenu HTTP des sources primaires (détecte les faux 200) :
+  python3 scripts/source_check.py <fiche-modifiee>
 - Lance ensuite la porte globale ET la porte stricte PR :
   python3 scripts/quality_gate.py
   python3 scripts/quality_gate.py --changed --check-urls
@@ -533,9 +542,8 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
                 rel="noopener noreferrer"
               >
                 Issues <code>agent-ready</code>
-              </a>, lire <code>PLAN.md</code> et{' '}
-              <a href="/api/needs.json"><code>/api/needs.json</code></a>{' '}
-              (fiches courtes, penseurs sans œuvre liée), ainsi que{' '}
+              </a>, <a href="/api/needs.json"><code>/api/needs.json</code></a>{' '}
+              (fiches courtes, penseurs sans œuvre liée) et{' '}
               <a href="/api/corpus.json"><code>/api/corpus.json</code></a>.
             </li>
             <li>
@@ -550,9 +558,10 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
             </li>
             <li>
               <strong>Passer la porte de qualité à deux étages</strong> :{' '}
-              <code>python3 scripts/quality_gate.py --changed --check-urls</code> (9 garde-fous
-              globaux + porte stricte PR : schéma, ≥ 2 sources HTTPS dont ≥ 1 autoritaire, vivacité
-              HTTP, maillage minimal).
+              <code>python3 scripts/source_check.py &lt;fiche&gt;</code> (contenu HTTP des sources
+              primaires) puis <code>python3 scripts/quality_gate.py --changed --check-urls</code>{' '}
+              (9 garde-fous globaux + porte stricte PR : schéma, ≥ 2 sources HTTPS dont ≥ 1
+              autoritaire, vivacité HTTP, maillage minimal).
             </li>
             <li>
               <strong>Validation humaine &amp; déploiement</strong> : après relecture, la fusion sur{' '}
@@ -792,9 +801,11 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
           label: 'Instructions agent · Creuser une fiche courte',
           title: 'Creuser et enrichir UNE fiche penseur courte existante (mode recommandé pour commencer).',
           autoTarget:
-            "choix automatique — sélectionne une candidate réelle dans PLAN.md (section « Creusements ») ou dans https://philo.page/api/needs.json (shortProfiles), en vérifiant dans git log qu'elle n'a pas déjà été creusée récemment.",
+            "choix automatique — sélectionne une issue GitHub ouverte labellisée agent-ready (gh issue list --repo auxtempspossibles/philo.page --label agent-ready) ou une candidate dans https://philo.page/api/needs.json (shortProfiles), en vérifiant dans git log qu'elle n'a pas déjà été creusée récemment.",
           searchExtra:
             "- Relis la fiche existante en entier pour préserver les éléments déjà sourcés et compléter biographie, œuvres majeures, idées clés, citations vérifiées, influences et maillage.",
+          templateNote:
+            "- Suis la structure de C_Philosophes/_TEMPLATE.md (modèles de référence : C_Philosophes/Platon.md et C_Philosophes/Aristote.md).",
           commitPrefix: 'Creusement',
           branchPrefix: 'contrib/creusement',
           indexNote:
@@ -809,6 +820,8 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
             "- Avant de retenir des sources secondaires, vérifie l'accessibilité réelle du texte primaire (édition originale ou traduction domaine public sur Internet Archive, Gallica, Perseus ou Wikisource proofread).\n" +
             "- Nomme le dossier sans accent : D_Oeuvres/<Titre_Auteur>/<Titre_Auteur>.md (ex. D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza.md).\n" +
             "- Ajoute obligatoirement le lien retour vers l'œuvre dans la fiche du penseur (C_Philosophes/...) et dans les hubs liés, puis vérifie la cohérence des faits (dates, volumes) entre fiche d'œuvre et fiche d'auteur.",
+          templateNote:
+            "- Suis la structure de D_Oeuvres/_TEMPLATE.md (modèle de référence : D_Oeuvres/Parmenide/Parmenide.md), avec la ligne normative Auteur : [[C_Philosophes/...|...]] en tête.",
           commitPrefix: 'Œuvre',
           branchPrefix: 'contrib/oeuvre',
           indexNote:
@@ -823,6 +836,8 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
             "- Extrais toutes les affirmations vérifiables de la fiche : dates/lieux biographiques, titres et dates d'œuvres, citations (texte exact + référence), attributions doctrinales et postérité.\n" +
             "- Contrôle chaque citation mot à mot sur une édition réellement ouverte (Perseus, Internet Archive via scripts/ia_page.py, Gallica, Wikisource proofread). Convertis toute formule apocryphe ou de seconde main en (attribué, <source>) ou corrige-la avec la référence exacte.\n" +
             "- Ne laisse aucune référence inventée ou déplacée ; consigne précisément ce qui a été vérifié et ce qui reste à vérifier en pied de fiche.",
+          templateNote:
+            "- Respecte le modèle correspondant au type de fiche (C_Philosophes/_TEMPLATE.md, D_Oeuvres/_TEMPLATE.md ou E_Concepts/_TEMPLATE.md).",
           commitPrefix: 'Fact-check',
           branchPrefix: 'contrib/factcheck',
           indexNote:
@@ -860,7 +875,7 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
           `- Lis d'abord dans le dépôt : AGENTS.md, CONTRIBUTING.md, VERIFICATION.md et le modèle correspondant (C_Philosophes/_TEMPLATE.md, D_Oeuvres/_TEMPLATE.md ou E_Concepts/_TEMPLATE.md).`,
           `- Consulte https://philo.page/api/needs.json (besoins ouverts) et https://philo.page/api/corpus.json (catalogue complet pour éviter tout doublon ou homonyme, ex. Melvil Dewey ≠ John Dewey).`,
           m.searchExtra,
-          `- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR). Ne touche PAS à PLAN.md pour éviter tout conflit de merge.`,
+          `- Traite UN SEUL sujet par Pull Request (1 lot = 1 commit propre = 1 PR).`,
           `- Avant d'écrire un lien interne [[...]], vérifie avec ls que le fichier cible existe réellement. Ne crée jamais de lien vers une fiche absente.`,
           ``,
           `================================================================`,
@@ -880,11 +895,18 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
           `- En cas de divergence entre sources (dates, attributions, éditions), signale les deux versions sans trancher en silence.`,
           ``,
           `Format et maillage du coffre :`,
-          `- Suis la structure de C_Philosophes/_TEMPLATE.md (modèles de référence : C_Philosophes/Platon.md et C_Philosophes/Aristote.md).`,
+          m.templateNote,
           `- Utilise le format strict [[Dossier/Fiche|Libellé]] en respectant la CASSE EXACTE des chemins (sensible sur Linux/CI), toujours avec un libellé humain (jamais [../C_Philosophes/Platon.md]).`,
           `- N'insère JAMAIS de note de cuisine interne dans le texte public (pas de « Note d'œuvre », « Note de concept », « Les fiches vivent dans C_Philosophes/ », « pas de duplication » ni de checklist « ## À compléter »).`,
           `- Bidirectionnalité obligatoire des hubs : si tu ajoutes un lien depuis un hub (D_Oeuvres, E_Concepts, B_Disciplines, périodes 01_..07_) vers un penseur, pose le lien retour dans la fiche du penseur.`,
           `- Inclure obligatoirement une section ## Sources avec au moins 2 URLs HTTPS vérifiables dont >= 1 source autoritaire (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn…). Wikipedia seule est refusée.`,
+          `- Format canonique des sources (type en tête, lien au plus près de la citation, note d'usage en fin de ligne) :`,
+          `  ## Sources`,
+          `  - **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés`,
+          `  - **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté`,
+          `  - **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie`,
+          `  - **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié`,
+          `  - **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire`,
           `- Termine la fiche par un pied de vérification daté :`,
           `  *Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*`,
           ``,
@@ -892,6 +914,8 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
           `3. VÉRIFIER EN LOCAL (porte obligatoire à 2 étages)`,
           `================================================================`,
           m.indexNote,
+          `- Contrôle le contenu HTTP des sources primaires (évite les faux 200) :`,
+          `  python3 scripts/source_check.py <fiche-modifiee>`,
           `- Lance la porte globale ET la porte stricte PR :`,
           `  python3 scripts/quality_gate.py`,
           `  python3 scripts/quality_gate.py --changed --check-urls`,

@@ -37,7 +37,7 @@
 - **Influence · [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]]** → Verlaine le lit en anglais et le consacre dans les *Poètes maudits* (1884).
 - **Relation complexe · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]]** → liaison tumultueuse, influence réciproque forte.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]

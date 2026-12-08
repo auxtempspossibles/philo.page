@@ -54,7 +54,7 @@ Le traité ne nie pas le monde sensible : il nie qu'il y ait *derrière* les id�
 - **Continuité · [[C_Philosophes/Hume|Hume]]** → même point de départ empiriste, conclusion sceptique opposée.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → la réfutation de l'idéalisme dogmatique.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]]

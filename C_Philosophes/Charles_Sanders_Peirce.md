@@ -74,7 +74,7 @@
 - **Influence · [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]]** (1907) → le livre qui popularise sa maxime et provoque la scission : Peirce rebaptise sa doctrine « pragmaticism » pour se distinguer du « pragmatism » de James et de Dewey.
 - **Continuité · Saussure** → l'autre fondateur de la sémiologie (voie européenne, dyadique).
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (postérité).
 - **Courant** → pragmatisme · sémiotique · logicisme américain.
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Logique/Logique|Logique]].

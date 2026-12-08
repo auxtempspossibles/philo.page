@@ -60,7 +60,7 @@
 - **Continuité · [[F_Auteurs_Contemporains/Aime_Cesaire|Césaire]]** → l'héritage de la négritude et de la critique du colonialisme, prolongé par l'analyse de la « raison nègre ».
 - **Continuité · Frantz Fanon** → la critique de l'aliénation coloniale et de la violence émancipatrice (Fanon non fiché : pas de lien).
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Traditions** → [[A_Grege_Traditions/Africaine/periode|Philosophie africaine et afro-diasporique]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · études postcoloniales et décoloniales.

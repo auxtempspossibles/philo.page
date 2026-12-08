@@ -78,7 +78,7 @@
 - La **mémoire contre l'archive** : si la mémoire n'est pas un entrepôt, l'extériorisation technique de la mémoire (écriture, base de données, modèle) n'est pas la mémoire — elle la court-circuite ou la libère. C'est exactement le terrain de Stiegler.
 - Le **cadre de l'alignement** : la question « à quoi allons-nous subordonner des instruments plus puissants que nous ? » a été posée par Bergson dans les termes de la **morale ouverte contre la société close** — l'alternative de l'éthique de l'IA est déjà là.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe – début XXe]] (*Essai* 1889 → *Les Deux Sources* 1932 ; section « Le spiritualisme et la philosophie de la vie »).
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]], [[B_Disciplines/Ontologie/Ontologie|Ontologie]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]], [[B_Disciplines/Esthetique/Esthetique|Esthétique]], [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 - **Contre-courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (la critique de la science comme épuisement du réel ; et le positivisme républicain qu'il fissure).

@@ -91,7 +91,7 @@
 
 - **Œuvre · [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]** → Justice, cité idéale, philosophe-roi, allégories de la Caverne et de la Ligne.
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité — Socrate, Platon, Aristote]]
 - **Œuvre centrale** → [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]
 - **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]

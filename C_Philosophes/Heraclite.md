@@ -65,7 +65,7 @@
 - **Hegel** *(fiche existante, non reliée ici)* → la dialectique de l'opposition relit Éphèse deux mille ans après ; le lien n'est pas posé, la fiche `C_Philosophes/Hegel.md` ne mentionnant pas Héraclite.
 - **Continuité · [[C_Philosophes/Simondon|Simondon]]** → la *métastabilité* : un régime de tension stable où la forme naît de la résolution d'un déséquilibre. La lyre et l'arc, en langage du XXe siècle.
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/periode|Antiquité]] — section I (Pré-socratiques ; tableau « l'un et le multiple », ligne du **devenir**).
 - **Concepts** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — le **feu** comme principe n'est pas une substance mais une **mesure** : « le soleil ne dépassera pas ses mesures » (fr. 94) reprend la *dikè* d'Anaximandre contre l'illimité.
 - **À venir en concepts** : `E_Concepts/Devenir` et `E_Concepts/Logos` (la fiche `E_Concepts/Verite` l'évoque, mais Éphèse n'a pas encore ses concepts) ; Anaximandre et Anaximène n'ont pas de fiche penseur.

@@ -94,7 +94,7 @@
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → un contraste critique peut être établi entre la volonté fichtéenne de s'auto-déterminer et la critique nietzschéenne d'une subjectivité homogène ; une réaction directe de Nietzsche à Fichte n'est pas documentée ici.
 - **Influence · Romantiques (Novalis, F. Schlegel)** → ils transforment l'*Ich*, l'ironie et l'opposition entre le fini et l'absolu en un nouveau langage de la subjectivité romantique.
 
-## Hubs
+## Voir aussi
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 - **Moi absolu** → [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das_absolute_Ich]].
 - **Idéalisme subjectif** → [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idealisme_subjectif]].

@@ -13,15 +13,21 @@ ce script impose le standard complet sur toute fiche créée ou substantiellemen
      d'annoncer « collationné » sans entrée vérifiée dans `.collation/SOURCES.json`
   6. Propreté éditoriale publique : aucun encart de gestion interne du coffre
      (`Note d'œuvre`, `Note de concept`, `pas de duplication`, `vivent dans ...`),
-     aucune section `## À compléter`, aucun libellé de lien brut (`[../C_Philosophes/...]`)
+     aucune section `## À compléter`, aucun titre `## Hubs` (anglicisme interne à remplacer
+     par `## Voir aussi`), aucun libellé de lien brut (`[../C_Philosophes/...]`)
   7. Option `--check-urls` : vérification HTTP des URLs (bloque 404/410/DNS inexistant,
      avertit sur 403/429/timeout anti-bot)
 
 Exemption intelligente en mode `--changed` :
   Si une fiche existante (`M`) ne reçoit qu'un simple lien retour bidirectionnel (< 10 lignes
   ajoutées, uniquement des lignes de lien `[[...]]` sans prose ni citation), elle n'est pas
-  bloquée rétroactivement pour l'absence d'une section `## Sources`. Toute fiche créée (`A`)
-  ou substantiellement modifiée passe 100 % des contrôles.
+  bloquée rétroactivement pour l'absence d'une section `## Sources`. La même exemption couvre
+  l'édition de titre / la suppression de liens : une fiche existante dont l'édition ne touche
+  que des titres (`#…`) et des lignes de wikilinks `[[...]]`, ajoutés comme supprimés
+  (suppression pure du bloc `## Hubs` comprise, < 10 lignes ajoutées), reste exemptée. Dès
+  qu'une ligne de prose, une citation (`>`), une URL ou une affirmation de collation est
+  ajoutée ou retirée, la fiche est contrôlée en entier. Toute fiche créée (`A`) ou
+  substantiellement modifiée passe 100 % des contrôles.
 
 Usage :
   python3 scripts/pr_check.py --changed [--base origin/main] [--check-urls]
@@ -120,6 +126,7 @@ INTERNAL_CALLOUT_RE = re.compile(
     re.IGNORECASE,
 )
 INTERNAL_TODO_HEADING_RE = re.compile(r"^##\s+À\s+compléter\b", re.IGNORECASE)
+INTERNAL_HUBS_HEADING_RE = re.compile(r"^##\s+Hubs\b", re.IGNORECASE)
 RAW_FOLDER_LINK_LABEL_RE = re.compile(
     r"(?<!\[)\[(`?(?:\.\./)+(?:0[1-7]_|[A-F]_)?[^\]\n]+|`?(?:0[1-7]_|[A-F]_)[A-Za-z_]+/[^\]\n]*)\]\("
 )
@@ -295,7 +302,13 @@ def check_public_cleanliness(rel, text):
             erreurs.append((
                 rel, lineno,
                 "section interne '## À compléter' interdite dans une fiche publique "
-                "(consigner les chantiers ouverts dans PLAN.md ou sur GitHub Issues)",
+                "(consigner les chantiers ouverts sur GitHub Issues)",
+            ))
+        if INTERNAL_HUBS_HEADING_RE.search(line):
+            erreurs.append((
+                rel, lineno,
+                "titre '## Hubs' interdit dans une fiche publique : "
+                "utiliser '## Voir aussi' à la place",
             ))
         for m in RAW_FOLDER_LINK_LABEL_RE.finditer(line):
             label = m.group(1)
@@ -412,7 +425,11 @@ def check_fiche_full(rel, check_urls=False, collated_fiches=None, url_cache=None
 
 
 def git_changed_files(base_ref):
-    """Retourne une liste de (status, rel_path, added_lines) pour les fiches modifiées/ajoutées."""
+    """Retourne une liste de (status, rel_path, added_lines, removed_lines) pour les fiches modifiées/ajoutées.
+
+    Les deux listes de lignes proviennent du même `git diff -U0` ; une fiche créée (`A`) n'a
+    pas de suppression à examiner (`removed_lines` vide).
+    """
     # Diff contre base_ref (CI PR) ou contre HEAD + untracked (local)
     entries = {}
     if base_ref:
@@ -446,23 +463,36 @@ def git_changed_files(base_ref):
             continue
         if not os.path.isfile(os.path.join(ROOT, rel)):
             continue
-        added = []
+        added, removed = [], []
         if st == "M":
             diff_cmd = ["git", "diff", "-U0", f"{base_ref}...HEAD" if base_ref else "HEAD", "--", rel]
             dproc = subprocess.run(diff_cmd, cwd=ROOT, capture_output=True, text=True)
             for dl in dproc.stdout.splitlines():
                 if dl.startswith("+") and not dl.startswith("+++"):
                     added.append(dl[1:])
-        results.append((st, rel, added))
+                elif dl.startswith("-") and not dl.startswith("---"):
+                    removed.append(dl[1:])
+        results.append((st, rel, added, removed))
     return results
 
 
-def is_backlink_only_edit(added_lines):
-    """Vrai si l'édition sur une fiche existante consiste uniquement à ajouter 1–9 lignes de liens retour."""
+def is_backlink_only_edit(added_lines, removed_lines=()):
+    """Vrai si l'édition sur une fiche existante ne touche que des titres et des lignes de liens.
+
+    Couvre deux modes de contribution du dépôt : ajouter 1–9 lignes de liens retour, et
+    éditer/supprimer des titres et des lignes de liens (par exemple la suppression pure du
+    bloc `## Hubs`, qui n'ajoute aucune ligne). Chaque ligne non vide, ajoutée comme
+    supprimée, doit être un titre (`#…`) ou contenir un wikilink `[[…]]` ; au moins une ligne
+    doit changer et les ajouts restent sous le seuil de 10 lignes non vides. Toute prose,
+    citation (`>`), URL ou affirmation de collation ajoutée ou retirée annule l'exemption.
+    """
     non_empty = [l.strip() for l in added_lines if l.strip()]
-    if not non_empty or len(non_empty) >= 10:
+    removed_non_empty = [l.strip() for l in removed_lines if l.strip()]
+    if not non_empty and not removed_non_empty:
         return False
-    for l in non_empty:
+    if len(non_empty) >= 10:
+        return False
+    for l in non_empty + removed_non_empty:
         if l.startswith(">"):
             return False
         if URL_RE.search(l):
@@ -493,15 +523,15 @@ def main(argv):
     if args.files:
         for f in args.files:
             rel = os.path.relpath(os.path.abspath(f), ROOT).replace(os.sep, "/")
-            targets.append(("A", rel, []))
+            targets.append(("A", rel, [], []))
     elif args.changed:
         targets = git_changed_files(args.base)
     else:
         ap.print_help()
         return 0
 
-    for st, rel, added in targets:
-        if st == "M" and is_backlink_only_edit(added):
+    for st, rel, added, removed in targets:
+        if st == "M" and is_backlink_only_edit(added, removed):
             skipped_backlink += 1
             continue
         checked += 1

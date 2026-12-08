@@ -15,9 +15,10 @@
 
 ## Liste de contrôle avant fusion
 
+- [ ] `python3 scripts/source_check.py <fiche>` vérifié pour les sources primaires (0 `MORT` / `FAUSSE`)
+- [ ] `## Sources` suit le format canonique (`- **Type** — [Titre](URL) — note`)
 - [ ] `python3 scripts/quality_gate.py` passe au vert (PORTE OUVERTE)
 - [ ] `python3 scripts/quality_gate.py --changed --check-urls` passe au vert (schéma, sources, URLs, maillage, citations)
 - [ ] Tous les liens internes utilisent `[[Dossier/Fiche|Libellé]]` avec la casse exacte
 - [ ] Les retours bidirectionnels hub → penseur sont en place
-- [ ] Le fichier `PLAN.md` n'est pas modifié dans cette PR
 - [ ] `npm --prefix site run build` réussit sans erreur (si `site/` est modifié)

@@ -51,7 +51,7 @@
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 - **Humanisme civique** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]].
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]] · humanisme civique florentin

@@ -56,13 +56,6 @@ La question est celle de la **loi** : quelle loi unique s'applique aussi bien à
 - **Comparaison · [[C_Philosophes/Karl_Marx|Karl Marx]]** → deux réponses au paupérisme : la sélection et le non-interventionnisme chez Spencer, la lutte des classes chez Marx.
 - **Période · [[05_XIXe_Siecle/periode|XIXe siècle]]** → le XIXe siècle, âge de l'évolutionnisme philosophique.
 
-## Hubs
-
-- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
-- **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · évolutionnisme · libéralisme classique.
-- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
-- **Concept** → [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Etre/Etre|Être]].
-
 ## Notes de lecture
 
 - La série « A System of Philosophy » est conçue comme un système : chaque volume reprend le principe de la transformation du homogène en hétérogène. *First Principles* en est l'**axiomatique** — on peut le lire comme un traité de métaphysique « mostly metaphysics » (SEP).
@@ -80,6 +73,9 @@ La question est celle de la **loi** : quelle loi unique s'applique aussi bien à
 
 - Auteur : [[C_Philosophes/Herbert_Spencer|Herbert Spencer]]
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]]
+- Courant : [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · évolutionnisme · libéralisme classique
+- Disciplines : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
+- Concepts : [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Etre/Etre|Être]]
 - Œuvres connexes : [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]] · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]
 
 ---

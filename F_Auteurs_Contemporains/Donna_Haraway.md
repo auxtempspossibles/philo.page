@@ -60,7 +60,7 @@
 - **Continuité · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]]** → la question de l'animal et la critique de l'humain souverain.
 - **Continuité · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** → la technique comme condition de l'humain, mais Haraway insiste sur les espèces quand Stiegler insiste sur l'attention.
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]] (récits, SF) · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (savoirs situés).

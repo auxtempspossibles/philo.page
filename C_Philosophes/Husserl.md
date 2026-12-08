@@ -92,7 +92,7 @@
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** : les *Méditations cartésiennes* reprennent le cogito — pour le dépasser en subjectivité transcendantale.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** : le criticisme est jugé constructiviste ; Husserl veut retrouver l'évidence intuitive antérieure à toute synthèse.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] · rationalisme phénoménologique.
 - **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (fondements) · [[B_Disciplines/Ontologie/Ontologie|Ontologie]] (ontologies régionales).

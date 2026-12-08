@@ -62,13 +62,6 @@ La question tient en une réduction : **peut-on faire du christianisme une moral
 - **Continuité · [[C_Philosophes/Charles_Fourier|Charles Fourier]]** et **[[C_Philosophes/Robert_Owen|Robert Owen]]** → les autres « socialistes utopiques » de la même génération.
 - **Opposition · [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]]** → même critique du parasitisme, divergence sur la hiérarchie industrielle.
 
-## Hubs
-
-- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
-- **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (matrice du positivisme comtien)
-- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
-- **Concept** → [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Utopie/Utopie|Utopie]] · [[E_Concepts/Travail/Travail|Travail]] · [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] · [[E_Concepts/Histoire/Histoire|Histoire]]
-
 ## Notes de lecture
 
 - Le texte se lit comme une dispute : lire les objections du *Conservateur* (il pose que « Dieu a laissé des guides à l'espèce humaine ») avant de lire les réponses.
@@ -86,6 +79,9 @@ La question tient en une réduction : **peut-on faire du christianisme une moral
 
 - Auteur : [[C_Philosophes/Saint_Simon|Henri de Saint-Simon]]
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]]
+- Courant : [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (matrice du positivisme comtien)
+- Disciplines : [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- Concepts : [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Utopie/Utopie|Utopie]] · [[E_Concepts/Travail/Travail|Travail]] · [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] · [[E_Concepts/Histoire/Histoire|Histoire]]
 - Œuvres connexes : [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]] · [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]]
 
 ---

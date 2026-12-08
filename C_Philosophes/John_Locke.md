@@ -73,7 +73,7 @@ Locke est le **père de l'empirisme moderne** et du **libéralisme politique cla
 - **Continuité · [[C_Philosophes/Voltaire|Voltaire]]** → diffusion des *Lettres philosophiques* et de la tolérance en France.
 - **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → la propriété comme droit naturel contre la propriété comme origine de l'inégalité.
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]] · libéralisme classique.
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] (tolérance).

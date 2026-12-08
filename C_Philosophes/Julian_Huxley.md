@@ -68,7 +68,7 @@
 - **Opposition · [[C_Philosophes/Judith_Butler|Butler]]** → les « natures fixées » (espèce,
   genre) que Hux veut améliorer sont exactement celles que Butler déconstruit.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]] — le précurseur qui nomme le courant.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] (naissance) · [[07_Contemporain/periode|Contemporain]] (postérité).
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].

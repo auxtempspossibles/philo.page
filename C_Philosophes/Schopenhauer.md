@@ -92,7 +92,7 @@
 - **Concept · [[E_Concepts/Progres/Progres|Progrès]]** — critique radicale de l'optimisme et du progrès historique.
 - **Concept · [[E_Concepts/Raison/Raison|Raison]]** — raison comme organe subordonné au vouloir ; quatre racines de la raison suffisante.
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]] · [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/periode|XIXe siècle]] — pessimisme philosophique, volontarisme
 - **Œuvre centrale** → *Le Monde comme volonté et comme représentation* (pas de fiche-œuvre dans `D_Oeuvres/`)

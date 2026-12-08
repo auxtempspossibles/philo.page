@@ -90,7 +90,7 @@
 - **Continuité · [[C_Philosophes/Erasme|Érasme]]** → même humanisme chrétien, mais Érasme se montre plus critique envers la magie et l'astrologie naturaliste que Ficin assume.
 - **Note · Léonard de Vinci** → relation *négative* : dans ses Carnets, Léonard attaque fréquemment les platoniciens florentins et raille leurs idées obscures, privées de preuve empirique (Kristeller 1967). L'ascendant du néoplatonisme sur la peinture de la Renaissance est en revanche réel pour Michel-Ange, admis dans le cercle platonicien des Médicis.
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

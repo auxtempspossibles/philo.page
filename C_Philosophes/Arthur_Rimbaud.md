@@ -60,7 +60,7 @@
 - **Héritage · [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]]** → le « The Philosophy of Composition » de Poe (1846) nourrit en amont l'exigence d'un travail conscient du vers ; lu **via Baudelaire** — réception française de Poe dont Rimbaud est l'héritier, pas la source.
 - **Continuité · [[C_Philosophes/Jack_Kerouac|Kerouac]]** → la postérité beat : Ginsberg présente le tournant « visionnaire » de Kerouac (les *Visions of…*) comme un désir d'écrire « plus proche de Rimbaud », et Lane (2017) documente ces appropriations françaises du cercle beat — une réception déclarée, non une filiation doctrinale.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]

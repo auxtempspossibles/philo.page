@@ -111,6 +111,35 @@ export interface InfoboxItem {
   value: string;
 }
 
+export type SourceKind = 'collated' | 'primary' | 'encyclopedia' | 'study' | 'print';
+
+export interface SourceLink {
+  url: string;
+  /** Libellé d'action du bouton, ex. « Lire sur Wikisource », « Préface · Wikisource ». */
+  label: string;
+  /** Hôte nettoyé, ex. « fr.wikisource.org ». */
+  domain: string;
+  /** Plateforme éditoriale, ex. « Wikisource », « SEP », « Perseus ». */
+  platform: string;
+  isAuthoritative: boolean;
+}
+
+export interface SourceItem {
+  kind: SourceKind;
+  kindLabel: string;
+  citationHtml: string;
+  noteHtml?: string;
+  links: SourceLink[];
+}
+
+export interface CollationSourceFile {
+  /** Chemin versionné, ex. « .collation/schelling_organon_1800.txt ». */
+  path: string;
+  /** Édition de référence, issue de `.collation/SOURCES.json`. */
+  edition: string;
+  githubUrl: string;
+}
+
 export interface VaultEntry {
   slug: string;
   publicSlug: string;
@@ -132,6 +161,11 @@ export interface VaultEntry {
   verificationStatus: 'collated' | 'verified' | 'standard';
   verificationLabel: string;
   githubUrl: string;
+  sources: SourceItem[];
+  sourceUrlCount: number;
+  collationFiles: CollationSourceFile[];
+  factCheckNote: string | null;
+  draftSourceNote: string | null;
 }
 
 export interface VaultData {
@@ -253,6 +287,379 @@ function decodeHtmlEntities(str: string): string {
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&amp;/g, '&');
+}
+
+const BIBLIOGRAPHIC_SOURCES_HEADING =
+  /^##\s+(?:Sources|Sources\s+(?:consultées|vérifiées|et\s+traductions|et\s+éditions|de\s+fact-check)|Références)\s*$/i;
+
+/** Lignes de cuisine interne (chemins `.collation/`, commandes) : jamais rendues au public. */
+const INTERNAL_SOURCE_LINE = /scripts\/collation\.py|\.collation\/SOURCES\.json/i;
+
+const FOOTER_LINE =
+  /^\*(?:Créée|Enrichie|Fact-check|Source\s+de\s+première\s+ébau[a-z]+|Mise\s+à\s+jour|Dernière\s+mise\s+à\s+jour)\b[\s\S]*\*$/i;
+
+const KIND_LABELS: Record<SourceKind, string> = {
+  collated: 'Collationnée',
+  primary: 'Source primaire',
+  encyclopedia: 'Encyclopédie',
+  study: 'Étude',
+  print: 'Édition imprimée',
+};
+
+interface PlatformMeta {
+  platform: string;
+  verb: string;
+  isAuthoritative: boolean;
+}
+
+const PLATFORM_RULES: Array<{ host: RegExp; meta: PlatformMeta }> = [
+  { host: /^plato\.stanford\.edu$/, meta: { platform: 'SEP', verb: 'Consulter sur', isAuthoritative: true } },
+  { host: /^iep\.utm\.edu$/, meta: { platform: 'IEP', verb: 'Consulter sur', isAuthoritative: true } },
+  { host: /^perseus\.tufts\.edu$/, meta: { platform: 'Perseus', verb: 'Lire sur', isAuthoritative: true } },
+  { host: /(^|\.)wikisource\.org$/, meta: { platform: 'Wikisource', verb: 'Lire sur', isAuthoritative: true } },
+  { host: /^archive\.org$/, meta: { platform: 'Internet Archive', verb: 'Consulter sur', isAuthoritative: true } },
+  { host: /^gallica\.bnf\.fr$/, meta: { platform: 'Gallica', verb: 'Lire sur', isAuthoritative: true } },
+  { host: /^(?:data|catalogue)\.bnf\.fr$/, meta: { platform: 'BnF', verb: 'Consulter sur', isAuthoritative: true } },
+  { host: /^remacle\.org$/, meta: { platform: 'Remacle', verb: 'Lire sur', isAuthoritative: true } },
+  { host: /^persee\.fr$/, meta: { platform: 'Persée', verb: 'Lire sur', isAuthoritative: true } },
+  { host: /^cairn\.info$/, meta: { platform: 'Cairn', verb: 'Consulter sur', isAuthoritative: true } },
+  {
+    host: /^(?:books|journals)\.openedition\.org$/,
+    meta: { platform: 'OpenEdition', verb: 'Lire sur', isAuthoritative: true },
+  },
+  { host: /^britannica\.com$/, meta: { platform: 'Britannica', verb: 'Consulter sur', isAuthoritative: true } },
+  { host: /^philpapers\.org$/, meta: { platform: 'PhilPapers', verb: 'Consulter sur', isAuthoritative: true } },
+  { host: /^doi\.org$/, meta: { platform: 'DOI', verb: 'Consulter via', isAuthoritative: true } },
+  { host: /\.wikipedia\.org$/, meta: { platform: 'Wikipedia', verb: 'Consulter sur', isAuthoritative: false } },
+];
+
+function platformForHost(host: string): PlatformMeta {
+  for (const rule of PLATFORM_RULES) {
+    if (rule.host.test(host)) return rule.meta;
+  }
+  return { platform: host, verb: 'Consulter sur', isAuthoritative: false };
+}
+
+function truncateLabel(text: string, max = 42): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const wordCut = cut.replace(/\s+\S*$/, '');
+  return (wordCut.length >= Math.floor(max * 0.55) ? wordCut : cut) + '…';
+}
+
+function urlTail(url: string): string {
+  try {
+    const parsed = new URL(url);
+    let seg = parsed.pathname.split('/').filter(Boolean).pop() || parsed.hostname;
+    try {
+      seg = decodeURIComponent(seg);
+    } catch {
+      /* segment laissé tel quel */
+    }
+    return seg.slice(0, 24);
+  } catch {
+    return url.slice(0, 24);
+  }
+}
+
+function extractSourceLinkRefs(item: string): Array<{ url: string; text: string }> {
+  const found: Array<{ url: string; text: string }> = [];
+  const seen = new Set<string>();
+  const add = (rawUrl: string, text: string) => {
+    const url = rawUrl.replace(/[.,;:!?»”'"]+$/g, '').replace(/\)+$/g, '');
+    if (!/^https?:\/\//i.test(url) || seen.has(url)) return;
+    seen.add(url);
+    found.push({ url, text: text.trim() });
+  };
+
+  for (const m of item.matchAll(/\[([^\]]*)\]\(\s*(https?:\/\/[^\s)]+)\s*\)/g)) {
+    add(m[2], m[1]);
+  }
+  const withoutMarkdownLinks = item.replace(/\[([^\]]*)\]\(\s*https?:\/\/[^\s)]+\s*\)/g, '$1');
+  for (const m of withoutMarkdownLinks.matchAll(/<?(https?:\/\/[^\s<>]+)>?/g)) {
+    add(m[1], '');
+  }
+  return found;
+}
+
+function buildSourceLinks(refs: Array<{ url: string; text: string }>): SourceLink[] {
+  const multi = refs.length > 1;
+  const labelCounts = new Map<string, number>();
+
+  return refs.map(({ url, text }) => {
+    let domain = '';
+    try {
+      domain = new URL(url).hostname.replace(/^www\./, '');
+    } catch {
+      domain = url;
+    }
+    const meta = platformForHost(domain);
+    const cleanText = stripMarkdown(text);
+
+    let label: string;
+    if (!multi) {
+      label = `${meta.verb} ${meta.platform}`;
+    } else if (cleanText && cleanText.toLowerCase().includes(meta.platform.toLowerCase())) {
+      label = cleanText;
+    } else if (cleanText) {
+      label = `${cleanText} · ${meta.platform}`;
+    } else {
+      label = `${meta.verb} ${meta.platform}`;
+    }
+    label = truncateLabel(label, multi ? 42 : 54);
+
+    const seen = labelCounts.get(label) || 0;
+    labelCounts.set(label, seen + 1);
+    if (seen > 0) {
+      label = truncateLabel(`${meta.platform} · ${urlTail(url)}`, 56);
+    }
+
+    return {
+      url,
+      label,
+      domain,
+      platform: meta.platform,
+      isAuthoritative: meta.isAuthoritative,
+    };
+  });
+}
+
+function classifySourceKind(
+  boldLabel: string,
+  itemText: string,
+  links: SourceLink[],
+  collationFiles: CollationSourceFile[]
+): SourceKind {
+  const bold = boldLabel.toLowerCase();
+  if (bold.includes('collationn')) return 'collated';
+  if (bold.includes('primaire')) return 'primary';
+  if (bold.includes('encyclop')) return 'encyclopedia';
+  if (bold.includes('étude') || bold.includes('etude') || bold.includes('secondaire')) return 'study';
+  if (bold.includes('imprim') || bold.includes('papier')) {
+    return 'print';
+  }
+  if (links.length === 0) return 'print';
+  if (collationFiles.length > 0 && /collationn/i.test(itemText)) return 'collated';
+
+  const platform = links[0].platform;
+  if (['Wikisource', 'Perseus', 'Gallica', 'Internet Archive', 'Remacle', 'BnF', 'sacred-texts.com'].includes(platform)) {
+    return 'primary';
+  }
+  if (['SEP', 'IEP', 'Britannica', 'Wikipedia'].includes(platform)) {
+    return 'encyclopedia';
+  }
+  return 'study';
+}
+
+function escapeInlineHtml(text: string): string {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function renderInline(text: string): string {
+  return (marked.parseInline(escapeInlineHtml(text), { gfm: true }) as string).trim();
+}
+
+/**
+ * Split the citation reference from its usage note on the first top-level
+ * ` — ` separator, ignoring separators inside Markdown link labels.
+ */
+function splitCitationNote(body: string): { citation: string; note: string } {
+  let depth = 0;
+  for (let i = 0; i < body.length - 3; i++) {
+    const ch = body[i];
+    if (ch === '[') {
+      depth++;
+      continue;
+    }
+    if (ch === ']' && depth > 0) {
+      depth--;
+      continue;
+    }
+    if (depth === 0 && body.startsWith(' — ', i)) {
+      // A dash right after a period belongs to a quoted title (« … science. — Deuxième partie »).
+      if (body[i - 1] === '.') continue;
+      return {
+        citation: body.slice(0, i).trim(),
+        note: body.slice(i + 3).trim(),
+      };
+    }
+  }
+  return { citation: body.trim(), note: '' };
+}
+
+/** The action buttons already expose the URLs: keep only human text inline. */
+function cleanInlineSourceText(text: string): string {
+  return text
+    .replace(/\[([^\]]*)\]\(\s*https?:\/\/[^\s)]+\s*\)/g, '$1')
+    .replace(/<?https?:\/\/[^\s<>]+>?/g, '')
+    .replace(/\s*:\s*(?=[.;]|$)/g, '')
+    .replace(/\s+([.,;:])/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^[—–:;,.\s]+/, '')
+    .replace(/[\s;,]+$/, '');
+}
+
+/**
+ * Parse the bibliographic `## Sources` section into structured cards.
+ * Retro-compatible with historical bullet formats (`- **Type** — …`,
+ * `- **Type** : …`) and with multi-line items.
+ */
+function parseSourceItems(block: string, collationFiles: CollationSourceFile[]): { sources: SourceItem[]; sourceUrlCount: number } {
+  const rawItems: string[] = [];
+  for (const rawLine of block.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line) continue;
+    const bullet = line.match(/^[-*]\s+(.*)$/);
+    if (bullet) {
+      rawItems.push(bullet[1].trim());
+    } else if (rawItems.length > 0) {
+      rawItems[rawItems.length - 1] += ` ${line}`;
+    }
+  }
+
+  const sources: SourceItem[] = [];
+  const urlSet = new Set<string>();
+
+  for (const rawItem of rawItems) {
+    if (INTERNAL_SOURCE_LINE.test(rawItem)) continue;
+
+    const refs = extractSourceLinkRefs(rawItem);
+    const links = refs.length > 0 ? buildSourceLinks(refs) : [];
+    for (const link of links) urlSet.add(link.url);
+
+    const boldPrefix = rawItem.match(/^\*\*([^*]+?)\*\*\s*(?:—|--|:|-)\s*/);
+    let body = boldPrefix ? rawItem.slice(boldPrefix[0].length) : rawItem;
+
+    const { citation, note } = splitCitationNote(body);
+    const cleanCitation = cleanInlineSourceText(citation);
+    const cleanNote = cleanInlineSourceText(note);
+
+    if (!cleanCitation && !cleanNote && links.length === 0) continue;
+
+    const kind = classifySourceKind(boldPrefix ? boldPrefix[1] : '', rawItem, links, collationFiles);
+    sources.push({
+      kind,
+      kindLabel: KIND_LABELS[kind],
+      citationHtml: renderInline(cleanCitation || cleanNote),
+      noteHtml: cleanNote ? renderInline(cleanNote) : undefined,
+      links,
+    });
+  }
+
+  return { sources, sourceUrlCount: urlSet.size };
+}
+
+interface ExtractedSourcesAndFooters {
+  body: string;
+  sourcesBlock: string | null;
+  factCheckNote: string | null;
+  draftSourceNote: string | null;
+}
+
+/**
+ * Extract the bibliographic `## Sources` section and the trailing footer
+ * (`*Fact-check …*`, `*Source de première ébauche …*`) out of the prose.
+ * Doctrine sections such as `## Sources principales` are left untouched.
+ */
+function extractSourcesAndFooters(body: string): ExtractedSourcesAndFooters {
+  const lines = body.split(/\r?\n/);
+  const kept: string[] = [];
+  const sourceLines: string[] = [];
+  let inSources = false;
+  let sourcesFound = false;
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (inSources) {
+      if (/^##\s+/.test(trimmed) || /^---\s*$/.test(trimmed)) {
+        inSources = false;
+        if (!/^---\s*$/.test(trimmed)) kept.push(line);
+        continue;
+      }
+      sourceLines.push(line);
+      continue;
+    }
+    if (BIBLIOGRAPHIC_SOURCES_HEADING.test(trimmed)) {
+      inSources = true;
+      sourcesFound = true;
+      continue;
+    }
+    kept.push(line);
+  }
+
+  // Trailing footer block: blank lines, the closing `---` and italic metadata lines.
+  let footerStart = kept.length;
+  let hasFooter = false;
+  while (footerStart > 0) {
+    const trimmed = kept[footerStart - 1].trim();
+    if (trimmed === '' || /^---$/.test(trimmed)) {
+      footerStart--;
+      continue;
+    }
+    if (FOOTER_LINE.test(trimmed)) {
+      hasFooter = true;
+      footerStart--;
+      continue;
+    }
+    break;
+  }
+
+  const footerLines = hasFooter ? kept.slice(footerStart) : [];
+  const bodyLines = hasFooter ? kept.slice(0, footerStart) : kept;
+
+  let factCheckNote: string | null = null;
+  let draftSourceNote: string | null = null;
+  for (const line of footerLines) {
+    const trimmed = line.trim();
+    if (/^\*Fact-check\b/i.test(trimmed)) {
+      factCheckNote = trimmed.replace(/^\*/, '').replace(/\*$/, '').replace(/\*/g, '').trim();
+    } else if (/^\*Source\s+de\s+première\s+ébau[a-z]+\s*:/i.test(trimmed)) {
+      draftSourceNote = trimmed
+        .replace(/^\*Source\s+de\s+première\s+ébau[a-z]+\s*:\s*/i, '')
+        .replace(/\*\s*$/, '')
+        .replace(/\*/g, '')
+        .trim();
+    }
+  }
+
+  return {
+    body: bodyLines.join('\n'),
+    sourcesBlock: sourcesFound ? sourceLines.join('\n') : null,
+    factCheckNote: factCheckNote || null,
+    draftSourceNote: draftSourceNote || null,
+  };
+}
+
+function loadCollationIndex(vaultRoot: string): Map<string, CollationSourceFile[]> {
+  const index = new Map<string, CollationSourceFile[]>();
+  const sourcesFile = path.join(vaultRoot, '.collation', 'SOURCES.json');
+  if (!fs.existsSync(sourcesFile)) return index;
+  try {
+    const raw = JSON.parse(fs.readFileSync(sourcesFile, 'utf-8')) as {
+      fiches?: Record<string, unknown>;
+      editions?: Record<string, unknown>;
+    };
+    const fiches = raw.fiches || {};
+    const editions = raw.editions || {};
+    for (const [relPath, files] of Object.entries(fiches)) {
+      if (!Array.isArray(files)) continue;
+      index.set(
+        relPath,
+        files
+          .filter((f): f is string => typeof f === 'string')
+          .map((filePath) => ({
+            path: filePath,
+            edition: typeof editions[filePath] === 'string' ? (editions[filePath] as string) : '',
+            githubUrl: `${GITHUB_REPO_URL}/blob/main/${filePath}`,
+          }))
+      );
+    }
+  } catch {
+    return new Map();
+  }
+  return index;
 }
 
 const GENERIC_NOTE_DESCRIPTIONS = [
@@ -517,12 +924,30 @@ function extractInfobox(raw: string): InfoboxItem[] {
   return items;
 }
 
-function detectVerification(raw: string): { status: 'collated' | 'verified' | 'standard'; label: string } {
-  if (/collationn[ée]e?s?\s+sur\s+l['’]imprim[ée]|collationn[ée]e?s?\s*\(/i.test(raw)) {
-    return { status: 'collated', label: 'Citations collationnées sur imprimé' };
+function detectVerification(input: {
+  collationFiles: CollationSourceFile[];
+  sources: SourceItem[];
+  sourceUrlCount: number;
+  factCheckNote: string | null;
+}): { status: 'collated' | 'verified' | 'standard'; label: string } {
+  const { collationFiles, sources, sourceUrlCount, factCheckNote } = input;
+
+  if (collationFiles.length > 0) {
+    const count = collationFiles.length;
+    return {
+      status: 'collated',
+      label: `Citations collationnées (${count} texte${count > 1 ? 's' : ''})`,
+    };
   }
-  if (/Fact-check|Stephanus|Bekker|Gallica|Internet Archive|Wikisource/i.test(raw)) {
-    return { status: 'verified', label: 'Références primaires sourcées' };
+  const hasAuthoritative = sources.some((source) => source.links.some((link) => link.isAuthoritative));
+  if (sourceUrlCount >= 1 && hasAuthoritative) {
+    return {
+      status: 'verified',
+      label: `${sourceUrlCount} source${sourceUrlCount > 1 ? 's' : ''} vérifiée${sourceUrlCount > 1 ? 's' : ''}`,
+    };
+  }
+  if (factCheckNote && sources.length > 0) {
+    return { status: 'verified', label: 'Références vérifiées' };
   }
   return { status: 'standard', label: 'Fiche encyclopédique' };
 }
@@ -561,6 +986,7 @@ export function getVault(): VaultData {
 
   const vaultRoot = resolveVaultRoot();
   const absFiles = walkMarkdownFiles(vaultRoot);
+  const collationByRelPath = loadCollationIndex(vaultRoot);
 
   // Pass 1: register all slugs, public URLs, titles & case-insensitive lookup
   const slugSet = new Set<string>();
@@ -681,8 +1107,15 @@ export function getVault(): VaultData {
       }
     }
 
+    // Extract the bibliographic sources and trailing footers before sanitizing the prose
+    const extracted = extractSourcesAndFooters(bodyWithoutH1);
+    const collationFiles = collationByRelPath.get(rec.relPath) || [];
+    const { sources, sourceUrlCount } = extracted.sourcesBlock
+      ? parseSourceItems(extracted.sourcesBlock, collationFiles)
+      : { sources: [], sourceUrlCount: 0 };
+
     // Sanitize internal Obsidian notes, checklists & raw vault hints for public web rendering
-    const { chapeau: rawChapeau, body: webBody } = sanitizeBodyForWeb(bodyWithoutH1);
+    const { chapeau: rawChapeau, body: webBody } = sanitizeBodyForWeb(extracted.body);
 
     function rewriteWikilinks(text: string): string {
       return text.replace(/\[\[([^\]]+)\]\]/g, (_full, inner: string) => {
@@ -784,7 +1217,7 @@ export function getVault(): VaultData {
         rendered = defaultLink({ ...token, href });
       }
       if (isExternal) {
-        return rendered.replace('<a ', '<a target="_blank" rel="noopener noreferrer" ');
+        return rendered.replace('<a ', '<a class="external-link" target="_blank" rel="noopener noreferrer" ');
       }
       return rendered;
     };
@@ -795,6 +1228,9 @@ export function getVault(): VaultData {
       renderer,
     }) as string;
 
+    // The dedicated `#sources` section is rendered after the prose; expose it in the TOC.
+    toc.push({ depth: 2, text: 'Sources & références', id: 'sources' });
+
     const title = rec.title;
     const chapeauPlain = rawChapeau ? stripMarkdown(rawChapeau) : '';
     const excerpt =
@@ -804,7 +1240,12 @@ export function getVault(): VaultData {
           : chapeauPlain
         : extractExcerpt(webBody);
     const infobox = extractInfobox(rec.rawMarkdown);
-    const verification = detectVerification(rec.rawMarkdown);
+    const verification = detectVerification({
+      collationFiles,
+      sources,
+      sourceUrlCount,
+      factCheckNote: extracted.factCheckNote,
+    });
     const lineCount = rec.rawMarkdown.split(/\r?\n/).length;
     const wordCount = stripMarkdown(rec.rawMarkdown).split(/\s+/).filter(Boolean).length;
     totalLinks += outgoingSet.size;
@@ -830,6 +1271,11 @@ export function getVault(): VaultData {
       verificationStatus: verification.status,
       verificationLabel: verification.label,
       githubUrl: `${GITHUB_REPO_URL}/blob/main/${rec.relPath}`,
+      sources,
+      sourceUrlCount,
+      collationFiles,
+      factCheckNote: extracted.factCheckNote,
+      draftSourceNote: extracted.draftSourceNote,
     };
 
     entries.push(entry);

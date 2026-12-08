@@ -69,7 +69,7 @@
 - **Continuité · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]]** → le poète voyant, la dérive des sens, l'exploration des états limites ; « Tu m'as donné ta boue… » travaille chez Rimbaud l'alchimie du verbe.
 - **Admiration · [[C_Philosophes/Jean_Moreas|Moréas]]** → le *Manifeste* de 1886 sacre Baudelaire (avec Mallarmé et Verlaine) comme l'un des trois maîtres du symbolisme.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]]

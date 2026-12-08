@@ -39,7 +39,7 @@
 - **Teotl** → [[E_Concepts/Teotl/Teotl|Teotl]] — la divinité comme force vitale : le cadre conceptuel de la poésie de l 'amérique.
 - **Éphémère** → [[E_Concepts/Etre/Etre|Être]] — la nature fugace de l'existence (dette : concept "Temps" à créer).
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité]] (simultané avec les grandes traditions anciennes) · [[A_Grege_Traditions/Prescolombienne/periode|Tradition Préscolombienne]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
 

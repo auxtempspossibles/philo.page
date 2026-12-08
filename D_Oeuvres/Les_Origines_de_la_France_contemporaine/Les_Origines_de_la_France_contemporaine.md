@@ -62,13 +62,6 @@ Trois parties, une méthode, onze volumes (édition Hachette, que transcrit Wiki
 - **Réception critique · [[C_Philosophes/Nietzsche|Friedrich Nietzsche]]** → la psychologie historique admirée, la réduction au milieu combattue.
 - **Repère · [[C_Philosophes/Montesquieu|Montesquieu]]** → l'attention aux milieux et aux institutions.
 
-## Hubs
-
-- **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
-- **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]]
-- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
-- **Concept** → [[E_Concepts/Histoire/Histoire|Histoire]] · [[E_Concepts/Determinisme/Determinisme|Déterminisme]] · [[E_Concepts/Methode/Methode|Méthode]]
-
 ## Notes de lecture
 
 - ⚠️ **La thèse centrale est une thèse, pas un constat** : « la centralisation administrative est antérieure à la Révolution » est contestée par l'historiographie ultérieure (poids fiscal de la noblesse, capacité administrative du Kingdom, poids de la fiscalité). La lire comme une thèse à instruire, pas comme un acquis.
@@ -86,6 +79,9 @@ Trois parties, une méthode, onze volumes (édition Hachette, que transcrit Wiki
 
 - Auteur : [[C_Philosophes/Taine|Hippolyte Taine]]
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]]
+- Courant : [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
+- Concepts : [[E_Concepts/Histoire/Histoire|Histoire]] · [[E_Concepts/Determinisme/Determinisme|Déterminisme]] · [[E_Concepts/Methode/Methode|Méthode]]
 - Œuvres connexes : [[D_Oeuvres/Cours_philosophie_positive_Comte/Cours_philosophie_positive_Comte|Cours de philosophie positive]] · [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]]
 
 ---

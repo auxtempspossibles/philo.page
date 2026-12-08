@@ -123,7 +123,7 @@ Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, cha
 - **Concept · [[E_Concepts/Authenticite/Authenticite|Authenticité]]** — l'unité de la pensée et de la vie.
 - **Concept · [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]]** — l'homme comme animal politique : l'Agora comme lieu de la philosophie.
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité — Socrate, Platon, Aristote]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
@@ -158,16 +158,16 @@ Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, cha
 
 ## Sources
 
-- [Stanford Encyclopedia of Philosophy — Socrates (Nails, Debra and Monoson, Fall 2025)](https://plato.stanford.edu/entries/socrates/) — chronologie, dème, dokimasia, charges, amnistie ; lecture académique
-- [Internet Encyclopedia of Philosophy — Socrates](https://iep.utm.edu/socrates/) — 403 amnistie, Anytos comme exilé démocrate, Meno 402 / 91b-94e, la mission de l'examen
-- [Perseus Digital Library — Platon, Apologie (texte grec, Burnet 1905)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0169:text=Apol.:section=21a) — lecture du grec de l'oracle (21a), de l'examen de soi (38a), du taon (30e), de l'ironie (21d), du daimonion (31d), de la corruption de la jeunesse (24c-25b), des campagnes (28d-29a)
-- [Perseus Digital Library — Platon, Criton (texte grec, Burnet 1905)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0169:text=Crito) — lecture du grec du refus d'évasion (50a-54d)
-- [Perseus Digital Library — Platon, Phédon (texte grec, Burnet 1905)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0169:text=Phaedo) — lecture du grec des derniers mots (118a)
-- [Perseus Digital Library — Platon, Protagoras (texte grec, Burnet 1903)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0177:text=Prot.:section=361b) — lecture du grec de la vertu comme connaissance (361b) et des vertus (329b-333b)
-- [Perseus Digital Library — Platon, Lachès (texte grec, Burnet 1903)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0175:text=Lach.:section=199e) — lecture du grec de l'unité de la vertu (199e)
-- [Perseus Digital Library — Platon, Phèdre (texte grec, Burnet 1910)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus) — lecture du grec du refus de l'écriture (275a)
-- [Perseus Digital Library — Xénophon, Mémorables (texte en anglais, Marchant 1923 : livre I, ch. 1, §16)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0208:book=1:chapter=1:section=16) — lecture du texte (Marchant, 1923) des « choses humaines » (Mémorables I, 1, 16)
-- [Aeon — The civic drama of Socrates trial (Josiah Ober, 2016)](https://aeon.co/essays/the-civic-drama-of-socrates-trial) — étude secondaire : jury 501 membres, ~280 voix coupables, procès politiques/conviction
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Socrates (Nails, Debra and Monoson, Fall 2025)](https://plato.stanford.edu/entries/socrates/) — chronologie, dème, dokimasia, charges, amnistie ; lecture académique
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Socrates](https://iep.utm.edu/socrates/) — 403 amnistie, Anytos comme exilé démocrate, Meno 402 / 91b-94e, la mission de l'examen
+- **Source primaire** — [Perseus Digital Library — Platon, Apologie (texte grec, Burnet 1905)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0169:text=Apol.:section=21a) — lecture du grec de l'oracle (21a), de l'examen de soi (38a), du taon (30e), de l'ironie (21d), du daimonion (31d), de la corruption de la jeunesse (24c-25b), des campagnes (28d-29a)
+- **Source primaire** — [Perseus Digital Library — Platon, Criton (texte grec, Burnet 1905)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0169:text=Crito) — lecture du grec du refus d'évasion (50a-54d)
+- **Source primaire** — [Perseus Digital Library — Platon, Phédon (texte grec, Burnet 1905)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0169:text=Phaedo) — lecture du grec des derniers mots (118a)
+- **Source primaire** — [Perseus Digital Library — Platon, Protagoras (texte grec, Burnet 1903)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0177:text=Prot.:section=361b) — lecture du grec de la vertu comme connaissance (361b) et des vertus (329b-333b)
+- **Source primaire** — [Perseus Digital Library — Platon, Lachès (texte grec, Burnet 1903)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0175:text=Lach.:section=199e) — lecture du grec de l'unité de la vertu (199e)
+- **Source primaire** — [Perseus Digital Library — Platon, Phèdre (texte grec, Burnet 1910)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus) — lecture du grec du refus de l'écriture (275a)
+- **Source primaire** — [Perseus Digital Library — Xénophon, Mémorables (texte en anglais, Marchant 1923 : livre I, ch. 1, §16)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0208:book=1:chapter=1:section=16) — lecture du texte (Marchant, 1923) des « choses humaines » (Mémorables I, 1, 16)
+- **Étude** — [Aeon — The civic drama of Socrates trial (Josiah Ober, 2016)](https://aeon.co/essays/the-civic-drama-of-socrates-trial) — étude secondaire : jury 501 membres, ~280 voix coupables, procès politiques/conviction
 
 ---
 *Créée le : 2026-07-25*

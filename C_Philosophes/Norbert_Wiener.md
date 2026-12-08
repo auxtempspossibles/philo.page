@@ -76,7 +76,7 @@
 - **La question de l'information** — matière, énergie, information : la troisième catégorie de Wiener ouvre le chantier où se croisent physique, biologie, philosophie de l'esprit et éthique des données.
 - **La question sociale** — « seconde révolution industrielle » : la thèse selon laquelle l'automatisation ne libère pas automatiquement mais **déplace l'inégalité** est plus actuelle que jamais, et c'est un texte de 1950.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] (section « Sciences, technique, information »).
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] — Wiener comme **arrière-plan fondateur** (le Golem, la seconde révolution industrielle).
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]], [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].

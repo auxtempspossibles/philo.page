@@ -72,7 +72,7 @@
 - **Opposition · Le mécanisme** → contre l'associationnisme et le matérialisme : l'habitude
   n'est pas un réflexe, elle garde une trace de liberté.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français (courant)]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].

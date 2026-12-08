@@ -87,7 +87,7 @@
 - **Période · [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]]**.
 - **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** (contexte d'Épicure : après Platon et Aristote, dans une Athènes désormais sous influence macédonienne).
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]]
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|Épicurisme]]

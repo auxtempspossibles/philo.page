@@ -85,7 +85,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **Influence · [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → *Pour une morale de l'ambiguïté* dialogue avec l'idée nietzschéenne de transvaluation et de création de soi.
 - **Continuité · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** → l'auto-dépassement, la critique de la morale et la « tension verticale » de l'existence.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Œuvre centrale** → [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|Généalogie de la Morale]] (ressentiment, morale des faibles)
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]

@@ -35,8 +35,11 @@
 - **Concepts** → [[E_Concepts/Concept/Concept|Concept]]
 
 ## Sources
-- [Stanford Encyclopedia of Philosophy — Nom](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
-- [Source primaire — Titre (édition / archive)](https://...) — texte ou fac-similé consulté
+- **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
+- **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+- **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+- **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
 
 ---
 *Créée le : AAAA-MM-JJ*

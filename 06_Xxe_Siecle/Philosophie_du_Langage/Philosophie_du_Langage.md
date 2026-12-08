@@ -45,7 +45,7 @@ Le courant se partage en deux traditions qui se sont longtemps ignorées :
 * **Côté continental** : herméneutique, déconstruction, théorie littéraire, psychanalyse, études culturelles — le langage devient le lieu du sens et de sa crise.
 * **Aujourd'hui** : les modèles de langage (IA génératives) et la « post-vérité » réactualisent les trois questions du siècle — la référence, l'usage, l'énonciation.
 
-## Hubs
+## Voir aussi
 
 * **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 * **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].

@@ -100,7 +100,7 @@
   Ravaisson garde la méthode psychologique et le spiritualisme, mais remplace l'éclectisme
   par une métaphysique de l'habitude et de l'amour.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français (courant)]] — le fondateur institutionnel.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]] (le Beau du triptyque).

@@ -103,7 +103,7 @@
 - **Influence exercée · Deleuze, Agamben, Said** (non fichés) : voir la section Postérité.
 - **Critique · [[C_Philosophes/Habermas|Habermas]]** : la raison n'a pas d'histoire chez Foucault, selon le reproche habermasien de *modernité inachevée*.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]

@@ -201,8 +201,8 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Buber|Martin Buber]] — Naissance : 8 février 1878, Vienne (Autriche-Hongrie)
 - [[C_Philosophes/Charles_Baudelaire|Charles Baudelaire]] — Naissance : 9 avril 1821, Paris
 - [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
-- [[C_Philosophes/Epictete|Épictète]] — Né vers 50 à Hiérapolis en Phrygie (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mi
-- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, Londres (York House, demeure familiale près de Whitehall)
+- [[C_Philosophes/Epictete|Épictète]] — Naissance : vers 50–55 apr. J.-C., à Hiérapolis de Phrygie (aujourd'hui Pamukkale, en Turquie) ; mort : probab
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
@@ -361,7 +361,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
 - [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
 - [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
-- [[C_Philosophes/Epictete|Épictète]] — Né vers 50 à Hiérapolis en Phrygie (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mi
+- [[C_Philosophes/Epictete|Épictète]] — Naissance : vers 50–55 apr. J.-C., à Hiérapolis de Phrygie (aujourd'hui Pamukkale, en Turquie) ; mort : probab
 - [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
 - [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Naissance : 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
@@ -369,7 +369,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
 - [[C_Philosophes/Fiodor_Dostoievski|Fiodor Dostoïevski]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Empire russe).
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
-- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, Londres (York House, demeure familiale près de Whitehall)
+- [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)

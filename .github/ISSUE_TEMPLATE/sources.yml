@@ -1,0 +1,57 @@
+name: Sourçage d'une fiche existante
+description: Ajouter ou normaliser la section ## Sources au format canonique sur une fiche existante
+title: "Sources : <Nom de la fiche>"
+labels: ["sources", "agent-ready"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Utilisez ce formulaire pour cadrer l'ajout ou la mise au format canonique de `## Sources` sur une fiche existante.
+        Tout contributeur (humain ou agent IA) doit suivre `AGENTS.md` et `VERIFICATION.md`.
+  - type: input
+    id: target
+    attributes:
+      label: Fiche cible
+      description: Chemin exact dans le dépôt (casse sensible sur Linux)
+      placeholder: C_Philosophes/Kant.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: État actuel et points à vérifier
+      description: Section Sources manquante, citations sans locus/statut, encarts internes à retirer, pied Fact-check
+      placeholder: |
+        - Ajouter `## Sources` au format canonique
+        - Vérifier les locus et statuts des citations `>`
+        - Mettre à jour `*Fact-check : AAAA-MM-JJ — …*`
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources primaires et autoritaires recommandées
+      description: SEP, IEP, Perseus, Gallica, Internet Archive, Wikisource proofread, Remacle, Britannica, Persée, Cairn...
+      placeholder: |
+        - https://plato.stanford.edu/entries/...
+        - Édition primaire vérifiable (Perseus / Gallica / Internet Archive / Wikisource relu)
+  - type: markdown
+    attributes:
+      value: |
+        ### Format canonique obligatoire pour `## Sources`
+        ```markdown
+        ## Sources
+        - **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
+        - **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+        - **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+        - **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+        - **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
+        ```
+
+        ### Critères d'acceptation (bloquants en CI)
+        - [ ] `## Sources` au format canonique avec ≥ 2 URLs HTTPS vérifiables dont ≥ 1 source autoritaire (Wikipedia seule refusée)
+        - [ ] Statut ou locus explicite sur chaque citation `>` (`attesté`, `collationné`, `attribué`, `paraphrase`)
+        - [ ] Aucun encart interne (`> **Note de concept/œuvre**`, liens bruts `../../C_Philosophes/`)
+        - [ ] Pied `*Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*` à jour
+        - [ ] `python3 scripts/source_check.py <fiche>` + `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
+        - [ ] PR liée avec `Closes #<numéro>`

@@ -1,0 +1,43 @@
+name: Nouveau concept philosophique
+description: Créer ou approfondir une fiche concept dans E_Concepts/<Concept>/
+title: "Nouveau concept : <Nom du concept>"
+labels: ["concept", "agent-ready"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Utilisez ce formulaire pour proposer ou cadrer une fiche concept dans `E_Concepts/`.
+        Modèle à suivre : `E_Concepts/_TEMPLATE.md` (exemple récent : `E_Concepts/Despotisme/Despotisme.md`).
+  - type: input
+    id: path
+    attributes:
+      label: Chemin cible proposé (ASCII, sans accents ni espaces)
+      placeholder: E_Concepts/Compassion/Compassion.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Périmètre philosophique, figures et maillage
+      description: Définition, distinctions clés, penseurs existants dans C_Philosophes/ ou A_Grege_Traditions/ (avec liens retour), œuvres et concepts voisins
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources primaires et autoritaires recommandées
+      placeholder: |
+        - https://plato.stanford.edu/entries/...
+        - Édition primaire vérifiable (Perseus / Gallica / Internet Archive / Wikisource relu)
+  - type: markdown
+    attributes:
+      value: |
+        ### Critères d'acceptation (bloquants en CI)
+        - [ ] Dossier et fichier ASCII conforme à `E_Concepts/<Concept>/<Concept>.md`
+        - [ ] Zéro lien vers une fiche absente (casse exacte vérifiée par `ls`) ; auteurs hors coffre cités en texte simple
+        - [ ] Liens retour bidirectionnels ajoutés dans chaque fiche de `C_Philosophes/` liée
+        - [ ] `## Sources` au format canonique (`- **Type** — [Auteur, *Titre*, édition](https://...) — note`) avec ≥ 2 URLs HTTPS dont ≥ 1 autoritaire
+        - [ ] Statut ou locus explicite sur chaque citation `>` ; aucun encart interne ni lien brut
+        - [ ] `INDEX.md` régénéré par `python3 scripts/build_index.py`
+        - [ ] `python3 scripts/source_check.py <fiche>` + `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
+        - [ ] PR liée avec `Closes #<numéro>`

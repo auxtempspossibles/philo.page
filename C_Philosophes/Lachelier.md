@@ -67,7 +67,7 @@
 - **Opposition · Hume** → l'induction comme habitude contre l'induction comme activité : le
   débat fondateur de l'épistémologie moderne.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français (courant)]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Logique/Logique|Logique]].

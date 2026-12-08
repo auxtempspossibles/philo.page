@@ -70,7 +70,7 @@
 - **Tabula rasa** → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]].
 - **Idée innée** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 

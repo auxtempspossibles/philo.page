@@ -54,7 +54,7 @@
 - **Continuité · [[C_Philosophes/Bergson|Bergson]]** → proximité sur l'énergie vitale et la durée intérieure, sans adhésion complète.
 - **Influence · [[C_Philosophes/Levinas|Levinas]]** — point de comparaison : chez Levinas, l'inconscient n'est pas le lieu de la vérité du sujet, mais l'autre précède le moi.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] (proximité par l'attention à l'expérience intérieure, sans appartenance)
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]

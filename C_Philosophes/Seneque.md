@@ -57,7 +57,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 - **Influence · [[C_Philosophes/Petrarque|Pétrarque]]** → le renouveau humaniste renaît en adoucissant le stoïcisme antique.
 - **Influence · [[C_Philosophes/Pascal|Pascal]]** → Pascal, qui lisait les stoïciens de près, range Sénèque du côté de l'« homme-grand » de l'*Entretien avec M. de Sacy*, face au « homme-petit » de Montaigne.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]] · [[01_Antiquite/periode|Antiquité]].
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|stoïcisme]] (la branche impériale et senatoriale).

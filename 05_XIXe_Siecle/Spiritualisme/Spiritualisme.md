@@ -56,7 +56,7 @@ La réponse spiritualiste : le **fait de conscience** est un savoir de plein dro
 - Limite : sa position institutionnelle dominante a étouffé les traditions rivales (positivisme, marxisme, sociologie naissante) — ce qui explique en partie la violence du rejet structuraliste.
 - Limite : ses thèses (mémoire indépendante du cerveau, contingence des lois) sont difficiles à confronter à l'expérience scientifique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (déclin).
 - **Contre-courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]].

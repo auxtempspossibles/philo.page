@@ -22,7 +22,6 @@
   - Les sources de collation versionnées dans `.collation/` + [`.collation/SOURCES.json`](./.collation/SOURCES.json) si des citations sont collationnées
   - [`INDEX.md`](./INDEX.md), **uniquement** régénéré par `python3 scripts/build_index.py` si une fiche est créée (ne jamais l'éditer à la main)
 - **Interdit dans un lot** :
-  - Ne jamais modifier `PLAN.md` sans consigne explicite du mainteneur (pour éviter les conflits de fusion)
   - Ne jamais committer de fichiers d'outils locaux (`.agents/`, `.claude/`, `.cursor/`, `.obsidian/`), de chemins machine (`/Users/...`, `/home/...`) ni de clés/tokens
 
 ## 2. Ordre de lecture au démarrage (contexte minimal)
@@ -57,6 +56,17 @@
 | **Penseur** | `C_Philosophes/` ou `F_Auteurs_Contemporains/` | `# Nom`, `## Biographie`, `## Œuvres majeures`, `## Idées clés`, `## Citations marquantes`, `## Liens avec d'autres philosophes`, `## Sources`, pied `*Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*` |
 | **Œuvre** | `D_Oeuvres/<Dossier>/` | `# Titre`, ligne `Auteur : [[C_Philosophes/...]]`, `## Contexte et question`, `## Thèse et idées clés`, `## Citations marquantes`, `## Postérité`, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
 | **Concept** | `E_Concepts/<Dossier>/` | `# Titre`, développement structuré, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
+
+- **Format canonique de `## Sources`** (recommandé, rétrocompatible avec les fiches historiques) : le type de source en tête, le lien au plus près de la citation, la note d'usage en fin de ligne. Le site extrait cette section pour l'afficher en cartes avec boutons d'action ; `scripts/pr_check.py` reste tolérant aux anciens formats.
+
+  ```markdown
+  ## Sources
+  - **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
+  - **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+  - **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+  - **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+  - **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
+  ```
 
 - **Maillage minimal** sur toute fiche créée/modifiée : au moins **3 liens internes** `[[...]]` dont au moins **1 hub** (période, discipline, concept ou tradition).
 - **Rédaction destinée au lecteur public (zéro « cuisine interne »)** : ne jamais insérer d'encarts internes de gestion du coffre dans le corps d'une fiche (`> **Note d'œuvre** — …`, `> **Note de concept** — …`, « Les fiches vivent dans `C_Philosophes/`… pas de duplication », checklists `## À compléter`, remarques « À relier à `E_Concepts/…` ») ni de libellés de liens bruts exposant les dossiers (`[../C_Philosophes/Platon.md]`, `[C_Philosophes/]`). Toujours écrire des wikilinks avec libellé humain : `[[C_Philosophes/Platon|Platon]]`.
@@ -120,4 +130,4 @@ pas une erreur de contenu. Pour un verdict propre, cloner la branche
 
 ## Note de maintenance (réservée aux mainteneurs du dépôt)
 
-Après fusion d'un lot sur `main`, le mainteneur met à jour [`PLAN.md`](./PLAN.md) si les chantiers ouverts évoluent (toujours à partir de chiffres remesurés sur disque) et garde un historique linéaire propre (`--force` interdit sans décision explicite).
+Après fusion d'un lot sur `main`, le mainteneur suit les chantiers ouverts via les GitHub Issues (`agent-ready`) et garde un historique linéaire propre (`--force` interdit sans décision explicite).

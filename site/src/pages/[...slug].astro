@@ -63,6 +63,11 @@ const directLinks = allNeighborSlugs
   }));
 
 const graphFocusUrl = `/graphe/?focus=${encodeURIComponent(entry.slug)}`;
+
+const sourceLinkCount = entry.sources.reduce((n, source) => n + source.links.length, 0);
+const printSourceCount = entry.sources.filter((source) => source.links.length === 0).length;
+const plural = (n: number) => (n > 1 ? 's' : '');
+const collationFileName = (filePath: string) => filePath.split('/').pop()?.replace(/\.txt$/, '') ?? filePath;
 ---
 
 {redirectTo ? (
@@ -159,10 +164,22 @@ const graphFocusUrl = `/graphe/?focus=${encodeURIComponent(entry.slug)}`;
         <div class="article-meta">
           <span class="pill">{catMeta.shortLabel}</span>
           {entry.verificationStatus === 'collated' && (
-            <span class="pill pill-collated">✓ {entry.verificationLabel}</span>
+            <a
+              href="#sources"
+              class="pill pill-collated"
+              title="Voir les sources et références de cette fiche"
+            >
+              ✓ {entry.verificationLabel}
+            </a>
           )}
           {entry.verificationStatus === 'verified' && (
-            <span class="pill pill-verified">✓ {entry.verificationLabel}</span>
+            <a
+              href="#sources"
+              class="pill pill-verified"
+              title="Voir les sources et références de cette fiche"
+            >
+              ✓ {entry.verificationLabel}
+            </a>
           )}
           <a
             class="github-edit"
@@ -223,6 +240,108 @@ const graphFocusUrl = `/graphe/?focus=${encodeURIComponent(entry.slug)}`;
 
       <div class="prose" set:html={entry.html} />
 
+      <section id="sources" class="sources-section" aria-labelledby="sources-heading">
+        <div class="sources-head">
+          <h2 id="sources-heading">Sources &amp; références</h2>
+          {entry.sources.length > 0 && (
+            <p class="sources-count">
+              {entry.sources.length} référence{plural(entry.sources.length)}
+              {sourceLinkCount > 0 && (
+                <> · {sourceLinkCount} lien{plural(sourceLinkCount)} consultable{plural(sourceLinkCount)}</>
+              )}
+              {printSourceCount > 0 && (
+                <> · {printSourceCount} édition{plural(printSourceCount)} imprimée{plural(printSourceCount)}</>
+              )}
+            </p>
+          )}
+        </div>
+
+        {entry.collationFiles.length > 0 && (
+          <div class="collation-banner">
+            <p class="collation-title">Citations collationnées mot à mot sur l’imprimé</p>
+            <ul class="collation-files">
+              {entry.collationFiles.map((file) => (
+                <li>
+                  <a
+                    class="collation-pill"
+                    href={file.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={file.edition}
+                  >
+                    {collationFileName(file.path)}
+                    <span aria-hidden="true"> ↗</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {entry.sources.length > 0 ? (
+          <div class="sources-list">
+            {entry.sources.map((source) => (
+              <article class="source-card" data-kind={source.kind}>
+                <div class="source-card-top">
+                  <span class="source-badge" data-kind={source.kind}>{source.kindLabel}</span>
+                  {source.links.length > 0 && (
+                    <span class="source-platform">{source.links[0].platform}</span>
+                  )}
+                </div>
+                <p class="source-citation" set:html={source.citationHtml} />
+                {source.noteHtml && <p class="source-note" set:html={source.noteHtml} />}
+                {source.links.length > 0 ? (
+                  <div class="source-actions">
+                    {source.links.map((link) => (
+                      <a
+                        class="source-cta"
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-authoritative={link.isAuthoritative ? 'true' : undefined}
+                      >
+                        <span class="source-cta-label">{link.label}</span>
+                        <span class="source-cta-domain">{link.domain}</span>
+                        <span class="source-cta-arrow" aria-hidden="true">↗</span>
+                      </a>
+                    ))}
+                  </div>
+                ) : (
+                  <p class="source-print-hint">Édition imprimée (sans lien numérisé vérifié)</p>
+                )}
+              </article>
+            ))}
+          </div>
+        ) : (
+          <div class="sources-empty">
+            <p>
+              Cette fiche ne comporte pas encore de sources primaires ou académiques avec liens
+              vérifiés.
+            </p>
+            {entry.draftSourceNote && (
+              <p class="sources-draft">Première ébauche : {entry.draftSourceNote}</p>
+            )}
+            <div class="sources-empty-actions">
+              <a
+                class="source-cta"
+                href={entry.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="source-cta-label">Ajouter des sources sur GitHub</span>
+                <span class="source-cta-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="source-cta-secondary" href="/contribuer/">Comment contribuer</a>
+            </div>
+          </div>
+        )}
+
+        {entry.factCheckNote && (
+          <p class="sources-factcheck">✓ {entry.factCheckNote}</p>
+        )}
+      </section>
+
+
       {backlinkGroups.length > 0 && (
         <section class="backlinks-section" aria-labelledby="backlinks-heading">
           <h2 id="backlinks-heading">
@@ -276,5 +395,294 @@ const graphFocusUrl = `/graphe/?focus=${encodeURIComponent(entry.slug)}`;
       )}
     </aside>
   </div>
+
+  {entry.toc.length >= 3 && (
+    <>
+      <div class="mobile-toc-bar" id="mobile-toc-bar">
+        <button
+          type="button"
+          class="mobile-toc-trigger"
+          id="mobile-toc-trigger"
+          aria-expanded="false"
+          aria-controls="mobile-toc-panel"
+          aria-label="Ouvrir le sommaire de la fiche"
+        >
+          <span class="mobile-toc-trigger-left">
+            <svg
+              class="mobile-toc-icon"
+              viewBox="0 0 18 18"
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="2.5" y1="4.5" x2="15.5" y2="4.5" />
+              <line x1="2.5" y1="9" x2="12.5" y2="9" />
+              <line x1="2.5" y1="13.5" x2="10" y2="13.5" />
+            </svg>
+            <span class="mobile-toc-kicker">Sommaire</span>
+            <span class="mobile-toc-sep" aria-hidden="true">·</span>
+            <span class="mobile-toc-current" id="mobile-toc-current">
+              {entry.toc[0].text}
+            </span>
+          </span>
+          <span class="mobile-toc-trigger-right">
+            <span class="mobile-toc-count" id="mobile-toc-count">
+              1/{entry.toc.length}
+            </span>
+            <svg
+              class="mobile-toc-chevron"
+              viewBox="0 0 12 12"
+              width="12"
+              height="12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="2.5 4.5 6 8 9.5 4.5" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <div class="mobile-toc-backdrop" id="mobile-toc-backdrop" hidden>
+        <div
+          class="mobile-toc-panel"
+          id="mobile-toc-panel"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Sommaire de la fiche"
+        >
+          <nav class="mobile-toc-nav" aria-label="Sommaire de la fiche">
+            <ul class="mobile-toc-list">
+              {entry.toc.map((item) => (
+                <li class={item.depth === 3 ? 'toc-depth-3' : ''}>
+                  <a href={`#${item.id}`} data-mobile-toc-id={item.id}>
+                    {item.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div class="mobile-toc-actions">
+            <button type="button" class="mobile-toc-action" id="mobile-toc-top">
+              <span aria-hidden="true">↑</span>
+              <span>Haut de page</span>
+            </button>
+            <a class="mobile-toc-action" href="#sources">
+              <span>Sources &amp; références</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <script is:inline>
+        (function () {
+          const bar = document.getElementById('mobile-toc-bar');
+          const trigger = document.getElementById('mobile-toc-trigger');
+          const currentLabel = document.getElementById('mobile-toc-current');
+          const countLabel = document.getElementById('mobile-toc-count');
+          const backdrop = document.getElementById('mobile-toc-backdrop');
+          const panel = document.getElementById('mobile-toc-panel');
+          const topBtn = document.getElementById('mobile-toc-top');
+          if (!bar || !trigger || !backdrop || !panel) return;
+
+          const header = document.querySelector('.site-header');
+          const drawer = document.querySelector('.article-mobile-drawer');
+          const mobileQuery = window.matchMedia('(max-width: 860px)');
+          const links = Array.from(panel.querySelectorAll('a[data-mobile-toc-id]'));
+          const targets = links
+            .map((link) => {
+              const id = link.getAttribute('data-mobile-toc-id');
+              const el = id ? document.getElementById(id) : null;
+              return el ? { id, el, link, text: (link.textContent || '').trim() } : null;
+            })
+            .filter(Boolean);
+
+          let drawerVisible = Boolean(drawer);
+          let isOpen = false;
+          let activeIndex = 0;
+
+          function syncOffsets() {
+            if (!mobileQuery.matches) return;
+            const headerH = header ? Math.floor(header.getBoundingClientRect().height) : 53;
+            const barH = Math.floor(bar.getBoundingClientRect().height) || 38;
+            document.documentElement.style.setProperty('--mobile-header-h', `${headerH}px`);
+            document.documentElement.style.setProperty('--mobile-toc-bar-h', `${barH}px`);
+          }
+
+          function updateBarVisibility() {
+            if (!mobileQuery.matches) {
+              bar.classList.remove('is-visible');
+              return;
+            }
+            const headerMenuOpen = header && header.classList.contains('mobile-menu-open');
+            if (headerMenuOpen) {
+              if (isOpen) closePanel(false);
+              bar.classList.remove('is-visible');
+              return;
+            }
+            const scrolledEnough = isOpen || (drawer ? !drawerVisible && window.scrollY > 120 : window.scrollY > 240);
+            bar.classList.toggle('is-visible', scrolledEnough);
+          }
+
+          function updateActiveSection() {
+            if (!targets.length) return;
+            const headerH = header ? header.getBoundingClientRect().height : 53;
+            const threshold = headerH + 68;
+            let current = 0;
+            for (let i = 0; i < targets.length; i++) {
+              const rect = targets[i].el.getBoundingClientRect();
+              if (rect.top <= threshold) {
+                current = i;
+              } else {
+                break;
+              }
+            }
+            if (current === activeIndex && currentLabel && currentLabel.dataset.ready === '1') return;
+            activeIndex = current;
+            targets.forEach((item, idx) => {
+              const active = idx === activeIndex;
+              item.link.classList.toggle('is-active', active);
+              if (active) {
+                item.link.setAttribute('aria-current', 'location');
+              } else {
+                item.link.removeAttribute('aria-current');
+              }
+            });
+            if (currentLabel) {
+              currentLabel.textContent = targets[activeIndex].text || 'Sommaire';
+              currentLabel.dataset.ready = '1';
+            }
+            if (countLabel) {
+              countLabel.textContent = `${activeIndex + 1}/${targets.length}`;
+            }
+          }
+
+          function openPanel() {
+            if (isOpen) return;
+            isOpen = true;
+            syncOffsets();
+            updateActiveSection();
+            bar.classList.add('is-open', 'is-visible');
+            backdrop.hidden = false;
+            requestAnimationFrame(() => backdrop.classList.add('is-open'));
+            trigger.setAttribute('aria-expanded', 'true');
+            const activeItem = targets[activeIndex];
+            if (activeItem) {
+              activeItem.link.scrollIntoView({ block: 'nearest' });
+            }
+          }
+
+          function closePanel(restoreFocus) {
+            if (!isOpen) return;
+            isOpen = false;
+            bar.classList.remove('is-open');
+            backdrop.classList.remove('is-open');
+            backdrop.hidden = true;
+            trigger.setAttribute('aria-expanded', 'false');
+            updateBarVisibility();
+            if (restoreFocus) trigger.focus();
+          }
+
+          trigger.addEventListener('click', () => {
+            if (isOpen) closePanel(false);
+            else openPanel();
+          });
+
+          backdrop.addEventListener('click', (event) => {
+            if (event.target === backdrop) closePanel(true);
+          });
+
+          backdrop.addEventListener(
+            'touchmove',
+            (event) => {
+              if (!event.target.closest('.mobile-toc-nav')) {
+                event.preventDefault();
+              }
+            },
+            { passive: false }
+          );
+
+          panel.addEventListener('click', (event) => {
+            const anchor = event.target.closest('a[href^="#"]');
+            if (anchor) closePanel(false);
+          });
+
+          if (topBtn) {
+            topBtn.addEventListener('click', () => {
+              closePanel(false);
+              const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+              window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+            });
+          }
+
+          document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && isOpen) {
+              event.preventDefault();
+              closePanel(true);
+            }
+          });
+
+          if (header && 'MutationObserver' in window) {
+            new MutationObserver(() => {
+              syncOffsets();
+              updateBarVisibility();
+            }).observe(header, { attributes: true, attributeFilter: ['class'] });
+          }
+
+          if ('ResizeObserver' in window) {
+            const ro = new ResizeObserver(syncOffsets);
+            if (header) ro.observe(header);
+            ro.observe(bar);
+          }
+
+          if (drawer && 'IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(
+              (entries) => {
+                drawerVisible = entries[0].isIntersecting;
+                updateBarVisibility();
+              },
+              { threshold: 0 }
+            );
+            observer.observe(drawer);
+          }
+
+          let ticking = false;
+          window.addEventListener(
+            'scroll',
+            () => {
+              if (ticking) return;
+              ticking = true;
+              requestAnimationFrame(() => {
+                ticking = false;
+                updateBarVisibility();
+                updateActiveSection();
+              });
+            },
+            { passive: true }
+          );
+
+          window.addEventListener('resize', syncOffsets, { passive: true });
+          mobileQuery.addEventListener('change', () => {
+            if (!mobileQuery.matches && isOpen) closePanel(false);
+            syncOffsets();
+            updateBarVisibility();
+          });
+
+          syncOffsets();
+          updateActiveSection();
+          updateBarVisibility();
+        })();
+      </script>
+    </>
+  )}
 </BaseLayout>
 )}

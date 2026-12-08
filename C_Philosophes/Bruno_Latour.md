@@ -80,10 +80,10 @@
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]], [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]], [[B_Disciplines/Ethique/Ethique|Éthique]].
 - **Concepts** → [[E_Concepts/Verite/Verite|Vérité]], [[E_Concepts/Connaissance/Connaissance|Connaissance]].
-- **Hub principal** → [[07_Contemporain/periode|Contemporain]].
-- **Hub secondaire** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] / [[B_Disciplines/Ethique/Ethique|Éthique environnementale]] / Science, technique et société.
+- **Période** → [[07_Contemporain/periode|Contemporain]].
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] / [[B_Disciplines/Ethique/Ethique|Éthique environnementale]] / Science, technique et société.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
 - **Concepts** → [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Nature/Nature|Nature]] (le Grand Partage et Gaïa).
 

@@ -68,7 +68,7 @@
 - **Opposition · Le scientisme** → contre Comte et le déterminisme : la science ne dit pas
   la nécessité, elle décrit un ordre parmi d'autres.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français (courant)]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
