@@ -76,6 +76,7 @@
 - **Concept** → [[E_Concepts/Neant/Neant|Néant]] — le non-être n'est pas : la négation de l'être est impensable.
 - **Concept** → [[E_Concepts/Etre/Etre|Être]] — l'être parménidien : la première ontologie de l'Occident. (Vérifié sur disque : `E_Concepts/Etre` existe, comme `E_Concepts/Neant`, lié ci-dessus ; la fiche d'œuvre aussi, ci-dessous.)
 - **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
+- **Œuvre** → [[D_Oeuvres/Fragments_Heraclite/Fragments_Heraclite|Fragments (DK 22 B)]]
 - **Fiches sœurs** : [[C_Philosophes/Thales|Thalès]] (Milet), [[C_Philosophes/Heraclite|Héraclite]] (Éphèse), [[C_Philosophes/Empedocle|Empédocle]] (Agrigente) — les quatre pôles du débat ionien-italique.
 
 ## Notes personnelles

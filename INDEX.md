@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 98 œuvres et 105 concepts.
+> 11 disciplines, 154 fiches de penseur, 99 œuvres et 105 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
-| Œuvres (`D_Oeuvres/`) | 98 |
+| Œuvres (`D_Oeuvres/`) | 99 |
 | Concepts (`E_Concepts/`) | 105 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
-| `D_Oeuvres/` | 98 œuvres |
+| `D_Oeuvres/` | 99 œuvres |
 | `E_Concepts/` | 105 concepts |
 
 ## Les sept périodes
@@ -496,7 +496,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-98 fiches d'œuvres, classées alphabétiquement.
+99 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -535,6 +535,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps (*Sein und Zeit*, 1927)]] — Publié en 1927 dans le Jahrbuch für Philosophie und phänomenologische Forschung de Husserl, Sein und Zeit est 
 - [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant (Sartre, 1943)]] — Publié en 1943, sous l'Occupation, L'Être et le Néant. Phénoménologie d'un essai ontologique
 - [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|*First Principles* (Premiers principes, 1862)]] — Publié à Londres en 1862, First Principles est le premier volume de la série A System of Philosophy …: le prol
+- [[D_Oeuvres/Fragments_Heraclite/Fragments_Heraclite|Fragments (DK 22 B)]] — Héraclite d'Éphèse (vers 535 – vers 475 av. J.-C.) a laissé un seul livre — un rouleau de papyrus dont Diogène
 - [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble (*Gender Trouble: Feminism and the Subversion of Identity*, 1990)]] — L 'essai paraît en 1990, dans un contexte où le féminisme américain se heurte à la
 - [[D_Oeuvres/Genealogie_Morale_Nietzsche/Genealogie_Morale_Nietzsche|La Généalogie de la morale (*Zur Genealogie der Moral*, 1887)]] — Publiée en 1887, après Par-delà bien et mal (1886), la Généalogie est un texte polémique (Streitschrift) en tr
 - [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|Dialoghi metafisici (1584) — *La cena de le ceneri*, *De la causa, principio e uno*, *De l'infinito, universo e mondi*]] — En 1583-1585, à Londres, Bruno écrit en italien six dialogues philosophiques que la cour d'Élisabeth Ier trouv
