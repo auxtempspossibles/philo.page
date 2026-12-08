@@ -1,6 +1,6 @@
 # La Critique de la Raison pure (*Kritik der reinen Vernunft*, 1781 / 2e éd. 1787)
 
-> **Note d'œuvre** — synthèse d'un texte fondateur. La fiche de l'auteur vit dans [`../../C_Philosophes/`](../../C_Philosophes/), les concepts dans [`../../E_Concepts/`](../../E_Concepts/).
+Auteur : [[C_Philosophes/Kant|Emmanuel Kant]]
 
 ## Contexte et question
 
@@ -28,11 +28,11 @@ La question centrale est celle des **jugements synthétiques a priori** : des ju
 
 ## Citations marquantes
 
-> « Toute connaissance commence avec l'expérience, mais elle ne dérive pas pour autant toute de l'expérience. » — *Critique de la raison pure*, Introduction, B 1
+> « Toute connaissance commence avec l'expérience, mais elle ne dérive pas pour autant toute de l'expérience. » — *Critique de la raison pure*, Einleitung, **B 1** (« Daß alle unsere Erkenntniß mit der Erfahrung anfange […] », puis « Wenn aber gleich alle unsere Erkenntniß mit der Erfahrung anhebt, so entspringt sie darum doch nicht eben alle aus der Erfahrung ») (**Statut : attesté**, texte allemand de 1787 ; la phrase française resserre les deux phrases de la page en une seule, traduction du site).
 
-> « Les pensées sans contenu sont vides, les intuitions sans concepts sont aveugles. » — *Critique de la raison pure*, A 51 / B 75
+> « Les pensées sans contenu sont vides, les intuitions sans concepts sont aveugles. » — *Critique de la raison pure*, **A 51 / B 75** (« Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind ») (**Statut : attesté**, texte allemand, présent aux deux pages homologues de 1781 et de 1787 ; traduction du site).
 
-> « J'ai dû supprimer le savoir pour faire une place à la croyance. » — *Critique de la raison pure*, préface de la 2e édition, B XXX
+> « J'ai dû supprimer le savoir pour faire une place à la croyance. » — *Critique de la raison pure*, préface de la 2e édition, **B XXX** (« Ich mußte also das Wissen aufheben, um zum Glauben Platz zu bekommen ») (**Statut : attesté**, texte allemand de 1787 ; traduction du site).
 
 ## Réception
 
@@ -72,6 +72,14 @@ La question centrale est celle des **jugements synthétiques a priori** : des ju
 - Les **analogies de l'expérience** sont le cœur de la réponse à Hume : elles montrent comment la causalité est une condition de l'objectivité, non une habitude.
 - La *Critique de la faculté de juger* (1790) reprend le projet pour le vivant et l'art : lire les trois *Critiques* comme un seul système est un des grands chantiers de l'interprétation.
 
+## Sources
+
+- **Source primaire (1781)** — [Kant, *Critik der reinen Vernunft*, Riga, J. F. Hartknoch, 1781 — transcription page à page de l'édition A, *Transscendentale Logik*](https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_%281781%29/Zweyter_Theil._Transscendentale_Logik) — texte allemand encadré par les repères de page 51 et 52 : la phrase des « pensées sans contenu » tombe sur A 51
+- **Source primaire (1787)** — [Kant, *Critik der reinen Vernunft*, 2e éd., Riga, J. F. Hartknoch, 1787 — fac-similé intégral](https://archive.org/details/11916156bsb) — pages imprimées 1, 75 et XXX lues sur l'image : B 1, B 75 et B XXX
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — *Kant's Transcendental Idealism*](https://plato.stanford.edu/entries/kant-transcendental-idealism/) — espace et temps comme formes de notre intuition sensible (A 26, A 33) ; choses en soi inconnaissables mais pensables par les catégories (A 239, A 254)
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — *Kant's Critique of Metaphysics*](https://plato.stanford.edu/entries/kant-metaphysics/) — paralogisme transcendantal (syllogisme à conclusion formellement invalide) et antinomies : thèse et antithèse, antinomies mathématiques (les deux fausses) et dynamiques (les deux peuvent être vraies)
+- **Édition imprimée** — Kant, *Critik der reinen Vernunft*, Riga, Johann Friedrich Hartknoch, 1781 (A) et 1787 (B) — référence papier des deux éditions citées
+
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Kant|Kant]]
@@ -82,4 +90,4 @@ La question centrale est celle des **jugements synthétiques a priori** : des ju
 
 ---
 *Créée le : 2026-09-12 · Réécrite le : 2026-10-18 (Lot L8 — coquilles et non-sens du lot A1 corrigés, structure et citations vérifiées)*
-*Sources : Kant, *Kritik der reinen Vernunft* (1781/1787), éd. Weischedel ; traductions Barni, Delbos, Renaut ; SEP, *Kant's Critique of Pure Reason*.*
+*Fact-check : 2026-12-08 — vérifié : les quatre loci (B 1, A 51, B 75, B XXX) sur la transcription de l'édition de 1781 et sur le fac-similé de 1787, page par page ; section `## Sources` et ligne « Auteur » conformes au gabarit d'œuvre ; reste à vérifier : le mot à mot des traductions françaises citées, non établi sur une édition imprimée française, et les sections « Débats » et « Notes de lecture », sans référence ponctuelle.*
