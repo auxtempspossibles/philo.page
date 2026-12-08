@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 98 œuvres et 104 concepts.
+> 11 disciplines, 154 fiches de penseur, 98 œuvres et 105 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 98 |
-| Concepts (`E_Concepts/`) | 104 |
+| Concepts (`E_Concepts/`) | 105 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 98 œuvres |
-| `E_Concepts/` | 104 concepts |
+| `E_Concepts/` | 105 concepts |
 
 ## Les sept périodes
 
@@ -599,7 +599,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-104 fiches de concepts, classées alphabétiquement.
+105 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -621,6 +621,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Conscience/Conscience|La Conscience (concept)]] — La conscience est ce par quoi quelque chose apparaît …à quelqu'un. Mais qu'est-ce que cet apparaître …? Pour D
 - [[E_Concepts/Correspondance/Correspondance|Correspondance (concept)]] — Il est des rapports secrets entre le ciel et la terre, entre… Baudelaire postule une unité profonde du monde o
 - [[E_Concepts/Das_absolute_Ich/Das_absolute_Ich|Das absolute Ich (concept)]] — Le das absolute Ich (le Moi absolu) est la pierre angulaire de la philosophie de Fichte : le point
+- [[E_Concepts/Despotisme/Despotisme|Despotisme (concept)]] — Le mot est grec : δεσπότης (despotēs), le maître de la maison — celui qui exerce la despotie
 - [[E_Concepts/Determinisme/Determinisme|Le Déterminisme (concept)]] — Le déterminisme affirme que chaque événement, y compris les actions humaines, est la conséquence nécessaire de
 - [[E_Concepts/Dialectique/Dialectique|La dialectique (concept)]] — Position, négation, dépassement : la pensée et le réel avancent par la contradiction,
 - [[E_Concepts/Differend/Differend|Le différend (concept)]] — Lyotard distingue plusieurs genres de discours — le cognitif (dire ce qui est), le

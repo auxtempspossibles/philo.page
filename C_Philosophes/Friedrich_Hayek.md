@@ -106,6 +106,7 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — la « justice sociale » comme promesse impossible dans un ordre spontané, et le cheval de Troie du totalitarisme.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — les trois libertés : coercitive, fiscale, catégorique ; la liberté comme non-domination et non simple non-interférence.
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — le savoir dispersé, et l'impossibilité de le concentrer dans un centre de calcul.
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — la planification centrale comme « route du servage » : le despotisme tutélaire contre l'ordre spontané.
 
 ## Notes personnelles
 - **Un philosophe qui ne se présente pas comme tel** — la production de Hayek relève de l'économie politique et de la philosophie du droit, non d'un système philosophique ; le coffre, qui n'a pas de rubrique « économie », le range sous « philosophie politique ». C'est le choix le moins mauvais, pas le bon.

@@ -1,0 +1,39 @@
+# source : https://fr.wikisource.org/wiki/Esprit_des_lois_%281777%29/L3/C9
+# page Wikisource : Esprit des lois (1777)/L3/C9
+# obtenu par scripts/collation.py dump ; les repères @@PAGE n@@ donnent la page imprimée
+# de l'édition transcrite, telle que l'ancre <span class="pagenum" id="n"> la porte.
+ 
+De l’esprit des lois
+
+Montesquieu
+
+Garnier, 1777
+
+◄Livre IIIChapitre VIII
+
+Livre III
+
+Livre IIIChapitre X
+►
+
+@@PAGE 53@@
+
+CHAPITRE IX.Du principe du gouvernement despotique.
+
+Comme il faut de la vertu dans une république, & dans une monarchie de l’honneur, il faut de la crainte dans un gouvernement despotique : pour la vertu, elle n’y est point nécessaire ; & l’honneur y seroit dangereux.
+Le pouvoir immense du prince y passe tout entier à ceux à qui il le confie. Des gens capables de s’estimer beaucoup eux-mêmes, seroient en état d’y faire des révolutions. Il faut donc que la crainte y abatte tous les courages, & y éteigne jusqu’au moindre sentiment d’ambition.
+Un gouvernement modéré peut, tant qu’il veut, & sans périr, relâcher ses ressorts. Il se maintient par ses lois & par sa force même. Mais lorsque, dans le gouvernement despotique, le prince cesse un moment de lever le bras ; quand il ne peut pas anéantir à l’instant ceux qui ont les premieres places[1], tout est perdu : 
+@@PAGE 54@@
+car le ressort du gouvernement, qui est la crainte, n’y étant plus, le peuple n’a plus de protecteur.
+C’est apparemment dans ce sens que des cadis ont soutenu que le grand-seigneur n’étoit point obligé de tenir sa parole ou son serment, lorsqu’il bornoit par-là son autorité[2].
+Il faut que le peuple soit jugé par les lois, & les grands par la fantaisie du prince ; que la tête du dernier sujet soit en sureté, & celle des bachas toujours exposée. On ne peut parler sans frémir de ces gouvernemens monstrueux. Le sophi de Perse détrôné de nos jours par Mirivéis, vit le gouvernement périr avant la conquête, parce qu’il n’avoit pas versé assez de sang[3].
+L’histoire nous dit que les horribles cruautés de Domitien effrayerent les gouverneurs, au point que le peuple se rétablit un peu sous son regne[4]. C’est ainsi qu’un torrent qui ravage tout d’un côté, laisse de l’autre des campagnes où l’œil voit de loin quelques prairies. 
+
+↑ Comme il arrive souvent dans l’aristocratie militaire.
+
+↑ Ricault, de l’Empire Ottoman.
+
+↑ Voyez l’histoire de cette révolution, par le P. Ducerceau.
+
+↑ Son gouvernement étoit militaire : ce qui est une des especes du gouvernement despotique.
+
