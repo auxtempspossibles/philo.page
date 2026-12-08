@@ -1,88 +1,80 @@
 # Épictète
 
-> Philosophe stoïcien de l'époque impériale (vers 50 – vers 135), maître d'Arrien.
-> Sa pensée tient en une phrase : ce qui dépend de nous, et ce qui n'en dépend pas.
-
 ## Biographie
 
-Né vers 50 à **Hiérapolis en Phrygie** (Petite-Phrygie), Épictète est d'origine esclave. Esclave à Rome, il est mis en liberté et suit les leçons de **Musonius Rufus**, maître de l'école stoïcienne. Vers 108, il ouvre une école à **Nicopolis** (Épire), où il enseigne jusqu'à sa mort vers 125-135.
-
-Il n'écrit rien lui-même : ce sont les notes de son disciple **Arrien** qui transmettent sa parole. L'œuvre comprend les *Discours* (*Entretiens*) en huit livres — dont quatre nous sont parvenus — et le *Manuel* (*Enchiridion*), recueil de cinquante-trois chapitres.
-
-L'ironie de sa situation : c'est un esclave devenu le plus célèbre des stoïciens, et c'est par le disciple d'un stoïcien qu'il nous est connu.
+- **Naissance :** vers 50–55 apr. J.-C., à Hiérapolis de Phrygie (aujourd'hui Pamukkale, en Turquie) ; **mort :** probablement vers 135 apr. J.-C., à Nicopolis. Les dates exactes ne sont pas établies.
+- **Parcours :** réduit en esclavage et conduit à Rome, il appartient à Épaphrodite, affranchi de Néron et haut fonctionnaire impérial. Il fréquente l'école du stoïcien Musonius Rufus, puis est affranchi. En 89, Domitien expulse de Rome les philosophes ; Épictète s'établit alors à Nicopolis, en Épire, où il enseigne.
+- **Transmission :** aucun écrit ne nous est sûrement parvenu sous son nom. Son disciple Flavius Arrien a rédigé les *Entretiens* à partir de son enseignement et en a tiré le *Manuel*. L'ampleur de la réécriture d'Arrien reste discutée : l'IEP expose notamment l'hypothèse minoritaire de Dobbin selon laquelle Épictète aurait lui-même composé les textes.
 
 ## Œuvres majeures
 
 | Œuvre | Date | Contenu |
 |---|---|---|
-| *Les Entretiens* (*Discours*, 8 livres) | vers 125-130 | cours recueillis par Arrien ; I-IV conservés ; dialogues avec un interlocuteur en chef, où chaque échange part d'un souci concret |
-| *Manuel* (*Enchiridion*, 53 ch.) | vers 125-130 | le recueil capital : la dichotomie, les exercices de jugement, les maximes |
+| *Entretiens* (*Discours*) | Début du IIᵉ siècle, datation approximative | Huit livres selon la tradition ancienne ; seuls les livres I–IV sont conservés. Dialogues et leçons rapportés par Arrien. |
+| *Manuel* (*Enchiridion*) | Début du IIᵉ siècle, datation approximative | Recueil de maximes et d'exercices tirés principalement des *Entretiens*. |
 
 ## Idées clés
 
-1. **La dichotomie du contrôle** — tout se partage entre ce qui dépend de nous (jugement, impulsion, désir, aversion) et ce qui n'en dépend pas (corps, biens, réputation, charges). Le trouble naît de la confusion des deux.
-2. **Le jugement est la cause du trouble** — « Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont » (*Manuel*, ch. 5) : le siège du trouble n'est pas l'événement, c'est notre interprétation.
-3. **La liberté est un travail, pas un état** — on ne « possède » pas sa liberté, on l'exerce : examiner chaque impression avant de lui céder.
-4. **La personne comme matériau de construction** — chacun est un artisan, chargé de « mutiler » ou de « construire » sa propre personne ; les principes de vie ne sont pas des dogmes mais des outils.
-5. **L'ataraxie par l'exercice** — la tranquillité n'est pas un don, c'est le résultat d'un entraînement quotidien.
+1. **Ce qui dépend de nous — *eph’ hēmin*.** Le premier chapitre du *Manuel* distingue nos facultés de jugement, d'impulsion, de désir et d'aversion de ce qui ne dépend pas de nous, comme le corps, les possessions, la réputation et les charges. Cette distinction ne promet pas de maîtriser les événements : elle circonscrit la responsabilité morale à l'usage que nous faisons de nos facultés (*Manuel*, 1).
+2. **La *prohairesis*.** Cette faculté de choix ou volonté morale est le noyau de la liberté épictétienne. Les circonstances peuvent entraver le corps ou les projets, mais elles ne déterminent pas à elles seules le jugement et l'orientation morale ; cette liberté est une capacité à exercer, non une indépendance matérielle absolue (*Entretiens*, I.1 ; I.17).
+3. **L'usage des représentations — *phantasiai*.** Une représentation se présente à l'esprit, mais l'agent peut l'examiner et suspendre son assentiment plutôt que de la tenir immédiatement pour vraie. La pratique philosophique consiste à éprouver les impressions et à distinguer ce qu'elles montrent de ce qu'on leur ajoute (*Entretiens*, II.18 ; *Manuel*, 1 et 5).
+4. **Trois disciplines de l'exercice.** L'IEP décrit dans les *Entretiens* le travail sur le désir et l'aversion, sur l'impulsion à agir dans les rapports humains, et sur l'assentiment aux représentations. Ces domaines sont liés : il s'agit d'accorder désir, action et jugement à la raison, plutôt que de les traiter comme trois recettes indépendantes.
+5. **La philosophie comme entraînement.** Les textes ne sont pas seulement un exposé de doctrine : ils mettent en scène les exercices et les objections par lesquels l'élève apprend à se conduire. L'objectif est une vie vertueuse accordée à la nature et aux devoirs envers autrui, et non la simple indifférence émotionnelle.
 
 ## Courant / École philosophique
 
-**Stoïcisme** (époque impériale, branche éthique et pédagogique). Épictète ne sistematise pas : il enseigne. Son stoïcisme est la version « popularisée » et operationalisée du stoïcisme ancien, centrée sur la maîtrise de soi et la délibération concrète.
+**Stoïcisme impérial.** Épictète reprend l'héritage de l'Ancien Portique, mais ses textes conservés privilégient l'éthique pratique, l'examen du jugement et la formation du caractère. Il ne faut pas réduire cette orientation à une méthode moderne de gestion du stress : elle s'inscrit dans une conception stoïcienne de la raison, de la vertu et de la vie en communauté.
 
-## Influences
+### Les trois disciplines en pratique
 
-- **Zénon de Kition** — la doctrine de la vertu comme unique fin, qu'Épictète simplifie en exercice.
-- **Socrate** — le modèle de l'examen de soi ; Épictète lui attribue la preuve que la mort n'est pas terrible par nature.
-- **Musonius Rufus** — son maître, dont il prolonge l'enseignement en le systématisant.
+Les trois domaines d'exercice rapportés par l'IEP donnent une structure à l'apprentissage moral. Ils ne désignent pas trois étapes obligatoires d'une méthode thérapeutique, mais trois dimensions de la conduite à former.
+
+- **Désir et aversion :** apprendre à ne désirer comme un bien que ce qui dépend de son choix moral, et ne pas traiter les événements extérieurs comme des biens ou des maux absolus. Ce travail vise à réduire les attentes impossibles sans supprimer les responsabilités.
+- **Impulsion et action :** agir selon les rôles et les relations dans lesquels on se trouve. La maîtrise de soi n'est pas retrait du monde : les devoirs envers la famille, les proches et la communauté appartiennent à l'exercice de la vertu.
+- **Assentiment :** examiner les représentations avant de leur donner son accord. Devant une impression pénible, le pratiquant distingue l'événement de l'évaluation qu'il en fait, puis juge si cette évaluation est fondée.
+
+Les *Entretiens* montrent l'enseignant corriger ses élèves et les rappeler à leurs propres principes. L'objectif n'est donc pas de réciter une formule, mais d'acquérir une disposition stable qui résiste à la flatterie, à la peur et à la perte.
+
+### Une liberté qui n'est pas toute-puissance
+
+Le partage entre ce qui dépend de nous et ce qui n'en dépend pas ne signifie pas que le corps, la santé ou les relations seraient sans importance dans la vie ordinaire. Il distingue plutôt les conditions externes de l'usage moral qui en est fait. Un empêchement peut contrarier un projet ; il ne suffit pas, à lui seul, à rendre injuste ou lâche la réponse que l'on choisit.
+
+Cette distinction porte également une exigence : la responsabilité concerne les jugements et les choix, mais ne justifie pas de blâmer les personnes pour tout ce qui leur arrive. Lire Épictète comme une injonction à accepter passivement une injustice ou à nier la souffrance ferait perdre la place qu'il accorde à l'action appropriée et aux relations sociales.
 
 ## Citations marquantes
 
-> « Parmi les choses, les unes dépendent de nous, les autres non. Dépendent de nous le jugement, l'impulsion, le désir, l'aversion — en un mot, tout ce qui est notre œuvre. Ne dépendent pas de nous le corps, les biens, la réputation, les charges — en un mot, tout ce qui n'est pas notre œuvre. » — *Manuel*, ch. 1 (éd. Schenkl, 1916)
-> « Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont. La mort, par exemple, n'a rien de terrible — car si elle l'était, elle l'aurait paru aussi à Socrate — mais l'opinion que la mort est terrible, voilà ce qui est terrible. » — *Manuel*, ch. 5
-> « Que faut-il donc faire ? rendre parfait ce qui dépend de nous, et prendre les autres choses comme elles viennent. » — *Les Entretiens*, I.1 (trad. V. Courdaveaux, 1862)
-> « Ô homme, que dis-tu ? m'enchaîner, moi ! tu enchaîneras ma cuisse ; mais ma faculté de juger et de vouloir, Jupiter lui-même ne peut en triompher. » — *Les Entretiens*, I.1
+> Parmi les choses, les unes dépendent de nous, les autres non — *Manuel*, chapitre 1 (paraphrase ; la traduction varie selon les éditions).
+>
+> Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont — *Manuel*, chapitre 5 (paraphrase de la traduction française usuelle ; formulation variable selon l'édition).
+>
+> La faculté de choix ne peut être contrainte de l'extérieur comme le corps — *Entretiens*, livre I, chapitre 1 (paraphrase ; épisode de la jambe d'Épictète et de son maître Épaphrodite).
+
+## Postérité
+
+- **Marc Aurèle** cite Épictète et fait usage de ses sentences dans les *Pensées* ; le livre I, § 7, remercie Rusticus de lui avoir donné à lire les *Entretiens* d'Épictète. Cette réception témoigne d'une lecture directe à l'époque impériale.
+- **Montaigne** le mobilise dans les *Essais*, notamment dans « De la coutume » (I, 23) et « De la diversion » (III, 4), où la tradition épictétienne nourrit la réflexion sur le jugement et la maîtrise de soi.
+- **Pascal** confronte explicitement Épictète et Montaigne dans l'*Entretien avec M. de Saci* : il reconnaît la force de l'idéal stoïcien tout en refusant sa prétention à l'autosuffisance humaine.
+- **Descartes :** une filiation directe avec Épictète ne peut être affirmée sur la base des sources consultées ici. La comparaison entre leur maîtrise du jugement ne suffit pas à établir une influence historique.
+- **Stoïcisme contemporain :** ses distinctions sont reprises dans des pratiques modernes d'inspiration stoïcienne, dont certaines approches cognitives. Cette réception sélectionne et reformule une doctrine antique plus vaste ; elle ne doit pas être confondue avec une équivalence complète entre Épictète et la psychothérapie contemporaine.
 
 ## Liens avec d'autres philosophes
 
-- **Influence · [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]]** → l'école du Portique passe de la formule à l'exercice : la même idée de la maîtrise de soi, mais enseignée comme un exercice quotidien.
-- **Proximité · [[C_Philosophes/Epicure|Épicure]]** → les deux visent l'*ataraxie* par des voies opposées : l'épicurien fuit le trouble par le calcul du plaisir, l'épicuréen par l'examen du jugement.
-- **Continuité · [[C_Philosophes/Marc_Aurele|Marc Aurèle]]** → les *Pensées* sont un journal d'exercices dans la veine du *Manuel* : mêmes exercices, même langue de la pragma.
-- **Influence · [[C_Philosophes/Pascal|Pascal]]** → Pascal lit Épictète de près et en fait « l'homme-grand » de l'*Entretien avec M. de Sacy*, face au « homme-petit » de Montaigne.
-- **Influence · [[C_Philosophes/Montaigne|Montaigne]]** → Montaigne cite Épictète comme le « stoïcisme tempéré » qu'il refuse de pousser jusqu'à l'impassibilité.
+- **Maître · Musonius Rufus** → le stoïcien romain dont Épictète suivit l'enseignement.
+- **Modèle · [[C_Philosophes/Socrate|Socrate]]** → figure d'examen de soi et de constance, fréquemment invoquée dans les *Entretiens*.
+- **Continuité · [[C_Philosophes/Marc_Aurele|Marc Aurèle]]** → empereur stoïcien qui témoigne de la lecture des *Entretiens*.
+- **Réception · [[C_Philosophes/Montaigne|Montaigne]]** → lecteur et discutant de la tradition épictétienne.
+- **Réception critique · [[C_Philosophes/Pascal|Pascal]]** → confronte la morale d'Épictète à celle de Montaigne.
+- **Période** → [[01_Antiquite/periode|Antiquité]] · [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
+- **Œuvres** → [[D_Oeuvres/Manuel_d_Epictete/Manuel_d_Epictete|Manuel]] · [[D_Oeuvres/Entretains_Epictete/Entretains_Epictete|Entretiens]].
+- **Concepts** → [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] · [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Mort/Mort|Mort]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]].
 
-## Hubs
+## Sources
 
-- **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]] · [[01_Antiquite/periode|Antiquité]].
-- **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|stoïcisme]] (le « stoïcisme de l'époque impériale »).
-- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] (la maîtrise de soi comme travail sur soi).
-- **Œuvre** → [[D_Oeuvres/Manuel_d_Epictete/Manuel_d_Epictete|Manuel]] · [[D_Oeuvres/Entretains_Epictete/Entretains_Epictete|Les Entretiens]].
-
-## Concepts associés
-
-- **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — le trouble qui vient de ce qui n'est pas à nous ; la réponse par la dichotomie.
-- **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — l'inquiétude moderno-portique, saisie du côté de l'exercice et non de la métaphysique.
-- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté comme exercice du jugement, non comme attribut.
-- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — le bonheur comme fruit de l'exercice, non comme but calculé.
-- **Bien** → [[E_Concepts/Bien/Bien|Bien]] — la droiture du jugement comme seul bien.
-- **Mort** → [[E_Concepts/Mort/Mort|Mort]] — « la mort n'a rien de terrible » : c'est l'opinion sur la mort qui est terrible.
-- **Examen de vie** → [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen de vie]] — l'exercice quotidien de l'examen des jugements (*Manuel*, ch. 5).
-- **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] — la thèse socratique comme exercice quotidien de l'examen des jugements.
-- **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — l'acquiescement à la volonté divine comme forme de la fidélité.
-
-## Notes personnelles
-
-- Épictète est le **pédagogue du stoïcisme** : là où Zénon et Chrysippe construisent des définitions, lui donne des exercices. On l'a lu pendant des siècles comme un auteur de maximes — ce qui appauvrit considerably un texte qui est d'abord un manuel de entraînement.
-- La phrase « ce qui dépend de nous » est devenue un lieu commun, mais sa portée est plus dure qu'on ne le croit : elle ne dit pas « détends-toi », elle dit « tu es responsable de ton jugement, et rien d'autre ».
-- Le chapitre 5 est une bombe : la cause du trouble est déplacée de l'extérieur vers l'intérieur. C'est aussi le point de bascule de toute la psychologie moderne — la séparation de l'événement et de l'interprétation de l'événement.
-- Ne pas le confondre avec Épicure : ni la même doctrine, ni les mêmes conclusions. L'un fuit le trouble, l'autre l'examine.
-
-## Repères de lecture
-
-- Commencer par le *Manuel* (53 chapitres courts) plutôt que par les *Entretiens* : l'ordre est celui d'un manuel d'exercices.
-- Retenir la liste du ch. 1 : jugement, impulsion, désir, aversion — quatre termes, une seule question à poser.
-- Le ch. 5 se lit comme un contre-pied d'Épicure : même thème (la mort), même conclusion (elle n'est pas terrible), chemin opposé.
-- Traductions françaises : *Manuel*, éd. Schenkl (1916) ; *Les Entretiens*, trad. V. Courdaveaux (Didier, 1862) — toutes deux sur Wikisource.
+- [Internet Encyclopedia of Philosophy — Epictetus](https://iep.utm.edu/epictetu/) — biographie, transmission des textes, *prohairesis*, représentations et trois disciplines ; consultée le 2026-12-08.
+- [Stanford Encyclopedia of Philosophy — Epictetus](https://plato.stanford.edu/entries/epictetus/) — étude de référence sur la vie, la doctrine, la pédagogie et la réception ; consultée le 2026-12-08.
+- [Arrien, *Entretiens* et *Manuel*, texte grec, Perseus Digital Library](https://www.perseus.tufts.edu/hopper/) — corpus primaire ; les localisations données ci-dessus sont livre/chapitre et ne revendiquent pas de collation textuelle de traduction.
+- [Marc Aurèle, *Pensées*, I.7, Wikisource](https://fr.wikisource.org/wiki/Pens%C3%A9es_pour_moi-m%C3%AAme/Livre_I) — témoignage de lecture des *Entretiens* d'Épictète.
 
 ---
-*Créée le : 2026-10-19 (N2 — stoïciens manquants) ; citations : Wikisource — *Manuel* ch. 1 et 5 (éd. Schenkl 1916), *Entretiens* I.1 (trad. V. Courdaveaux 1862)*
+*Fact-check : 2026-12-08 — vérifié : biographie générale, transmission, doctrine et réception auprès de Marc Aurèle, Montaigne et Pascal à partir des sources citées ; reste à vérifier : collation mot à mot des traductions françaises et documentation primaire plus précise de la réception moderne.*

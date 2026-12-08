@@ -82,7 +82,7 @@
 
 ## Citations marquantes
 - **I.6.8 (attesté)** : « C'est ici réellement qu'on peut dire avec vérité : fuyons dans notre chère patrie. »
-  Vérifié mot à mot dans Bouillet, *Ennéades* I, livre VI « Du Beau », § VIII, **p. 111** (l'apparat de Bouillet date le passage : « § 8, 9, p. 110-113 »), et collationné avec MacKenna, I.6.8 : « *"Let us flee then to the beloved Fatherland": this is the soundest counsel* ».
+  Vérifié mot à mot dans Bouillet, *Ennéades* I, livre VI « Du Beau », § VIII, **p. 111** (l'apparat de Bouillet date le passage : « § 8, 9, p. 110-113 »), et vérifié mot à mot contre MacKenna, I.6.8 : « *"Let us flee then to the beloved Fatherland": this is the soundest counsel* ».
   **Résonance homérique : attribuée, vers non attesté.** Le texte même de Plotin fait d'**Ulysse** le modèle de cette fuite : « *For Odysseus is surely a parable to us when he commands the flight from the sorceries of Circe or Calypso* » (Circé, *Odyssée* X-XII ; Calypso, V-VII). La formule « fuyons vers la chère patrie » est **composée par Plotin** : ce n'est pas un vers cité, et aucun témoin consulté n'en donne un numéro de vers.
   ⚠️ **La mention « *Odyssée* XX, 269 », portée par cette fiche depuis le 2026-09-23, est retirée : elle n'est attestée nulle part**, ni dans l'apparat de Bouillet pour le livre VI (qui ne mentionne ni Homère, ni Ulysse, ni l'*Odyssée*), ni chez MacKenna, ni dans les sources secondaires interrogées le 2026-09-28. Le vers homérique que la critique rattache à ce thème du *nostos* est ***Odyssée* V, 399** (νήχ᾽ ἐπειγόμενος, Ulysse nageant vers les Phéaciens), que Porphyre cite dans la *Vie de Plotin* 22.27, d'après R. Lamberton, *Homer the Theologian* : information lue sur une source secondaire de second ordre, **non collationnée sur édition critique**, donc à traiter comme piste et non comme preuve.
 - **I.1.8 (attesté)** : « elle forme en chacun d'eux des images d'elle-même, comme le visage se réfléchit dans plusieurs miroirs. »
@@ -92,7 +92,7 @@
 - **VI.9.3 (attesté)** : « Pour parler avec exactitude, il ne faut donc pas dire de l'Un qu'il est ceci ou cela [...] nous ne pouvons, pour ainsi dire, que tourner autour de lui. »
 - **VI.9.9 (attesté)** : « elle a lieu en vertu de l'intime parenté qui unit l'âme avec l'Un, sans que rien les sépare. »
 
-> Les formulations ci-dessus sont des traductions françaises exactes de M.-N. Bouillet (1857-1861). **État réel de la vérification (2026-09-28) :** les 7 citations ont été retrouvées **mot à mot dans le texte de Bouillet** (Ennéades I, livres 1, 3 et 6 ; IV, livre 8 ; V, livre 1 ; VI, livre 9) ; **une seule** (I.6.8) est collationnée avec la traduction MacKenna. **Henry–Schwyzer n'a pas été consulté** : l'édition critique n'était pas accessible, elle reste le texte à confronter et non une collation déjà faite. La référence suit le format **Ennéade, traité, chapitre** ; « […] » marque une coupe, pas un manque de texte source.
+> Les formulations ci-dessus sont des traductions françaises exactes de M.-N. Bouillet (1857-1861). **État réel de la vérification (2026-09-28) :** les 7 citations ont été retrouvées **mot à mot dans le texte de Bouillet** (Ennéades I, livres 1, 3 et 6 ; IV, livre 8 ; V, livre 1 ; VI, livre 9) ; **une seule** (I.6.8) a été confrontée mot à mot à la traduction MacKenna. **Henry–Schwyzer n'a pas été consulté** : l'édition critique n'était pas accessible, elle reste le texte à confronter et non une collation déjà faite. La référence suit le format **Ennéade, traité, chapitre** ; « […] » marque une coupe, pas un manque de texte source.
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Platon|Platon]]** → source dominante, réinterprétée dans les *Ennéades* ; la méthode reste critique, pas un commentaire servile.
@@ -142,18 +142,25 @@
 - **L'âme :** elle n'est pas prisonnière du corps et peut s'élever par la vertu intellectuelle et la contemplation, mais reste attachée au cosmos parce qu'elle en est la source vitale ; la « descente » doit être conciliée avec l'âme « non descendue » (*I.1.12* ; *IV.8.8*).
 - **Pour situer :** période [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]] ; transmission latine [[C_Philosophes/Augustin_d_Hippone|Augustin]] ; médiation scolastique [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]].
 
-## Sources consultées
-- [SEP, « Plotinus » (Paul Kalligas, 2024)](https://plato.stanford.edu/entries/plotinus/) ; [SEP, « Neoplatonism »](https://plato.stanford.edu/entries/neoplatonism/).
-- [IEP, « Plotinus »](https://iep.utm.edu/plotinus/) : utile pour l'approche d'ensemble, avec réserve sur les formulations schématiques.
-- Textes vus et cités directement le 2026-09-28 : [Bouillet, *Ennéades* I/Livre 6 « Du Beau »](https://fr.wikisource.org/wiki/Enn%C3%A9ades_(trad._Bouillet)/I/Livre_6) et [Notes du livre VI](https://fr.wikisource.org/wiki/Enn%C3%A9ades_(trad._Bouillet)/I/Livre_6/Notes) ; I/Livre 1, I/Livre 3, IV/Livre 8, V/Livre 1 et VI/Livre 9 de la même édition ; [MacKenna, *Ennead* 1.6](https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_1/Ennead_1.6) et [sacred-texts, I.6 §8](https://sacred-texts.com/cla/plotenn/enn068.htm).
-- Porphyre, *Vie de Plotin et ordre des écrits*, chapitres 1-26.
-- Émile Bréhier, *Plotin, Ennéades*, 1924-1938 ; P. Henry et H.-R. Schwyzer, *Plotini Opera*, 1964-1982.
-- Lloyd Gerson et al., *Plotinus: The Enneads*, Cambridge University Press, 2018 ; A. H. Armstrong, *Plotinus*, Loeb, 1966-1988.
-- Stephen MacKenna et B. S. Page, *The Enneads* ; M.-N. Bouillet, *Plotin, Ennéades*, 1857-1861.
+## Sources
+
+- **Encyclopédie** — [SEP, « Plotinus » (Paul Kalligas, 2024)](https://plato.stanford.edu/entries/plotinus/) — notice d'ensemble sur la doctrine et les traités.
+- **Encyclopédie** — [SEP, « Neoplatonism »](https://plato.stanford.edu/entries/neoplatonism/) — contexte de l'école néoplatonicienne.
+- **Encyclopédie** — [IEP, « Plotinus »](https://iep.utm.edu/plotinus/) — utile pour l'approche d'ensemble, avec réserve sur les formulations schématiques.
+- **Source primaire** — [Bouillet, *Ennéades* I/Livre 6 « Du Beau » (Wikisource fr)](https://fr.wikisource.org/wiki/Enn%C3%A9ades_%28trad._Bouillet%29/I/Livre_6) — texte vu et cité directement le 2026-09-28 ; I/Livre 1, I/Livre 3, IV/Livre 8, V/Livre 1 et VI/Livre 9 de la même édition.
+- **Source primaire** — [Notes du livre VI (Bouillet, Wikisource fr)](https://fr.wikisource.org/wiki/Enn%C3%A9ades_%28trad._Bouillet%29/I/Livre_6/Notes) — apparat du traducteur.
+- **Source primaire** — [MacKenna, *Ennead* 1.6 (Wikisource en)](https://en.wikisource.org/wiki/Plotinus_%28MacKenna%29/Volume_1/Ennead_1.6) — traduction anglaise de référence.
+- **Source primaire** — [sacred-texts, I.6 §8](https://sacred-texts.com/cla/plotenn/enn068.htm) — édition en ligne de la traduction MacKenna.
+- **Édition imprimée** — Porphyre, *Vie de Plotin et ordre des écrits*, chapitres 1-26.
+- **Édition imprimée** — Émile Bréhier, *Plotin, Ennéades*, 1924-1938.
+- **Édition imprimée** — P. Henry et H.-R. Schwyzer, *Plotini Opera*, 1964-1982.
+- **Édition imprimée** — Lloyd Gerson et al., *Plotinus: The Enneads*, Cambridge University Press, 2018.
+- **Édition imprimée** — A. H. Armstrong, *Plotinus*, Loeb, 1966-1988.
+- **Édition imprimée** — Stephen MacKenna et B. S. Page, *The Enneads* ; M.-N. Bouillet, *Plotin, Ennéades*, 1857-1861.
 
 ---
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-09-23*
 *Fact-check : 2026-09-23 — chronologie, structure des Ennéades, distinctions Un/être, procession/création, âme/descente et méthode/contemplation vérifiées dans la SEP, l'IEP, la *Vie de Plotin*, et les éditions Bréhier, Henry–Schwyzer, Armstrong et Gerson ; formulations encore discutées signalées dans la fiche.*
-*Fact-check : 2026-09-28 (revue après le commit eb67414) — les 7 citations retrouvées mot à mot sous Bouillet (I.1.8, I.3.4, I.6.8 avec p. 111, IV.8.8, V.1.6, VI.9.3, VI.9.9) ; I.6.8 collationnée avec MacKenna ; attribution « Odyssée XX.269 » retirée faute d'attestation et remplacée par la mention prudente du nostos ; postérité enrichie d'Augustin, *Cité de Dieu* X, 17, de Proclus, *Theol. Plat.* II, 11, et de Syrianus, *in Metaph.* f. 6, tels que rapportés par l'apparat de Bouillet et non collationnés sur le latin ; le pied de bloc qui annonçait une collation avec Henry–Schwyzer était surévalué, corrigé.*
+*Fact-check : 2026-09-28 (revue après le commit eb67414) — les 7 citations retrouvées mot à mot sous Bouillet (I.1.8, I.3.4, I.6.8 avec p. 111, IV.8.8, V.1.6, VI.9.3, VI.9.9) ; I.6.8 confrontée mot à mot à MacKenna ; attribution « Odyssée XX.269 » retirée faute d'attestation et remplacée par la mention prudente du nostos ; postérité enrichie d'Augustin, *Cité de Dieu* X, 17, de Proclus, *Theol. Plat.* II, 11, et de Syrianus, *in Metaph.* f. 6, tels que rapportés par l'apparat de Bouillet et non collationnés sur le latin ; le pied de bloc qui annonçait une collation avec Henry–Schwyzer était surévalué, corrigé.*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy / LAROUSSE / philosophes.org*
