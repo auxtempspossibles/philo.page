@@ -1,0 +1,543 @@
+# source : Internet Archive — https://archive.org/details/in.ernet.dli.2015.97402
+# exemplaire : F. A. Hayek, *The Road to Serfdom*, George Routledge & Sons, Londres, première
+# édition, mars 1944 (fac-similé numerisé, 190 feuilles de scan).
+# transcription faite PAGE PAR PAGE SUR L'IMAGE du fac-similé (scripts/ia_page.py), et non sur
+# l'OCR ni sur les citations de la fiche ; l'OCR (`_djvu.txt`) n'a servi qu'à localiser.
+# repères : `@@PAGE n@@` = page imprimée chiffrée (folio lu sur l'image) ; les pages liminaires
+# en chiffres romains sont introduites par un commentaire `# page <folio> (feuille <n>)`, que
+# `collation.py` ne peut pas indexer (il n'accepte que des folios chiffrés).
+# césures de fin de ligne recollées ; coquilles du compositeur conservées telles quelles.
+
+# page v (feuille 5, Préface ; en-tête imprimé : PREFACE)
+WHEN a professional student of social affairs writes a political book, his first duty is plainly
+to say so. This is a political book. I do not wish to disguise this by describing it, as I might
+perhaps have done, by the more elegant and ambitious name of an essay in social philosophy. But,
+whatever the name, the essential point remains that all I shall have to say is derived from
+certain ultimate values. I hope I have adequately discharged in the book itself a second and no
+less important duty: to make it clear beyond doubt what these ultimate values are on which the
+whole argument depends.
+
+There is, however, one thing I want to add to this. Though this is a political book, I am as
+certain as anyone can be that the beliefs set out in it are not determined by my personal
+interests. I can discover no reason why the kind of society which seems to me desirable should
+offer greater advantages to me than to the great majority of the people of this country. In fact,
+I am always told by my socialist colleagues that as an economist I should occupy a much more
+important position in the kind of society to which I am opposed—provided, of course, that I could
+bring myself to accept their views. I feel equally certain that my opposition to these views is
+not due to their being different from those with which I have grown up, since they are the very
+views which I held as a young man and which have led me to make the study of economics my
+profession. For those who, in the current fashion, seek interested motives in every profession of
+a political opinion, I may, perhaps, be allowed to add that I have every possible reason for not
+writing or publishing this book. It is certain to offend many people with whom I wish to live on
+friendly terms; it has forced me to put aside work for which I feel better qualified and to which
+I attach greater importance in the long run; and, above all, it is certain to prejudice the
+reception of the results of the more strictly academic work to which all my inclinations lead me.
+
+If in spite of this I have come to regard the writing of this book as a duty which I must not
+evade, this was mainly due to a peculiar and serious feature of the discussions of problems of
+future economic policy at the present time, of which the public is scarcely sufficiently aware.
+This is the fact that the majority of economists have now for some years been absorbed by the war
+machine, and silenced by their official positions, and that in consequence public opinion on these
+problems is to an alarming extent guided by amateurs and cranks, by people who
+
+# page vi (feuille 6, Préface ; en-tête imprimé : vi PREFACE)
+have an axe to grind or a pet panacea to sell. In these circumstances one who still has the
+leisure for literary work is hardly entitled to keep to himself apprehensions which current
+tendencies must create in the minds of many who cannot publicly express them—though in different
+circumstances I should have gladly left the discussion of questions of national policy to those
+who are both better authorised and better qualified for the task.
+
+The central argument of this book was first sketched in an article entitled “Freedom and the
+Economic System,” which appeared in the Contemporary Review for April, 1938, and was later
+reprinted in an enlarged form as one of the “Public Policy Pamphlets”, edited by Professor
+H. D. Gideonse for the University of Chicago Press (1939). I have to thank the editors and
+publishers of both these publications for permission to reproduce certain passages from them.
+
+London School of Economics,
+Cambridge, December, 1943
+
+@@PAGE 9@@
+were not confined to the countries which have succumbed to them. Though the first task must now be
+to win the war, to win it will only gain us another opportunity to face the basic problems and to
+find a way of averting the fate which has overtaken kindred civilisations.
+
+Now, it is somewhat difficult to think of Germany and Italy, or of Russia, not as different
+worlds, but as products of a development of thought in which we have shared; it is, at least so
+far as our enemies are concerned, easier and more comforting to think that they are entirely
+different from us and that what happened there cannot happen here. Yet the history of these
+countries in the years before the rise of the totalitarian system showed few features with which
+we are not familiar. The external conflict is a result of a transformation of European thought in
+which others have moved so much faster as to bring them into irreconcilable conflict with our
+ideals, but which has not left us unaffected.
+
+That a change of ideas, and the force of human will, have made the world what it is now, though
+men did not foresee the results, and that no spontaneous change in the facts obliged us thus to
+adapt our thought, is perhaps particularly difficult for the English to see, just because in this
+development the English have, fortunately for them, lagged behind most of the European peoples. We
+still think of the ideals which guide us and have guided us for the past generation, as ideals
+only to be realised in the future, and are not aware how far in the last twenty-five years they
+have already transformed, not only the world, but also this country. We still believe that until
+quite recently we were governed by what are vaguely called nineteenth-century ideas or the
+principle of laissez-faire. Compared with some other countries, and from the point of view of
+those impatient to speed up the change, there may be some justification for such belief. But
+although till 1931 this country had followed only slowly on the path on which others had led, even
+by then we had moved so far that only those whose memory goes back to the years before the last
+war know what a liberal world has been like.¹
+
+The crucial point of which people here are still so little aware is, however, not merely the
+magnitude of the changes which have taken place during the last generation, but the fact that they
+mean
+
+¹ Even in that year the Macmillan Report could speak already of “the change of outlook of the
+government of this country in recent times, its growing preoccupation, irrespective of party, with
+the management of the life of the people,” and add that “Parliament finds itself increasingly
+engaged in legislation which has for its conscious aim the regulation of the day-to-day affairs of
+the community and now intervenes in matters formerly thought to be entirely outside its scope”.
+This could be said before, later in the same year, the country finally took the headlong plunge
+and, in the short space of the inglorious years 1931 to 1939, transformed its economic system
+beyond recognition.
+
+@@PAGE 19@@
+To allay these suspicions and to harness to its cart the strongest of all political motives, the
+craving for freedom, socialism began increasingly to make use of the promise of a “new freedom”.
+The coming of socialism was to be the leap from the realm of necessity to the realm of freedom. It
+was to bring “economic freedom”, without which the political freedom already gained was “not worth
+having”. Only socialism was capable of effecting the consummation of the agelong struggle for
+freedom in which the attainment of political freedom was but a first step.
+
+The subtle change in meaning to which the word freedom was subjected in order that this argument
+should sound plausible is important. To the great apostles of political freedom the word had meant
+freedom from coercion, freedom from the arbitrary power of other men, release from the ties which
+left the individual no choice but obedience to the orders of a superior to whom he was attached.
+The new freedom promised, however, was to be freedom from necessity, release from the compulsion
+of the circumstances which inevitably limit the range of choice of all of us, although for some
+very much more than for others. Before man could be truly free, the “despotism of physical want”
+had to be broken, the “restraints of the economic system” relaxed.
+
+Freedom in this sense is, of course, merely another name for power¹ or wealth. Yet, although the
+promises of this new freedom were often coupled with irresponsible promises of a great increase in
+material wealth in a socialist society, it was not from such an absolute conquest of the
+niggardliness of nature that economic freedom was expected. What the promise really amounted to
+was that the great existing disparities in the range of choice of different people were to
+disappear. The demand for the new freedom was thus only another name for the old demand for an
+equal distribution of wealth. But the new name gave the socialists another word in common with the
+liberals and they exploited it to the full. And although the word was used in a different sense
+by the two groups, few people noticed this and still fewer asked themselves whether the two kinds
+of freedom promised really could be combined.
+
+¹ The characteristic confusion of freedom with power, which we shall meet again and again
+throughout this discussion, is too big a subject to be thoroughly examined here. As old as
+socialism itself, it is so closely allied with it that almost seventy years ago a French scholar,
+discussing its Saint-Simonian origins, was led to say that this theory of liberty “est à elle
+seule tout le socialisme” (P. Janet, Saint-Simon et le Saint-Simonisme, 1878, p. 26, note). The
+most explicit defender of this confusion is, significantly, the leading philosopher of American
+left-wingism, John Dewey, according to whom “liberty is the effective power to do specific
+things” so that “the demand for liberty is demand for power” (“Liberty and Social Control”, The
+Social Frontier, November 1935, p. 41).
+
+@@PAGE 30@@
+among liberal-minded people opposition to competition, and which has effectively lulled the
+healthy suspicion which any attempt to smother competition used to arouse.¹ What in effect unites
+the socialists of the Left and the Right is this common hostility to competition and their common
+desire to replace it by a directed economy. Though the terms capitalism and socialism are still
+generally used to describe the past and the future forms of society, they conceal rather than
+elucidate the nature of the transition through which we are passing.
+
+Yet, though all the changes we are observing tend in the direction of a comprehensive central
+direction of economic activity, the universal struggle against competition promises to produce in
+the first instance something in many respects even worse, a state of affairs which can satisfy
+neither planners nor liberals: a sort of syndicalist or “corporative” organisation of industry, in
+which competition is more or less suppressed but planning is left in the hands of the independent
+monopolies of the separate industries. This is the inevitable first result of a situation in which
+the people are united in their hostility to competition but agree on little else. By destroying
+competition in industry after industry, this policy puts the consumer at the mercy of the joint
+monopolist action of capitalists and workers in the best organised industries. Yet, although this
+is a state of affairs which in wide fields has already existed for some time, and although much of
+the muddled (and most of the interested) agitation for planning aims at it, it is not a state
+which is likely to persist or can be rationally justified. Such independent planning by
+industrial monopolies would, in fact, produce effects opposite to those at which the argument for
+planning aims. Once this stage is reached the only alternative to a return to competition is the
+control of the monopolies by the state, a control which, if it is to be made effective, must
+become progressively more complete and more detailed. It is this stage we are rapidly approaching.
+When, shortly before the war, one of the weeklies pointed out that
+
+¹ Of late, it is true, some academic socialists, under the spur of criticism, and animated by the
+same fear of the extinction of freedom in a centrally planned society, have devised a new kind of
+“competitive socialism” which they hope will avoid the difficulties and dangers of central
+planning and combine the abolition of private property with the full retention of individual
+freedom. Although some discussion of this new kind of socialism has taken place in learned
+journals, it is hardly likely to recommend itself to practical politicians. If it ever did, it
+would not be difficult to show (as the author has attempted elsewhere—see Economica, 1940) that
+these plans rest on a delusion and suffer from an inherent contradiction. It is impossible to
+assume control over all the productive resources without also deciding for whom and by whom they
+are to be used. Although, under this so-called competitive socialism, the planning by the central
+authority would take somewhat more roundabout forms, its effects would not be fundamentally
+different, and the element of competition would be little more than a sham.
+
+@@PAGE 36@@
+etc., which are uppermost in the minds of those who invoke the complexity of modern civilisation
+as an argument for central planning. What they generally suggest is that the increasing
+difficulty of obtaining a coherent picture of the complete economic process makes it indispensable
+that things should be co-ordinated by some central agency if social life is not to dissolve in
+chaos.
+
+This argument is based on a complete misapprehension of the working of competition. Far from being
+appropriate only to comparatively simple conditions, it is the very complexity of the division of
+labour under modern conditions which makes competition the only method by which such
+co-ordination can be adequately brought about. There would be no difficulty about efficient
+control or planning were conditions so simple that a single person or board could effectively
+survey all the relevant facts. It is only as the factors which have to be taken into account
+become so numerous that it is impossible to gain a synoptic view of them, that decentralisation
+becomes imperative. But once decentralisation is necessary, the problem of co-ordination arises, a
+co-ordination which leaves the separate agencies free to adjust their activities to the facts
+which only they can know, and yet brings about a mutual adjustment of their respective plans. As
+decentralisation has become necessary because nobody can consciously balance all the
+considerations bearing on the decisions of so many individuals, the co-ordination can clearly not
+be effected by “conscious control”, but only by arrangements which convey to each agent the
+information he must possess in order effectively to adjust his decisions to those of others. And
+because all the details of the changes constantly affecting the conditions of demand and supply of
+the different commodities can never be fully known, or quickly enough be collected and
+disseminated, by any one centre, what is required is some apparatus of registration which
+automatically records all the relevant effects of individual actions, and whose indications are at
+the same time the resultant of, and the guide for, all the individual decisions.
+
+This is precisely what the price system does under competition, and which no other system even
+promises to accomplish. It enables entrepreneurs, by watching the movement of comparatively few
+prices, as an engineer watches the hands of a few dials, to adjust their activities to those of
+their fellows. The important point here is that the price system will fulfil this function only if
+competition prevails, that is, if the individual producer has to adapt himself to price changes
+and cannot control them. The more complicated the whole, the more dependent we become on that
+division of knowledge between individuals whose separate efforts
+
+@@PAGE 43@@
+every one of our needs is given its rank in an order of values which must be complete enough to
+make it possible to decide between all the different courses between which the planner has to
+choose. It presupposes, in short, the existence of a complete ethical code in which all the
+different human values are allotted their due place.
+
+The conception of a complete ethical code is unfamiliar and it requires some effort of imagination
+to see what it involves. We are not in the habit of thinking of moral codes as more or less
+complete. The fact that we are constantly choosing between different values without a social code
+prescribing how we ought to choose, does not surprise us, and does not suggest to us that our
+moral code is incomplete. In our society there is neither occasion nor reason why people should
+develop common views about what should be done in such situations. But where all the means to be
+used are the property of society, and are to be used in the name of society according to a unitary
+plan, a “social” view about what ought to be done must guide all decisions. In such a world we
+should soon find that our moral code is full of gaps.
+
+We are not concerned here with the question whether it would be desirable to have such a complete
+ethical code. It may merely be pointed out that up to the present the growth of civilisation has
+been accompanied by a steady diminution of the sphere in which individual actions are bound by
+fixed rules. The rules of which our common moral code consists have progressively become fewer and
+more general in character. From the primitive man who was bound by an elaborate ritual in almost
+every one of his daily activities, who was limited by innumerable taboos, and who could scarcely
+conceive of doing things in a way different from his fellows, morals have more and more tended to
+become merely limits circumscribing the sphere within which the individual could behave as he
+liked. The adoption of a common ethical code comprehensive enough to determine a unitary economic
+plan would mean a complete reversal of this tendency.
+
+The essential point for us is that no such complete ethical code exists. The attempt to direct all
+economic activity according to a single plan would raise innumerable questions to which the answer
+could be provided only by a moral rule, but to which existing morals have no answer and where
+there exists no agreed view on what ought to be done. People will have either no definite views or
+conflicting views on such questions, because in the free society in which we have lived there has
+been no occasion to think about them and still less to form common opinions about them.
+
+@@PAGE 54@@
+NOTHING distinguishes more clearly conditions in a free country from those in a country under
+arbitrary government than the observance in the former of the great principles known as the Rule
+of Law. Stripped of all technicalities this means that government in all its actions is bound by
+rules fixed and announced beforehand—rules which make it possible to foresee with fair certainty
+how the authority will use its coercive powers in given circumstances, and to plan one's individual
+affairs on the basis of this knowledge.¹ Though this ideal can never be perfectly achieved, since
+legislators as well as those to whom the administration of the law is entrusted are fallible men,
+the essential point, that the discretion left to the executive organs wielding coercive power
+should be reduced as much as possible, is clear enough. While every law restricts individual
+freedom to some extent by altering the means which people may use in the pursuit of their aims,
+under the Rule of Law the government is prevented from stultifying individual efforts by ad hoc
+action. Within the known rules of the game the individual is free to pursue his personal ends and
+desires, certain that the powers of government will not be used deliberately to frustrate his
+efforts.
+
+The distinction we have drawn before between the creation of a permanent framework of laws within
+which the productive activity is guided by individual decisions, and the direction of
+
+¹ According to the classical exposition by A. V. Dicey in The Law of the Constitution (8th ed.,
+p. 198) the rule of law “means, in the first place, the absolute supremacy or predominance of
+regular law as opposed to the influence of arbitrary power, and excludes the existence of
+arbitrariness, of prerogative, or even of wide discretionary authority on the part of
+government”. Largely as a result of Dicey's work the term has, however, in England acquired a
+narrower technical meaning which does not concern us here. The wider and older meaning of the
+concept of the rule or reign of law, which in England had become an established tradition which
+was more taken for granted than discussed, has been most fully elaborated, just because it raised
+what were there new problems, in the early nineteenth-century discussions in Germany about the
+nature of the Rechtsstaat.
+
+@@PAGE 75@@
+central direction of a much greater part of our lives than was ever attempted before. It could not
+stop at what we regard as our economic activities, because we are now for almost every part of our
+lives dependent on somebody else's economic activities.¹ The passion for the “collective
+satisfaction of our needs”, with which our socialists have so well prepared the way for
+totalitarianism, and which wants us to take our pleasures as well as our necessities at the
+appointed time and in the prescribed form, is, of course, partly intended as a means of political
+education. But it is also the result of the exigencies of planning, which consists essentially in
+depriving us of choice, in order to give us whatever fits best into the plan and that at a time
+determined by the plan.
+
+It is often said that political freedom is meaningless without economic freedom. This is true
+enough, but in a sense almost opposite from that in which the phrase is used by our planners. The
+economic freedom which is the prerequisite of any other freedom cannot be the freedom from
+economic care which the socialists promise us and which can be obtained only by relieving the
+individual at the same time of the necessity and of the power of choice; it must be the freedom of
+our economic activity which, with the right of choice, inevitably also carries the risk and the
+responsibility of that right.
+
+¹ It is no accident that in the totalitarian countries, be it Russia or Germany or Italy, the
+question of how to organise the people's leisure should have become a problem of planning. The
+Germans have even invented for this problem the horrible and self-contradictory name of
+Freizeitgestaltung (literally: the shaping of the use made of the people's free time) as if it
+were still “free time” when it has to be spent in the way ordained by authority.
+
+@@PAGE 84@@
+necessarily exercise direct control over the conditions of the different people.
+
+This applies to the relative position of individuals no less than to that of the different
+occupational groups. We are in general far too apt to think of incomes within a given trade or
+profession as more or less uniform. But the differences between the incomes, not only of the most
+and the least successful doctor or architect, writer or cinema actor, boxer or jockey, but also of
+the more and the less successful plumber or market gardener, grocer or tailor, are as great as
+those between the propertied and the property-less classes. And although, no doubt, there would be
+some attempt at standardisation by creating categories, the necessity of discrimination between
+individuals would remain the same, whether it were exercised by fixing their individual incomes or
+by allocating them to particular categories.
+
+We need say no more about the likelihood of men in a free society submitting to such control—or
+about their remaining free if they submitted. On the whole question what John Stuart Mill wrote
+nearly a hundred years ago remains equally true to-day:
+
+A fixed rule, like that of equality, might be acquiesced in, and so might chance, or an external
+necessity; but that a handful of human beings should weigh everybody in the balance, and give more
+to one and less to another at their sole pleasure and judgement, would not be borne unless from
+persons believed to be more than men, and backed by supernatural terrors.¹
+
+These difficulties need not lead to open clashes so long as socialism is merely the aspiration of
+a limited and fairly homogeneous group. They come to the surface only when a socialist policy is
+actually attempted with the support of the many different groups which together compose the
+majority of a people. Then it soon becomes the one burning question which of the different sets of
+ideals shall be imposed upon all by making the whole resources of the country serve it. It is
+because successful planning requires the creation of a common view on the essential values that
+the restriction of our freedom with regard to material things touches so directly on our
+spiritual freedom.
+
+Socialists, the cultivated parents of the barbarous offspring they have produced, traditionally
+hope to solve this problem by education. But what does education mean in this respect? Surely we
+have learnt that knowledge cannot create new ethical values, that no amount of learning will lead
+people to hold the same views on the moral issues which a conscious ordering of
+
+¹ J. S. Mill, Principles of Political Economy, Bk. I, Ch. II, Para. 4.
+
+@@PAGE 90@@
+level of wealth which ours has attained, the first kind of security should not be guaranteed to all
+without endangering general freedom. There are difficult questions about the precise standard which
+should thus be assured; there is particularly the important question whether those who thus rely
+on the community should indefinitely enjoy all the same liberties as the rest.¹ An incautious
+handling of these questions might well cause serious and perhaps even dangerous political
+problems; but there can be no doubt that some minimum of food, shelter, and clothing, sufficient
+to preserve health and the capacity to work, can be assured to everybody. Indeed, for a
+considerable part of the population of this country this sort of security has long been achieved.
+
+Nor is there any reason why the state should not assist the individuals in providing for those
+common hazards of life against which, because of their uncertainty, few individuals can make
+adequate provision. Where, as in the case of sickness and accident, neither the desire to avoid
+such calamities nor the efforts to overcome their consequences are as a rule weakened by the
+provision of assistance, where, in short, we deal with genuinely insurable risks, the case for the
+state helping to organise a comprehensive system of social insurance is very strong. There are
+many points of detail where those wishing to preserve the competitive system and those wishing to
+supersede it by something different will disagree on the details of such schemes; and it is
+possible under the name of social insurance to introduce measures which tend to make competition
+more or less ineffective. But there is no incompatibility in principle between the state providing
+greater security in this way and the preservation of individual freedom. To the same category
+belongs also the increase of security through the state rendering assistance to the victims of
+such “acts of God” as earthquakes and floods. Wherever communal action can mitigate disasters
+against which the individual can neither attempt to guard himself, nor make provision for the
+consequences, such communal action should undoubtedly be taken.
+
+There is, finally, the supremely important problem of combating general fluctuations of economic
+activity and the recurrent waves of large-scale unemployment which accompany them. This is, of
+course, one of the gravest and most pressing problems of our time. But, though its solution will
+require much planning in the good sense, it does not—or at least need not—require that special
+kind of planning which according to its advocates is to replace the market. Many economists hope
+indeed that the ultimate
+
+¹ There are also serious problems of international relations which arise if mere citizenship of a
+country confers the right to a standard of living higher than elsewhere, and which ought not to be
+dismissed too lightly.
+
+@@PAGE 101@@
+phenomena which totalitarianism is certain sooner or later to produce. Just as the democratic
+statesman who sets out to plan economic life will soon be confronted with the alternative of
+either assuming dictatorial powers or abandoning his plans, so the totalitarian dictator would soon
+have to choose between disregard of ordinary morals and failure. It is for this reason that the
+unscrupulous and uninhibited are likely to be more successful in a society tending towards
+totalitarianism. Who does not see this has not yet grasped the full width of the gulf which
+separates totalitarianism from a liberal regime, the utter difference between the whole moral
+atmosphere under collectivism and the essentially individualist Western civilisation.
+
+The “moral basis of collectivism” has, of course, been much debated in the past; but what concerns
+us here is not its moral basis but its moral results. The usual discussions of the ethical aspects
+of collectivism refer to the question whether collectivism is demanded by existing moral
+convictions; or what moral convictions would be required if collectivism is to produce the
+hoped-for results. Our question, however, is what moral views will be produced by a collectivist
+organisation of society, or what views are likely to rule it. The interaction between morals and
+institutions may well have the effect that the ethics produced by collectivism will be altogether
+different from the moral ideals that lead to the demand for collectivism. While we are apt to
+think that, since the desire for a collectivist system springs from high moral motives, such a
+system must be the breeding ground for the highest virtues, there is, in fact, no reason why any
+system should necessarily enhance those attitudes which serve the purpose for which it was
+designed. The ruling moral views will depend partly on the qualities that will lead individuals to
+success in a collectivist or totalitarian system, and partly on the requirements of the
+totalitarian machinery.
+
+We must here return for a moment to the position which precedes the suppression of democratic
+institutions and the creation of a totalitarian regime. In this stage it is the general demand for
+quick and determined government action that is the dominating element in the situation,
+dissatisfaction with the slow and cumbersome course of democratic procedure which makes action for
+action's sake the goal. It is then the man or the party who seems strong and resolute enough “to
+get things done” who exercises the greatest appeal. “Strong” in this sense means not merely a
+numerical majority—it is the ineffectiveness of parliamentary majorities with which people are
+dissatisfied. What they will seek is somebody with such solid support as to
+
+@@PAGE 114@@
+THE most effective way of making everybody serve the single system of ends towards which the social
+plan is directed is to make everybody believe in those ends. To make a totalitarian system
+function efficiently it is not enough that everybody should be forced to work for the same ends.
+It is essential that the people should come to regard them as their own ends. Although the beliefs
+must be chosen for the people and imposed upon them, they must become their beliefs, a generally
+accepted creed which makes the individuals as far as possible act spontaneously in the way the
+planner wants. If the feeling of oppression in totalitarian countries is in general much less
+acute than most people in liberal countries imagine, this is because the totalitarian governments
+succeed to a high degree in making people think as they want them to.
+
+This is, of course, brought about by the various forms of propaganda. Its technique is now so
+familiar that we need say little about it. The only point that needs to be stressed is that
+neither propaganda in itself, nor the techniques employed, are peculiar to totalitarianism, and
+that what so completely changes its nature and effect in a totalitarian state is that all
+propaganda serves the same goal, that all the instruments of propaganda are co-ordinated to
+influence the individuals in the same direction and to produce the characteristic Gleichschaltung
+of all minds. As a result, the effect of propaganda in totalitarian countries is different not
+only in magnitude but in kind from that of the propaganda made for different ends by independent
+and competing agencies. If all the sources of current information are effectively under one single
+control, it is no longer a question of merely persuading the people of this or that. The skilful
+propagandist then has power to mould their minds in any direction he chooses and even the most
+intelligent and independent people cannot entirely escape that influence if they are long isolated
+from all other sources of information.
+
+While in the totalitarian states this status of propaganda gives it a unique power over the minds
+of the people, the peculiar moral effects arise not from the technique but from the object and
+scope
+
+@@PAGE 125@@
+socialism. On the contrary, the support which brought these ideas to power came precisely from the
+socialist camp. It was certainly not through the bourgeoisie, but rather through the absence of a
+strong bourgeoisie, that they were helped to power.
+
+The doctrines which had guided the ruling elements in Germany for the past generation were not
+opposed to the socialism in Marxism, but to the liberal elements contained in it, its
+internationalism and its democracy. And as it became increasingly clear that it was just these
+elements which formed obstacles to the realisation of socialism, the socialists of the left
+approached more and more to those of the right. It was the union of the anti-capitalist forces of
+the right and the left, the fusion of radical and conservative socialism, which drove out from
+Germany everything that was liberal.
+
+The connection between socialism and nationalism in Germany was close from the beginning. It is
+significant that the most important ancestors of National-Socialism—Fichte, Rodbertus, and
+Lassalle—are at the same time acknowledged fathers of socialism. While theoretical socialism in
+its Marxist form was directing the German labour movement, the authoritarian and nationalist
+element receded for a time into the background. But not for long.¹ From 1914 onwards there arose
+from the ranks of Marxist socialism one teacher after another who led, not the conservatives and
+reactionaries, but the hardworking labourer and idealist youth into the national-socialist fold. It
+was only thereafter that the tide of nationalist socialism attained major importance and rapidly
+grew into the Hitlerian doctrine. The war hysteria of 1914, which, just because of the German
+defeat, was never fully cured, is the beginning of the modern development which produced
+National-Socialism, and it was largely with the assistance of old socialists that it rose during
+this period.
+
+Perhaps the first, and in some ways the most characteristic, representative of this development is
+the late Professor Werner Sombart, whose notorious Händler und Helden (Merchants and Heroes)
+appeared in 1915. Sombart had begun as a Marxian socialist, and as late as 1900 could assert with
+pride that he had devoted the greater part of his life to fighting for the ideas of Karl Marx. He
+had done as much as any man to spread socialist ideas and anti-capitalist resentment of varying
+shades throughout
+
+¹ And only partially. In 1892 one of the leaders of the social-democratic party, August Bebel, was
+able to tell Bismarck that “the Imperial Chancellor can rest assured that German Social Democracy
+is a sort of preparatory school for militarism” [
+
+@@PAGE 165@@
+# feuilles 171-172 : la phrase citée (ch. XV) commence p. 165 et se termine à la première ligne de
+# la p. 166 ; cette ligne est transcrite ici pour que la citation soit lisible d'un seul tenant.
+become less and less the wider we throw the net: and as there is less community of views, the
+necessity to rely on force and coercion increases.
+
+The people of any one country may easily be persuaded to make a sacrifice in order to assist what
+they regard as “their” iron industry or “their” agriculture, or in order that in their country
+nobody should sink below a certain level. So long as it is a question of helping people whose
+habits of life and ways of thinking are familiar to us, of correcting the distribution of incomes
+among, or the working conditions of, people we can well imagine and whose views on their
+appropriate status are fundamentally similar to ours, we are usually ready to make some sacrifices.
+But one has only to visualise the problems raised by economic planning of even an area such as
+Western Europe to see that the moral bases for such an undertaking are completely lacking. Who
+imagines that there exist any common ideals of distributive justice such as will make the
+Norwegian fisherman consent to forgo the prospect of economic improvement in order to help his
+Portuguese fellow, or the Dutch worker to pay more for his bicycle to help the Coventry mechanic,
+or the French peasant to pay more taxes to assist the industrialisation of Italy?
+
+If most people are not willing to see the difficulty this is mainly because, consciously or
+unconsciously, they assume that it will be they who will settle these questions for the others, and
+because they are convinced of their own capacity to do this justly and equitably. English people,
+perhaps even more than others, begin to realise what such schemes mean only when it is presented to
+them that they might be a minority in the planning authority, and that the main lines of the future
+economic development of Great Britain might be determined by a non-British majority. How many
+people in this country would be prepared to submit to the decision of an international authority,
+however democratically constituted, which had power to decree that the development of the Spanish
+iron industry must have precedence over similar development in South Wales, that the optical
+industry had better be concentrated in Germany to the exclusion of Great Britain, or that only
+fully refined petrol should be imported to Great Britain and all the industries connected with
+refining reserved for the producer countries?
+
+To imagine that the economic life of a vast area comprising many different people can be directed
+or planned by democratic procedure betrays a complete lack of awareness of the problems such
+planning would raise. Planning on an international scale, even more than is true on a national
+scale, cannot be anything but a naked rule of force, an imposition by a small group on all the
+rest of that sort of standard and employment which the planners think suitable for the rest.
+
+@@PAGE 177@@
+THE purpose of this book has not been to sketch a detailed programme of a desirable future order of
+society. If with regard to international affairs we have gone a little beyond its essentially
+critical task, it was because in this field we may soon be called upon to create a framework within
+which future growth may have to proceed for a long time to come. A great deal will depend on how
+we use the opportunity we shall then have. But whatever we do, it can only be the beginning of a
+new, long, and arduous process in which we all hope we shall gradually create a world very
+different from that which we knew during the last quarter of a century. It is at least doubtful
+whether at this stage a detailed blueprint of a desirable internal order of society would be of
+much use—or whether anyone is competent to furnish it. The important thing now is that we shall
+come to agree on certain principles and free ourselves from some of the errors which have governed
+us in the recent past. However distasteful such an admission may be, we must recognise that we had
+before this war once again reached a stage where it is more important to clear away the obstacles
+with which human folly has encumbered our path and to release the creative energy of individuals
+than to devise further machinery for “guiding” and “directing” them—to create conditions favourable
+to progress rather than to “plan progress”. The first need is to free ourselves of that worst form
+of contemporary obscurantism which tries to persuade us that what we have done in the recent past
+was all either wise or inevitable. We shall not grow wiser before we learn that much that we have
+done was very foolish.
+
+If we are to build a better world we must have the courage to make a new start—even if that means
+some reculer pour mieux sauter. It is not those who believe in inevitable tendencies who show this
+courage, not those who preach a “New Order” which is no more than a projection of the tendencies of
+the last forty years, and who can think of nothing better than to imitate Hitler. It is indeed
+those who cry loudest for the New Order who are most completely under the sway of the ideas which
+have created this war and most of the evils from which we suffer. The young are right if they have
+little confidence in the ideas which rule most of their elders. But they are mistaken or misled
+when they believe that these are still the liberal ideas of the nineteenth century, which in fact
+the younger generation hardly knows. Though we neither can wish, nor possess the power, to go back
+to the reality of the nineteenth century, we have the opportunity

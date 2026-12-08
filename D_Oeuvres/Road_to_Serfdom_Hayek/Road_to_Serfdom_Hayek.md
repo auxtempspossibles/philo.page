@@ -1,9 +1,6 @@
 # La Route du servage (*The Road to Serfdom*, 1944)
 
-> **Note d'œuvre** — synthèse d'un texte fondateur : contexte, thèse, concepts, postérité.
-> La fiche de l'auteur vit dans [`../../C_Philosophes/`](../../C_Philosophes/),
-> les synthèses de périodes dans `01`→`07`, les concepts dans [`../../E_Concepts/`](../../E_Concepts/) :
-> pas de duplication, seulement des liens.
+Auteur : [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]]
 
 ## Contexte et question
 
@@ -80,7 +77,7 @@ which we live I am ready to worship it ».
 
 > « WHEN a professional student of social affairs writes a political book, his first duty is plainly to say so. This is a political book. I do not wish to disguise this by describing it, as I might perhaps have done, by the more elegant and ambitious name of an essay in social philosophy. But, whatever the name, the essential point remains that all I shall have to say is derived from certain ultimate values. » — *The Road to Serfdom*, 1944, Préface, p. v. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image du fac-similé).
 
-> « The central argument of this book was first sketched in an article entitled “Freedom and the Economic System,” which appeared in the Contemporary Review for April, 1938, and was later reprinted in an enlarged form as one of the “Public Policy Pamphlets,” edited by Professor H. D. Gideonse for the University of Chicago Press (1939). » — *The Road to Serfdom*, 1944, Préface, p. vi ; la Préface est datée « London School of Economics, Cambridge, December, 1943 ». **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
+> « The central argument of this book was first sketched in an article entitled “Freedom and the Economic System,” which appeared in the Contemporary Review for April, 1938, and was later reprinted in an enlarged form as one of the “Public Policy Pamphlets”, edited by Professor H. D. Gideonse for the University of Chicago Press (1939). » — *The Road to Serfdom*, 1944, Préface, p. vi ; la Préface est datée « London School of Economics, Cambridge, December, 1943 ». **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
 
 > « Now, it is somewhat difficult to think of Germany and Italy, or of Russia, not as different worlds, but as products of a development of thought in which we have shared ; it is, at least so far as our enemies are concerned, easier and more comforting to think that they are entirely different from us and that what happened there cannot happen here. » — *The Road to Serfdom*, 1944, ch. I « The Abandoned Road », p. 9. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
 
@@ -90,15 +87,15 @@ which we live I am ready to worship it ».
 
 > « This is precisely what the price system does under competition, and which no other system even promises to accomplish. It enables entrepreneurs, by watching the movement of comparatively few prices, as an engineer watches the hands of a few dials, to adjust their activities to those of their fellows. » — *The Road to Serfdom*, 1944, ch. IV, p. 36. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
 
-> « It presupposes, in short, the existence of a complete ethical code in which all the different human values are allotted their due place. […] The essential point for us is that no such complete ethical code exists. » — *The Road to Serfdom*, 1944, ch. V « Democracy and Planning », p. 43. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; passage intermédiaire abrégé par […]).
+> « It presupposes, in short, the existence of a complete ethical code in which all the different human values are allotted their due place. … The essential point for us is that no such complete ethical code exists. » — *The Road to Serfdom*, 1944, ch. V « Democracy and Planning », p. 43. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; passage intermédiaire abrégé par …).
 
-> « NOTHING distinguishes more clearly conditions in a free country from those in a country under arbitrary government than the observance in the former of the great principles known as the Rule of Law. Stripped of all technicalities this means that government in all its actions is bound by rules fixed and announced beforehand — rules which make it possible to foresee with fair certainty how the authority will use its coercive powers in given circumstances, and to plan one's individual affairs on the basis of this knowledge. » — *The Road to Serfdom*, 1944, ch. VI « Planning and the Rule of Law », p. 54. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; la note 1 de la page renvoie à A. V. Dicey, *The Law of the Constitution*, 8e éd., p. 198).
+> « NOTHING distinguishes more clearly conditions in a free country from those in a country under arbitrary government than the observance in the former of the great principles known as the Rule of Law. Stripped of all technicalities this means that government in all its actions is bound by rules fixed and announced beforehand—rules which make it possible to foresee with fair certainty how the authority will use its coercive powers in given circumstances, and to plan one's individual affairs on the basis of this knowledge. » — *The Road to Serfdom*, 1944, ch. VI « Planning and the Rule of Law », p. 54. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; la note 1 de la page renvoie à A. V. Dicey, *The Law of the Constitution*, 8e éd., p. 198).
 
 > « It is often said that political freedom is meaningless without economic freedom. This is true enough, but in a sense almost opposite from that in which the phrase is used by our planners. The economic freedom which is the prerequisite of any other freedom cannot be the freedom from economic care which the socialists promise us and which can be obtained only by relieving the individual at the same time of the necessity and of the power of choice ; it must be the freedom of our economic activity which, with the right of choice, inevitably also carries the risk and the responsibility of that right. » — *The Road to Serfdom*, 1944, ch. VII « Economic Control and Totalitarianism », p. 75. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
 
 > « On the whole question what John Stuart Mill wrote nearly a hundred years ago remains equally true to-day : A fixed rule, like that of equality, might be acquiesced in, and so might chance, or an external necessity ; but that a handful of human beings should weigh everybody in the balance, and give more to one and less to another at their sole pleasure and judgement, would not be borne unless from persons believed to be more than men, and backed by supernatural terrors. » — *The Road to Serfdom*, 1944, ch. VIII « Who, Whom ? », p. 84, **note 1** (J. S. Mill, *Principles of Political Economy*, Bk. I, Ch. II, Para. 4). **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
 
-> « But there can be no doubt that some minimum of food, shelter, and clothing, sufficient to preserve health and the capacity to work, can be assured to everybody. […] There is, finally, the supremely important problem of combating general fluctuations of economic activity and the recurrent waves of large-scale unemployment which accompany them. This is, of course, one of the gravest and most pressing problems of our time. But, though its solution will require much planning in the good sense, it does not—or at least need not—require that special kind of planning which according to its advocates is to replace the market. » — *The Road to Serfdom*, 1944, ch. IX « Security and Freedom », p. 90. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; passage intermédiaire abrégé par […]).
+> « But there can be no doubt that some minimum of food, shelter, and clothing, sufficient to preserve health and the capacity to work, can be assured to everybody. … There is, finally, the supremely important problem of combating general fluctuations of economic activity and the recurrent waves of large-scale unemployment which accompany them. This is, of course, one of the gravest and most pressing problems of our time. But, though its solution will require much planning in the good sense, it does not—or at least need not—require that special kind of planning which according to its advocates is to replace the market. » — *The Road to Serfdom*, 1944, ch. IX « Security and Freedom », p. 90. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; passage intermédiaire abrégé par …).
 
 > « Just as the democratic statesman who sets out to plan economic life will soon be confronted with the alternative of either assuming dictatorial powers or abandoning his plans, so the totalitarian dictator would soon have to choose between disregard of ordinary morals and failure. It is for this reason that the unscrupulous and uninhibited are likely to be more successful in a society tending towards totalitarianism. » — *The Road to Serfdom*, 1944, ch. X « Why the Worst Get on Top », p. 101. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
 
@@ -108,7 +105,7 @@ which we live I am ready to worship it ».
 
 > « Planning on an international scale, even more than is true on a national scale, cannot be anything but a naked rule of force, an imposition by a small group on all the rest of that sort of standard and employment which the planners think suitable for the rest. » — *The Road to Serfdom*, 1944, ch. XV « The Prospects of International Order », p. 165. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image).
 
-> « THE purpose of this book has not been to sketch a detailed programme of a desirable future order of society. […] It is at least doubtful whether at this stage a detailed blueprint of a desirable internal order of society would be of much use—or whether anyone is competent to furnish it. The important thing now is that we shall come to agree on certain principles and free ourselves from some of the errors which have governed us in the recent past. » — *The Road to Serfdom*, 1944, Conclusion, p. 177. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; passage intermédiaire abrégé par […]).
+> « THE purpose of this book has not been to sketch a detailed programme of a desirable future order of society. … It is at least doubtful whether at this stage a detailed blueprint of a desirable internal order of society would be of much use—or whether anyone is competent to furnish it. The important thing now is that we shall come to agree on certain principles and free ourselves from some of the errors which have governed us in the recent past. » — *The Road to Serfdom*, 1944, Conclusion, p. 177. **Statut : collationnée** (2026-11-14, page vérifiée sur l'image ; passage intermédiaire abrégé par …).
 
 ## Postérité
 
@@ -178,17 +175,21 @@ which we live I am ready to worship it ».
 
 ## Sources et éditions
 
-- **Source primaire (exemplaire intégral)** : *The Road to Serfdom*, **George Routledge & Sons**,
-  Londres — **première édition, mars 1944**. La page de titre porte « First Published March 1944 »,
-  « Reprinted April 1944 », « Reprinted June 1944 », « Reprinted Popular Edition October 1944 »,
-  et la dédicace « TO THE SOCIALISTS OF ALL PARTIES » ; imprimeur : Butler & Tanner Ltd., Frome
-  and London. Exemplaire consulté : fac-similé Internet Archive **`in.ernet.dli.2015.97402`**
-  (190 pages de scan, `_djvu.xml` pour la pagination, images `page/nXX` pour la vérification).
-- **Pagination** : le sommaire imprimé (p. vii-viii) et les seize pages citées ont été vérifiées
-  **sur l'image** ; l'OCR du fac-similé est par ailleurs bruité (« Rule op Law », « Misea »,
+- **Source primaire collationnée** — [F. A. Hayek, *The Road to Serfdom*, George Routledge & Sons,
+  Londres, première édition, mars 1944 — fac-similé intégral](https://archive.org/details/in.ernet.dli.2015.97402) —
+  exemplaire Internet Archive `in.ernet.dli.2015.97402` (190 feuilles de scan), dépouillé page à page :
+  les 16 citations sont collationnées mot à mot sur la transcription des pages, versionnée dans
+  `.collation/road_to_serfdom_1944.txt`.
+- **Source primaire (page de titre et colophon)** : la page de titre porte « First Published March
+  1944 », « Reprinted April 1944 », « Reprinted June 1944 », « Reprinted Popular Edition October
+  1944 », et la dédicace « TO THE SOCIALISTS OF ALL PARTIES » ; imprimeur : Butler & Tanner Ltd.,
+  Frome and London (page lue sur l'image, feuille 4).
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — « Friedrich Hayek »](https://plato.stanford.edu/entries/friedrich-hayek/) —
+  contexte, réception et critiques ; avec la fiche d'auteur du coffre,
+  [[C_Philosophes/Friedrich_Hayek|Hayek]].
+- **Pagination** : le sommaire imprimé (p. vii-viii, feuilles 7-8) et les seize pages citées ont été
+  vérifiées **sur l'image** ; l'OCR du fac-similé est par ailleurs bruité (« Rule op Law », « Misea »,
   « Ouo » pour « Our ») et n'a servi qu'à la recherche, jamais à la transcription.
-- **Sources de contexte** : Stanford Encyclopedia of Philosophy, « Friedrich Hayek » — contexte,
-  réception, critiques ; et la fiche d'auteur du coffre, [[C_Philosophes/Friedrich_Hayek|Hayek]].
 - ⚠️ **Ce qui n'a pas été vérifié** : les éditions ultérieures (notamment l'édition revue de
   1956, qui ajoute des chapitres) et les traductions ; le exemplaire collationné est la
   première édition de 1944, dont le sommaire compte **quinze** chapitres.
@@ -203,4 +204,4 @@ which we live I am ready to worship it ».
 ---
 *Créée le : 2026-11-14 (Série S1 — couverture œuvre ↔ penseur)*
 *Source : *The Road to Serfdom*, George Routledge & Sons, 1944 (1re éd.), fac-similé Internet Archive `in.ernet.dli.2015.97402` — 16 citations collationnées mot à mot ; Stanford Encyclopedia of Philosophy (« Friedrich Hayek ») pour le contexte et la réception.*
-*Fact-check : 2026-11-14 — **16 citations collationnées mot à mot**, chaque page relue sur l'image du fac-similé (feuilles 4, 5, 6, 7, 8, 17, 18, 29, 35, 44, 51, 53, 74, 83, 89, 98, 109, 122, 133, 164, 183) ; sommaire imprimé vérifié sur l'image (p. vii-viii) ; page de titre vérifiée (première publication en mars 1944, dédicace « To the Socialists of All Parties ») ; Préface datée de décembre 1943, avec le rappel de l'article d'origine (« Freedom and the Economic System », *Contemporary Review*, avril 1938 ; reprint en *Public Policy Pamphlets*, University of Chicago Press, 1939). **Divergences signalées** : l'OCR du sommaire donnait « 33 » pour le début du ch. IV, l'image imprimée donne **32** ; le fac-similé présente une **irrégularité de foliotage** (offset scan → page imprimée = 9 jusqu'à la p. ~154, puis 7 après la p. ~163), ce qui interdit tout calcul automatique de pagination sur ce volume. **Non atteint** : les éditions postérieures à 1944 (dont l'édition revue de 1956) et les traductions, aucune n'ayant été ouverte.*
+*Fact-check : 2026-12-08 — **16 citations collationnées mot à mot** sur la transcription versionnée des pages (`.collation/road_to_serfdom_1944.txt`, enregistrée dans `.collation/SOURCES.json` ; `python3 scripts/collation.py check --fiche D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek.md` : 16 citations trouvées, 14 folios chiffrés confirmés, les 2 citations des pages liminaires v-vi étant localisées mais non indexables par le script, qui n'accepte que des folios chiffrés), chaque page transcrite **sur l'image** du fac-similé (feuilles lues, 1-based : 5 = p. v, 6 = p. vi, 7-8 = sommaire p. vii-viii, 17 = p. 9, 27 = p. 19, 38 = p. 30, 44 = p. 36, 51 = p. 43, 62 = p. 54, 83 = p. 75, 92 = p. 84, 98 = p. 90, 109 = p. 101, 122 = p. 114, 133 = p. 125, 171-172 = p. 165-166, 183 = p. 177) — la phrase citée du ch. XV court de la p. 165 au haut de la p. 166 ; la ponctuation des citations a été alignée sur l'imprimé (coupes notées `…`, tirets et virgules placés comme sur la page), aucun mot n'a été changé ; sommaire imprimé vérifié sur l'image (p. vii-viii) ; page de titre vérifiée (première publication en mars 1944, dédicace « To the Socialists of All Parties ») ; Préface datée de décembre 1943, avec le rappel de l'article d'origine (« Freedom and the Economic System », *Contemporary Review*, avril 1938 ; reprint en *Public Policy Pamphlets*, University of Chicago Press, 1939). **Divergences signalées** : l'OCR du sommaire donnait « 33 » pour le début du ch. IV, l'image imprimée donne **32** ; le fac-similé présente une **irrégularité de foliotage** (offset scan → page imprimée = 9 jusqu'à la p. ~154, puis 7 après la p. ~163), ce qui interdit tout calcul automatique de pagination sur ce volume. **Non atteint** : les éditions postérieures à 1944 (dont l'édition revue de 1956) et les traductions, aucune n'ayant été ouverte.*
