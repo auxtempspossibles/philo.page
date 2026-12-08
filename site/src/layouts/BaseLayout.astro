@@ -594,6 +594,20 @@ const isDocActive =
           setActiveIndex(0, false);
         }
 
+        // iOS Safari (et Chrome Android) n'ouvrent le clavier logiciel que si focus()
+        // est appelé pendant le geste utilisateur lui-même : la modale doit donc être
+        // affichée puis focalisée dans la même tâche que le clic, sans setTimeout.
+        function focusSearchInput() {
+          if (!input) return;
+          input.focus();
+          if (document.activeElement === input) return;
+          // Repli : si le navigateur refuse de focaliser un nœud qui vient d'être
+          // rendu, on réessaie au repaint suivant (le clavier n'est alors plus garanti).
+          requestAnimationFrame(() => {
+            if (document.activeElement !== input) input.focus();
+          });
+        }
+
         function openModal(initialQuery) {
           setDocMenuOpen(false);
           setMobileMenuOpen(false);
@@ -604,7 +618,7 @@ const isDocActive =
               input.value = initialQuery;
               renderResults(initialQuery);
             }
-            setTimeout(() => input.focus(), 10);
+            focusSearchInput();
           }
         }
 
