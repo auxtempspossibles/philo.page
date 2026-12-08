@@ -37,6 +37,11 @@
       ".collation/malebranche_recherche_preface_1842.txt",
       ".collation/malebranche_recherche_livre3_1842.txt",
       ".collation/malebranche_recherche_livre6_1842.txt"
+    ],
+    "E_Concepts/Despotisme/Despotisme.md": [
+      ".collation/montesquieu_esprit_lois_L2_C1.txt",
+      ".collation/montesquieu_esprit_lois_L3_C9.txt",
+      ".collation/tocqueville_da_1848_II4_C6.txt"
     ]
   },
   "editions": {
@@ -54,6 +59,9 @@
     ".collation/peirce_ideas_clear_1878.txt": "C. S. Peirce, « Illustrations of the Logic of Science. — Second Paper. — How to Make Our Ideas Clear », Popular Science Monthly, New York, D. Appleton, vol. 12, janvier 1878, p. 286-302 (Wikisource en, transcription intégrale ; la page transcrite ne porte pas d'ancrages de page individuels)",
     ".collation/malebranche_recherche_preface_1842.txt": "Malebranche, De la recherche de la vérité, Préface — Œuvres de Malebranche, texte établi par Jules Simon, Paris, Charpentier, 1842, p. i-xii (Wikisource fr, transcription du fac-similé ; la transcription porte les folios romains en ancres « id=\"i\" »…, que le dump n'extrait pas : aucun repère @@PAGE n'est donc présent)",
     ".collation/malebranche_recherche_livre3_1842.txt": "Malebranche, De la recherche de la vérité, Livre III (De l'entendement ou de l'esprit pur) — Œuvres de Malebranche, texte établi par Jules Simon, Paris, Charpentier, 1842, p. 216-290 (Wikisource fr, transcription du fac-similé, repères de page 216-290)",
-    ".collation/malebranche_recherche_livre6_1842.txt": "Malebranche, De la recherche de la vérité, Livre VI (De la méthode) — Œuvres de Malebranche, texte établi par Jules Simon, Paris, Charpentier, 1842, p. 456-607 (Wikisource fr, transcription du fac-similé, repères de page 456-607)"
+    ".collation/malebranche_recherche_livre6_1842.txt": "Malebranche, De la recherche de la vérité, Livre VI (De la méthode) — Œuvres de Malebranche, texte établi par Jules Simon, Paris, Charpentier, 1842, p. 456-607 (Wikisource fr, transcription du fac-similé, repères de page 456-607)",
+    ".collation/montesquieu_esprit_lois_L2_C1.txt": "Montesquieu, De l'esprit des lois, éds Frères Garnier (Paris), 1777, livre II ch. I (« De la nature des trois divers gouvernemens »), p. 15-16 (Wikisource fr, transcription de l'édition 1777)",
+    ".collation/montesquieu_esprit_lois_L3_C9.txt": "Montesquieu, De l'esprit des lois, éds Frères Garnier (Paris), 1777, livre III ch. IX (« Du principe du gouvernement despotique »), p. 53-54 (Wikisource fr, édition Garnier 1777)",
+    ".collation/tocqueville_da_1848_II4_C6.txt": "Tocqueville, De la démocratie en Amérique, Pagnerre (Paris), 1848, t. 4, quatrième partie ch. VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre » = livre II, partie IV, ch. 6), p. 309-319 (Wikisource fr)"
   }
 }

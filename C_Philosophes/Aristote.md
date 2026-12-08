@@ -124,6 +124,7 @@
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]]
 - **Juste milieu** → [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]]
 - **Zoon politikon** → [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]]
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — pouvoir despotique et pouvoir politique (*Politique* I, 7, 1255b).
 - **Table rase** → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Table rase]]
 - **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]]
 - **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]]

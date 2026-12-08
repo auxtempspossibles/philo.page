@@ -1,0 +1,30 @@
+# source : https://fr.wikisource.org/wiki/Esprit_des_lois_%281777%29/L2/C1
+# page Wikisource : Esprit des lois (1777)/L2/C1
+# obtenu par scripts/collation.py dump ; les repères @@PAGE n@@ donnent la page imprimée
+# de l'édition transcrite, telle que l'ancre <span class="pagenum" id="n"> la porte.
+ 
+De l’esprit des lois
+
+Montesquieu
+
+Garnier, 1777
+
+◄Livre premierChapitre III
+
+Livre II
+
+Livre IIChapitre II
+►
+
+@@PAGE 15@@
+
+LIVRE II.Des Lois qui dérivent directement de la nature du gouvernement.
+
+CHAPITRE PREMIER.De la nature des trois divers gouvernemens.
+
+Il y a trois especes de gouvernement, le républicain, le monarchique, & le despotique. Pour en découvrir la nature, il suffit de l’idée qu’en ont les hommes les moins instruits. Je suppose trois définitions, ou plutôt trois faits : l’un que le gouvernement républicain est celui où le peuple en corps, ou seulement une partie du peuple, a la souveraine puissance : le monarchique, celui où un seul gouverne, mais par des lois fixes & établies ; au lieu que dans le despotique, un seul, sans loi & sans regle, entraîne tout par sa volonté & par ses caprices. 
+@@PAGE 16@@
+
+Voilà ce que j’appelle la nature de chaque gouvernement. Il faut voir quelles sont les lois qui suivent directement de cette nature, & qui par conséquent sont les premieres lois fondamentales.
+ 
+

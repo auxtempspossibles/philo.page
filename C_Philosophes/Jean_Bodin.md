@@ -85,6 +85,7 @@
 
 ## Concepts associés
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — le concept même, défini par Bodin pour la première fois de façon systématique.
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — la monarchie seigneuriale (II, 2) : le prince maître des biens et des personnes.
 - **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] — reçue de Machiavel, mais subordonnée chez lui à la justice et à la loi divine.
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] — la coexistence des religions dans le *Colloquium heptaplomeres*.
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — la loi naturelle comme limite interne de la puissance souveraine.

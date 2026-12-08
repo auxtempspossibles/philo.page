@@ -66,6 +66,7 @@
 - **Continuité · Marcel Gauchet** → la démocratie contre elle-même
 - **Continuité · Pierre Rosanvallon** → le libéralisme politique français
 
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — le despotisme démocratique et administratif (II, IV, 6).
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]].
 - **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].

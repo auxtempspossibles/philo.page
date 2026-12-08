@@ -76,6 +76,7 @@
 - **Travail** → [[E_Concepts/Travail/Travail|Travail]] — la tripartition travail/œuvre/action, et la critique de la réduction de la politique à la production.
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — l'angoisse déplacée de l'existant isolé vers l'agent responsable parmi d'autres.
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — le « deux-en-un » : la conscience comme « savoir avec soi-même », effet de la pensée et non simple tribunal moral.
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — despote, tyran, totalitaire : la domination sans pairs qui détruit l'espace politique.
 
 ## Hubs
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]

@@ -133,6 +133,7 @@
 
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — harm principle, individualité, liberté d'expression.
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] — défense de la liberté d'expression (ch. 2 de *On Liberty*).
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — le « despotisme de la coutume » et la tyrannie de la majorité (*De la liberté*, ch. 3).
 - **Progrès** → [[E_Concepts/Progres/Progres|Progrès]] — perfectibilité, éradication de la « stationnarité chinoise ».
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — harm principle, droits des femmes, droits des minorités.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — les quatre arguments pour la liberté d'expression (présomption de vérité possible).

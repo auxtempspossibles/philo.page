@@ -97,6 +97,7 @@ Les *Lettres persanes* restent le premier grand **essai satirique** des Lumière
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]]
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — troisième gouvernement, « sans loi & sans regle » (ESL II, 1) ; principe : la crainte.
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]]
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]]
