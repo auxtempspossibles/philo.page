@@ -78,7 +78,7 @@
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — le « deux-en-un » : la conscience comme « savoir avec soi-même », effet de la pensée et non simple tribunal moral.
 - **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — despote, tyran, totalitaire : la domination sans pairs qui détruit l'espace politique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] (proximité phénoménologique, étiquette récusée) · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] (réception critique, non rattachement).
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].

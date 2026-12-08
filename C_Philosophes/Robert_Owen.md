@@ -77,7 +77,7 @@ Pour la fiche de travail, trois questions restent ouvertes : **(1)** dans quelle
 
 Un dernier point mérite attention : Owen a été l'un des premiers penseurs à formuler une **éthique environnementale** implicite. Dans le *Report to Lanark*, il recommande que chaque village de coopération conserve un tiers de son territoire en espaces verts et jardins collectifs — bien avant la naissance du mouvement écologiste au XXe siècle.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Œuvre centrale** → *A New View of Society* (1813)

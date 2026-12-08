@@ -78,7 +78,7 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → deux conceptions de la raison publique : procédurale-dialogique contre politique-autonome.
 - **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → la justice comme équité prolongée : des biens premiers aux capabilities, et au-delà des contractants.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]].
 - **Courant** → libéralisme politique · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] (méthode).
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].

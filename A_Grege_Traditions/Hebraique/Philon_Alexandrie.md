@@ -57,7 +57,7 @@
 - [[C_Philosophes/Diogene_de_Sinope|Diogène]] — le mode de vie de l 'ascèse et de la liberté.
 - Tradition : [[A_Grege_Traditions/Hebraique/periode|Tradition hébraïque]] · [[A_Grege_Traditions/Moyen_Orientale/periode|helléno-arabe]].
 
-## Hubs
+## Voir aussi
 
 - **Tradition** → [[A_Grege_Traditions/Hebraique/periode|Hébraïque]].
 - **Disciplines** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

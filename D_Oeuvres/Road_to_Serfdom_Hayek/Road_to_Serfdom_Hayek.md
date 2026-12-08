@@ -151,14 +151,6 @@ which we live I am ready to worship it ».
 - **Non fichés** — Mises (le mentor, absent du coffre), Dicey (la source de la règle de droit),
   Adam Smith, Popper, Tocqueville, Burke, Acton (épigraphes et citations).
 
-## Hubs
-
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
-  · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
-- **Concept** → [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]]
-  · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]].
-
 ## Notes de lecture
 
 - ⚠️ **Un pamphlet, pas un traité** : quinze chapitres, des notes, pas de bibliographie savante

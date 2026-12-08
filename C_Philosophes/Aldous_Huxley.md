@@ -84,7 +84,7 @@
 - **Opposition · [[C_Philosophes/Nick_Bostrom|Bostrom]]** → le transhumanisme comme projet
   rationnel : Huxley en montre la face sombre, celle où l'augmentation sert le contrôle.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]] — la contre-voix dystopique du courant.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] (naissance) · [[07_Contemporain/periode|Contemporain]] (postérité).
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]].

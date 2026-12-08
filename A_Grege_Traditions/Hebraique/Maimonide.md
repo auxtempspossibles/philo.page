@@ -55,7 +55,7 @@
 - [[C_Philosophes/Aristote|Aristote]] — l 'outil philosophique repris et transformé.
 - Tradition : [[A_Grege_Traditions/Hebraique/periode|Tradition hébraïque]] · [[A_Grege_Traditions/Moyen_Orientale/periode|helléno-arabe]] · [[A_Grege_Traditions/Islamique/periode|Islamique]].
 
-## Hubs
+## Voir aussi
 
 - **Tradition** → [[A_Grege_Traditions/Hebraique/periode|Hébraïque]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].

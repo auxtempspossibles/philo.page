@@ -83,7 +83,7 @@
 - **Continuité · [[C_Philosophes/John_Locke|Locke]]** → l’opposition entre propriétés géométriques et qualités sensorielles est reprise et transformée par la théorie de la perception et de l’idée.
 - **Continuité · [[C_Philosophes/Kant|Kant]]** → Kant généralise le déplacement du point de vue galactique vers une révolution de la connaissance elle-même, en changeant de problème et de terrain.
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Œuvre centrale** → [[D_Oeuvres/Discorsi_Galilee/Discorsi_Galilee|Discorsi]] (1638, texte vérifié)
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].

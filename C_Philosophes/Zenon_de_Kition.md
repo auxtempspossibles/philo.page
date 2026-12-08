@@ -80,7 +80,7 @@
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 - **Concept** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]].
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]]
 - **École** → Stoïcisme (fondateur)

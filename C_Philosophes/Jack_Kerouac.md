@@ -87,7 +87,7 @@
 - **Continuité (trace textuelle) · [[C_Philosophes/Nietzsche|Nietzsche]]** → dans *On the Road* (partie I, ch. 1), Dean demande à Chad de lui apprendre « all about Nietzsche » : c'est le Nietzsche de l'autodidacte, signe d'émancipation intellectuelle, non une dette doctrinale — à ne pas surinterpréter.
 - **Continuité · [[A_Grege_Traditions/Indienne/Siddhartha_Gautama|Siddhartha Gautama]]** → le bouddhisme de Kerouac (1953-1958) est une appropriation américaine, littéraire et idéalisée, des sūtras traduits par Goddard et Max Müller ; *Wake Up* est une vie du Bouddha, et le « dharma bum » une figure de la vacuité en voyage.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Tradition** → [[A_Grege_Traditions/Indienne/periode|Tradition indienne]] (réception occidentale du bouddhisme)
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]

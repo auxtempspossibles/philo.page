@@ -58,7 +58,7 @@
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** → Sartre reprend l'idée que la conscience est temps, mais refuse la passivité de la mémoire proustienne et l'idée d'un moi substantiel.
 - **Continuité · [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]]** → la mémoire incarnée et la perception du temps prolongent, en phénoménologie, l'intuition proustienne de la sensation.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage]] (le style comme vision) · [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]] (héritage esthétique)
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]

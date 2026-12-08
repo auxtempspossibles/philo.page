@@ -94,7 +94,7 @@
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]]
 - **Œuvre centrale** → [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]]
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]]

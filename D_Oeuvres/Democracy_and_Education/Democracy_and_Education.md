@@ -65,12 +65,6 @@ L'ouvrage compte **vingt-six chapitres** (XXVI), chacun découpé en sections nu
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** → la reprise du projet de reconstruction et de la critique de la métaphysique.
 - **Comparaison · [[C_Philosophes/Karl_Marx|Marx]]** → l'autre grande réponse du XXe à la question de l'éducation et du changement social : instruction publique et reconstruction, contre dressage et lutte de classes.
 
-## Hubs
-
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[05_XIXe_Siecle/periode|XIXe siècle]] (le livre paraît en 1916, dans le prolongement de l'ère progressiste).
-- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
-- **Concept** → [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Communs/Communs|Communs]].
-
 ## Notes de lecture
 
 - ⚠️ **La thèse centrale est une thèse, pas un constat** : la « démocratie comme mode de vie associée » est une **proposition normative** — elle décrit ce que la démocratie devrait être, pas ce qu'elle est. La lire comme une définition descriptive serait une erreur.
@@ -88,7 +82,9 @@ L'ouvrage compte **vingt-six chapitres** (XXVI), chacun découpé en sections nu
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/John_Dewey|John Dewey]]
-- Période : [[06_Xxe_Siecle/periode|XXe siècle]]
+- Période : [[06_Xxe_Siecle/periode|XXe siècle]] · [[05_XIXe_Siecle/periode|XIXe siècle]] (le livre paraît en 1916, dans le prolongement de l'ère progressiste)
+- Disciplines : [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- Concepts : [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Progres/Progres|Progrès]] · [[E_Concepts/Communs/Communs|Communs]]
 - Œuvres connexes : [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]] · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]
 
 ---

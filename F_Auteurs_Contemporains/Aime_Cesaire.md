@@ -63,7 +63,7 @@
 - **Continuité · Frantz Fanon** → l'élève du lycée Schoelcher devient le théoricien de l'aliénation coloniale (Fanon non fiché : pas de lien).
 - **Continuité · Édouard Glissant** → la « poétique de la relation » prolonge et critique l'héritage de la négritude (non fiché : pas de lien).
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Traditions** → [[A_Grege_Traditions/Africaine/periode|Philosophie africaine et afro-diasporique]].
 - **Courant** → négritude · anticolonialisme · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] (héritage des luttes identitaires).

@@ -80,7 +80,7 @@
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** : l'héritage analytique réorienté vers le pragmatisme et la conversation.
 - **Opposition · [[C_Philosophes/Comte|Comte]]** : refus du positivisme comme religion de l'humanité, malgré la proximité scientifique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (courant)]].
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (engagement).

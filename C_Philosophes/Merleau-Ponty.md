@@ -120,7 +120,7 @@
 
 *(les concepts sont détaillés plus bas, section « Concepts associés »)*
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]]
 - **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]]

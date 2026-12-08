@@ -113,7 +113,7 @@
 - **Continuité · Brandom** (Robert Brandom) → *Making It Explicit* (1994) construit une sémantique inferentialiste en référence explicite aux *Investigations* et au slogan « meaning is use ».
 - **Influence · Carnap** (Rudolf Carnap) → Confrontation directe à Vienne et à Cambridge (visites 1926-1930) ; Carnap reconnaît la dette mais Wittgenstein critique le « programme logique » de Carnap dès 1931 (*Waismann, The Voices of Wittgenstein*).
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]

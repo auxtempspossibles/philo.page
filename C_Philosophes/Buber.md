@@ -53,7 +53,7 @@
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité n'est pas objectivation : la relation de Tu précède l'attitude de connaissance.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — le Tu n'est pas contraint ; la relation présuppose la liberté double.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[A_Grege_Traditions/Hebraique/periode|Tradition Hébraïque]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · philosophie du dialogue.
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

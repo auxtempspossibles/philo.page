@@ -98,7 +98,7 @@
 - **Continuité · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]** → reprend la distinction aristotélicienne entre praxis et poiesis pour penser la *vita activa*, l'action politique et la condition humaine.
 - **Continuité · [[C_Philosophes/Charles_Sanders_Peirce|Peirce]]** → revendique un « réalisme scolastique » d'inspiration aristotélicienne, contre le nominalisme, pour fonder sa sémiotique et sa logique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique — Socrate, Platon, Aristote]]
 - **Courant (postérité hellénistique)** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|Épicurisme]] — hérite de l'eudémonisme aristotélicien (le bien comme fin) tout en rejetant sa téléologie et sa physique.
 - **Œuvre centrale** → [[D_Oeuvres/Organon_Aristote/Organon_Aristote|Organon]] (logique, syllogisme)

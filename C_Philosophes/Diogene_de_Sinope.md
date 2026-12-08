@@ -70,7 +70,7 @@
 - **Continuité · [[C_Philosophes/Nietzsche|Nietzsche]]** → résonance moderne (le cynisme comme vie philosophique, l'homme libre des conventions).
 - **Continuité · [[C_Philosophes/Foucault|Foucault]]** → le cynisme comme modèle de parrhèsia dans *Le Courage de la vérité* (1984).
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 - **Courant** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité]] (contexte) · cynisme.
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (cosmopolitisme).

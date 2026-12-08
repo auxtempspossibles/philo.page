@@ -62,7 +62,7 @@
 - **Continuité · [[C_Philosophes/Sartre|Sartre]]** → l'engagement anticolonial et la préface à la littérature des opprimés, malgré les réserves de Said sur l'eurocentrisme sartrien.
 - **Continuité · Gramsci / Auerbach** → hégémonie et philologie mondaine (non fichés : pas de lien).
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Traditions** → [[A_Grege_Traditions/Moyen_Orientale/periode|Moyen-Orientale (helléno-arabe)]] — fiche de tradition créée le 2026-10-12 (dette signalée ici soldée).
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · études postcoloniales.

@@ -87,7 +87,7 @@ Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présente
 - **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → Rousseau refuse la leçon du tyran et fait du *Prince* une révélation de la duplicité monarchique.
 - **Continuité · [[C_Philosophes/Montesquieu|Montesquieu]]** → les constitutions, les pouvoirs et les limites du pouvoir prolongent l'analyse sans répéter le modèle du prince victorieux.
 
-## Hubs
+## Voir aussi
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
 - **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique de la Renaissance]].
 - **Concept de réception** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]].

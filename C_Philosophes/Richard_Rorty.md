@@ -63,7 +63,7 @@
 - **Continuité · [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]]** (1907) → le manifeste du mouvement que le néopragmatisme rehablite contre le naturalisme.
 - **Continuité (critique) · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → Rorty retient de la section IV la solidarité d'enquête comme source de l'objectivité, mais rejette la convergence finale « prédestinée » de la communauté des chercheurs.
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (courant)]].
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

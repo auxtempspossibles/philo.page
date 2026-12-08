@@ -71,7 +71,7 @@
 - **Être** → [[E_Concepts/Etre/Etre|Être]].
 - **Intentionnalité** → [[E_Concepts/Intentionnalite/Intentionnalite|Intentionnalité]].
 
-## Hubs
+## Voir aussi
 - **Courant** → [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]].
 - **Concept** → [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Anthropocene/Anthropocene|Anthropocène]] · [[E_Concepts/Nature/Nature|Nature]] (l'« écologie sans nature »).
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].

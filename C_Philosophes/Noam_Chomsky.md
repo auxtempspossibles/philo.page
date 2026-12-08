@@ -107,7 +107,7 @@
 - **Continuité · [[C_Philosophes/Russell|Russell]]** → la même double filiation : la rigueur logique en philosophie, l'engagement antimilitariste en politique.
 - **Influence · [[C_Philosophes/John_Dewey|Dewey]]** → Chomsky a été scolarisé dans une école expérimentale d'inspiration deweyenne (Oak Lane) et cite Dewey parmi ses références politiques ; l'idée d'une intelligence comme ensemble de dispositions en développement relie les deux penseurs.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage]].
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

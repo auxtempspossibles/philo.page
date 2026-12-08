@@ -54,7 +54,7 @@
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → Kant critique le déterminisme strict au nom de la liberté pratique ; Laplace incarne au contraire l'idéal d'une science entièrement déterministe.
 - **Continuité · [[C_Philosophes/Spinoza|Spinoza]]** → point de comparaison : la nécessité spinoziste est métaphysique, le déterminisme laplacien est physicaliste et mathématique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]] · [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (mathématisation)
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

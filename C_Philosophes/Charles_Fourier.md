@@ -67,7 +67,7 @@
 - **Continuité · Breton** → la redécouverte surréaliste du désir et de l'analogie.
 - **Continuité · [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]]** → l'association coopérative comme voie de réforme sociale.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → fouriérisme · [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (époque critique/organique, en parallèle).
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] (passions et vie bonne).

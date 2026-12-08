@@ -118,7 +118,7 @@
 - **Opposition · [[C_Philosophes/Karl_Marx|Karl Marx]]** → *Das Kapital* (1867) reproche à Mill d'escamoter les rapports de production dans la distinction production/distribution.
 - **Continuité · [[C_Philosophes/Habermas|Habermas]]** → Le débat délibératif contemporain prolonge l'inspiration millienne sur la pluralité des voix et l'espace public.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] — Mill figure dans le courant, en position critique (rupture avec Comte).

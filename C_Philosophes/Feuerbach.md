@@ -90,7 +90,7 @@
 - **Continuité · Freud et Moleschott** — Réceptions transformatrices de la critique religieuse et du matérialisme, à ne pas confondre avec une filiation identique.
 - **Continuité · Nietzsche et Darwin** — Comparaisons rétrospectives utiles pour le naturalisme et la généalogie, mais aucune filiation causale n’est démontrée.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
 - **Œuvre centrale** → [[D_Oeuvres/Essence_du_christianisme_Feuerbach/Essence_du_christianisme_Feuerbach|L'Essence du christianisme]] (1841) → l'analyse anthropologique du christianisme dont la thèse XI de [[C_Philosophes/Karl_Marx|Marx]] fait le point de départ de la critique de la praxis.

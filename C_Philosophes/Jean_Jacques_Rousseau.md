@@ -94,15 +94,15 @@ Rousseau est **l'un des rares philosophes des Lumières à retourner la critique
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
-- **Hub** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]].
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]].
-- **Hub** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
+- **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]].
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]].
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Ethique]]

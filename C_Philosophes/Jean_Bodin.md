@@ -78,7 +78,7 @@
 - **Opposition · les monarchomaques** → refus du droit de résistance et de la souveraineté partagée.
 - **Continuité · [[C_Philosophes/Thomas_More|Thomas More]]** → l'utopie comme laboratoire des institutions justes, en contrepoint du réalisme de l'État.
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[03_Renaissance/Humanisme/Humanisme|Humanisme]] (humanisme juridique).
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (méthode historique).

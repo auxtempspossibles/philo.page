@@ -97,7 +97,7 @@
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Œuvre centrale** → [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]] (1825, texte vérifié)
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]

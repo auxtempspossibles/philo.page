@@ -80,7 +80,7 @@ Spinoza est le **pivot de la philosophie moderne** : pour Hegel, on ne peut phil
   - [[E_Concepts/Verite/Verite|Vérité]] — vérité comme adéquation de l'idée avec son objet ; rigueur géométrique.
   - [[E_Concepts/Etre/Etre|Être]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Œuvre centrale** → [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|Éthique]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

@@ -64,7 +64,7 @@
 - *L'Amour liquide* et *Vie en miettes* sont les deux livres les plus utiles pour penser les relations et les carrières sous régime de courte durée.
 - Réserve méthodologique, que Bauman encourage lui-même : la métaphore liquide n'est pas une théorie — elle nomme un ensemble de tendances. Il faut demander à chaque fois **quelles institutions** produisent cette liquidité.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 - **Œuvre** → [[D_Oeuvres/Modernite_liquide_Bauman/Modernite_liquide_Bauman|Modernité liquide]].
 - **Période** → [[07_Contemporain/periode|XXIe siècle]].

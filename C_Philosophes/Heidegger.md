@@ -79,7 +79,7 @@ Heidegger a été l'une des influences les plus durables de la philosophie du XX
 - **Continuité · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** : l'analytique du Dasein et la question de l'espace, réinvesties dans l'ontologie des *Sphères*.
 - **Continuité · [[E_Concepts/Duree/Duree|Durée]]** : la temporalité du *Dasein* comparée au temps vécu bergsonien ; deux manières de refuser le temps spatialisé des sciences.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique (courant)]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie (courant)]].
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].

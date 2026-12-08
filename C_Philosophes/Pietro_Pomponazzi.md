@@ -59,7 +59,7 @@
 - **Métaphysique** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **École** → Aristotélisme padouan / Averroïsme de la Renaissance

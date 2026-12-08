@@ -64,7 +64,7 @@
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]].
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 

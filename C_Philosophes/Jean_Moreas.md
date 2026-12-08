@@ -53,7 +53,7 @@
 - **Influence · [[C_Philosophes/Stephane_Mallarme|Mallarmé]]** → figure centrale du symbolisme ; le manifeste s'appuie sur son autorité, même si Mallarmé reste distant à l'égard de l'école.
 - **Continuité · [[C_Philosophes/Paul_Verlaine|Verlaine]]** → autre maître revendiqué, pour la musicalité et la « chanson grise ».
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]

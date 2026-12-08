@@ -22,7 +22,7 @@ Derrida critique l'idée que le sens puisse être « présent » de manière imm
 - **Politique et éthique** : *Spectres de Marx* (1993) réaffirme un héritage marxiste hanté par ses spectres ; l'hospitalité, le don et le pardon (*De l'hospitalité*, *Donner le temps*) prolongent la déconstruction en éthique de l'impossible.
 - **Postérité** : la déconstruction a essaimé en théorie littéraire, architecture, droit, théologie et études de genre — mais elle reste souvent réduite à un slogan (« tout se vaut ») dont Derrida n'a cessé de se démarquer.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].

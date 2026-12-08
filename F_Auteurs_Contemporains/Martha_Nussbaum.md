@@ -65,7 +65,7 @@
 - **Opposition · [[C_Philosophes/Judith_Butler|Butler]]** → la déconstruction du sujet contre la norme libérale : deux féminismes irréconciliables.
 - **Continuité · [[C_Philosophes/Simone_de_Beauvoir|Beauvoir]]** → la situation concrète contre l'abstraction des droits, dans une inspiration libérale.
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] (éthique normative).
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]] (littérature et jugement).

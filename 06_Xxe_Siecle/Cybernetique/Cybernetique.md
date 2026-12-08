@@ -53,7 +53,7 @@ De 1946 à 1953, la fondation Macy réunit à New York mathématiciens, physiolo
 - Limite : le mot a presque disparu du vocabulaire scientifique après 1970 ; le lire aujourd'hui demande de distinguer la discipline historique et ses héritages.
 - Limite : la cybernétique historique est indissociable de la **guerre** (défense anti-aérienne, recherche militaire) — sa généalogie doit être lue avec cette origine.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] (section « Sciences, technique, information »).
 - **Courant** → [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] (postérité) · science des systèmes et de l'information.
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].

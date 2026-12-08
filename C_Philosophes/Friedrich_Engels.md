@@ -84,7 +84,7 @@
 - **Filiation · Lénine** → l'héritier qui systématisera le corpus (non fiché)
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]]
 - **Œuvre centrale** → [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital]] (co-éditeur des livres II et III)

@@ -79,7 +79,7 @@
 
 - **Période** → [[04_Modernite/periode|Modernité]]
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]

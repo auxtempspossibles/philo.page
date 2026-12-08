@@ -55,7 +55,7 @@
 - **Continuité · [[C_Philosophes/Foucault|Foucault]]** → tous deux analysent l'espace comme lieu de pouvoir ; Foucault parle de disciplines et d'hétérotopies, Lefebvre de production et d'appropriation.
 - **Opposition · [[C_Philosophes/Charles_Fourier|Fourier]]** — point de comparaison : l'utopie communautaire de Fourier est une autre manière de penser l'espace de la vie bonne, que Lefebvre ne reprend pas telle quelle.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]]

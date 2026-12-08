@@ -53,7 +53,7 @@
 - **Filiation · [[C_Philosophes/Antisthene|Antisthène]]** → Confrère socratique. Tous deux appartiennent aux « petits socratiques » et partagent l'idée que la vertu est suffisante au bonheur, que l'indépendance morale prime sur les biens extérieurs.
 - **Postérité · [[C_Philosophes/Aristote|Aristote]]** → Xénophon n'est pas un disciple d'Aristote, mais ses réflexions sur l'oikonomia, l'éducation, le leadership vertueux et le bonheur pratique anticipent plusieurs thèmes de l'éthique aristotélicienne, notamment dans l'Éthique à Nicomaque et la Politique.
 
-## Hubs
+## Voir aussi
 - **Période · Antiquité** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité — Socrate, Platon, Aristote]]
 - **Discipline · Éthique** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 

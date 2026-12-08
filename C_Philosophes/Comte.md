@@ -98,7 +98,7 @@
 - **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** → la critique de la « métaphysique » technique et calculante — Comte est une étape de l'histoire de l'Être comme *Gestell* (dispositif), mais Heidegger ne le nomme pas.
 - **Opposition · Hannah Arendt** → la critique de la société de masse et de la société administrée (*Condition de l'homme moderne*, 1958) — Comte est l'un des précurseurs de cette administration par le « gouvernement scientifique ».
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle — Restauration, Monarchie de Juillet, IIe République, Second Empire]]
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]]
 - **Œuvre** → *Cours de philosophie positive* (1830–1842, 6 vol.) — pas de fiche-œuvre D_Oeuvres/Cours_philosophie_positive pour l'instant ; l'œuvre est cité en texte

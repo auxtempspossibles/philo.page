@@ -59,7 +59,7 @@
 - **Continuité · [[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → univers infini, pluralité des mondes ; Bruno pousse plus loin l'infinité positive de Cues dans ses [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici*]] (*De la causa, principio e uno* et *De l'infinito, universo e mondi*, 1584)
 - **Continuité · [[C_Philosophes/Galilee|Galilée]]** → la mathématisation de la nature
 
-## Hubs
+## Voir aussi
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]]
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]]

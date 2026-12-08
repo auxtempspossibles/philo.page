@@ -74,7 +74,7 @@
 - **Continuité · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]** → l'aile critique et finitiste du courant espiritualiste (voir la fiche de courant).
 - **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** → refus du monisme : les personnes ne sont pas des modes d'une substance.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → néo-criticisme · personnalisme · [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme]] (critiqué, kantien corrigé).
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

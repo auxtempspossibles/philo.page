@@ -65,7 +65,7 @@
 - **Courant** → [[E_Concepts/Socratisme/Socratisme|Socratisme]].
 - **Intellectualisme_moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]].
 
-## Hubs
+## Voir aussi
 
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]

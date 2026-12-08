@@ -80,7 +80,7 @@
 - **Opposition · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → même contrat, souveraineté opposée : représentation contre volonté générale.
 - **Continuité · [[C_Philosophes/Machiavel|Machiavel]]** → réalisme politique et primat de la sécurité, mais Hobbes fonde le pouvoir en droit plutôt qu'en vertu.
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → contratualisme · matérialisme mécaniste · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (méthode).
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (matérialisme).
