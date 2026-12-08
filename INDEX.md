@@ -163,7 +163,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
 - [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
-- [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La SEP retient 1906 ;
+- [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La notice de la Stanf
 - [[C_Philosophes/Maslow|Abraham Maslow]] — Naissance : 1er avril 1908, Brooklyn (New York), États-Unis
 - [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Rochefort-sur-Mer (Charente-Maritime) — fils d'un capitaine d'artillerie coloniale (
 - [[C_Philosophes/Nicolas_Gomez_Davila|Nicolás Gómez Dávila (dit « Don Colacho »)]] — Naissance : 18 mai 1913 à Bogotá (Colombie), dans une famille de l'élite bogotanaise ; sa mère descendait d'An
@@ -415,7 +415,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Naissance : 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique) — dans une famille d
 - [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)
 - [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Naissance : vers 1370, Arezzo (Toscane)
-- [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La SEP retient 1906 ;
+- [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La notice de la Stanf
 - [[C_Philosophes/Machiavel|Nicolas Machiavel (Niccolò Machiavelli)]] — Naissance : 3 mai 1469 à Florence, dans une famille de juristes socialement modeste, propriétaire d'un petit d
 - [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Naissance : 29 novembre 1766, à Bergerac (Dordogne, France)
 - [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Naissance : 6 août 1638, Paris (royaume de France)

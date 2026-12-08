@@ -1,7 +1,7 @@
 # Emmanuel Levinas
 
 ## Biographie
-- **Naissance :** 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La SEP retient 1906 ; certaines notices mentionnent 1905 selon le calendrier employé.
+- **Naissance :** 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La notice de la Stanford Encyclopedia of Philosophy donne 1905 : la divergence, d’origine calendaire, est signalée sans être tranchée.
 - **Décès :** 25 décembre 1995 à Paris.
 - **Formation :** élevé dans une famille juive lituanienne, Levinas étudie à Strasbourg puis à Fribourg-en-Brisgau, où il suit les cours de Husserl et de Heidegger en 1928-1929. Sa thèse, soutenue à Strasbourg, porte sur la théorie de l’intuition dans la phénoménologie de Husserl.
 - **Guerre et captivité :** mobilisé dans l’armée française, il est fait prisonnier en 1940 et détenu dans un camp de prisonniers de guerre en Allemagne jusqu’en 1945. Sa femme et sa fille survivent cachées en France ; plusieurs membres de sa famille restés en Lituanie sont assassinés pendant la Shoah.
