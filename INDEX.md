@@ -504,7 +504,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Canzoniere_Petrarque/Canzoniere_Petrarque|Le Canzonier (*Canzoniere*, 1348-1374)]] — Le Canzoniere est le recueil des poésies de Pétrarque, formé entre 1348 et 1374,
 - [[D_Oeuvres/Capital_Marx/Capital_Marx|Le Capital (*Das Kapital*, 1867)]] — Comment fonctionne une économie capitaliste, et pourquoi produit-elle ses propres crises ?
 - [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation (Descartes, 1641)]] — Les Méditations métaphysiques paraissent en 1641, sans le nom de l'auteur sur la page de
-- [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires (1878-1879) — Charles Sanders Peirce]] — Auteur : [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]]
+- [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires (1878-1879) — Charles Sanders Peirce]] — Deuxième livraison de la série Illustrations of the Logic of Science (Popular Science Monthly, vol. 12, janvie
 - [[D_Oeuvres/Concept_angoisse_Kierkegaard/Concept_angoisse_Kierkegaard|Le Concept de l'angoisse (*Begrebet Angest*, 1844)]] — L 'ouvrage est publié en 1844 sous le pseudonyme de Johannes Climacus, le nom d 'un
 - [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Les Confessions (*Confessiones*, 397-401)]] — Augustin, évêque d'Hippone (354-430), retrace sa conversion du manichéisme au christianisme dans
 - [[D_Oeuvres/Contrat_Social_Rousseau/Contrat_Social_Rousseau|Du contrat social (*Du contrat social*, 1762)]] — Écrit entre 1755 et 1762, l 'ouvrage paraît en juin 1762, au moment où Rousseau achève
