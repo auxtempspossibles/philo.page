@@ -83,7 +83,7 @@
 - **Repère · [[C_Philosophes/Montesquieu|Montesquieu]]** → l'attention aux milieux, aux institutions et aux rapports entre climat et société, sans réduire sa théorie au déterminisme climatique.
 - **Réception critique · [[C_Philosophes/Nietzsche|Nietzsche]]** → Nietzsche admire certaines psychologies historiques de Taine, puis combat sa tendance à dissoudre l'individu dans le milieu et la série.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]].
 - **Œuvre centrale** → [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]] (1875-1894, texte vérifié).

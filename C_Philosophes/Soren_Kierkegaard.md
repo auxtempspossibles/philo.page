@@ -81,7 +81,7 @@ Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le
 - **Continuité · [[C_Philosophes/Heidegger|Heidegger]]** → l'angoisse et l'existence jetée reprennent, en la sécularisant, l'analytique kierkegaardienne du sujet.
 - **Continuité · [[C_Philosophes/Jules_Lequier|Jules Lequier]]** → contemporains sans se connaître : la vérité comme acte et comme risque, deux philosophies de l'existence contre les systèmes.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (postérité).
 - **Courant** → [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme (XIXe)]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · christianisme existentiel.
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] · [[B_Disciplines/Ethique/Ethique|Éthique]].

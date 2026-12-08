@@ -58,7 +58,7 @@
 - **Influence · [[C_Philosophes/Stephane_Mallarme|Mallarmé]]** → traduction du *Corbeau* (1875, illustrée par Manet), « sur les traces de Baudelaire ».
 - **Continuité · [[C_Philosophes/Lacan|Lacan]]** → le séminaire sur *La Lettre volée* fait de Poe un cas pour la théorie du signifiant et de la répétition.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]] (réception française)
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]

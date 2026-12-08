@@ -91,7 +91,7 @@
 - **Influence · [[C_Philosophes/Habermas|Habermas]]** → le pragmatique transcendantal se nourrit du pragmatisme américain (Peirce, Mead, Dewey).
 - **Œuvre de référence · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → la maxime pragmatiste et l'arc doute → enquête → habitude que l'instrumentalisme de Dewey opérationnalise dans sa théorie de l'enquête (*Logic: The Theory of Inquiry*, 1938).
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (transition).
 - **Œuvre centrale** → [[D_Oeuvres/Democracy_and_Education/Democracy_and_Education|Démocratie et éducation]] (1916, texte vérifié).
 - **Œuvre de référence** → [[D_Oeuvres/Pragmatism_James/Pragmatism_James|Le Pragmatisme]] (1907, texte vérifié) → le manifeste que la Préface désigne comme « the foundation » du mouvement en Amérique ; l'instrumentalisme en prolonge la méthode.

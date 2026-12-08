@@ -120,7 +120,7 @@
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]

@@ -94,7 +94,7 @@
   vérité, le doute) et inversion décisive : la première vérité n'est pas le *cogito*
   (substance pensante) mais l'**acte** de chercher — un « je peux » avant le « je suis ».
 
-## Hubs
+## Voir aussi
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français (courant)]] — l'aile critique, avec Renouvier.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].

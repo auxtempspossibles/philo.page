@@ -72,7 +72,7 @@
 - **Continuité · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]]** → l'ami des dernières années, le frère en Dieu-humanité (l'idée russe partagée) ; mais Soloviev critiquera ensuite le nationalisme russe et la divinisation du peuple, que le *Discours sur Pouchkine* de 1880 avait portés à son comble.
 - **Filiation · Berdiaev, Boulgakov, Florenski** → les héritiers sophiologues de la renaissance religieuse russe.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → philosophie religieuse russe · sophiologie · [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme]] (héritage allemand).
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].

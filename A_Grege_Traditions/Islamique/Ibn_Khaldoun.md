@@ -53,7 +53,7 @@
 - [[C_Philosophes/Karl_Marx|Karl Marx]] — la lecture sociale de l 'histoire et de la lutte des groupes (paraphrase, rapprochement discuté).
 - Tradition : [[A_Grege_Traditions/Islamique/periode|Tradition islamique]] · [[A_Grege_Traditions/Moyen_Orientale/periode|helléno-arabe]].
 
-## Hubs
+## Voir aussi
 
 - **Tradition** → [[A_Grege_Traditions/Islamique/periode|Islamique]].
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]].

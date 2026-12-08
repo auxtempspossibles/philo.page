@@ -86,7 +86,7 @@
 - **Continuité · [[C_Philosophes/Husserl|Husserl]]** → l'**épochê** phénoménologique (cf. [[E_Concepts/Epoche/Epoche|Épochè]]) doit son nom et son schème au scepticisme antique relayé par Montaigne.
 - **Continuité · Emerson, Stendhal, Tocqueville** → Tocqueville prolonge la prudence politique ; Stendhal fait de Montaigne son bréviaire ; Emerson, dans *Representative Men* (1850), lui consacre un essai. Seuls [[C_Philosophes/Tocqueville|Tocqueville]] dispose d'une fiche dans le vault.
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]

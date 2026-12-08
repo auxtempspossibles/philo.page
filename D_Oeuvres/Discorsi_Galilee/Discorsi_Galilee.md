@@ -52,7 +52,7 @@ Dialogue en quatre journées, ouvert à l'**Arsenal de Venise** (journée I) :
 - **Continuité · [[C_Philosophes/Isaac_Newton|Newton]]** → les *Principia* prolongent la cinématique des *Discorsi* et la généralisent.
 - **Opposition · [[C_Philosophes/Aristote|Aristote]]** → la physique des lieux naturels et de la chute proportionnelle au poids est remplacée par une cinématique mathématique.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[03_Renaissance/periode|Renaissance]] · [[04_Modernite/periode|Modernité]] (seuil)
 - **Courant** → [[03_Renaissance/Science/Science|Science de la Renaissance]]

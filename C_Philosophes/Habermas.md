@@ -115,7 +115,7 @@
 - **Influence · [[C_Philosophes/Schelling|Schelling]]** → sa thèse de 1954 porte sur l'ambivalence (« Zwiespältigkeit ») de la pensée de Schelling.
 - **Filiation · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → la « communauté illimitée de chercheurs » dont la section IV fait l'opinion finale converge vers la communauté idéale de communication (avec Apel, du pragmatisme transcendantal à l'éthique discursive).
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité (XVIIe-XIXe)]] (le terrain du *Diskurs der Moderne*).
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode| Contemporain]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] (démocratie délibérative, théorie du droit).

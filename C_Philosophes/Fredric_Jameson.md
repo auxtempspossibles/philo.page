@@ -61,7 +61,7 @@
 - **Continuité · [[C_Philosophes/Zygmunt_Bauman|Bauman]]** → deux diagnostics de la modernité tardive (liquide chez l'un, totalisante chez l'autre).
 - **Continuité · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]]** → la schizophrénie comme figure du sujet contemporain, relue à travers Lacan.
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme (courant)]].
 - **Discipline** → [[B_Disciplines/Esthetique/Esthetique|Esthétique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

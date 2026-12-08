@@ -75,7 +75,7 @@
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
 - **Concepts** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Methode/Methode|Méthode]] · [[E_Concepts/Progres/Progres|Progrès]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 

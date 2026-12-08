@@ -62,7 +62,7 @@
 - **Fides quaerens intellectum** → [[E_Concepts/Fides_quaerens_intellectum/Fides_quaerens_intellectum|Fides quaerens intellectum]].
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
 

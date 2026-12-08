@@ -37,7 +37,7 @@
 - **Patronage · [[C_Philosophes/Jean_Moreas|Moréas]]** → le *Manifeste du symbolisme* (Figaro, 18 sept. 1886) est signé par Moréas mais placé sous l'autorité de Mallarmé, tenu pour sa figure centrale.
 - **Influence · [[C_Philosophes/Arthur_Rimbaud|Rimbaud]]** → Mallarmé soutient et publie Rimbaud ; influence réciproque profonde.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme (courant)]]
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]]

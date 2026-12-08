@@ -64,7 +64,7 @@
 - **Continuité · [[C_Philosophes/Hume|Hume]]** → la religion comme produit de la peur et de la projection — l'illusion freudienne prolonge l'analyse naturaliste.
 - **Influence · [[C_Philosophes/Judith_Butler|Judith Butler]]** → Freud (via Lacan) : le refoulement, la mélancolie, le sujet divisé structurent la théorie de l'assujettissement.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] (naît en 1856) et [[06_Xxe_Siecle/periode|XXe siècle]] (œuvre 1900–1939).
 - **Œuvre** → [[D_Oeuvres/L_Avenir_d_une_illusion_Freud/L_Avenir_d_une_illusion_Freud|L'Avenir d'une illusion]] (la religion comme illusion, critique naturaliste du religieux).
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique (anti-)]]

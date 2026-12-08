@@ -86,7 +86,7 @@
 - **Continuité · [[C_Philosophes/Erasme|Érasme]]** → hérite du programme philologique et de l'humanisme chrétien (*philosophia Christi*).
 - **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → l'introspection des *Essais* et l'ascension du Ventoux prolongent le *Secretum* et la lettre IV, 1 (Montaigne, de son côté, file « Pétrarque » en modèle d'introspection).
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]

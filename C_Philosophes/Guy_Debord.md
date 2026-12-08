@@ -56,7 +56,7 @@
 - **Continuité · [[C_Philosophes/Jean_Baudrillard|Baudrillard]]** → la consommation comme système de signes et de spectacle : Baudrillard part de la problématique debordienne puis la radicalise (le simulacre remplace même le spectacle) ; débat sur le moment exact de la déréalisation.
 - **Continuité · [[C_Philosophes/Hegel|Hegel]]** → le spectacle comme « inversion concrète de la vie » : l'Esprit hégélien devient image capitalisée ; la dialectique du spectacle est une **dialectique du réifiement**, au sens de Lukács (pas encore de fiche dédiée).
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]] (héritage critique).
 - **Œuvre** → [[D_Oeuvres/La_Societe_du_spectacle_Debord/La_Societe_du_spectacle_Debord|La Société du spectacle]] (1967).

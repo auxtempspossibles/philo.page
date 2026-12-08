@@ -82,13 +82,6 @@ Sommaire de l'édition (pagination de l'édition de 1957, conservée dans la 2e 
 
 - **Auteur · [[C_Philosophes/Noam_Chomsky|Noam Chomsky]]** → le linguiste théoricien, son parcours, la controversy sur la Lingua Franca des années 1990 et la "*n*-th*" controverse qui a suivi.
 
-## Hubs
-
-- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] (livre publié en 1957).
-- **Courant** → [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
-- **Discipline** → [[B_Disciplines/Logique/Logique|Logique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]].
-- **Concept** → [[E_Concepts/Langage/Langage|Langage]] · [[E_Concepts/Idee_innee/Idee_innee|Idée innée]] · [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]] · [[E_Concepts/Verite/Verite|Vérité]].
-
 ## Notes de lecture
 
 - ⚠️ **Ne pas confondre la 1re et la 2e édition** : le livre de 1957 a été fortement remanié dans les éditions suivantes (1957, 1958, 1966…), et l'édition de 2002 n'est **pas** le texte de 1957 : c'est le texte original **avec** l'introduction de Lightfoot. La pagination des chapitres est celle de 1957, mais la mise en page et la préface de l'édition de 2002 ne sont pas d'origine.
@@ -109,7 +102,8 @@ Sommaire de l'édition (pagination de l'édition de 1957, conservée dans la 2e 
 
 - Auteur : [[C_Philosophes/Noam_Chomsky|Noam Chomsky]]
 - Période : [[06_Xxe_Siecle/periode|XXe siècle]]
-- Courant : [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage]]
+- Courant : [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]]
+- Disciplines : [[B_Disciplines/Logique/Logique|Logique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
 - Concepts : [[E_Concepts/Langage/Langage|Langage]] · [[E_Concepts/Idee_innee/Idee_innee|Idée innée]] · [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]] · [[E_Concepts/Verite/Verite|Vérité]]
 
 ---

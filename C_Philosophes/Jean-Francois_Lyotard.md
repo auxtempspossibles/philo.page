@@ -65,7 +65,7 @@
 - Lire *Le Différend* avec l'objection d'Habermas à l'esprit : la controverse est le meilleur accès à l'argumentation de Lyotard.
 - Retenir que « postmoderne » n'est pas une date mais une position critique : elle se rouvre à chaque fois qu'un discours prétend trancher seul.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 
 ## Concepts associés

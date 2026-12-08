@@ -97,7 +97,7 @@
 - **Citation · [[C_Philosophes/John_Dewey|Dewey]]** → la note 1 de la page 19 de *The Road to Serfdom* cite Dewey, « Liberty and Social Control » (*The Social Frontier*, novembre 1935, p. 41) : « the demand for liberty is demand for power ». Dewey est la charnière que Hayek refuse, et qu'il cite précisément pour cela.
 - **Non fichés · Adam Smith, Mises, Popper, Nozick, Polanyi, Isaiah Berlin, Tocqueville, Burke, Dicey** → figures centrales de la pensée hayekienne, absentes du coffre ; Mises et Dicey sont les deux absences les plus coûteuses (le mentor et la source de la règle de droit).
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (la filiation Victorianne que Hayek prolonge).
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (la sociologie de la connaissance).

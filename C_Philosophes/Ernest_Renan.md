@@ -74,7 +74,7 @@
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → lecteur admiratif puis critique (le « dilettantisme » parisien).
 - **Opposition · [[C_Philosophes/Charles_Renouvier|Renouvier]]** → morale indépendante et république morale contre aristocratie de l'esprit.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] (spiritualiste) · libéralisme.
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (méthode historique) · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

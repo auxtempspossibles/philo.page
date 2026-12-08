@@ -77,7 +77,7 @@
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → le socialisme est une cible centrale ; il reconnaît que Marx a « fidèlement diagnostiqué l'étiologie de la maladie », mais juge que son remède tue le malade (*Escolios*, t. II, p. 231).
 - **Influence · [[C_Philosophes/John_Stuart_Mill|Mill]]** → admiration pour le libéralisme des origines et pour la défense de la liberté individuelle, non pour la démocratie de masse.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → traditionalisme conservateur et réactionnisme (pas de fiche de courant dédiée dans le vault à ce jour).
 

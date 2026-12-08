@@ -94,7 +94,7 @@
 - **Continuité · [[C_Philosophes/Leibniz|Leibniz]]** → comparaison des minimums et des monades ; le SEP renvoie à des sources communes plutôt qu'à une filation directe.
 - **Continuité · [[C_Philosophes/Hegel|Hegel]]** → réception explicite dans les *Leçons sur l'histoire de la philosophie*, qui lisent Bruno comme une préfiguration de l'idéalisme.
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme renaissant]].
 - **Courant** → [[03_Renaissance/Science/Science|Science de la Renaissance]].

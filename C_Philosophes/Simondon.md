@@ -53,7 +53,7 @@
 - **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** → contre la lecture de la technique comme « arraisonnement » et aliénation métaphysique : Simondon refuse l'opposition culture/technique et demande une **culture générale des objets techniques**.
 - **Opposition · [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]]** → il refuse de réduire la machine à un servo-mécanisme à corriger : genèse, concrétisation et milieu associé contre la commande ([[D_Oeuvres/Cybernetics_Wiener/Cybernetics_Wiener|Cybernetics]] de Wiener).
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]] (postérité : IA, écologie, STS).
 - **Courant** → la philosophie de la technique (pas de fiche de courant ; cf. `PLAN.md` §5/K1).
 - **Discipline** → [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] (retour de Merleau-Ponty à faire dans sa fiche : « Simondon »).

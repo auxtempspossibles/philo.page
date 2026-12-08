@@ -95,7 +95,7 @@
 - **Filiation · [[A_Grege_Traditions/Indienne/Siddhartha_Gautama|Siddhartha Gautama]]** → le Bouddha comme modèle du « nouvel homme » ; ses commentaires de l'*Isha Upanishad* (*I am That*) ; Chryssides le décrit comme « principalement un enseignant bouddhiste ».
 - **Influence · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** → disciple à l'ashram de Pune de 1978 à 1980, il le qualifie de « Wittgenstein des religions » : c'est l'ambiguïté assumée de l'enseignement osho qui nourrit sa lecture de la religion.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]] (le mouvement) · [[A_Grege_Traditions/Indienne/periode|Tradition indienne]].
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
 

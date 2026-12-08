@@ -70,7 +70,7 @@
 - **Philosophie politique moderne** — La distinction pouvoir spirituel / pouvoir temporel et la limitation de la souveraineté papale annoncent le constitutionalisme, la souveraineté populaire et la séparation Église / État. Hobbes et Locke héritent indirectement de ce débat.
 - **Philosophie analytique** — La focalisation sur le langage, la logique formelle et le rejet des pseudo-problèmes métaphysiques rapproche Ockham de Frege, Russell, Wittgenstein et Quine. Le « rasoir » reste une devise courante en épistémologie et en philosophie de la science.
 
-## Hubs
+## Voir aussi
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]

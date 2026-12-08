@@ -62,7 +62,7 @@
 - **Opposition · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel traversé puis critiqué.
 - **Filiation · Kropotkine** → l'héritier (anarcho-communisme, entraide).
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → anarchisme (collectiviste) · socialisme libertaire.
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] (liberté et solidarité).

@@ -88,7 +88,7 @@ Les *Lettres persanes* restent le premier grand **essai satirique** des Lumière
 - **Continuité · Madison, Hamilton, Jay** → *Federalist Papers* (1787-1788) citent et discutent Montesquieu
 - **Continuité · Constant** → héritier du libéralisme constitutionnel
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]]

@@ -65,7 +65,7 @@
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → Newton rejette les tourbillons et la physique déductive cartésienne, au profit d'une méthode expérimentale et mathématique.
 - **Continuité · [[D_Oeuvres/Discorsi_Galilee/Discorsi_Galilee|Discorsi]]** (Galilée, 1638) → la cinématique de la chute et du projectile, dont les *Principia* généralisent les lois.
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]] · [[05_XIXe_Siecle/periode|XIXe siècle]] (postérité)
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]] (méthode) · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]] (mathématisation, en un sens large)
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

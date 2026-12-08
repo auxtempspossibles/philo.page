@@ -85,7 +85,7 @@
 - **Filiation · Joseph de Maistre** → jansénisme politique (non fiché).
 - **Période** → [[04_Modernite/periode|Modernité]]
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Courant** → [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]

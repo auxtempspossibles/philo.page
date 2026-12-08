@@ -81,7 +81,7 @@
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique (non-violence, reconnaissance)]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit (sujet, identité)]] · [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].
 - **Concepts** → [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Langage/Langage|Langage]].
 
-## Hubs
+## Voir aussi
 - **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
 - **Concepts** → [[E_Concepts/Performativite/Performativite|Performativité]] · [[E_Concepts/Intersectionnalite/Intersectionnalite|Intersectionnalité]] · [[E_Concepts/Heteronormativite/Heteronormativite|Hétéronormativité]] · [[E_Concepts/Nature/Nature|Nature]] (les « natures » fixées critiquées).
 - **Altérité** → [[E_Concepts/Alterite/Alterite|Altérité]] — l 'identité comme effet de la norme, et l 'irrecevabilité de l 'autre.

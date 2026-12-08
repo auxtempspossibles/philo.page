@@ -62,7 +62,7 @@
 - **Continuité · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]** → sortie de la modernité et éclatement des récits, mais issue religieuse et non tragique.
 - **Opposition · [[C_Philosophes/Fredric_Jameson|Jameson]]** → deux lectures opposées de la postmodernité : affaiblissement libérateur contre logique d'un capital total.
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] (herméneutique).
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].

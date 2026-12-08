@@ -106,7 +106,7 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → au consensus communicationnel, Žižek oppose l'antagonisme et le Réel ; il reprend néanmoins la notion habermasienne de systèmes « médiatisés ».
 - **Continuité · [[C_Philosophes/Judith_Butler|Judith Butler]]** → ils ont dialogué dans *Contingency, Hegemony, Universality* (2000) sur l'universalité, le sujet et la politique ; désaccord sur le statut du corps et de la norme.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]].
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

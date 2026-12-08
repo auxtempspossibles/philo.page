@@ -86,7 +86,7 @@
 - **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → le marxisme russe (Lénine, Plékhanov) reconnaît la critique de l'État et du capital, mais dénonce une sortie religieuse et utopique de l'histoire.
 - **Continuité · Gandhi** → le lecteur décisif du *Royaume de Dieu est en vous* : la non-violence devient méthode politique de masse, et la correspondance de 1909-1910 scelle la filiation.
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → christianisme radical · anarchisme chrétien · non-violence (pas de fiche dédiée).
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]].

@@ -37,7 +37,7 @@ Pour Lacan, le sujet n'est pas la cause du langage : il est son **effet**. La cu
 - **Thèses limites** : « La femme n'existe pas » et les formules de la sexuation (séminaire *Encore*, 1972-1973) ont nourri les lectures féministes — autant reprises (Butler) que rejetées.
 - **Postérité** : concepts lacaniens (signifiant-maître, objet *a*, jouissance) importés en philosophie, théorie du cinéma, critique culturelle, théorie du genre — souvent au prix d'un hermétisme revendiqué.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (courant)]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] (Husserl, critiqué).

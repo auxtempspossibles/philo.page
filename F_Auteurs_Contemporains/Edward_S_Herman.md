@@ -82,11 +82,6 @@
 
 - **Co-auteur · [[C_Philosophes/Noam_Chomsky|Noam Chomsky]]** → quarante ans de collaboration ; le livre de 1988 est écrit principalement par Herman, et Chomsky a exigé que son nom passe en tête de titre.
 
-## Hubs
-
-- **Période** → [[07_Contemporain/periode|XXIe siècle]].
-- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
-
 ## Concepts associés
 
 - **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir exercé par la structure de propriété et de financement, sans intention de manœuvre.
@@ -114,6 +109,7 @@
 
 - Auteur · co-auteur : [[C_Philosophes/Noam_Chomsky|Noam Chomsky]]
 - Période : [[07_Contemporain/periode|XXIe siècle]]
+- Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - Concepts : [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] · [[E_Concepts/Post-verite/Post-verite|Post-vérité]] · [[E_Concepts/Metarecit/Metarecit|Métarécit]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]]
 
 ---

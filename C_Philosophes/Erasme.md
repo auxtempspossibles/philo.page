@@ -83,7 +83,7 @@
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]].
 - **Langage** → [[E_Concepts/Langage/Langage|Langage]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 

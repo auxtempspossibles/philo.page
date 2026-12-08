@@ -92,7 +92,7 @@
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** → admiration initiale (*L'Étranger*, *Le Mythe de Sisyphe* commentés par Sartre en 1942-1947), puis rupture définitive en 1952 après la polémique des *Temps modernes* sur *L'Homme révolté* : communisme, violence révolutionnaire, liberté sans limites.
 - **Période · [[06_Xxe_Siecle/periode|XXe siècle]]** → fiche de contexte : existentialisme, phénoménologie, philosophie analytique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]

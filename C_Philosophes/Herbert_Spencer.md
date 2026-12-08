@@ -77,7 +77,7 @@
 - **Comparaison · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]** (1875-1894) → l'évolutionnisme transposé à l'histoire : les deux auteurs comparent les sociétés à des organismes, mais Spencer généralise tandis que Taine instrumente l'explication par les documents.
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → mépris réciproque (Nietzsche raille l'« anglomanie » et l'utilitarisme).
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · évolutionnisme · libéralisme classique.
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (sociologie naissante).

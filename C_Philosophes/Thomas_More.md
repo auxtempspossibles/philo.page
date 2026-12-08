@@ -99,7 +99,7 @@
 - **Concept** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]].
 - **Concept** → [[E_Concepts/Bien/Bien|Bien]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]]
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]

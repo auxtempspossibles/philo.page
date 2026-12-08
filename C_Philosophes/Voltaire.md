@@ -90,7 +90,7 @@
 - **Continuité · [[C_Philosophes/Nietzsche|Friedrich Nietzsche]]** → [[C_Philosophes/Nietzsche|Nietzsche]] admire l'énergie, l'anti-christianisme et le « gai savoir » de Voltaire, mais le trouve encore prisonnier de la morale et de la Raison — il veut les dépasser.
 - **Continuité · [[C_Philosophes/Taine|Hippolyte Taine]]** → Historien positiviste qui réhabilite Voltaire comme modèle d'érudition historique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité — Lumières, Encyclopédie, Révolution]]
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]]
 - **Concept central** → [[E_Concepts/Tolerance/Tolerance|Tolérance]]

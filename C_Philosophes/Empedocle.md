@@ -67,7 +67,7 @@
 - **Filiation (lointaine) · [[C_Philosophes/Thales|Thalès]]** → la question de l'*archè* reste : mais l'unité milésienne a éclaté en quatre, et le principe n'est plus une matière mais un **dosage**.
 - **Zénon d'Élée** *(fiche à créer)* → l'Éléatisme strict, que le pluralisme d'Empédocle rend inutile : l'école se survit en arguments, pendant que la physique prend un autre chemin.
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/periode|Antiquité]] — section I (Pré-socratiques : tableau « l'un et le multiple », ligne du **pluralisme**).
 - **À venir en concepts** : `E_Concepts/Éléments` / `E_Concepts/Amour_et_Discorde` n'existent pas encore ; la physique d'Empédocle n'a pas de fiche concept, et le rapprochement avec l'écologie ([[C_Philosophes/Timothy_Morton|Morton]] et les éthiques animales) reste à écrire.
 - **Fiches sœurs** de la période : [[C_Philosophes/Thales|Thalès]], [[C_Philosophes/Heraclite|Héraclite]], [[C_Philosophes/Parmenide|Parménide]] — les quatre pôles du débat ionien-italique.

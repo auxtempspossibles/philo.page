@@ -69,7 +69,7 @@
 - **Zénon d'Élée** *(fiche à créer)* → l'arme apologétique : les paradoxes tiennent le devenir en échec (la flèche, Achille) ; l'Éléatisme devient une **école**.
 - **Reprise · [[C_Philosophes/Giordano_Bruno|Giordano Bruno]]** → Bruno lit le « un » parménidien comme l'« uno, infinito, immobile » et signale l'**incertitude** de son intention (« riferita da non assai fidel relatore ») : voir [[D_Oeuvres/Giordano_Bruno/Giordano_Bruno|*Dialoghi metafisici*]] (*De la causa* V, p. 254, et sa note 2).
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/periode|Antiquité]] — section I (Pré-socratiques : l'être contre le devenir).
 - **Discipline** → [[B_Disciplines/Ontologie/Ontologie|Ontologie]] — l'être un, immobile et éternel : la première ontologie de l'Occident.
 - **Concepts** → [[E_Concepts/Arche/Arche|Archè]] · [[E_Concepts/Apeiron/Apeiron|Apeiron]] — contre l'illimité d'Anaximandre : l'être est **borné** (*peras*), achevé, et la génération qui ferait naître l'être du non-être est impensable.

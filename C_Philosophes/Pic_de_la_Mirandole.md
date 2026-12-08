@@ -57,14 +57,14 @@
 - **Continuité · Luther** → Pic a précédé l'insistance sur la liberté de conscience (Pic est mort avant Luther).
 - **Continuité · [[C_Philosophes/Galilee|Galilée]], [[C_Philosophes/Giordano_Bruno|Bruno]]** → la critique de l'astrologie prépare la science moderne et le pluralisme cosmique.
 
-### Hubs et concepts
+### Voir aussi et concepts
 - **Période** → [[03_Renaissance/periode|Renaissance]].
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]].
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]].
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 

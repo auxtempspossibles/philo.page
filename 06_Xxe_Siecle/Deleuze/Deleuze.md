@@ -23,7 +23,7 @@ Deleuze refuse de placer la vérité ou le sens dans un monde « au-delà » (Di
 - **Sociétés de contrôle** : « Post-scriptum sur les sociétés de contrôle » (1990) décrit des dispositifs *modulants* (mot de passe, évaluation continue) qui succèdent aux moules disciplinaires — concept devenu central pour penser la surveillance numérique.
 - **Postérité** : le vocabulaire deleuzien (rhizome, déterritorialisation, agencement, devenir) irrigue les études culturelles, la géographie critique, les arts et les sciences sociales, parfois au prix d'un usage flottant.
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage (courant)]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].

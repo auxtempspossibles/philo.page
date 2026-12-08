@@ -63,7 +63,7 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → la controverse sur le « parc humain » : amélioration génétique et dignité de l'espèce.
 - **Filiation · [[C_Philosophes/Osho|Osho]]** → disciple à l'ashram de Pune de 1978 à 1980, il le qualifie de « Wittgenstein des religions » : l'ambiguïté assumée de l'enseignement osho nourrit sa lecture de la religion.
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme (courant)]].
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (espace, immunité) · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]].

@@ -66,7 +66,7 @@
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → il reprend le doute pour fonder une certitude absolue, à l'exact opposé de la suspension pyrrhonienne.
 - **Continuité · [[C_Philosophes/Hume|Hume]]** → scepticisme mitigé : le doute est réel mais la nature et l'habitude le surmontent.
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]].
 - **Courant** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité]] (contexte) · scepticisme pyrrhonien.
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] (critiquée).

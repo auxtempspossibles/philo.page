@@ -86,7 +86,7 @@
 - **Reprise · Derrida** → Débute en lisant Husserl *via* Sartre (mémoire sur *Le Problème de la genèse dans la philosophie de Husserl*, 1954). Sartre devient ensuite l'adversaire structuraliste à dépasser.
 - **Reprise · [[C_Philosophes/Fiodor_Dostoievski|Dostoïevski]]** → « Si Dieu n'existe pas, tout est permis » : formule que Sartre cite (d'Ivan Karamazov) au début de *L'Existentialisme est un humanisme* (1946, p. 26). Référence pivot du débat moderne sur la morale sans fondement théologique.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]]
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]]

@@ -71,7 +71,7 @@
 - **Opposition · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) — section I : Peirce reproche à Descartes de s'en être remis au témoignage de sa conscience sans jamais distinguer une idée qui paraît claire d'une idée qui est réellement telle ; la clarté cartésienne doit rendre compte de l'épreuve de la définition abstraite.
 - **Postérité · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — Malebranche hérite du dualisme et de la physique mécaniste, mais refuse aux corps toute efficace propre : ce que Descartes nomme force n'est qu'une occasion, Dieu seul étant cause véritable (livre VI, 2e partie, ch. III).
 
-## Hubs
+## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Œuvre centrale** → [[D_Oeuvres/Meditations_Descartes/Meditations_Descartes|Méditations métaphysiques]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

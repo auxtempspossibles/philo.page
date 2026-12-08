@@ -105,7 +105,7 @@
 - **Continuité · Proclus** → héritier et critique de Plotin ; il radicalise la systématisation et la question de l'âme.
 - **Influence · [[C_Philosophes/Marsile_Ficin|Marsile Ficin]]** → traduction latine de 1492 et commentaire qui fixent la réception renaissante.
 
-## Hubs
+## Voir aussi
 - **Période et courant** → [[01_Antiquite/Neoplatonisme/periode|Antiquité tardive — Néoplatonisme]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Auteur** → [[A_Grege_Traditions/Indienne/Shankara|Shankara (Adi Shankaracharya)]]
@@ -117,7 +117,7 @@
 - **Mystère** → [[E_Concepts/Mystere/Mystere|Mystère]]
 - **Theorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Theorie des Formes]]
 
-## Hubs thématiques
+## Voir aussi thématiques
 - **Période :** [[01_Antiquite/Neoplatonisme/periode|Antiquité tardive — Néoplatonisme]]
 - **Courant :** [[01_Antiquite/Neoplatonisme/periode|Néoplatonisme]]
 - **Discipline :** [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

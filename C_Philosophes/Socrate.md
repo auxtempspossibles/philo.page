@@ -123,7 +123,7 @@ Socrate n'a rien écrit. Nous le connaissons par quatre témoins principaux, cha
 - **Concept · [[E_Concepts/Authenticite/Authenticite|Authenticité]]** — l'unité de la pensée et de la vie.
 - **Concept · [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon]]** — l'homme comme animal politique : l'Agora comme lieu de la philosophie.
 
-## Hubs
+## Voir aussi
 - **Période** → [[01_Antiquite/Socrate_Platon_Aristote/periode|Antiquité — Socrate, Platon, Aristote]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]

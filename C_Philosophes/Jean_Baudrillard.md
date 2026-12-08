@@ -64,7 +64,7 @@
 - **Opposition · [[C_Philosophes/Fredric_Jameson|Jameson]]** → décrire le simulacre contre le critiquer : le débat sur les conséquences politiques de la postmodernité.
 - **Continuité · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]]** → le jeu des signes, les surfaces et la simulation comme philosophie de l'événement (avec des désaccords sur le désir et la production).
 
-## Hubs
+## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]].
 - **Œuvre** → [[D_Oeuvres/Simulacres_Simulation_Baudrillard/Simulacres_Simulation_Baudrillard|Simulacres et Simulation]].

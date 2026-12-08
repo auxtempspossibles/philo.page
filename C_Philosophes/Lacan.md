@@ -57,7 +57,7 @@
 - **Opposition · [[C_Philosophes/Foucault|Foucault]]** → deux analyses du sujet et du pouvoir : Lacan reste dans le champ freudien, Foucault historicise les disciplines et les discours.
 - **Continuité · [[C_Philosophes/Judith_Butler|Judith Butler]]** → la performativité du genre hérite de la théorie lacanienne du symbolique, en la retournant contre son normativisme.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
 - **Courant** → [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du langage]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] (proximité, non appartenance)
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Litterature/Litterature|Littérature]]

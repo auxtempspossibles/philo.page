@@ -40,7 +40,7 @@
 - **Laozi / Daoisme** → Opposition fondamentale : Confucius prône l'action et l'ordre social ; Laozi prône le wuwei (non-agir) et la spontanéité.
 - **Machiavel** → Comparaison fréquente : les deux pensent la politique en termes réalistes, mais avec des finalités opposées (vertu vs efficacité).
 
-## Hubs
+## Voir aussi
 
 - **Tradition** → [[A_Grege_Traditions/Chinoise/periode|Tradition chinoise]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

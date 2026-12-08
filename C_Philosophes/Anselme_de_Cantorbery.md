@@ -93,7 +93,7 @@ L'anselmisme est l'un des courants les plus durables de la philosophie occidenta
 - **Cinquième Méditation** → [[D_Oeuvres/Cinquieme_Meditation_Descartes/Cinquieme_Meditation_Descartes|Cinquième Méditation]] — l'argument ontologique que Descartes reprend et déplace, de la notion d'être parfait à l'idée de Dieu.
 - **Métaphysique / Théologie naturelle** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]].
 
-## Hubs
+## Voir aussi
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]]
 - **Courant** → [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

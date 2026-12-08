@@ -70,7 +70,7 @@
 - **Opposition · Hume** → le bundle of perceptions contre l'effort voulu : le moi humien se
   dissout, le moi biranien se constitue par l'action.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français (courant)]] — le point de départ du mouvement.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].

@@ -88,7 +88,7 @@ L'augustinisme est l'un des courants les plus durables de l'histoire intellectue
 - **Œuvre** → [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Les Confessions]]
 - **Concept** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
 
-## Hubs
+## Voir aussi
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]]
 - **Œuvre centrale** → [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Les Confessions]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]

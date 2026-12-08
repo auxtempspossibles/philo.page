@@ -50,7 +50,7 @@ Il a été l'un des plus puissants souverains de son temps et, simultanément, l
 - **Influence · [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]]** → la doctrine du Portique comme device de gouvernement chez un empereur qui gouverne.
 - **Opposition · [[C_Philosophes/Epicure|Épicure]]** → l'ataraxie par la fuite (Épicure) contre l'ataraxie par l'action (Marc Aurèle).
 
-## Hubs
+## Voir aussi
 
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]] · [[01_Antiquite/periode|Antiquité]].
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/periode|stoïcisme]] (la branche impériale).

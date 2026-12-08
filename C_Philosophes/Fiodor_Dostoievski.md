@@ -116,7 +116,7 @@ Toutes les citations sont collationnées mot à mot sur la traduction d'Henri Mo
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Nietzsche lit Dostoïevski en 1887 et y reconnaît un psychologiste de premier ordre, mais oppose l'affirmation de la vie à la compassion chrétienne.
 - **Continuité · [[C_Philosophes/Freud|Freud]]** → la psychologie de l'inconscient, explorée par la littérature avant la théorie ; Freud y consacre un essai en 1928 (« Dostoïevski et le parricide »).
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] (§X, christianisme russe).
 - **Courant** → philosophie religieuse russe · réalisme psychologique · précurseur de l'existentialisme (pas de fiche de courant dédiée dans le vault).
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Ethique/Ethique|Éthique]]

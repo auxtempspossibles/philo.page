@@ -70,7 +70,7 @@
 - **Continuité · F. H. Bradley, B. Bosanquet** → les héritiers directs de l'idéalisme britannique.
 - **Continuité · Isaiah Berlin** → *Deux conceptions de la liberté* (1958) fait de Green un des pères de la « liberté positive ».
 
-## Hubs
+## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme]] (britannique) · *New Liberalism*.
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].

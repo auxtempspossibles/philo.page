@@ -73,7 +73,7 @@
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] — le bien au-delà de l'être : la bonté du face-à-face excède l'ontologie et la totalité.
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — la conscience de soi se constitue sous l'interpellation de l'Autrui : la responsabilité précède la conscience.
 
-## Hubs
+## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[A_Grege_Traditions/Hebraique/periode|Tradition Hébraïque]].
 - **Courant** → [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]].

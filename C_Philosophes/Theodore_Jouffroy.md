@@ -85,7 +85,7 @@
   psychologie introspective comme impossible (« l'œil ne se voit pas »), exactement le
   terrain où Jouffroy place tout.
 
-## Hubs
+## Voir aussi
 - **Courant** → [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français (courant)]] — l'aile psychologique.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]] (droit naturel).
