@@ -36,7 +36,15 @@ Chaque PR est vérifiée automatiquement par `.github/workflows/quality.yml` sur
   - [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) (penseur)
   - [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md) (œuvre)
   - [`E_Concepts/_TEMPLATE.md`](./E_Concepts/_TEMPLATE.md) (concept)
-- **Sources obligatoires** : une section `## Sources` avec au moins **2 URLs HTTPS** valides (testées en HTTP en CI), dont **≥ 1 source de référence autoritaire** (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn, BnF, Wikidata, DOI, PhilPapers). **Wikipedia seule ne suffit pas.**
+- **Sources obligatoires (format canonique)** : une section `## Sources` avec au moins **2 URLs HTTPS** valides (testées en HTTP en CI), dont **≥ 1 source de référence autoritaire** (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn, BnF, Wikidata, DOI, PhilPapers). **Wikipedia seule ne suffit pas.** Pour l'affichage en cartes et boutons d'action sur `philo.page`, suivre le format canonique (type en tête, lien au plus près de la citation, note en fin de ligne) :
+  ```markdown
+  ## Sources
+  - **Source primaire collationnée** — [Auteur, *Titre*, édition](https://...) — folios/pages collationnés
+  - **Source primaire** — [Auteur, *Titre* (édition / archive)](https://...) — texte ou fac-similé consulté
+  - **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Entrée](https://plato.stanford.edu/entries/...) — notice doctrinale et bibliographie
+  - **Étude** — [Auteur, « Titre », revue/éditeur](https://...) — point vérifié
+  - **Édition imprimée** — Auteur, *Titre*, trad. X, Éditeur, année — référence papier complémentaire
+  ```
 - **Maillage minimal** : au moins **3 liens internes** `[[...]]` dont **≥ 1 hub** (période, discipline, concept ou tradition).
 - **Écriture propre pour le lecteur public** : toujours donner un libellé humain aux liens (`[[C_Philosophes/Platon|Platon]]`, jamais `[../C_Philosophes/Platon.md]`) et ne jamais ajouter de notes de cuisine interne du coffre (« pas de duplication », « vivent dans `C_Philosophes/` », checklists `## À compléter`). Les dossiers préfixés (`C_Philosophes/`, `01_Antiquite/`, etc.) restent internes à Obsidian/GitHub ; [philo.page](https://philo.page) génère automatiquement des URLs propres (`/penseurs/platon/`, `/oeuvres/…`, `/concepts/…`, `/periodes/…`).
 - **Discipline des citations** : chaque bloc `>` porte un locus précis (`Bekker`, `Stephanus`, `livre/chapitre/§/p./fr.`) ou un statut explicite (`attesté`, `collationné`, `attribué`, `paraphrase`).
@@ -62,6 +70,7 @@ Chaque PR est vérifiée automatiquement par `.github/workflows/quality.yml` sur
    - **Ne touchez pas** à `PLAN.md` (pour éviter les conflits de merge).
 4. **Lancer la porte de qualité complète en local** :
    ```bash
+   python3 scripts/source_check.py <fiche-modifiee>       # vérifie le contenu des URLs de sources primaires
    python3 scripts/quality_gate.py
    python3 scripts/quality_gate.py --changed --check-urls
    ```

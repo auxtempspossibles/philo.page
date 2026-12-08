@@ -36,7 +36,7 @@ body:
         - [ ] Dossier et fichier ASCII conforme à `D_Oeuvres/<Titre_Court>_<Auteur>/<Titre_Court>_<Auteur>.md`
         - [ ] Ligne `Auteur : [[C_Philosophes/...|...]]` présente en tête
         - [ ] Liens retour bidirectionnels ajoutés dans la fiche auteur et les fiches penseurs citées
-        - [ ] `## Sources` avec ≥ 2 URLs HTTPS dont ≥ 1 autoritaire ; citations avec locus/statut (ou collationnées dans `.collation/`)
+        - [ ] `## Sources` au format canonique (`- **Type** — [Auteur, *Titre*, édition](https://...) — note`) avec ≥ 2 URLs HTTPS dont ≥ 1 autoritaire ; citations avec locus/statut (ou collationnées dans `.collation/`)
         - [ ] `INDEX.md` régénéré par `python3 scripts/build_index.py`
-        - [ ] `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
+        - [ ] `python3 scripts/source_check.py <fiche>` + `python3 scripts/quality_gate.py --changed --check-urls` → **PORTE OUVERTE**
         - [ ] PR liée avec `Closes #<numéro>` (sans modifier `PLAN.md`)
