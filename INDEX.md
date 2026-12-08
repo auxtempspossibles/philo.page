@@ -171,7 +171,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
 - [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
 - [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris (16e arrondissement) — confirmation croisée Britannica et SEP (le vault disait
-- [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
+- [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris.
 - [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Wien (Autriche-Hongrie), dans l'une des plus riches familles industrielles et cultu
 - [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
 
@@ -456,7 +456,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (ville libre du Saint-Empire, aujourd'hui Gdańsk, Pologne)
 - [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
-- [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris
+- [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris.
 - [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
