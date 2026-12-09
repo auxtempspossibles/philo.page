@@ -87,6 +87,7 @@ Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|Existentialisme]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ## Concepts associés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — distinction entre amour préférentiel (*Elskov*) et amour du prochain (*Kjerlighed*) dans *Les Œuvres de l'amour* (1847).
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — le vertige de la liberté, la conscience des possibles.
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]] — la lecture existentielle d'Augustin : le passage de la foi à l'entendement comme « saut ».
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — le désespoir et le temps perdu ; le saut comme réponse.

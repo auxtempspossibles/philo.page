@@ -95,6 +95,7 @@ L'augustinisme est l'un des courants les plus durables de l'histoire intellectue
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
 
 ## Concepts associés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — *caritas* contre *cupiditas*, *frui*/*uti* et *ordo amoris* (*De doctrina christiana*, *La Cité de Dieu*).
 - **Augustinisme** → [[E_Concepts/Augustinisme/Augustinisme|Augustinisme]]
 - **Réalisme des universaux** → [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|Réalisme des universaux]] — les idées divines comme archétypes de la création.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]

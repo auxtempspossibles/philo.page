@@ -102,6 +102,7 @@
 - **Discipline** → [[B_Disciplines/Existentialisme/Existentialisme|L'existentialisme]]
 
 ## Concepts associés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — « Métaphysique de l'amour » (ruse du génie de l'espèce) contre *agapè* identifiée à la compassion (*Mitleid*).
 - **Volonté de vivre** — force aveugle et insatiable animant tous les êtres, du minéral à l'humain.
 - **Pessimisme** — la souffrance est constitutive de l'existence ; la vie oscille du pendule entre douleur et ennui.
 - **Compassion (*Mitleid*)** — fondement effectif de toute morale : identification spontanée avec l'autre.

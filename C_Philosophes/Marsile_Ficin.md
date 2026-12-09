@@ -106,6 +106,7 @@
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Substance (ousia)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]]
 - **Méthode (exégèse)** → [[E_Concepts/Methode/Methode|Méthode]]
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — *De amore* (1469), *amor divinus* et genèse renaissante de l'« amour platonique ».
 - L'**amour** (« *platonicus amor* », *amor divinus*) et l'**immortalité de l'âme** n'ont pas de fiche dans ce vault : leurs contenus sont développés dans les idées clés 4 à 8.
 
 ## Notes personnelles

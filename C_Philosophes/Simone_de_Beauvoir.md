@@ -41,6 +41,7 @@
 - **XXe siècle** → [[06_Xxe_Siecle/periode|XXe siècle]]
 
 ## Concepts liés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — aliénation de « l'amoureuse » contre amour authentique dans la réciprocité des libertés (*Le Deuxième Sexe*).
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]]
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]]
