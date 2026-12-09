@@ -113,6 +113,7 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 - **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — l'impératif catégorique comme tentative de donner à l'action une forme universalisable et la difficulté d'appliquer la règle générale au cas singulier.
+- **Compassion** → [[E_Concepts/Compassion/Compassion|Compassion]] — la sympathie et la compassion, sentiments pathologiques sans valeur morale propre (*Fondement de la métaphysique des mœurs*).
 - **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — jugement de goût désintéressé, universalité sans concept et finalité sans fin.
 - **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — deuxième analogie de l'expérience contre le scepticisme humien.
 - **Espace** → [[E_Concepts/Espace/Espace|Espace]] — forme *a priori* du sens externe.

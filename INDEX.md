@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 99 œuvres et 107 concepts.
+> 11 disciplines, 154 fiches de penseur, 99 œuvres et 108 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 99 |
-| Concepts (`E_Concepts/`) | 107 |
+| Concepts (`E_Concepts/`) | 108 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 99 œuvres |
-| `E_Concepts/` | 107 concepts |
+| `E_Concepts/` | 108 concepts |
 
 ## Les sept périodes
 
@@ -600,7 +600,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-107 fiches de concepts, classées alphabétiquement.
+108 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -619,6 +619,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Bienveillance/Bienveillance|Bienveillance (concept)]] — La bienveillance (benevolentia, de bene velle : vouloir le bien …) est la disposition à
 - [[E_Concepts/Causalite/Causalite|La Causalité (concept)]] — La causalité est le principe selon lequel tout effet a une cause. Mais ce principe est-il universel ? Hume met
 - [[E_Concepts/Communs/Communs|Les communs (concept)]] — La distinction est technique et décisive : un bien public est non rival et non excluif (la
+- [[E_Concepts/Compassion/Compassion|Compassion (concept)]] — La compassion vient du latin compassio, de cum (avec) et patī (souffrir) :
 - [[E_Concepts/Connaissance/Connaissance|La connaissance (concept)]] — La connaissance est le rapport entre un sujet cognitif et un objet connu. Elle se décline en plusieurs formes 
 - [[E_Concepts/Conscience/Conscience|La Conscience (concept)]] — La conscience est ce par quoi quelque chose apparaît …à quelqu'un. Mais qu'est-ce que cet apparaître …? Pour D
 - [[E_Concepts/Correspondance/Correspondance|Correspondance (concept)]] — Il est des rapports secrets entre le ciel et la terre, entre… Baudelaire postule une unité profonde du monde o
