@@ -28,7 +28,7 @@
 6. **Le dualisme substance-pensante / substance étendue** — La pensée (*res cogitans*) et l'étendue (*res extensa*) sont deux substances radicalement distinctes. Le corps est une machine divise en parties, l'âme est indivisible et immatérielle. Interaction via la glande pinéale (*Meditations*, VI ; *Passions de l'Âme*, § 30-34).
 7. **Le mécanisme de la nature** — Le monde matériel est une machine régie par des lois mécaniques (matière + mouvement). Les phénomènes naturels s'expliquent sans causes finales ni formes substantielles — programme de la physique moderne.
 8. **Laroscience de l'union substantielle** — Malgré le dualisme, l'âme et le corps forment dans l'homme une unité substantielle (*unio*. Les passions, sensations et mouvements volontaires témoignent de cette union (*Passions de l'Âme*, § 1-3).
-9. **Les passions de l'âme** — Les passions sont des perceptions ou émotions causées par le mouvement des « esprits animaux ». Leur fonction morale : il faut les maîtriser par la raison et la volonté, non les réprimer (*Passions de l'Âme*, § 48, AT XI, 351).
+9. **Les passions de l'âme** — Les passions sont des perceptions ou émotions causées par le mouvement des « esprits animaux ». Leur fonction morale : il faut les maîtriser par la raison et la volonté, non les réprimer (*Passions de l'Âme*, art. 27 et 45-48, AT XI, 350 et 363-367).
 10. **La morale provisoire** — En attendant la métaphysique, Descartes adopte trois maximes provisoires : obéir aux lois et coutumes, être ferme dans ses résolutions, et reconnaître que « nos pensées » sont la seule chose entièrement en notre pouvoir (*Discours*, III, AT VI, 22-25).
 11. **La mathesis universalis** — Les *Règles* visent une science unique fondée sur l'ordre et la mesure : les mathématiques comme modèle de toute connaissance rigoureuse (*Règles*, I-IV).
 12. **L'argument ontologique** — Dans les *Meditations*, Descartes modernise et défend l'argument de saint Anselme : l'idée d'un être parfait enveloppe nécessairement l'existence, car l'existence est une perfection (*Meditations*, V).
@@ -53,7 +53,7 @@
 > « Je pris garde que, pendant que je voulais ainsi penser que tout était faux, il fallait nécessairement que moi, qui le pensais, fusse quelque chose ; et remarquant que cette vérité : *je pense, donc je suis*, était si ferme et si assurée, que toutes les plus extravagantes suppositions des sceptiques n’étaient pas capables de l’ébranler… » — *Discours de la méthode*, IVe partie, AT VI, 32 (**Statut : attesté**).
 > « …la lecture de tous les bons livres est comme une conversation avec les plus honnêtes gens des siècles passés, qui en ont été les auteurs, et même une conversation étudiée en laquelle ils ne nous découvrent que les meilleures de leurs pensées… » — *Discours de la méthode*, Ire partie, AT VI, 5 (**Statut : attesté**).
 > « …il n’y a rien qui soit entièrement en notre pouvoir que nos pensées… » — *Discours de la méthode*, IIIe partie, AT VI, 25 (**Statut : attesté**).
-> « Il n’y a point d’âme si faible qu’elle ne puisse, étant bien conduite, acquérir un pouvoir absolu sur ses passions. » — *Les Passions de l’âme*, art. 50, AT XI, 369 (**Statut : attesté**).
+> « Il n’y a point d’âme si faible qu’elle ne puisse, étant bien conduite, acquérir un pouvoir absolu sur ses passions. » — *Les Passions de l’âme*, art. 50 (titre de l'article), AT XI, 369 (**Statut : attesté**).
 
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** — la vérité habite au-dedans de l'âme ; le cogito prolonge la quête augustinienne de la certitude intérieure.
@@ -71,7 +71,8 @@
 - **Postérité · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — Malebranche hérite du dualisme et de la physique mécaniste, mais refuse aux corps toute efficace propre : ce que Descartes nomme force n'est qu'une occasion, Dieu seul étant cause véritable (livre VI, 2e partie, ch. III).
 
 ## Sources
-- **Source primaire** — [René Descartes, *Discours de la méthode* (édition de 1637, fac-similé et transcription)](https://fr.wikisource.org/wiki/Livre:Descartes_-_Discours_de_la_m%C3%A9thode%2C_%C3%A9d._1637.djvu) — édition originale consultée pour le texte et contrôle des références AT VI.
+- **Source primaire** — [René Descartes, *Discours de la méthode*, éd. Adam et Tannery (texte de 1637)](https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode/%C3%89dition_Adam_et_Tannery) — texte intégral consulté pour les citations et le contrôle des références AT VI.
+- **Source primaire** — [René Descartes, *Discours de la méthode*, édition de 1637 (fac-similé)](https://fr.wikisource.org/wiki/Livre:Descartes_-_Discours_de_la_m%C3%A9thode%2C_%C3%A9d._1637.djvu) — images du fac-similé consultées ; la transcription Wikisource de ce livre est partielle.
 - **Source primaire** — [René Descartes, *Les Passions de l’âme*, première partie](https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie) — édition numérisée consultée pour la distinction entre les articles 48 et 50.
 - **Encyclopédie** — [Stanford Encyclopedia of Philosophy — “René Descartes”](https://plato.stanford.edu/entries/descartes/) — synthèse académique et bibliographie de référence.
 - **Étude** — [Internet Encyclopedia of Philosophy — “René Descartes: The Mind-Body Distinction”](https://iep.utm.edu/descartes/) — analyse académique de la distinction et de l’union de l’âme et du corps.
@@ -111,4 +112,4 @@
 *Créée le : 2026-07-25*
 *Enrichie le : 2026-09-20*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
-*Fact-check : 2026-12-08 — vérifié : citations du *Discours de la méthode* (AT VI, Ire, IIIe et IVe parties) sur le texte Wikisource ; citation des *Passions de l’âme* corrigée au § 50 (AT XI, 369) ; reste à vérifier : autres dates, attributions et affirmations biographiques/doctrinales.*
+*Fact-check : 2026-12-08 — vérifié : citations du *Discours de la méthode* (AT VI, Ire, IIIe et IVe parties) sur le texte de l’édition Adam et Tannery de Wikisource ; citation des *Passions de l’âme* corrigée au § 50 (AT XI, 369) ; reste à vérifier : autres dates, attributions et affirmations biographiques/doctrinales.*
