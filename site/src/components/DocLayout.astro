@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getVault } from '../lib/vault';
+import { buildBreadcrumbJsonLd } from '../lib/seo';
 
 export type DocPageKey = 'doc-orienter' | 'doc-signes' | 'doc-fiches' | 'doc-outils';
 
@@ -48,9 +49,22 @@ const pagerByKey: Record<
 };
 
 const pager = pagerByKey[pageKey];
+const currentTab = tabs.find((t) => t.key === pageKey);
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+  breadcrumbLabel && currentTab
+    ? [
+        { name: 'Accueil', url: '/' },
+        { name: 'Documentation', url: '/documentation/' },
+        { name: breadcrumbLabel, url: currentTab.href },
+      ]
+    : [
+        { name: 'Accueil', url: '/' },
+        { name: 'Documentation', url: '/documentation/' },
+      ]
+);
 ---
 
-<BaseLayout title={title} description={description} activeNav={pageKey}>
+<BaseLayout title={title} description={description} activeNav={pageKey} jsonLd={breadcrumbJsonLd}>
   <div class="container doc-shell">
     <nav class="breadcrumb" aria-label="Fil d'Ariane">
       <a href="/">Accueil</a>

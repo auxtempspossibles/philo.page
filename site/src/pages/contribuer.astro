@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { GITHUB_REPO_URL, getVault } from '../lib/vault';
+import { buildBreadcrumbJsonLd } from '../lib/seo';
 
 const vault = getVault();
 
@@ -112,12 +113,18 @@ Ne pousse JAMAIS directement sur main de auxtempspossibles/philo.page. Procède 
    (Ou via le bouton « Compare & pull request » sur GitHub.)
 
 7. Vérifier que le workflow GitHub Actions (quality.yml) passe au vert sur la PR.`;
+const contribuerBreadcrumb = buildBreadcrumbJsonLd([
+  { name: 'Accueil', url: '/' },
+  { name: 'Documentation', url: '/documentation/' },
+  { name: 'Contribuer', url: '/contribuer/' },
+]);
 ---
 
 <BaseLayout
   title="Contribuer"
   description="Proposer une correction, suggérer un philosophe ou enrichir philo.page — simplement sans coder ou avec un agent IA."
   activeNav="contribuer"
+  jsonLd={contribuerBreadcrumb}
 >
   <div class="container contrib-page">
     <nav class="breadcrumb" aria-label="Fil d'Ariane">

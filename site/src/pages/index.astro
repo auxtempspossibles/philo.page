@@ -3,8 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SunflowerIntro from '../components/SunflowerIntro.astro';
 import OnboardingTour from '../components/OnboardingTour.astro';
 import { CATEGORIES, CATEGORY_BY_KEY, getVault } from '../lib/vault';
+import { buildWebsiteJsonLd } from '../lib/seo';
 
 const vault = getVault();
+const homeDescription = `Encyclopédie philosophique ouverte, sourcée et reliée : ${vault.stats.totalEntries} fiches de penseurs, œuvres collationnées, concepts, périodes et traditions du monde.`;
+const homeJsonLd = buildWebsiteJsonLd(homeDescription);
 
 // Featured entries: collated works + richest philosophers
 const featured = [
@@ -53,7 +56,13 @@ const parcours = [
 ];
 ---
 
-<BaseLayout title="Encyclopédie philosophique" hasIntro={true}>
+<BaseLayout
+  title="philo.page — Encyclopédie philosophique ouverte, sourcée et reliée"
+  description={homeDescription}
+  exactTitle={true}
+  hasIntro={true}
+  jsonLd={homeJsonLd}
+>
   <SunflowerIntro
     totalEntries={vault.stats.totalEntries}
     totalLinks={vault.stats.totalLinks}

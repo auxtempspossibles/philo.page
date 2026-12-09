@@ -1,0 +1,149 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORIES } from '../lib/vault';
+---
+
+<BaseLayout
+  title="Page introuvable (404)"
+  description="Cette page n’existe pas ou a été déplacée sur philo.page."
+  noindex={true}
+>
+  <div class="container not-found-page">
+    <p class="not-found-code" aria-hidden="true">404</p>
+    <h1>Page introuvable</h1>
+    <p class="not-found-lead">
+      La fiche ou l’adresse demandée n’existe pas, ou a été renommée dans le corpus.
+      Vous pouvez revenir à l’accueil ou lancer une recherche directe.
+    </p>
+
+    <div class="not-found-actions">
+      <a class="not-found-btn primary" href="/">Retour à l’accueil</a>
+      <button type="button" class="not-found-btn" id="not-found-search">
+        Rechercher dans le corpus
+      </button>
+    </div>
+
+    <div class="not-found-cats">
+      <h2>Explorer par porte d’entrée</h2>
+      <div class="not-found-links">
+        {CATEGORIES.map((cat) => (
+          <a class="not-found-pill" href={`/categorie/${cat.key}/`}>
+            <span class="cat-dot" style={`background: ${cat.accent}; margin-top: 0;`} aria-hidden="true"></span>
+            <span>{cat.label}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .not-found-page {
+      max-width: 720px;
+      padding: 4rem 1.25rem 5rem;
+      text-align: center;
+    }
+
+    .not-found-code {
+      font-family: var(--font-serif);
+      font-size: clamp(3.2rem, 8vw, 5rem);
+      line-height: 1;
+      margin: 0 0 0.5rem;
+      color: var(--accent);
+      opacity: 0.85;
+    }
+
+    .not-found-page h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+      margin: 0 0 0.75rem;
+    }
+
+    .not-found-lead {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      line-height: 1.6;
+      margin: 0 auto 1.75rem;
+      max-width: 540px;
+    }
+
+    .not-found-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .not-found-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.65rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.94rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .not-found-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .not-found-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .not-found-cats h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin: 0 0 1rem;
+    }
+
+    .not-found-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem;
+    }
+
+    .not-found-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+
+    .not-found-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+  </style>
+
+  <script is:inline>
+    (function () {
+      const btn = document.getElementById('not-found-search');
+      btn?.addEventListener('click', () => {
+        if (typeof window.__openPhiloSearch === 'function') {
+          window.__openPhiloSearch('');
+        }
+      });
+    })();
+  </script>
+</BaseLayout>
