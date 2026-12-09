@@ -118,6 +118,7 @@
 - **Auteur** → [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]
 
 ## Concepts associés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — la *philia* d'utilité, de plaisir et de vertu (*Éthique à Nicomaque*, VIII–IX).
 - **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — l'*eunoia* de l'*Éthique à Nicomaque* IX, 5.
 - **Substance (ousia)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]]
 - **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]]

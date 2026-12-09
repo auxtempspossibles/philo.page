@@ -100,6 +100,7 @@
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 
 ## Concepts associés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — *érōs* comme intermédiaire (*daimōn*) et échelle de Diotime vers le Beau (*Le Banquet*, *Phèdre*).
 - **Théorie des Formes** → [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]]
 - **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]]
 - **Néant** → [[E_Concepts/Neant/Neant|Néant]] — le non-être relatif du *Sophiste* : l'Autre, non le pur rien.

@@ -87,6 +87,7 @@ Spinoza est le **pivot de la philosophie moderne** : pour Hegel, on ne peut phil
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]
 
 ## Concepts associés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — joie accompagnée de l'idée d'une cause extérieure (*Éthique*, III, Déf. aff. VI) et *amor Dei intellectualis* (V, prop. 32–36).
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]]
 - **Joie** → [[E_Concepts/Joie/Joie|Joie]] — la *laetitia* comme passage à une plus grande perfection, la *tristitia* comme diminution de la puissance d'agir (III, définitions des affections).

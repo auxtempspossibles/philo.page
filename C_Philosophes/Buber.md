@@ -48,6 +48,7 @@
 - **Continuité · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]** → le « monde » comme espace de la relation et de la pluralité ; tous deux refusent de subordonner la politique à une essence unique de l'être humain.
 
 ## Concepts associés
+- **Amour** → [[E_Concepts/Amour/Amour|Amour]] — l'amour comme relation responsable entre Je et Tu dans l'« entre » (*Je et Tu*, 1923).
 - **Altérité / Autrui** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]] — la valeur de l'autre ne se fonde pas sur une définition de l'homme mais sur la relation de Tu.
 - **Dialogue et langage** → [[E_Concepts/Langage/Langage|Langage]] — le parler comme lieu de la rencontre, non comme signe.
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité n'est pas objectivation : la relation de Tu précède l'attitude de connaissance.

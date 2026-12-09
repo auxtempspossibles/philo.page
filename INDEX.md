@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 99 œuvres et 108 concepts.
+> 11 disciplines, 154 fiches de penseur, 99 œuvres et 109 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 99 |
-| Concepts (`E_Concepts/`) | 108 |
+| Concepts (`E_Concepts/`) | 109 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 99 œuvres |
-| `E_Concepts/` | 108 concepts |
+| `E_Concepts/` | 109 concepts |
 
 ## Les sept périodes
 
@@ -600,11 +600,12 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-108 fiches de concepts, classées alphabétiquement.
+109 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
 - [[E_Concepts/Alterite/Alterite|L'Altérité (concept)]] — L'altérité est la radicalité de l'autre : le fait qu'il ne soit pas un objet de ma
+- [[E_Concepts/Amour/Amour|Amour (concept)]] — L'amour (du latin amor) désigne en français un champ sémantique si vaste qu'il recouvre des phénomènes philoso
 - [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle (concept)]] — L'inquiétude existentielle est presque toujours nommée. Elle prend la forme d'un objet précis : la mort à crai
 - [[E_Concepts/Angoissee/Angoissee|L'angoisse (concept)]] — L'angoisse (angst, angoisse) naît lorsque ce devant quoi j'étais en sécurité se révèle
 - [[E_Concepts/Anthropocene/Anthropocene|L'anthropocène (concept)]] — La proposition de l'anthropocène n'est pas une description mais une délimitation : elle
