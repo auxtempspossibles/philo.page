@@ -81,6 +81,7 @@
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Litterature/Litterature|Littérature]] (le jugement esthétique, la *Poétique* d'Aristote en vis-à-vis).
 
 ## Concepts associés
+- **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — *Wohlwollen* et *Wohltun* dans la Doctrine de la vertu.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Raison** → [[E_Concepts/Raison/Raison|Raison]] (liaison avec les concepts fichtéens/kantiens : [[E_Concepts/Idee_innee/Idee_innee|Idée innée]], [[E_Concepts/Theorie_des_Formes/Theorie_des_Formes|Théorie des Formes]])
 - **Téléologie** → [[E_Concepts/Teleologie/Teleologie|Téléologie]] (jugement réfléchissant, finalité sans but)

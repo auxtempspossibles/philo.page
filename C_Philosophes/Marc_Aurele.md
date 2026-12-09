@@ -59,6 +59,7 @@ Il a été l'un des plus puissants souverains de son temps et, simultanément, l
 
 ## Concepts associés
 
+- **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — la bienveillance envers la communauté rationnelle humaine.
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — l'agitation et l'insatisfaction ; le présent comme seul bien.
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — l'inquiétude antique, tenue ici comme une gymnastique de l'âme.
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — le présent comme seule possession.

@@ -118,6 +118,7 @@
 - **Auteur** → [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]
 
 ## Concepts associés
+- **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — l'*eunoia* de l'*Éthique à Nicomaque* IX, 5.
 - **Substance (ousia)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]]
 - **Les quatre causes** → [[E_Concepts/Les_quatre_causes/Les_quatre_causes|Les quatre causes]]
 - **Moteur immobile** → [[E_Concepts/Moteur_immobile/Moteur_immobile|Moteur immobile]]

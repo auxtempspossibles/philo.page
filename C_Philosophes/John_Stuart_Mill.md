@@ -131,6 +131,7 @@
 
 ## Concepts associés
 
+- **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — l'impartialité du spectateur bienveillant dans l'utilitarisme.
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — harm principle, individualité, liberté d'expression.
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]] — défense de la liberté d'expression (ch. 2 de *On Liberty*).
 - **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — le « despotisme de la coutume » et la tyrannie de la majorité (*De la liberté*, ch. 3).
