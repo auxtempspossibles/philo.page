@@ -50,11 +50,10 @@
 - **Il a influencé :** Spinoza, Leibniz, Malebranche (rationalisme) ; Pascal (opposition critique) ; Hume (le doute cartésien conduit au scepticisme empiriste) ; Kant (sujet transcendantal) ; Husserl, Sartre (phénoménologie) ; la philosophie analytique (question de l'ego).
 
 ## Citations marquantes
-> « Je pensais, donc j'étais, était si ferme et si assurée, que les plus extravagantes suppositions des sceptiques n'étaient pas capables de l'ébranler. » — *Discours de la méthode*, IVe partie, AT VI, 32.
-> « La lecture de tous les bons livres est comme une conversation avec les plus honnêtes gens des siècles passés, qui en ont été les auteurs, et même une conversation étudiée en laquelle ils ne nous découvrent que les meilleures de leurs pensées. » — *Discours de la méthode*, Ire partie, AT VI, 5.
-> « Il n'y a rien qui soit entièrement en notre pouvoir que nos pensées. » — *Discours de la méthode*, IIIe partie, AT VI, 25.
-> « Il n'y a point d'âme si faible qu'elle ne puisse, bien conduite, acquérir un pouvoir absolu sur ses passions. » — *Les Passions de l'Âme*, art. 48, AT XI, 351.
-> *(non vérifié)* « Se donner à soi-même sa propre règle de conduite, c'est être maître de soi. » — attribution incertaine.
+> « Je pris garde que, pendant que je voulais ainsi penser que tout était faux, il fallait nécessairement que moi, qui le pensais, fusse quelque chose ; et remarquant que cette vérité : *je pense, donc je suis*, était si ferme et si assurée, que toutes les plus extravagantes suppositions des sceptiques n’étaient pas capables de l’ébranler… » — *Discours de la méthode*, IVe partie, AT VI, 32 (**Statut : attesté**).
+> « …la lecture de tous les bons livres est comme une conversation avec les plus honnêtes gens des siècles passés, qui en ont été les auteurs, et même une conversation étudiée en laquelle ils ne nous découvrent que les meilleures de leurs pensées… » — *Discours de la méthode*, Ire partie, AT VI, 5 (**Statut : attesté**).
+> « …il n’y a rien qui soit entièrement en notre pouvoir que nos pensées… » — *Discours de la méthode*, IIIe partie, AT VI, 25 (**Statut : attesté**).
+> « Il n’y a point d’âme si faible qu’elle ne puisse, étant bien conduite, acquérir un pouvoir absolu sur ses passions. » — *Les Passions de l’âme*, art. 50, AT XI, 369 (**Statut : attesté**).
 
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** — la vérité habite au-dedans de l'âme ; le cogito prolonge la quête augustinienne de la certitude intérieure.
@@ -70,6 +69,12 @@
 - **Opposition · [[C_Philosophes/Pyrrhon|Pyrrhon]]** — Descartes affronte le scepticisme pyrrhonien et le dépasse par le cogito : le doute radical conduit paradoxalement à une certitude absolue.
 - **Opposition · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) — section I : Peirce reproche à Descartes de s'en être remis au témoignage de sa conscience sans jamais distinguer une idée qui paraît claire d'une idée qui est réellement telle ; la clarté cartésienne doit rendre compte de l'épreuve de la définition abstraite.
 - **Postérité · [[D_Oeuvres/Recherche_de_la_verite_Malebranche/Recherche_de_la_verite_Malebranche|De la recherche de la vérité]]** (Malebranche, 1674-1675) — Malebranche hérite du dualisme et de la physique mécaniste, mais refuse aux corps toute efficace propre : ce que Descartes nomme force n'est qu'une occasion, Dieu seul étant cause véritable (livre VI, 2e partie, ch. III).
+
+## Sources
+- **Source primaire** — [René Descartes, *Discours de la méthode* (édition de 1637, fac-similé et transcription)](https://fr.wikisource.org/wiki/Livre:Descartes_-_Discours_de_la_m%C3%A9thode%2C_%C3%A9d._1637.djvu) — édition originale consultée pour le texte et contrôle des références AT VI.
+- **Source primaire** — [René Descartes, *Les Passions de l’âme*, première partie](https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie) — édition numérisée consultée pour la distinction entre les articles 48 et 50.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — “René Descartes”](https://plato.stanford.edu/entries/descartes/) — synthèse académique et bibliographie de référence.
+- **Étude** — [Internet Encyclopedia of Philosophy — “René Descartes: The Mind-Body Distinction”](https://iep.utm.edu/descartes/) — analyse académique de la distinction et de l’union de l’âme et du corps.
 
 ## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
@@ -106,4 +111,4 @@
 *Créée le : 2026-07-25*
 *Enrichie le : 2026-09-20*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
-*Fact-check : 2026-09-20 — vérifié : citations 1-4 (AT VI, AT XI confirmées sur sources primaires) ; citation 5 (« se donner à soi-même sa propre règle de conduite ») : attribution incertaine — marquer.*
+*Fact-check : 2026-12-08 — vérifié : citations du *Discours de la méthode* (AT VI, Ire, IIIe et IVe parties) sur le texte Wikisource ; citation des *Passions de l’âme* corrigée au § 50 (AT XI, 369) ; reste à vérifier : autres dates, attributions et affirmations biographiques/doctrinales.*
