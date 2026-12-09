@@ -105,6 +105,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **la philosophie du climat, lue contre l 'avatar du temps présent** → [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji.md]].
 - **Nihilisme** → [[E_Concepts/Nihilisme/Nihilisme|Nihilisme]] — le diagnostic de la dévaluation des valeurs suprêmes, et la question de son dépassement par la transvaluation.
 - **Généalogie** → [[E_Concepts/Genealogie/Genealogie|Généalogie]] — la méthode de la *Généalogie de la morale* : reconstituer la provenance et la fonction des valeurs, non leur essence.
+- **Compassion** → [[E_Concepts/Compassion/Compassion|Compassion]] — la critique du *Mitleid* comme affection dépressive qui multiplie la souffrance (*L'Antéchrist*, § 7).
 - **Joie** → [[E_Concepts/Joie/Joie|Joie]] — l'*amor fati* du *Gai Savoir* (§ 276) : la joie comme approbation de ce qui est.
 
 ## Notes personnelles

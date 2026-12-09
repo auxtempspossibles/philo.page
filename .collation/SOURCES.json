@@ -48,6 +48,11 @@
     ],
     "D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek.md": [
       ".collation/road_to_serfdom_1944.txt"
+    ],
+    "E_Concepts/Compassion/Compassion.md": [
+      ".collation/rousseau_discours_initegalite_part2.txt",
+      ".collation/schopenhauer_fondement_morale_burdeau_1879.txt",
+      ".collation/nietzsche_antechrist.txt"
     ]
   },
   "editions": {

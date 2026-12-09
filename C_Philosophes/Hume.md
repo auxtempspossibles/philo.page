@@ -95,6 +95,7 @@
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]]
+- **Compassion** → [[E_Concepts/Compassion/Compassion|Compassion]] — la sympathie comme mécanisme de communication des affections (*Traité*, II–III).
 - **Induction** — Problème de l'induction : aucun fondement rationnel à la généralisation inductive ; instinct naturel, non démonstration.
 - **La Causalité** → [[E_Concepts/Causalite/Causalite|La Causalité]]
 - **Le Déterminisme** → [[E_Concepts/Determinisme/Determinisme|Le Déterminisme]]

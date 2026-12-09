@@ -92,6 +92,7 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]]
 - **Alignement** → [[E_Concepts/Alignement/Alignement|Alignement]] — l'impératif catégorique comme tentative de donner à la morale une **forme** universalisable ; le débat sur l'alignement hérite de ce geste et de sa difficulté (une règle générale ne dit pas le cas singulier).
+- **Compassion** → [[E_Concepts/Compassion/Compassion|Compassion]] — la sympathie et la compassion, sentiments pathologiques sans valeur morale propre (*Fondement de la métaphysique des mœurs*).
 - **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — la *Critique de la faculté de juger* : jugement de goût, beauté sans concept, finalité sans but.
 - **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — la causalité comme catégorie de l'entendement.
 - **Espace** → [[E_Concepts/Espace/Espace|Espace]] — l'espace comme forme a priori de la sensibilité.

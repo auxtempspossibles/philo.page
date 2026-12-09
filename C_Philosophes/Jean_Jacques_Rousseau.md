@@ -107,6 +107,8 @@ Rousseau est **l'un des rares philosophes des Lumières à retourner la critique
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Ethique]]
 
+- **Concepts** → [[E_Concepts/Compassion/Compassion|Compassion]] — la *pitié naturelle* du deuxième Discours comme fondement pré-civil de la morale.
+
 ## Notes personnelles
 Rousseau est la figure des **Lumières qui se retourne contre les Lumières**. Il partage avec Voltaire et Diderot le combat contre l'intolérance, l'arbitraire, le dogme ; mais il accuse la **civilisation elle-même** d'être le mal. Cette tension le rend insaisissable : à la fois révolutionnaire et conservateur, individualiste et collectiviste, rationaliste et sentimental.
 

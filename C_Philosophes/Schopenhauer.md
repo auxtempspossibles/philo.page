@@ -105,6 +105,7 @@
 - **Volonté de vivre** — force aveugle et insatiable animant tous les êtres, du minéral à l'humain.
 - **Pessimisme** — la souffrance est constitutive de l'existence ; la vie oscille du pendule entre douleur et ennui.
 - **Compassion (*Mitleid*)** — fondement effectif de toute morale : identification spontanée avec l'autre.
+- **Compassion** → [[E_Concepts/Compassion/Compassion|Compassion]] — fiche de concept : le *Mitleid* comme fondement effectif de toute morale, contre le formalisme kantien.
 - **Ascétisme** — le renoncement comme négation de la volonté, libération finale (*nirvâna*).
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — « illusion subjective » (essai de 1839).
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — la raison subordonnée au vouloir, organe secondaire de la représentation.
