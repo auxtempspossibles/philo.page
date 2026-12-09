@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { CATEGORIES, CATEGORY_BY_KEY, getVault, type CategoryKey, type VaultEntry } from '../lib/vault';
+import { buildEntryJsonLd, extractFactCheckDate, formatMetaDescription } from '../lib/seo';
 
 export function getStaticPaths() {
   const vault = getVault();
@@ -68,6 +69,11 @@ const sourceLinkCount = entry.sources.reduce((n, source) => n + source.links.len
 const printSourceCount = entry.sources.filter((source) => source.links.length === 0).length;
 const plural = (n: number) => (n > 1 ? 's' : '');
 const collationFileName = (filePath: string) => filePath.split('/').pop()?.replace(/\.txt$/, '') ?? filePath;
+const metaDescription = formatMetaDescription(
+  entry.excerpt || `${entry.title} — ${catMeta.label} sur philo.page`
+);
+const modifiedTime = extractFactCheckDate(entry.factCheckNote);
+const entryJsonLd = redirectTo ? undefined : buildEntryJsonLd(entry, catMeta, vault);
 ---
 
 {redirectTo ? (
@@ -91,9 +97,13 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
 ) : (
 <BaseLayout
   title={entry.title}
-  description={entry.excerpt || `${entry.title} — ${catMeta.label} sur philo.page`}
+  description={metaDescription}
   activeNav={entry.category}
   canonical={`https://philo.page${entry.url}`}
+  ogType="article"
+  ogImageAlt={`${entry.title} — ${catMeta.label} sur philo.page`}
+  modifiedTime={modifiedTime}
+  jsonLd={entryJsonLd}
 >
   <div class="article-shell">
     <!-- Left Sidebar: Direct Connections List & Link to Full Graph -->

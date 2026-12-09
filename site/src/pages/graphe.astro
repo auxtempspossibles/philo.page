@@ -1,11 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { CATEGORIES } from '../lib/vault';
+import { CATEGORIES, getVault } from '../lib/vault';
+
+const vault = getVault();
+const graphDescription = `Cartographie interactive (Sigma.js + ForceAtlas2) des ${vault.stats.totalEntries} fiches et ${vault.stats.totalLinks.toLocaleString('fr-FR')} liens du corpus philosophique.`;
 ---
 
 <BaseLayout
   title="Graphe des connaissances"
-  description="Cartographie WebGL (Sigma.js + ForceAtlas2) des 425 fiches et 4 278 liens du corpus philosophique."
+  description={graphDescription}
   activeNav="graphe"
 >
   <div class="graph-workspace">

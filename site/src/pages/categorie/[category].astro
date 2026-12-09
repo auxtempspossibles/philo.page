@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { CATEGORIES, CATEGORY_BY_KEY, getVault, type CategoryKey } from '../../lib/vault';
+import { buildCollectionPageJsonLd } from '../../lib/seo';
 
 export function getStaticPaths() {
   return CATEGORIES.map((cat) => ({
@@ -17,9 +18,15 @@ const { categoryKey } = Astro.props;
 const vault = getVault();
 const catMeta = CATEGORY_BY_KEY[categoryKey];
 const entries = vault.byCategory[categoryKey];
+const collectionJsonLd = buildCollectionPageJsonLd(catMeta, entries);
 ---
 
-<BaseLayout title={catMeta.label} description={catMeta.description} activeNav={categoryKey}>
+<BaseLayout
+  title={catMeta.label}
+  description={catMeta.description}
+  activeNav={categoryKey}
+  jsonLd={collectionJsonLd}
+>
   <div class="container">
     <nav class="breadcrumb" aria-label="Fil d'Ariane">
       <a href="/">Accueil</a>
