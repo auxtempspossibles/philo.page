@@ -105,12 +105,29 @@ La CI (`.github/workflows/quality.yml`) exécute une **porte à deux étages** �
 ### Autres utilitaires
 | Script | Rôle |
 |---|---|
+| [`scripts/suggest_links.py`](./scripts/suggest_links.py) | Détection et application contrôlée des mentions non liées en prose (1ʳᵉ occurrence, `--diff`, `-i`, `--target`) |
 | [`scripts/coverage_report.py`](./scripts/coverage_report.py) | Couverture structurelle du graphe, orphelins, forces faibles |
 | [`scripts/coverage_authors.py`](./scripts/coverage_authors.py) | Couverture œuvre ↔ penseur au sens strict (auteur déclaré vs simple mention) |
 | [`scripts/rank_philosophes.py`](./scripts/rank_philosophes.py) | Classement des fiches courtes prioritaires à creuser |
 | [`scripts/source_check.py`](./scripts/source_check.py) | Vérification du contenu réel (`<title>`) des URLs de sources primaires (détecte les faux HTTP 200) |
 | [`scripts/ia_page.py`](./scripts/ia_page.py) | Extraction d'une page d'imprimé sur Internet Archive sans télécharger tout le volume |
 | [`scripts/empreinte.py`](./scripts/empreinte.py) | Calcul CLI du score d'empreinte philosophique sur 100 |
+
+### Maillage inline et rétro-maillage (`scripts/suggest_links.py`)
+
+Pour relier la première occurrence pertinente d'un penseur, d'une œuvre, d'une discipline ou d'un concept dans la prose courante (sans toucher aux citations, titres ni sources) :
+
+```bash
+python3 scripts/suggest_links.py                                   # synthèse globale du coffre
+python3 scripts/suggest_links.py C_Philosophes/Platon.md           # détail ligne par ligne
+python3 scripts/suggest_links.py C_Philosophes/Platon.md --diff    # prévisualisation (lecture seule)
+python3 scripts/suggest_links.py C_Philosophes/Platon.md -i        # validation interactive lien par lien
+python3 scripts/suggest_links.py C_Philosophes/Platon.md --apply   # application des liens sûrs
+python3 scripts/suggest_links.py --target C_Philosophes/Plotin.md --only-new  # rétro-maillage vers une cible
+python3 scripts/suggest_links.py --collisions                      # lister les homonymies écartées
+```
+
+Le script écarte automatiquement les liens `hub → penseur` dépourvus de retour (pour ne pas casser `verify_links.py --bidirectional`) et les éditions de **maillage inline pur** sur des fiches historiques sont exemptées du contrôle rétroactif `pr_check.py --changed`.
 
 ---
 

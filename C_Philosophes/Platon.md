@@ -3,7 +3,7 @@
 ## Biographie
 - **Naissance :** vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère).
 - **Décès :** vers 348/347 av. J.-C., Athènes.
-- **Contexte historique :** Athènes classique, guerre du Péloponnèse (431-404), chute de la démocratie, régime des Trente Tyrans, restauration démocratique, procès et mort de Socrate (399).
+- **Contexte historique :** Athènes classique, guerre du Péloponnèse (431-404), chute de la démocratie, régime des Trente Tyrans, restauration démocratique, procès et mort de [[C_Philosophes/Socrate|Socrate]] (399).
 - **Formation / Parcours :** D'abord poète, puis disciple de Socrate vers 407 av. J.-C. Élève de Cratyle (héraclitéen), d'Hermogène et d'Anaxagore ; influence pythagoricienne par ses voyages en Grande-Grèce (Archytas de Tarente).
 - **Voyages en Sicile :** Trois voyages auprès des tyrans Denys l'Ancien et Denys le Jeune, tentatives de former un « philosophe-roi » ; selon la tradition, vendu comme esclave à Égine à son retour, racheté par un ami.
 - **Fondation de l'Académie :** vers 387 av. J.-C., à Athènes, près du bois sacré d'Académos. Première institution d'enseignement philosophique organisée d'Occident ; y enseigne mathématiques, dialectique, astronomie, éthique et politique.
@@ -42,12 +42,12 @@
 
 ## Courant / École philosophique
 - **Platonisme** (fondé par Platon à l'Académie), première grande école philosophique d'Occident.
-- Rattaché à la philosophie grecque classique, avec Socrate et Aristote (le « triumvirat » athénien).
-- Influence majeure sur le néoplatonisme (Plotin, Proclus), la pensée chrétienne (Augustin, Pseudo-Denys), la Renaissance (Marsile Ficin) et la philosophie moderne (Descartes, Berkeley, Whitehead).
+- Rattaché à la philosophie grecque classique, avec Socrate et [[C_Philosophes/Aristote|Aristote]] (le « triumvirat » athénien).
+- Influence majeure sur le néoplatonisme ([[C_Philosophes/Plotin|Plotin]], Proclus), la pensée chrétienne ([[C_Philosophes/Augustin_d_Hippone|Augustin]], Pseudo-Denys), la Renaissance (Marsile Ficin) et la philosophie moderne ([[C_Philosophes/Descartes|Descartes]], [[C_Philosophes/George_Berkeley|Berkeley]], Whitehead).
 
 ## Influences
-- **A l'influence de :** Socrate (maître et modèle), Parménide (l'être/un et l'ontologie), Héraclite (devenu critique), Pythagore et ses disciples (âme immortelle, mathématiques), Anaxagore (le *Nous*).
-- **Il a influencé :** Aristote (son élève, critique de la séparation des Formes), Plotin et le néoplatonisme, Augustin d'Hippone, Descartes (dualisme et fondation de la science par la raison), Marsile Ficin, Nietzsche (qui le critique comme le grand ennemi de la vie).
+- **A l'influence de :** Socrate (maître et modèle), [[C_Philosophes/Parmenide|Parménide]] (l'être/un et l'[[B_Disciplines/Ontologie/Ontologie|ontologie]]), [[C_Philosophes/Heraclite|Héraclite]] (devenu critique), Pythagore et ses disciples (âme immortelle, mathématiques), Anaxagore (le *Nous*).
+- **Il a influencé :** Aristote (son élève, critique de la séparation des Formes), Plotin et le néoplatonisme, Augustin d'Hippone, Descartes (dualisme et fondation de la science par la raison), Marsile Ficin, [[C_Philosophes/Nietzsche|Nietzsche]] (qui le critique comme le grand ennemi de la vie).
 
 ## Citations marquantes
 > « Je sais que je ne sais rien. » — *Apologie de Socrate* (interprétation platonicienne)
@@ -129,7 +129,7 @@
 - Le fait que Platon ait écrit sous forme de **dialogues** (et non de traités) est en soi un choix philosophique : la vérité se construit par l'échange dialectique, non par le dogme.
 - La théorie des Formes pose le problème de la « participation » (*methexis*) : comment les choses sensibles participent-elles aux Formes ? Aristote critique cette séparation dans sa propre théorie de la substance.
 - Le mythe de la Caverne reste l'une des métaphores les plus puissantes de l'histoire de la philosophie — toujours pertinent pour parler d'illusion, d'idéologie, d'éducation et de responsabilité du philosophe.
-- La critique de l'écriture dans le *Phèdre* ne condamne pas la littérature en bloc, mais souligne la supériorité de l'oral vivant : seul le dialogue peut éprouver et rectifier la pensée.
+- La critique de l'écriture dans le *Phèdre* ne condamne pas la [[B_Disciplines/Litterature/Litterature|littérature]] en bloc, mais souligne la supériorité de l'oral vivant : seul le dialogue peut éprouver et rectifier la pensée.
 - La tripartition de l'âme, reprise par Aristote et le stoïcisme, continue de structurer les débats sur la raison, les passions et la volonté.
 
 ---

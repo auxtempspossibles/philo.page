@@ -21,12 +21,15 @@ ce script impose le standard complet sur toute fiche créée ou substantiellemen
 Exemption intelligente en mode `--changed` :
   Si une fiche existante (`M`) ne reçoit qu'un simple lien retour bidirectionnel (< 10 lignes
   ajoutées, uniquement des lignes de lien `[[...]]` sans prose ni citation), elle n'est pas
-  bloquée rétroactivement pour l'absence d'une section `## Sources`. La même exemption couvre
-  l'édition de titre / la suppression de liens : une fiche existante dont l'édition ne touche
-  que des titres (`#…`) et des lignes de wikilinks `[[...]]`, ajoutés comme supprimés
-  (suppression pure du bloc `## Hubs` comprise, < 10 lignes ajoutées), reste exemptée. Dès
-  qu'une ligne de prose, une citation (`>`), une URL ou une affirmation de collation est
-  ajoutée ou retirée, la fiche est contrôlée en entier. Toute fiche créée (`A`) ou
+  bloquée rétroactivement pour l'absence d'une section `## Sources`. La même exemption couvre :
+  - l'édition de titre / la suppression de liens (une fiche existante dont l'édition ne touche
+    que des titres `#…` et des lignes de wikilinks `[[...]]`, < 10 lignes ajoutées) ;
+  - le **maillage inline pur** (ex. via `scripts/suggest_links.py`) : chaque ligne modifiée
+    ne fait qu'envelopper des mots existants en wikilinks `[[cible|mot]]`, avec un texte
+    visible rigoureusement identique avant et après, sans toucher aux citations (`>`), URLs
+    ni mentions de collation.
+  Dès qu'une ligne de prose, une citation (`>`), une URL ou une affirmation de collation est
+  modifiée, ajoutée ou retirée, la fiche est contrôlée en entier. Toute fiche créée (`A`) ou
   substantiellement modifiée passe 100 % des contrôles.
 
 Usage :
@@ -476,6 +479,42 @@ def git_changed_files(base_ref):
     return results
 
 
+def _strip_wikilinks_to_text(line):
+    """Remplace chaque [[cible|libellé]] (ou [[cible\\|libellé]]) par son texte visible."""
+    def _repl(m):
+        inner = m.group(1)
+        parts = re.split(r"\\?\|", inner, maxsplit=1)
+        if len(parts) == 2:
+            return parts[1]
+        return parts[0].split("/")[-1]
+    return re.sub(r"\[\[([^\]]+)\]\]", _repl, line)
+
+
+def is_inline_linking_only_edit(added_lines, removed_lines):
+    """Vrai si le diff d'une fiche existante ne fait qu'envelopper du texte existant en wikilinks.
+
+    Garantit qu'aucun mot visible, aucune citation (`>`), aucune URL et aucune mention
+    de collation n'ont été ajoutés ou modifiés : seul le maillage interne change (et reste
+    contrôlé par l'étage 1 : liens valides, casse exacte, bidirectionnalité, profondeur).
+    """
+    if not added_lines or len(added_lines) != len(removed_lines):
+        return False
+    for old, new in zip(removed_lines, added_lines):
+        if old == new:
+            continue
+        if old.lstrip().startswith(">") or new.lstrip().startswith(">"):
+            return False
+        if URL_RE.search(old) or URL_RE.search(new):
+            return False
+        if COLLATION_CLAIM_RE.search(old) or COLLATION_CLAIM_RE.search(new):
+            return False
+        if len(WIKILINK_RE.findall(new)) <= len(WIKILINK_RE.findall(old)):
+            return False
+        if _strip_wikilinks_to_text(old) != _strip_wikilinks_to_text(new):
+            return False
+    return True
+
+
 def is_backlink_only_edit(added_lines, removed_lines=()):
     """Vrai si l'édition sur une fiche existante ne touche que des titres et des lignes de liens.
 
@@ -531,7 +570,7 @@ def main(argv):
         return 0
 
     for st, rel, added, removed in targets:
-        if st == "M" and is_backlink_only_edit(added, removed):
+        if st == "M" and (is_backlink_only_edit(added, removed) or is_inline_linking_only_edit(added, removed)):
             skipped_backlink += 1
             continue
         checked += 1
@@ -543,7 +582,7 @@ def main(argv):
     print("═" * 66)
     print("PORTE STRICTE CONTRIBUTION (PR / FICHES MODIFIÉES)")
     print("═" * 66)
-    print(f"Fiches contrôlées : {checked}  ·  Retours bidirectionnels seuls exemptés : {skipped_backlink}")
+    print(f"Fiches contrôlées : {checked}  ·  Retours / maillage seul exemptés : {skipped_backlink}")
     print(f"Erreurs : {len(erreurs)}  ·  Avertissements : {len(warnings)}")
 
     if erreurs:
