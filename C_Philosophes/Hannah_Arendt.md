@@ -71,6 +71,7 @@
 - **Postérité · [[C_Philosophes/Judith_Butler|Judith Butler]]** → la pluralité et la précarité de la vie sont reconduites dans une éthique de la non-violence et de la reconnaissance.
 
 ## Concepts associés
+- **Pardon** → [[E_Concepts/Pardon/Pardon|Pardon]] — la faculté de pardonner face à l'irréversibilité de l'action, en miroir de la promesse (*Condition de l'homme moderne*, ch. V, § 33).
 - **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir comme action concertée, contre la violence.
 - **Responsabilité** → [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] — la responsabilité personnelle face à la banalité du mal.
 - **Travail** → [[E_Concepts/Travail/Travail|Travail]] — la tripartition travail/œuvre/action, et la critique de la réduction de la politique à la production.

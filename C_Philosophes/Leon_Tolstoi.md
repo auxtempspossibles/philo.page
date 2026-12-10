@@ -92,6 +92,7 @@
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
 
 ## Concepts associés
+- **Pardon** → [[E_Concepts/Pardon/Pardon|Pardon]] — la non-résistance au mal et le pardon des ennemis (*Le Royaume de Dieu est en vous*, 1894).
 - **Mort** → [[E_Concepts/Mort/Mort|Mort]] — la mort comme vérité de la vie : *La Mort d'Ivan Ilitch* et la fable du puits dans *Confession*.
 - **Bien** → [[E_Concepts/Bien/Bien|Bien]] — le bien n'est pas une norme abstraite mais la loi d'amour vécue, contre la morale du devoir et de l'intérêt.
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — la justice humaine (tribunaux, bagne, propriété) comme institution de la violence ; *Résurrection* en est le réquisitoire.
