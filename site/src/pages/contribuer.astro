@@ -305,9 +305,11 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
                 rows="4"
                 required
                 minlength="10"
-                maxlength="4000"
+                maxlength="8000"
+                aria-describedby="simple-details-count"
                 placeholder="Décrivez simplement la correction, la citation ou l’idée à ajouter…"
               ></textarea>
+              <p class="field-hint" id="simple-details-count">0 / 8 000 caractères</p>
             </div>
 
             <div class="field-group field-full">
@@ -748,6 +750,7 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
       const simpleForm = document.getElementById('simple-contrib-form');
       const subjectInput = document.getElementById('simple-subject');
       const detailsInput = document.getElementById('simple-details');
+      const detailsCount = document.getElementById('simple-details-count');
       const sourceInput = document.getElementById('simple-source');
       const pseudoInput = document.getElementById('simple-pseudo');
       const websiteInput = document.getElementById('simple-website');
@@ -768,6 +771,15 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
       let originPageUrl = '';
       let turnstileToken = '';
       let turnstileWidgetId;
+
+      function updateDetailsCount() {
+        if (!detailsCount || !detailsInput) return;
+        const max = detailsInput.maxLength;
+        detailsCount.textContent = `${detailsInput.value.length.toLocaleString('fr-FR')} / ${max.toLocaleString('fr-FR')} caractères`;
+      }
+
+      detailsInput?.addEventListener('input', updateDetailsCount);
+      updateDetailsCount();
 
       const KIND_META = {
         erreur: {
@@ -942,6 +954,7 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
 
       resetBtn?.addEventListener('click', () => {
         simpleForm?.reset();
+        updateDetailsCount();
         selectKind('erreur');
         setOriginContext('', '');
         showStatus('', false);
@@ -1611,6 +1624,13 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
   .field-opt {
     font-weight: 400;
     color: var(--text-muted);
+  }
+
+  .field-hint {
+    margin: 0.1rem 0 0;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    text-align: right;
   }
 
   .field-group input,
