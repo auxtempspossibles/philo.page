@@ -15,7 +15,8 @@
  *   - TURNSTILE_SECRET_KEY         (secret Cloudflare Turnstile)
  */
 
-const MAX_BODY_BYTES = 16 * 1024;
+const MAX_BODY_BYTES = 32 * 1024;
+const MAX_DETAILS_CHARS = 8000;
 
 const KIND_MAP = {
   erreur: { prefix: 'Correction', label: 'Corriger une erreur' },
@@ -241,7 +242,7 @@ export function validatePayload(raw) {
     return { error: 'Veuillez indiquer la fiche ou le sujet concerné (2 caractères minimum).' };
   }
 
-  const details = cleanMultiLine(raw.details, 4000);
+  const details = cleanMultiLine(raw.details, MAX_DETAILS_CHARS);
   if (details.length < 10) {
     return { error: 'Veuillez décrire votre proposition (10 caractères minimum).' };
   }
