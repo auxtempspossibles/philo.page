@@ -35,6 +35,9 @@ interface Props {
 const { entry, redirectTo } = Astro.props;
 const vault = getVault();
 const catMeta = CATEGORY_BY_KEY[entry.category];
+const fullEntryUrl = new URL(entry.url, Astro.site ?? 'https://philo.page').toString();
+const reportErrorUrl = `/contribuer/?type=erreur&fiche=${encodeURIComponent(entry.title)}&url=${encodeURIComponent(fullEntryUrl)}`;
+const suggestSourceUrl = `/contribuer/?type=source&fiche=${encodeURIComponent(entry.title)}&url=${encodeURIComponent(fullEntryUrl)}`;
 
 // Group backlinks by category
 const backlinkGroups: Array<{ category: CategoryKey; label: string; items: VaultEntry[] }> = [];
@@ -191,14 +194,20 @@ const entryJsonLd = redirectTo ? undefined : buildEntryJsonLd(entry, catMeta, va
               ✓ {entry.verificationLabel}
             </a>
           )}
-          <a
-            class="github-edit"
-            href={entry.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Voir / proposer une correction sur GitHub ↗
-          </a>
+          <span class="article-actions">
+            <a class="article-report-link" href={reportErrorUrl}>
+              Signaler une erreur
+            </a>
+            <span class="article-actions-sep" aria-hidden="true">·</span>
+            <a
+              class="github-edit-link"
+              href={entry.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub ↗
+            </a>
+          </span>
         </div>
       </header>
 
@@ -332,16 +341,18 @@ const entryJsonLd = redirectTo ? undefined : buildEntryJsonLd(entry, catMeta, va
               <p class="sources-draft">Première ébauche : {entry.draftSourceNote}</p>
             )}
             <div class="sources-empty-actions">
+              <a class="source-cta" href={suggestSourceUrl}>
+                <span class="source-cta-label">Proposer une source (sans compte)</span>
+                <span class="source-cta-arrow" aria-hidden="true">→</span>
+              </a>
               <a
-                class="source-cta"
+                class="source-cta-secondary"
                 href={entry.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span class="source-cta-label">Ajouter des sources sur GitHub</span>
-                <span class="source-cta-arrow" aria-hidden="true">↗</span>
+                Modifier sur GitHub ↗
               </a>
-              <a class="source-cta-secondary" href="/contribuer/">Comment contribuer</a>
             </div>
           </div>
         )}

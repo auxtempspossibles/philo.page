@@ -1,0 +1,20 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "philo-page-contrib",
+  "main": "src/index.js",
+  "compatibility_date": "2025-11-01",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "contrib.philo.page",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "ALLOWED_ORIGINS": "https://philo.page,https://www.philo.page",
+    "TURNSTILE_HOSTNAMES": "philo.page,www.philo.page",
+    "TURNSTILE_ACTION": "contribuer",
+    "GITHUB_REPO": "auxtempspossibles/philo.page",
+    "ISSUE_LABEL": "proposition-lecteur"
+  }
+}

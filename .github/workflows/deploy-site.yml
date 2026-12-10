@@ -37,6 +37,9 @@ jobs:
         run: npm --prefix site ci
 
       - name: Générer le site statique
+        env:
+          PUBLIC_CONTRIB_ENDPOINT: ${{ vars.PUBLIC_CONTRIB_ENDPOINT }}
+          PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
         run: npm --prefix site run build
 
       - name: Préparer l'artefact GitHub Pages

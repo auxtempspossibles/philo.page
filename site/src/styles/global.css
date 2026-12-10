@@ -903,7 +903,8 @@ a.pill:hover {
   .article-mobile-drawer {
     display: block;
   }
-  .github-edit {
+  .github-edit,
+  .article-actions {
     margin-left: 0;
     flex-basis: 100%;
   }
@@ -1275,6 +1276,34 @@ a.pill:hover {
 .github-edit {
   margin-left: auto;
   font-weight: 500;
+}
+
+.article-actions {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 500;
+}
+
+.article-report-link {
+  color: var(--accent);
+}
+
+.article-report-link:hover {
+  text-decoration: underline;
+}
+
+.article-actions-sep {
+  color: var(--border-strong);
+}
+
+.github-edit-link {
+  color: var(--text-muted);
+}
+
+.github-edit-link:hover {
+  color: var(--text);
 }
 
 .article-chapeau {

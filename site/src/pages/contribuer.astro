@@ -3,6 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { GITHUB_REPO_URL, getVault } from '../lib/vault';
 import { buildBreadcrumbJsonLd } from '../lib/seo';
 
+const CONTRIB_ENDPOINT =
+  import.meta.env.PUBLIC_CONTRIB_ENDPOINT || 'https://contrib.philo.page/proposer';
+const TURNSTILE_SITE_KEY =
+  import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAGoXBBRk66sQlBUK';
+
 const vault = getVault();
 
 // Real entries that could use a helping hand (shortest thinker profiles)
@@ -231,13 +236,13 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
       <section class="composer-panel" id="suggestion-composer" aria-labelledby="composer-title">
         <div class="composer-head">
           <div class="contrib-eyebrow" style="margin-bottom: 0.45rem;">
-            <span class="contrib-badge">Sans coder</span>
-            <span class="contrib-meta">Message pré-rempli en 1 clic</span>
+            <span class="contrib-badge">Sans compte GitHub</span>
+            <span class="contrib-meta">Envoyé directement en 1 clic</span>
           </div>
           <h2 id="composer-title">Envoyer une proposition en 30 secondes</h2>
           <p class="composer-sub">
-            Remplissez ces quelques champs : le bouton ouvre un message déjà mis en forme sur
-            GitHub, qu’il vous suffit de valider.
+            Remplissez ces quelques champs : votre proposition est transmise directement à l’équipe
+            de relecture, sans créer de compte GitHub.
           </p>
         </div>
 
@@ -257,12 +262,24 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
             </label>
           </div>
 
+          <div id="simple-origin-banner" class="origin-banner" hidden>
+            <span>
+              Fiche pré-remplie : <strong id="simple-origin-label"></strong>
+            </span>
+            <button type="button" id="simple-origin-clear" class="origin-clear" aria-label="Effacer le pré-remplissage">
+              ×
+            </button>
+          </div>
+
           <div class="composer-grid">
             <div class="field-group">
               <label for="simple-subject">Fiche ou sujet concerné</label>
               <input
                 type="text"
                 id="simple-subject"
+                required
+                minlength="2"
+                maxlength="160"
                 placeholder="ex. Platon, Simone Weil, L’Éthique de Spinoza…"
                 autocomplete="off"
               />
@@ -275,6 +292,7 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
               <input
                 type="text"
                 id="simple-source"
+                maxlength="500"
                 placeholder="ex. https://plato.stanford.edu/… ou GF Flammarion, p. 42"
                 autocomplete="off"
               />
@@ -285,22 +303,79 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
               <textarea
                 id="simple-details"
                 rows="4"
+                required
+                minlength="10"
+                maxlength="4000"
                 placeholder="Décrivez simplement la correction, la citation ou l’idée à ajouter…"
               ></textarea>
             </div>
+
+            <div class="field-group field-full">
+              <label for="simple-pseudo">
+                Prénom ou pseudo <span class="field-opt">(facultatif, visible publiquement — ne saisissez pas d’e-mail)</span>
+              </label>
+              <input
+                type="text"
+                id="simple-pseudo"
+                maxlength="60"
+                placeholder="Laissez vide pour rester anonyme"
+                autocomplete="nickname"
+              />
+            </div>
           </div>
 
+          <div class="hp-field" aria-hidden="true">
+            <label for="simple-website">Site web</label>
+            <input type="text" id="simple-website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          {TURNSTILE_SITE_KEY && (
+            <div class="turnstile-row">
+              <div id="contrib-turnstile" data-sitekey={TURNSTILE_SITE_KEY}></div>
+            </div>
+          )}
+
+          <div id="simple-contrib-status" class="contrib-status" role="status" aria-live="polite" hidden></div>
+
           <div class="composer-footer">
-            <button type="submit" class="btn-accent">
-              <span>Ouvrir ma proposition sur GitHub</span>
-              <span aria-hidden="true">↗</span>
+            <button type="submit" id="simple-submit-btn" class="btn-accent">
+              <span id="simple-submit-label">Envoyer ma proposition</span>
             </button>
             <p class="composer-note">
-              Ouvre GitHub dans un nouvel onglet (un compte gratuit suffit). Votre proposition est
-              relue par un humain avant publication.
+              Aucun compte requis · relu par un humain avant publication. Vous avez déjà un compte
+              GitHub ?{' '}
+              <button type="button" id="simple-github-fallback" class="inline-link-btn">
+                Ouvrir plutôt sur GitHub ↗
+              </button>
             </p>
           </div>
         </form>
+
+        <div id="simple-contrib-success" class="contrib-success" hidden>
+          <div class="contrib-success-icon" aria-hidden="true">✓</div>
+          <div class="contrib-success-body">
+            <h3>Merci ! Votre proposition a bien été envoyée</h3>
+            <p>
+              Elle a été transmise à l’équipe de relecture de philo.page et apparaîtra sur le site
+              après vérification des sources.
+            </p>
+            <div class="contrib-success-actions">
+              <a
+                id="simple-issue-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-accent"
+                hidden
+              >
+                Suivre ma proposition ↗
+              </a>
+              <button type="button" id="simple-reset-btn" class="btn-secondary-inline">
+                Envoyer une autre proposition
+              </button>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- Fiches réelles à enrichir -->
@@ -329,6 +404,7 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
                   type="button"
                   class="starter-suggest"
                   data-suggest-title={entry.title}
+                  data-suggest-url={new URL(entry.url, Astro.site ?? 'https://philo.page').toString()}
                 >
                   Suggérer un ajout →
                 </button>
@@ -614,7 +690,14 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
     </div>
   </div>
 
-  <script is:inline define:vars={{ repoUrl: GITHUB_REPO_URL }}>
+  <script
+    is:inline
+    define:vars={{
+      repoUrl: GITHUB_REPO_URL,
+      contribEndpoint: CONTRIB_ENDPOINT,
+      turnstileSiteKey: TURNSTILE_SITE_KEY,
+    }}
+  >
     (function () {
       /* ---------------- Audience mode switcher ---------------- */
       const modeTabs = Array.from(document.querySelectorAll('.mode-tab'));
@@ -666,8 +749,25 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
       const subjectInput = document.getElementById('simple-subject');
       const detailsInput = document.getElementById('simple-details');
       const sourceInput = document.getElementById('simple-source');
+      const pseudoInput = document.getElementById('simple-pseudo');
+      const websiteInput = document.getElementById('simple-website');
       const composerEl = document.getElementById('suggestion-composer');
+      const submitBtn = document.getElementById('simple-submit-btn');
+      const submitLabel = document.getElementById('simple-submit-label');
+      const statusBox = document.getElementById('simple-contrib-status');
+      const successBox = document.getElementById('simple-contrib-success');
+      const issueLink = document.getElementById('simple-issue-link');
+      const resetBtn = document.getElementById('simple-reset-btn');
+      const githubFallbackBtn = document.getElementById('simple-github-fallback');
+      const originBanner = document.getElementById('simple-origin-banner');
+      const originLabel = document.getElementById('simple-origin-label');
+      const originClearBtn = document.getElementById('simple-origin-clear');
+      const turnstileContainer = document.getElementById('contrib-turnstile');
       const wayCards = Array.from(document.querySelectorAll('.way-card[data-preset]'));
+
+      let originPageUrl = '';
+      let turnstileToken = '';
+      let turnstileWidgetId;
 
       const KIND_META = {
         erreur: {
@@ -688,42 +788,53 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
       };
 
       function selectKind(kind) {
-        const radio = simpleForm?.querySelector(`input[name="kind"][value="${kind}"]`);
+        const safeKind = KIND_META[kind] ? kind : 'erreur';
+        const radio = simpleForm?.querySelector(`input[name="kind"][value="${safeKind}"]`);
         if (radio) radio.checked = true;
         wayCards.forEach((c) => {
-          c.classList.toggle('is-selected', c.getAttribute('data-preset') === kind);
+          c.classList.toggle('is-selected', c.getAttribute('data-preset') === safeKind);
         });
-        const meta = KIND_META[kind] || KIND_META.erreur;
+        const meta = KIND_META[safeKind];
         if (subjectInput) subjectInput.placeholder = meta.placeholderSubject;
         if (detailsInput) detailsInput.placeholder = meta.placeholderDetails;
       }
 
-      simpleForm?.querySelectorAll('input[name="kind"]').forEach((radio) => {
-        radio.addEventListener('change', () => selectKind(radio.value));
-      });
+      function setOriginContext(title, url) {
+        originPageUrl = url || '';
+        if (originBanner && originLabel) {
+          if (title) {
+            originLabel.textContent = title;
+            originBanner.hidden = false;
+          } else {
+            originBanner.hidden = true;
+          }
+        }
+      }
 
-      wayCards.forEach((card) => {
-        card.addEventListener('click', () => {
-          const preset = card.getAttribute('data-preset') || 'erreur';
-          selectKind(preset);
-          composerEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          setTimeout(() => subjectInput?.focus(), 320);
-        });
-      });
+      function showStatus(message, showFallbackLink) {
+        if (!statusBox) return;
+        statusBox.textContent = '';
+        if (!message) {
+          statusBox.hidden = true;
+          return;
+        }
+        const msgSpan = document.createElement('span');
+        msgSpan.textContent = message;
+        statusBox.appendChild(msgSpan);
+        if (showFallbackLink) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'inline-link-btn';
+          btn.style.marginLeft = '0.5rem';
+          btn.textContent = 'Ouvrir plutôt sur GitHub ↗';
+          btn.addEventListener('click', openGithubIssueUrl);
+          statusBox.appendChild(btn);
+        }
+        statusBox.hidden = false;
+      }
 
-      document.querySelectorAll('.starter-suggest[data-suggest-title]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const title = btn.getAttribute('data-suggest-title') || '';
-          selectKind('source');
-          if (subjectInput) subjectInput.value = title;
-          composerEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          setTimeout(() => detailsInput?.focus(), 320);
-        });
-      });
-
-      simpleForm?.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const checked = simpleForm.querySelector('input[name="kind"]:checked');
+      function openGithubIssueUrl() {
+        const checked = simpleForm?.querySelector('input[name="kind"]:checked');
         const kind = checked ? checked.value : 'erreur';
         const meta = KIND_META[kind] || KIND_META.erreur;
         const subject = (subjectInput?.value || '').trim();
@@ -734,18 +845,214 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
         const bodyLines = [
           `**Type** : ${meta.prefix}`,
           subject ? `**Fiche / sujet** : ${subject}` : `**Fiche / sujet** : (à préciser)`,
+        ];
+        if (originPageUrl) {
+          bodyLines.push(`**Page d'origine** : ${originPageUrl}`);
+        }
+        bodyLines.push(
           '',
           '### Proposition',
           details || '(Décrivez ici votre suggestion, correction ou ajout)',
           '',
           '### Source(s) consultée(s)',
-          source || '(Ajoutez si possible un lien, un livre ou une édition)',
-        ];
+          source || '(Ajoutez si possible un lien, un livre ou une édition)'
+        );
 
         const url = `${repoUrl}/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(
           bodyLines.join('\n')
         )}`;
         window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
+      function renderTurnstileWidget() {
+        if (!turnstileContainer || !turnstileSiteKey || !window.turnstile) return;
+        if (turnstileWidgetId !== undefined) return;
+        const theme =
+          document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        turnstileWidgetId = window.turnstile.render(turnstileContainer, {
+          sitekey: turnstileSiteKey,
+          action: 'contribuer',
+          theme,
+          language: 'fr',
+          callback: (token) => {
+            turnstileToken = token || '';
+          },
+          'expired-callback': () => {
+            turnstileToken = '';
+          },
+          'error-callback': () => {
+            turnstileToken = '';
+          },
+        });
+      }
+
+      if (turnstileContainer && turnstileSiteKey) {
+        if (window.turnstile) {
+          renderTurnstileWidget();
+        } else {
+          const tsScript = document.createElement('script');
+          tsScript.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+          tsScript.async = true;
+          tsScript.defer = true;
+          tsScript.addEventListener('load', renderTurnstileWidget, { once: true });
+          document.head.appendChild(tsScript);
+        }
+      }
+
+      simpleForm?.querySelectorAll('input[name="kind"]').forEach((radio) => {
+        radio.addEventListener('change', () => selectKind(radio.value));
+      });
+
+      wayCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          const preset = card.getAttribute('data-preset') || 'erreur';
+          selectKind(preset);
+          if (successBox && !successBox.hidden) {
+            successBox.hidden = true;
+            if (simpleForm) simpleForm.hidden = false;
+          }
+          composerEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          setTimeout(() => subjectInput?.focus(), 320);
+        });
+      });
+
+      document.querySelectorAll('.starter-suggest[data-suggest-title]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const title = btn.getAttribute('data-suggest-title') || '';
+          const url = btn.getAttribute('data-suggest-url') || '';
+          selectKind('source');
+          if (subjectInput) subjectInput.value = title;
+          setOriginContext(title, url);
+          if (successBox && !successBox.hidden) {
+            successBox.hidden = true;
+            if (simpleForm) simpleForm.hidden = false;
+          }
+          composerEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          setTimeout(() => detailsInput?.focus(), 320);
+        });
+      });
+
+      originClearBtn?.addEventListener('click', () => {
+        setOriginContext('', '');
+        if (subjectInput) subjectInput.value = '';
+        subjectInput?.focus();
+      });
+
+      githubFallbackBtn?.addEventListener('click', openGithubIssueUrl);
+
+      resetBtn?.addEventListener('click', () => {
+        simpleForm?.reset();
+        selectKind('erreur');
+        setOriginContext('', '');
+        showStatus('', false);
+        if (successBox) successBox.hidden = true;
+        if (simpleForm) simpleForm.hidden = false;
+        subjectInput?.focus();
+      });
+
+      /* Pre-fill from URL parameters (?fiche=...&type=...&url=...) */
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramType = (urlParams.get('type') || '').trim();
+      const paramFiche = (urlParams.get('fiche') || '').trim();
+      const paramUrl = (urlParams.get('url') || '').trim();
+      if (paramType && KIND_META[paramType]) {
+        selectKind(paramType);
+      }
+      if (paramFiche) {
+        setAudience('simple', false);
+        if (subjectInput) subjectInput.value = paramFiche;
+        setOriginContext(paramFiche, paramUrl);
+        setTimeout(() => {
+          composerEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          detailsInput?.focus();
+        }, 120);
+      }
+
+      simpleForm?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        showStatus('', false);
+
+        if (!contribEndpoint) {
+          openGithubIssueUrl();
+          return;
+        }
+
+        const checked = simpleForm.querySelector('input[name="kind"]:checked');
+        const kind = checked ? checked.value : 'erreur';
+        const subject = (subjectInput?.value || '').trim();
+        const details = (detailsInput?.value || '').trim();
+        const source = (sourceInput?.value || '').trim();
+        const pseudo = (pseudoInput?.value || '').trim();
+        const website = (websiteInput?.value || '').trim();
+
+        if (subject.length < 2) {
+          showStatus('Veuillez préciser la fiche ou le sujet concerné.', false);
+          subjectInput?.focus();
+          return;
+        }
+        if (details.length < 10) {
+          showStatus('Décrivez votre proposition en au moins une courte phrase (10 caractères min.).', false);
+          detailsInput?.focus();
+          return;
+        }
+        if (turnstileSiteKey && !turnstileToken) {
+          showStatus('Veuillez patienter pendant la vérification anti-spam ci-dessus, puis réessayez.', false);
+          return;
+        }
+
+        if (submitBtn) submitBtn.disabled = true;
+        if (submitLabel) submitLabel.textContent = 'Envoi en cours…';
+
+        try {
+          const res = await fetch(contribEndpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              kind,
+              subject,
+              details,
+              source,
+              pseudo,
+              pageUrl: originPageUrl,
+              website,
+              turnstileToken,
+            }),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok || !data.ok) {
+            showStatus(
+              data.error || "L'envoi a échoué pour le moment. Vous pouvez réessayer ou utiliser GitHub.",
+              true
+            );
+            return;
+          }
+
+          if (issueLink) {
+            if (data.issueUrl) {
+              issueLink.href = data.issueUrl;
+              issueLink.textContent = data.issueNumber
+                ? `Suivre ma proposition (#${data.issueNumber}) ↗`
+                : 'Suivre ma proposition ↗';
+              issueLink.hidden = false;
+            } else {
+              issueLink.hidden = true;
+            }
+          }
+          if (simpleForm) simpleForm.hidden = true;
+          if (successBox) successBox.hidden = false;
+        } catch {
+          showStatus(
+            'Impossible de joindre le serveur de contribution pour le moment.',
+            true
+          );
+        } finally {
+          if (submitBtn) submitBtn.disabled = false;
+          if (submitLabel) submitLabel.textContent = 'Envoyer ma proposition';
+          if (turnstileWidgetId !== undefined && window.turnstile) {
+            window.turnstile.reset(turnstileWidgetId);
+            turnstileToken = '';
+          }
+        }
       });
 
       /* ---------------- Copy helper ---------------- */
@@ -1361,12 +1668,153 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
     transform: translateY(-1px);
   }
 
+  .btn-accent:disabled {
+    opacity: 0.65;
+    cursor: wait;
+    transform: none;
+  }
+
   .composer-note {
     margin: 0;
     flex: 1 1 260px;
     font-size: 0.82rem;
     color: var(--text-muted);
     line-height: 1.45;
+  }
+
+  .inline-link-btn {
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--accent);
+    font: inherit;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+  }
+
+  .inline-link-btn:hover {
+    opacity: 0.85;
+  }
+
+  .hp-field {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .origin-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding: 0.55rem 0.85rem;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+
+  .origin-clear {
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+  }
+
+  .origin-clear:hover {
+    color: var(--text);
+    background: var(--bg-elevated);
+  }
+
+  .turnstile-row {
+    margin: 0 0 1rem;
+    min-height: 65px;
+  }
+
+  .contrib-status {
+    margin: 0 0 1rem;
+    padding: 0.72rem 0.95rem;
+    border-radius: 8px;
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+    background: var(--accent-soft);
+    color: var(--text);
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+
+  .contrib-success {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.15rem 1.25rem;
+    border-radius: 10px;
+    background: var(--badge-collated-bg);
+    border: 1px solid color-mix(in srgb, var(--badge-collated-fg) 30%, transparent);
+  }
+
+  .contrib-success[hidden] {
+    display: none;
+  }
+
+  .contrib-success-icon {
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    background: var(--badge-collated-fg);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .contrib-success-body h3 {
+    margin: 0 0 0.3rem;
+    font-family: var(--font-serif);
+    font-size: 1.22rem;
+    color: var(--text);
+  }
+
+  .contrib-success-body p {
+    margin: 0 0 0.9rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .contrib-success-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .btn-secondary-inline {
+    padding: 0.62rem 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg-elevated);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .btn-secondary-inline:hover {
+    border-color: var(--accent);
+    color: var(--accent);
   }
 
   /* Starter profiles — matching global .card rhythm */
