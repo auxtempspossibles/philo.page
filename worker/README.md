@@ -1,6 +1,6 @@
 # Relais Cloudflare Worker (`philo-page-contrib`)
 
-Relais minimal permettant au formulaire de [`https://philo.page/contribuer/`](https://philo.page/contribuer/) d'ouvrir une Issue sur `auxtempspossibles/philo.page` **sans compte GitHub** pour le lecteur.
+Relais minimal permettant au formulaire de [`https://philo.page/contribuer/`](https://philo.page/contribuer/) d'ouvrir une Issue sur `auxtempspossibles/philo.page` **sans compte GitHub** pour le lecteur, en tant que **`philo-page-contrib[bot]`**.
 
 ## Architecture
 
@@ -11,24 +11,22 @@ Relais minimal permettant au formulaire de [`https://philo.page/contribuer/`](ht
   - Vérification **Cloudflare Turnstile** (`siteverify`, action `contribuer`, vérification du hostname)
   - Validation stricte des tailles et champs
 
-## Secrets requis sur Cloudflare (jamais dans le dépôt)
+## Configuration GitHub App & secrets (jamais dans le dépôt)
 
-1. **`TURNSTILE_SECRET_KEY`** : clé secrète du widget Cloudflare Turnstile.
-2. **`GITHUB_TOKEN`** : *Fine-Grained Personal Access Token* GitHub limité au seul dépôt `auxtempspossibles/philo.page` avec uniquement la permission **Issues : Read and write**.
+Le Worker utilise une **GitHub App** (`philo-page-contrib`, permission unique **Issues : Read & Write** sur `auxtempspossibles/philo.page`) afin que les issues soient publiées par `philo-page-contrib[bot]` sans expiration annuelle de jeton :
 
-Ajout via le tableau de bord Cloudflare (*Workers & Pages → philo-page-contrib → Settings → Variables and Secrets*) ou en CLI :
-
-```bash
-cd worker
-npx wrangler secret put GITHUB_TOKEN
-npx wrangler secret put TURNSTILE_SECRET_KEY
-npx wrangler deploy
-```
+- **Variables texte (`vars`)** :
+  - `GITHUB_APP_ID` : identifiant public de l'App (`6143004`)
+  - `GITHUB_INSTALLATION_ID` : identifiant de l'installation sur `auxtempspossibles/philo.page`
+- **Secrets chiffrés (`secret_text`)** :
+  - `GITHUB_APP_PRIVATE_KEY` : clé privée `.pem` générée par la GitHub App (format PKCS#1 ou PKCS#8 accepté nativement)
+  - `TURNSTILE_SECRET_KEY` : clé secrète du widget Cloudflare Turnstile
+  - *(Secours optionnel : `GITHUB_TOKEN`, utilisé uniquement si les 3 variables GitHub App ne sont pas toutes définies.)*
 
 ## Vérification rapide
 
 ```bash
 curl https://contrib.philo.page/health
-# Attendu une fois GITHUB_TOKEN renseigné :
-# {"ok":true,"service":"philo-page-contrib","ready":true,"turnstile":true}
+# Attendu :
+# {"ok":true,"service":"philo-page-contrib","ready":true,"authMode":"github-app","turnstile":true}
 ```

@@ -3,9 +3,16 @@
  * Reçoit les propositions depuis https://philo.page/contribuer/, vérifie CORS,
  * honeypot et Cloudflare Turnstile, puis ouvre une Issue sur GitHub.
  *
- * Secrets à configurer sur le Worker (jamais dans le code) :
- *   - GITHUB_TOKEN          : Fine-Grained PAT GitHub (Issues: Read & Write sur le dépôt cible)
- *   - TURNSTILE_SECRET_KEY  : Clé secrète du widget Cloudflare Turnstile
+ * Authentification GitHub (par ordre de priorité) :
+ *   1. GitHub App (recommandé — publie en tant que `philo-page-contrib[bot]`) :
+ *        - GITHUB_APP_ID           (variable texte)
+ *        - GITHUB_INSTALLATION_ID  (variable texte)
+ *        - GITHUB_APP_PRIVATE_KEY  (secret PEM PKCS#1 ou PKCS#8)
+ *   2. Fallback PAT :
+ *        - GITHUB_TOKEN            (secret Fine-Grained PAT)
+ *
+ * Secret anti-spam :
+ *   - TURNSTILE_SECRET_KEY         (secret Cloudflare Turnstile)
  */
 
 const MAX_BODY_BYTES = 16 * 1024;
@@ -80,6 +87,137 @@ function validatePageUrl(raw) {
     return '';
   }
   return '';
+}
+
+function base64UrlEncodeBytes(bytes) {
+  let binary = '';
+  for (let i = 0; i < bytes.length; i++) {
+    binary += String.fromCharCode(bytes[i]);
+  }
+  return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function base64UrlEncodeJson(obj) {
+  const bytes = new TextEncoder().encode(JSON.stringify(obj));
+  return base64UrlEncodeBytes(bytes);
+}
+
+function encodeDerLength(len) {
+  if (len < 128) return new Uint8Array([len]);
+  const octets = [];
+  let n = len;
+  while (n > 0) {
+    octets.unshift(n & 0xff);
+    n >>= 8;
+  }
+  return new Uint8Array([0x80 | octets.length, ...octets]);
+}
+
+function concatBytes(...arrays) {
+  const total = arrays.reduce((sum, a) => sum + a.length, 0);
+  const out = new Uint8Array(total);
+  let offset = 0;
+  for (const arr of arrays) {
+    out.set(arr, offset);
+    offset += arr.length;
+  }
+  return out;
+}
+
+function wrapPkcs1InPkcs8(pkcs1Bytes) {
+  const version = new Uint8Array([0x02, 0x01, 0x00]);
+  const rsaOid = new Uint8Array([
+    0x30, 0x0d,
+    0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01,
+    0x05, 0x00,
+  ]);
+  const octetString = concatBytes(
+    new Uint8Array([0x04]),
+    encodeDerLength(pkcs1Bytes.length),
+    pkcs1Bytes
+  );
+  const inner = concatBytes(version, rsaOid, octetString);
+  return concatBytes(new Uint8Array([0x30]), encodeDerLength(inner.length), inner);
+}
+
+export function pemToPkcs8Bytes(pem) {
+  const normalized = String(pem || '').replace(/\\n/g, '\n').trim();
+  const headerLine = normalized.split('\n')[0] || '';
+  const isPkcs1 = headerLine.includes('RSA') && headerLine.includes('KEY');
+  const b64 = normalized
+    .replace(/-----BEGIN [^-]+-----/g, '')
+    .replace(/-----END [^-]+-----/g, '')
+    .replace(/\s+/g, '');
+  const binary = atob(b64);
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i++) {
+    bytes[i] = binary.charCodeAt(i);
+  }
+  return isPkcs1 ? wrapPkcs1InPkcs8(bytes) : bytes;
+}
+
+export async function createGitHubAppJwt(appId, privateKeyPem, nowSeconds = Math.floor(Date.now() / 1000)) {
+  const pkcs8 = pemToPkcs8Bytes(privateKeyPem);
+  const cryptoKey = await crypto.subtle.importKey(
+    'pkcs8',
+    pkcs8,
+    { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' },
+    false,
+    ['sign']
+  );
+
+  const header = base64UrlEncodeJson({ alg: 'RS256', typ: 'JWT' });
+  const payload = base64UrlEncodeJson({
+    iat: nowSeconds - 60,
+    exp: nowSeconds + 540,
+    iss: String(appId),
+  });
+  const signingInput = `${header}.${payload}`;
+  const sigBuf = await crypto.subtle.sign(
+    'RSASSA-PKCS1-v1_5',
+    cryptoKey,
+    new TextEncoder().encode(signingInput)
+  );
+  const signature = base64UrlEncodeBytes(new Uint8Array(sigBuf));
+  return `${signingInput}.${signature}`;
+}
+
+function getAuthMode(env) {
+  if (env.GITHUB_APP_ID && env.GITHUB_INSTALLATION_ID && env.GITHUB_APP_PRIVATE_KEY) {
+    return 'github-app';
+  }
+  if (env.GITHUB_TOKEN) {
+    return 'token';
+  }
+  return 'none';
+}
+
+async function resolveGitHubAccessToken(env) {
+  if (env.GITHUB_APP_ID && env.GITHUB_INSTALLATION_ID && env.GITHUB_APP_PRIVATE_KEY) {
+    const jwt = await createGitHubAppJwt(env.GITHUB_APP_ID, env.GITHUB_APP_PRIVATE_KEY);
+    const res = await fetch(
+      `https://api.github.com/app/installations/${env.GITHUB_INSTALLATION_ID}/access_tokens`,
+      {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${jwt}`,
+          Accept: 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28',
+          'User-Agent': 'philo-page-contrib-worker',
+        },
+      }
+    );
+    if (!res.ok) {
+      throw new Error(`GitHub App token exchange failed (${res.status})`);
+    }
+    const data = await res.json();
+    if (!data.token) {
+      throw new Error('GitHub App token missing in response');
+    }
+    return data.token;
+  }
+
+  return env.GITHUB_TOKEN || '';
 }
 
 export function validatePayload(raw) {
@@ -203,11 +341,13 @@ export async function handleRequest(request, env) {
   }
 
   if (request.method === 'GET' && (url.pathname === '/health' || url.pathname === '/')) {
+    const authMode = getAuthMode(env);
     return jsonResponse(
       {
         ok: true,
         service: 'philo-page-contrib',
-        ready: Boolean(env.GITHUB_TOKEN),
+        ready: authMode !== 'none',
+        authMode,
         turnstile: Boolean(env.TURNSTILE_SECRET_KEY),
       },
       200,
@@ -279,7 +419,7 @@ export async function handleRequest(request, env) {
     }
   }
 
-  if (!env.GITHUB_TOKEN) {
+  if (getAuthMode(env) === 'none') {
     return jsonResponse(
       {
         ok: false,
@@ -291,6 +431,21 @@ export async function handleRequest(request, env) {
     );
   }
 
+  let ghAccessToken;
+  try {
+    ghAccessToken = await resolveGitHubAccessToken(env);
+  } catch {
+    return jsonResponse(
+      {
+        ok: false,
+        error:
+          "Impossible de s'authentifier auprès de GitHub pour le moment. Utilisez le lien de secours.",
+      },
+      502,
+      headers
+    );
+  }
+
   const repo = env.GITHUB_REPO || 'auxtempspossibles/philo.page';
   const issueLabel = env.ISSUE_LABEL || 'proposition-lecteur';
   const { title, body } = formatIssue(data);
@@ -298,7 +453,7 @@ export async function handleRequest(request, env) {
   const ghRes = await fetch(`https://api.github.com/repos/${repo}/issues`, {
     method: 'POST',
     headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Authorization: `Bearer ${ghAccessToken}`,
       Accept: 'application/vnd.github+json',
       'X-GitHub-Api-Version': '2022-11-28',
       'User-Agent': 'philo-page-contrib-worker',
