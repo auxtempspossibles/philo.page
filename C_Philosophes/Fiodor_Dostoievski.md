@@ -122,6 +122,7 @@ Toutes les citations sont collationnées mot à mot sur la traduction d'Henri Mo
 - **Discipline** → [[B_Disciplines/Litterature/Litterature|Littérature]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
 
 ## Concepts associés
+- **Pardon** → [[E_Concepts/Pardon/Pardon|Pardon]] — la culpabilité universelle du starets Zosime (*Les Frères Karamazov*, VI, III) et le refus d'Ivan d'une harmonie qui ferait bon marché des larmes.
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — l'angoisse de la conscience qui se retourne contre elle-même (*Les Carnets du sous-sol*, *Le Double*).
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — la révolte d'Ivan et le dédoublement comme structure de l'angoisse.
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — l'homme du sous-sol étranger à lui-même ; le double comme perte de soi (*Le Double*).

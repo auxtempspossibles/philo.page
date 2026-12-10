@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 99 œuvres et 109 concepts.
+> 11 disciplines, 154 fiches de penseur, 99 œuvres et 110 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 99 |
-| Concepts (`E_Concepts/`) | 109 |
+| Concepts (`E_Concepts/`) | 110 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 99 œuvres |
-| `E_Concepts/` | 109 concepts |
+| `E_Concepts/` | 110 concepts |
 
 ## Les sept périodes
 
@@ -600,7 +600,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-109 fiches de concepts, classées alphabétiquement.
+110 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -677,6 +677,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Nominalisme/Nominalisme|Nominalisme (concept)]] — Le nominalisme est la doctrine médiévale selon laquelle les universaux — genres et espèces — n'ont
 - [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obedissance_a_la_conscience (concept)]] — L'obéissance à la conscience est le principe selon lequel il faut suivre les impératifs de sa conscience et le
 - [[E_Concepts/Observation/Observation|L'observation (concept)]] — L'observation est la saisie attentive et méthodique des phénomènes, telle que la science
+- [[E_Concepts/Pardon/Pardon|Pardon (concept)]] — Le pardon est l'acte par lequel une victime renonce à la rancune, à la vengeance ou au châtiment envers celui 
 - [[E_Concepts/Performativite/Performativite|La performativité (concept)]] — Le déplacement est double. D'abord, Austin distingue l'acte locutionnaire (dire) de l'acte
 - [[E_Concepts/Pharmakon/Pharmakon|Le pharmakon (concept)]] — [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] (La pharmacie de Platon …, dans La Dissémination, 1972) lit le Phèdr
 - [[E_Concepts/Post-verite/Post-verite|La post-vérité (concept)]] — Ce que les études contemporaines décrivent comme mécanismes récurrents, sans que le concept les fonde : la rép

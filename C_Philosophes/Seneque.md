@@ -66,6 +66,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 
 ## Concepts associés
 
+- **Pardon** → [[E_Concepts/Pardon/Pardon|Pardon]] — la *clementia* stoïcienne, modération de la peine, distincte de la *venia* (*De la clémence*, II, 3 et II, 7).
 - **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — la bienveillance cosmopolite de l'*oikeiōsis* stoïcienne.
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — le temps qui se perd et la mort qui approche ; la *tranquillitas* comme réponse.
 - **Angoisse** → [[E_Concepts/Angoissee/Angoissee|Angoisse]] — l'inquiétude antique, abordée comme dissipation et non comme vertige.

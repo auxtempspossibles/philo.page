@@ -66,7 +66,7 @@
 - **Continuité / critique · Paul Ricœur** → la confrontation entre responsabilité asymétrique et sollicitude réciproque éclaire la question du passage à la justice.
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[A_Grege_Traditions/Hebraique/periode|Tradition hébraïque]].
 - **Discipline / courant** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Phenomenologie/Phenomenologie|Phénoménologie]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phénoménologie française]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]].
-- **Concepts** → [[E_Concepts/Compassion/Compassion|Compassion]] · [[E_Concepts/Alterite/Alterite|Altérité]] · [[E_Concepts/Amour/Amour|Amour]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Langage/Langage|Langage]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité humaine]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Verite/Verite|Vérité]].
+- **Concepts** → [[E_Concepts/Compassion/Compassion|Compassion]] · [[E_Concepts/Alterite/Alterite|Altérité]] · [[E_Concepts/Amour/Amour|Amour]] · [[E_Concepts/Pardon/Pardon|Pardon]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Langage/Langage|Langage]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Conscience/Conscience|Conscience]] · [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité humaine]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Verite/Verite|Vérité]].
 
 ## Sources
 - [Stanford Encyclopedia of Philosophy — Emmanuel Levinas](https://plato.stanford.edu/entries/levinas/) — biographie intellectuelle, concepts, réception et bibliographie (notice révisée en 2025).
