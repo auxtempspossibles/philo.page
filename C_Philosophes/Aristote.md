@@ -118,6 +118,7 @@
 - **Auteur** → [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]
 
 ## Concepts associés
+- **Amitié** → [[E_Concepts/Amitie/Amitie|Amitié]] — la *philia* comme ciment de la cité : les législateurs s'en soucient plus que de la justice (*Éthique à Nicomaque*, VIII, 1155a22-28).
 - **Amour** → [[E_Concepts/Amour/Amour|Amour]] — la *philia* d'utilité, de plaisir et de vertu (*Éthique à Nicomaque*, VIII–IX).
 - **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — l'*eunoia* de l'*Éthique à Nicomaque* IX, 5.
 - **Substance (ousia)** → [[E_Concepts/Substance_ousia/Substance_ousia|Substance (ousia)]]

@@ -96,6 +96,7 @@
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (canonique, trois critères de vérité)
 
 ## Concepts associés
+- **Amitié** → [[E_Concepts/Amitie/Amitie|Amitié]] — l'acquisition de l'amitié, « le plus grand bien » que procure la sagesse (*Maximes capitales*, 27).
 - **Ataraxie** → [[E_Concepts/Ataraxie/Ataraxie|Ataraxie]]
 - **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] (définie par Épicure comme ataraxie + aponie, non comme bios theōrētikos)
 - **Joie** → [[E_Concepts/Joie/Joie|Joie]] (la *khara* du plaisir en mouvement : elle n'est pas la fin, qui est l'absence de trouble)

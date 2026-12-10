@@ -95,6 +95,7 @@
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 
 ## Concepts associés
+- **Amitié** → [[E_Concepts/Amitie/Amitie|Amitié]] — l'amitié souveraine et indivisible avec Étienne de La Boétie (*Essais*, I, 28).
 - **Scepticisme** → [[E_Concepts/Scepticisme/Scepticisme|Scepticisme]]
 - **Épochè** → [[E_Concepts/Epoche/Epoche|Épochè]]
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]

@@ -93,6 +93,7 @@ L'influence de Nietzsche est l'une des plus vastes et des plus contradictoires d
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
 
 ## Concepts associés
+- **Amitié** → [[E_Concepts/Amitie/Amitie|Amitié]] — l'ami comme exigence et comme adversaire qui élève ; l'« amitié stellaire » (*Le Gai Savoir*, § 279 ; *Zarathoustra*, « Vom Freunde »).
 - **Pardon** → [[E_Concepts/Pardon/Pardon|Pardon]] — critique du ressentiment (*Généalogie de la morale*, I, § 10) et éloge de l'oubli actif (II, § 1).
 - **Vérité** → [[E_Concepts/Verite/Verite|Vérité]]
 - **Authenticité** → [[E_Concepts/Authenticite/Authenticite|Authenticité]]

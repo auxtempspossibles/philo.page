@@ -71,6 +71,7 @@
 - **Postérité · [[C_Philosophes/Judith_Butler|Judith Butler]]** → la pluralité et la précarité de la vie sont reconduites dans une éthique de la non-violence et de la reconnaissance.
 
 ## Concepts associés
+- **Amitié** → [[E_Concepts/Amitie/Amitie|Amitié]] — la *philia politikē* : l'amitié civique comme espace dialogique qui humanise le monde commun (discours sur Lessing, *Vies politiques*).
 - **Pardon** → [[E_Concepts/Pardon/Pardon|Pardon]] — la faculté de pardonner face à l'irréversibilité de l'action, en miroir de la promesse (*Condition de l'homme moderne*, ch. V, § 33).
 - **Pouvoir** → [[E_Concepts/Pouvoir/Pouvoir|Pouvoir]] — le pouvoir comme action concertée, contre la violence.
 - **Responsabilité** → [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] — la responsabilité personnelle face à la banalité du mal.
