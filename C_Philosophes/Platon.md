@@ -100,6 +100,7 @@ Les traductions françaises sont des traductions de travail établies sur le tex
 - **Concept · [[E_Concepts/Verite/Verite|Vérité]]**.
 - **Concept · [[E_Concepts/Etre/Etre|Être]]**.
 - **Concept · [[E_Concepts/Liberte/Liberte|Liberté]]**.
+- **Concept · [[E_Concepts/Amitie/Amitie|Amitié]]**.
 - **Concept · [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]]**.
 
 - **Œuvre · [[D_Oeuvres/Republique_Platon/Republique_Platon|La République]]** → Justice, cité idéale, philosophe-roi, allégories de la Caverne et de la Ligne.

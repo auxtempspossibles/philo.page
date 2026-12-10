@@ -66,6 +66,7 @@ Esclave puis libre, misogyn dans certains dialogues (le souvent cité portrait d
 
 ## Concepts associés
 
+- **Amitié** → [[E_Concepts/Amitie/Amitie|Amitié]] — la lettre 9 : le sage se suffit et désire pourtant un ami, « pour exercer l'amitié » (*Lettres à Lucilius*, IX).
 - **Pardon** → [[E_Concepts/Pardon/Pardon|Pardon]] — la *clementia* stoïcienne, modération de la peine, distincte de la *venia* (*De la clémence*, II, 3 et II, 7).
 - **Bienveillance** → [[E_Concepts/Bienveillance/Bienveillance|Bienveillance]] — la bienveillance cosmopolite de l'*oikeiōsis* stoïcienne.
 - **Angoisse existentielle** → [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|Angoisse existentielle]] — le temps qui se perd et la mort qui approche ; la *tranquillitas* comme réponse.
