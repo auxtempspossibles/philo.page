@@ -16,6 +16,13 @@
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
     ],
+    "C_Philosophes/Karl_Marx.md": [
+      ".collation/marx_manifeste_lafargue_1897.txt",
+      ".collation/marx_thesen_feuerbach_1888.txt",
+      ".collation/marx_capital_mew23.txt",
+      ".collation/marx_capital_roy_1872.txt",
+      ".collation/marx_einleitung_mew1.txt"
+    ],
     "D_Oeuvres/Parmenide/Parmenide.md": [
       ".collation/parmenide_tannery_1887.txt"
     ],
