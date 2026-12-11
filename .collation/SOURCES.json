@@ -77,6 +77,11 @@
       ".collation/republique_chambry_livreV.txt",
       ".collation/republique_chambry_livreVI.txt",
       ".collation/republique_chambry_livreVII.txt"
+    ],
+    "E_Concepts/Liberte/Liberte.md": [
+      ".collation/rousseau_contrat_social_I_1_1762.txt",
+      ".collation/rousseau_contrat_social_I_8_1762.txt",
+      ".collation/mill_on_liberty_ch1.txt"
     ]
   },
   "editions": {
@@ -116,6 +121,9 @@
     ".collation/republique_chambry_livreI.txt": "Platon, La République, livre I, trad. Émile Chambry, Paris, Les Belles Lettres, 1932, tome VI, p. 2-92 (Wikisource fr, Platon - Œuvres complètes, Les Belles Lettres, tome VI.djvu)",
     ".collation/republique_chambry_livreV.txt": "Platon, La République, livre V, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 100-200 (Wikisource fr, tome VII, 1.djvu)",
     ".collation/republique_chambry_livreVI.txt": "Platon, La République, livre VI, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 202-286 (Wikisource fr, tome VII, 1.djvu)",
-    ".collation/republique_chambry_livreVII.txt": "Platon, La République, livre VII, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 288-370 (Wikisource fr, tome VII, 1.djvu)"
+    ".collation/republique_chambry_livreVII.txt": "Platon, La République, livre VII, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 288-370 (Wikisource fr, tome VII, 1.djvu)",
+    ".collation/rousseau_contrat_social_I_1_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre I ch. 1, p. 1-4 (Wikisource fr, transcription du fac-similé, repères de page 1-4 ; le chapitre I porte « L'homme est né libre, & par-tout il est dans les fers », p. 3)",
+    ".collation/rousseau_contrat_social_I_8_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre I ch. 8, p. 37-39 (Wikisource fr, transcription du fac-similé, repères de page 37-39 ; « l'obéissance à la loi qu'on s'est prescrite est liberté », p. 39)",
+    ".collation/mill_on_liberty_ch1.txt": "John Stuart Mill, On Liberty, Londres, John W. Parker and Son, 1859, ch. I « Introductory » — texte intégral (Wikisource en, transcription de l'édition de 1859 ; la page transcrite ne porte pas d'ancrages de page individuels)"
   }
 }
