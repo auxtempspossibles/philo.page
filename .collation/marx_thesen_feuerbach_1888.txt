@@ -1,0 +1,134 @@
+# source : https://de.wikisource.org/wiki/Thesen_%C3%BCber_Feuerbach
+# Marx, Thesen über Feuerbach, in F. Engels, Ludwig Feuerbach und der Ausgang der
+# klassischen deutschen Philosophie, Stuttgart, J. H. W. Dietz, 1888, pp. 69-72.
+# Dump scripts/collation.py dump (de.wikisource) ; les folios [n] de la transcription
+# sont convertis en repères @@PAGE n@@, sans retouche du texte.
+
+
+Textdaten
+
+Autor:
+Karl Marx 
+
+Illustrator:
+{{{ILLUSTRATOR}}}
+
+Titel:
+Thesen über Feuerbach
+
+Untertitel:
+
+aus:
+Ludwig Feuerbach und der Ausgang der klassischen deutschen Philosophie von Friedrich Engels. - Mit Anhang: Karl Marx über Feuerbach vom Jahre 1845.
+
+Herausgeber:
+
+Auflage:
+
+Entstehungsdatum:
+Frühjahr 1845
+
+Erscheinungsdatum:
+1888
+
+Verlag:
+J. H. W. Dietz.
+
+Drucker:
+{{{DRUCKER}}}
+
+Erscheinungsort:
+Stuttgart
+
+Übersetzer:
+
+Originaltitel:
+
+Originalsubtitel:
+
+Originalherkunft:
+
+Quelle:
+Scans auf Commons
+
+Kurzbeschreibung:
+Thesen über Ludwig Feuerbach und seine Philosophie
+
+ Artikel in der Wikipedia
+
+ [[d:{{{WIKIDATA}}}|Datenobjekt bei Wikidata]]
+
+Eintrag in der GND: {{{GND}}}
+
+Bild
+
+Thesen feuerbach 1888 01.jpg
+
+Bearbeitungsstand
+
+fertig
+
+Fertig! Dieser Text wurde zweimal anhand der Quelle Korrektur gelesen. Die Schreibweise folgt dem Originaltext.
+
+Um eine Seite zu bearbeiten, brauchst du nur auf die entsprechende [Seitenzahl] zu klicken. Weitere Informationen findest du hier: Hilfe
+
+[[index:|Indexseite]]
+
+
+@@PAGE 69@@
+ 
+
+Anhang.
+
+Marx über Feuerbach
+
+(niedergeschrieben in Brüssel im Frühjahr 1845).
+
+1.
+Der Hauptmangel alles bisherigen Materialismus – den Feuerbach’schen mit eingerechnet - ist, dass der Gegenstand, die Wirklichkeit, Sinnlichkeit, nur unter der Form des Objekts oder der Anschauung gefasst wird; nicht aber als menschliche sinnliche Thätigkeit, Praxis, nicht subjektiv. Daher geschah es, dass die thätige Seite, im Gegensatz zum Materialismus, vom Idealismus entwickelt wurde - aber nur abstrakt, da der Idealismus natürlich die wirkliche, sinnliche Thätigkeit als solche nicht kennt. Feuerbach will sinnliche, von den Gedankenobjekten wirklich unterschiedene Objekte; aber er fasst die menschliche Thätigkeit selbst nicht als gegenständliche Thätigkeit. Er betrachtet daher im „Wesen des Christenthums“ nur das theoretische Verhalten als das ächt menschliche, während die Praxis nur in ihrer schmutzig-jüdischen Erscheinungsform gefasst und fixirt wird. Er begreift daher nicht die Bedeutung der „revolutionären“, der praktisch-kritischen Thätigkeit.
+
+@@PAGE 70@@
+ 
+
+2.
+Die Frage, ob dem menschlichen Denken gegenständliche Wahrheit zukomme, ist keine Frage der Theorie, sondern eine praktische Frage. In der Praxis muss der Mensch die Wahrheit, d. h. die Wirklichkeit und Macht, die Diesseitigkeit seines Denkens beweisen. Der Streit über die Wirklichkeit oder Nichtwirklichkeit eines Denkens, das sich von der Praxis isolirt, ist eine rein scholastische Frage.
+
+3.
+Die materialistische Lehre, dass die Menschen Produkte der Umstände und der Erziehung, veränderte Menschen also Produkte anderer Umstände und geänderter Erziehung sind, vergisst, dass die Umstände eben von den Menschen verändert werden, und dass der Erzieher selbst erzogen werden muss. Sie kommt daher mit Nothwendigkeit dahin, die Gesellschaft in zwei Theile zu sondern, von denen der eine über der Gesellschaft erhaben ist. (Z.B. bei Robert Owen.)
+Das Zusammenfallen des Aenderns der Umstände und der menschlichen Thätigkeit kann nur als umwälzende Praxis gefasst und rationell verstanden werden.
+
+4.
+Feuerbach geht aus von dem Faktum der religiösen Selbstentfremdung, der Verdopplung der Welt in eine religiöse, vorgestellte, und eine wirkliche Welt. Seine Arbeit besteht darin, die religiöse Welt in ihre weltliche Grundlage aufzulösen. Er übersieht, dass nach Vollbringung dieser Arbeit die Hauptsache noch zu thun bleibt. Die Thatsache nämlich, dass die weltliche Grundlage sich von sich selbst 
+@@PAGE 71@@
+ abhebt und sich, ein selbständiges Reich, in den Wolken fixirt, ist eben nur aus der Selbstzerrissenheit und dem Sichselbst-Widersprechen dieser weltlichen Grundlage zu erklären. Diese selbst muss also erstens in ihrem Widerspruch verstanden, und sodann durch Beseitigung des Widerspruchs praktisch revolutionirt werden. Also z. B., nachdem die irdische Familie als das Geheimniss der heiligen Familie entdeckt ist, muss nun erstere selbst theoretisch kritisirt und praktisch umgewälzt werden.
+
+5.
+Feuerbach, mit dem abstrakten Denken nicht zufrieden, appellirt an die sinnliche Anschauung; aber er fasst die Sinnlichkeit nicht als praktische, menschlich-sinnliche Thätigkeit.
+
+6.
+Feuerbach löst das religiöse Wesen in das menschliche Wesen auf. Aber das menschliche Wesen ist kein, dem einzelnen Individuum innewohnendes Abstraktum. In seiner Wirklichkeit ist es das Ensemble der gesellschaftlichen Verhältnisse.
+Feuerbach, der auf die Kritik dieses wirklichen Wesens nicht eingeht, ist daher gezwungen:
+1. von dem geschichtlichen Verlauf zu abstrahiren und das religiöse Gemüth für sich zu fixiren und ein abstrakt – isolirt – menschliches Individuum vorauszusetzen;
+2. kann bei ihm daher das menschliche Wesen nur als „Gattung“, als innere, stumme, die vielen Individuen blos natürlich verbindende Allgemeinheit gefasst werden.
+
+@@PAGE 72@@
+ 
+
+7.
+Feuerbach sieht daher nicht, daß das „religiöse Gemüth“ selbst ein gesellschaftliches Produkt ist, und dass das abstrakte Individuum, das er analysirt, in Wirklichkeit einer bestimmten Gesellschaftsform angehört.
+
+8.
+Das gesellschaftliche Leben ist wesentlich praktisch. Alle Mysterien, welche die Theorie zum Mysticismus verleiten, finden ihre rationelle Lösung in der menschlichen Praxis und im Begreifen dieser Praxis.
+
+9.
+Das Höchste, wozu der anschauende Materialismus es bringt, d. h. der Materialismus, der die Sinnlichkeit nicht als praktische Thätigkeit begreift, ist die Anschauung der einzelnen Individuen in der „bürgerlichen Gesellschaft“.
+
+10.
+Der Standpunkt des alten Materialismus ist die „bürgerliche“ Gesellschaft; der Standpunkt des neuen, die menschliche Gesellschaft, oder die vergesellschaftete Menschheit.
+
+11.
+Die Philosophen haben die Welt nur verschieden interpretirt; es kommt aber darauf an, sie zu verändern.
+
+Dieser Quellentext existiert auch als Audiodatei, gesprochen von Rolf Kaiser. (Mehr Informationen zum Projekt Gesprochene Wikisource)
+
+ Datei speichern | Lizenz | 8:39 min (5,5)
