@@ -21,14 +21,16 @@ const starterProfiles = thinkers
   .sort((a, b) => a.lineCount - b.lineCount || b.backlinkSlugs.length - a.backlinkSlugs.length)
   .slice(0, 6);
 
-const SIMPLE_AI_PROMPT = `Je souhaite améliorer une fiche sur l'encyclopédie philosophique ouverte philo.page.
+const SIMPLE_AI_PROMPT = `Je souhaite corriger une erreur ou une imprécision sur une fiche de l'encyclopédie philosophique ouverte philo.page.
 Sujet : [indiquez ici le penseur, l'œuvre ou le concept]
 
-Aide-moi à rédiger un ajout clair, rigoureux et en français :
+Aide-moi à vérifier le point à corriger et à rédiger une proposition claire, rigoureuse et en français :
 1. Appuie-toi uniquement sur des sources fiables et vérifiables (Stanford Encyclopedia of Philosophy, Britannica, Gallica, Perseus, Internet Archive, Wikisource relu, éditions publiées) — pas uniquement Wikipédia.
 2. Pour chaque citation, donne le texte exact et la référence précise (œuvre, chapitre ou page). Si tu n'es pas certain d'une citation mot à mot, ne l'invente pas : propose une reformulation ou signale qu'elle reste à vérifier.
 3. Si deux dates ou interprétations existent, mentionne les deux sans trancher arbitrairement.
-4. Termine par la liste des liens HTTPS des sources consultées.`;
+4. Présente ta réponse en deux blocs courts prêts à coller dans le formulaire :
+   - Proposition : le texte clair à suggérer
+   - Source(s) : les liens HTTPS et/ou références d'édition consultées`;
 
 const DEFAULT_PROMPT = `Tu es un agent contributeur pour le coffre philosophique open-source philo.page.
 Dépôt GitHub : ${GITHUB_REPO_URL}
@@ -299,7 +301,40 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
             </div>
 
             <div class="field-group field-full">
-              <label for="simple-details">Ce que vous proposez</label>
+              <div class="field-label-row">
+                <label for="simple-details">Ce que vous proposez</label>
+                <button
+                  type="button"
+                  id="simple-ai-toggle"
+                  class="ai-helper-toggle"
+                  aria-expanded="false"
+                  aria-controls="simple-ai-drawer"
+                >
+                  <span class="ai-helper-spark" aria-hidden="true">✦</span>
+                  <span>Préparer avec ChatGPT, Claude ou Gemini</span>
+                  <span class="ai-helper-caret" aria-hidden="true">▾</span>
+                </button>
+              </div>
+
+              <div id="simple-ai-drawer" class="ai-helper-drawer" hidden>
+                <p class="ai-helper-intro">
+                  Copiez ce modèle adapté à votre sujet dans votre assistant habituel, relisez sa
+                  réponse, puis collez l’essentiel dans le formulaire.
+                </p>
+                <div class="prompt-box">
+                  <div class="prompt-box-bar">
+                    <span class="prompt-box-label" id="simple-ai-box-label">
+                      Modèle IA · Corriger une erreur
+                    </span>
+                    <button type="button" class="copy-btn" id="copy-simple-prompt-btn">
+                      <span aria-hidden="true">⧉</span>
+                      <span class="copy-btn-text">Copier ce modèle</span>
+                    </button>
+                  </div>
+                  <pre class="prompt-pre prompt-pre-compact"><code id="simple-ai-prompt">{SIMPLE_AI_PROMPT}</code></pre>
+                </div>
+              </div>
+
               <textarea
                 id="simple-details"
                 rows="4"
@@ -414,31 +449,6 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
             </div>
           ))}
         </div>
-      </section>
-
-      <!-- Aide optionnelle avec ChatGPT / Claude (sobre et pliable) -->
-      <section class="contrib-block" aria-labelledby="friendly-ai-title">
-        <details class="helper-details">
-          <summary id="friendly-ai-title">
-            Vous utilisez ChatGPT, Claude ou Gemini ? Copier un petit modèle sans jargon
-          </summary>
-          <div class="helper-body">
-            <p>
-              Collez ce court texte dans votre assistant habituel pour préparer un brouillon bien
-              sourcé, relisez-le, puis collez l’essentiel dans le formulaire ci-dessus.
-            </p>
-            <div class="prompt-box">
-              <div class="prompt-box-bar">
-                <span class="prompt-box-label">Modèle simple · Chat web</span>
-                <button type="button" class="copy-btn" id="copy-simple-prompt-btn">
-                  <span aria-hidden="true">⧉</span>
-                  <span class="copy-btn-text">Copier ce modèle</span>
-                </button>
-              </div>
-              <pre class="prompt-pre prompt-pre-compact"><code id="simple-ai-prompt">{SIMPLE_AI_PROMPT}</code></pre>
-            </div>
-          </div>
-        </details>
       </section>
 
       <!-- 3 règles d'or -->
@@ -767,6 +777,11 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
       const originClearBtn = document.getElementById('simple-origin-clear');
       const turnstileContainer = document.getElementById('contrib-turnstile');
       const wayCards = Array.from(document.querySelectorAll('.way-card[data-preset]'));
+      const simpleAiToggle = document.getElementById('simple-ai-toggle');
+      const simpleAiDrawer = document.getElementById('simple-ai-drawer');
+      const simpleAiBoxLabel = document.getElementById('simple-ai-box-label');
+      const simpleCopyBtn = document.getElementById('copy-simple-prompt-btn');
+      const simplePromptEl = document.getElementById('simple-ai-prompt');
 
       let originPageUrl = '';
       let turnstileToken = '';
@@ -786,18 +801,83 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
           prefix: 'Correction',
           placeholderSubject: 'ex. Platon, Kant, Justice…',
           placeholderDetails: 'Quelle erreur, coquille ou imprécision avez-vous repérée ?',
+          aiLabel: 'Corriger une erreur',
+          aiAction:
+            "corriger une erreur ou une imprécision sur une fiche de l'encyclopédie philosophique ouverte philo.page",
+          aiGoal:
+            'Aide-moi à vérifier le point à corriger et à rédiger une proposition claire, rigoureuse et en français',
         },
         idee: {
           prefix: 'Proposition',
           placeholderSubject: 'ex. Simone Weil, Ibn Sina, Concept d’absurde…',
           placeholderDetails: 'Pourquoi ce penseur, cette œuvre ou ce concept serait-il utile sur philo.page ?',
+          aiLabel: 'Proposer un sujet',
+          aiAction:
+            "proposer un nouveau sujet sur l'encyclopédie philosophique ouverte philo.page",
+          aiGoal:
+            "Aide-moi à préparer une proposition claire, rigoureuse et en français expliquant l'intérêt de ce sujet et ses repères essentiels",
         },
         source: {
           prefix: 'Enrichissement',
           placeholderSubject: 'ex. Malebranche, L’Éthique de Spinoza…',
           placeholderDetails: 'Quel ajout, précision ou citation vérifiée souhaitez-vous partager ?',
+          aiLabel: 'Enrichir avec une source',
+          aiAction:
+            "enrichir une fiche de l'encyclopédie philosophique ouverte philo.page avec des sources fiables",
+          aiGoal: 'Aide-moi à rédiger un ajout clair, rigoureux et en français',
         },
       };
+
+      function getSelectedKind() {
+        const checked = simpleForm?.querySelector('input[name="kind"]:checked');
+        const val = checked ? checked.value : 'erreur';
+        return KIND_META[val] ? val : 'erreur';
+      }
+
+      function buildSimpleAiPrompt() {
+        const kind = getSelectedKind();
+        const meta = KIND_META[kind] || KIND_META.erreur;
+        const subject = (subjectInput?.value || '').trim();
+        const lines = [
+          `Je souhaite ${meta.aiAction}.`,
+          `Sujet : ${subject || "[indiquez ici le penseur, l'œuvre ou le concept]"}`,
+        ];
+        if (originPageUrl) {
+          lines.push(`Fiche : ${originPageUrl}`);
+        }
+        lines.push(
+          '',
+          `${meta.aiGoal} :`,
+          "1. Appuie-toi uniquement sur des sources fiables et vérifiables (Stanford Encyclopedia of Philosophy, Britannica, Gallica, Perseus, Internet Archive, Wikisource relu, éditions publiées) — pas uniquement Wikipédia.",
+          "2. Pour chaque citation, donne le texte exact et la référence précise (œuvre, chapitre ou page). Si tu n'es pas certain d'une citation mot à mot, ne l'invente pas : propose une reformulation ou signale qu'elle reste à vérifier.",
+          '3. Si deux dates ou interprétations existent, mentionne les deux sans trancher arbitrairement.',
+          '4. Présente ta réponse en deux blocs courts prêts à coller dans le formulaire :',
+          '   - Proposition : le texte clair à suggérer',
+          "   - Source(s) : les liens HTTPS et/ou références d'édition consultées"
+        );
+        return lines.join('\n');
+      }
+
+      function renderSimpleAiPrompt() {
+        const kind = getSelectedKind();
+        const meta = KIND_META[kind] || KIND_META.erreur;
+        const subject = (subjectInput?.value || '').trim();
+        if (simplePromptEl) {
+          simplePromptEl.textContent = buildSimpleAiPrompt();
+        }
+        if (simpleAiBoxLabel) {
+          simpleAiBoxLabel.textContent = subject
+            ? `Modèle IA · ${meta.aiLabel} · ${subject}`
+            : `Modèle IA · ${meta.aiLabel}`;
+        }
+      }
+
+      function setSimpleAiOpen(isOpen) {
+        if (!simpleAiToggle || !simpleAiDrawer) return;
+        simpleAiToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        simpleAiDrawer.hidden = !isOpen;
+        if (isOpen) renderSimpleAiPrompt();
+      }
 
       function selectKind(kind) {
         const safeKind = KIND_META[kind] ? kind : 'erreur';
@@ -809,6 +889,7 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
         const meta = KIND_META[safeKind];
         if (subjectInput) subjectInput.placeholder = meta.placeholderSubject;
         if (detailsInput) detailsInput.placeholder = meta.placeholderDetails;
+        renderSimpleAiPrompt();
       }
 
       function setOriginContext(title, url) {
@@ -821,6 +902,7 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
             originBanner.hidden = true;
           }
         }
+        renderSimpleAiPrompt();
       }
 
       function showStatus(message, showFallbackLink) {
@@ -945,9 +1027,16 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
       });
 
       originClearBtn?.addEventListener('click', () => {
-        setOriginContext('', '');
         if (subjectInput) subjectInput.value = '';
+        setOriginContext('', '');
         subjectInput?.focus();
+      });
+
+      subjectInput?.addEventListener('input', renderSimpleAiPrompt);
+
+      simpleAiToggle?.addEventListener('click', () => {
+        const isOpen = simpleAiToggle.getAttribute('aria-expanded') === 'true';
+        setSimpleAiOpen(!isOpen);
       });
 
       githubFallbackBtn?.addEventListener('click', openGithubIssueUrl);
@@ -957,6 +1046,7 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
         updateDetailsCount();
         selectKind('erreur');
         setOriginContext('', '');
+        setSimpleAiOpen(false);
         showStatus('', false);
         if (successBox) successBox.hidden = true;
         if (simpleForm) simpleForm.hidden = false;
@@ -1107,11 +1197,11 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
         }
       }
 
-      const simpleCopyBtn = document.getElementById('copy-simple-prompt-btn');
-      const simplePromptEl = document.getElementById('simple-ai-prompt');
       simpleCopyBtn?.addEventListener('click', () => {
         copyText(simplePromptEl?.textContent || '', simpleCopyBtn, 'Copier ce modèle');
       });
+
+      renderSimpleAiPrompt();
 
       /* ---------------- Advanced AI Prompt Studio ---------------- */
       const tabs = Array.from(document.querySelectorAll('.mission-tab'));
@@ -1621,6 +1711,83 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
     color: var(--text);
   }
 
+  .field-label-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem 0.75rem;
+  }
+
+  .ai-helper-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.24rem 0.68rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.79rem;
+    font-weight: 500;
+    line-height: 1.3;
+    cursor: pointer;
+    transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+  }
+
+  .ai-helper-toggle:hover,
+  .ai-helper-toggle[aria-expanded='true'] {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .ai-helper-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .ai-helper-spark {
+    color: var(--accent);
+    font-size: 0.8rem;
+    line-height: 1;
+  }
+
+  .ai-helper-caret {
+    font-size: 0.76rem;
+    line-height: 1;
+    transition: transform 0.16s ease;
+  }
+
+  .ai-helper-toggle[aria-expanded='true'] .ai-helper-caret {
+    transform: rotate(180deg);
+  }
+
+  .ai-helper-drawer {
+    margin: 0.2rem 0 0.35rem;
+    padding: 0.85rem 0.95rem;
+    border-radius: 9px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+  }
+
+  .ai-helper-drawer[hidden] {
+    display: none;
+  }
+
+  .ai-helper-intro {
+    margin: 0 0 0.7rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .ai-helper-drawer .prompt-pre-compact {
+    font-size: 0.84rem;
+    max-height: 240px;
+  }
+
   .field-opt {
     font-weight: 400;
     color: var(--text-muted);
@@ -1923,33 +2090,6 @@ const contribuerBreadcrumb = buildBreadcrumbJsonLd([
 
   .starter-suggest:hover {
     text-decoration: underline;
-  }
-
-  /* Collapsible simple AI helper — matching .emp-formula-box */
-  .helper-details {
-    background: var(--bg-elevated);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 0.9rem 1.2rem;
-    box-shadow: var(--shadow-sm);
-  }
-
-  .helper-details summary {
-    cursor: pointer;
-    font-weight: 600;
-    font-size: 0.94rem;
-    color: var(--text);
-  }
-
-  .helper-body {
-    margin-top: 0.85rem;
-  }
-
-  .helper-body > p {
-    margin: 0 0 0.85rem;
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    line-height: 1.55;
   }
 
   /* Golden rules */
