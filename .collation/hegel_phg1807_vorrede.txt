@@ -1,0 +1,272 @@
+# source : https://archive.org/details/GWFHegel1807PhanomenologieDesGeistesPhenomenologyOfSpirit
+# Hegel, Phänomenologie des Geistes (première édition Bamberg/Würzburg : Joseph Anton Goebhardt, 1807) —
+# texte allemand retranscrit en alphabet latin d'après l'édition de 1807, accompagné de la traduction anglaise de Terry Pinkard (copyright 2008, d'après la page de titre reproduite).
+# Vorrede §§16 (fin)-20 : folios imprimés 15-17 (pages scannées 19-21 du PDF), couche OCR du PDF extraite par pypdfium2.
+# Chaque page scannée porte le folio de la traduction anglaise en tête (« 15 Preface ») ; la colonne allemande partage la même feuille.
+# Texte conservé tel quel (colonnes anglaise et allemande), sans correction : les deux colonnes sont reproduites.
+
+@@PAGE 15@@
+15 Preface
+philosophy of recent times and which has 
+been generated once again in it will not 
+disappear from science even though its 
+inadequacy is well known and felt. It will 
+not disappear until the knowledge of 
+absolute actuality has become completely 
+clear about its own nature. – Taking into 
+consideration that working out any general 
+idea20 is made easier by first having it right 
+before us, it is worth indicating here at least 
+very roughly what those ideas are. At the 
+same time, we should also take this 
+opportunity to rid ourselves of certain 
+habits of thought which only impede 
+philosophical cognition.
+aus der Wissenschaft nicht verschwinden, 
+bis das Erkennen der absoluten 
+Wirklichkeit sich über seine Natur 
+vollkommen klar geworden ist. - In der 
+Rücksicht, daß die allgemeine Vorstellung, 
+wenn sie dem, was ein Versuch ihrer 
+Ausführung ist, vorangeht, das Auffassen 
+der letztern erleichtert, ist es dienlich, das 
+Ungefähre derselben hier anzudeuten, in 
+der Absicht zugleich, bei dieser 
+Gelegenheit einige Formen zu entfernen, 
+deren Gewohnheit ein Hindernis für das 
+philosophische Erkennen ist.
+17. In my view, which must be justified by 
+the exposition of the system itself, 
+everything hangs on apprehending and 
+expressing the truth not merely as 
+substance but also equally as subject. At 
+the same time, it is to be noted that 
+substantiality comprises within itself the 
+universal, that is, it comprises not only the 
+immediacy of knowledge but also the 
+immediacy of being, that is, immediacy for
+knowledge. – If taking God to be the one
+substance shocked the age in which this 
+was articulated, then that was in part 
+because of an instinctive awareness that in 
+such a view self-consciousness merely 
+perishes and is not preserved. However, on 
+the other hand, the opposite view, which 
+itself clings to thought as thought, that is, 
+which holds fast to universality, is exactly 
+the same simplicity, that is, it is itself 
+undifferentiated, unmoved substantiality. 
+But, thirdly, if thought merely unifies the 
+being of substance with itself and grasps 
+immediacy, that is, intuition, as thought, 
+then there is the issue about whether this 
+intellectual intuition does not then itself 
+relapse into inert simplicity and thereby 
+present actuality itself in a fully non-actual 
+mode. 
+17. Es kömmt nach meiner Einsicht, 
+welche sich durch die Darstellung des 
+Systems selbst rechtfertigen muß, alles 
+darauf an, das Wahre nicht als Substanz, 
+sondern ebensosehr als Subjekt aufzufassen 
+und auszudrücken. Zugleich ist zu 
+bemerken, daß die Substantialität sosehr 
+das Allgemeine oder die Unmittelbarkeit 
+des Wissens als diejenige, welche Sein oder 
+Unmittelbarkeit für das Wissen ist, in sich 
+schließt. - Wenn, Gott als die eine Substanz 
+zu fassen, das Zeitalter empörte, worin 
+diese Bestimmung ausgesprochen wurde, 
+so lag teils der Grund hievon in dem 
+Instinkte, daß darin das Selbstbewußtsein 
+nur untergegangen, nicht erhalten ist, teils 
+aber ist das Gegenteil, welches das Denken 
+als Denken festhält, die Allgemeinheit, 
+dieselbe Einfachheit oder ununterschiedne, 
+unbewegte Substantialität, und wenn 
+drittens das Denken das Sein der Substanz 
+als solche mit sich vereint und die 
+Unmittelbarkeit oder das Anschauen als 
+Denken erfaßt, so kömmt es noch darauf 
+an, ob dieses intellektuelle Anschauen 
+nicht wieder in die träge Einfachheit 
+zurückfällt, und die Wirklichkeit selbst auf 
+eine unwirkliche Weise darstellt.
+ 20 Vorstellung
+
+@@PAGE 16@@
+Preface 16
+18. Furthermore, the living substance is the 
+being that is in truth subject, or, what 
+amounts to the same thing, it is in truth 
+actual only insofar as it is the movement of 
+self-positing, that is, that it is the mediation 
+of itself and its becoming-other-to-itself. 
+As subject, it is pure, simple negativity, and 
+precisely by virtue of that, it is the 
+estrangement of what is simple, that is, it is 
+the doubling which posits oppositions and 
+which is once again the negation of this 
+indifferent diversity and its opposition. 
+That is, it is only this self-restoring parity, 
+the reflective turn into itself in its otherness 
+– What is the truth is not an originary unity
+as such, that is, not an immediate unity as 
+such. It is the coming-to-be of itself, the 
+circle that presupposes its end as its goal 
+and has its end for its beginning, and which 
+is actual only through this accomplishment 
+and its end.
+18. Die lebendige Substanz ist ferner das 
+Sein, welches in Wahrheit Subjekt, oder, 
+was dasselbe heißt, welches in Wahrheit 
+wirklich ist, nur insofern sie die Bewegung 
+des Sich-selbst-setzens, oder die 
+Vermittlung des Sich-anders-werdens mit 
+sich selbst ist. Sie ist als Subjekt die reine 
+einfache Negativität, eben dadurch die 
+Entzweiung des Einfachen, oder die 
+entgegensetzende Verdopplung, welche 
+wieder die Negation dieser gleichgültigen 
+Verschiedenheit und ihres Gegensatzes ist; 
+nur diese sich wiederherstellende
+Gleichheit oder die Reflexion im 
+Anderssein in sich selbst - nicht eine 
+ursprüngliche Einheit als solche, oder 
+unmittelbare als solche, ist das Wahre. Es 
+ist das Werden seiner selbst, der Kreis, der 
+sein Ende als seinen Zweck voraussetzt 
+und zum Anfange hat, und nur durch die 
+Ausführung und sein Ende wirklich ist.
+19. Although the life of God and divine 
+cognition might thus be articulated as a 
+game love plays with itself, this Idea21 will 
+be downgraded into edification, even into 
+triteness, if it lacks the seriousness, the 
+suffering, the patience, and the labor of the 
+negative. In itself that life is indeed an 
+unalloyed parity and unity with itself, since 
+in such a life there is nothing serious in 
+otherness and alienation nor in overcoming 
+this alienation. However, this in-itself is 
+abstract universality, in which both its 
+nature, which is to be for itself, and the 
+self-movement of the form are left out of 
+view. If the form is said to be in parity 
+with the essence, then it is for that very 
+reason a bald misunderstanding to suppose 
+that cognition can be content with the initself, that is, the essence, but can do 
+without the form – that the absolute 
+principle, or the absolute intuition, can 
+make do without working out the former or 
+19. Das Leben Gottes und das göttliche 
+Erkennen mag also wohl als ein Spielen der 
+Liebe mit sich selbst ausgesprochen 
+werden; diese Idee sinkt zur Erbaulichkeit 
+und selbst zur Fadheit herab, wenn der 
+Ernst, der Schmerz, die Geduld und Arbeit 
+des Negativen darin fehlt. An sich ist jenes 
+Leben wohl die ungetrübte Gleichheit und 
+Einheit mit sich selbst, der es kein Ernst 
+mit dem Anderssein und der Entfremdung, 
+so wie mit dem Überwinden dieser 
+Entfremdung ist. Aber dies An-sich ist die 
+abstrakte Allgemeinheit, in welcher von 
+seiner Natur, für sich zu sein, und damit 
+überhaupt von der Selbstbewegung der 
+Form abgesehen wird. Wenn die Form als 
+dem Wesen gleich ausgesagt wird, so ist es 
+eben darum ein Mißverstand, zu meinen, 
+daß das Erkennen sich mit dem An-sich 
+oder dem Wesen begnügen, die Form aber 
+ersparen könne; - daß der absolute 
+Grundsatz oder die absolute Anschauung, 
+ 21 Idee
+
+@@PAGE 17@@
+17 Preface
+without the development of the latter. 
+Precisely because the form is as essential to 
+the essence as the essence is to itself, the 
+essence must not be grasped and expressed 
+as mere essence, which is to say, as 
+immediate substance or as the pure selfintuition of the divine. Rather, it must 
+likewise be grasped as form in the entire 
+richness of the developed form, and only 
+thereby is it grasped and expressed as the 
+actual.
+die Ausführung des erstern oder die 
+Entwicklung der andern entbehrlich mache. 
+Gerade weil die Form dem Wesen so 
+wesentlich ist, als es sich selbst, ist es nicht 
+bloß als Wesen, d.h. als unmittelbare 
+Substanz, oder als reine Selbstanschauung 
+des Göttlichen zu fassen und auszudrücken, 
+sondern ebensosehr als Form und im 
+ganzen Reichtum der entwickelten Form; 
+dadurch wird es erst als Wirkliches gefaßt 
+und ausgedrückt.
+20. The truth is the whole. However, the 
+whole is only the essence completing itself 
+through its own development. This much 
+must be said of the absolute: It is 
+essentially a result, and only at the end is it 
+what it is in truth. Its nature consists 
+precisely in this: To be actual, to be 
+subject, that is, to be the becoming-ofitself. As contradictory as it might seem, 
+namely, that the absolute is to be 
+comprehended essentially as a result, even 
+a little reflection will put this mere 
+semblance of contradiction in its rightful 
+place. The beginning, the principle, or the 
+absolute as it is at first, that is, as it is 
+immediately articulated, is merely the 
+universal. But just as my saying “all
+animals” can hardly count as an expression 
+of zoology, it is likewise obvious that the 
+words, “absolute,” “divine,” “eternal,” and 
+so on, do not express what is contained in 
+them; – and it is only such words which in 
+fact express intuition as the immediate. 
+Whatever is more than such a word, even 
+the mere transition to a proposition, is a 
+becoming-other which must be redeemed, 
+that is, it is a mediation. However, it is this 
+mediation which is rejected with such 
+horror as if somebody, in making more of 
+mediation than in claiming both that it 
+itself is nothing absolute and that it in no 
+way exists in the absolute, would be 
+abandoning absolute cognition altogether. 
+20. Das Wahre ist das Ganze. Das Ganze 
+aber ist nur das durch seine Entwicklung 
+sich vollendende Wesen. Es ist von dem 
+Absoluten zu sagen, daß es wesentlich 
+Resultat, daß es erst am Ende das ist, was 
+es in Wahrheit ist; und hierin eben besteht 
+seine Natur, Wirkliches, Subjekt, oder 
+Sich-selbst-werden, zu sein. So 
+widersprechend es scheinen mag, daß das 
+Absolute wesentlich als Resultat zu 
+begreifen sei, so stellt doch eine geringe 
+Überlegung diesen Schein von 
+Widerspruch zurecht. Der Anfang, das 
+Prinzip, oder das Absolute, wie es zuerst 
+und unmittelbar ausgesprochen wird, ist 
+nur das Allgemeine. Sowenig, wenn ich 
+sage: alle Tiere, dies Wort für eine 
+Zoologie gelten kann, ebenso fällt es auf, 
+daß die Worte des Göttlichen, Absoluten, 
+Ewigen u.s.w. das nicht aussprechen, was 
+darin enthalten ist; - und nur solche Worte 
+drücken in der Tat die Anschauung als das 
+Unmittelbare aus. Was mehr ist, als ein 
+solches Wort, der Übergang auch nur zu 
+einem Satze, ist ein Anderswerden, das 
+zurückgenommen werden muß, ist eine 
+Vermittlung. Diese aber ist das, was 
+perhorresziert wird, als ob dadurch, daß 
+mehr aus ihr gemacht wird denn nur dies, 
+daß sie nichts Absolutes und im Absoluten 
+gar nicht sei, die absolute Erkenntnis 
+aufgegeben wäre.
