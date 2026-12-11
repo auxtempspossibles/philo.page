@@ -1,0 +1,751 @@
+# source : https://fr.wikisource.org/wiki/La_R%C3%A9publique_%28trad._Chambry%29/Livre_I
+# page Wikisource : La République (trad. Chambry)/Livre I
+# obtenu par scripts/collation.py dump ; les repères @@PAGE n@@ donnent la page imprimée
+# de l'édition transcrite, telle que l'ancre <span class="pagenum" id="n"> la porte.
+
+PlatonLa République, livres I-IIITraduction par Émile Chambry.Les Belles Lettres, 1932 (p. 2-92).◄  IntroductionLivre II  ►Livre IbookLa République, livres I-IIIPlatonÉmile ChambryLes Belles Lettres1932ParisVLivre IPlaton - Œuvres complètes, Les Belles Lettres, tome VI.djvuPlaton - Œuvres complètes, Les Belles Lettres, tome VI.djvu/92-92  
+
+@@PAGE 2@@
+
+ LA RÉPUBLIQUE
+[ou De la justice, dialogue politique.] 
+
+ LIVRE I
+
+PERSONNAGES DU DIALOGUE :
+SOCRATE,GLAUCON,  POLÉMARQUE,  THRASYMAQUE,ADIMANTE,  CÉPHALE.
+327Socrate à la fête des Bendidies.
+
+I  J’étais descendu hier au Pirée avec Glaucon, fils d’Ariston, pour faire ma prière à la déesse[1] et aussi pour voir comment on célébrerait la fête, qui avait lieu pour la première fois. Or j’ai trouvé bien belle la procession des habitants, et non moins magnifique celle que menaient les Thraces. Après avoir fait notre prière et vu la cérémonie, bnous revenions à la ville. Nous ayant vus de loin prendre le chemin du retour, Polémarque, fils de Céphale, dit à son esclave de courir après nous et de nous prier de l’attendre. Le jeune homme arrivant derrière moi me prit par le manteau : « Polémarque, dit-il, vous prie de l’attendre. » Je me retournai et lui demandai où était son maître. « Le voici, dit-il, qui vient derrière moi ; attendez-le. — Eh bien ! nous allons l’attendre », dit Glaucon.
+cQuelques instants après, Polémarque arrivait, avec Adimante, frère de Glaucon, Nicératos, fils de Nicias, et un certain nombre d’autres, qui revenaient de la procession. 
+@@PAGE 4@@
+
+Alors Polémarque dit : Vous m’avez l’air, Socrate, de prendre le chemin de la ville pour vous en retourner. 
+Ce n’est pas mal deviné, dis-je. 
+Eh bien ! tu vois, reprit-il, combien nous sommes. 
+Oui, sans doute. 
+Alors, ajouta-t-il, ou bien vous serez plus forts que nous tous, ou vous allez rester ici. 
+N’y a-t-il pas, demandai-je, une autre alternative, qui serait de vous convaincre qu’il faut nous laisser partir ?
+Seriez-vous de force, reprit-il, à convaincre des gens qui ne veulent pas entendre ?
+Nullement, dit Glaucon. 
+Alors mettez-vous dans la tête qu’on ne vous écoutera pas. 
+328Adimante à son tour prenant la parole : Peut-être aussi, dit-il, ne savez-vous pas qu’il y aura le soir une course aux flambeaux à cheval, en l’honneur de la déesse ?
+À cheval ! m’écriai-je ; voilà qui est nouveau. C’est à cheval qu’ils tiendront et se passeront les flambeaux et se disputeront le prix ? Est-ce bien cela que tu veux dire ?
+C’est bien cela, répondit Polémarque. En outre il y aura une fête de nuit qui vaut la peine d’être vue. Nous sortirons après dîner, nous assisterons à la fête ; nous y rencontrerons une foule de jeunes gens et nous causerons. Restez donc, et bne vous faites pas prier. 
+Alors Glaucon : Je vois bien, dit-il, qu’il faut rester. 
+Eh bien, si c’est ton avis, dis-je, prenons-en notre parti. 
+
+Conversationde Céphaleet de Socratesur les ennuisde la vieillesse.
+
+II  Nous nous rendîmes donc chez Polémarque ; et là, nous trouvâmes Lysias et Euthydème, ses frères, et avec eux Thrasymaque de Chalcédoine, Charmantide de Paeanée et Clitophon, fils d’Aristonyme[2]. À l’intérieur il y avait aussi le père de Polémarque, c Céphale ; je le trouvai beaucoup vieilli ; car il y avait longtemps que je ne l’avais pas vu. Il était assis sur un 
+@@PAGE 6@@
+siège garni d’un coussin et portait une couronne sur la tête, parce qu’il venait de faire un sacrifice dans la cour. Nous nous assîmes près de lui ; car il y avait là un certain nombre de sièges rangés en cercle. 
+Aussitôt qu’il m’aperçut, Céphale me salua et me dit : Tu ne descends guère souvent nous voir au Pirée, Socrate ; c’est un tort de ta part. Si moi, j’avais encore assez de force pour faire d’un pied léger le trajet de la ville, tu n’aurais pas d besoin de venir ici : c’est nous qui irions chez toi. Mais maintenant c’est à toi de venir ici plus souvent. Je te dirai en effet que, si pour moi les plaisirs des sens sont fanés, je sens croître d’autant le goût et le plaisir de la conversation. Fais-moi donc la grâce, sans renoncer à la compagnie de ces jeunes gens, de venir ici et de fréquenter chez nous, comme chez d’intimes amis. 
+Et moi, Céphale, répondis-je, j’aime à converser avec les e gens d’un grand âge ; il me semble qu’il faut apprendre d’eux, puisqu’ils nous ont devancés sur une route que nous aurons peut-être aussi à parcourir, de quelle nature est cette route, si elle est rude et pénible, ou facile et commode. Aussi j’aurais plaisir à connaître ton sentiment sur ce que les poètes appellent « le seuil de la vieillesse », puisque tu es arrivé à ce moment de la vie, si c’est un passage difficile de l’existence, ou si tu as autre chose à en dire. 
+
+329III  Oui, par Zeus, je veux bien, Socrate, te dire mon sentiment sur ce point. Souvent en effet nous nous réunissons ensemble entre vieillards à peu près du même âge, justifiant ainsi le vieux proverbe. Or la plupart d’entre nous se lamentent dans ces réunions : ils regrettent les plaisirs de la jeunesse, ils se rappellent les délices de l’amour, du vin, de la
+ 
+@@PAGE 8@@
+bonne chère et d’autres amusements du même genre, et ils se chagrinent, comme s’ils avaient perdu des biens considérables ; il faisait bon vivre alors ; à présent ce n’est même b plus vivre. Quelques-uns se plaignent aussi des outrages auxquels leur grand âge les expose de la part de leurs proches, et là-dessus ils rebattent tous les maux dont la vieillesse est pour eux la cause. Mon avis à moi, Socrate, c’est que ces vieillards ne touchent pas la véritable cause ; car, si la vieillesse était la vraie cause, elle aurait eu le même effet sur moi et sur tous ceux qui sont arrivés à cet âge[3]. Or j’ai rencontré au contraire des vieillards animés de sentiments bien différents, entre autres le poète Sophocle. J’étais un jour près de lui, c quand on lui demanda : « Où en es-tu, Sophocle, à l’égard de l’amour ? es-tu encore capable d’entreprendre une femme ? – Tais-toi, l’ami, répondit Sophocle ; je suis enchanté d’être échappé de l’amour, comme si j’étais échappé des mains d’un maître enragé et sauvage. » Sa réponse me parut belle alors, et aujourd’hui encore elle ne me paraît pas moins belle. Il est certain en effet qu’à l’égard de ces troubles des sens la vieillesse assure la paix et la franchise complètes. Quand les passions ont perdu leur violence et se sont relâchées, c’est à d la lettre que le mot de Sophocle se réalise : on est délivré d’une foule de tyrans forcenés. Quant à ces regrets des vieillards et à leurs chagrins domestiques, il n’y a qu’une sorte de cause, et ce n’est pas la vieillesse, Socrate, mais le caractère des hommes. S’ils sont sages et d’humeur facile, la vieillesse alors est peu pénible ; sinon, Socrate, ce n’est pas seulement la vieillesse, c’est encore la jeunesse qui est fâcheuse, avec un caractère difficile.
+
+IV  Et moi, émerveillé de sa réponse, et désireux de l’entendre encore, je le poussai à continuer en lui disant : Je 
+@@PAGE 10@@
+em’imagine, Céphale, que, quand tu parles de la sorte, la majorité de tes auditeurs ne t’approuvent pas ; ils croient plutôt que, si tu supportes facilement la vieillesse, ce n’est point grâce à ton caractère, mais à ta grosse fortune ; car les riches ont, dit-on, bien des consolations. — Tu dis vrai, répondit-il, ils ne m’approuvent pas, et ils ont un peu raison, mais pas autant qu’ils le croient. La vérité se trouve dans la réponse de Thémistocle à l’homme de Sériphos[4]. Celui-ci l’injuriait 330 en lui disant que ce n’était pas à son mérite, mais à sa patrie qu’il devait sa réputation. « Il est vrai, répliqua-t-il, que, si j’étais de Sériphos, je ne serais pas célèbre ; mais toi non plus, si tu étais d’Athènes. » Le mot s’applique bien aux gens peu fortunés qui trouvent la vieillesse pénible : l’homme raisonnable ne saurait supporter la vieillesse avec une aisance parfaite, s’il est dans la pauvreté ; mais l’homme déraisonnable aura beau être riche : la richesse n’adoucira pas son humeur. 
+Dis-moi, Céphale, repris-je ; le gros de ta fortune te vient-il d’un héritage de famille, ou si tu l’as beaucoup augmentée toi-même ? 
+b Si je l’ai augmentée, Socrate ? répliqua-t-il ; dans cette question de fortune, j’ai tenu le milieu entre mon grand-père et mon père. Mon grand-père, dont je porte le nom, hérita d’une fortune à peu près égale à celle que je possède actuellement, et il l’accrut de plusieurs fois autant ; mais Lysanias, mon père, la ramena au-dessous de ce qu’elle est à présent. Pour moi, il me suffit de laisser à mes enfants que voici une fortune, non pas moindre, mais un peu supérieure à celle que j’ai reçue en héritage. 
+Si je t’ai fait cette question, dis-je, c’est que tu m’as semblé c médiocrement attaché à la richesse : c’est généralement le cas de ceux qui ne l’ont pas acquise par eux-mêmes ; ceux qui la doivent à leur industrie y sont deux fois plus attachés que les autres. De même que les poètes aiment leurs vers et les pères leurs enfants, ainsi les hommes d’affaires s’attachent à leur fortune, parce qu’elle est leur ouvrage ; ils s’y attachent 
+@@PAGE 12@@
+encore, comme les autres hommes, pour l’utilité qu’ils en retirent. Aussi leur compagnie est-elle désagréable, parce qu’ils ne veulent parler que de leur richesse.
+C’est vrai, dit-il.
+
+dV  N’en doute pas, repris-je ; mais j’ai encore une question à te faire : quel est le plus grand avantage que tu crois avoir retiré de la possession d’une grosse fortune ? 
+C’est, dit-il, un avantage qu’il me serait sans doute impossible de faire apprécier à beaucoup de gens. Voici en quoi il consiste, Socrate, ajouta-t-il : quand un homme croit sentir les approches de la mort, il lui vient des craintes et des inquiétudes sur des choses qui auparavant le laissaient indifférent, et les récits qu’on fait de l’Hadès et du châtiment dont il faut payer là-bas les injustices commises ici, ces e récits dont il se moquait auparavant, portent maintenant le trouble dans son âme ; il craint qu’ils ne soient véritables ; et lui-même, soit parce qu’il est affaibli par la vieillesse, soit aussi parce qu’il est à présent plus près de l’autre monde, il les considère avec plus d’attention ; en tout cas, son âme se remplit de défiance et de frayeur ; dès lors il repasse et il examine les injustices qu’il a pu commettre. S’il trouve dans sa conduite beaucoup d’iniquités, il se réveille souvent de son sommeil, comme les enfants, il a peur et vit dans une 331affreuse attente ; si au contraire il n’a aucune faute à se reprocher, il a toujours auprès de lui une douce espérance, bienfaisante nourrice de sa vieillesse, comme parle Pindare ; car ce poète a dit bien joliment, Socrate, que lorsqu’un homme a mené une vie juste et sainte, 
+
+« La douce espérance l’accompagne, lui réchauffe le cœur et
+ 
+@@PAGE 14@@
+ 
+nourrit sa vieillesse, l’espérance qui gouverne souverainement l’esprit flottant des mortels[5]. »
+
+ 
+Ce sont là des paroles admirables. C’est en pensant à cela que je tiens la possession des richesses infiniment précieuse, non pas pour le premier venu, bmais pour l’homme sensé : ne pas tromper ni mentir, même involontairement, ne rien devoir, ni sacrifice à un dieu[6], ni argent à un homme, et en conséquence s’en aller sans crainte dans l’autre monde, voilà un avantage auquel la possession des richesses contribue grandement. Elle en a bien d’autres encore ; mais tout bien pesé, je soutiens, Socrate, que c’est bien là, aux yeux de l’homme sensé, le principal bienfait de la richesse. 
+
+cLa justice consiste-t-elle à payer ses dettes ? 
+
+Tu parles d’or, Céphale, répliquai-je. Mais cette vertu même, la justice, la définirons-nous simplement comme toi, le fait de dire la vérité et de rendre à chacun ce qu’on en a reçu, et ces deux choses mêmes ne sont-elles pas au contraire tantôt justes, tantôt injustes ? Par exemple, supposons qu’un homme ait reçu d’un ami en son bon sens des armes, et que cet ami devenu fou les redemande : tout le monde conviendra qu’il ne faut pas rendre un tel dépôt, que celui qui le rendrait ne ferait pas acte de justice, non plus que celui qui voudrait dire toute la vérité à un homme en cet état.
+dTu as raison, dit-il. 
+Ce n’est donc pas définir la justice que de la faire consister à dire la vérité et à rendre ce qu’on a reçu. 
+C’est la bien définir, au contraire, dit Polémarque prenant la parole, s’il en faut croire Simonide. 
+Pour moi, dit Céphale, je vous abandonne l’entretien : il faut que je m’occupe à présent de mon sacrifice[7]. 
+@@PAGE 16@@
+
+Alors, dis-je, Polémarque est ton héritier ?
+Sans doute, répliqua-t-il en riant ; et ce disant il s’en allait à son sacrifice.
+
+eVI  Dis-nous donc, repris-je, toi l’héritier de la discussion, ce que dit Simonide de la justice et en quoi tu l’approuves.
+Il dit qu’il est juste de rendre à chacun ce qu’on lui doit, et en cela je trouve qu’il a raison.
+Assurément, repris-je, il n’est pas facile de refuser créance à Simonide : c’est un sage et un homme divin[8]. Mais que veut-il dire ? Tu le sais peut-être, toi, Polémarque ; mais moi je l’ignore. Il est évident qu’il n’entend pas, comme nous le disions tout à l’heure, que, si un homme a mis un objet en dépôt chez quelqu’un, et qu’il le réclame sans avoir sa raison, il faut le lui rendre[9] ; et pourtant un dépôt est chose due,332 n’est-ce pas ?
+Oui. 
+Mais il faut bien se garder de rendre un dépôt, quand il est réclamé par un insensé ?
+C’est vrai, dit-il.
+Alors Simonide, semble-t-il, veut dire autre chose, quand il dit qu’il est juste de rendre ce qu’on doit ?
+Il veut dire autre chose, c’est indubitable. Sa pensée c’est qu’à des amis l’on doit faire du bien, sans jamais leur faire de mal.
+
+bLa justice consiste-t-elle à faire du bienà ses amis,et du mal à sesennemis ? 
+
+Je comprends, dis-je : ce n’est point rendre à quelqu’un ce qu’on lui doit que de lui remettre l’or qu’il nous a confié, s’il ne peut le recevoir et le reprendre qu’à son préjudice, et si celui qui reprend et celui qui restitue sont amis. N’est-ce pas là, selon toi, la pensée de Simonide ? 
+@@PAGE 18@@
+
+C’est tout à fait sa pensée. 
+Mais à des ennemis, faut-il rendre ce qu’on peut leur devoir ?
+Oui bien, dit-il, ce qu’on leur doit ; or ce qu’on doit à un ennemi, c’est, à mon avis, ce qui convient, c’est-à-dire du mal. 
+
+VII  Il paraît donc, dis-je, que Simonide a défini la justice à la façon cénigmatique des poètes. Son idée était, selon toute apparence, que la justice consiste à rendre à chacun ce qui convient ou, selon son expression, ce qu’on doit. 
+Eh bien, qu’y trouves-tu à reprendre ? demanda-t-il. 
+Si quelqu’un, repris-je, lui avait dit : « Au nom de Zeus, réponds-moi, Simonide. L’art qu’on appelle médecine, à qui donne-t-il ce qui est dû et convient, et que donne-t-il par là ? » que crois-tu qu’il nous aurait répondu ?
+Évidemment, dit-il, qu’il donne aux corps les remèdes, les aliments et les boissons. 
+Et l’art du cuisinier à qui donne-t-il ce qui est dû et convient, et que donne-t-il par là ?
+d Il donne aux mets des assaisonnements. 
+Bien ! Et maintenant l’art appelé justice, à qui et que donne-t-il ?
+Il répondit : S’il faut, Socrate, être conséquent avec ce que nous venons de dire, il rend des services aux amis et cause des dommages aux ennemis. 
+Donc faire du bien à ses amis et du mal à ses ennemis, voilà ce que Simonide appelle justice[10] ?
+Il me le semble. 
+Et maintenant, qui est le plus capable de faire du bien à des amis malades ou du mal à des ennemis sous le rapport de la maladie ou de la santé ?
+Le médecin. 
+@@PAGE 20@@
+
+e Et aux navigateurs, à l’égard des dangers de la mer ?
+Le pilote. 
+Et le juste, en quelle occasion et pour quelle œuvre est-il le plus capable d’aider ses amis et de nuire à ses ennemis ?
+À la guerre, pour attaquer les uns et défendre les autres, ce me semble. 
+Fort bien ; mais, mon cher Polémarque, on n’a que faire du médecin, quand on n’est pas malade. 
+C’est vrai. 
+Ni du pilote, quand on n’est pas sur mer. 
+Sans doute. 
+À ce compte on n’a que faire non plus de l’homme juste, lorsqu’on n’est pas en guerre[11] ?
+Ceci ne me semble pas du tout exact. 
+333 La justice est donc utile aussi en temps de paix ?
+Elle est utile. 
+Et l’agriculture aussi, n’est-ce pas ?
+Oui. 
+Pour recueillir les fruits de la terre ?
+Oui. 
+Le métier de cordonnier est utile aussi ?
+Oui. 
+Tu pourrais ajouter, n’est-ce pas, qu’il l’est pour nous procurer des chaussures ?
+Sans doute. 
+Et la justice, pour quel usage et quelle acquisition peux-tu dire qu’elle est utile en temps de paix ?
+Pour les conventions, Socrate. 
+Entends-tu par là des associations ou quelque autre chose ?
+Oui, des associations. 
+b Ceci posé, quel est le bon et utile associé pour placer les pièces au trictrac, l’homme juste ou le joueur de profession ?
+Le joueur de profession.
+ 
+@@PAGE 22@@
+
+Et pour poser des briques et des pierres, le juste est-il un associé plus utile et meilleur que le maçon ? 
+Non pas. 
+Mais si le cithariste est meilleur que le juste pour frapper les cordes, pour quelle affaire commune le juste est-il un meilleur associé que le cithariste ? 
+Pour les affaires d’argent, ce me semble. 
+Sauf le cas peut-être, Polémarque, où il faut faire usage de l’argent, par exemple s’il faut acheter ou vendre un cheval en commun ; calors, selon moi, c’est l’homme de cheval, n’est-ce pas ? 
+Il me le semble. 
+Et s’il s’agit d’un bateau, c’est le constructeur ou le pilote. 
+Il semble. 
+En quel cas donc le juste sera-t-il plus utile que les autres dans l’emploi que l’association fera de son or ou de son argent ? 
+Dans le cas d’un dépôt qu’on veut retrouver intact, 
+Socrate. 
+C’est-à-dire quand on ne veut faire aucun usage de son argent et qu’on le laisse oisif ? 
+Oui, vraiment. 
+C’est donc quand l’argent est inutilisé et pour cette raison même dque la justice est utile[12] ? 
+Apparemment. 
+Quand donc il faut conserver une serpette, la justice est utile à l’association et à l’individu ; mais quand il faut s’en servir, c’est l’art du vigneron. 
+Il le semble. 
+De même, s’il s’agit de garder un bouclier ou une lyre sans en faire usage, tu diras que la justice est utile ; mais que, s’il faut s’en servir, c’est l’art de l’hoplite ou du musicien. 
+Il le faut bien. 
+@@PAGE 24@@
+
+Et en général, à l’égard de n’importe quelle autre chose, la justice est inutile, quand on se sert de cette chose, et utile, quand on ne s’en sert pas ?
+Il y a apparence. 
+
+eVIII  Mais alors, mon ami, la justice n’est pas bonne à grand’chose, si elle n’est utile que pour les choses dont on ne fait pas usage. Mais examinons encore ceci. Est-ce que l’homme le plus adroit à porter des coups, soit au pugilat, soit dans toute autre espèce de lutte, est-ce que cet homme n’est pas aussi le plus adroit à se garder des coups qu’on lui porte ?
+Assurément si. 
+De même est-ce que l’homme habile à se garder d’une maladie, n’est pas aussi le plus habile à la donner en secret ?
+Je le crois pour ma part. 
+334 Mais alors si quelqu’un s’entend à dérober les desseins et toutes les entreprises de l’ennemi, le même homme saura aussi garder une armée ?
+Oui certes. 
+Par conséquent, lorsqu’un homme est habile à garder une chose, il est habile aussi à la dérober. 
+Il le semble. 
+Si donc le juste est habile à garder de l’argent, il est 
+habile aussi à le dérober. 
+C’est du moins, dit-il, une conséquence de ton raisonnement. 
+Ainsi le juste vient de nous apparaître comme une sorte de voleur, et il se pourrait que tu aies appris cela d’Homère. Homère en effet fait grand cas de l’aïeul maternel d’Ulysse, Autolycos, bet déclare qu’il surpassait tous les hommes dans l’art de dérober et de se parjurer. Par conséquent, selon toi, selon Homère, et selon Simonide, la justice paraît être une sorte d’art de voler, mais dans l’intérêt de ses amis et au préjudice de ses ennemis. N’est-ce pas ce que tu voulais dire[13] ? 
+@@PAGE 26@@
+
+Non par Zeus, s’écria-t-il ; mais je ne sais plus, moi, ce que je disais. Cependant je crois toujours que la justice consiste à servir ses amis et à nuire à ses ennemis.
+cMais qu’entends-tu par amis ? ceux qui paraissent honnêtes à qui les aime, ou ceux qui le sont réellement, même s’ils ne le paraissent pas ? et je fais la même question pour les ennemis.
+Il me paraît naturel, dit-il, d’aimer ceux qu’on estime honnêtes, et de haïr ceux qu’on juge méchants.
+Mais n’arrive-t-il pas aux hommes de s’y méprendre et d’estimer honnêtes beaucoup de gens qui ne le sont pas, et inversement ?
+Cela leur arrive.
+En conséquence, pour ces dupes, les gens de bien sont leurs ennemis, et les méchants, leurs amis ?
+C’est vrai.
+dNéanmoins, à leur égard, la justice consiste en ce cas à servir les méchants et à nuire aux gens de bien ?
+Il semble.
+Pourtant les gens de bien sont justes et incapables d’injustice.
+C’est vrai.
+Il est donc juste, d’après ce que tu dis, de faire du mal à ceux qui ne font aucune injustice ?
+À Dieu ne plaise ! Socrate, répondit-il ; le soutenir me paraît immoral.
+Alors c’est aux méchants, repris-je, qu’il est juste de nuire et aux bons qu’il est juste de faire du bien ?
+Ceci semble plus honnête que ce que tu disais tout à l’heure,
+eIl arrivera donc, Polémarque, que pour beaucoup de gens, abusés dans leur jugement sur les hommes, il sera juste de nuire à leurs amis, puisqu’ils ont pour amis des méchants, et de servir leurs ennemis, qui sont en effet d’honnêtes gens, conclusion directement opposée à ce que nous faisions dire à Simonide.
+Il n’est que trop vrai, dit-il ; mais corrigeons notre 
+ 
+@@PAGE 28@@
+définition de l’ami et de l’ennemi ; il y a chance qu’elle soit inexacte.
+Comment les avons-nous définis, Polémarque ?
+Celui qui paraît homme de bien, celui-là est l’ami.
+Eh bien ! à présent, dis-je, comment corriger notre définition ?
+L’ami, dit-il, est celui qui paraît et qui est réellement 335 homme de bien, tandis que celui qui le paraît, sans l’être, n’est ami qu’en apparence ; et il faut donner de l’ennemi la même définition.
+Dès lors, l’homme de bien sera, ce semble, l’ami, et le méchant l’ennemi ?
+Oui.
+Tu veux donc que nous ajoutions à l’idée du juste quelque chose de plus que ce que nous disions tout à l’heure, quand nous affirmions qu’il est juste de faire du bien à un ami, du mal à un ennemi. Il nous faut ajouter à présent qu’il est juste de faire du bien à un ami qui est bon, et du mal à un ennemi qui est méchant.
+bOui, dit-il, je trouve que cela serait bien dit.
+
+L’homme justene doit faire de malà personne. IX  Est-ce donc, repris-je, le fait d’un homme juste de faire du mal à un homme, quel qu’il soit ?
+Il est certain, répondit-il, qu’il faut faire du mal aux méchants qui sont en même temps nos ennemis.
+Mais, si l’on fait du mal aux chevaux, deviennent-ils meilleurs ou pires ?
+Pires.
+Relativement à la vertu des chiens ou à celle des chevaux ?
+À celle des chevaux.
+Et les chiens, si on leur fait du mal, ne deviennent-ils pas pires relativement à la vertu des chiens, et non à celle des chevaux ?
+Nécessairement.
+c Et pour les hommes, camarade, ne faut-il pas dire que, si on leur fait du mal, ils deviennent pires relativement à la vertu des hommes ?
+Si, assurément. 
+@@PAGE 30@@
+
+Mais la justice n’est-elle pas la vertu des hommes ?
+Il faut l’admettre aussi.
+Par conséquent, cher ami, ceux d’entre les hommes à qui l’on fait du mal deviennent fatalement plus injustes.
+Il paraît.
+Mais un musicien peut-il en vertu de son art rendre ignorant dans la musique ?
+Impossible.
+Et un écuyer peut-il en vertu de son art rendre maladroit à monter à cheval ?
+Ce n’est pas possible.
+Et l’homme juste peut-il par la justice rendre un autre homme injuste, et en général les gens de bien peuvent-ils d par la vertu rendre les autres méchants ?
+Non, cela ne se peut.
+Ce n’est pas en effet, je pense, le fait de la chaleur de refroidir, mais de son contraire.
+Oui.
+Ni de la sécheresse de mouiller, mais de son contraire.
+Assurément.
+Ni de l’homme de bien de faire du mal, mais de son contraire.
+Il y a apparence.
+Mais l’homme juste est-il homme de bien ?
+Sans nul doute.
+Ce n’est donc pas le fait de l’homme juste, Polémarque, de faire du mal à son ami, ni à qui que ce soit, mais de son contraire, l’homme injuste,
+e Il me semble, Socrate, que tu as tout à fait raison.
+Si donc quelqu’un prétend que la justice consiste à rendre à chacun ce qu’on lui doit, et s’il entend par là que le juste doit du mal à ses ennemis, comme il doit du bien à ses amis, ce langage n’est pas celui d’un sage ; car il n’est pas conforme à la vérité ; en effet il nous a paru évident qu’en aucun cas il n’est juste de faire du mal à quelqu’un[14]. 
+@@PAGE 32@@
+
+Je suis de ton avis, dit-il.
+En conséquence, repris-je, nous nous inscrirons en faux tous les deux contre quiconque avancera qu’une telle maxime est de Simonide, ou de Bias, ou de Pittacus ou de quelque autre sage vénéré.
+Je suis prêt, répondit-il, à soutenir la lutte avec toi.
+336Mais sais-tu, demandai-je, de qui me paraît être cette maxime, qu’il est juste de faire du bien à ses amis et du mal à ses ennemis ?
+De qui ? dit-il.
+Je pense qu’elle est de Périandre[15], ou de Perdiccas, ou de Xerxès, ou d’Isménias de Thèbes, ou de quelque autre personnage riche enivré de sa puissance.
+C’est très vrai, répondit-il.
+Voilà qui est acquis ; mais puisque nous avons trouvé que la justice ni le juste n’étaient point cela non plus, qu’est-ce que peut bien être la justice ?
+
+bIntervention de Thrasymaque.
+
+X À plusieurs reprises et dans le cours même de notre entretien, Thrasymaque avait tenté de jeter le grappin sur la discussion ; mais ses voisins l’avaient retenu, voulant nous entendre jusqu’à la fin. Mais, à la première pause que nous fîmes et au moment où je venais de dire ces derniers mots, il ne se contint plus, et se ramassant sur lui-même à la manière d’une bête fauve, il s’avança sur nous comme pour nous mettre en pièces.
+Polémarque et moi, nous nous sentîmes saisis d’une terreur panique. Mais lui, s’adressant à toute la compagnie, s’écria : cÀ quel verbiage vous amusez-vous depuis si longtemps, Socrate ? Pourquoi faites-vous les niais, et vous inclinez-vous alternativement l’un devant l’autre ? Veux-tu sincèrement savoir ce qu’est la justice, ne te borne pas à interroger et ne mets pas ta vanité à réfuter ce qu’on peut te répondre ; reconnais qu’il est plus facile d’interroger que de répondre, et à ton tour réponds et dis comment tu d définis la justice. Mais garde-toi de dire que c’est le devoir, ou l’utilité, ou l’avantage, ou le profit ou l’intérêt ; mais 
+@@PAGE 34@@
+énonce clairement et exactement ce que tu as à dire ; car je ne suis pas homme à me payer de pareilles balivernes.
+Ces paroles me frappèrent de stupeur ; je le regardai en tremblant, et je crois que, si je ne l’avais pas regardé le premier, j’aurais perdu la parole[16]. Heureusement au moment où il commençait à s’impatienter de notre discussion, j’avais jeté le premier les yeux sur lui ; eaussi trouvai-je la force de lui répondre, et je lui dis avec un léger tremblement : Ne te fâche pas contre nous, Thrasymaque ; si nous faisons fausse route dans l’examen de la question, lui et moi, sois persuadé que c’est contre notre intention. Tu sais bien que, si nous cherchions de l’or, nous ne serions pas disposés à nous incliner l’un devant l’autre et à compromettre nos chances d’en trouver ; et maintenant que nous cherchons la justice, bien plus précieux que des monceaux d’or, peux-tu nous croire assez insensés pour nous céder l’un à l’autre, au lieu de nous appliquer de tout notre sérieux à la découvrir ? Sois persuadé, cher ami, que nous y mettons tous nos soins ; mais le fait est, je le vois, que la tâche est au-dessus de nos forces. 337C’est donc de la pitié que vous autres, les habiles, devez avoir pour nous, bien plutôt que de la colère.
+
+XI  À ces mots, il fit un éclat de rire amer, et s’écria : Ô Hercule, voilà bien l’ironie ordinaire de Socrate ! Je le savais, moi, et j’avais prédit à la compagnie que tu refuserais de répondre, que tu singerais l’ignorant, et que tu ferais tout plutôt que de répondre, si on te posait quelque question.
+C’est que tu es un habile homme, Thrasymaque, repartis-je : tu savais bien que, si tu demandais à quelqu’un ce
+ 
+@@PAGE 36@@
+qu’est le nombre douze, ben prenant la précaution d’ajouter : « Prends garde, l’ami, à ne pas dire que c’est deux fois six, ni trois fois quatre, ni six fois deux, ni quatre fois trois, parce que je ne me contenterais pas de telles niaiseries », tu savais fort bien, n’est-ce pas, que personne ne répondrait à une question ainsi posée. Mais s’il te disait : « Que prétends-tu, Thrasymaque ? que je ne fasse aucune des réponses que tu viens de dire, même si, ô merveilleux homme, la vraie réponse se trouve être une de celles-là, et que je dise autre chose que la vérité ? est-ce là ou non ce que tu prétends ? », cque répondrais-tu à cela ?
+Vraiment, s’écria-t-il, voilà qui a bien du rapport avec ce que j’ai dit !
+Pourquoi non ? dis-je ; mais en admettant même que les deux cas diffèrent, si celui qu’on interroge les juge pareils, penses-tu qu’il se gênera de répondre ce qui lui paraît juste à lui, que nous le lui défendions ou non ?
+Vas-tu donc agir ainsi, toi aussi ? répondit-il ; vas-tu faire une des réponses que je t’ai interdites ?
+Je ne serais pas surpris, dis-je, si après réflexion, je prenais ce parti.
+dMais quoi ! reprit-il, si je vous montre qu’outre toutes ces réponses il y en a une autre à faire sur la justice, et meilleure que celles-là, à quoi te condamnes-tu ?
+À quoi ? dis-je, sinon à la peine qui convient à un ignorant, c’est-à-dire d’apprendre de celui qui sait : c’est celle à laquelle moi aussi je me condamne.
+Tu es bien bon, dit-il ; mais outre la peine d’apprendre, tu paieras aussi de l’argent[17].
+Soit ! quand j’en aurai, dis-je.
+Mais tu en as, dit Glaucon ; s’il ne tient qu’à l’argent, parle, Thrasymaque ; nous nous cotiserons tous pour Socrate.
+eC’est cela ! n’est-ce pas ? s’écria-t-il, pour que Socrate en
+ 
+@@PAGE 38@@
+fasse à son ordinaire, qu’il ne réponde pas, lui, mais que, dès qu’un autre donnera une réponse, il s’en empare, et se mette à réfuter.
+Comment répondre, excellent homme, dis-je, quand d’abord on ne sait pas et qu’on déclare ne pas savoir, quand ensuite, eût-on un avis sur le sujet, on s’est entendu intimer la défense de faire aucune des réponses qu’on juge pertinentes par une personne dont l’autorité n’est pas petite ? C’est plutôt à toi de parler, puisque tu te vantes de savoir et d’avoir quelque chose à dire. 338Ne refuse donc pas : fais-moi le plaisir de répondre et n’envie pas à Glaucon et aux autres le plaisir de s’instruire à tes leçons.
+
+XII  Quand j’eus dis ces mots, Glaucon et les autres le prièrent de ne pas se dérober. Pour Thrasymaque, on voyait bien qu’il avait envie de parler, afin de se faire applaudir ; car il pensait faire une réponse admirable ; mais il affectait d’insister pour que je fusse le répondant. À la fin, il céda, puis :
+Voilà, s’écria-t-il, le talent de Socrate : il ne veut, lui, rien enseigner ; bmais il va partout s’instruire auprès des autres, sans même leur en savoir gré.
+Quand tu dis que je m’instruis près des autres, répondis-je, tu dis vrai, Thrasymaque ; mais quand tu affirmes que je ne paye pas de retour, tu es dans l’erreur : je paye autant que je peux ; mais je ne peux payer qu’en louanges, car je n’ai pas d’argent ; mais combien je suis empressé de louer ce qui me paraît bien dit, tu vas l’apprendre tout de suite, quand tu auras répondu ; ccar je pense que tu vas bien parler.
+
+Thrasymaquesoutient que lajustice est l’intérêtdu plus fort.
+
+Écoute donc, dit-il. Je soutiens, moi, que la justice n’est autre chose que l’intérêt du plus fort[18]. Eh bien ! qu’attends-tu pour applaudir ? tu ne t’y résoudras pas. 
+@@PAGE 40@@
+
+J’attends d’avoir compris, dis-je, ce que tu veux dire ; pour le moment je ne comprends pas encore. La justice est, dis-tu, l’intérêt du plus fort : qu’entends-tu par là, Thrasymaque ? Tu ne veux pas dire, je suppose, que si, Poulydamas[19], le lutteur au pancrace, est plus fort que nous et qu’il lui soit avantageux, pour soutenir ses forces, de manger de la viande de bœuf, dle même régime soit aussi pour nous, qui lui sommes inférieurs, à la fois avantageux et juste ?
+Tu me dégoûtes, Socrate ; tu prends les choses de manière à dénaturer totalement ma définition.
+Pas du tout, excellent ami, répondis-je ; mais explique-toi plus clairement.
+Eh bien ! ne sais-tu pas, dit-il, que les différents États sont ou monarchiques, ou démocratiques, ou aristocratiques ?
+Sans doute.
+Or dans tout État la force appartient au gouvernement constitué.
+C’est certain.
+eEh bien ! tout gouvernement établit toujours les lois dans son propre intérêt, la démocratie, des lois démocratiques ; la monarchie, des lois monarchiques, et les autres régimes de même ; puis, ces lois faites, ils proclament juste pour les gouvernés ce qui est leur propre intérêt, et, si quelqu’un les transgresse, ils le punissent comme violateur de la loi et de la justice. Voilà, mon excellent ami, ce que je prétends qu’est la justice uniformément dans tous les États : 339c’est l’intérêt du gouvernement constitué. Or c’est ce pouvoir qui a la force ; d’où il suit pour tout homme qui sait raisonner que partout c’est la même chose qui est juste, je veux dire l’intérêt du plus fort.
+À présent, dis-je, j’ai compris ce que tu veux dire ; mais est-ce vrai ou non ? c’est ce que je vais tâcher d’examiner. C’est donc l’intérêt, Thrasymaque, qui est la justice : voilà ce que toi aussi tu as répondu, après m’avoir interdit cette réponse ; bil est vrai que tu as ajouté : du plus fort.
+Addition négligeable apparemment ! ricana-t-il.
+ 
+@@PAGE 42@@
+
+Si elle est importante, c’est un point qui n’est pas encore éclairci ; ce qui est évident, c’est qu’il faut examiner si tu as raison. Je conviens avec toi que la justice est quelque chose d’utile ; mais toi, tu ajoutes à cette définition et tu prétends que c’est au plus fort. Voilà ce que j’ignore et qu’il faut examiner[20].
+Examine, dit-il.
+
+Réfutationde la thèsede Thrasymaque. XIII C’est ce que je vais faire, répondis-je. Dis-moi, tu soutiens bien, n’est-ce-pas ? que l’obéissance aux gouvernants fait partie aussi de la justice ?
+Je le soutiens.
+cOr les chefs sont-ils infaillibles dans leurs États respectifs, ou peuvent-ils se tromper ?
+Bien certainement, dit-il, ils peuvent se tromper.
+Ainsi donc, quand ils se mettent à faire des lois, ils en font qui sont bonnes, mais ils en font aussi qui sont mauvaises ?
+Je le crois.
+Mais faire de bonnes lois, c’est naturellement instituer ce qui leur est utile à eux-mêmes ; en faire de mauvaises, ce qui leur est nuisible ; n’est-ce pas ton avis ?
+Si.
+Mais ce qu’ils ont institué, les sujets sont obligés de le faire, et c’est en cela que consiste la justice ?
+Sans doute.
+dIl est donc juste, selon toi, de faire non seulement ce qui est utile au plus fort, mais encore le contraire, ce qui lui est nuisible ?
+Que dis-tu là ? s’écria-t-il.
+Ce que tu dis toi-même, ce me semble ; mais regardons-y de plus près. Ne sommes-nous pas tombés d’accord que les gouvernants, en commandant certaines choses à leurs sujets, se trompent quelquefois sur leur intérêt véritable, et qu’il est juste que les sujets fassent ce que les gouvernants prescrivent ? N’en sommes-nous pas convenus ? 
+@@PAGE 44@@
+
+Je le crois, dit-il.
+eSouviens-toi encore, continuai-je, que tu as reconnu qu’il est juste aussi de faire des choses nuisibles aux gouvernants et aux plus forts, quand les gouvernants donnent, sans le vouloir, des ordres contraires à leur intérêt ; car il est juste, selon toi, que les sujets exécutent les ordres des gouvernants. Dès lors, très sage Thrasymaque, n’en faut-il pas tirer cette conclusion, qu’il est juste de faire le contraire de ce que tu dis ? Car c’est bien, n’est-ce pas, ce qui est nuisible au plus fort qui est commandé aux plus faibles ?
+340Par Zeus, Socrate, s’écria Polémarque[21], c’est clair comme le jour.
+Oui, si tu lui apportes ton témoignage, intervint Clitophon.
+Et en quoi Socrate a-t-il besoin de témoignage ? continua Polémarque. Thrasymaque lui-même convient que les gouvernants prescrivent parfois des choses qui leur sont préjudiciables et qu’il est juste que les sujets les exécutent.
+En réalité, Polémarque, Thrasymaque a établi qu’il est juste de faire ce que les gouvernants commandent.
+En réalité, Clitophon, il a établi aussi que la justice est ce qui est avantageux au plus fort, et après avoir posé ces deux principes, bil a reconnu d’autre part que les plus forts donnent parfois à leurs inférieurs et sujets des ordres qui sont préjudiciables à eux-mêmes. De ces aveux il résulte que la justice n’est pas plus ce qui est utile que ce qui est nuisible au plus fort.
+Mais, reprit Clitophon, par l’intérêt du plus fort Thrasymaque a voulu dire ce que le plus fort juge être son intérêt : c’est là ce que le plus faible doit faire et c’est en cela que Thrasymaque a fait consister la justice.
+Ce n’est pas ainsi qu’il s’est exprimé, dit Polémarque.
+cIl n’importe, Polémarque, dis-je ; si c’est à présent ce que Thrasymaque veut dire, admettons-le ainsi. 
+@@PAGE 46@@
+
+Réponsede Thrasymmaque.
+
+XIV  Mais dis-moi, Thrasymaque, est-ce ainsi que tu entendais définir la justice ? est-elle ce que le plus fort estime, à tort ou à raison, être son intérêt ? Dirons-nous que telle était ta pensée ?
+Pas du tout, répondit-il. Penses-tu que j’appelle le plus fort celui qui se trompe, au moment où il se trompe ?
+Pour moi, répondis-je, je croyais que c’était ta pensée, quand tu avouais que les gouvernants ne sont pas infaillibles, det qu’il leur arrive de se tromper.
+Tu es de mauvaise foi, Socrate, dans la discussion ; je vais le prouver par un exemple. Appelles-tu médecin celui qui se trompe à l’égard des malades, en cela même qu’il se trompe, ou calculateur celui qui se trompe dans un calcul, au moment même où il se trompe, dans le fait même de son erreur ? À mon avis, ce n’est qu’une façon de parler de dire que le médecin s’est trompé, que le calculateur, le grammairien s’est trompé ; en réalité, selon moi, aucun d’eux, en tant qu’il mérite le nom que nous lui donnons, ne se trompe jamais ; et à parler rigoureusement, epuisque tu te piques de rigueur dans ton langage, aucun artiste ne se trompe ; car il ne se trompe qu’autant que son art l’abandonne, et en cela il n’est plus artiste. En conséquence, qu’on soit artiste, savant ou chef d’État, on ne se trompe point en cette qualité, quoique tout le monde dise : le médecin s’est trompé, le chef d’État s’est trompé : c’est dans ce sens que tu dois prendre la réponse que je t’ai faite tout à l’heure. Je dis donc, pour préciser autant qu’il est possible, que le chef d’État, en tant que chef d’État, 341ne se trompe pas, que, s’il ne se trompe pas, il érige en loi ce qu’il y a de meilleur pour lui, et que c’est là ce que doit faire celui qui lui est soumis. Ainsi donc, comme je le disais en commençant, la justice consiste à faire ce qui est utile au plus fort[22]. 
+@@PAGE 48@@
+
+XV  Voyons, Thrasymaque, dis-je, tu crois que je suis de mauvaise foi ?
+Très certainement, répondit-il.
+Tu crois réellement que c’est pour te nuire insidieusement dans la discussion que je t’ai interrogé comme je l’ai fait ?
+J’en suis sûr, dit-il ; mais tu n’y gagneras rien ; je vois clair dans ton jeu déloyal, bet, démasqué, tu ne me battras pas de vive force dans la dispute.
+Je n’essaierai pas non plus, vénérable Thrasymaque, dis-je ; mais pour éviter le retour d’un tel malentendu, définis nettement s’il faut entendre au sens large, ou au sens strict que tu viens de dire, celui qui gouverne et qui est le plus fort, et dont il sera juste, puisqu’il est le plus fort, que le plus faible serve l’intérêt.
+J’entends celui qui gouverne, répondit-il, au sens le plus rigoureux ; dénigre et chicane-moi là-dessus, si tu le peux ; je te donne libre carrière ; cmais tu n’es pas de taille.
+Peux-tu croire, dis-je, que je sois assez fou pour entreprendre de tondre un lion et me jouer de Thrasymaque ?
+Tu viens pourtant d’essayer, tout incapable que tu es en cela comme en tout le reste.
+
+Répliquede Socrate. Brisons là-dessus, dis-je, et réponds-moi : le médecin au sens précis du mot, comme tu le définissais tout à l’heure, a-t-il pour objet de gagner de l’argent ou de soigner les malades ? Ne nous parle que du médecin véritable.
+De soigner les malades, dit-il.
+Et le pilote ? le vrai pilote est-il chef des matelots ou matelot ?
+dIl est chef des matelots.
+Il n’importe aucunement, n’est-ce pas, qu’il navigue sur le vaisseau ; il ne faut pas pour cela l’appeler matelot ; ce n’est point parce qu’il navigue qu’on l’appelle pilote, mais à cause de son art et du commandement qu’il exerce sur les matelots. 
+@@PAGE 50@@
+
+C’est juste, dit-il.
+Chacun des deux n’a-t-il pas un intérêt qui lui est propre ?
+Assurément.
+Et l’art lui-même, continuai-je, n’a-t-il pas pour but de rechercher et de procurer à chacun cet intérêt ?
+C’est là son but, dit-il.
+Et chacun des arts a-t-il quelque autre intérêt que d’être aussi parfait que possible ?
+Quel est le sens de ta question ?
+eVoici, dis-je. Si tu me demandais s’il suffit au corps d’être corps ou s’il a besoin d’autre chose, je te répondrais : Assurément il a besoin d’autre chose, et c’est pour cela qu’on a inventé aussi l’art médical en usage à présent, parce que le corps est défectueux et ne peut se contenter de ce qu’il est ; c’est pour lui procurer ce qui lui est utile que s’est organisé l’art[23]. Ce que je dis te semble-t-il juste, ou non ?
+342Juste, répondit-il.
+Mais quoi ! l’art médical même est-il défectueux, et en général un art a-t-il parfois besoin de quelque faculté, comme les yeux ont besoin de la vue et les oreilles de l’ouïe, ce qui fait qu’outre ces organes nous avons besoin d’un art propre à examiner et à procurer ce qui est utile pour voir et pour entendre ? Y a-t-il aussi dans l’art lui-même quelque défectuosité, et chaque art a-t-il besoin d’un autre art chargé de rechercher ce qui lui est utile, et celui-ci à son tour d’un autre, et ainsi de suite à l’infini ? bou bien se chargera-t-il lui-même d’examiner ce qui lui est utile ? ou bien n’a-t-il besoin ni de lui-même ni d’un autre art pour chercher le remède à son imperfection, vu qu’aucun art ne comporte ni imperfection ni erreur d’aucune sorte, qu’un art ne doit chercher que l’intérêt du sujet auquel il s’applique, tandis que lui-même, 
+@@PAGE 52@@
+s’il est un art véritable, est incorruptible et pur, aussi longtemps qu’un art, au sens strict du mot, reste intégralement ce qu’il est. Examine de la manière rigoureuse dont tu parlais lequel de ces deux sentiments est le plus vrai.
+Il me semble que c’est le dernier, dit-il.
+cAinsi donc, repris-je, la médecine ne regarde pas l’intérêt de la médecine, mais celui du corps ?
+Sans contredit, répondit-il.
+Ni l’art vétérinaire l’intérêt de l’art vétérinaire, mais celui des chevaux, et en général aucun art n’a en vue son intérêt, puisqu’il n’a besoin de rien, mais celui du sujet auquel il s’applique.
+Il semble, dit-il, qu’il en est ainsi.
+Mais, Thrasymaque, les arts gouvernent et dominent le sujet sur lequel il s’exercent ?
+Il eut bien de la peine à m’accorder ce point.
+Ainsi donc aucune science ne propose et n’ordonne ce qui est avantageux au plus fort, mais ce qui est avantageux à l’inférieur det au subordonné ?
+Il finit aussi par en convenir, mais non sans avoir essayé d’ergoter.
+Quand il se fut rendu : « N’est-il pas vrai aussi, demandai-je, qu’aucun médecin, en tant que médecin, n’a en vue et ne prescrit ce qui est utile au médecin, mais ce qui est utile au malade ? car nous avons reconnu que le médecin, au sens rigoureux, gouverne le corps et n’est pas un mercenaire ; n’est-il pas vrai ?
+Il en convint.
+Et que le pilote, au sens rigoureux, est chef des matelots, emais n’est pas matelot ?
+Nous l’avons reconnu.
+Un tel pilote et un tel chef n’aura donc pas en vue et ne prescrira pas ce qui est utile au pilote, mais ce qui est utile au matelot et à celui qu’il commande ?
+Il en convint avec peine.
+Par conséquent, Thrasymaque, repris-je, quelle que soit
+ 
+@@PAGE 54@@
+l’autorité qu’il exerce, aucun chef, en tant que chef, ne se propose et n’ordonne ce qui est utile à lui-même, mais ce qui est utile à celui qu’il commande et pour qui il exerce son art, et c’est en vue de cet homme et de ce qui lui est avantageux et convenable qu’il dit tout ce qu’il dit et fait tout ce qu’il fait.
+
+343XVI  La discussion en était là, et il était devenu évident à tous les assistants qu’elle avait abouti à une définition du juste exactement contraire, quand Thrasymaque, au lieu de répondre, s’écria : Dis-moi, Socrate, as-tu une nourrice ?
+Quoi ? répliquai-je, ne vaudrait-il pas mieux répondre que de faire de pareilles questions ?
+C’est que, dit-il, elle te laisse ainsi morveux, au lieu de te moucher. Tu en as besoin ; car elle ne t’a seulement pas appris ce que c’est que des moutons et un berger.
+Comment cela ? dis-je.
+
+bNouvelle réponsede Thrasymaque : leplus fort n’a en vueque son intérêt.
+
+C’est que tu t’imagines que les bergers et les bouviers ont en vue le bien de leurs moutons ou de leurs bœufs, et qu’ils les engraissent et les soignent dans une autre vue que l’intérêt de leurs maîtres et le leur propre[24]. De même tu t’imagines que ceux qui gouvernent dans les États, j’entends ceux qui gouvernent véritablement, ont à l’égard de leurs subordonnés d’autres sentiments que ceux qu’on peut avoir pour des moutons, et que nuit et jour ils sont occupés d’autre chose que des moyens de tirer d’eux un profit personnel. cTu es si avancé dans la connaissance du juste et de la justice, de l’injuste et de l’injustice que tu ignores que la justice et le juste est un bien réellement étranger, puisqu’elle est l’avantage de celui qui est le plus fort et qui commande, que ce qui est propre 
+@@PAGE 56@@
+à celui qui obéit et qui sert, c’est le dommage ; que l’injustice est le contraire, qu’elle commande à ceux qui sont véritablement naïfs et justes, que les sujets travaillent à l’intérêt du plus fort et en le servant font son bonheur, mais le leur, non pas. dPour t’en rendre compte, naïf Socrate, tu n’as qu’à remarquer que l’homme juste a partout le dessous vis-à-vis de l’injuste. D’abord dans les conventions où ils s’associent l’un à l’autre, jamais tu ne trouveras, à la dissolution de la société, que le juste a gagné au marché ; tu trouveras au contraire qu’il y a perdu ; ensuite dans les affaires publiques, s’il faut payer des contributions, le juste, à égalité de biens, contribue davantage, l’autre moins ; s’agit-il de recevoir, l’un ne remporte rien, el’autre remporte beaucoup. Que l’un et l’autre exercent quelque charge, le juste est sûr, s’il n’a pas d’autre dommage à subir, de laisser tout au moins péricliter ses affaires domestiques, parce qu’il ne peut s’en occuper, et de ne rien gagner sur le public, parce qu’il est juste. En outre il se fait des ennemis de ses parents et connaissances en refusant de les servir au détriment de la justice. 344C’est tout le contraire pour l’homme injuste, j’entends celui qui, comme je le disais tout à l’heure, est capable de s’arroger de grands avantages sur les autres. Voilà l’homme qu’il faut considérer, si tu veux discerner combien dans le particulier l’injustice est plus avantageuse que la justice. Mais le moyen le plus facile de t’en rendre compte, c’est de pousser jusqu’à l’injustice la plus achevée, celle qui met l’homme injuste au comble du bonheur, et au comble du malheur celui qui est la victime de l’injustice et qui ne saurait consentir à la pratiquer, je parle de la tyrannie qui ne s’empare pas en détail du bien d’autrui, mais qui l’envahit d’un seul coup par la fraude et la violence, sans distinction de ce qui est sacré ou profane, public ou privé. Qu’un homme se laisse prendre bà commettre une quelconque de ces injustices, on le punit et on l’accable des plus sanglants opprobres ; on l’appelle sacrilège, trafiquant d’hommes, perceur de murailles, spoliateur, voleur, selon l’injustice particulière qu’il a commise. Au contraire, quand un homme, non
+ 
+@@PAGE 58@@
+content de prendre leurs biens aux citoyens, les a réduits eux-mêmes en servitude, au lieu de ces noms ignominieux, il est appelé heureux et fortuné non seulement par ses concitoyens, cmais encore par tous ceux qui viennent à savoir l’injustice intégrale qu’il a commise[25] ; car si on blâme l’injustice, ce n’est pas qu’on craigne de la pratiquer, c’est qu’on craint de la subir. Conclus, Socrate, que l’injustice, poussée à un degré suffisant, est plus forte, plus digne d’un homme libre, plus royale que la justice, et, comme je le disais en commençant, que la justice est l’intérêt du plus fort, et que l’injustice se vaut à elle-même avantage et profit.
+
+dXVII  Ayant ainsi parié, Thrasymaque pensait à se retirer, après avoir, comme un baigneur, versé sur nos oreilles la masse énorme de son discours. Mais la compagnie s’opposa à son départ et le força de rester pour rendre compte de ce qu’il venait d’avancer. De mon côté, je l’en priai instamment et je lui dis : « divin Thrasymaque, c’est après nous avoir lancé un pareil discours que tu songes à nous quitter, sans avoir démontré suffisamment ou sans avoir appris si la chose est comme tu dis ou non ! dCrois-tu donc n’avoir entrepris de définir qu’une chose de peu d’importance, et non la règle de conduite que chacun doit suivre pour tirer de la vie le meilleur parti ?
+Est-ce donc, dit Thrasymaque, que j’en juge autrement ?
+Tu en as l’air, répondis-je ; ou alors c’est que tu ne te soucies pas de nous et qu’il t’importe peu que nous vivions heureux ou non, faute de connaître ce que tu prétends savoir. Daigne plutôt, excellent homme, nous en instruire nous aussi ; 345je t’assure que tu ne feras pas un mauvais placement en obligeant la nombreuse compagnie que nous sommes. Pour moi, je te le déclare, je ne suis pas persuadé et je ne crois pas que l’injustice soit plus profitable que la 
+@@PAGE 60@@
+justice, quand même on laisserait libre cours à l’injustice, sans mettre obstacle à ses agissements. Admettons, mon brave, qu’un homme soit injuste et qu’il ait tout pouvoir de pratiquer l’injustice, soit en secret, soit à force ouverte, je ne croirai pas pour cela qu’il en retire plus de profit que de la justice ; bet sans doute il y en a plus d’un ici qui pense comme moi, et je ne suis pas seul de mon avis. Persuade-nous donc, ô grand homme, par des arguments décisifs que nous raisonnons mal en plaçant la justice au-dessus de l’injustice.
+Le moyen de te persuader ? dit-il. Si ce que je viens de dire ne t’a pas convaincu, que puis-je faire encore ? Faut-il que je fasse entrer de force mes raisons dans ton esprit ?
+Non, par Zeus, répliquai-je, n’en fais rien ; mais tout d’abord tiens-toi aux choses que tu auras dites, ou, si tu y fais quelque changement, cfais-le ouvertement, et sans nous surprendre. Or à présent, Thrasymaque, pour revenir à ce que nous avons dit, tu vois qu’après avoir donné d’abord la définition du véritable médecin, tu ne t’es plus cru obligé ensuite de t’en tenir rigoureusement à celle du véritable berger[26]. Tu crois au contraire qu’il paît ses moutons, en tant que berger, non point en vue du bien de son troupeau, mais comme un gastronome, pour en faire bonne chère dans un festin, dou comme un homme d’affaires, pour les vendre, et pas du tout comme un berger. Or l’art du berger n’a pas, n’est-ce pas ? d’autre but que de procurer le plus grand bien de l’objet auquel il s’applique ; car pour les qualités intrinsèques qui constituent sa perfection, il est, je pense, entièrement pourvu, tant qu’il ne perd rien de son essence d’art pastoral. Par la même raison je croyais tout à l’heure qu’il nous fallait convenir que tout gouvernement, en tant que gouvernement, ese propose uniquement le bien du sujet dont il a la charge, que le sujet soit un État ou un simple particulier. Mais toi, penses-tu que ceux qui gouvernent les États, 
+@@PAGE 62@@
+je dis ceux qui gouvernent véritablement, t’imagines-tu qu’ils le fassent volontairement ?
+Non, par Zeus ! je ne l’imagine pas : j’en suis sûr.
+
+XVIII  Mais les autres charges publiques, Thrasymaque, repris-je, n’as-tu pas remarqué que personne ne consent à les exercer pour le plaisir, mais que l’on exige un salaire, parce qu’on ne pense pas servir son intérêt personnel, mais celui des administrés ? 346En veux-tu la preuve ? réponds seulement à ma question. Ne dit-on pas toujours que chacun des arts se distingue des autres en ce qu’il a une fonction différente ? Réponds-moi, grand homme, sans déguiser ta pensée, afin que nous avancions un peu la discussion.
+Ils se distinguent en effet, dit-il, par leur fonction.
+Chaque art ne nous procure-t-il pas une sorte d’avantage particulier et non commun à tous, la médecine, la santé ; le pilotage, la sécurité de la navigation, et ainsi des autres arts ?
+Si.
+De même l’art du mercenaire ne procure-t-il pas un salaire ? bc’est là en effet sa fonction propre. Confonds-tu ensemble la médecine et le pilotage, et, si tu veux définir les termes avec rigueur, comme tu l’as proposé, est-ce une raison, s’il arrive qu’un pilote acquière de la santé en gouvernant un vaisseau, parce qu’il lui est salutaire d’aller sur mer, est-ce une raison pour appeler son art médecine ?
+Non certes, dit-il.
+Ni pour appeler médecine l’art du mercenaire, s’il acquiert de la santé en faisant son métier de mercenaire ?
+Non, certes.
+Et la médecine, la confrondras-tu avec l’art du mercenaire, parce que le médecin en guérissant gagne un salaire ? 
+@@PAGE 64@@
+
+cNon, dit-il.
+N’avons-nous pas reconnu que chaque art procure un avantage particulier ?
+Soit, dit-il.
+Si donc il existe un avantage commun à tous les artistes, il est évident qu’ils le tirent d’un même élément commun, qu’ils ajoutent à l’exercice de leur art.
+Il semble, dit-il.
+Or nous disons que l’avantage des artistes, quand ils touchent un salaire, leur vient de ce qu’ils ajoutent à leur art l’art du mercenaire.
+Il en convint avec peine.
+dCe n’est donc point de leur art respectif qu’ils retirent cet avantage qu’est la réception d’un salaire ; mais, à parler rigoureusement, la médecine produit la santé, et l’art du mercenaire, le salaire ; l’art de l’architecte, une maison, et l’art du mercenaire qui lui est lié, le salaire, et ainsi de tous les autres arts. Ils font chacun l’œuvre qui leur est propre et procurent l’avantage du sujet auquel ils s’appliquent. Mais si le salaire ne s’ajoute pas à l’art, l’artiste retire-t-il quelque avantage de son art ?
+Il ne semble pas, dit-il.
+Mais ne rend-il pas de services, alors même qu’il l’exerce egratuitement ?
+Il en rend, à mon avis.
+
+Socrate démontreque le gouvernantne gouverne quepour le bien dessujets. Dès lors, Thrasymaque, il est évident qu’aucun art ni aucun commandement ne procure ce qui est avantageux à lui même ; il ne procure et ne commande, nous l’avons déjà dit, que ce qui est avantageux au sujet commandé, parce qu’il n’a en vue que le bien de ce sujet, qui est le plus faible, et non celui du plus fort. Voilà précisément pourquoi, mon cher Thrasymaque, je soutenais tout à l’heure que personne ne s’offre spontanément à commander et à soigner et guérir les maux d’autrui, et qu’on réclame un salaire, parce que celui qui veut exercer convenablement son art, ne fait ni ne commande 347 jamais, en tant qu’il commande en vertu de son art, ce qui est le meilleur pour lui, mais pour le sujet commandé. C’est 
+@@PAGE 66@@
+pour cela, semble-t-il, qu’il faut assurer un salaire à ceux qui consentent à commander, soit de l’argent, soit de l’honneur, soit une punition, s’ils refusent.
+
+XIX  Que veux-tu dire par là, Socrate ? demanda Glaucon. Je vois bien ce que sont les deux salaires ; mais en quoi consiste cette punition dont tu parles et comment tu lui attribues la valeur d’un salaire, je ne le vois pas.
+C’est que tu ne connais pas le salaire des honnêtes gens, bcelui pour lequel les plus vertueux gouvernent, quand ils veulent bien s’y résoudre. Ne sais-tu pas que l’amour des honneurs et des richesses passe pour une chose honteuse et l’est en effet ?
+Je le sais, dit-il.
+Aussi, continuai-je, les gens de bien ne veulent gouverner ni pour des richesses ni pour des honneurs : ils ne veulent pas être traités de mercenaires, en exigeant ouvertement le salaire de leur fonction, ni de voleurs, en tirant eux-mêmes de leur charge des profits secrets. Ils ne sont pas non plus attirés par les honneurs ; car ils ne sont pas ambitieux. Il faut donc cqu’une punition les contraigne à prendre part aux affaires ; aussi risque-t-on, à prendre volontairement le pouvoir, sans attendre la nécessité, d’encourir quelque honte[27]. Or la punition la plus grave, c’est d’être gouverné par un plus méchant que soi, quand on se refuse à gouverner soi-même : c’est par crainte de cette punition, ce me semble, que les honnêtes gens qu’on voit au pouvoir se chargent du gouvernement. Alors ils se mêlent aux affaires, non pour leur intérêt ni pour leur plaisir, mais par nécessité et parce qu’ils ne peuvent les confier dà des hommes plus dignes ou du moins aussi dignes qu’eux-mêmes. Supposez un État composé de gens de bien : on y ferait sans doute des brigues pour échap
+@@PAGE 68@@
+per au pouvoir, comme on en fait à présent pour le saisir, et l’on y verrait bien que réellement le véritable gouvernant n’est point fait pour chercher son propre intérêt, mais celui du sujet gouverné ; et tout homme sensé préférerait être l’obligé d’un autre que de se donner la peine d’obliger eautrui. Je ne fais donc aucune concession à Thrasymaque sur ce point, que le juste est ce qui est avantageux au plus fort ; mais nous en reprendrons l’examen une autre fois[28].
+
+L’injuste est-il plusheureux que lejuste ? J’attache beaucoup plus d’importance ce qu’il vient de dire, que le sort de l’injuste est plus heureux que celui du juste. Mais toi, Glaucon, dis-je, quelle vue préfères-tu ? laquelle des deux assertions te semble la plus vraie ? 
+Le sort du juste, répondit-il, me semble à moi plus avantageux.
+348Tu viens d’entendre, repris-je, Thrasymaque énumérer tous les biens attachés à la condition du méchant ?
+Oui, je l’ai entendu, dit-il ; mais je ne suis pas convaincu.
+Alors veux-tu que nous le convainquions, si nous pouvons en trouver le moyen, qu’il est dans l’erreur ?
+Comment ne le voudrais-je pas ? dit-il.
+Si donc, dis-je, ramassant nos forces et opposant discours à discours, nous énumérons tous les avantages qu’à son tour comporte la justice, et qu’il réplique et que nous répondions, il faudra compter les avantages et mesurer ce que nous aurons dit l’un et l’autre bdans nos deux discours respectifs, et il nous faudra dès lors des arbitres pour trancher le débat. Si au contraire nous examinons les choses comme tout à l’heure, en nous mettant d’accord, nous serons nous-mêmes à la fois juges et avocats.
+C’est vrai, dit-il.
+Laquelle des deux méthodes, demandai-je, a tes préférences ?
+La dernière, dit-il. 
+@@PAGE 70@@
+
+ 
+Thrasymaqueclasse la justiceavec le vice,et l’injusticeavec la vertu. XX  Allons, Thrasymaque, dis-je, reprenons au début, et réponds-nous. Tu prétends que la parfaite injustice est plus avantageuse que la parfaite justice ?
+cCertainement j’ose le prétendre, dit-il, et j’en ai dit les raisons.
+Eh bien, voyons, que penses-tu de ces deux choses ? Donnes-tu à l’une le nom de vertu, à l’autre le nom de vice ?
+Sans doute.
+C’est à la justice que tu donnes le nom de vertu, à l’injustice celui de vice ?
+Il y a apparence, n’est-ce pas ? cher homme, quand je soutiens d’autre part que l’injustice est utile et que la justice ne l’est pas !
+Alors quoi ?
+C’est le contraire[29], répondit-il.
+C’est la justice qui est un vice ?
+dNon, mais une généreuse simplicité.
+Alors l’injustice est malice pour toi ?
+Non, dit-il, c’est discernement.
+Tu crois aussi, Thrasymaque, que les hommes injustes sont prudents et sages ?
+Oui, dit-il, ceux qui peuvent être injustes parfaitement et qui sont assez puissants pour mettre sous leur joug des États et des nations. Tu crois peut-être que je parle des coupeurs de bourse ; ce n’est pas que de telles pratiques soient sans profit, tant qu’elles ne sont pas découvertes ; mais elles ne valent pas la peine qu’on en parle, en comparaison de celles que j’indiquais à l’instant.
+eJe conçois bien ta pensée, dis-je ; mais ce qui me confond, c’est que tu classes l’injustice avec la vertu et la sagesse, et la justice avec les qualités contraires.
+C’est pourtant bien ainsi que je les classe.
+Ainsi présentée, dis-je, cette thèse est bien dure et devient difficile à réfuter ; car si tu posais en principe que l’injustice 
+@@PAGE 72@@
+est utile, mais en avouant, comme certains autres, que c’est un vice ou une chose honteuse, nous pourrions pour te répondre en appeler à l’opinion générale ; mais il est évident que tu vas soutenir qu’elle est belle et forte, et que tu vas lui attribuer toutes les autres qualités que nous attribuions auparavant à la justice, 349puisque tu as eu l’audace de la mettre au rang de la vertu et de la sagesse.
+On ne peut mieux deviner, dit-il.
+Il ne faut pourtant pas se rebuter, dis-je ; il faut poursuivre notre examen, tant que j’aurai lieu de croire que tu parles sérieusement ; car il me paraît réellement, Thrasymaque, que ce n’est point raillerie de ta part et que c’est bien le fond de ta pensée que tu nous livres.
+Que t’importe, répliqua-t-il, que ce soit ou non le fond de ma pensée ? réfute-moi seulement.
+bPeu m’importe, en effet, dis-je ; mais tâche de répondre encore à la question que voici. Te semble-t-il que l’homme juste voudrait l’emporter en quelque chose sur l’homme juste[30] ?
+
+Socrate réfuteThrasymaque. Jamais ; autrement il ne serait plus ridicule et sot, comme il l’est.
+Mais dans un acte juste voudrait-il outrepasser la justice ?
+Il ne le voudrait pas non plus, dit-il.
+Mais voudrait-il l’emporter sur l’homme injuste et croirait-il juste ou injuste de le faire ?
+Il le croirait juste, répondit-il, et il prétendrait l’emporter, mais il n’y parviendrait pas.
+Ce n’est pas cela, dis-je, que je veux savoir ; je te demande si le juste n’aurait ni la prétention cni la volonté de l’emporter sur le juste, mais seulement sur l’homme injuste.
+C’est bien ainsi, dit-il, que je l’entends.
+Et l’injuste, prétendrait-il l’emporter sur le juste et sur l’action juste ? 
+@@PAGE 74@@
+
+Assurément, dit-il, puisqu’il veut l’emporter sur tout le monde.
+Ainsi donc l’homme injuste cherchera à dépasser l’homme injuste et l’action injuste, et il s’efforcera de l’emporter sur tous.
+C’est cela.
+
+XXI  Ainsi c’est un point acquis, repris-je : le juste ne veut pas l’emporter sur son semblable, mais sur son contraire, dtandis que l’injuste veut l’emporter aussi bien sur son semblable que sur son contraire.
+C’est parfaitement exact, dit-il.
+Or, dis-je, l’injuste est intelligent et bon, le juste n’est ni l’un ni l’autre.
+Très exact aussi, dit-il.
+L’homme injuste ressemble donc à l’homme intelligent et bon, et le juste ne lui ressemble pas ?
+Sans doute, répliqua-t-il ; un homme qui a ces qualités doit ressembler à ceux qui les ont, au lieu qu’un homme fait différemment en diffère.
+Fort bien ; ainsi chacun des deux est tel que ceux auxquels il ressemble.
+Il n’en saurait être autrement, dit-il.
+Entendu, Thrasymaque. Maintenant ne dis-tu pas que tel homme est musicien, eque tel autre ne l’est pas ?
+Si.
+Lequel des deux est intelligent, et lequel sot ?
+C’est, bien sûr, le musicien qui est intelligent, et l’autre sot.
+Le premier n’est-il pas bon aussi dans les choses où il est intelligent, l’autre mauvais dans les choses où il est sot ?
+Si.
+ 
+@@PAGE 76@@
+
+N’est-ce pas la même chose à l’égard du médecin ?
+Si.
+Et maintenant, excellent homme, penses-tu qu’un musicien qui accorde sa lyre voulût l’emporter sur un musicien dans la tension ou le relâchement des cordes, et prétendit avoir l’avantage sur lui ?
+Non pas.
+Et sur un homme ignorant en musique ?
+Oui, forcément, dit-il.
+350Et le médecin ? en réglant le boire et le manger, voudrait-il l’emporter sur un médecin ou sur une règle médicale ?
+Non, certes.
+Et sur un homme ignorant en médecine ?
+Oui.
+Vois de même, à l’égard de toute espèce de science ou d’ignorance, s’il te paraît qu’un savant quelconque voudrait, dans ce qu’il fait et ce qu’il dit, l’emporter sur un autre savant, ou s’il n’aspire qu’à faire la même chose que son semblable dans les mêmes circonstances.
+Il semble, dit-il, qu’il faut l’admettre.
+Mais l’ignorant ne voudrait-il pas l’emporter et sur le savant bet sur l’ignorant indistinctement ?
+Peut-être.
+Mais le savant est sage ?
+Oui.
+Et le sage est bon ?
+Oui.
+Naturellement celui qui est bon et sage ne voudra pas l’emporter sur son semblable, mais sur celui qui ne lui ressemble pas et qui est son contraire.
+Il semble, dit-il. 
+@@PAGE 78@@
+
+Au lieu que celui qui est mauvais et ignorant voudra l’emporter sur son semblable aussi bien que sur son contraire.
+On peut le croire.
+Or, Thrasymaque, dis-je, n’avons-nous pas reconnu que l’homme injuste veut l’emporter sur son contraire et son semblable ? N’est-ce pas ce que tu as dit ?
+Si, répondit-il.
+cEt que le juste ne voudra pas l’emporter sur son semblable, mais sur son contraire ?
+Oui.
+Le juste ressemble donc, dis-je, à l’homme sage et bon, et l’injuste à l’homme méchant et ignorant.
+C’est bien possible.
+Mais nous sommes convenus que l’un et l’autre est tel que celui auquel chacun d’eux ressemble.
+Nous en sommes convenus en effet.
+Il est donc démontré que le juste est à la fois bon et sage, et l’injuste à la fois ignorant et méchant.
+
+XXII  Thrasymaque convint de tout cela, non pas aussi aisément que je le rapporte à présent, mais à contre-cœur et à grand’peine[31]. dIl suait à grosses gouttes, d’autant plus qu’il faisait très chaud, et je vis alors ce que je n’avais jamais vu, Thrasymaque rougir. Mais lorsque nous fûmes convenus que la justice est vertu et sagesse, et l’injustice vice et ignorance : Bon ! dis-je, tenons ce point pour établi. Mais nous avons dit aussi que l’injustice a la force en partage ; ne t’en souviens-tu pas, Thrasymaque ?
+Je m’en souviens, dit-il ; mais pour ma part je ne suis pas content non plus de ce que tu viens de dire et j’ai de quoi y répondre. eIl est vrai que si je prends la parole, tu diras, j’en 
+@@PAGE 80@@
+suis sûr, que je fais une harangue. Laisse-moi donc parler à ma guise, ou, si tu veux interroger, interroge, et moi, comme on en use avec les vieilles femmes qui font des contes, je laisserai dire et je répondrai oui et non par un signe de tête.
+Ne réponds pas du moins, dis-je, contre ta pensée.
+Je répondrai comme il te plaira, dit-il, puisque tu ne veux pas me laisser parler. Que désires-tu de plus ?
+Rien, par Zeus, dis-je ; mais si tu veux me répondre, fais-le ; je vais t’interroger.
+Eh bien ! interroge.
+Je te poserai donc la même question que tout à l’heure ; car je veux continuer méthodiquement 351la discussion : qu’est ce que la justice par rapport à l’injustice ? Il a été dit à un moment que l’injustice était plus puissante et plus forte que la justice ; mais à présent, dis-je, s’il est vrai que la justice est sagesse et vertu, il est facile, je pense, de montrer qu’elle est plus forte que l’injustice, puisque l’injustice est ignorance ; c’est une conclusion incontestable. Mais je n’userai pas, Thrasymaque, d’une démonstration aussi simple, et je vais examiner la question d’un autre point de vue. N’y a-t-il pas, dis-moi, bd’État qui soit injuste et qui tâche d’asservir ou ait asservi injustement d’autres États, ou qui en tienne plusieurs en esclavage ?
+Sans doute, répondit-il, et l’État le meilleur et le plus parfaitement injuste sera le premier à le faire.
+C’est la thèse que tu as soutenue, je le sais ; mais de cette thèse je ne retiens que ce point : est-ce qu’un État qui se rend maître d’un autre peut exercer sa domination sans employer la justice, ou s’il sera contraint d’y avoir recours ?
+cS’il en est, dit-il, comme tu l’affirmais tout à l’heure, si 
+@@PAGE 82@@
+la justice est sagesse, c’est de la justice qu’il usera ; mais s’il en est comme je le disais, c’est de l’injustice.
+Je suis charmé, Thrasymaque, dis-je, que tu ne te contentes pas de dire oui et non d’un signe de tête, et que tu me répondes si bien.
+C’est pour te faire plaisir, dit-il.
+
+L’injusticeempêcheles hommesd’agir de concert. XXIII  À merveille ; mais fais-moi encore la grâce de répondre à ceci : crois-tu qu’un État, une armée, une troupe de brigands, de voleurs, ou toute autre bande de malfaiteurs associés pour quelque mauvais coup pourraient tant soit peu réussir, s’ils violaient à l’égard les uns des autres les règles de la justice ?
+dNon certes, dit-il.
+Et s’ils les observaient, ne réussiraient-ils pas mieux ?
+Assurément.
+La raison en est sans doute, Thrasymaque, que l’injustice fait naître entre les hommes des dissensions, des haines, des batailles, au lieu que la justice entretient la concorde et l’amitié. Est-ce vrai ?
+Soit, dit-il : je ne veux pas contester avec toi.
+Tu es bien aimable, excellent homme. Mais réponds à ma question. Si c’est le propre de l’injustice de faire naître la haine partout où elle se trouve, quand elle se produira chez des hommes libres ou des esclaves, ne fera-t-elle pas naître aussi parmi eux la haine, la discorde et l’impuissance de rien eentreprendre en commun ?
+Assurément.
+Et si elle se trouve en deux personnes, ne seront-elles pas divisées, haineuses, hostiles à l’égard l’une de l’autre, comme elles le sont à l’égard des justes ?
+Elles le seront, dit-il.
+Et si l’injustice, ô homme divin, se rencontre chez une seule personne, perdra-t-elle sa propriété, ou la gardera-t-elle entière ?
+Qu’elle la garde entière, dit-il. 
+@@PAGE 84@@
+
+Ainsi, quel que soit le sujet où elle réside, ville, nation, armée, société quelconque, il est évident que l’effet de 352l’injustice est d’abord de le mettre dans l’impuissance d’agir en accord avec lui-même par la dissension et la discorde qu’elle y suscite, et ensuite de le rendre ennemi de lui-même et de tous ceux qui lui sont contraires et qui sont justes. N’est-ce pas vrai ?
+Si.
+Ne se trouvât-elle que dans un seul individu, elle produira, je suppose, les mêmes effets[32], puisque c’est dans sa nature de les produire : tout d’abord elle le mettra dans l’impossibilité d’agir en excitant la discorde et la contradiction dans son âme, ensuite elle le rendra ennemi aussi bien de lui-même que des justes ; n’est-ce pas vrai ?
+Si.
+Mais, mon ami, les dieux ne sont-ils pas justes aussi ?
+bSoit, dit-il.
+S’il en est ainsi, Thrasymaque, l’homme injuste sera aussi l’ennemi des dieux, et le juste sera leur ami.
+Régale-toi à ton aise de tes discours, dit-il ; je ne te contredirai pas : je ne veux pas indisposer contre moi la compagnie.
+Et bien, allons ! repris-je ; sers-moi le reste du festin en continuant à répondre. Nous avons montré que les hommes justes sont plus sages, meilleurs et plus capables d’agir que les hommes injustes, que ceux-ci sont incapables d’agir de concert ; cet, si l’on dit qu’en dépit de leur injustice il s’en trouve qui aient parfois exécuté vigoureusement quelque entreprise en commun, nous affirmons que c’est une erreur totale ; car ils ne se seraient pas épargnés les uns les autres, s’ils avaient été tout à fait injustes, et il est évident qu’ils avaient en eux quelque justice qui les empêchait de se nuire les uns aux autres, dans le temps qu’ils nuisaient à 
+@@PAGE 86@@
+leurs adversaires, et qui leur a permis de faire ce qu’ils ont fait ; en se portant à leurs injustes entreprises, ils n’étaient qu'à demi gâtés par l’injustice, puisque ceux qui sont complètement méchants et entièrement injustes sont par cela même dans une impuissance absolue de rien faire. dVoilà la vérité, comme je la conçois, en opposition à la thèse que tu as exposée au début. Maintenant il faut examiner si le sort du juste est meilleur et plus heureux que celui de l’injuste, question que nous nous étions promis de traiter par la suite. Or cela est dès maintenant évident, ce me semble, d’après ce que nous avons dit. Cependant il faut examiner la chose plus à fond ; aussi bien il n’est pas ici question d’une bagatelle, mais de ce qui doit faire la règle de notre vie.
+
+Chaque chosea sa fonctionet une vertuà remplir. Examine donc, dit-il.
+C’est ce que je vais faire, répondis-je.
+Dis-moi, le cheval n’a-t-il pas, à ton avis, une fonction qui lui est propre[33] ?
+eSi.
+N’admets-tu pas que la fonction, soit du cheval, soit de tout autre animal, c’est ce qu’on peut faire uniquement ou du moins le plus parfaitement par cet animal seul ?
+Je ne comprends pas, dit-il.
+Je m’explique autrement. Peut-on voir par autre chose que par les yeux ?
+Non, certes.
+Entendre par autre chose que par les oreilles ?
+Nullement.
+Nous pouvons donc dire avec raison que c’est là leur fonction ?
+Assurément.
+353Ne pourrait-on pas tailler la vigne avec un coutelas, un tranchet et beaucoup d’autres instruments ?
+Pourquoi pas ?
+ 
+@@PAGE 88@@
+
+Mais aucun, je pense, ne ferait aussi bien l’office qu’une 
+serpette faite pour cela. 
+C’est vrai. 
+N’admettrons-nous pas que c’est là la fonction de la serpette ?
+Nous l’admettrons certainement. 
+
+XXIV  Maintenant, je pense, tu comprends mieux ce que je disais tout à l’heure, quand je te demandais si la fonction d’une chose n’est pas ce qu’elle fait seule ou fait mieux que les autres. 
+Je comprends, dit-il, et je crois que c’est bien là la fonction bde chaque chose. 
+Bien, dis-je. Mais tout ce qui est chargé d’une fonction 
+n’a-t-il pas aussi une vertu qui lui est propre[34] ? et, pour en revenir à mes exemples de tout à l’heure, les yeux, disons-nous, ont une fonction ?
+Ils en ont une. 
+Ils ont donc aussi une vertu ?
+Ils ont aussi une vertu. 
+Nous avions attribué une fonction aux oreilles aussi ?
+Oui. 
+Et par conséquent une vertu aussi ?
+Aussi. 
+N’en est-il pas de même de toute autre chose ?
+Il en est de même. 
+Eh bien ! est-ce que les yeux pourraient jamais bien remplir leur fonction, si, au lieu d’avoir la vertu qui leur est propre, cils avaient à la place le vice contraire ?
+Comment le pourraient-ils ? répondit-il ; tu veux dire sans 
+doute la cécité à la place de la vue. 
+Quelle est leur vertu, peu importe ; ce n’est pas cela que 
+@@PAGE 90@@
+je demande, mais si les êtres chargés d’une fonction la remplissent bien par leur vertu propre, mal par le vice contraire.
+Cela est certain, répondit-il.
+Ainsi donc les oreilles aussi privées de leur vertu propre feront mal leur fonction ?
+Certainement.
+dLa même observation ne s’applique-t-elle pas à toutes les autres choses ?
+C’est mon avis.
+
+La fonctionde l’âmeest de gouverner,et sa vertu,la justice. Allons ! maintenant examinons ceci. L’âme n’a-t-elle pas une fonction, qu’aucune autre chose au monde ne peut remplir, comme diriger, commander, délibérer et toutes les choses du même genre[35] ? A-t-on droit d’attribuer ces fonctions à autre chose qu’à l’âme, et ne faut-il pas dire qu’elles lui sont propres ?
+On ne peut les attribuer qu’à l’âme.
+Et la vie, à son tour, ne la reconnaîtrons-nous pas comme une fonction de l’âme ?
+Si, assurément, dit-il.
+Ne soutiendrons-nous pas que l’âme aussi a sa vertu particulière ?
+Nous le soutiendrons.
+eEst-ce que l’âme s’acquittera jamais bien de ses fonctions, Thrasymaque, si elle est privée de la vertu qui lui est propre, ou est-ce impossible ?
+C’est impossible.
+C’est donc une nécessité qu’une âme méchante gouverne et dirige mal, que la bonne au contraire s’acquitte bien de tout cela.
+C’est une nécessité.
+Ne sommes-nous pas tombés d’accord que la justice est une vertu, et l’injustice un vice de l’âme ?
+Nous en sommes tombés d’accord en effet. 
+@@PAGE 92@@
+
+ 
+L’homme injusteest malheureux, le juste, heureux.
+
+Par conséquent l’âme juste et l’homme juste vivront bien, l’injuste, mal ?
+C’est évident, dit-il, d’après ton raisonnement.
+354Mais à coup sûr celui qui vit bien est heureux et fortuné, celui qui vit mal, le contraire.
+Sans doute.
+Ainsi l’homme juste est heureux, l’injuste, malheureux ?
+Soit, dit-il.
+Mais il n’est pas avantageux d’être malheureux, et il l’est d’être heureux.
+Sans doute.
+Il n’est donc pas vrai, divin Thrasymaque, que l’injustice soit plus avantageuse que la justice.
+Fais de cela, Socrate, dit-il, ton festin des Bendidies.
+
+C’est toi qui me l’as servi, Thrasymaque, répondis-je, en te rendant traitable et en renonçant à ta rudesse. Il est vrai que le régal a été maigre ; bmais c’est ma faute, et non la tienne. Il me semble que j’ai fait comme les gourmands qui agrippent et goûtent tous les plats à mesure qu’on les sert, sans avoir mangé suffisamment du précédent : moi aussi avant d’avoir trouvé ce que nous cherchions en premier lieu, à savoir la nature de la justice, j’ai lâché ce sujet pour me jeter dans l’examen de ce point particulier, si la justice est vice et ignorance, ou sagesse et vertu ; puis, un autre propos étant survenu, à savoir si l’injustice est plus avantageuse que la justice, je n’ai pu m’empêcher de quitter le sujet précédent pour celui-ci ; cen sorte qu’à présent le résultat de la discussion, c’est que je ne sais rien ; car du moment que je ne sais pas ce qu’est la justice, je saurai encore moins si c’est, ou non, une vertu, et si celui qui la possède est heureux ou malheureux. 
+
+↑ Cette déesse était Artémis, nommée Bendis en Thrace. Les Bendidies, ou fête de Bendis, se célébraient au Pirée au commencement de juin.
+
+↑ À l’exception de Thrasymaque, ces cinq personnages qui se trouvent chez Polémarque sont des personnages muets. Polémarque, frère aîné de Lysias, s’appliquait à la philosophie, tandis que Lysias étudiait la rhétorique.
+Thrasymaque, né à Chalcédoine, en Bithynie, vint à Athènes en 430. Il s’adonna d’abord à la philosophie, puis à la rhétorique, où il devint un maître réputé. Il s’attacha surtout à faire sentir l’importance du pathétique dans l’éloquence, soit dans des compositions oratoires, soit surtout dans ses Commisérations, un de ses plus célèbres ouvrages, Platon lui prête un caractère orgueilleux et brutal : ses incartades avaient sans doute fait scandale dans la société polie d’Athènes.
+
+Quant à Charmantide et à Clitophon, ce sont pour nous des inconnus.
+
+↑ Cicéron a imité ce passage de fort près dans son De Senectute III, 7 et 8 : J’ai souvent entendu les plaintes de gens de mon âge ; car, comme dit le vieux proverbe, qui se ressemble s’assemble volontiers. J’ai entendu C. Salinator et Sp. Albinus, personnages consulaires, à peu près de mon âge, regretter et d’être privés des plaisirs sans lesquels ils comptaient la vie pour rien, et d’être négligés par ceux qui les honoraient auparavant. Mais je crois qu’ils n’accusaient pas ce qu’il fallait accuser ; car, si c’était la faute de la vieillesse, nous éprouverions les mêmes désagréments, moi et les autres gens âgés, etc. »
+
+↑ Hérodote VIII 125 a rapporté cette anecdote autrement : « Quand Thémistocle fut revenu de Lacédémone à Athènes, Timodème d’Aphidna, l’un de ses ennemis, homme d’ailleurs obscur que l’envie mettait hors de sens, lui chercha querelle, lui reprochant son voyage et prétendant que les honneurs qu’il avait reçus des Lacédémoniens se rapportaient à Athènes, et non à sa personne. Comme Timodème ne cessait de répéter ce propos, Thémistocle lui dit : « C’est parfaitement juste ; les Spartiates, si j’étais de Belbine, ne m’auraient pas honoré de la sorte, ni toi, l’ami, si tu étais d’Athènes. »
+
+↑ Nous ne savons pas à quelle classe de ses poèmes se rattachait ce fragment de Pindare. Voir Bergk Poet. Lyr. Gr.4 p. 452. 
+
+↑ Socrate mourant a les mêmes inquiétudes que Céphale. « Criton, » dit-il, et ce fut là sa dernière parole, « nous devons un coq à Asclépios ; n’oubliez pas de payer ma dette. » Phédon, 118 A.
+
+↑ Céphale est un personnage protatique, à la manière des personnages protatiques de la comédie nouvelle, qui n’apparaissent que dans la première scène, pour servir à l’exposition, et qu’on ne revoit plus dans la suite de la pièce.
+
+↑ Cicéron s’est souvenu de ce passage. « Simonide », dit-il, « n’était pas seulement un poète charmant ; il passe aussi pour avoir été un savant et un sage ». De Nat. Deor. I, 22.
+
+↑ Cf. Cicéron, De Officiis III, 25 : « Si un homme sain d’esprit t’a confié une épée en dépôt et la réclame étant devenu fou, tu serais coupable de la lui remettre, ton devoir est de la refuser. »
+
+↑ Ménon, dans le dialogue de ce nom, 71 E, donne de la vertu cette définition : « Elle consiste à être en état d’administrer les affaires de sa patrie, et, en les administrant, de faire du bien à ses amis et du mal à ses ennemis. » On n’entend guère, avant Platon, de voix qui proteste contre cette doctrine, qui était la doctrine courante en Grèce. Platon la réfute plus loin, 335 D : « Ce n’est pas, dit-il, le fait de l’homme juste de nuire ni à son ami, ni à qui que ce soit, mais de son contraire, c’est-à-dire de l’homme injuste. »
+
+↑ On saisit ici le procédé favori de Socrate qui tire ses conclusions morales et philosophiques de l’analogie des arts, analogie souvent moins probante qu’il ne le pense.
+
+↑ Socrate, ou plutôt Platon, s’amuse à conduire son jeune interlocuteur à une conclusion ridicule. Il abuse de la dialectique, comme les sophistes dont il réprouve ailleurs la méthode. C’est ce badinage qui soulève la bile de Thrasymaque, impatient d’entamer une discussion plus sérieuse, ce qui lui fera dire tout à l’heure : « À quel verbiage vous amusez-vous, Socrate, depuis si longtemps ? » 
+
+↑ Socrate abuse ici étrangement de l’analogie. Il n’est pas vrai que l’homme le plus adroit à l’attaque soit le plus adroit à la riposte, que l’homme le plus habile à se garder d’une maladie soit le plus habile à la donner, que l’homme qui s’entend à dérober les desseins de l’ennemi s’entende à garder un camp, ni enfin qu’un homme habile à garder une chose soit habile à la dérober. Ce badinage aboutit à la conclusion plaisante que le juste, habile à garder de l’argent, l’est aussi à en dérober. Mais l’interlocuteur de Socrate a vraiment peu de défense, et l’on comprend que sa complaisance indigne Thrasymaque. l’argent, l’est aussi à en dérober. Mais l’interlocuteur de Socrate a vraiment peu de défense, et l’on comprend que sa complaisance indigne Thrasymaque.
+
+↑ La conclusion est belle, mais elle repose, comme la discussion avec Polémarque, sur un raisonnement sophistique. Maltraiter quelqu’un n’est pas nécessairement le rendre méchant. Si l’on ne doit pas faire de mal à un ennemi, ce n’est pas parce qu’on le rendrait pire, c’est parce qu’on se rendrait pire soi-même.
+
+↑ Périandre, tyran de Corinthe, devint cruel vers la fin de sa vie. Platon, Protag. 343 B, ne le compte point parmi les 7 Sages : il mentionne à sa place Myson.
+Perdiccas II, roi de Macédoine, père du tyran Archélaos, est mentionné dans le Gorgias 470 D.
+Isménias de Thèbes est mentionné aussi dans le Ménon 90 A. Xénophon, Hist. Gr. III, 5, raconte qu’il se laissa corrompre par l’or du Grand Roi pour soulever la guerre contre les Lacédémoniens, au temps où Agésilas faisait la guerre en Asie (en 395). Quand les Lacédémoniens prirent la Cadmée (en 382), ils se vengèrent d’Isménias, en le mettant à mort.
+
+↑ Les anciens croyaient que si un loup voyait un homme le premier, cet homme devenait muet. Le loup ici, c’est Thrasymaque, comparé tout à l’heure à un fauve.
+
+↑ Il y a ici une allusion plaisante aux mœurs judiciaires d’Athènes. Dans un procès où la fixation de la peine est à la discrétion du juge, celui-ci demande au défendeur, quand il est trouvé coupable : « Que te condamnes-tu à souffrir (prison, exil, mort, perte des droits civils) ou à payer (amende) ? » Thrasymaque n’adresse d’abord à Socrate que la 1re partie de la question : « Que te condamnes-tu à souffrir ? » Comme la réponse de Socrate ne satisfait pas son avarice, il ajoute : « Il y a quelque chose à payer. » Platon peint ici dans la personne de Thrasymaque le sophiste arrogant, cupide, immoral, dont la figure est d’autant plus expressive qu’elle forme un contraste violent avec la modestie, le désintéressement et la haute vertu de Socrate.
+
+↑ La définition de la justice d’après Thrasymaque est moins une règle de conduite individuelle qu’une théorie politique basée sur la pratique des États grecs, de l’État athénien en particulier, dont l’empire était fondé sur l’axiome : la force crée le droit.
+
+↑ Poulydamas, de Scotoussa, en Thessalie, athlète gigantesque, qui, étant allé à la cour de Perse, tua des lions et combattit nu contre des hommes armés (Scholiaste).
+
+↑ Avec le nouvel interlocuteur Platon abandonne le ton du badinage. La discussion devient sérieuse, le raisonnement juste et serré, et la conclusion d’une rigueur évidente.
+
+↑ Rien de plus naturel, de plus vif que cette intervention de Polémarque pour Socrate, de Clitophon pour Thrasymaque. C’est un intermède dramatique, qui marque un moment important de la discussion et qui repose l’esprit de la sécheresse du raisonnement par la peinture variée des passions et des caractères. Ces jeunes gens prennent la défense de leurs maîtres respectifs avec une spontanéité et une vivacité amusantes.
+
+↑ Sans daigner relever l’explication de son disciple, Thrasymaque défend sa thèse avec une subtilité vigoureuse : si un médecin, dit-il, ou un calculateur se trompent, ils ne sont plus en cela médecin ni calculateur ; en tant que vrai médecin ou vrai calculateur, ils ne peuvent se tromper. Il en est ainsi des gouvernants : en tant que gouvernants véritables, ils sont infaillibles. Cette théorie est juste, si l’on s’en tient à l’idéal ; mais dans la pratique, elle est sans portée ; car le gouvernant souffrira toujours des fautes qu’il aura commises dans un moment d’aberration. La force de la théorie de Thrasymaque était dans sa correspondance avec les faits, et c’est aux faits qu’il reviendra (343 A), quand Socrate l’aura réfuté.
+
+↑ Dans son édition de la République, vol. 1, p. 35, Adam fait remarquer le peu de cohérence qu’il y a dans le raisonnement. « Chaque art », dit Socrate, « a un intérêt : c’est d’être aussi parfait que possible, et il n’en a pas d’autre, » ce qu’il explique en disant qu’aucun art n’a besoin d’autre chose, puisqu’en tant qu’art il est déjà parfait. Mais les mots de la phrase : « Chaque art a-t-il d’autre intérêt que d’être aussi parfait que possible ? » peuvent-ils s’accommoder à cette explication ? Pour cela il faudrait leur faire dire ceci : « Aucun art n’a d’intérêt qui lui soit propre, à moins que le fait qu’il est parfait ne soit appelé son intérêt. » Quelques manuscrits (Mon. et Flor. U) ont en effet corrigé ou complété le texte en ce sens. Cf. l’apparat.
+
+↑ Thrasymaque reprend ici son premier point de vue, celui de l’expérience. L’exemple du berger et de ses ouailles, dont il se sert pour démontrer qu’un gouvernant n’a en vue que son intérêt, et non celui de ses sujets, avait été employé par Socrate lui-même pour démontrer le contraire. « Ayant rencontré un jour un homme qui venait d’être élu stratège, il lui demanda : « Pourquoi penses-tu qu’Homère appelle Agamemnon pasteur de peuples ? N’est-ce pas parce que, comme le berger doit s’occuper du salut et de la nourriture de ses moutons, un général doit aussi s’occuper du salut et de la nourriture de ses soldats ? » Xénophon, Mém. III, 2, 1.
+
+↑ Dans le Gorgias, 470 D, Polos soutient que le roi de Macédoine Archélaos, qui, pour arriver au trône, avait commis tous les crimes, est heureux, et Socrate lui répond (472 A) : « En fait, sur l’exemple allégué par toi, tous les Athéniens, ou peu s’en faut, diront comme comme toi. » Euripide aussi fait souvent l’éloge des tyrans, par exemple Troad. 1169, Phœn. 524, Fr. 202.
+
+↑ Dans la discussion qui suit, Socrate reprend sa propre théorie, avec une addition nécessitée par l’exemple du berger allégué par Thrasymaque. Le berger n’est pas berger, quand il engraisse ses moutons pour en tirer profit ; le gouvernant non plus n’est pas gou- vernant, quand il s’enrichit aux dépens de ses sujets. Ils sont en ce cas tous les deux, berger et gouvernant, des mercenaires ; ils pratiquent alors un art distinct de l’art pastoral et de l’art de gouverner, quoique habituellement lié avec eux. Ceux qui gouvernent véritablement ne le font pas volontairement : ils ne le font que pour un salaire, et ce salaire est ou de l’argent ou des honneurs ou l’avantage d’éviter, en gourvernant soi-même, le gouvernement des méchants ou des médiocres.
+
+↑ Certains critiques ont suspecté et rejeté cette phrase. Ils ne trouvent pas qu’il y ait de la honte à prendre le pouvoir ; au contraire, l’ambition dénote une grande énergie et comporte quelque noblesse aux yeux des modernes. Mais aux yeux du philosophe, l’amour des honneurs n’est que l’effet de la vanité, d’une vanité puérile dont on devrait rougir. Il n’y a donc pas lieu de suspecter le passage.
+
+↑ On a beaucoup discuté sur ce passage. Les uns y voient un renvoi à un autre dialogue, les autres à un passage subséquent du même dialogue. C’est peut-être tout simplement une manière de laisser tomber le sujet ; en tout cas il n’est pas repris dans la République.
+
+↑ Calliclès répond de même à Socrate dans le Gorgias 491 E : « Tu est plaisant ; ceux que tu appelles sages, ce sont les imbéciles » et ibid. 492 C : « La vérité, Socrate, que tu prétends chercher, la voici : la vie facile, l’intempérance, la licence, quand elles sont favorisées, font la vertu et le bonheur. »
+
+↑ Thrasymaque a soutenu que l’injustice est vertu et sagesse. Pour le réfuter, Socrate a recours à une argumentation très subtile : L’homme juste, dit-il, s’efforce de dépasser l’homme injuste, mais non le juste ; l’homme injuste au contraire s’efforce de dépasser les deux, le juste et l’injuste. En outre l’homme injuste, étant sage et bon, ressemble au sage et au bon, l’homme juste, au contraire, étant sot et méchant, ressemble au sot et au méchant ; bref, chacun des deux est comme ceux auxquels il ressemble. Ceci posé, voyons ce qui se passe dans les arts. L’homme qui sait essaye de dépasser celui qui ne sait pas, et qui par conséquent ne lui ressemble pas, mais l’ignorant essaye de dépasser à la fois celui qui sait et celui qui ne sait pas, c’est-à-dire celui qui ne lui ressemble pas et celui qui lui ressemble. Mais l’homme qui sait est sage, et le sage est bon, par conséquent les deux termes, homme qui connaît et homme ignorant sont identiques à homme sage et bon et à fou et méchant. La conclusion de ce double raisonnement, c’est que les justes sont comme les sages et les bons, c’est-à-dire sont sages et bons, puisqu’ils sont tels que ceux à qui ils ressemblent, tandis que les hommes injustes sont fous et méchants pour la même raison.
+Ici encore Platon est plus près des sophistes qu’il ne pense, et son raisonnement plus captieux que probant.
+
+↑ Nouvel intermède destiné à reposer l’esprit des arides raisonnements qu’on vient de suivre avec quelque peine. Le trait de Thrasymaque rougissant pour la première fois est un excellent trait de comédie.
+La discussion reprend sur la deuxième assertion de Thrasymaque que la justice est forte (349 A). L’injustice, dit Socrate, est moins forte que la justice, non seulement parce que, comme nous venons de le voir, elle est folie et méchanceté, mais encore parce qu’en faisant naître la haine et la dissension dans les communautés et dans l’âme de l’individu lui-même, elle les empêche de concerter leur action et les réduit à l’impuissance. Ennemis d’eux-mêmes, les hommes injustes auront encore pour ennemis les justes, et les dieux, qui sont justes. Si l’on voit parfois des méchants associés réussir dans quelque entreprise injuste, c’est qu’ils gardaient entre eux quelque justice qui les empêchait de se nuire les uns aux autres. Il y a un point faible dans cette argumentation, c’est l’exacte correspondance que Platon établit entre une communauté et un individu. Les gens d’une même communauté ne peuvent agir en commun parce que la volonté des uns contrarie la volonté des autres ; mais est-il vrai que l’injustice empêche l’individu d’agir ? Les gens injustes ne sont que trop actifs, Platon le remarquera lui-même, 610 D.
+
+↑ L’idée que la justice présente dans l’individu le maintient en paix avec lui-même sera développée à la fin du livre IV, où Platon démontre que l’âme de l’individu, comme l’État, contient trois parties distinctes : raison, appétit sensitif, courage. Au livre IV, Platon décrit d’abord la justice dans l’État, puis la justice dans l’individu, parce que la vue de la justice dans un cadre plus large doit l’aider à la distinguer dans un cadre plus étroit. C’est la méthode qu’il suit déjà ici ; c’est celle qu’il suivra encore dans les livres VIII, et IX, où il décrit les variétés de l’injustice dans l’État et dans l’individu. Notre passage 351 A à 352 A contient en germe toute la méthode et la doctrine de la République.
+
+↑ Cette idée que chaque être a sa fonction particulière qu’il peut remplir mieux que tout autre devient un des principes essentiels de l’État idéal, au livre II 369 E et suiv.
+
+↑ Dans le Ménon 71 E et 72 A, après avoir expliqué ce qu’est la vertu d’un homme, puis la vertu d’une femme, Ménon ajoute : « Il y a aussi une vertu propre aux enfants de l’un et de l’autre sexe, et aux vieillards ; celle qui convient à l’homme libre est autre que celle de l’esclave ; en un mot il y a une infinité de vertus diverses. Il n’y a donc nul embarras à dire ce que c’est ; car chaque profession, chaque âge, chaque action a sa vertu particulière. Je pense, Socrate, qu’il en est de même à l’égard du vice. »
+
+↑ Que l’âme, et en particulier l’intelligence, ait pour fonction de gouverner, de surveiller, c’est une idée qui revient sans cesse dans Platon. C’est sur cette doctrine qu’il fonde la sujétion du corps à l’âme dans le Phédon 80 A, 94 B et dans l’Alcib. I 130 A.
+

@@ -1,6 +1,6 @@
 # La République (*Politeia*, v. 380-375 av. J.-C.)
 
-> **Note d'œuvre** — synthèse d'un texte fondateur. La fiche de l'auteur vit dans [`../../C_Philosophes/`](../../C_Philosophes/), les concepts dans [`../../E_Concepts/`](../../E_Concepts/), seules ces liens.
+Auteur : [[C_Philosophes/Platon|Platon]]
 
 ## Contexte et question
 
@@ -33,13 +33,15 @@ La question est donc double : **qu'est-ce qu'une cité juste ?** et **qu'est-ce 
 
 ## Citations marquantes
 
-> « Tant que les philosophes ne seront pas rois dans les cités, ou que les rois ne seront pas philosophes, il n'y aura ni repos pour les cités ni salut pour l'humanité. » — Livre V, 473c-d
+> « Je soutiens, moi, que la justice n'est autre chose que l'intérêt du plus fort. » — Livre I, 338c (p. 38 ; Thrasymaque, position que Socrate réfute) (**Statut : collationné**, trad. Chambry).
 
-> « La justice n'est pas autre chose que l'intérêt du plus fort. » — Livre I, 338c (Thrasymaque, position réfutée par Socrate)
+> « À moins, repris-je, que les philosophes ne deviennent rois dans les États … il n'y aura pas, mon cher Glaucon, de relâche aux maux qui désolent les États, ni même, je crois, à ceux du genre humain … » — Livre V, 473c-d (p. 178 ; coupure marquée par …, le membre de phrase omis court de 473c à 473d) (**Statut : collationné**, trad. Chambry).
 
-> « Les prisonniers de la caverne prendraient les ombres pour des êtres réels. » — Livre VII, 515a
+> « Le bien ne soit point essence, mais quelque chose qui dépasse de loin l'essence en majesté et en puissance. » — Livre VI, 509b (p. 278 ; fin de la comparaison du soleil) (**Statut : collationné**, trad. Chambry).
 
-> « Le Bien n'est pas l'être, mais il est encore au-delà de l'être, en dignité et en puissance. » — Livre VI, 509b
+> « Dès lors, s'ils pouvaient s'entretenir entre eux, ne penses-tu pas qu'ils croiraient nommer les objets réels eux-mêmes, en nommant les ombres qu'ils verraient ? » — Livre VII, 515b (p. 290) (**Statut : collationné**, trad. Chambry).
+
+> « Il est indubitable … qu'aux yeux de ces gens-là la réalité ne saurait être autre chose que les ombres des objets confectionnés. » — Livre VII, 515c (p. 290) (**Statut : collationné**, trad. Chambry).
 
 ## Réception
 
@@ -73,6 +75,17 @@ La question est donc double : **qu'est-ce qu'une cité juste ?** et **qu'est-ce 
 - **Le mythe et la philosophie** — le mythe d'Er et l'allégorie de la caverne montrent que Platon ne renonce pas aux images : la raison philosophique a besoin de récits pour se transmettre.
 - **La critique de la démocratie** — la description de la démocratie comme régime de l'excès et de la flatterie reste une source pour les critiques contemporaines de la démagogie, même si elle doit être lue avec distance.
 
+## Sources
+
+- **Source primaire collationnée** — Platon, *La République*, trad. Émile Chambry, *Œuvres complètes*, Paris, Les Belles Lettres, 1932-1933 (transcription Wikisource fr avec la pagination de l'édition) : [livre I](https://fr.wikisource.org/wiki/La_R%C3%A9publique_%28trad._Chambry%29/Livre_I) · [livre V](https://fr.wikisource.org/wiki/La_R%C3%A9publique_%28trad._Chambry%29/Livre_V) · [livre VI](https://fr.wikisource.org/wiki/La_R%C3%A9publique_%28trad._Chambry%29/Livre_VI) · [livre VII](https://fr.wikisource.org/wiki/La_R%C3%A9publique_%28trad._Chambry%29/Livre_VII) — les cinq citations de la fiche sont collationnées mot à mot sur cette transcription : I, 338c (t. VI, p. 38), V, 473c-d (t. VII, 1, p. 178), VI, 509b (p. 278), VII, 515b et 515c (p. 290).
+- **Source primaire** — [Platon, *République*, texte grec, éd. John Burnet, *Platonis Opera*, Oxford University Press, 1903, Perseus Digital Library — livre I, 338c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0167:section=338c) — locus grec lu sur Hopper : « φημὶ γὰρ ἐγὼ εἶναι τὸ δίκαιον οὐκ ἄλλο τι ἢ τὸ τοῦ κρείττονος συμφέρον ».
+- **Source primaire** — [Platon, *République*, texte grec, éd. Burnet, Perseus — livre V, 473c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0167:section=473c) — « ἐὰν μή … ἢ οἱ φιλόσοφοι βασιλεύσωσιν ἐν ταῖς πόλεσιν » : la phrase court de 473c à 473d.
+- **Source primaire** — [Platon, *République*, texte grec, éd. Burnet, Perseus — livre VI, 509b](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0167:section=509b) — « οὐκ οὐσίας ὄντος τοῦ ἀγαθοῦ, ἀλλ' ἔτι ἐπέκεινα τῆς οὐσίας πρεσβείᾳ καὶ δυνάμει ὑπερέχοντος ».
+- **Source primaire** — [Platon, *République*, texte grec, éd. Burnet, Perseus — livre VII, 515a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0167:section=515a) — 515a : les ombres projetées par le feu (« τὰς σκιὰς τὰς ὑπὸ τοῦ πυρὸς … προσπιπτούσας ») ; 515c : « τὸ ἀληθὲς ἢ τὰς τῶν σκευαστῶν σκιάς », le passage cité plus haut.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — *Plato's Ethics and Politics in The Republic*](https://plato.stanford.edu/entries/plato-ethics-politics/) — § 4 « Politics, Part One: The Ideal Constitution » (utopie, communauté des biens, féminisme, débat sur le « totalitarisme ») et § 5 (constitutions défectueuses).
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — *Plato: The Republic*](https://iep.utm.edu/republic/) — synopsis livre par livre (§ 1.a-1.j) et § 3 « The Analogy of the City and the Soul ».
+- **Édition imprimée** — Platon, *La République*, trad. Émile Chambry, Paris, Les Belles Lettres, coll. des Universités de France, 1932-1934 (t. VI pour les livres I-III, t. VII pour les livres IV-X) — édition dont la transcription Wikisource reproduit la pagination ; référence papier des citations.
+
 ## Voir aussi
 
 - Auteur : [[C_Philosophes/Platon|Platon]]
@@ -81,5 +94,6 @@ La question est donc double : **qu'est-ce qu'une cité juste ?** et **qu'est-ce 
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]] · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
 
 ---
-*Créée le : 2026-09-12 · Réécrite le : 2026-10-18 (Lot L8 — coquilles et non-sens du lot A1 corrigés, structure et citations vérifiées)*
-*Sources : Platon, *La République*, trad. Baccou/Chambry (GF, Belles Lettres) ; textes grec et anglais (Perseus) ; SEP, *Plato's Ethics and Politics in The Republic*.*
+*Créée le : 2026-09-12 · Réécrite le : 2026-10-18 (Lot L8 — coquilles et non-sens du lot A1 corrigés)*
+*Refondue le : 2026-12-10 (passe de sources, issue #27 : section `## Sources`, loci Stephanus corrigés, citations collationnées sur la traduction Chambry)*
+*Fact-check : 2026-12-10 — vérifié : les cinq citations en bloc sont collationnées mot à mot sur la traduction Chambry (Les Belles Lettres, 1932-1933, transcription Wikisource paginée : I, 338c p. 38 ; V, 473c-d p. 178 ; VI, 509b p. 278 ; VII, 515b et 515c p. 290), et leurs loci ont été relus sur le texte grec Burnet de Perseus (Perseus:text:1999.01.0167, sections 338c, 473c, 509b, 515a) ; le locus « VII 515a » de la version précédente est corrigé : la phrase citée est en 515b-c, 515a décrivant les ombres projetées par le feu ; la citation de I, 338c est rendue dans la traduction Chambry et non plus par une formule abrégée ; trois des quatre citations de l'ancienne version étaient des traductions de mémoire, non des citations d'une édition ouverte ; les notices SEP (*Plato's Ethics and Politics in The Republic*) et IEP (*Plato: The Republic*) ont été ouvertes ; structure en dix livres et contenu des sections conformes au plan du dialogue. Divergence d'apparat signalée sans être tranchée : Perseus affiche « Oxford University Press, 1903 » sur la page Hopper, tandis que le `__cts__.xml` du même fichier TEI porte « Oxford: Clarendon Press, 1905 ». Reste à vérifier : la datation de la composition (vers 380-375 av. J.-C., discutée) ; les références de la réception citées dans la fiche sans édition ouverte dans ce lot (Aristote, *Politiques* ; Plotin ; Augustin, *Cité de Dieu* ; More, *Utopia*, 1516 ; Rousseau ; Kant ; Marx ; Popper, *La Société ouverte et ses ennemis*, 1945 ; Vlastos ; lectures féministes) ; les passages mentionnés dans la prose mais non cités en bloc et non collationnés ici (Livre III, 414b-c « noble mensonge » ; Livre V, 459a-461e sur les unions ; Livres VIII-IX ; Livre X) ; les traductions françaises imprimées autres que Chambry (Baccou, Brisson) pour les mêmes passages.*

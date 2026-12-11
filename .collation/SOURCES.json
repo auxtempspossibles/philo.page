@@ -71,6 +71,12 @@
       ".collation/seneque_lettres9_baillard_1914.txt",
       ".collation/montaigne_essais_I28_bordeaux_1595.txt",
       ".collation/epicure_maximes_chauffepie_1840.txt"
+    ],
+    "D_Oeuvres/Republique_Platon/Republique_Platon.md": [
+      ".collation/republique_chambry_livreI.txt",
+      ".collation/republique_chambry_livreV.txt",
+      ".collation/republique_chambry_livreVI.txt",
+      ".collation/republique_chambry_livreVII.txt"
     ]
   },
   "editions": {
@@ -106,6 +112,10 @@
     ".collation/karamazov_mongault_t1_VI-03.txt": "Fiodor Dostoïevski, Les Frères Karamazov, livre VI ch. III, trad. Henri Mongault, Paris, NRF, 1935 (1re éd. 1923), t. I (Wikisource fr)",
     ".collation/seneque_lettres9_baillard_1914.txt": "Sénèque, Lettres à Lucilius, lettre IX (« Pourquoi le sage se fait des amis »), trad. Joseph Baillard, dans Œuvres complètes, Paris, Hachette, 1914, t. II, p. 15-19 (Wikisource fr)",
     ".collation/montaigne_essais_I28_bordeaux_1595.txt": "Michel de Montaigne, Essais, livre I ch. XXVIII « De l'Amitié », exemplaire de Bordeaux (copie de 1595), t. I, p. 69-74 (Wikisource fr, transcription du fac-similé)",
-    ".collation/epicure_maximes_chauffepie_1840.txt": "Épicure, Maximes, trad. Jacques Georges Chauffepié, dans Diogène Laërce, Vies des philosophes, Paris, Lefèvre, 1840, p. 495-501 (Wikisource fr) — numérotation propre à cette édition (44 maximes)"
+    ".collation/epicure_maximes_chauffepie_1840.txt": "Épicure, Maximes, trad. Jacques Georges Chauffepié, dans Diogène Laërce, Vies des philosophes, Paris, Lefèvre, 1840, p. 495-501 (Wikisource fr) — numérotation propre à cette édition (44 maximes)",
+    ".collation/republique_chambry_livreI.txt": "Platon, La République, livre I, trad. Émile Chambry, Paris, Les Belles Lettres, 1932, tome VI, p. 2-92 (Wikisource fr, Platon - Œuvres complètes, Les Belles Lettres, tome VI.djvu)",
+    ".collation/republique_chambry_livreV.txt": "Platon, La République, livre V, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 100-200 (Wikisource fr, tome VII, 1.djvu)",
+    ".collation/republique_chambry_livreVI.txt": "Platon, La République, livre VI, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 202-286 (Wikisource fr, tome VII, 1.djvu)",
+    ".collation/republique_chambry_livreVII.txt": "Platon, La République, livre VII, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 288-370 (Wikisource fr, tome VII, 1.djvu)"
   }
 }
