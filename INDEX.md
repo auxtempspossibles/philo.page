@@ -711,7 +711,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Tolerance/Tolerance|La tolérance (concept)]] — La tolérance est le renoncement légitime à user de la contrainte contre des convictions
 - [[E_Concepts/Travail/Travail|Le Travail (concept)]] — Le travail est l'activité par laquelle l'être humain transforme la nature pour satisfaire ses besoins. Mais ce
 - [[E_Concepts/Utopie/Utopie|L'utopie (concept)]] — L'utopie (ou-topos : le lieu qui n'existe pas …) est le récit d'une cité idéale — souvent
-- [[E_Concepts/Verite/Verite|La vérité (concept)]] — La vérité est la propriété d'une proposition, d'une croyance ou d'une connaissance d'être en adéquation avec l
+- [[E_Concepts/Verite/Verite|La vérité (concept)]] — La vérité est la propriété d'une proposition, d'une croyance ou d'une connaissance d'être en accord avec ce qu
 - [[E_Concepts/Zoon_politikon/Zoon_politikon|Zoon politikon (concept)]] — Le zoon politikon (animal politique …) résume la thèse d'Aristote : l'être humain est fait par
 
 ---
