@@ -1,0 +1,6 @@
+# source : https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml
+# Aristote, Métaphysique, Γ 7, 1011b25-29 — édition W. D. Ross, Oxford, Clarendon Press, 1924 (Perseus, éd. perseus-grc2)
+# texte grec extrait des TEI de Perseus ; le repère @@PAGE n@@ donne la ligne Bekker à partir de la page 1011b
+# (milestone unit="page" n="1011b" + milestone unit="line" n="25"), sans retouche du texte.
+@@PAGE 25@@
+δῆλον δὲ πρῶτον μὲν ὁρισαμένοις τί τὸ ἀληθὲς καὶ ψεῦδος. τὸ μὲν γὰρ λέγειν τὸ ὂν μὴ εἶναι ἢ τὸ μὴ ὂν εἶναι ψεῦδος, τὸ δὲ τὸ ὂν εἶναι καὶ τὸ μὴ ὂν μὴ εἶναι ἀληθές, ὥστε καὶ ὁ λέγων εἶναι ἢ μὴ ἀληθεύσει ἢ ψεύσεται·
