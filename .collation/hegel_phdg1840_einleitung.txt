@@ -1,0 +1,111 @@
+# source : https://archive.org/details/11760714
+# Hegel, Vorlesungen über die Philosophie der Geschichte, herausgegeben von Dr. Eduard Gans, zweite Auflage besorgt von Dr. Karl Segel, Berlin : Duncker & Humblot, 1840 (exemplaire numérisé)
+# Einleitung, pages imprimées 22-24 (pages scannées 50-52 du PDF 11760714_text.pdf), couche OCR du PDF extraite par pypdfium2.
+# Corrections mécaniques : ſ -> s (longue) ; « ift » -> « ist » (OCR de la ligature iſt). Le reste est laissé tel quel (orthographe de 1840 : Bewußtseyn, Nothwendigkeit...).
+
+@@PAGE 22@@
+22 Einleitung. 
+ten hat, oder in der Folge der Abhandlung der Wissenschaft der 
+Geschichte erst feine Beglaubigung empfangen foll. - 
+Wir haben also hier anzugeben: 5 
+a) die abstrakten Bestimmungen der Natur des Geistes; 
+b) welche Mittel der Geist braucht, um seine Idee zu rea⸗ 
+lisiren; 
+c) endlich ist die Gestalt zu betrachten, welche die vollstän⸗ 
+dige Realisirung des Geistes im Daseyn ist — der Staat. 
+a) Die Natur des Geistes läßt sich durch den vollkomme⸗ 
+nen Gegensatz desselben erkennen. Wie die Substanz der Ma⸗ 
+terie die Schwere ist, so, müssen wir sagen, ist die Substanz, das 
+Wesen des Geistes die Freiheit. Jedem ist es unmittelbar glaub⸗ 
+lich, daß der Geist auch unter anderen Eigenschaften die Frei⸗ 
+heit besitze; die Philosophie aber lehrt uns, daß alle Eigenschaf—⸗ 
+ten des Geistes nur durch die Freiheit bestehen, alle nur Mittel 
+für die Freiheit sind, alle nur diese suchen und hervorbringen; es 
+ist dieß eine Erkenntniß der speculativen Philosophie, daß die 
+Freiheit das einzige Wahrhafte des Geistes sey. Die Materie 
+ist insofern schwer, als sie nach einem Mittelpunkte treibt: sie ist 
+wesentlich zusammengesetzt, sie besteht außer einander, sie sucht ihre 
+Einheit und sucht also sich selbst aufzuheben, sucht ihr Gegentheil; wenn sie dieses erreichte, so wäre sie keine Materie mehr, 
+sondern sie wäre untergegangen; sie strebt nach Idealität, denn 
+in der Einheit ist sie ideell. Der Geist im Gegentheil ist eben 
+das, in sich den Mittelpunkt zu haben, er hat nicht die Einheit 
+außer sich, sondern er hat sie gefunden; er ist in sich selbst und 
+bei sich selbst. Die Materie hat ihre Substanz außer ihr; der 
+Geist ist das Bei⸗sich⸗selbst-seyn. Dieß eben ist die Frei⸗ 
+heit, denn wenn ich abhängig bin, so beziehe ich mich auf ein 
+Anderes, das ich nicht bin; ich kann nicht seyn ohne ein Aeuße⸗ 
+res; frei bin ich, wenn ich bei mir selbst bin. Dieses Beisich⸗ 
+selbstseyn des Geistes ist Selbstbewußtseyn, das Bewußtseyn von 
+sich selbst. Zweierlei ist zu unterscheiden im Bewußtseyn, erstens, 
+Fr
+
+@@PAGE 23@@
+. Einleitung. 23 
+daß ich weiß, und zweitens, was ich weiß. Beim Selbstbe⸗ 
+wußtseyn fällt Beides zusammen, denn der Geist weiß sich selbst: 
+er ist das Beurtheilen seiner eigenen Natur, und er ist zugleich 
+die Thätigkeit zu sich zu kommen, und so sich hervorzubringen, 
+sich zu dem zu machen, was er an sich ist. Nach dieser abstracten Bestimmung kann von der Weltgeschichte gesagt wer⸗ 
+den, daß sie die Darstellung des Geistes sey, wie er sich das 
+Wissen dessen, was er an sich ist, erarbeitet, und wie der Keim 
+die ganze Natur des Baumes, den Geschmack, die Form der 
+Früchte in sich trägt, so enthalten auch schon die ersten Spuren 
+des Geistes virtualiter die ganze Geschichte. Die Orientalen 
+wissen es noch nicht, daß der Geist, oder der Mensch als solcher 
+an sich frei ist; weil sie es nicht wissen, sind sie es nicht; sie 
+wissen nur, daß Einer frei ist, aber ebendarum ist solche Frei⸗ 
+heit nur Willkür, Wildheit, Dumpfheit der Leidenschaft, oder 
+auch eine Milde, Zahmheit derselben, die selbst nur ein Naturzu⸗ 
+fall, oder eine Willkür ist. — Dieser Eine ist darum nur ein 
+Despot, nicht ein freier Mann. In den Griechen ist erst das 
+Bewußtseyn der Freiheit aufgegangen, und darum sind sie frei 
+gewesen, aber sie, wie auch die Römer, wußten nur, daß Einige 
+frei sind, nicht der Mensch, als solcher. Dieß wußte selbst Plato 
+und Aristoteles nicht. Darum haben die Griechen nicht nur Skla⸗ 
+ven gehabt, und ist ihr Leben, und der Bestand ihrer schönen 
+Freiheit daran gebunden gewesen, sondern auch ihre Freiheit war 
+selbst theils nur eine zufällige, vergängliche und beschränkte Blume, 
+theils zugleich eine harte Knechtschaft des Menschlichen, des Hu— 
+manen. — Erst die germanifchen Nationen find im Christen⸗ 
+thume zum Bewußtseyn gekommen, daß der Mensch als Mensch 
+frei, die Freiheit des Geistes seine eigenste Natur ausmacht; dieß 
+Bewußtseyn ist zuerst in der Religion, in der innersten Region 
+des Geistes aufgegangen; aber dieses Princip auch in das welt⸗ 
+liche Wesen einzubilden, das war eine weitere Aufgabe, welche 
+zu lösen und auszuführen eine schwere lange Arbeit der Bildung 
+3
+
+@@PAGE 24@@
+24 Einleitung. 
+erfordert. Mit der Annahme der christlichen Religion hat z. B. 
+nicht unmittelbar die Sklaverei aufgehört, noch weniger ist da— 
+mit sogleich in den Staaten die Freiheit herrschend, find die Re— 
+gierungen und Verfassungen auf eine vernünftige Weise organisirt oder gar auf das Princip der Freiheit gegründet worden. 
+Diese Anwendung des Princips auf die Weltlichkeit: die Durch— 
+bildung und Durchdringung des weltlichen Zustandes durch das— 
+selbe ist der lange Verlauf, welcher die Geschichte selbst ausmacht. 
+Auf diesen Unterschied des Princips als eines solchen, und seiner 
+Anwendung, das ist, Einführung und Durchführung in der Wirk— 
+lichkeit des Geistes und Lebens, habe ich schon aufmerksam ge— 
+macht; er ist eine Grundbestimmung in unserer Wissenschaft, und 
+wesentlich im Gedanken festzuhalten. Wie nun dieser Unterschied 
+in Ansehung des christlichen Princips des Selbstbewußtseyns, der 
+Freiheit, hier vorläufig herausgehoben worden, so findet er auch 
+wesentlich Statt in Ansehung des Princips der Freiheit über⸗ 
+haupt. Die Weltgeschichte ist der Fortschritt im Bewußtseyn der 
+Freiheit, — ein Fortschritt, den wir in seiner Nothwendigkeit zu 
+erkennen haben. 
+Mit dem, was ich im Allgemeinen über den Unterschied 
+des Wissens von der Freiheit gesagt habe, und zwar zunächst in 
+der Form, daß die Orientalen nur gewußt haben, daß Einer 
+frei, die griechische und römische Welt aber, daß Einige frei 
+sind, daß wir aber wissen, alle Menschen an sich, das heißt der 
+Mensch als Mensch sey frei, ist auch zugleich die Eintheilung der 
+Weltgeschichte, und die Art, in der wir sie abhandeln werden, 
+angegeben. Dieß ist jedoch nur im Vorbeigehen vorläufig be 
+merkt; wir haben vorher noch einige Begriffe zu expliciren. 
+Es ist also, als die Bestimmung der geistigen Welt, und 
+indem diese die substantielle Welt ist, und die physische ihr un— 
+tergeordnet bleibt, oder im speculativen Ausdruck, keine Wahrheit 
+gegen die erste hat — als der Endzweck der Welt, das Be— 
+wußtseyn des Geistes von seiner Freiheit, und ebendamit die

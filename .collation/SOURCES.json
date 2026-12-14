@@ -90,6 +90,11 @@
       ".collation/rousseau_contrat_social_I_8_1762.txt",
       ".collation/mill_on_liberty_ch1.txt"
     ],
+    "C_Philosophes/Hegel.md": [
+      ".collation/hegel_grundlinien1821_vorrede.txt",
+      ".collation/hegel_phg1807_vorrede.txt",
+      ".collation/hegel_phdg1840_einleitung.txt"
+    ],
     "E_Concepts/Verite/Verite.md": [
       ".collation/verite_aristote_metaphysique_G7.txt",
       ".collation/verite_nietzsche_nf_1886_7.txt"

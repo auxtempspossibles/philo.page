@@ -1,0 +1,71 @@
+# source : https://archive.org/details/11706824
+# Hegel, Grundlinien der Philosophie des Rechts oder Naturrecht und Staatswissenschaft im Grundriss, Berlin : Nicolai, 1821 (première édition ; exemplaire Bamberg, Staatsbibliothek J.nat.o.16-b)
+# Vorrede, folios imprimés XIX-XX (pages scannées 25-26 du PDF 11706824_text.pdf), couche OCR du PDF extraite par pypdfium2.
+# Foliotage romain de la première édition : les repères @@PAGE XIX@@ / @@PAGE XX@@ portent le folio imprimé, non un numéro arabe.
+# Corrections mécaniques : trémas reconstitués depuis les caractères combinants de l'OCR (Vernuͤnftigen -> Vernünftigen) ;
+# point final rétabli après « das ist vernünftig » (l'OCR porte une virgule ; témoin : édition Meiner 1911 et hegel-system.de, qui placent la phrase avec un point).
+# Les autres artefacts d'OCR sont laissés tels quels (zuruck, Umwalzung...). Le folio est imprimé en tête de page.
+
+@@PAGE XIX@@
+ich kehre hiemit zu dem zuruck, was ich vorhin bemerkt 
+habe, daß die Philosophie, weil fie das Ergründen 
+des Vernünftigen ist, eben damit das Erfassen 
+des Gegenwärtigen und Wirklichen, nicht das 
+Aufstellen eines Jenseitigen ist, das Gott weiß wo 
+seyn sollte, — oder von dem man in der That wohl 
+zu sagen weiß, wo es ist, nemlich in dem Irrthum 
+eines einseitigen, leeren Raisonnirens. Im Verlaufe 
+der folgenden Abhandlung habe ich bemerkt, daß selbst 
+die platonische Republik, welche als das Sprichwort 
+eines leeren Ideals gilt, wesentlich nichts aufgefaßt 
+hat, als die Natur der griechischen Sittlichkeit, und 
+daß dann im Bewußtseyn des in sie einbrechenden tie⸗ 
+fern Princips, das an ihr unmittelbar nur als eine 
+noch unbefriedigte Sehnsucht und damit nur als Ver⸗ 
+derben erscheinen konnte, Plato aus eben der Sehn— 
+sucht die Hülfe dagegen hat suchen müssen, aber sie, 
+die aus der Höhe kommen mußte, zunächst nur in einer 
+äußern besondern Form jener Sittlichkeit suchen konn⸗ 
+te, durch welche er jenes Verderben zu gewältigen sich 
+ausdachte, und wodurch er ihren tiefern Trieb, die freye 
+unendliche Perfönlichkeit, gerade am tiefften verletzte. 
+Dadurch aber hat er sich als der große Geist bewiesen, 
+daß eben das Princip, um welches sich das Unterschei⸗ 
+dende seiner Idee dreht, der Angel ist, um welche die 
+bevorstehende Umwälzung der Welt sich gedreht hat. 
+Was vernünftig ist, das ist wirklich; 
+und was wirklich ist, das ist vernünftig. 
+In dieser Ueberzeugung steht jedes unbefangene 
+Bewußtseyn, wie die Philosophie, und hievon geht diese
+
+@@PAGE XX@@
+ebenso in Betrachtung des geistigen Universums aus, 
+als des natürlichen. Wenn die Reflexion, das Gefühl 
+oder welche Gestalt das subjective Bewußtseyn habe, die 
+Gegenwart für ein Eitles ansieht, über fie hinaus 
+ist und es besser weiß, so befindet es sich im Eiteln, 
+und weil es Wirklichkeit nur in der Gegenwart has, ist es 
+so selbst nur Eitelkeit. Wenn umgekehrt die Idee für 
+das gilt, was nur so eine Idee, eine Vorstellung in 
+einem Meynen ist, so gewährt hingegen die Philosophie 
+die Einsicht, daß nichts wirklich ist als die Idee. Dar⸗ 
+auf kommt es dann an, in dem Scheine des Zeitlichen 
+und Vorübergehenden die Substanz, die immanent, und 
+das Ewige, das gegenwärtig ist, zu erkennen. Denn 
+das Vernünftige, was synonym ist mit der Idee, ine 
+dem es in seiner Wirklichkeit zugleich in die äußere 
+Existenz tritt, tritt in einem unendlichen Reichthum von 
+Formen, Erscheinungen und Gestaltungen hervor, und 
+umzieht feinen Kern mit der bunten Rinde, in welcher 
+das Bewußtseyn zunächst haust, welche der Begriff erst 
+durchdringt, um den innern Puls zu finden und ihn 
+ebenso in den äußern Gestaltungen noch schlagend zu 
+fühlen. Die unendlich mannichfaltigen Verhältnisse 
+aber, die sich in dieser Aeußerlichkeit, durch das Schei⸗ 
+nen des Wesens in sie, bilden, dieses unendliche Mate⸗ 
+rial und feine Regulirung, ift nicht Gegenstand der Phi⸗ 
+losophie. Sie mischte sich damit in Dinge, die sie nicht 
+angehen; guten Rath darüber zu ertheilen, kann sie 
+sich ersparen; Plato konnte es unterlassen, den Am⸗ 
+men anzuempfehlen, mit den Kindern nie stillezuste⸗ 
+hen, fie immer auf den Armen zu schaukeln, ebenso
