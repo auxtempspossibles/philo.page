@@ -80,6 +80,7 @@
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — le « deux-en-un » : la conscience comme « savoir avec soi-même », effet de la pensée et non simple tribunal moral.
 - **Compassion** → [[E_Concepts/Compassion/Compassion|Compassion]] — distinction entre la compassion singulière et la pitié politique généralisante (*Essai sur la révolution*).
 - **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — despote, tyran, totalitaire : la domination sans pairs qui détruit l'espace politique.
+- **Vérité** → [[E_Concepts/Verite/Verite|Vérité]] — la vérité factuelle informe la pensée politique ; elle est fragile parce qu'elle n'est pas nécessaire (« Vérité et politique », *Between Past and Future*).
 
 ## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]

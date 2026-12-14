@@ -94,6 +94,10 @@
       ".collation/hegel_grundlinien1821_vorrede.txt",
       ".collation/hegel_phg1807_vorrede.txt",
       ".collation/hegel_phdg1840_einleitung.txt"
+    ],
+    "E_Concepts/Verite/Verite.md": [
+      ".collation/verite_aristote_metaphysique_G7.txt",
+      ".collation/verite_nietzsche_nf_1886_7.txt"
     ]
   },
   "editions": {
@@ -136,6 +140,8 @@
     ".collation/republique_chambry_livreVII.txt": "Platon, La République, livre VII, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 288-370 (Wikisource fr, tome VII, 1.djvu)",
     ".collation/rousseau_contrat_social_I_1_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre I ch. 1, p. 1-4 (Wikisource fr, transcription du fac-similé, repères de page 1-4 ; le chapitre I porte « L'homme est né libre, & par-tout il est dans les fers », p. 3)",
     ".collation/rousseau_contrat_social_I_8_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre I ch. 8, p. 37-39 (Wikisource fr, transcription du fac-similé, repères de page 37-39 ; « l'obéissance à la loi qu'on s'est prescrite est liberté », p. 39)",
-    ".collation/mill_on_liberty_ch1.txt": "John Stuart Mill, On Liberty, Londres, John W. Parker and Son, 1859, ch. I « Introductory » — texte intégral (Wikisource en, transcription de l'édition de 1859 ; la page transcrite ne porte pas d'ancrages de page individuels)"
+    ".collation/mill_on_liberty_ch1.txt": "John Stuart Mill, On Liberty, Londres, John W. Parker and Son, 1859, ch. I « Introductory » — texte intégral (Wikisource en, transcription de l'édition de 1859 ; la page transcrite ne porte pas d'ancrages de page individuels)",
+    ".collation/verite_aristote_metaphysique_G7.txt": "Aristote, Métaphysique, Γ 7, 1011b25-29, éd. W. D. Ross, Oxford, Clarendon Press, 1924 (Perseus, TEI tlg0086.tlg025.perseus-grc2) — repère @@PAGE 25@@ = ligne 25 de la page Bekker 1011b",
+    ".collation/verite_nietzsche_nf_1886_7.txt": "Nietzsche, Nachlass été 1886 – automne 1887, fragment 7[60] (Nietzsche Source, eKGWB, NF-1886,7[60]) — la vue eKGWB ne porte pas la pagination KSA : aucun repère de page"
   }
 }
