@@ -533,7 +533,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Ethique_Nicomee_Aristote/Ethique_Nicomee_Aristote|L'Éthique à Nicomaque (*Ethica Nicomachea*, ~350 av. J.-C.)]] — Qu'est-ce que le bonheur, et comment le vivre ? Aristote enseigne au Lycée une éthique du
 - [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|L'Éthique (*Ethica ordine geometrica demonstrata*, 1677)]] — Publiée après la mort de Spinoza en 1677, l'Éthique est écrite selon l'ordre géométrique : définitions, axiome
 - [[D_Oeuvres/Etre_Temps_Heidegger/Etre_Temps_Heidegger|Être et temps (*Sein und Zeit*, 1927)]] — Publié en 1927 dans le Jahrbuch für Philosophie und phänomenologische Forschung de Husserl, Sein und Zeit est 
-- [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant (Sartre, 1943)]] — Publié en 1943, sous l'Occupation, L'Être et le Néant. Phénoménologie d'un essai ontologique
+- [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant (Sartre, 1943)]] — Publié en 1943, sous l'Occupation, L'Être et le Néant. Essai d'ontologie phénoménologique
 - [[D_Oeuvres/First_Principles_Spencer/First_Principles_Spencer|*First Principles* (Premiers principes, 1862)]] — Publié à Londres en 1862, First Principles est le premier volume de la série A System of Philosophy …: le prol
 - [[D_Oeuvres/Fragments_Heraclite/Fragments_Heraclite|Fragments (DK 22 B)]] — Héraclite d'Éphèse (vers 535 – vers 475 av. J.-C.) a laissé un seul livre — un rouleau de papyrus dont Diogène
 - [[D_Oeuvres/Gender_Trouble_Butler/Gender_Trouble_Butler|Gender Trouble (*Gender Trouble: Feminism and the Subversion of Identity*, 1990)]] — L 'essai paraît en 1990, dans un contexte où le féminisme américain se heurte à la
