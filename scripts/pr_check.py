@@ -4,7 +4,7 @@ Porte stricte de contribution (PR / fiches créées ou modifiées) — coffre Ph
 
 Contrairement aux garde-fous globaux qui valident tout le corpus existant (429+ fiches),
 ce script impose le standard complet sur toute fiche créée ou substantiellement modifiée :
-  1. Schéma obligatoire selon le type (Penseur, Œuvre, Concept)
+  1. Schéma obligatoire selon le type (Penseur, Œuvre, Concept, Discipline, Tradition)
   2. Section `## Sources` avec >= 2 URLs HTTPS distinctes dont >= 1 domaine autoritaire
      (Wikipedia seule refusée)
   3. Pied de vérification daté (`*Fact-check : AAAA-MM-JJ ...*`)
@@ -32,9 +32,22 @@ Exemption intelligente en mode `--changed` :
   modifiée, ajoutée ou retirée, la fiche est contrôlée en entier. Toute fiche créée (`A`) ou
   substantiellement modifiée passe 100 % des contrôles.
 
+Dossiers classés (les cinq types) :
+  Penseur    : C_Philosophes/ , F_Auteurs_Contemporains/
+  Œuvre      : D_Oeuvres/
+  Concept    : E_Concepts/
+  Discipline : B_Disciplines/            (plancher : ## Sources + ## Voir aussi)
+  Tradition  : A_Grege_Traditions/       (plancher : ## Sources + ## Voir aussi)
+
+Ne sont pas des fiches (classify_fiche() renvoie None, aucun contrôle) : `_TEMPLATE.md` et
+`README.md` (gabarits et documentation de dossier), ainsi que les **hubs** `periode.md` —
+synthèses de période qui agrègent les fiches d'un dossier (contexte, courants, figures,
+`## Voir aussi`) et ne portent ni `## Sources` ni pied `*Fact-check*` par construction.
+
 Usage :
   python3 scripts/pr_check.py --changed [--base origin/main] [--check-urls]
   python3 scripts/pr_check.py C_Philosophes/Ma_Fiche.md [--check-urls]
+  python3 scripts/pr_check.py B_Disciplines/Ethique/Ethique.md [--check-urls]
 
 Code de sortie : 0 si OK, 1 si au moins une erreur.
 """
@@ -55,6 +68,15 @@ SOURCES_MANIFEST = os.path.join(ROOT, ".collation", "SOURCES.json")
 THINKER_DIRS = ("C_Philosophes/", "F_Auteurs_Contemporains/")
 WORK_DIR = "D_Oeuvres/"
 CONCEPT_DIR = "E_Concepts/"
+DISCIPLINE_DIR = "B_Disciplines/"
+TRADITION_DIR = "A_Grege_Traditions/"
+
+# Fichiers qui ne sont pas des fiches de contenu : gabarits, docs de dossier et
+# hubs de période (`A_Grege_Traditions/<Tradition>/periode.md`) — ces derniers
+# agrègent les fiches d'un dossier (contexte, courants, figures fichées,
+# `## Voir aussi`) et ne portent ni `## Sources` ni pied daté : les contrôler
+# comme des fiches produirait des erreurs de forme sur des documents de synthèse.
+NON_FICHE_BASENAMES = ("_TEMPLATE.md", "README.md", "periode.md")
 
 # Domaines de référence autoritaires (primaires + secondaires académiques reconnus)
 AUTHORITATIVE_DOMAINS = (
@@ -174,7 +196,7 @@ def load_collation_manifest():
 
 def classify_fiche(rel):
     rel = rel.replace(os.sep, "/")
-    if not rel.endswith(".md") or os.path.basename(rel) in ("_TEMPLATE.md", "README.md"):
+    if not rel.endswith(".md") or os.path.basename(rel) in NON_FICHE_BASENAMES:
         return None
     if rel.startswith(THINKER_DIRS):
         return "thinker"
@@ -182,6 +204,10 @@ def classify_fiche(rel):
         return "work"
     if rel.startswith(CONCEPT_DIR):
         return "concept"
+    if rel.startswith(DISCIPLINE_DIR):
+        return "discipline"
+    if rel.startswith(TRADITION_DIR):
+        return "tradition"
     return None
 
 
@@ -363,6 +389,17 @@ def check_fiche_full(rel, check_urls=False, collated_fiches=None, url_cache=None
         ]
         if not AUTHOR_LINK_RE.search(text):
             erreurs.append((rel, 0, "ligne normative 'Auteur : [[C_Philosophes/...]]' manquante"))
+    elif kind in ("discipline", "tradition"):
+        # Plancher réel de ce que ces fiches font déjà : le développement libre
+        # (par période pour une discipline, biographie/œuvres/idées pour une
+        # tradition) reste hors schéma ; on n'exige que la source et le maillage
+        # final, comme pour un concept. Une fiche de tradition nomme souvent sa
+        # section de maillage `## Liens avec d'autres philosophes` ou
+        # `## Concepts associés` : les trois intitulés sont acceptés.
+        reqs = [
+            ("Sources", ("Sources",)),
+            ("Voir aussi", ("Voir aussi", "Liens", "Concepts associés")),
+        ]
     else:  # concept
         reqs = [
             ("Sources", ("Sources",)),
@@ -547,7 +584,9 @@ def is_backlink_only_edit(added_lines, removed_lines=()):
 
 def main(argv):
     ap = argparse.ArgumentParser(description="Porte stricte sur les fiches créées ou modifiées (PR).")
-    ap.add_argument("files", nargs="*", help="Fiches précises à vérifier (mode strict complet)")
+    ap.add_argument("files", nargs="*", help=(
+        "Fiches précises à vérifier (mode strict complet) — le type est déduit du dossier : "
+        "C_/F_ penseur, D_ œuvre, E_ concept, B_ discipline, A_ tradition"))
     ap.add_argument("--changed", action="store_true", help="Vérifier les fiches ajoutées/modifiées dans git")
     ap.add_argument("--base", default=None, help="Référence git de base pour --changed (ex. origin/main)")
     ap.add_argument("--check-urls", action="store_true", help="Tester la vivacité HTTP des URLs (404/DNS bloquant)")
@@ -556,13 +595,18 @@ def main(argv):
     collated_fiches = load_collation_manifest()
     url_cache = {}
     erreurs, warnings = [], []
-    checked, skipped_backlink = 0, 0
+    checked, skipped_backlink, skipped_non_fiche = 0, 0, 0
 
     targets = []
     if args.files:
         for f in args.files:
             rel = os.path.relpath(os.path.abspath(f), ROOT).replace(os.sep, "/")
-            targets.append(("A", rel, [], []))
+            # Gabarits, README de dossier et hubs `periode.md` : rien à contrôler,
+            # et le compteur ne doit pas les faire passer pour des fiches validées.
+            if classify_fiche(rel):
+                targets.append(("A", rel, [], []))
+            else:
+                skipped_non_fiche += 1
     elif args.changed:
         targets = git_changed_files(args.base)
     else:
@@ -582,7 +626,8 @@ def main(argv):
     print("═" * 66)
     print("PORTE STRICTE CONTRIBUTION (PR / FICHES MODIFIÉES)")
     print("═" * 66)
-    print(f"Fiches contrôlées : {checked}  ·  Retours / maillage seul exemptés : {skipped_backlink}")
+    print(f"Fiches contrôlées : {checked}  ·  Retours / maillage seul exemptés : {skipped_backlink}"
+          f"  ·  Gabarits / hubs écartés : {skipped_non_fiche}")
     print(f"Erreurs : {len(erreurs)}  ·  Avertissements : {len(warnings)}")
 
     if erreurs:
@@ -598,7 +643,8 @@ def main(argv):
 
     if not erreurs:
         if checked == 0:
-            print("\nOK ✓ — aucune fiche de contenu à contrôler sur ce diff")
+            print("\nOK ✓ — aucune fiche de contenu à contrôler "
+                  "(gabarit, README de dossier ou hub `periode.md`) ou diff sans fiche")
         else:
             print("\nOK ✓ — toutes les fiches contrôlées respectent le standard complet")
         return 0
