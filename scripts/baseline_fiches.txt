@@ -2,7 +2,7 @@
 #
 # Une ligne par fiche connue NON conforme : chemin relatif à la racine du coffre,
 # trié, sans compteur (les erreurs sont recalculées à chaque exécution).
-# État au 2026-12-15 : 359 fiche(s) en erreur.
+# État au 2026-12-15 : 357 fiche(s) en erreur.
 #
 # Rôle : en mode `--all`, une fiche ABSENTE de ce fichier qui porte au moins une
 # erreur fait échouer la porte (code 1) — garde-fou contre la dérive. Une fiche
@@ -22,8 +22,6 @@ A_Grege_Traditions/Africaine/Mogobe_Ramose.md
 A_Grege_Traditions/Chinoise/Confucius.md
 A_Grege_Traditions/Chinoise/Han_Feizi.md
 A_Grege_Traditions/Chinoise/Laozi.md
-A_Grege_Traditions/Hebraique/Maimonide.md
-A_Grege_Traditions/Hebraique/Philon_Alexandrie.md
 A_Grege_Traditions/Indienne/Mahavira.md
 A_Grege_Traditions/Indienne/Shankara.md
 A_Grege_Traditions/Indienne/Siddhartha_Gautama.md
