@@ -21,6 +21,13 @@ C'est le point d'entrée unique, en local comme en intégration continue
                                      maillage minimal, statuts de citations, vivacité HTTP
                                      (si `--check-urls`)
 
+Information — mode corpus et baseline (jamais bloquant) :
+     pr_check.py --all              toutes les fiches classées (les cinq types) comparées à
+                                     `scripts/baseline_fiches.txt` : nouvelles erreurs hors
+                                     baseline (bloquantes pour `--all`, affichées ici en INFO),
+                                     erreurs connues signalées, fiches devenues conformes à
+                                     retirer du fichier (drainage).
+
 Usage :
   python3 scripts/quality_gate.py [--verbose]
   python3 scripts/quality_gate.py --changed [--base origin/main] [--check-urls] [--verbose]
@@ -228,9 +235,33 @@ PORTES_GLOBALES = [
     ("Hygiène (docs, nommage, fuites)", ("hygiene_check.py", ()), porte_hygiene),
 ]
 
+def porte_conformite_baseline(out):
+    """Information (jamais bloquante) : conformité du corpus mesurée contre la baseline.
+
+    La ligne demandée porte sur la campagne en cours (B_/A_, les deux dossiers mis sous
+    contrôle par la PR #85) ; le reste de la baseline est la dette historique du corpus,
+    rappelée entre parenthèses pour ne rien masquer.
+    """
+    camp = re.search(
+        r"Campagne\s+\S+\s*:\s*(\d+)\s*fiches,\s*(\d+)\s*encore en erreur,\s*(\d+)\s*à retirer,"
+        r"\s*(\d+)\s*erreur\(s\)", out)
+    global_ = re.search(
+        r"Baseline\s*:\s*(\d+)\s*fiches,\s*(\d+)\s*encore en erreur,\s*(\d+)\s*à retirer", out)
+    nouvelles = number(out, r"Nouvelles erreurs\s*:\s*(\d+)")
+    if not camp or not global_ or nouvelles is None:
+        return "non mesurée"
+    camp_total, camp_erreur, camp_retirer, camp_nb_err = (int(x) for x in camp.groups())
+    total, en_erreur, a_retirer = (int(x) for x in global_.groups())
+    texte = f"{nouvelles} nouvelle(s) erreur(s), {camp_total} fiche(s) connue(s)"
+    texte += f" ({camp_erreur} en erreur, {camp_retirer} à retirer"
+    texte += f" ; corpus {total} fiches, {en_erreur} en erreur, {a_retirer} à retirer)"
+    return texte
+
+
 INFORMATIONS = [
     ("Couverture maillage (liens)", ("coverage_report.py", ()), porte_couverture),
     ("Couverture stricte (auteurs)", ("coverage_authors.py", ()), porte_couverture_stricte),
+    ("Conformité B_/A_ (baseline)", ("pr_check.py", ("--all",)), porte_conformite_baseline),
 ]
 
 
