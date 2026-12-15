@@ -44,12 +44,29 @@ Ne sont pas des fiches (classify_fiche() renvoie None, aucun contrôle) : `_TEMP
 synthèses de période qui agrègent les fiches d'un dossier (contexte, courants, figures,
 `## Voir aussi`) et ne portent ni `## Sources` ni pied `*Fact-check*` par construction.
 
+Mode corpus et baseline versionnée (`--all`) :
+  `--all` contrôle **toutes** les fiches classées du coffre (les cinq types, un seul
+  passage de `check_fiche_full()`) et compare le résultat à la baseline versionnée
+  `scripts/baseline_fiches.txt` (une ligne par fiche connue non conforme : chemin relatif
+  trié, sans compteur, en-tête commenté et daté). Trois catégories en sortie :
+    - **nouvelles erreurs** — fiche absente de la baseline et en erreur → code de sortie 1 ;
+    - **erreurs connues** — fiche présente dans la baseline → signalées, non bloquantes ;
+    - **fiches à retirer** — fiche de la baseline devenue conforme (ou disparue du coffre),
+      listées pour être retirées du fichier : c'est le drainage.
+  La baseline ne doit que rétrécir : on n'y ajoute jamais une ligne pour faire taire une
+  nouvelle erreur.
+  `--write-baseline` réécrit le fichier depuis l'état courant (maintenance uniquement :
+  la réécriture se relit en revue comme n'importe quel diff versionné).
+
 Usage :
   python3 scripts/pr_check.py --changed [--base origin/main] [--check-urls]
+  python3 scripts/pr_check.py --all [--check-urls] [--baseline <fichier>]
+  python3 scripts/pr_check.py --all --write-baseline
   python3 scripts/pr_check.py C_Philosophes/Ma_Fiche.md [--check-urls]
   python3 scripts/pr_check.py B_Disciplines/Ethique/Ethique.md [--check-urls]
 
-Code de sortie : 0 si OK, 1 si au moins une erreur.
+Code de sortie : 0 si OK, 1 si au moins une erreur (en mode `--all` : au moins une
+nouvelle erreur hors baseline).
 """
 import argparse
 import json
@@ -64,12 +81,20 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_MANIFEST = os.path.join(ROOT, ".collation", "SOURCES.json")
+BASELINE_PATH = os.path.join(ROOT, "scripts", "baseline_fiches.txt")
+BASELINE_REL = "scripts/baseline_fiches.txt"
 
 THINKER_DIRS = ("C_Philosophes/", "F_Auteurs_Contemporains/")
 WORK_DIR = "D_Oeuvres/"
 CONCEPT_DIR = "E_Concepts/"
 DISCIPLINE_DIR = "B_Disciplines/"
 TRADITION_DIR = "A_Grege_Traditions/"
+
+# Dossiers mis sous contrôle par la PR #85 (types `tradition`/`discipline`) : c'est la
+# campagne de drainage ouverte, dont la progression est affichée à part du reste du corpus
+# (dette historique C_/D_/E_/F_, antérieure à cette mise sous contrôle et hors campagne).
+CAMPAIGN_DIRS = (TRADITION_DIR, DISCIPLINE_DIR)
+CAMPAIGN_LABEL = "B_/A_"
 
 # Fichiers qui ne sont pas des fiches de contenu : gabarits, docs de dossier et
 # hubs de période (`A_Grege_Traditions/<Tradition>/periode.md`) — ces derniers
@@ -209,6 +234,80 @@ def classify_fiche(rel):
     if rel.startswith(TRADITION_DIR):
         return "tradition"
     return None
+
+
+def iter_corpus_fiches():
+    """Toutes les fiches classées du coffre (les cinq types), chemins relatifs triés.
+
+    Renvoie (fiches, écartés) où `écartés` compte les fichiers Markdown de ces dossiers
+    qui ne sont pas des fiches (`_TEMPLATE.md`, `README.md`, hubs `periode.md`) : c'est la
+    même règle de classement que partout ailleurs (`classify_fiche()`), aucun contrôle
+    n'est dupliqué ni élargi ici.
+    """
+    fiches, ecartes = [], 0
+    for root in (TRADITION_DIR, DISCIPLINE_DIR) + THINKER_DIRS + (WORK_DIR, CONCEPT_DIR):
+        base = os.path.join(ROOT, root)
+        if not os.path.isdir(base):
+            continue
+        for dirpath, dirnames, filenames in os.walk(base):
+            dirnames.sort()
+            for name in sorted(filenames):
+                rel = os.path.relpath(os.path.join(dirpath, name), ROOT).replace(os.sep, "/")
+                if classify_fiche(rel):
+                    fiches.append(rel)
+                elif name.endswith(".md"):
+                    ecartes += 1
+    return sorted(fiches), ecartes
+
+
+def load_baseline(path=BASELINE_PATH):
+    """Lit la baseline (un chemin relatif par ligne, `#` = commentaire).
+
+    Renvoie None si le fichier est absent : l'appelant doit alors considérer que rien
+    n'est connu (toute erreur est nouvelle), jamais que tout est acquitté.
+    """
+    if not os.path.isfile(path):
+        return None
+    fiches = set()
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            fiches.add(line.replace(os.sep, "/"))
+    return fiches
+
+
+def write_baseline(path, fiches):
+    """Réécrit la baseline : en-tête commenté et daté + fiches non conformes triées."""
+    from datetime import date
+
+    head = (
+        "# Baseline de conformité — scripts/pr_check.py --all\n"
+        "#\n"
+        "# Une ligne par fiche connue NON conforme : chemin relatif à la racine du coffre,\n"
+        "# trié, sans compteur (les erreurs sont recalculées à chaque exécution).\n"
+        f"# État au {date.today().isoformat()} : {len(fiches)} fiche(s) en erreur.\n"
+        "#\n"
+        "# Rôle : en mode `--all`, une fiche ABSENTE de ce fichier qui porte au moins une\n"
+        "# erreur fait échouer la porte (code 1) — garde-fou contre la dérive. Une fiche\n"
+        "# PRÉSENTE ici est signalée mais non bloquante (dette connue). Le drainage consiste\n"
+        "# à corriger une fiche, puis à RETIRER sa ligne : `--all` liste les fiches devenues\n"
+        "# conformes (« à retirer »). Ce fichier ne doit que rétrécir : ne jamais y ajouter\n"
+        "# une ligne pour faire taire une nouvelle erreur.\n"
+        "#\n"
+        "# Campagne ouverte le 2026-12-14 (issue « Qualité : baseline et mode corpus ») :\n"
+        "# B_Disciplines/ + A_Grege_Traditions/ — 27 fiches, 138 erreurs, traitées par lots\n"
+        "# d'issues séparés. Le reste du fichier est la dette historique C_/D_/E_/F_,\n"
+        "# antérieure à la mise sous contrôle de ces deux dossiers, hors de cette campagne.\n"
+        "#\n"
+        "# Régénération (maintenance, diff à relire en revue) :\n"
+        "#   python3 scripts/pr_check.py --all --write-baseline\n"
+    )
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(head)
+        for rel in sorted(fiches):
+            f.write(rel + "\n")
 
 
 def parse_sections(text):
@@ -582,6 +681,103 @@ def is_backlink_only_edit(added_lines, removed_lines=()):
     return True
 
 
+def run_corpus(args, collated_fiches):
+    """Mode `--all` : toutes les fiches classées, comparées à la baseline versionnée."""
+    baseline_path = args.baseline or BASELINE_PATH
+    known = load_baseline(baseline_path)
+    baseline_absente = known is None
+    if baseline_absente:
+        known = set()
+
+    fiches, ecartes = iter_corpus_fiches()
+    url_cache = {}
+    par_fiche, warnings = {}, []
+    for rel in fiches:
+        e, w = check_fiche_full(rel, check_urls=args.check_urls,
+                                collated_fiches=collated_fiches, url_cache=url_cache)
+        par_fiche[rel] = e
+        warnings.extend(w)
+
+    if args.write_baseline:
+        write_baseline(baseline_path, [rel for rel, e in par_fiche.items() if e])
+        print(f"Baseline réécrite : {os.path.relpath(baseline_path, ROOT).replace(os.sep, '/')}"
+              f" — {sum(1 for e in par_fiche.values() if e)} fiche(s) non conforme(s).")
+        return 0
+
+    en_erreur = {rel: e for rel, e in par_fiche.items() if e}
+    nouvelles = {rel: e for rel, e in en_erreur.items() if rel not in known}
+    connues = {rel: e for rel, e in en_erreur.items() if rel in known}
+    a_retirer = sorted(known - set(en_erreur))
+    nb_err_nouvelles = sum(len(e) for e in nouvelles.values())
+    nb_err_connues = sum(len(e) for e in connues.values())
+
+    dans_campagne = lambda rel: rel.startswith(CAMPAIGN_DIRS)
+    camp_connues = {rel: e for rel, e in connues.items() if dans_campagne(rel)}
+    camp_retirer = [rel for rel in a_retirer if dans_campagne(rel)]
+    camp_erreurs = sum(len(e) for e in camp_connues.values())
+
+    print("═" * 66)
+    print("PORTE CORPUS (TOUTES LES FICHES CLASSÉES — BASELINE)")
+    print("═" * 66)
+    print(f"Fiches contrôlées : {len(fiches)}  ·  Gabarits / hubs écartés : {ecartes}")
+    print(f"Erreurs : {nb_err_nouvelles + nb_err_connues}  ·  Avertissements : {len(warnings)}")
+    print(f"Baseline : {len(known)} fiches, {len(connues)} encore en erreur, {len(a_retirer)} à retirer")
+    print(f"Campagne {CAMPAIGN_LABEL} : {len([r for r in known if dans_campagne(r)])} fiches,"
+          f" {len(camp_connues)} encore en erreur, {len(camp_retirer)} à retirer,"
+          f" {camp_erreurs} erreur(s)")
+    print(f"Nouvelles erreurs : {nb_err_nouvelles}"
+          f"  (fiches absentes de la baseline — bloquant, {len(nouvelles)} fiche(s))")
+    print(f"Erreurs connues : {nb_err_connues}"
+          f"  (fiches en baseline — non bloquant, {len(connues)} fiche(s))")
+    if baseline_absente:
+        print("\nAVERTISSEMENT : baseline absente")
+        print(f"  {os.path.relpath(baseline_path, ROOT).replace(os.sep, '/')} — toute erreur compte")
+        print("  comme nouvelle. Créer le fichier : python3 scripts/pr_check.py --all --write-baseline")
+
+    if nb_err_nouvelles:
+        print("\nNOUVELLES ERREURS (hors baseline — bloquant) :")
+        for rel in sorted(nouvelles):
+            for r, lineno, msg in nouvelles[rel]:
+                loc = f"{r}:{lineno}" if lineno else r
+                print(f"  {loc}  {msg}")
+
+    if connues:
+        print("\nERREURS CONNUES (baseline — non bloquant) :")
+        for rel in sorted(connues):
+            print(f"  {rel}  {len(connues[rel])} erreur(s)")
+        par_type = {}
+        for rel, e in connues.items():
+            k = classify_fiche(rel) or "?"
+            n, m = par_type.get(k, (0, 0))
+            par_type[k] = (n + 1, m + len(e))
+        print("\nDécompte par type (erreurs connues) :")
+        for k in sorted(par_type):
+            n, m = par_type[k]
+            print(f"  {k:10s} {n} fiche(s) / {m} erreur(s)")
+
+    if a_retirer:
+        print(f"\nFICHES DE LA BASELINE À RETIRER de {BASELINE_REL} :")
+        for rel in a_retirer:
+            if classify_fiche(rel) and os.path.isfile(os.path.join(ROOT, rel)):
+                print(f"  {rel}  (devenue conforme ✓)")
+            else:
+                print(f"  {rel}  (absente du coffre ou hors périmètre : ligne obsolète)")
+
+    if warnings:
+        print("\nAVERTISSEMENTS :")
+        for rel, lineno, msg in warnings:
+            loc = f"{rel}:{lineno}" if lineno else rel
+            print(f"  {loc}  {msg}")
+
+    if nb_err_nouvelles:
+        print(f"\n✗ CORPUS — {nb_err_nouvelles} nouvelle(s) erreur(s) sur {len(nouvelles)} fiche(s) "
+              f"absente(s) de {BASELINE_REL}")
+        return 1
+    print(f"\nOK ✓ — 0 nouvelle erreur ; {len(connues)} fiche(s) connue(s) non conforme(s) "
+          f"en baseline ({nb_err_connues} erreurs signalées, non bloquantes)")
+    return 0
+
+
 def main(argv):
     ap = argparse.ArgumentParser(description="Porte stricte sur les fiches créées ou modifiées (PR).")
     ap.add_argument("files", nargs="*", help=(
@@ -590,9 +786,24 @@ def main(argv):
     ap.add_argument("--changed", action="store_true", help="Vérifier les fiches ajoutées/modifiées dans git")
     ap.add_argument("--base", default=None, help="Référence git de base pour --changed (ex. origin/main)")
     ap.add_argument("--check-urls", action="store_true", help="Tester la vivacité HTTP des URLs (404/DNS bloquant)")
+    ap.add_argument("--all", action="store_true", help=(
+        "Mode corpus : contrôler toutes les fiches classées des cinq types et les comparer "
+        "à la baseline versionnée (nouvelles erreurs bloquantes, erreurs connues signalées)"))
+    ap.add_argument("--baseline", default=None,
+                    help=f"Fichier de baseline pour --all (défaut : {BASELINE_REL})")
+    ap.add_argument("--write-baseline", action="store_true", help=(
+        "Réécrire la baseline depuis l'état courant (maintenance : le diff se relit en revue)"))
     args = ap.parse_args(argv)
 
+    if args.all and (args.changed or args.files):
+        ap.error("--all ne se combine ni avec --changed ni avec une liste de fiches")
+    if args.write_baseline and not args.all:
+        ap.error("--write-baseline exige --all")
+
     collated_fiches = load_collation_manifest()
+    if args.all:
+        return run_corpus(args, collated_fiches)
+
     url_cache = {}
     erreurs, warnings = [], []
     checked, skipped_backlink, skipped_non_fiche = 0, 0, 0

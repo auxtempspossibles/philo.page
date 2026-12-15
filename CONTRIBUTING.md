@@ -32,10 +32,19 @@ Chaque PR est vérifiée automatiquement par `.github/workflows/quality.yml` sur
 - **Citations collationnées prouvées** (`collation.py check-all`) : toute mention « collationné(e) » doit correspondre à une source déclarée dans `.collation/SOURCES.json`
 
 ### 2. Porte stricte sur les fiches créées ou modifiées (`pr_check.py`)
-- **Format conforme au template** :
-  - [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) (penseur)
+- **Format conforme au template** (les cinq types du coffre) :
+  - [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) (penseur ; même schéma pour
+    `F_Auteurs_Contemporains/`, contrôlé comme un penseur)
   - [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md) (œuvre)
   - [`E_Concepts/_TEMPLATE.md`](./E_Concepts/_TEMPLATE.md) (concept)
+  - [`B_Disciplines/_TEMPLATE.md`](./B_Disciplines/_TEMPLATE.md) (discipline)
+  - [`A_Grege_Traditions/_TEMPLATE.md`](./A_Grege_Traditions/_TEMPLATE.md) (tradition)
+- **Conformité du corpus suivie par baseline** : `python3 scripts/pr_check.py --all` contrôle toutes
+  les fiches classées et les compare à [`scripts/baseline_fiches.txt`](./scripts/baseline_fiches.txt)
+  (une ligne par fiche connue non conforme). En CI ce mode est une simple ligne **INFO** : les
+  erreurs déjà connues sont signalées mais ne bloquent rien ; une fiche **nouvelle** en erreur, ou
+  toute contribution qui passe par `--changed`, reste bloquante. Si votre lot corrige une fiche
+  listée, retirez sa ligne de la baseline dans le même commit (drainage).
 - **Sources obligatoires (format canonique)** : une section `## Sources` avec au moins **2 URLs HTTPS** valides (testées en HTTP en CI), dont **≥ 1 source de référence autoritaire** (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn, BnF, Wikidata, DOI, PhilPapers). **Wikipedia seule ne suffit pas.** Pour l'affichage en cartes et boutons d'action sur `philo.page`, suivre le format canonique (type en tête, lien au plus près de la citation, note en fin de ligne) :
   ```markdown
   ## Sources

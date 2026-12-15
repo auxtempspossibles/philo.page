@@ -507,6 +507,12 @@ pour un lien citable. Jamais l'inverse : `web_fetch` sur une page Perseus **soud
 
 - Une recherche qui ne donne rien ne prouve pas la fausseté : écrire « non vérifié », pas
   « faux ».
+- **Dette de conformité suivie, pas masquée** : `scripts/baseline_fiches.txt` liste, une ligne par
+  fiche, les fiches historiques non conformes aux contrôles de `scripts/pr_check.py` (359 fiches
+  au 2026-12-15 ; la campagne en cours porte sur les 27 fiches `B_Disciplines/` et
+  `A_Grege_Traditions/`, 138 erreurs). `python3 scripts/pr_check.py --all` signale les erreurs
+  connues sans bloquer, bloque toute fiche absente de la liste, et rappelle les fiches devenues
+  conformes à retirer du fichier : la liste ne doit que rétrécir.
 - Les sources en ligne vieillissent (URL mortes) : privilégier Perseus/SEP/Britannica et citer
   l'**œuvre + référence**, qui restent valides même si le lien casse.
 - Le fact-check ne s'applique pas aux liens internes du vault : ceux-là sont du ressort de
