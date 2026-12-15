@@ -31,6 +31,8 @@
    - Penseur : [`C_Philosophes/_TEMPLATE.md`](./C_Philosophes/_TEMPLATE.md) (modèles : [`Platon.md`](./C_Philosophes/Platon.md), [`Aristote.md`](./C_Philosophes/Aristote.md))
    - Œuvre : [`D_Oeuvres/_TEMPLATE.md`](./D_Oeuvres/_TEMPLATE.md) (modèle : [`Parmenide.md`](./D_Oeuvres/Parmenide/Parmenide.md))
    - Concept : [`E_Concepts/_TEMPLATE.md`](./E_Concepts/_TEMPLATE.md)
+   - Discipline : [`B_Disciplines/_TEMPLATE.md`](./B_Disciplines/_TEMPLATE.md) (modèle : [`Ethique.md`](./B_Disciplines/Ethique/Ethique.md))
+   - Tradition : [`A_Grege_Traditions/_TEMPLATE.md`](./A_Grege_Traditions/_TEMPLATE.md) (modèle : [`Shankara.md`](./A_Grege_Traditions/Indienne/Shankara.md))
 3. [`VERIFICATION.md`](./VERIFICATION.md) avant d'écrire dates, citations ou attributions doctrinales
 4. Pour choisir une cible ou vérifier l'absence de doublon / homonyme : les Issues GitHub (`gh issue list --repo auxtempspossibles/philo.page --label agent-ready`), [`INDEX.md`](./INDEX.md), `python3 scripts/rank_philosophes.py --max-lines 100`, ou `https://philo.page/api/needs.json`
 
@@ -56,6 +58,10 @@
 | **Penseur** | `C_Philosophes/` ou `F_Auteurs_Contemporains/` | `# Nom`, `## Biographie`, `## Œuvres majeures`, `## Idées clés`, `## Citations marquantes`, `## Liens avec d'autres philosophes`, `## Sources`, pied `*Fact-check : AAAA-MM-JJ — vérifié : … ; reste à vérifier : …*` |
 | **Œuvre** | `D_Oeuvres/<Dossier>/` | `# Titre`, ligne `Auteur : [[C_Philosophes/...]]`, `## Contexte et question`, `## Thèse et idées clés`, `## Citations marquantes`, `## Postérité`, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
 | **Concept** | `E_Concepts/<Dossier>/` | `# Titre`, développement structuré, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
+| **Discipline** | `B_Disciplines/<Dossier>/` | `# Titre (discipline)`, développement par périodes à partir de `## La question`, `## Sources`, `## Voir aussi`, pied `*Fact-check : AAAA-MM-JJ — …*` |
+| **Tradition** | `A_Grege_Traditions/<Tradition>/` | `# Nom`, développement structuré (biographie, œuvres, idées, citations), `## Sources`, section de maillage (`## Voir aussi`, `## Liens avec d'autres philosophes` ou `## Concepts associés`), pied `*Fact-check : AAAA-MM-JJ — …*` |
+
+- **Les hubs de période (`periode.md`) ne sont pas des fiches** : ce sont les synthèses d'agrégation d'un dossier (contexte, courants, figures fichées, `## Voir aussi`), sans `## Sources` ni pied daté par construction. `scripts/pr_check.py` les écarte explicitement, comme les gabarits `_TEMPLATE.md` et les `README.md`.
 
 - **Format canonique de `## Sources`** (recommandé, rétrocompatible avec les fiches historiques) : le type de source en tête, le lien au plus près de la citation, la note d'usage en fin de ligne. Le site extrait cette section pour l'afficher en cartes avec boutons d'action ; `scripts/pr_check.py` reste tolérant aux anciens formats.
 
