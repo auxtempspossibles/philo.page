@@ -89,7 +89,21 @@ python3 scripts/build_index.py                         # si une fiche a été cr
 python3 scripts/quality_gate.py                        # porte globale (9 contrôles sur tout le coffre)
 python3 scripts/pr_check.py <fiche modifiée> --check-urls  # porte stricte sur les fiches touchées
 python3 scripts/quality_gate.py --changed --check-urls # variante : porte stricte sur tout le diff
+python3 scripts/pr_check.py --all                      # mode corpus : toutes les fiches classées vs baseline versionnée
 ```
+
+- **Mode corpus et baseline (`scripts/baseline_fiches.txt`)** : `python3 scripts/pr_check.py --all`
+  contrôle d'un coup **toutes** les fiches classées des cinq types, avec le même
+  `check_fiche_full()` que `--changed` (aucune logique dupliquée), et compare le résultat à la
+  baseline versionnée — une ligne par fiche connue non conforme, chemin trié, sans compteur
+  (les erreurs sont recalculées à chaque exécution). Trois sorties : **nouvelles erreurs** (fiche
+  absente de la baseline → code de sortie 1, garde-fou contre la dérive), **erreurs connues**
+  (fiche en baseline → signalées, non bloquantes), **fiches à retirer** (devenues conformes :
+  c'est le drainage). En CI ce mode n'est qu'une ligne **INFO** de `quality_gate.py` : il ne
+  bloque aucune PR, `--changed` reste la porte stricte des contributions. **La baseline ne doit
+  que rétrécir** : on retire la ligne d'une fiche corrigée (lot d'issue dédié), on n'ajoute
+  jamais une ligne pour faire taire une erreur ; `--all --write-baseline` est réservé à la
+  maintenance et son diff se relit en revue.
 
 Pour tester une fiche précise sans diff git :
 
