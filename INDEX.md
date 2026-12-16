@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 99 œuvres et 111 concepts.
+> 11 disciplines, 154 fiches de penseur, 100 œuvres et 111 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -9,7 +9,7 @@
 |---|---|
 | Fiches de penseur (`C_Philosophes/`) | 145 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
-| Œuvres (`D_Oeuvres/`) | 99 |
+| Œuvres (`D_Oeuvres/`) | 100 |
 | Concepts (`E_Concepts/`) | 111 |
 
 ## Navigation rapide
@@ -44,7 +44,7 @@
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
 | `C_Philosophes/` | 145 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
-| `D_Oeuvres/` | 99 œuvres |
+| `D_Oeuvres/` | 100 œuvres |
 | `E_Concepts/` | 111 concepts |
 
 ## Les sept périodes
@@ -496,7 +496,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les œuvres
 
-99 fiches d'œuvres, classées alphabétiquement.
+100 fiches d'œuvres, classées alphabétiquement.
 
 - [[D_Oeuvres/Apologie_Socrate/Apologie_Socrate|L'Apologie de Socrate (Platon, 399 av. J.-C.)]] — En 399 av. J.-C., Socrate est convoqué devant le tribunal des Héliastes, accusé de
 - [[D_Oeuvres/Apophthegmes_Diogene/Apophthegmes_Diogene|Les Apophthegmes de Diogène (*Diogenes apophthegmata*, IVe–IIIe s. av. J.-C.)]] — Diogène de Sinope n'a laissé aucun écrit authentique. Ce qui nous en reste est un corpus d'apophthegmes, anecd
@@ -565,6 +565,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Le Nouveau Christianisme (*Nouveau Christianisme*, 1825)]] — Écrit et dicté dans les derniers mois de sa vie, le Nouveau Christianisme paraît en 1825 — la page de titre po
 - [[D_Oeuvres/Novum_Organum_Bacon/Novum_Organum_Bacon|Novum Organum (*Novum Organum*, 1620)]] — Le Novum Organum paraît à Londres en 1620, en latin, comme deuxième partie de
 - [[D_Oeuvres/Organon_Aristote/Organon_Aristote|L'Organon (*Organon*, ~340 av. J.-C.)]] — L'Organon (instrument …) n'est pas un traité unique d'Aristote : c'est le nom donné par ses éditeurs, probable
+- [[D_Oeuvres/Origines_totalitarisme_Arendt/Origines_totalitarisme_Arendt|Les Origines du totalitarisme (*The Origins of Totalitarianism*, 1951)]] — Publié en 1951 chez Harcourt, Brace and Co. (New York), The Origins of Totalitarianism est le premier grand li
 - [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature* (DK 28 B 1-19)]] — Parménide d'Élée (vers 515 – vers 450 av. J.-C.) a laissé un seul poème, Sur la nature (Peri physeos), qui ne 
 - [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Les Pensées de Marc Aurèle]] — Entre 170 et 180, au milieu des guerres du Danube et des épidémies, l'empereur Marc Aurèle écrit pour lui-même
 - [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|Les Pensées (*Pensées*, 1670-1678)]] — Les Pensées sont l 'œuvre inachevée d 'un Blaise Pascal qui meurt en 1662. Le titre
