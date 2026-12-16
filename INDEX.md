@@ -258,8 +258,8 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ### Philosophie hébraïque — `A_Grege_Traditions/Hebraique/`
 
-- [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide (Mūsā ibn Maymūn, 1138-1204)]] — Naissance : 1138, Cordoue (al-Andalus), dans une famille de rabbins.
-- [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon d'Alexandrie (Philon d'Alexandrie, c. 20 av. J.-C. – c. 50 apr. J.-C.)]] — Naissance : vers 20 av. J.-C., à Alexandrie, dans une famille juive influente (liée au grand sacerdoce).
+- [[A_Grege_Traditions/Hebraique/Maimonide|Maïmonide (Moïse ben Maïmon, 1138-1204)]] — Naissance : 1138, Cordoue (al-Andalus), dans une famille de rabbins.
+- [[A_Grege_Traditions/Hebraique/Philon_Alexandrie|Philon d'Alexandrie (c. 20 av. J.-C. – c. 50 apr. J.-C.)]] — Naissance : vers 20 av. J.-C., à Alexandrie, dans une famille juive influente et fortunée.
 
 ### Philosophie indienne — `A_Grege_Traditions/Indienne/`
 
