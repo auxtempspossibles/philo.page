@@ -2,13 +2,13 @@
 
 ## Biographie
 - **Naissance :** 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
-- **Décès :** 322 av. J.-C., Chalcis (Eubée), des suites d'une maladie d'estomac ; il avait 62 ans.
+- **Décès :** 322 av. J.-C., Chalcis (Eubée), des suites d'une maladie ; il avait environ 62 ans (Diogène Laërce, V, 10, donne 63 ans ; la cause exacte n'est pas établie).
 - **Contexte historique :** fin de l'indépendance des cités grecques sous Philippe II de Macédoine, conquêtes d'Alexandre, Athènes déchirée entre nostalgie démocratique et tutelle macédonienne.
-- **Formation / Parcours :** Fils de Nicomaque, médecin du roi Amyntas III, orphelin très jeune et élevé par Proxène. Entré à l'Académie de Platon à 17 ans (367), il y reste vingt ans — d'abord élève, puis enseignant, surnommé « le Liseur » (anagnōstēs). Diogène Laërce affirme qu'il s'en serait éloigné avant la mort de Platon ; la chronologie classique situe son départ en 347.
-- **Premier exil (347-343) :** À la mort de Platon, il quitte Athènes ; séjourne à Atarnée (Asie Mineure) auprès du tyran Hermias, dont il épouse la nièce Pythias, puis à Lesbos (Mytilène) avec Théophraste — années d'observations biologiques.
-- **Précepteur d'Alexandre (343/342) :** Appelé par Philippe II pour former le jeune prince (13 ans), à Pella ; on lui attribue l'éducation « à la royauté » du futur conquérant.
-- **Fondation du Lycée (335) :** De retour à Athènes, il loue des bâtiments près du gymnase consacré à Apollon Lycien : le **Lycée**. Enseignement en marchant — d'où le nom d'école **péripatéticienne** ; cours du matin réservés (acroamatiques), cours du soir publics (exotériques).
-- **Fuite et mort (323-322) :** Après la mort d'Alexandre, Athènes se soulève contre la Macédoine ; accusé d'impiété, il gagne Chalcis « afin d'épargner aux Athéniens un second crime contre la philosophie » (allusion au procès de Socrate, rapportée par Diogène Laërce). Théophraste lui succède à la tête du Lycée.
+- **Formation / Parcours :** Fils de Nicomaque, médecin et ami du roi macédonien Amyntas III (Diogène Laërce, V, 1). Entré à l'Académie de Platon à 17 ans (367), il y reste vingt ans (Diogène Laërce, V, 9). Diogène Laërce affirme qu'il s'en serait éloigné avant la mort de Platon (V, 2) ; la chronologie classique situe son départ en 347 (348 ou 347 selon l'IEP).
+- **Premier exil (347-343) :** À la mort de Platon, il quitte Athènes ; séjourne à Atarnée (Asie Mineure) auprès du tyran Hermias, dont il épouse la nièce (ou la fille, selon Diogène Laërce, V, 3) Pythias, puis à Lesbos (Mytilène) avec Théophraste — années d'observations biologiques.
+- **Précepteur d'Alexandre (343/342) :** Appelé par Philippe II pour former le jeune prince à Pella (13 ans selon la SEP ; 15 ans selon Diogène Laërce, V, 10).
+- **Fondation du Lycée (335) :** De retour à Athènes, il loue des bâtiments près du gymnase consacré à Apollon Lycien : le **Lycée**. Enseignement en marchant — d'où le nom d'école **péripatéticienne**.
+- **Fuite et mort (323-322) :** Après la mort d'Alexandre, Athènes se soulève contre la Macédoine ; accusé d'impiété (Diogène Laërce, V, 5, nomme Eurymédon ou Démophile), il gagne Chalcis. La formule célèbre sur un « second crime contre la philosophie » est une tradition postérieure rapportée par la SEP, absente du récit de Diogène Laërce. Théophraste lui succède à la tête du Lycée.
 
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
@@ -63,17 +63,28 @@
 - **Il a influencé :** [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]], [[A_Grege_Traditions/Moyen_Orientale/Avicenne|Avicenne]], [[A_Grege_Traditions/Moyen_Orientale/Averroes|Averroès]], [[C_Philosophes/Plotin|Plotin]], [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]], [[C_Philosophes/Pietro_Pomponazzi|Pomponazzi]], [[C_Philosophes/Thomas_Hobbes|Hobbes]], [[C_Philosophes/Hegel|Hegel]], [[C_Philosophes/Karl_Marx|Marx]], [[C_Philosophes/Brentano|Brentano]], [[C_Philosophes/Husserl|Husserl]], [[C_Philosophes/Heidegger|Heidegger]], [[C_Philosophes/Hannah_Arendt|Hannah Arendt]], [[C_Philosophes/Charles_Sanders_Peirce|Peirce]] ; et, en creux, la science moderne qui s'est construite contre sa physique ([[C_Philosophes/Galilee|Galilée]]).
 
 ## Citations marquantes
-> « L'homme est par nature un animal politique. » — *Politique*, I, 1253a
-> « C'est par l'étonnement que les hommes ont commencé à philosopher. » — *Métaphysique*, I, 982b
-> « L'être se dit de multiples façons. » — *Métaphysique*, Γ, 1003a
-> « L'âme est en quelque façon toutes choses. » — *De l'âme*, III, 431b
-> « La nature ne fait rien en vain. » — ***De Motu Animalium*** (cf. P.-M. Morel, 2016) — formule aussi dans *Génération des animaux*, II.
-> « La vertu est une disposition à choisir, consistant en une moyenne relative à nous, déterminée par la raison. » — *Éthique à Nicomaque*, II, 1106b
-> « Le bonheur est une activité de l'âme selon une vertu parfaite. » — *Éthique à Nicomaque*, I, 1098a
-> « L'ami est un autre soi-même. » — *Éthique à Nicomaque*, IX, 1166a
-> « L'ensemble est autre chose que la somme de ses parties. » — *Métaphysique*, H, 1045a
-> « Platon m'est cher, mais la vérité l'est plus. » — *Éthique à Nicomaque*, I, 1096a (formule rapportée et amplifiée ; le grec dit : « les deux me sont chers, mais il est pieux de préférer la vérité »)
-> « Les racines de l'éducation sont amères, mais ses fruits sont doux. » — (attribué, Diogène Laërce, V, 18)
+
+> « L'homme est par nature un animal politique. » — *Politique*, I, 2, 1253a2-3 — **attesté** (grec : « ὁ ἄνθρωπος φύσει πολιτικὸν ζῷον »).
+
+> « C'est par l'étonnement que les hommes ont commencé à philosopher. » — *Métaphysique*, I, 2, 982b12-13 — **attesté** (« διὰ γὰρ τὸ θαυμάζειν οἱ ἄνθρωποι καὶ νῦν καὶ τὸ πρῶτον ἤρξαντο φιλοσοφεῖν »).
+
+> « L'être se dit de multiples façons. » — *Métaphysique*, Γ, 2, 1003a33-34 — **attesté** (« τὸ δὲ ὂν λέγεται μὲν πολλαχῶς »).
+
+> « L'âme est en quelque façon toutes choses. » — *De l'âme*, III, 8, 431b21-22 — **attesté** (« ἡ ψυχὴ τὰ ὄντα πώς ἐστι πάντα »).
+
+> « La nature ne fait rien en vain. » — *De la marche des animaux* (*De incessu animalium*), II, 704b15-18 — **attesté** (« ἡ φύσις οὐθὲν ποιεῖ μάτην ») ; formule voisine dans *Génération des animaux*, II, 5, 741b4-5 (« ἡ δὲ φύσις οὐδὲν ποιεῖ μάτην ») et *Politique*, I, 2, 1253a9.
+
+> « La vertu est une disposition à choisir, consistant en une moyenne relative à nous, déterminée par la raison. » — *Éthique à Nicomaque*, II, 6, 1106b36-1107a2 — **attesté** (« ἔστιν ἄρα ἡ ἀρετὴ ἕξις προαιρετική, ἐν μεσότητι οὖσα τῇ πρὸς ἡμᾶς, ὡρισμένῃ λόγῳ καὶ ᾧ ἂν ὁ φρόνιμος ὁρίσειεν »).
+
+> « Le bonheur est une activité de l'âme selon une vertu parfaite. » — *Éthique à Nicomaque*, I, 13, 1102a5-6 — **attesté** (« ἡ εὐδαιμονία ψυχῆς ἐνέργειά τις κατʼ ἀρετὴν τελείαν ») ; voir aussi I, 7, 1098a16-18.
+
+> « L'ami est un autre soi-même. » — *Éthique à Nicomaque*, IX, 4, 1166a31-32 — **attesté** (« ἔστι γὰρ ὁ φίλος ἄλλος αὐτός »).
+
+> « L'ensemble est autre chose que la somme de ses parties. » — *Métaphysique*, H, 6, 1045a8-10 — **(paraphrase)** ; le grec dit : « le tout n'est pas comme un tas, mais le tout est quelque chose en plus des parties » (« μὴ ἔστιν οἷον σωρὸς τὸ πᾶν ἀλλʼ ἔστι τι τὸ ὅλον παρὰ τὰ μόρια »).
+
+> « Platon m'est cher, mais la vérité l'est plus. » — *Éthique à Nicomaque*, I, 6, 1096a13-17 — **(paraphrase)** ; le grec dit : « les deux me sont chers, mais il est pieux de préférer la vérité » (« ἀμφοῖν γὰρ ὄντοιν φίλοιν ὅσιον προτιμᾶν τὴν ἀλήθειαν »).
+
+> « Les racines de l'éducation sont amères, mais ses fruits sont doux. » — (attribué, Diogène Laërce, V, 18) — **attribué** (« τῆς παιδείας ἔφη τὰς μὲν ῥίζας εἶναι πικράς, τὸν δὲ καρπὸν γλυκύν »).
 
 ## Liens avec d'autres philosophes
 - **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** → Fiche de contexte : la chaîne Socrate → Platon → Aristote et la césure de 322 av. J.-C.
@@ -169,7 +180,19 @@
 - Distinguer l'**eudaimonia** (floraison, activité conforme à la vertu) du bonheur-sensation : le bonheur aristotélicien se mesure à une vie entière.
 - Postérité double : la scolastique chrétienne et islamique (Thomas, Avicenne, Averroès) et la science moderne, qui se construit largement **contre** sa physique.
 
+## Sources
+- **Source primaire** — [Aristote, *Politique*, éd. W. D. Ross (Perseus Digital Library, texte grec)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0057) — Bekker 1253a lu et vérifié.
+- **Source primaire** — [Aristote, *Métaphysique*, éd. W. D. Ross (Perseus Digital Library, texte grec)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0051) — Bekker 982b, 1003a et 1045a lus et vérifiés.
+- **Source primaire** — [Aristote, *Éthique à Nicomaque*, éd. I. Bywater (Perseus Digital Library, texte grec)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0053) — Bekker 1096a, 1098a, 1102a, 1106b et 1166a lus et vérifiés.
+- **Source primaire** — [Aristote, *De l'âme*, éd. D. Ross (TEI grec, First1K / Open Greek and Latin)](https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml) — III, 8, 431b21-22 lu et vérifié.
+- **Source primaire** — [Aristote, *De la marche des animaux*, II (TEI grec, First1K / Open Greek and Latin)](https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg015/tlg0086.tlg015.1st1K-grc1.xml) — II, 704b15-18 lu et vérifié.
+- **Source primaire** — [Aristote, *Génération des animaux*, II, 5 (TEI grec, First1K / Open Greek and Latin)](https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0086/tlg012/tlg0086.tlg012.1st1K-grc1.xml) — II, 5, 741b4-5 lu et vérifié.
+- **Source primaire** — [Diogène Laërce, *Vies et doctrines des philosophes illustres*, V, 1-18 (Perseus, texte grec)](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml) — V, 1, 2, 3, 5, 6, 9, 10 et 18 lus et vérifiés.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — *Aristotle*](https://plato.stanford.edu/entries/aristotle/) — biographie (384-322 av. J.-C.), itinéraire, corpus et postérité.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — *Aristotle*](https://iep.utm.edu/aristotle/) — repères biographiques (DL 5.1.1-10), « nature does nothing in vain » (GA 741b5).
+
 ---
 *Créée le : 2026-07-25*
 *Enrichie le : 2026-09-19 (creusement : biographie, œuvres, 13 idées clés, postérité, 20 liens typés)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Fact-check : 2026-12-17 — vérifié : dates biographiques recoupées sur la SEP, l'IEP et Diogène Laërce V, 1-10 (naissance en 384, entrée à l'Académie à 17 ans, séjour de vingt ans, Lycée en 335, mort en 322 à Chalcis) ; divergences signalées sans trancher (âge de la mort : environ 62 ans, 63 ans chez Diogène Laërce V, 6 et 10 ; départ d'Athènes en 347 selon la SEP, 348 ou 347 selon l'IEP ; âge d'Alexandre : 13 ans selon la SEP, 15 ans selon Diogène Laërce V, 10) ; les 11 citations de « Citations marquantes » ont été vérifiées sur le texte grec : Politique I, 2, 1253a2-3 ; Métaphysique I, 2, 982b12-13, Γ, 2, 1003a33-34 et H, 6, 1045a8-10 ; De l'âme III, 8, 431b21-22 ; De la marche des animaux II, 704b15-18 et Génération des animaux II, 5, 741b4-5 (la fiche attribuait à tort la formule à De motu animalium) ; Éthique à Nicomaque I, 6, 1096a13-17, I, 13, 1102a5-6 (locus corrigé : 1098a16-18 est une formule voisine, sans « parfaite »), II, 6, 1106b36-1107a2 et IX, 4, 1166a31-32 ; Diogène Laërce V, 18 (attribué) ; « L'ensemble est autre chose que la somme de ses parties » et « Platon m'est cher... » requalifiées en paraphrases ; la formule du « second crime contre la philosophie » n'est pas dans Diogène Laërce V, 5 (tradition postérieure rapportée par la SEP) et les mentions de Proxène, du surnom « le Liseur » et de l'« éducation à la royauté » ont été retirées faute de source primaire consultée ; la « maladie d'estomac » n'est pas attestée (Diogène Laërce V, 10 dit seulement « maladie »). Reste à vérifier : datations fines des œuvres (approximatives) ; traductions françaises des citations (traductions de travail, non comparées à une édition imprimée) ; postérité détaillée et « Idées clés » non reprises citation par citation.*

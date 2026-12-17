@@ -2,7 +2,7 @@
 #
 # Une ligne par fiche connue NON conforme : chemin relatif à la racine du coffre,
 # trié, sans compteur (les erreurs sont recalculées à chaque exécution).
-# État au 2026-12-17 : 356 fiche(s) en erreur.
+# État au 2026-12-17 : 355 fiche(s) en erreur.
 #
 # Rôle : en mode `--all`, une fiche ABSENTE de ce fichier qui porte au moins une
 # erreur fait échouer la porte (code 1) — garde-fou contre la dérive. Une fiche
@@ -47,7 +47,6 @@ C_Philosophes/Abelard.md
 C_Philosophes/Aldous_Huxley.md
 C_Philosophes/Anselme_de_Cantorbery.md
 C_Philosophes/Antisthene.md
-C_Philosophes/Aristote.md
 C_Philosophes/Arthur_Rimbaud.md
 C_Philosophes/Augustin_d_Hippone.md
 C_Philosophes/Bergson.md
