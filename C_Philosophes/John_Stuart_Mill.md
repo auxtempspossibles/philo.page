@@ -117,6 +117,7 @@
 - **Opposition · [[C_Philosophes/Nietzsche|Nietzsche]]** → Critique la morale utilitariste comme « idéologie du dernier homme », mais reconnaît à Mill la profondeur de son diagnostic sur la civilisation européenne.
 - **Opposition · [[C_Philosophes/Karl_Marx|Karl Marx]]** → *Das Kapital* (1867) reproche à Mill d'escamoter les rapports de production dans la distinction production/distribution.
 - **Continuité · [[C_Philosophes/Habermas|Habermas]]** → Le débat délibératif contemporain prolonge l'inspiration millienne sur la pluralité des voix et l'espace public.
+- **Comparaison · [[A_Grege_Traditions/Chinoise/Mozi|Mozi]]** → rapprochement possible entre l'évaluation des conséquences chez les mohistes et l'utilitarisme moderne, sans assimiler les deux doctrines.
 
 ## Voir aussi
 
