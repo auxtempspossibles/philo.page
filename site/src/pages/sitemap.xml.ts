@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { CATEGORIES, getVault } from '../lib/vault';
-import { SITE_URL, extractFactCheckDate } from '../lib/seo';
+import { SITE_URL, getEntryModifiedDate } from '../lib/seo';
 
 interface SitemapEntry {
   loc: string;
@@ -63,7 +63,7 @@ export const GET: APIRoute = () => {
     .sort((a, b) => a.url.localeCompare(b.url, 'en'));
 
   for (const entry of sortedEntries) {
-    const lastmod = extractFactCheckDate(entry.factCheckNote);
+    const lastmod = getEntryModifiedDate(entry);
     const priority =
       entry.verificationStatus === 'collated'
         ? '0.9'

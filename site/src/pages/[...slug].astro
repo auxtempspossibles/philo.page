@@ -1,7 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { CATEGORIES, CATEGORY_BY_KEY, getVault, type CategoryKey, type VaultEntry } from '../lib/vault';
-import { buildEntryJsonLd, extractFactCheckDate, formatMetaDescription } from '../lib/seo';
+import {
+  buildEntryJsonLd,
+  formatFrenchLongDate,
+  formatMetaDescription,
+  getEntryModifiedDate,
+} from '../lib/seo';
 
 export function getStaticPaths() {
   const vault = getVault();
@@ -75,7 +80,9 @@ const collationFileName = (filePath: string) => filePath.split('/').pop()?.repla
 const metaDescription = formatMetaDescription(
   entry.excerpt || `${entry.title} — ${catMeta.label} sur philo.page`
 );
-const modifiedTime = extractFactCheckDate(entry.factCheckNote);
+const modifiedTime = getEntryModifiedDate(entry);
+const modifiedDateLabel = formatFrenchLongDate(modifiedTime);
+const showModifiedDate = !entry.isPeriodHub && Boolean(modifiedTime && modifiedDateLabel);
 const entryJsonLd = redirectTo ? undefined : buildEntryJsonLd(entry, catMeta, vault);
 ---
 
@@ -383,6 +390,14 @@ const entryJsonLd = redirectTo ? undefined : buildEntryJsonLd(entry, catMeta, va
             ))}
           </div>
         </section>
+      )}
+
+      {showModifiedDate && (
+        <footer class="article-footer">
+          <p class="article-updated">
+            Dernière modification : <time datetime={modifiedTime}>{modifiedDateLabel}</time>
+          </p>
+        </footer>
       )}
     </article>
 

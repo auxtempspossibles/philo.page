@@ -22,6 +22,10 @@ jobs:
     steps:
       - name: Récupérer le coffre
         uses: actions/checkout@v4
+        with:
+          # Historique complet requis pour lire la date du dernier commit de chaque fiche
+          # (date de dernière modification affichée en bas des pages).
+          fetch-depth: 0
 
       - name: Vérifier la porte de qualité avant publication
         run: python3 scripts/quality_gate.py
