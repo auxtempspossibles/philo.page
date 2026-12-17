@@ -567,7 +567,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[D_Oeuvres/Novum_Organum_Bacon/Novum_Organum_Bacon|Novum Organum (*Novum Organum*, 1620)]] — Le Novum Organum paraît à Londres en 1620, en latin, comme deuxième partie de
 - [[D_Oeuvres/Organon_Aristote/Organon_Aristote|L'Organon (*Organon*, ~340 av. J.-C.)]] — L'Organon (instrument …) n'est pas un traité unique d'Aristote : c'est le nom donné par ses éditeurs, probable
 - [[D_Oeuvres/Origines_totalitarisme_Arendt/Origines_totalitarisme_Arendt|Les Origines du totalitarisme (*The Origins of Totalitarianism*, 1951)]] — Publié en 1951 chez Harcourt, Brace and Co. (New York), The Origins of Totalitarianism est le premier grand li
-- [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature* (DK 28 B 1-19)]] — Parménide d'Élée (vers 515 – vers 450 av. J.-C.) a laissé un seul poème, Sur la nature (Peri physeos), qui ne 
+- [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature* (DK 28 B 1-19)]] — Parménide d'Élée (né vers 515 av. J.-C. d'après Platon, Parménide 127a-b ; actif au Ve siècle av. J.-C.) a lai
 - [[D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele|Les Pensées de Marc Aurèle]] — Entre 170 et 180, au milieu des guerres du Danube et des épidémies, l'empereur Marc Aurèle écrit pour lui-même
 - [[D_Oeuvres/Pensees_Pascal/Pensees_Pascal|Les Pensées (*Pensées*, 1670-1678)]] — Les Pensées sont l 'œuvre inachevée d 'un Blaise Pascal qui meurt en 1662. Le titre
 - [[D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel|Phénoménologie de l'esprit (*Phänomenologie des Geistes*, 1807)]] — Publiée à Heidelberg en 1807, la Phénoménologie est le premier livre de Hegel. Il s'agit de
