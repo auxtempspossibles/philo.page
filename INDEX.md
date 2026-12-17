@@ -255,6 +255,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[A_Grege_Traditions/Chinoise/Confucius|Confucius (Kong Fuzi)]] — Naissance : 551 av. J.-C., Zou (État de Lu, Chine)
 - [[A_Grege_Traditions/Chinoise/Han_Feizi|Han Fei (Han Feizi)]] — Naissance : vers 280 av. J.-C., État de Han (Chine)
 - [[A_Grege_Traditions/Chinoise/Laozi|Laozi (Lao Tseu)]] — Naissance : VIe siècle av. J.-C. (dates incertaines, vers 604-531 av. J.-C.), Chu (Chine)
+- [[A_Grege_Traditions/Chinoise/Mozi|Mozi (Mo Di, tradition chinoise)]] — Naissance : date et lieu inconnus. Mozi aurait été actif vers la fin du Ve et le début du IVe siècle av. J.-C.
 
 ### Philosophie hébraïque — `A_Grege_Traditions/Hebraique/`
 
