@@ -2,7 +2,7 @@
 #
 # Une ligne par fiche connue NON conforme : chemin relatif à la racine du coffre,
 # trié, sans compteur (les erreurs sont recalculées à chaque exécution).
-# État au 2026-12-15 : 357 fiche(s) en erreur.
+# État au 2026-12-17 : 356 fiche(s) en erreur.
 #
 # Rôle : en mode `--all`, une fiche ABSENTE de ce fichier qui porte au moins une
 # erreur fait échouer la porte (code 1) — garde-fou contre la dérive. Une fiche
@@ -237,7 +237,6 @@ D_Oeuvres/Mythe_de_Sisyphe_Camus/Mythe_de_Sisyphe_Camus.md
 D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme.md
 D_Oeuvres/Novum_Organum_Bacon/Novum_Organum_Bacon.md
 D_Oeuvres/Organon_Aristote/Organon_Aristote.md
-D_Oeuvres/Parmenide/Parmenide.md
 D_Oeuvres/Pensees_Marc_Aurele/Pensees_Marc_Aurele.md
 D_Oeuvres/Pensees_Pascal/Pensees_Pascal.md
 D_Oeuvres/Phenomenologie_Esprit_Hegel/Phenomenologie_Esprit_Hegel.md
