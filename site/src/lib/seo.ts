@@ -39,6 +39,54 @@ export function extractFactCheckDate(factCheckNote: string | null): string | und
 }
 
 /**
+ * Date de dernière modification retenue pour une fiche, au format ISO (AAAA-MM-JJ) :
+ * dernier commit git du Markdown (calculé dans `vault.ts`), avec repli sur le pied de fiche.
+ * Même source pour l'affichage, `article:modified_time`, JSON-LD `dateModified` et le sitemap.
+ */
+export function getEntryModifiedDate(
+  entry: Pick<VaultEntry, 'modifiedDate' | 'factCheckNote'>
+): string | undefined {
+  return entry.modifiedDate ?? extractFactCheckDate(entry.factCheckNote);
+}
+
+const FRENCH_MONTHS = [
+  'janvier',
+  'février',
+  'mars',
+  'avril',
+  'mai',
+  'juin',
+  'juillet',
+  'août',
+  'septembre',
+  'octobre',
+  'novembre',
+  'décembre',
+];
+
+/**
+ * Formate une date ISO (AAAA-MM-JJ) en date française longue (« 17 décembre 2026 »).
+ */
+export function formatFrenchLongDate(iso: string | null | undefined): string | undefined {
+  if (!iso) return undefined;
+  const match = iso.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!match) return undefined;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  if (month < 1 || month > 12 || day < 1 || day > 31) return undefined;
+  const parsed = new Date(Date.UTC(year, month - 1, day));
+  if (
+    parsed.getUTCFullYear() !== year ||
+    parsed.getUTCMonth() !== month - 1 ||
+    parsed.getUTCDate() !== day
+  ) {
+    return undefined;
+  }
+  return `${day === 1 ? '1er' : day} ${FRENCH_MONTHS[month - 1]} ${year}`;
+}
+
+/**
  * Raccourcit proprement une meta description autour de 160 caractères sans couper un mot.
  */
 export function formatMetaDescription(text: string, maxLength = 160): string {
@@ -204,7 +252,7 @@ export function buildEntryJsonLd(
   const description = formatMetaDescription(
     entry.excerpt || `${entry.title} — ${catMeta.label} sur ${SITE_NAME}`
   );
-  const modifiedDate = extractFactCheckDate(entry.factCheckNote);
+  const modifiedDate = getEntryModifiedDate(entry);
   const sourceUrls = collectSourceUrls(entry);
 
   let aboutEntity: Record<string, unknown>;

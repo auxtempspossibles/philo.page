@@ -42,7 +42,8 @@ import DocLayout from '../../components/DocLayout.astro';
         <p style="margin-top: 0.65rem;">
           En fin d’article, <strong>Sources &amp; références</strong> regroupe chaque source en
           carte typée avec boutons d’accès direct (et textes collationnés), suivi de{' '}
-          <strong>Ce qui mène ici</strong> (rétroliens classés par catégorie).
+          <strong>Ce qui mène ici</strong> (rétroliens classés par catégorie) et de la date de{' '}
+          <strong>dernière modification</strong> de la fiche.
         </p>
       </div>
 
@@ -228,6 +229,17 @@ import DocLayout from '../../components/DocLayout.astro';
             Indique en bas de fiche ce qui a été contrôlé et ce qui reste à vérifier. Lorsque deux
             sources sérieuses divergent (dates, éditions, attributions), la fiche signale les deux
             versions sans trancher en silence.
+          </dd>
+        </div>
+
+        <div class="notation-row">
+          <dt>Dernière modification</dt>
+          <dd>
+            Affichée en bas de chaque fiche sous la forme « Dernière modification : 17 décembre
+            2026 ». Elle correspond au dernier commit git du fichier Markdown (repli sur la date
+            la plus récente du pied de fiche, ex. <code>Fact-check</code>, <code>Mise à jour</code>{' '}
+            ou <code>Créée</code>, si l’historique n’est pas disponible), et alimente aussi les
+            métadonnées <code>article:modified_time</code> et <code>dateModified</code>.
           </dd>
         </div>
       </dl>

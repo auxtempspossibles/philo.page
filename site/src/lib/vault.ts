@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { marked, Renderer } from 'marked';
 
 export type CategoryKey =
@@ -166,6 +167,10 @@ export interface VaultEntry {
   collationFiles: CollationSourceFile[];
   factCheckNote: string | null;
   draftSourceNote: string | null;
+  /** Date ISO (AAAA-MM-JJ) de dernière modification : dernier commit git du fichier, sinon date la plus récente du pied de fiche. */
+  modifiedDate: string | null;
+  /** Vrai pour les hubs de période (`periode.md`), qui ne sont pas des fiches. */
+  isPeriodHub: boolean;
 }
 
 export interface VaultData {
@@ -296,7 +301,80 @@ const BIBLIOGRAPHIC_SOURCES_HEADING =
 const INTERNAL_SOURCE_LINE = /scripts\/collation\.py|\.collation\/SOURCES\.json/i;
 
 const FOOTER_LINE =
-  /^\*(?:Créée|Enrichie|Fact-check|Source\s+de\s+première\s+ébau[a-z]+|Mise\s+à\s+jour|Dernière\s+mise\s+à\s+jour)\b[\s\S]*\*$/i;
+  /^\*(?:Créée?|Enrichie?|Réécrite?|Refondue?|Corrigée\s+et\s+enrichie|Enrichie\s+et\s+rectifiée|Fact-check|Source\s+de\s+première\s+ébau[a-z]+|Mise\s+à\s+jour|Dernière\s+mise\s+à\s+jour)\b[\s\S]*\*$/i;
+
+/** Date ISO valide (AAAA-MM-JJ), sinon null. */
+function parseIsoDate(value: string): string | null {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
+  const [year, month, day] = value.split('-').map(Number);
+  const parsed = new Date(Date.UTC(year, month - 1, day));
+  if (
+    parsed.getUTCFullYear() !== year ||
+    parsed.getUTCMonth() !== month - 1 ||
+    parsed.getUTCDate() !== day
+  ) {
+    return null;
+  }
+  return value;
+}
+
+/**
+ * Dernier commit git par fichier Markdown (dates ISO), en un seul appel à git.
+ * Le `git log` parcourt l'historique du plus récent au plus ancien : la première
+ * occurrence d'un chemin est sa dernière modification. Repli silencieux sur une
+ * carte vide si git ou l'historique n'est pas disponible.
+ */
+function loadGitLastModifiedDates(vaultRoot: string): Map<string, string> {
+  const dates = new Map<string, string>();
+  try {
+    const output = execFileSync(
+      'git',
+      ['-c', 'core.quotepath=false', 'log', '--format=@@%cs', '--name-only', '--', '*.md'],
+      {
+        cwd: vaultRoot,
+        encoding: 'utf-8',
+        maxBuffer: 32 * 1024 * 1024,
+        stdio: ['ignore', 'pipe', 'ignore'],
+      }
+    );
+    let currentDate: string | null = null;
+    for (const rawLine of output.split(/\r?\n/)) {
+      const line = rawLine.trim();
+      if (!line) continue;
+      if (line.startsWith('@@')) {
+        currentDate = parseIsoDate(line.slice(2).trim());
+        continue;
+      }
+      if (!currentDate || !line.endsWith('.md')) continue;
+      if (!dates.has(line)) dates.set(line, currentDate);
+    }
+  } catch {
+    /* git indisponible ou dépôt sans historique : repli sur le pied de fiche */
+  }
+  return dates;
+}
+
+/**
+ * Date la plus récente trouvée dans les lignes de pied de fiche (`Fact-check`,
+ * `Mise à jour`, `Dernière mise à jour`, `Créée`, `Enrichie`, `Refondue`…).
+ * Sert de repli quand l'historique git n'est pas accessible au build.
+ */
+function extractLatestFooterDate(rawMarkdown: string): string | null {
+  const labelRe =
+    /(?:Créée?|Enrichie?|Réécrite?|Refondue?|Corrigée\s+et\s+enrichie|Enrichie\s+et\s+rectifiée|Mise\s+à\s+jour|Dernière\s+mise\s+à\s+jour|Fact-check)\b[^\d\n]{0,40}?(\d{4}-\d{2}-\d{2})/gi;
+  let latest: string | null = null;
+  for (const line of rawMarkdown.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed.startsWith('*')) continue;
+    labelRe.lastIndex = 0;
+    let match: RegExpExecArray | null;
+    while ((match = labelRe.exec(trimmed)) !== null) {
+      const iso = parseIsoDate(match[1]);
+      if (iso && (!latest || iso > latest)) latest = iso;
+    }
+  }
+  return latest;
+}
 
 const KIND_LABELS: Record<SourceKind, string> = {
   collated: 'Collationnée',
@@ -987,6 +1065,7 @@ export function getVault(): VaultData {
   const vaultRoot = resolveVaultRoot();
   const absFiles = walkMarkdownFiles(vaultRoot);
   const collationByRelPath = loadCollationIndex(vaultRoot);
+  const gitModifiedByRelPath = loadGitLastModifiedDates(vaultRoot);
 
   // Pass 1: register all slugs, public URLs, titles & case-insensitive lookup
   const slugSet = new Set<string>();
@@ -1249,6 +1328,9 @@ export function getVault(): VaultData {
     const lineCount = rec.rawMarkdown.split(/\r?\n/).length;
     const wordCount = stripMarkdown(rec.rawMarkdown).split(/\s+/).filter(Boolean).length;
     totalLinks += outgoingSet.size;
+    const modifiedDate =
+      gitModifiedByRelPath.get(rec.relPath) ?? extractLatestFooterDate(rec.rawMarkdown);
+    const isPeriodHub = path.posix.basename(rec.relPath).toLowerCase() === 'periode.md';
 
     const entry: VaultEntry = {
       slug: rec.slug,
@@ -1276,6 +1358,8 @@ export function getVault(): VaultData {
       collationFiles,
       factCheckNote: extracted.factCheckNote,
       draftSourceNote: extracted.draftSourceNote,
+      modifiedDate,
+      isPeriodHub,
     };
 
     entries.push(entry);
