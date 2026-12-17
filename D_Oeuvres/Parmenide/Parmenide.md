@@ -46,9 +46,9 @@ Les cinq citations sont collationnées mot à mot sur la traduction de Paul Tann
 
 > « car le pensé et l’être sont une même chose » — DK 28 B 3 (Sur la vérité), trad. Tannery, 1887, p. 244. **Statut : collationné**.
 
-> « il ressemble à la masse d’une sphère arrondie de tous côtés » — DK 28 B 8 (Sur la vérité), trad. Tannery, 1887, p. 245. **Statut : collationné**.
+> « il ressemble à la masse d’une sphère arrondie de tous côtés » — DK 28 B 8.43-44 (Sur la vérité), trad. Tannery, 1887, p. 245. **Statut : collationné**.
 
-> « c’est une de trop, et c’est en cela que consiste l’erreur » — DK 28 B 8 (Sur l’opinion), trad. Tannery, 1887, p. 245. **Statut : collationné**.
+> « c’est une de trop, et c’est en cela que consiste l’erreur » — DK 28 B 8.53-54 (Sur l’opinion), trad. Tannery, 1887, p. 245. **Statut : collationné**.
 
 ## Postérité
 
@@ -79,4 +79,4 @@ Les cinq citations sont collationnées mot à mot sur la traduction de Paul Tann
 ---
 *Créée le : 2026-12-01*
 *Mise à jour : 2026-12-17 — nettoyage éditorial, sources ajoutées, datation et références corrigées.*
-*Fact-check : 2026-12-17 — vérifié : datation (naissance vers 515 av. J.-C. et activité au Ve siècle av. J.-C., d'après Platon, *Parménide* 127a-b, et la SEP) ; titre *Sur la nature* probablement apocryphe et étendue d'environ 160 vers conservés sur un poème estimé à peut-être 800 vers (SEP) ; cinq citations collationnées mot à mot sur la traduction Tannery de 1887 (p. 243-246) ; formule de Hegel (*Vorlesungen über die Geschichte der Philosophie*, I, C, 2 : « Mit Parmenides hat das eigentliche Philosophieren angefangen ») ; héritage aristotélicien (*Physique* I 2-3, *Métaphysique* I 5, *De caelo* III 1, d'après la SEP) ; reste à vérifier : référence paginée exacte de la lecture heideggérienne de l'*estin* dans *Introduction à la métaphysique* (1935).*
+*Fact-check : 2026-12-17 — vérifié : datation (naissance vers 515 av. J.-C. et activité au Ve siècle av. J.-C., d'après Platon, *Parménide* 127a-b, et la SEP) ; titre *Sur la nature* probablement apocryphe et étendue d'environ 160 vers conservés sur un poème estimé à peut-être 800 vers (SEP) ; cinq citations collationnées mot à mot sur la traduction Tannery de 1887 (p. 243-246) ; localisation DK des citations 4 (28 B 8.43-44) et 5 (28 B 8.53-54, ouverture de la seconde partie du fr. 8) d'après la SEP ; formule de Hegel (*Vorlesungen über die Geschichte der Philosophie*, I, C, 2 : « Mit Parmenides hat das eigentliche Philosophieren angefangen ») ; héritage aristotélicien (*Physique* I 2-3, *Métaphysique* I 5, *De caelo* III 1, d'après la SEP) ; reste à vérifier : référence paginée exacte de la lecture heideggérienne de l'*estin* dans *Introduction à la métaphysique* (1935).*
