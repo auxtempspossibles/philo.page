@@ -265,6 +265,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 ### Philosophie indienne — `A_Grege_Traditions/Indienne/`
 
 - [[A_Grege_Traditions/Indienne/Mahavira|Mahavira (Vardhamana)]] — Naissance : ~599 av. J.-C. (tradition jaïna), Kundagrama près de Vaishali (Inde)
+- [[A_Grege_Traditions/Indienne/Nagarjuna|Nāgārjuna (Tradition indienne)]] — Naissance : vers 150, probablement dans la région d'Andhra (Inde du Sud), au sein d'une famille brahmane selon
 - [[A_Grege_Traditions/Indienne/Shankara|Shankara (Adi Shankaracharya)]] — Naissance : ~788, Kaladi (Kerala, Inde)
 - [[A_Grege_Traditions/Indienne/Siddhartha_Gautama|Siddhartha Gautama (Le Bouddha)]] — Naissance : vers 563 av. J.-C., Lumbini (actuel Népal, royaume des Sakya)
 
