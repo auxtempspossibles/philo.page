@@ -90,6 +90,7 @@
 - **Opposition · [[C_Philosophes/Heidegger|Heidegger]]** — Critique de la « métaphysique de la présence » ; l'être comme Ereignis, contre l'être comme Ergebnis (résultat).
 - **Continuité · Kojève, Hyppolite** — La réception française de Hegel (séminaires, traductions) qui irrigue toute la philosophie française du XXe siècle.
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** — L'existentialisme hérite de Kierkegaard et Heidegger contre Hegel ; mais Sartre a lu la *Phénoménologie* via Kojève.
+- **Continuité / reprise · [[A_Grege_Traditions/Japonaise/Nishida_Kitaro|Nishida Kitarō]]** — Nishida adapte l'universel concret de Hegel : l'individu comme auto-détermination de l'universel, et un langage dialectique jusque dans son « monde historique » (SEP).
 
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]]
 - **Courant** → [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme allemand]]

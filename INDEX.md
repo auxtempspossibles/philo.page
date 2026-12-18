@@ -275,6 +275,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 ### Philosophie japonaise — `A_Grege_Traditions/Japonaise/`
 
 - [[A_Grege_Traditions/Japonaise/Dogen|Dogen (道元禅師)]] — Naissance : 1200, Kyoto (Japon)
+- [[A_Grege_Traditions/Japonaise/Nishida_Kitaro|Nishida Kitarō (Tradition japonaise)]] — Naissance : 19 mai 1870, village d'Unoke (aujourd'hui Kahoku, préfecture d'Ishikawa), au nord de Kanazawa, sur
 - [[A_Grege_Traditions/Japonaise/Watsuji|Watsuji Tetsuro (和辻哲郎)]] — Naissance : 1889, Himeji (préfecture de Hyogo, Japon)
 
 ### Philosophie du Moyen-Orient — `A_Grege_Traditions/Moyen_Orientale/`

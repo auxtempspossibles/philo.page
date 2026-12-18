@@ -91,6 +91,7 @@
 - **Continuité · [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]]** : la réduction radicalisée par le corps et la chair.
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** : les *Méditations cartésiennes* reprennent le cogito — pour le dépasser en subjectivité transcendantale.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** : le criticisme est jugé constructiviste ; Husserl veut retrouver l'évidence intuitive antérieure à toute synthèse.
+- **Réception lointaine · [[A_Grege_Traditions/Japonaise/Nishida_Kitaro|Nishida Kitarō]]** : la « métaphysique phénoménologique » de Nishida partage la priorité à l'expérience sur la copie du monde, mais ses essais des années 1910-1920 reprennent Husserl « dans une moindre mesure » (SEP).
 
 ## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
