@@ -82,6 +82,7 @@
 - **Influence · [[C_Philosophes/Hume|Hume]]** → Hume et Berkeley ont démontré, selon lui, que la expérience ne livre que des impressions : Schopenhauer conserve ce scepticisme sur les choses en soi empiriques et le double du côté de la chose-en-soi kantienne.
 - **Influence · [[C_Philosophes/Spinoza|Spinoza]]** → Lecteur de l'*Éthique* : substance unique, déterminisme, béatitude par la contemplation — trois thèmes qu'il reprend en les ramenant à la volonté ; il y voit un précurseur partiel des Upanishads.
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → Lecture de jeunesse dans la famille viennoise cultivée ; l'écho de la « volonté » schopenhauerienne dans le *Tractatus* est une interprétation discutée, mais la parenté du climat (dévalorisation du monde comme scène du vouloir) est réelle.
+- **Postérité · [[A_Grege_Traditions/Japonaise/Nishida_Kitaro|Nishida Kitarō]]** → Schopenhauer compte, avec Kant et Hegel, parmi les maîtres de la formation de Nishida à Tokyo ; sa période de la « volonté absolue » (*Le Problème de la conscience*, 1920 ; *Art et morale*, 1923) s'en inspire (SEP).
 
 - **Discipline · [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]**.
 - **Discipline · [[B_Disciplines/Ethique/Ethique|Éthique]]**.

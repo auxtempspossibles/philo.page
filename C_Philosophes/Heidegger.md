@@ -78,6 +78,7 @@ Heidegger a été l'une des influences les plus durables de la philosophie du XX
 - **Influence · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** : La facticité et le souci deviennent un être-avec-la-technique ; l'existence humaine comme prosthétique et *pharmakon*.
 - **Continuité · [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]]** : l'analytique du Dasein et la question de l'espace, réinvesties dans l'ontologie des *Sphères*.
 - **Continuité · [[E_Concepts/Duree/Duree|Durée]]** : la temporalité du *Dasein* comparée au temps vécu bergsonien ; deux manières de refuser le temps spatialisé des sciences.
+- **Comparaison assumée · [[A_Grege_Traditions/Japonaise/Nishida_Kitaro|Nishida Kitarō]]** : contemporain d'*Être et temps* (1927), Nishida le croise par la critique commune de la substance et du sujet isolé ; le dialogue systématique des deux œuvres passe surtout par l'école de Kyoto (Watsuji, Nishitani).
 
 ## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]].
