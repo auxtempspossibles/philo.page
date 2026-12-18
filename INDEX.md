@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 154 fiches de penseur, 100 œuvres et 111 concepts.
+> 11 disciplines, 155 fiches de penseur, 100 œuvres et 111 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 145 |
+| Fiches de penseur (`C_Philosophes/`) | 146 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 100 |
 | Concepts (`E_Concepts/`) | 111 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 145 fiches de penseur |
+| `C_Philosophes/` | 146 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 100 œuvres |
 | `E_Concepts/` | 111 concepts |
@@ -205,6 +205,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
+- [[C_Philosophes/Georges_Canguilhem|Georges Canguilhem]] — Naissance : 4 juin 1904, Castelnaudary (Aude) — Encyclopædia Universalis, Wikidata.
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
 - [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Naissance : 26 janvier 1467, Paris
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
@@ -336,7 +337,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-145 fiches, classées alphabétiquement.
+146 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -378,6 +379,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Naissance : 15 février 1564 à Pise, dans le duché de Florence — attesté (SEP, révision 2025 ; Britannica, 2026
 - [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
+- [[C_Philosophes/Georges_Canguilhem|Georges Canguilhem]] — Naissance : 4 juin 1904, Castelnaudary (Aude) — Encyclopædia Universalis, Wikidata.
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
 - [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Naissance : 1548 à Nola, près de Naples ; le mois reste incertain (janvier ou février selon le SEP).
 - [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Naissance : 26 janvier 1467, Paris
