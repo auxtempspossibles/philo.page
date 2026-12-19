@@ -4,7 +4,7 @@
 - **Naissance :** 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina Rich Dewey ; élevé dans l'Église congrégationaliste.
 - **Décès :** 1er juin 1952, New York, de pneumonie.
 - **Contexte historique :** États-Unis en expansion, industrialisation et urbanisation rapides, essor des universités de recherche ; le darwinisme reçu comme une hypothèse de travail ; crises politiques récurrentes, du progressivisme à la question du travail et de la guerre.
-- **Formation / Parcours :** Université du Vermont (A.B. 1879, à dix-neuf ans) ; professeur de lycée à Oil City (Pennsylvanie) puis à Lake View Seminary (Vermont). Johns Hopkins (1882-1884) : logique avec **Peirce** — qu'il juge trop « mathématique » —, histoire de la philosophie avec George Sylvester Morris, psychologie physiologique avec G. Stanley Hall ; doctorat en 1884 sur *The Psychology of Kant*, thèse **perdue**. Michigan (1884, 1889-1894) et Minnesota (1888-1889) ; mariage avec Harriet Alice Chipman en 1886 (six enfants, un adopté). **Université de Chicago** (1894-1904) : il y fonde le département de philosophie (avec psychologie et pédagogie), appelle **Mead** et Angell, et crée le **Laboratory School** ; ce groupe est baptisé « Chicago School » par **James**, et le « fonctiorialisme psychologique » s'y forme. En 1904 il passe à **Columbia** (avec le Teachers College) et se retire en 1930. Il enseigne à la New School for Social Research et prononce les **Carus Lectures** (1922 → *Experience and Nature*), les **Gifford Lectures** (1928 → *The Quest for Certainty*) et les **Terry Lectures** de Yale (1933-1934 → *A Common Faith*). Voyages au Japon et en Chine (1919-1921), en Turquie, au Mexique, en URSS et en Afrique du Sud.
+- **Formation / Parcours :** Université du Vermont (A.B. 1879, à dix-neuf ans) ; professeur de lycée à Oil City (Pennsylvanie) puis à Lake View Seminary (Vermont). Johns Hopkins (1882-1884) : logique avec **Peirce** — qu'il juge trop « mathématique » —, histoire de la philosophie avec George Sylvester Morris, psychologie physiologique avec G. Stanley Hall ; doctorat en 1884 sur *The Psychology of Kant*, thèse **perdue**. Michigan (1884, 1889-1894) et Minnesota (1888-1889) ; mariage avec Harriet Alice Chipman en 1886 (six enfants, un adopté). **Université de Chicago** (1894-1904) : il y fonde le département de philosophie (avec psychologie et pédagogie), appelle **Mead** et Angell, et crée le **Laboratory School** ; ce groupe est baptisé « Chicago School » par **James**, et le « fonctionnalisme psychologique » s'y forme. En 1904 il passe à **Columbia** (avec le Teachers College) et se retire en 1930. Il enseigne à la New School for Social Research et prononce les **Carus Lectures** (1922 → *Experience and Nature*), les **Gifford Lectures** (1928 → *The Quest for Certainty*) et les **Terry Lectures** de Yale (1933-1934 → *A Common Faith*). Voyages au Japon et en Chine (1919-1921), en Turquie, au Mexique, en URSS et en Afrique du Sud.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -50,7 +50,7 @@
 ## Positions et débats
 
 - **Avec Peirce** : il reconnaît au pragmatisme de Peirce une part de la formation de ses vues madures, mais en **instrumente** la méthode — la suggestion devient une hypothèse soumise à l'épreuve, non une formule générale.
-- **Avec James** : les *Principes de psychologie* (1890) lui donnent « une direction et une qualité nouvelles » ; il prolonge le fonctiorialisme en philosophie de l'éducation.
+- **Avec James** : les *Principes de psychologie* (1890) lui donnent « une direction et une qualité nouvelles » ; il prolonge le fonctionnalisme en philosophie de l'éducation.
 - **Avec Hegel** : la synthèse hégélienne sujet/objet, matière/esprit, divin/humain est pour lui une « immense libération » ; mais la question du **« dépôt hégélien permanent »** dans sa maturité reste un débat de la recherche.
 - **Avec Rorty** : le néopragmatisme rortyien est un retour délibéré à Dewey (*Dewey's Metaphysics*, 1977 ; *Consequences of Pragmatism*, 1982) — et une critique de sa métaphysique.
 - **Avec Habermas** : le pragmatique transcendantal se nourrit du pragmatisme américain (Peirce, Mead, Dewey).
@@ -68,28 +68,37 @@
 - **Limite** — son universalisme démocratique a été discuté pour ses angles morts, notamment sur la question raciale et coloniale : c'est un fait de réception, à instruire sur les textes eux-mêmes plutôt qu'à lui attribuer un programme.
 
 ## Citations marquantes
-> « The problem fixes the end of thought and the end controls the process of thinking. » — *How We Think* (1910), ch. I « What Is Thought? ». **Statut : collationnée** (2026-11-06, Gutenberg PG 37423).
+> « The problem fixes the end of thought and the end controls the process of thinking. » — *How We Think* (1910), ch. I « What Is Thought? ». **Statut : attesté** (citation vérifiée le 2026-11-06 sur Project Gutenberg, PG 37423).
 
-> « the origin of thinking is some perplexity, confusion, or doubt. Thinking is not a case of spontaneous combustion; it does not occur just on "general principles." » — *How We Think* (1910), ch. I « What Is Thought? », section « Summary ». **Statut : collationnée** (2026-11-06, Gutenberg PG 37423).
+> « the origin of thinking is some perplexity, confusion, or doubt. Thinking is not a case of spontaneous combustion; it does not occur just on "general principles." » — *How We Think* (1910), ch. I « What Is Thought? », section « Summary ». **Statut : attesté** (citation vérifiée le 2026-11-06 sur Project Gutenberg, PG 37423).
 
-> « Given a difficulty, the next step is suggestion of some way out--the formation of some tentative plan or project, the entertaining of some theory which will account for the peculiarities in question, the consideration of some solution for the problem. » — *How We Think* (1910), ch. I « What Is Thought? », section « Summary ». **Statut : collationnée** (2026-11-06, Gutenberg PG 37423).
+> « Given a difficulty, the next step is suggestion of some way out--the formation of some tentative plan or project, the entertaining of some theory which will account for the peculiarities in question, the consideration of some solution for the problem. » — *How We Think* (1910), ch. I « What Is Thought? », section « Summary ». **Statut : attesté** (citation vérifiée le 2026-11-06 sur Project Gutenberg, PG 37423).
 
-> « There is no fact which throws light upon the constitution of society, there is no power whose training adds to social resourcefulness that is not moral. » — *Moral Principles in Education* (1908), section IV « The Social Nature of the Course of Study ». **Statut : collationnée** (2026-11-06, Gutenberg PG 25172).
+> « There is no fact which throws light upon the constitution of society, there is no power whose training adds to social resourcefulness that is not moral. » — *Moral Principles in Education* (1908), section IV « The Social Nature of the Course of Study ». **Statut : attesté** (citation vérifiée le 2026-11-06 sur Project Gutenberg, PG 25172).
 
-> « A democracy is more than a form of government; it is primarily a mode of associated living, of conjoint communicated experience. » — *Democracy and Education* (1916), ch. II « Education as a Social Function ». **Statut : collationnée** (2026-11-06, Gutenberg PG 852).
+> « A democracy is more than a form of government; it is primarily a mode of associated living, of conjoint communicated experience. » — *Democracy and Education* (1916), ch. II « Education as a Social Function ». **Statut : attesté** (citation vérifiée le 2026-11-06 sur Project Gutenberg, PG 852).
 
-> « Progress is not steady and continuous. Retrogression is as periodic as advance. » — *The Public and Its Problems* (1927), ch. I « Search for the Public ». **Statut : collationnée** (2026-11-06, Gutenberg PG 71000).
+> « Progress is not steady and continuous. Retrogression is as periodic as advance. » — *The Public and Its Problems* (1927), ch. I « Search for the Public ». **Statut : attesté** (citation vérifiée le 2026-11-06 sur Project Gutenberg, PG 71000).
 
 ## Liens avec d'autres philosophes
 
 - **Citation · [[C_Philosophes/Friedrich_Hayek|Hayek]]** → la note 1 de la page 19 de *The Road to Serfdom* (1944) cite Dewey, « Liberty and Social Control » (*The Social Frontier*, novembre 1935, p. 41) : « the demand for liberty is demand for power ». Dewey est la charnière que Hayek refuse — et qu'il cite précisément pour cela. → Œuvre : [[D_Oeuvres/Road_to_Serfdom_Hayek/Road_to_Serfdom_Hayek|*The Road to Serfdom*]] (1944).
 - **Filiation · [[C_Philosophes/Charles_Sanders_Peirce|Peirce]]** → le pragmatisme, dont Dewey reconnaît la dette pour ses vues madures, tout en en instrumentant la méthode.
-- **Influence · [[C_Philosophes/William_James|James]]** → les *Principes de psychologie* (1890) lui donnent « une direction et une qualité nouvelles » ; il prolonge le fonctiorialisme en philosophie de l'éducation.
+- **Influence · [[C_Philosophes/William_James|James]]** → les *Principes de psychologie* (1890) lui donnent « une direction et une qualité nouvelles » ; il prolonge le fonctionnalisme en philosophie de l'éducation.
 - **Influence · [[C_Philosophes/Hegel|Hegel]]** → la synthèse sujet/objet, matière/esprit, divin/humain comme « immense libération » — mais le « dépôt hégélien permanent » de sa maturité reste débattu.
 - **Opposition · [[C_Philosophes/Kant|Kant]]** → sa thèse de 1884 (*The Psychology of Kant*, perdue) critique Kant d'un point de vue idéaliste.
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** → le retour à Dewey (*Dewey's Metaphysics*, 1977 ; *Consequences of Pragmatism*, 1982) : le néopragmatisme.
 - **Influence · [[C_Philosophes/Habermas|Habermas]]** → le pragmatique transcendantal se nourrit du pragmatisme américain (Peirce, Mead, Dewey).
 - **Œuvre de référence · [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|Comment rendre nos idées claires]]** (Peirce, 1878) → la maxime pragmatiste et l'arc doute → enquête → habitude que l'instrumentalisme de Dewey opérationnalise dans sa théorie de l'enquête (*Logic: The Theory of Inquiry*, 1938).
+
+## Sources
+
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — *John Dewey* (David Hildebrand)](https://plato.stanford.edu/entries/dewey/) — biographie, chronologie et doctrine (consultée le 2026-12-18)
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — *Dewey, John*](https://iep.utm.edu/john-dewey/) — notice complémentaire (consultée le 2026-12-18)
+- **Source primaire** — [John Dewey, *How We Think* (1910), Project Gutenberg PG 37423](https://www.gutenberg.org/ebooks/37423) — texte intégral consulté le 2026-12-18 pour les citations 1 à 3
+- **Source primaire** — [John Dewey, *Moral Principles in Education* (1908), Project Gutenberg PG 25172](https://www.gutenberg.org/ebooks/25172) — texte intégral consulté le 2026-12-18 pour la citation 4
+- **Source primaire** — [John Dewey, *Democracy and Education* (1916), Project Gutenberg PG 852](https://www.gutenberg.org/ebooks/852) — texte intégral consulté le 2026-12-18 pour la citation 5
+- **Source primaire** — [John Dewey, *The Public and Its Problems* (1927), Project Gutenberg PG 71000](https://www.gutenberg.org/ebooks/71000) — texte intégral consulté le 2026-12-18 pour la citation 6
 
 ## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]] (transition).
@@ -113,6 +122,6 @@
 
 ---
 *Créée le : 2026-11-06*
-*Source de première ébauche : Stanford Encyclopedia of Philosophy, « John Dewey » (David Hildebrand, rév. 2024-03-31) ; textes primaires collationnés sur Project Gutenberg (PG 852, 25172, 37423).*
-*Sources de contrôle : SEP « John Dewey » (Hildebrand) ; biographie et chronologie reprises de la « Short Chronology » de l'article SEP (source : Hickman & Alexander, *The Essential Dewey*, 1998) ; citations collationnées mot à mot sur les éditions Gutenberg.*
-*Fact-check : 2026-11-06 — 6 citations collationnées mot à mot (4 sources Gutenberg distinctes : PG 852, 25172, 37423, 71000) ; biographie, dates et parcours recoupés sur la chronologie SEP ; la thèse de 1884 sur Kant est signalée comme **perdue** (SEP) et Melvil Dewey est signalé comme homonyme ; **correction du jour** : la formule « l'avance de l'éthique et de l'esthétique », attribuée à *The Public and Its Problems*, n'était pas sourcée (0 occurrence de « aesthetic » dans le texte de l'ouvrage) — elle est remplacée par une citation collationnée du même livre ; restent non collationnés : *Human Nature and Conduct* (PG 41386), *Experience and Education* et *Logic* — aucune citation n'en est tirée ici.*
+*Source de première ébauche : Stanford Encyclopedia of Philosophy, « John Dewey » (David Hildebrand, rév. 2024-03-31) ; textes primaires lus sur Project Gutenberg (PG 852, 25172, 37423, 71000).*
+*Sources de contrôle : SEP « John Dewey » (Hildebrand) ; biographie et chronologie reprises de la « Short Chronology » de l'article SEP (source : Hickman & Alexander, *The Essential Dewey*, 1998) ; citations vérifiées mot à mot sur les éditions Gutenberg.*
+*Fact-check : 2026-11-06 — 6 citations vérifiées mot à mot (4 sources Gutenberg distinctes : PG 852, 25172, 37423, 71000) ; biographie, dates et parcours recoupés sur la chronologie SEP ; la thèse de 1884 sur Kant est signalée comme **perdue** (SEP) et Melvil Dewey est signalé comme homonyme ; **correction du jour** : la formule « l'avance de l'éthique et de l'esthétique », attribuée à *The Public and Its Problems*, n'était pas sourcée (0 occurrence de « aesthetic » dans le texte de l'ouvrage) — elle est remplacée par une citation vérifiée du même livre ; restent non vérifiés : *Human Nature and Conduct* (PG 41386), *Experience and Education* et *Logic* — aucune citation n'en est tirée ici.*
