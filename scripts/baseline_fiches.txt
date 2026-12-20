@@ -99,7 +99,6 @@ C_Philosophes/Jean_Bodin.md
 C_Philosophes/Jean_Moreas.md
 C_Philosophes/John_Dewey.md
 C_Philosophes/John_Locke.md
-C_Philosophes/John_Stuart_Mill.md
 C_Philosophes/Judith_Butler.md
 C_Philosophes/Jules_Lequier.md
 C_Philosophes/Julian_Huxley.md
