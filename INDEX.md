@@ -208,6 +208,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Georges_Canguilhem|Georges Canguilhem]] — Naissance : 4 juin 1904, Castelnaudary (Aude) — Encyclopædia Universalis, Wikidata.
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
+- [[C_Philosophes/Gottlob_Frege|Gottlob Frege]] — Naissance : 8 novembre 1848, Wismar (alors grand-duché de Mecklembourg-Schwerin, aujourd'hui Mecklembourg-Pomé
 - [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Naissance : 26 janvier 1467, Paris
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
@@ -385,6 +386,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Georges_Canguilhem|Georges Canguilhem]] — Naissance : 4 juin 1904, Castelnaudary (Aude) — Encyclopædia Universalis, Wikidata.
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
 - [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Naissance : 1548 à Nola, près de Naples ; le mois reste incertain (janvier ou février selon le SEP).
+- [[C_Philosophes/Gottlob_Frege|Gottlob Frege]] — Naissance : 8 novembre 1848, Wismar (alors grand-duché de Mecklembourg-Schwerin, aujourd'hui Mecklembourg-Pomé
 - [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Naissance : 26 janvier 1467, Paris
 - [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
