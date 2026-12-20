@@ -122,6 +122,14 @@
       ".collation/aug_citedieu_l14.txt",
       ".collation/aug_ddc_l1.txt",
       ".collation/aug_soliloques_l1.txt"
+    ],
+    "C_Philosophes/Thomas_d_Aquin.md": [
+      ".collation/st_q1.txt",
+      ".collation/st_q2.txt",
+      ".collation/st_q76.txt",
+      ".collation/st_i2_q91.txt",
+      ".collation/scg_l1_ch10.txt",
+      ".collation/scg_l1_ch11.txt"
     ]
   },
   "editions": {

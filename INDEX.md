@@ -77,7 +77,7 @@ Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Ag
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
 - [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
 - [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
-- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : ~1225, château de Roccasecca (royaume de Sicile, près de Naples)
+- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : vers 1225, près d'Aquino, à mi-chemin de Rome et de Naples, au château de Roccasecca ; le plus jeu
 
 ### Renaissance — `03_Renaissance/`
 
@@ -477,7 +477,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
 - [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
 - [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — Naissance : 7 février 1478, Londres (Angleterre), fils de Sir John More (avocat puis juge) et d'Agnes Graunger
-- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : ~1225, château de Roccasecca (royaume de Sicile, près de Naples)
+- [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : vers 1225, près d'Aquino, à mi-chemin de Rome et de Naples, au château de Roccasecca ; le plus jeu
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
 - [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Naissance : 29 juillet 1805, Paris (France)
 - [[C_Philosophes/Valla|Lorenzo Valla]] — Naissance : 1407, Rome (alors dans les États pontificaux)
