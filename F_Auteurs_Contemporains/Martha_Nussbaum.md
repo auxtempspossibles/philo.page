@@ -2,87 +2,85 @@
 
 ## Biographie
 - **Naissance :** 6 mai 1947, New York (États-Unis)
-- **Contexte historique :** après-guerre américain, mouvements féministes et des droits civiques, essor de la philosophie morale analytique, débats sur le développement et la mondialisation.
-- **Formation / Parcours :** Études de théâtre puis de philosophie (NYU, Harvard : doctorat en 1975). Enseigne à Harvard, Brown, puis à Oxford (1986-1993) et à l'université de Chicago depuis 1995 (droit et éthique). Elle travaille avec **Amartya Sen** au programme des capabilities, conseille des institutions internationales (ONU, Banque mondiale, développement humain) et intervient largement dans le débat public américain.
+- **Décès :** —
+- **Contexte historique :** États-Unis de l'après-guerre, mouvement des droits civiques et seconde vague féministe, essor de la philosophie morale analytique, débats sur le développement et la mondialisation, renouveau de l'éthique aristotélicienne.
+- **Formation :** études au Wellesley College puis à la New York University, où elle obtient un *bachelor* en 1969 ; *master* (1971) et doctorat (1975) en philologie classique à Harvard (Britannica). Elle se forme à la philosophie ancienne, à la tragédie grecque et à la philosophie morale.
+- **Carrière :** elle enseigne à Harvard, Brown et Oxford (University of Chicago Law School) ; de 1986 à 1993, pendant son enseignement à Brown, elle est conseillère de recherche à l'Institut mondial pour l'économie du développement (WIDER, Helsinki, Université des Nations unies). Elle rejoint l'Université de Chicago en 1995 (Gifford Lectures) ; Britannica indique une nomination comme Ernst Freund Professor of Law and Ethics en 1996, et les deux notices situent sa promotion au rang de Distinguished Service Professor en 1999. Elle est nommée en droit et philosophie, avec des affiliations en lettres classiques, en théologie et en science politique (University of Chicago).
+- **Recherche et engagement :** elle collabore avec Amartya Sen sur l'approche des capabilities et les évaluations de la qualité de vie ; elle travaille avec le WIDER et le Programme des Nations unies pour le développement (PNUD), ainsi qu'avec des groupes de femmes en Inde et en Chine (Britannica ; SEP « The Capability Approach »).
+- **Distinctions (sélection) :** Grawemeyer Award in Education (2002), prix Prince des Asturies en sciences sociales (2012), Kyoto Prize (2016), Berggruen Prize (2018), Holberg Prize (2021), Balzan Prize for Moral Philosophy (2022) et John W. Kluge Prize (2026) (University of Chicago Law School ; Fondation Balzan).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Aristotle's De Motu Animalium* | 1978 | Premiers travaux d'helléniste et de philosophe |
-| *The Fragility of Goodness* | 1986 | La chance, la tragédie grecque et la vulnérabilité du bien |
-| *Love's Knowledge* | 1990 | Littérature et philosophie morale |
-| *The Therapy of Desire* | 1994 | Les philosophies hellénistiques comme thérapeutiques |
-| *Poetic Justice* | 1995 | L'imagination romanesque et le jugement public |
-| *Sex and Social Justice* | 1999 | Féminisme libéral et justice sociale |
-| *Women and Human Development* | 2000 | Le programme des capabilities appliqué aux femmes |
-| *Upheavals of Thought* | 2001 | Les émotions comme jugements de valeur |
-| *Frontiers of Justice* | 2006 | Handicap, animaux, justice transnationale |
-| *Creating Capabilities* | 2011 | Synthèse de l'approche par les capabilities |
-| *Not for Profit* | 2010 | Défense des humanités et de la démocratie |
-| *Political Emotions* | 2013 | Amour, compassion et stabilité libérale |
-| *Justice for Animals* | 2023 | Éthique animale et capabilities |
+| *Aristotle's De Motu Animalium* | 1978 | Premier grand ouvrage de philosophie ancienne (University of Chicago) |
+| *The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy* | 1986 | La chance, la tragédie grecque et la vulnérabilité du bien ; éd. révisée en 2000/2001 ; trad. fr. *La Fragilité du bien*, Éditions de l'Éclat, 2016 |
+| *Love's Knowledge: Essays on Philosophy and Literature* | 1990 | Littérature et philosophie morale |
+| *The Therapy of Desire: Theory and Practice in Hellenistic Ethics* | 1994 | Les philosophies hellénistiques comme exercices thérapeutiques |
+| *Poetic Justice: The Literary Imagination and Public Life* | 1996 | Imagination romanesque et jugement public (date University of Chicago) |
+| *Cultivating Humanity: A Classical Defense of Reform in Liberal Education* | 1997 | Défense de la formation libérale : examen socratique et citoyenneté mondiale |
+| *Sex and Social Justice* | 1998 (University of Chicago) / 1999 (Britannica) | Féminisme libéral et justice sociale |
+| *Women and Human Development: The Capabilities Approach* | 2000 | Approche des capabilities appliquée aux femmes |
+| *Upheavals of Thought: The Intelligence of Emotions* | 2001 | Les émotions comme jugements de valeur |
+| *Hiding from Humanity: Disgust, Shame, and the Law* | 2004 | Dégoût, honte et droit |
+| *Frontiers of Justice: Disability, Nationality, Species Membership* | 2006 | Handicap, justice transnationale et animaux |
+| *The Clash Within: Democracy, Religious Violence, and India's Future* | 2007 | Démocratie et violence religieuse en Inde |
+| *Liberty of Conscience: In Defense of America's Tradition of Religious Equality* | 2008 | Liberté de conscience et égalité religieuse |
+| *Not for Profit: Why Democracy Needs the Humanities* | 2010 | Défense des humanités contre l'éducation pour le seul profit ; trad. fr. *Les Émotions démocratiques*, Climats, 2011 |
+| *Creating Capabilities: The Human Development Approach* | 2011 | Synthèse de l'approche des capabilities ; trad. fr. *Capabilités*, Climats, 2012 |
+| *Political Emotions: Why Love Matters for Justice* | 2013 | Amour, compassion et stabilité des sociétés libérales |
+| *Anger and Forgiveness: Resentment, Generosity, Justice* | 2016 | Colère, ressentiment, pardon et générosité |
+| *The Monarchy of Fear: A Philosopher Looks at Our Political Crisis* | 2018 | La peur dans la crise politique américaine |
+| *The Cosmopolitan Tradition: A Noble but Flawed Ideal* | 2019 | Généalogie et limites du cosmopolitisme |
+| *Justice for Animals: Our Collective Responsibility* | 2022 (Britannica) / 2023 (University of Chicago) | Éthique animale et responsabilité collective |
 
 ## Idées clés
-1. **L'approche par les capabilities** — Ce qui compte n'est pas le revenu ni l'utilité, mais ce que chacun est **réellement capable de faire et d'être** : santé, intégrité, pensée, affiliation, jeu, contrôle de son environnement.
-2. **Le seuil de justice** — Une société juste garantit à tous un **seuil** de capabilities : en dessous, la dignité humaine n'est pas assurée, même si le PIB croît.
-3. **Contre l'utilitarisme et le PIB** — Le bonheur agrégé et la richesse moyenne masquent les inégalités et les « facteurs de conversion » (handicap, genre, race) qui rendent les mêmes ressources inégalement utilisables.
-4. **La fragilité du bien** — Dans la tragédie grecque, la vie bonne dépend de la chance et des autres : la morale ne peut pas rendre la vertu invulnérable (contre l'idéal stoïcien et platonicien).
-5. **L'imagination narrative** — Le roman et le théâtre éduquent le **jugement** : lire développe la capacité à se représenter la vie d'autrui, indispensable au citoyen et au juge.
-6. **Les émotions comme jugements** — La compassion, la peur ou le dégoût ne sont pas des ressorts irrationnels : elles portent des évaluations cognitives qu'on peut examiner et éduquer.
-7. **Capabilities, non fonctionnements** — Il faut donner les moyens de choisir, non imposer un mode de vie : la liberté de choix fait partie de la dignité.
+1. **L'approche des capabilities** — Ce qui compte pour évaluer une société n'est ni le revenu, ni l'utilité agrégée, mais ce que **chaque personne est réellement capable de faire et d'être** : la question centrale est « What is each person able to do and to be? ». Les capabilities sont des libertés substantielles — des opportunités réelles de choisir et d'agir —, distinctes des *functionings*, qui sont les réalisations effectives de ces libertés (*Creating Capabilities*, 2011, ch. 2, p. 18-25 ; SEP « The Capability Approach »). → [[E_Concepts/Liberte/Liberte|Liberté]], [[E_Concepts/Justice/Justice|Justice]]
+2. **Les dix capabilities centrales et le seuil de dignité** — Nussbaum propose une liste de dix capabilities centrales : vie ; santé corporelle ; intégrité corporelle ; sens, imagination et pensée ; émotions ; raison pratique ; affiliation ; autres espèces ; jeu ; maîtrise de son environnement (politique et matérielle). Une société juste garantit à tous un seuil suffisant dans chacune ; ces capabilities sont irréductiblement hétérogènes et ne peuvent être compensées les unes par les autres (*Creating Capabilities*, ch. 2, p. 32-36). → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité humaine]], [[E_Concepts/Bien/Bien|Bien]]
+3. **Capabilities plutôt que fonctionnements** — La liberté de choix est constitutive de la capability : une société doit donner aux personnes les moyens d'agir, non leur imposer un mode de vie ou des fonctionnements particuliers. Nussbaum distingue les capabilities *internes*, les capabilities *combinées* (capacités personnelles plus conditions sociales, politiques et économiques) et les capabilities *de base* (*Creating Capabilities*, ch. 2, p. 21-28). → [[E_Concepts/Liberte/Liberte|Liberté]]
+4. **La fragilité du bien** — Dans *The Fragility of Goodness* (1986), la tragédie grecque, Platon et Aristote montrent que la vie bonne reste exposée à la *tuchē* (la fortune, l'événement hors de notre contrôle) et aux conflits irréconciliables entre biens. Nussbaum récuse l'idéal d'une vertu entièrement autosuffisante : la vulnérabilité, les attachements et les relations à autrui font partie de la *eudaimonia* (Britannica ; *The Fragility of Goodness*, ch. 1). → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]], [[C_Philosophes/Aristote|Aristote]]
+5. **Les émotions comme jugements de valeur** — Contre les conceptions qui opposent raison et passion, *Upheavals of Thought* (2001) défend une lecture « néo-stoïcienne » des émotions : elles sont des jugements évaluatifs sur des choses ou des personnes extérieures à notre contrôle, auxquelles nous attribuons une grande importance pour notre propre bien-être. Elles sont donc cognitives, perfectibles et essentielles à l'éthique (*Upheavals of Thought*, ch. 1, p. 19 ; Britannica) ; *Political Emotions* (2013) étend l'analyse à l'amour et à la compassion nécessaires à la stabilité des sociétés libérales.
+6. **Justice globale et critique du contrat** — Dans *Frontiers of Justice* (2006), Nussbaum soutient que les théories contractualistes (notamment celle de Rawls) échouent pour ceux qui ne peuvent pas contracter sur un pied d'égalité : personnes lourdement handicapées, animaux non humains et peuples pauvres. L'approche des capabilities, fondée sur la dignité et l'exigence de « traiter chaque personne comme une fin », fournit une alternative pour une justice transnationale (SEP « The Capability Approach » ; Britannica).
+7. **Éducation humaniste et imagination narrative** — Dans *Cultivating Humanity* (1997) et *Not for Profit* (2010), Nussbaum défend une éducation libérale contre sa réduction à la formation de main-d'œuvre à visée profitable. Elle distingue trois capacités du citoyen : l'examen critique socratique de soi et de ses traditions, la conscience d'appartenir à un monde humain commun, et l'**imagination narrative**, capacité de se représenter la situation d'autrui, cultivée par la littérature et les arts (Britannica ; « Liberal Education & Global Community », 2004). → [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Esthetique/Esthetique|Esthétique]]
+8. **Féminisme libéral et universalisme** — Dans *Sex and Social Justice* (1998/1999) et *Women and Human Development* (2000), elle défend un universalisme des droits et de la dignité, ancré dans les capacités et les besoins concrets des femmes, contre le relativisme culturel ; l'approche des capabilities a été élaborée en dialogue avec des groupes de femmes indiennes (Britannica ; SEP). Elle critique publiquement le postmodernisme et la déconstruction butlérienne dans « The Professor of Parody » (*The New Republic*, 1999).
 
-## Idées clés — développement
+## Courant / École philosophique
+- **Philosophie morale et politique normative** : éthique, philosophie politique, philosophie du droit, philosophie ancienne et philosophie de l'éducation (Britannica).
+- **Aristotélisme contemporain et libéralisme politique** : lecture de la *eudaimonia* et de la fragilité du bien, universalisme de la dignité, féminisme libéral (Britannica ; SEP « The Capability Approach »).
+- **Approche des capabilities** : co-développée avec Amartya Sen (qui en est le pionnier) et prolongée dans les rapports sur le développement humain ; Nussbaum en propose une version normative avec seuil de justice et liste des dix capabilities centrales (SEP « The Capability Approach »).
 
-- **Le tournant d'*Upheavals of Thought*** : les émotions ne s'opposent pas à la raison, elles sont des jugements sur ce qui importe — la compassion suppose le jugement que la souffrance d'autrui est grave et injuste.
-- **L'extension du contrat** : dans *Frontiers of Justice*, Nussbaum montre que la théorie rawlsienne du contrat échoue pour ceux qui ne peuvent pas contracter (handicaps lourds, animaux, peuples pauvres) et propose l'approche des capabilities comme correctif.
-- **La critique de l'utilitarisme animal** : contre Singer, elle refuse de mesurer la souffrance animale à une somme d'utilité ; chaque espèce a des capabilities propres à respecter.
-- **L'éducation humaniste** : *Not for Profit* défend la formation à la pensée critique, à la citoyenneté et à l'imagination narrative contre la réduction de l'université au rendement économique.
-- **Féminisme libéral** : elle défend l'universalisme des droits tout en refusant l'ethnocentrisme, en travaillant sur les situations concrètes (microcrédit, alphabétisation, violence domestique en Inde).
-- **Religion et politique** : dans *The Clash Within*, elle analyse les violences communautaires comme effets d'une « peur de l'autre » intérieure à chaque société, non comme choc de civilisations.
-
-## Positions et débats
-
-- **Avec Rawls** : héritière de la justice comme équité, mais elle déplace la question des **biens premiers** vers les capabilities et étend la justice au-delà des contractants.
-- **Avec Amartya Sen** : coconstruite, mais désaccord sur les listes — Sen refuse une liste fixe, Nussbaum en propose une (dix capabilities centrales) au risque du paternalisme.
-- **Avec Judith Butler** : critique célèbre (« The Professor of Parody », 1999) — le constructivisme de Butler, dépourvu de norme, serait politiquement paralysant ; Butler répond par la performativité et la coalition.
-- **Avec Marx** : elle retient la critique de l'aliénation et de la marchandisation du travail, mais refuse la téléologie révolutionnaire.
-- **Avec les économistes du développement** : convergence sur l'indice de développement humain, divergence sur la mesure (Sen/Nussbaum refusent de réduire les capabilities à un indice).
-- **Critiques de gauche** : la perspective des capabilities peut servir de vernis humaniste à des politiques néolibérales ; critiques décoloniales : universalisme libéral et individualisme méthodologique.
-
-## Portée et limites
-
-- Nussbaum a déplacé la mesure du développement : l'**IDH** et une grande partie des politiques sociales internationales en portent la marque.
-- Son œuvre relie philosophie antique, éthique analytique, droit et politiques publiques — cas rare d'une philosophie normative directement opérationnelle.
-- Limite : la liste des dix capabilities est-elle justifiable universellement ou reflète-t-elle des valeurs libérales occidentales ?
-- Limite : l'approche individualise la justice et reste réformiste ; elle dit peu des rapports de classe et de puissance.
-- Limite : l'étendue de son œuvre (vingt livres) rend difficile d'en saisir l'unité ; les critiques y voient parfois une synthèse d'intuitions plus qu'un système.
+## Citations marquantes
+> « Emotions, I shall argue, involve judgments about important things, judgments in which, appraising an external object as salient for our own well-being, we acknowledge our own neediness and incompleteness before parts of the world that we do not fully control. » — *Upheavals of Thought: The Intelligence of Emotions*, ch. 1 « Emotions as Judgments of Value », p. 19 (Cambridge University Press, 2001 ; **attesté**, extrait Cambridge Core, DOI 10.1017/CBO9780511840715.002). Traduction : « Les émotions, je le soutiendrai, impliquent des jugements sur des choses importantes, jugements par lesquels, évaluant un objet extérieur comme saillant pour notre propre bien-être, nous reconnaissons notre propre besoin et notre incomplétude devant les parties du monde que nous ne contrôlons pas pleinement. »
+> « The Capabilities Approach can be provisionally defined as an approach to comparative quality-of-life assessment and to theorizing about basic social justice. It holds that the key question to ask, when comparing societies and assessing them for their basic decency or justice, is, "What is each person able to do and to be?" » — *Creating Capabilities: The Human Development Approach*, ch. 2 « The Central Capabilities », p. 18 (Harvard University Press, 2011 ; **attesté**, chapitre en PDF hébergé par Arizona State University). Traduction : « On peut définir provisoirement l'approche des capabilities comme une approche de l'évaluation comparative de la qualité de la vie et de la théorisation de la justice sociale de base. Elle soutient que la question clé à poser, lorsque l'on compare les sociétés et qu'on les juge quant à leur décence ou à leur justice, est : "Que peut faire et être chaque personne ?" »
+> « The basic claim of my account of social justice is this: respect for human dignity requires that citizens be placed above an ample (specified) threshold of capability, in all ten of those areas. » — *Creating Capabilities*, ch. 2, p. 36 (Harvard University Press, 2011 ; **attesté**, même extrait). Traduction : « La thèse fondamentale de ma conception de la justice sociale est celle-ci : le respect de la dignité humaine exige que les citoyens soient placés au-dessus d'un seuil ample (spécifié) de capability, dans chacun de ces dix domaines. »
+> « It becomes, in effect, the question of the human good: how can it be reliably good and still be beautifully human? » — *The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy*, ch. 1 « Luck and ethics », p. 3 (Cambridge University Press, éd. révisée, 2001 ; **attesté**, extrait de l'éditeur). Traduction : « Cela devient, en effet, la question du bien humain : comment peut-il être sûrement bon et encore magnifiquement humain ? »
+> « Citizens cannot think well on the basis of factual knowledge alone. The third ability of the citizen, closely related to the first two, can be called the narrative imagination. This means the ability to think what it might be like to be in the shoes of a person different from oneself, to be an intelligent reader of that person's story, and to understand the emotions and wishes and desires that someone so placed might have. » — *Liberal Education & Global Community*, *Liberal Education* 90/1, hiver 2004, p. 4/6 de la pagination ERIC (EJ728534 ; **attesté**, texte intégral PDF ; reprise de *Cultivating Humanity*, 1997). Traduction : « Les citoyens ne peuvent pas bien penser sur la seule base des connaissances factuelles. La troisième capacité du citoyen, étroitement liée aux deux premières, peut être appelée l'imagination narrative. C'est la capacité de penser ce que ce serait d'être dans la peau d'une personne différente de soi, d'être un lecteur intelligent de son histoire, et de comprendre les émotions, les souhaits et les désirs qu'une personne placée ainsi pourrait avoir. »
 
 ## Liens avec d'autres philosophes
-- **Filiation · [[C_Philosophes/Aristote|Aristote]]** → l'eudaimonia, la vertu et la fragilité du bien : source principale de son éthique.
-- **Continuité · [[C_Philosophes/Rawls|Rawls]]** → la justice comme équité, étendue des biens premiers aux capabilities et au-delà du contrat.
-- **Continuité · [[C_Philosophes/John_Stuart_Mill|Mill]]** → libéralisme, droits des femmes, primat de l'éducation et de la liberté individuelle.
-- **Continuité · [[C_Philosophes/Thomas_Hill_Green|Green]]** → la liberté positive comme moyens réels de se réaliser : Nussbaum en est l'héritière contemporaine.
-- **Opposition · [[C_Philosophes/Judith_Butler|Butler]]** → la déconstruction du sujet contre la norme libérale : deux féminismes irréconciliables.
-- **Continuité · [[C_Philosophes/Simone_de_Beauvoir|Beauvoir]]** → la situation concrète contre l'abstraction des droits, dans une inspiration libérale.
-
-## Voir aussi
+- **Filiation · [[C_Philosophes/Aristote|Aristote]]** → l'*eudaimonia*, la fragilité du bien et la vulnérabilité à la fortune sont la source majeure de son éthique ; *The Fragility of Goodness* s'achève sur un retour à la conception aristotélicienne de la vie bonne (Britannica).
+- **Continuité · [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]]** → libéralisme, éducation, droits des femmes et souci de la liberté individuelle ; *Creating Capabilities* cite Mill parmi les sources de l'approche par les capabilities (ch. 2, p. 23).
+- **Continuité · [[C_Philosophes/Rawls|John Rawls]]** → héritière de la justice comme équité, elle substitue aux biens premiers une métrique des capabilities et étend la question de la justice aux personnes handicapées, aux animaux et aux relations transnationales (*Frontiers of Justice*, 2006 ; SEP).
+- **Continuité · [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]]** → proximité avec la liberté positive entendue comme capacité réelle de se réaliser, et non simple absence de contrainte.
+- **Opposition · [[C_Philosophes/Judith_Butler|Judith Butler]]** → « The Professor of Parody » (1999) reproche à la déconstruction butlérienne de dissoudre le sujet et la norme politique ; deux féminismes en désaccord (libéralisme des capabilities contre performativité critique).
+- **Continuité · [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]]** → attention commune à la situation concrète des femmes, dans un cadre libéral-universaliste et non existentialiste.
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique (courant)]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] (éthique normative).
-- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]] (littérature et jugement).
+- **Courant** → [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]].
+- **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Esthetique/Esthetique|Esthétique]].
+- **Concepts** → [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité humaine]].
 
-## Concepts associés
-- **Justice** → [[E_Concepts/Justice/Justice|Justice]] — le seuil de capabilities comme critère de justice sociale.
-- **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]] — la liberté réelle : capacité de choisir et d'agir, non simple absence de contrainte.
-- **Bien** → [[E_Concepts/Bien/Bien|Bien]] — le bien humain comme ensemble de fonctionnements et de choix.
-- **Eudaimonia** → [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] — relue par les capabilities : la floraison humaine mesurée à ce que chacun peut être et faire.
-
-## Notes personnelles
-- Nussbaum est la philosophe qui a fait entrer Aristote dans les politiques de développement : la vertu ancienne devient un indicateur social.
-- Sa critique de Butler est le meilleur point d'entrée dans le clivage du féminisme américain des années 1990 — norme libérale contre déconstruction.
-- La fragilité du bien est son idée la plus profonde : une éthique qui promet l'invulnérabilité trahit la condition humaine.
-- Son œuvre est aussi un plaidoyer pour les humanités : lire des romans est une propédeutique à la justice.
-- À compléter : la réception non occidentale de l'approche par les capabilities, et le débat sur la compatibilité entre capabilities et critique du capitalisme.
+## Sources
+- **Encyclopédie** — [Encyclopædia Britannica, « Martha Nussbaum » (Brian Duignan)](https://www.britannica.com/biography/Martha-Nussbaum) — biographie, formation, carrière, doctrine des capabilities, émotions et éducation.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy, « The Capability Approach »](https://plato.stanford.edu/entries/capability-approach/) — cadre normatif, distinction capabilities/functionings, place de Nussbaum à côté de Sen.
+- **Notice institutionnelle** — [University of Chicago Law School, « Martha C. Nussbaum »](https://www.law.uchicago.edu/faculty/nussbaum) — formation, postes à Harvard, Brown et Oxford, WIDER, chaire, liste des ouvrages et des prix.
+- **Notice institutionnelle** — [University of Chicago Department of Philosophy, « Martha C. Nussbaum »](https://philosophy.uchicago.edu/faculty/nussbaum) — chaire Ernst Freund, affiliations disciplinaires.
+- **Notice biographique** — [The Gifford Lectures, « Martha C. Nussbaum »](https://giffordlectures.org/speaker/martha-c-nussbaum/) — dates, nomination à Chicago en 1995.
+- **Source primaire** — [Martha C. Nussbaum, *Creating Capabilities: The Human Development Approach*, ch. 2 « The Central Capabilities » (Harvard University Press, 2011)](https://asuevents.asu.edu/sites/g/files/litvpz3506/files/2024-06/Creating_Capabilities_The_Human_Development_Approa..._----_%282._The_Central_Capabilities_%29.pdf) — pp. 17-44 ; citations attestées pp. 18 et 36.
+- **Source primaire** — [Martha C. Nussbaum, *Upheavals of Thought: The Intelligence of Emotions*, ch. 1 « Emotions as Judgments of Value » (Cambridge University Press, 2001)](https://www.cambridge.org/core/books/abs/upheavals-of-thought/emotions-as-judgments-of-value/3AA4D644A03AF48EAE461A7767FA0565) — extrait Cambridge Core, p. 19 ; [DOI 10.1017/CBO9780511840715.002](https://doi.org/10.1017/CBO9780511840715.002).
+- **Source primaire** — [Martha C. Nussbaum, *The Fragility of Goodness*, ch. 1 « Luck and ethics » (Cambridge University Press, éd. révisée)](https://www.cambridge.org/core/books/fragility-of-goodness/luck-and-ethics/B5A334A6E9123862DAD8ADA4D1DA077D) — présentation du chapitre et p. 3 (extrait de l'éditeur).
+- **Source primaire** — [Martha C. Nussbaum, « Liberal Education & Global Community », *Liberal Education* 90/1, hiver 2004 (ERIC EJ728534)](https://files.eric.ed.gov/fulltext/EJ728534.pdf) — p. 4/6 de la pagination ERIC.
+- **Étude** — [Daphné Vialan, recension de *Capabilités* (Flammarion, coll. « Climats », 2012), *Lectures*, OpenEdition](https://journals.openedition.org/lectures/9575?lang=fr) — traduction française de *Creating Capabilities* par Solange Chavel.
+- **Édition française** — [Éditions de l'Éclat, *La Fragilité du bien* (trad. fr., 2016)](https://www.lyber-eclat.net/livres/la-fragilite-du-bien/) — traduction française de *The Fragility of Goodness*.
+- **Notice** — [Fondation Balzan, « Martha C. Nussbaum » (prix 2022)](https://www.balzan.org/en/prizewinners/martha-nussbaum/bio-bibliography) — bio-bibliographie et distinctions.
 
 ---
-*Créée le : 2026-10-08 (lot K3 — F_Auteurs_Contemporains)*
-*Source de première ébauche : Wikipedia, œuvres de Nussbaum, recensions universitaires*
+*Créée le : 2026-10-08*
+*Fact-check : 2026-12-19 — vérifié : dates et lieux (Britannica, Gifford Lectures), formation et carrière (Britannica, University of Chicago, Gifford Lectures), liste des œuvres et distinctions (University of Chicago, Britannica, Fondation Balzan), doctrine des capabilities et liste des dix capabilities (Creating Capabilities, ch. 2, p. 18-36 ; SEP « The Capability Approach »), émotions comme jugements de valeur (Upheavals of Thought, ch. 1, p. 19), fragilité du bien (The Fragility of Goodness, ch. 1, p. 3), éducation et imagination narrative (Britannica ; « Liberal Education & Global Community », 2004) ; reste à vérifier : date de nomination à la chaire à Chicago (1995 selon Gifford Lectures, 1996 selon Britannica), année de master (1971 Britannica / 1972 Wikipédia), année de Sex and Social Justice (1998 University of Chicago / 1999 Britannica), année de Justice for Animals (2022 Britannica / 2023 University of Chicago), pagination de l'édition originale de 1986 de The Fragility of Goodness non contrôlée (citation sur l'édition révisée), éditions françaises citées d'après notices et non ouvertes, texte de « The Professor of Parody » non rouvert.*

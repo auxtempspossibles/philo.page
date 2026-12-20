@@ -370,6 +370,5 @@ F_Auteurs_Contemporains/Bernard_Stiegler.md
 F_Auteurs_Contemporains/Donna_Haraway.md
 F_Auteurs_Contemporains/Edward_S_Herman.md
 F_Auteurs_Contemporains/Edward_Said.md
-F_Auteurs_Contemporains/Martha_Nussbaum.md
 F_Auteurs_Contemporains/Peter_Sloterdijk.md
 F_Auteurs_Contemporains/Slavoj_Zizek.md
