@@ -105,7 +105,7 @@ Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumi
 - [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
 - [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Naissance : 26 janvier 1715, Paris (royaume de France)
 - [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse) — quatrième enfant d'une famille de la petite noblesse terrienne é
-- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste)
+- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste) — BnF, Wikidata, SEP, IEP
 - [[C_Philosophes/John_Locke|John Locke]] — Naissance : 1632, Wrington (Angleterre)
 - [[C_Philosophes/Kant|Immanuel Kant]] — Naissance : 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
 - [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Naissance : 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique) — dans une famille d
@@ -406,7 +406,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 23 août 1924, Vincennes (France)
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
-- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste)
+- [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste) — BnF, Wikidata, SEP, IEP
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
 - [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
 - [[C_Philosophes/John_Locke|John Locke]] — Naissance : 1632, Wrington (Angleterre)

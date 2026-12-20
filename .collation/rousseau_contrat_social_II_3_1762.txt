@@ -1,0 +1,26 @@
+# source : https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Livre_II/Chapitre_3
+# page Wikisource : Du contrat social/Édition 1762/Livre II/Chapitre 3
+# obtenu par scripts/collation.py dump ; les repères @@PAGE n@@ donnent la page imprimée
+# de l'édition transcrite, telle que l'ancre <span class="pagenum" id="n"> la porte.
+
+Jean-Jacques RousseauDu contrat socialMarc Michel Rey, 1762 (p. 56-59).◄  CHAPITRE IICHAPITRE IV  ►LIVRE IIbookDu contrat socialJean-Jacques RousseauMarc Michel Rey1762AmsterdamTLIVRE IIRousseau - Du contrat social 1762a.djvuRousseau - Du contrat social 1762a.djvu/356-59  
+
+@@PAGE 56@@
+
+ CHAPITRE III.Si la volonté générale peut errer.
+
+Il s’ensuit de ce qui précede que la volonté générale est toujours droite & tend toujours à l’utilité publique : mais il ne s’ensuit pas que les déliberations du peuple aient toujours la même rectitude. On veut toujours son bien, mais on ne le voit pas toujours : Jamais on ne corrompt le peuple, mais souvent on le trompe, & c’est alors seulement qu’il paroit vouloir ce qui est mal.
+Il y a souvent bien de la différence entre la volonté de tous & la volonté générale ; celle-ci ne regarde qu’à l’intérêt commun, l’autre regarde à l’intérêt privé, & n’est qu’une somme de volontés particulieres ; mais ôtez de ces 
+@@PAGE 57@@
+mêmes volontés les plus & les moins qui s’entredétruisent[1], reste pour somme des différences la volonté générale.
+Si, quand le peuple suffisamment informé délibére, les Citoyens n’avoient aucune communication entre eux, du grand nombre de petites différences résulteroit toujours la volonté générale, & la délibération seroit toujours bonne. Mais quand il se fait des brigues, des associations partielles aux dépends de la grande, la volonté de chacune de ces associations devient générale par rapport à ses membres, & particuliere par rapport à l’Etat ; on peut 
+@@PAGE 58@@
+dire alors qu’il n’y a plus autant de votans que d’hommes, mais seulement autant que d’associations. Les différences deviennent moins nombreuses & donnent un résultat moins général. Enfin quand une de ces associations est si grande qu’elle l’emporte sur toutes les autres, vous n’avez plus pour résultat une somme de petites différences, mais une différence unique ; alors il n’y a plus de volonté générale, & l’avis qui l’emporte n’est qu’un avis particulier.
+Il importe donc pour avoir bien l’énoncé de la volonté générale qu’il n’y ait pas de société partielle dans l’Etat & que chaque Citoyen n’opine que d’après lui[2]. Telle fut 
+@@PAGE 59@@
+l’unique & sublime institution du grand Lycurgue. Que s’il y a des sociétés partielles, il en faut multiplier le nombre & en prévenir l’inégalité, comme firent Solon, Numa, Servius. Ces précautions sont les seules bonnes pour que la volonté générale soit toujours éclairée, & que le peuple ne se trompe point. 
+
+↑ Chaque intérêt, dit le M. d’A. a des principes différents. L’accord de deux intérêts particuliers se forme par opposition à celui d’un tiers. Il eut pu ajouter que l’accord de tous les intérêts se forme par opposition à celui de chacun. S’il n’y avoit point d’intérêts différens, à peine sentiroit-on l’intérêt commun qui ne trouveroit jamais d’obstacle : tout iroit de lui-même, & la politique cesseroit d’être un art.
+
+↑ Vera cosa è, dit Machiavel, che alcuni divisioni nuocono alle Republiche, e alcune giovano : quelle nuocono che sono dalle sette e da partigiani accompagnate : quelle giovano che senza sette, senza partigiani si mantengono. Non potendo adunque provedere un fundatore d’una Republica che non siano nimicizie in quella, hà da proveder almeno che non vi siano sette. Hist. Fiorent. L. VII.
+

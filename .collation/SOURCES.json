@@ -98,6 +98,16 @@
     "E_Concepts/Verite/Verite.md": [
       ".collation/verite_aristote_metaphysique_G7.txt",
       ".collation/verite_nietzsche_nf_1886_7.txt"
+    ],
+    "C_Philosophes/Jean_Jacques_Rousseau.md": [
+      ".collation/rousseau_contrat_social_I_1_1762.txt",
+      ".collation/rousseau_contrat_social_I_4_1762.txt",
+      ".collation/rousseau_contrat_social_II_3_1762.txt",
+      ".collation/rousseau_discours_initegalite_part2.txt",
+      ".collation/rousseau_emile_livre1_1852.txt",
+      ".collation/rousseau_emile_livre2_1852.txt",
+      ".collation/rousseau_confessions_livre1_launette_1889.txt",
+      ".collation/rousseau_reveries_cinquieme_promenade_1782.txt"
     ]
   },
   "editions": {
@@ -140,6 +150,13 @@
     ".collation/republique_chambry_livreVII.txt": "Platon, La République, livre VII, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 288-370 (Wikisource fr, tome VII, 1.djvu)",
     ".collation/rousseau_contrat_social_I_1_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre I ch. 1, p. 1-4 (Wikisource fr, transcription du fac-similé, repères de page 1-4 ; le chapitre I porte « L'homme est né libre, & par-tout il est dans les fers », p. 3)",
     ".collation/rousseau_contrat_social_I_8_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre I ch. 8, p. 37-39 (Wikisource fr, transcription du fac-similé, repères de page 37-39 ; « l'obéissance à la loi qu'on s'est prescrite est liberté », p. 39)",
+    ".collation/rousseau_contrat_social_I_4_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre I ch. 4 (« De l'esclavage »), p. 13-22 (Wikisource fr, transcription du fac-similé ; p. 13 : « Puis qu'aucun homme n'a une autorité naturelle sur son semblable… »)",
+    ".collation/rousseau_contrat_social_II_3_1762.txt": "Jean-Jacques Rousseau, Du contrat social, éd. Marc Michel Rey, Amsterdam, 1762, livre II ch. 3 (« Si la volonté générale peut errer »), p. 56-59 (Wikisource fr, transcription du fac-similé ; p. 56 : « la volonté générale est toujours droite & tend toujours à l'utilité publique »)",
+    ".collation/rousseau_discours_initegalite_part2.txt": "Jean-Jacques Rousseau, Discours sur l'origine et les fondements de l'inégalité parmi les hommes, seconde partie (Wikisource fr, transcription de l'édition de 1823 ; p. 271 : « Le premier qui, ayant enclos un terrain… » ; p. 272 : « Le premier sentiment de l'homme fut celui de son existence… »)",
+    ".collation/rousseau_emile_livre1_1852.txt": "Jean-Jacques Rousseau, Émile, ou De l'éducation, livre I, édition de 1852 (Wikisource fr, repères de page ; p. 399 : « Tout est bien sortant des mains de l'Auteur des choses… » ; p. 401 : « il faut opter entre faire un homme ou un citoyen… »)",
+    ".collation/rousseau_emile_livre2_1852.txt": "Jean-Jacques Rousseau, Émile, ou De l'éducation, livre II, édition de 1852 (Wikisource fr, repères de page ; p. 438 : « La nature veut que les enfants soient enfants avant que d'être hommes »)",
+    ".collation/rousseau_confessions_livre1_launette_1889.txt": "Jean-Jacques Rousseau, Les Confessions, livre I, édition Launette, Paris, 1889, p. 1-39 (Wikisource fr, repères de page ; p. 1 : « Je ne suis fait comme aucun de ceux que j'ai vus… »)",
+    ".collation/rousseau_reveries_cinquieme_promenade_1782.txt": "Jean-Jacques Rousseau, Les Rêveries du promeneur solitaire, Cinquième Promenade, Collection complète des œuvres, 1782, p. 434-447 (Wikisource fr, repères de page ; p. 446 : « Délivré de toutes les passions terrestres… »)",
     ".collation/mill_on_liberty_ch1.txt": "John Stuart Mill, On Liberty, Londres, John W. Parker and Son, 1859, ch. I « Introductory » — texte intégral (Wikisource en, transcription de l'édition de 1859 ; la page transcrite ne porte pas d'ancrages de page individuels)",
     ".collation/verite_aristote_metaphysique_G7.txt": "Aristote, Métaphysique, Γ 7, 1011b25-29, éd. W. D. Ross, Oxford, Clarendon Press, 1924 (Perseus, TEI tlg0086.tlg025.perseus-grc2) — repère @@PAGE 25@@ = ligne 25 de la page Bekker 1011b",
     ".collation/verite_nietzsche_nf_1886_7.txt": "Nietzsche, Nachlass été 1886 – automne 1887, fragment 7[60] (Nietzsche Source, eKGWB, NF-1886,7[60]) — la vue eKGWB ne porte pas la pagination KSA : aucun repère de page"
