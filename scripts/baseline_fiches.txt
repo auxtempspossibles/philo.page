@@ -147,7 +147,6 @@ C_Philosophes/Richard_Rorty.md
 C_Philosophes/Robert_Owen.md
 C_Philosophes/Russell.md
 C_Philosophes/Saint_Simon.md
-C_Philosophes/Sartre.md
 C_Philosophes/Schopenhauer.md
 C_Philosophes/Seneque.md
 C_Philosophes/Simondon.md
