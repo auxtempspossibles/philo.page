@@ -96,7 +96,6 @@ C_Philosophes/Jack_Kerouac.md
 C_Philosophes/Jean-Francois_Lyotard.md
 C_Philosophes/Jean_Baudrillard.md
 C_Philosophes/Jean_Bodin.md
-C_Philosophes/Jean_Jacques_Rousseau.md
 C_Philosophes/Jean_Moreas.md
 C_Philosophes/John_Dewey.md
 C_Philosophes/John_Locke.md
