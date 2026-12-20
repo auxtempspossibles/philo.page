@@ -55,7 +55,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 
 - [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
 - [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
-- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 354, Tagaste (Numidie, actuelle Algérie)
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
 - [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
 - [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
 - [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
@@ -75,7 +75,7 @@ Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Ag
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
-- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 354, Tagaste (Numidie, actuelle Algérie)
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
 - [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
 - [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : ~1225, château de Roccasecca (royaume de Sicile, près de Naples)
 
@@ -348,7 +348,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
 - [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
 - [[C_Philosophes/Arthur_Rimbaud|Arthur Rimbaud]] — Naissance : 20 octobre 1854, Charleville-Mézières
-- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 354, Tagaste (Numidie, actuelle Algérie)
+- [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
 - [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris (9e arrondissement). Père polonais d'origine juive, Michał Bergson, composi
 - [[C_Philosophes/Boutroux|Émile Boutroux]] — Naissance : 22 juillet 1845, à Montrouge (Seine, France)
 - [[C_Philosophes/Brentano|Franz Brentano]] — Naissance : 16 janvier 1838, Marienberg (Bade, Royaume de Wurtemberg)
