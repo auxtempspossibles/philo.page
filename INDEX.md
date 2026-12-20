@@ -121,7 +121,7 @@ Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumi
 
 Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[05_XIXe_Siecle/Idealisme/Idealisme|Idealisme]] · [[05_XIXe_Siecle/Marxisme/Marxisme|Marxisme]] · [[05_XIXe_Siecle/Positivisme/Positivisme|Positivisme]] · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme]]
 
-- [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris (9e arrondissement). Père polonais d'origine juive, Michał Bergson, composi
+- [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris. Père polonais, Michał Bergson, musicien juif ; mère anglaise, Kate (Kather
 - [[C_Philosophes/Brentano|Franz Brentano]] — Naissance : 16 janvier 1838, Marienberg (Bade, Royaume de Wurtemberg)
 - [[C_Philosophes/Charles_Fourier|Charles Fourier]] — Naissance : 7 avril 1772, Besançon
 - [[C_Philosophes/Charles_Renouvier|Charles Renouvier]] — Naissance : 1er janvier 1815, Montpellier (France)
@@ -349,7 +349,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
 - [[C_Philosophes/Arthur_Rimbaud|Arthur Rimbaud]] — Naissance : 20 octobre 1854, Charleville-Mézières
 - [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
-- [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris (9e arrondissement). Père polonais d'origine juive, Michał Bergson, composi
+- [[C_Philosophes/Bergson|Henri Bergson]] — Naissance : 18 octobre 1859, Paris. Père polonais, Michał Bergson, musicien juif ; mère anglaise, Kate (Kather
 - [[C_Philosophes/Boutroux|Émile Boutroux]] — Naissance : 22 juillet 1845, à Montrouge (Seine, France)
 - [[C_Philosophes/Brentano|Franz Brentano]] — Naissance : 16 janvier 1838, Marienberg (Bade, Royaume de Wurtemberg)
 - [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
