@@ -115,6 +115,13 @@
       ".collation/mill_de_la_liberte_1860_ch2.txt",
       ".collation/mill_de_la_liberte_1860_ch3.txt",
       ".collation/mill_utilitarisme_ch2_lemmonier_1889.txt"
+    ],
+    "C_Philosophes/Augustin_d_Hippone.md": [
+      ".collation/aug_confessions_rddm_02.txt",
+      ".collation/aug_citedieu_l11.txt",
+      ".collation/aug_citedieu_l14.txt",
+      ".collation/aug_ddc_l1.txt",
+      ".collation/aug_soliloques_l1.txt"
     ]
   },
   "editions": {
