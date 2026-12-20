@@ -86,6 +86,7 @@
 - **École** → Stoïcisme (fondateur)
 - **Concept central** → Logos cosmique, Apatheia, Cosmopolitisme
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]], [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (représentation compréhensive, critère de vérité)
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Cynisme/Cynisme|Le Cynisme (~400 av. J.-C. → IIIe s. apr. J.-C.)]]
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Stoicisme/Stoicisme|Le Stoïcisme (~301 av. J.-C. → IIIe s. apr. J.-C.)]]
 

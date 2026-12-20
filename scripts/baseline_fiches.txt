@@ -32,7 +32,6 @@ A_Grege_Traditions/Moyen_Orientale/Al-Ghazali.md
 A_Grege_Traditions/Moyen_Orientale/Averroes.md
 A_Grege_Traditions/Moyen_Orientale/Avicenne.md
 A_Grege_Traditions/Prescolombienne/Nezahualcoyotl.md
-B_Disciplines/Epistemologie/Epistemologie.md
 B_Disciplines/Esthetique/Esthetique.md
 B_Disciplines/Ethique/Ethique.md
 B_Disciplines/Existentialisme/Existentialisme.md

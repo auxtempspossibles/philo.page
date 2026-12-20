@@ -93,6 +93,7 @@ L'augustinisme est l'un des courants les plus durables de l'histoire intellectue
 - **Œuvre centrale** → [[D_Oeuvres/Confessions_Augustin/Confessions_Augustin|Les Confessions]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (illumination, vérité intérieure)
 
 ## Concepts associés
 - **Amour** → [[E_Concepts/Amour/Amour|Amour]] — *caritas* contre *cupiditas*, *frui*/*uti* et *ordo amoris* (*De doctrina christiana*, *La Cité de Dieu*).

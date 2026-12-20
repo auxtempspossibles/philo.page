@@ -111,6 +111,7 @@ Les traductions françaises sont des traductions de travail établies sur le tex
 - **Œuvre** → [[D_Oeuvres/Parmenide/Parmenide|Fragments — *Sur la nature*]]
 - **Œuvre** → [[D_Oeuvres/Fragments_Heraclite/Fragments_Heraclite|Fragments (DK 22 B)]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Litterature/Litterature|Littérature]] (la critique de la poésie, livre X de la *République*).
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (théorie de la connaissance, Formes, *Théétète*).
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Scepticisme/Scepticisme|Le Scepticisme antique (~330 av. J.-C. → IIe s. apr. J.-C.)]]
 
 ## Concepts associés

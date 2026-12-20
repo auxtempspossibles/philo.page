@@ -88,6 +88,7 @@
 - **Œuvre centrale** → [[D_Oeuvres/Discorsi_Galilee/Discorsi_Galilee|Discorsi]] (1638, texte vérifié)
 - **Courant** → [[03_Renaissance/Humanisme/Humanisme|Humanisme]].
 - **Discipline** → [[03_Renaissance/Science/Science|Sciences de la Renaissance]].
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (expérience instrumentée, mathématisation).
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]].
 
 ## Citations marquantes
