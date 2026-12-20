@@ -156,7 +156,7 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]] · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[06_Xxe_Siecle/Lacan/Lacan|Lacan]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phenomenologie]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie Analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du Langage]] · [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
 
 - [[C_Philosophes/Camus|Albert Camus]] — Naissance : 7 novembre 1913, Mondovi (aujourd'hui Dréan), département d'Oran, Algérie française
-- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
+- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, IEP, Wikidata.
 - [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
@@ -374,7 +374,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
 - [[C_Philosophes/Fiodor_Dostoievski|Fiodor Dostoïevski]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Empire russe).
-- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
+- [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, IEP, Wikidata.
 - [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Frantz_Fanon|Frantz Fanon]] — Naissance : 20 juillet 1925, Fort-de-France (Martinique) — Wikidata, IEP, notice biographique CETIM.
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis

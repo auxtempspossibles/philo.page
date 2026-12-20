@@ -2,7 +2,7 @@
 #
 # Une ligne par fiche connue NON conforme : chemin relatif à la racine du coffre,
 # trié, sans compteur (les erreurs sont recalculées à chaque exécution).
-# État au 2026-12-17 : 355 fiche(s) en erreur.
+# État au 2026-12-19 : 353 fiche(s) en erreur.
 #
 # Rôle : en mode `--all`, une fiche ABSENTE de ce fichier qui porte au moins une
 # erreur fait échouer la porte (code 1) — garde-fou contre la dérive. Une fiche
@@ -72,7 +72,6 @@ C_Philosophes/Ernest_Renan.md
 C_Philosophes/Feuerbach.md
 C_Philosophes/Fichte.md
 C_Philosophes/Fiodor_Dostoievski.md
-C_Philosophes/Foucault.md
 C_Philosophes/Fredric_Jameson.md
 C_Philosophes/Freud.md
 C_Philosophes/Friedrich_Engels.md
