@@ -74,6 +74,7 @@
 - **Période** → [[02_Moyen_Age/periode|Moyen Âge]]
 - **Discipline** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]]
 - **Discipline** → [[B_Disciplines/Logique/Logique|Logique]]
+- **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (connaissance intuitive et abstractive)
 
 ## Concepts associés
 - **Nominalisme** → [[E_Concepts/Nominalisme/Nominalisme|Nominalisme]]
