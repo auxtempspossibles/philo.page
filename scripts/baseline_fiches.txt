@@ -47,7 +47,6 @@ C_Philosophes/Aldous_Huxley.md
 C_Philosophes/Anselme_de_Cantorbery.md
 C_Philosophes/Antisthene.md
 C_Philosophes/Arthur_Rimbaud.md
-C_Philosophes/Bergson.md
 C_Philosophes/Boutroux.md
 C_Philosophes/Brentano.md
 C_Philosophes/Bruno_Latour.md
