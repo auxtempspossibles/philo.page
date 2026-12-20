@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 155 fiches de penseur, 100 œuvres et 111 concepts.
+> 11 disciplines, 156 fiches de penseur, 100 œuvres et 111 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 146 |
+| Fiches de penseur (`C_Philosophes/`) | 147 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 100 |
 | Concepts (`E_Concepts/`) | 111 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 146 fiches de penseur |
+| `C_Philosophes/` | 147 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 100 œuvres |
 | `E_Concepts/` | 111 concepts |
@@ -203,6 +203,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
 - [[C_Philosophes/Epictete|Épictète]] — Naissance : vers 50–55 apr. J.-C., à Hiérapolis de Phrygie (aujourd'hui Pamukkale, en Turquie) ; mort : probab
 - [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
+- [[C_Philosophes/Frantz_Fanon|Frantz Fanon]] — Naissance : 20 juillet 1925, Fort-de-France (Martinique) — Wikidata, IEP, notice biographique CETIM.
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Georges_Canguilhem|Georges Canguilhem]] — Naissance : 4 juin 1904, Castelnaudary (Aude) — Encyclopædia Universalis, Wikidata.
@@ -338,7 +339,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-146 fiches, classées alphabétiquement.
+147 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -374,6 +375,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Fiodor_Dostoievski|Fiodor Dostoïevski]] — Naissance : 11 novembre [O.S. 30 octobre] 1821, Moscou (Empire russe).
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, Britannica.
 - [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
+- [[C_Philosophes/Frantz_Fanon|Frantz Fanon]] — Naissance : 20 juillet 1925, Fort-de-France (Martinique) — Wikidata, IEP, notice biographique CETIM.
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
 - [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
