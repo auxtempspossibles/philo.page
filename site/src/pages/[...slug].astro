@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { CATEGORIES, CATEGORY_BY_KEY, getVault, type CategoryKey, type VaultEntry } from '../lib/vault';
+import { CATEGORIES, CATEGORY_BY_KEY, getVault, type CategoryKey, type SourceLink, type VaultEntry } from '../lib/vault';
 import {
   buildEntryJsonLd,
   formatFrenchLongDate,
@@ -75,6 +75,50 @@ const graphFocusUrl = `/graphe/?focus=${encodeURIComponent(entry.slug)}`;
 
 const sourceLinkCount = entry.sources.reduce((n, source) => n + source.links.length, 0);
 const printSourceCount = entry.sources.filter((source) => source.links.length === 0).length;
+const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Compact link label: drop the generic « Consulter sur <plateforme> » wording
+ * (the badge and host already say enough) and strip the host when the parser
+ * duplicated it inside the label, so the domain appears only once per link.
+ */
+function describeSourceLink(link: SourceLink): { label: string; domain: string } {
+  const generic =
+    link.label === `Consulter sur ${link.platform}` ||
+    link.label === `Lire sur ${link.platform}` ||
+    link.label === `Consulter via ${link.platform}`;
+  let label = generic ? (link.platform !== link.domain ? link.platform : '') : link.label;
+  if (!generic) {
+    const domain = escapeRegExp(link.domain);
+    label = label
+      .replace(new RegExp(`^${domain}\\s*[·•]\\s*`, 'i'), '')
+      .replace(new RegExp(`\\s*[·•]\\s*${domain}$`, 'i'), '')
+      .trim();
+    if (label.toLowerCase() === link.domain.toLowerCase()) label = '';
+  }
+  return { label, domain: link.domain };
+}
+
+const sourceItems = entry.sources.map((source) => {
+  const sharedDomain =
+    source.links.length > 1 &&
+    source.links.every((link) => link.domain === source.links[0].domain)
+      ? source.links[0].domain
+      : null;
+  const views = source.links.map((link) => {
+    const { label, domain } = describeSourceLink(link);
+    return {
+      link,
+      label,
+      domain,
+      ariaLabel:
+        label && label !== domain
+          ? `${label} — ${domain} (nouvel onglet)`
+          : `${domain} (nouvel onglet)`,
+    };
+  });
+  return { ...source, sharedDomain, views };
+});
 const plural = (n: number) => (n > 1 ? 's' : '');
 const collationFileName = (filePath: string) => filePath.split('/').pop()?.replace(/\.txt$/, '') ?? filePath;
 const metaDescription = formatMetaDescription(
@@ -306,34 +350,63 @@ const entryJsonLd = redirectTo ? undefined : buildEntryJsonLd(entry, catMeta, va
 
         {entry.sources.length > 0 ? (
           <div class="sources-list">
-            {entry.sources.map((source) => (
+            {sourceItems.map((source) => (
               <article class="source-card" data-kind={source.kind}>
                 <div class="source-card-top">
                   <span class="source-badge" data-kind={source.kind}>{source.kindLabel}</span>
-                  {source.links.length > 0 && (
-                    <span class="source-platform">{source.links[0].platform}</span>
+                  {source.views.length === 1 && (
+                    <a
+                      class="source-link source-link-meta"
+                      href={source.views[0].link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-authoritative={
+                        source.views[0].link.isAuthoritative ? 'true' : undefined
+                      }
+                      aria-label={source.views[0].ariaLabel}
+                    >
+                      {source.views[0].label && (
+                        <span class="source-link-label">{source.views[0].label}</span>
+                      )}
+                      <span class="source-link-domain">{source.views[0].domain}</span>
+                      <span class="source-link-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                  {source.sharedDomain && (
+                    <span class="source-meta-domain">{source.sharedDomain}</span>
+                  )}
+                  {source.views.length === 0 && (
+                    <span class="source-print-hint">sans lien numérisé vérifié</span>
                   )}
                 </div>
                 <p class="source-citation" set:html={source.citationHtml} />
                 {source.noteHtml && <p class="source-note" set:html={source.noteHtml} />}
-                {source.links.length > 0 ? (
-                  <div class="source-actions">
-                    {source.links.map((link) => (
-                      <a
-                        class="source-cta"
-                        href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        data-authoritative={link.isAuthoritative ? 'true' : undefined}
-                      >
-                        <span class="source-cta-label">{link.label}</span>
-                        <span class="source-cta-domain">{link.domain}</span>
-                        <span class="source-cta-arrow" aria-hidden="true">↗</span>
-                      </a>
-                    ))}
+                {source.views.length > 1 && (
+                  <div class="source-links">
+                    {source.views.map((view) => {
+                      const label = view.label || (source.sharedDomain ? 'Consulter' : '');
+                      const ariaLabel =
+                        label && label !== view.domain
+                          ? `${label} — ${view.domain} (nouvel onglet)`
+                          : `${view.domain} (nouvel onglet)`;
+                      return (
+                        <a
+                          class="source-link"
+                          href={view.link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          data-authoritative={view.link.isAuthoritative ? 'true' : undefined}
+                          aria-label={ariaLabel}
+                        >
+                          {label && <span class="source-link-label">{label}</span>}
+                          {!source.sharedDomain && label !== view.domain && (
+                            <span class="source-link-domain">{view.domain}</span>
+                          )}
+                          <span class="source-link-arrow" aria-hidden="true">↗</span>
+                        </a>
+                      );
+                    })}
                   </div>
-                ) : (
-                  <p class="source-print-hint">Édition imprimée (sans lien numérisé vérifié)</p>
                 )}
               </article>
             ))}
