@@ -126,7 +126,7 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 - [[C_Philosophes/Charles_Fourier|Charles Fourier]] — Naissance : 7 avril 1772, Besançon
 - [[C_Philosophes/Charles_Renouvier|Charles Renouvier]] — Naissance : 1er janvier 1815, Montpellier (France)
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
-- [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain [(SE
+- [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain (SEP
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
 - [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
@@ -359,7 +359,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Charles_Fourier|Charles Fourier]] — Naissance : 7 avril 1772, Besançon
 - [[C_Philosophes/Charles_Renouvier|Charles Renouvier]] — Naissance : 1er janvier 1815, Montpellier (France)
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
-- [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain [(SE
+- [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain (SEP
 - [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
 - [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
 - [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
