@@ -619,7 +619,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Amour/Amour|Amour (concept)]] — L'amour (du latin amor) désigne en français un champ sémantique si vaste qu'il recouvre des phénomènes philoso
 - [[E_Concepts/Angoisse_existentielle/Angoisse_existentielle|L'angoisse existentielle (concept)]] — L'inquiétude existentielle est presque toujours nommée. Elle prend la forme d'un objet précis : la mort à crai
 - [[E_Concepts/Angoissee/Angoissee|L'angoisse (concept)]] — L'angoisse (angst, angoisse) naît lorsque ce devant quoi j'étais en sécurité se révèle
-- [[E_Concepts/Anthropocene/Anthropocene|L'anthropocène (concept)]] — La proposition de l'anthropocène n'est pas une description mais une délimitation : elle
+- [[E_Concepts/Anthropocene/Anthropocene|L'anthropocène (concept)]] — L'anthropocène désigne l'idée que l'humanité est devenue une force géologique capable de transformer durableme
 - [[E_Concepts/Apeiron/Apeiron|L'apeiron (concept)]] — Sa réponse à la question de l'[[E_Concepts/Arche/Arche|archè]] rompt avec ses prédécesseurs : le principe n'es
 - [[E_Concepts/Arche/Arche|L'archè (concept)]] — Cette triple unité est le premier geste de la philosophie : chercher ce qui est premier, c'est chercher d'un m
 - [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique (concept)]] — L'argument ontologique est un argument a priori en faveur de l'existence de Dieu, formulé pour

@@ -1,50 +1,90 @@
 # L'anthropocène (concept)
 
-> **Note de concept** — l'humain est devenu une force géologique.
-> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/) : pas de duplication, seulement des liens.
+## Le concept
 
-## Sens
+L'**anthropocène** désigne l'idée que l'humanité est devenue une force géologique capable de transformer durablement le système-Terre : climat, cycles biogéochimiques, biodiversité, chimie des océans. Formé sur le grec *anthrōpos* (« être humain ») et *kainos* (« récent »), le mot propose de nommer une époque géologique succédant à l'Holocène, commencé il y a environ 11 700 ans. Popularisé par Paul J. Crutzen et Eugene F. Stoermer en 2000, puis par Crutzen dans *Nature* en 2002, il déborde rapidement la stratigraphie pour devenir un concept philosophique et politique : il nomme la rencontre de l'histoire humaine et de l'histoire de la Terre, la fin du partage moderne entre nature et culture, et une nouvelle question de responsabilité.
 
-- Ère géologique proposée où l'activité humaine modifie le système-Terre : climat, biodiversité, chimie des océans (nom popularisé par Paul Crutzen, 2000 ; débat de datation : révolution industrielle ? 1945 ?).
-- Le XXIe siècle y pense : comment être responsable d'une planète sans en être le maître ?
+Le terme est souvent employé comme synonyme d'« ère géologique », mais la proposition scientifique portait sur une **époque** (ou série), rang inférieur à la période et à l'ère dans la nomenclature stratigraphique. Cette proposition a été rejetée en mars 2024 : l'anthropocène n'est donc pas une unité officielle de l'échelle des temps géologiques, même s'il reste largement employé comme descripteur et comme concept critique.
 
-## Le problème de la datation
+## Histoire et datation
 
-La proposition de l'anthropocène n'est pas une description mais une **délimitation** : elle
-suggère de situer une nouvelle ère géologique, et tout le débat tient dans la question « depuis
-quand ? ». Trois réponses se partagent le terrain : la révolution industrielle (le début de
-l'accumulation fossile et de la transformation du carbone), 1945 (le « Grand Accélération »,
-mesuré dans les courbes de carbone et de population) ou une date plus ancienne, comme l'usage de
-la fire par l'hominien (paraphrase du débat de datation).
+L'idée d'une force géologique humaine n'est pas nouvelle. Crutzen et Stoermer rappellent que, dès 1873, le géologue Antonio Stoppani parlait d'une « nouvelle force tellurique » et d'une « ère anthropozoïque », et que Vladimir Vernadsky a intégré en 1926 l'activité humaine à la biosphère. La paternité du mot lui-même est nuancée : selon Britannica, Eugene Stoermer l'aurait forgé dès les années 1980 ; l'article commun de 2000, puis celui de Crutzen dans *Nature* en 2002, sont les textes qui l'ont imposé dans le débat scientifique.
 
-À chaque date correspond une lecture politique différente : celle des origins de l'ère
-industrielle celle de la responsabilité de l'Occident, celle de 1945 celle de l'industrie
-globale — et c'est pourquoi le nom est devenu un objet de dispute autant qu'un outil (paraphrase).
+Crutzen et Stoermer proposent d'en situer le début à la fin du XVIIIe siècle, en liant cette date à la machine à vapeur de James Watt (1784) et aux concentrations croissantes de CO2 et de CH4 piégées dans les glaces polaires. Ils reconnaissent toutefois que le choix d'une date précise est en partie arbitraire et que d'autres propositions sont possibles, y compris inclure l'ensemble de l'Holocène (Crutzen et Stoermer, 2000, p. 17). Crutzen maintient cette datation en 2002, en associant l'anthropocène à une époque « dominée par l'homme ».
 
-## Débats
+Une seconde datation s'impose dans les sciences du système-Terre : celle du milieu du XXe siècle. Les courbes de la **Grande Accélération**, publiées par l'IGBP en 2004 puis actualisées en 2015 par Will Steffen et ses collègues dans *The Anthropocene Review* à partir de 24 indicateurs socio-économiques et biophysiques, montrent une inflexion brutale vers 1950 (population, énergie, émissions, eau, terres cultivées, transport, etc.). Pour ses partisans, c'est cette accélération planétaire, et non la seule machine à vapeur, qui marque le seuil de l'anthropocène.
 
-- **Bifurcation possible** (Latour, *Où atterrir ?*) : encore temps de recomposer les attachements.
-- **Il est trop tard** (Morton, Hamilton) : vivre dans la mélancolie, l'écologie sombre.
-- **Capitalocène / Plantationocène** (Haraway, Moore) : ce n'est pas « l'humain » mais le capitalisme qui change la Terre.
+D'autres chercheurs remontent plus haut encore. La déclaration de l'IUGS mentionne les critiques qui invoquent des impacts bien antérieurs au XXe siècle : l'agriculture, la révolution industrielle ou la colonisation des Amériques et du Pacifique. Chaque date n'est pas neutre : elle désigne des causes et des responsabilités différentes.
 
-## Qui est l'anthropos ?
+En 2009, la Sous-commission de stratigraphie du Quaternaire (SQS) de la Commission internationale de stratigraphie (ICS) crée l'Anthropocene Working Group (AWG), d'abord dirigé par Jan Zalasiewicz puis par Colin Waters. En octobre 2023, l'AWG remet son rapport : il propose que l'anthropocène soit une série/époque (*series/epoch*) et qu'un âge/étage « crawfordien » commence en 1952, marqué par les radionucléides artificiels des essais nucléaires, avec le lac Crawford (Ontario, Canada) pour point stratotypique mondial (GSSP).
 
-La question « l'humain a-t-il une époque géologique ? » est une question d'**attribution**, et
-les réponses divergent sur l'agent responsible (paraphrase) : l'espèce humaine dans son
-ensemble, l'humanité qui brûle des hydrocarbures depuis deux siècles ; ou l'humanité
-occidentale et industrielle, seule responsable de l'essentiel des émissions ; ou le capitalisme
-comme système productif — c'est la thèse du capitalocène, qui ne nie pas l'anthropocène mais
-en déplace la cause.
+Le vote de la SQS, ouvert le 1er février et clos le 4 mars 2024, rejette la proposition par 4 voix pour, 12 contre et 3 abstentions. L'ICS et l'Union internationale des sciences géologiques (IUGS) approuvent ce rejet dans une déclaration conjointe de mars 2024 : officiellement, la Terre reste dans l'Holocène et dans l'âge Meghalayan. La procédure a été contestée par des membres de l'AWG, qui dénonçaient notamment la durée du débat et les conditions du scrutin ; l'ICS et l'IUGS ont néanmoins reconnu la validité du vote. Le rejet ne met pas fin à l'usage du mot : l'IUGS et l'ICS eux-mêmes notent qu'il continuera d'être employé par les sciences de la Terre, les sciences sociales, les responsables politiques et le public comme descripteur de l'impact humain.
 
-C'est cette question qui décide de tout le reste : si l'agent est l'espèce, la responsabilité
-est diffuse et l'action collective ne se justifie pas ; si l'agent est un système, la
-responsabilité devient désignable et l'action politique reprend prise (paraphrase).
+## Débats et critiques
+
+Le point le plus disputé est l'« anthropos » : qui est cet humain devenu force géologique ? Plusieurs critiques reprochent au mot d'effacer les différences entre les sociétés, les classes et les régions, et de transformer une histoire de domination et d'exploitation en destin de l'espèce.
+
+- **Capitalocène** — Andreas Malm a forgé le terme en 2009 à Lund, avant que Jason W. Moore et Donna Haraway ne le reprennent. Malm (*Fossil Capital*, 2016) voit dans le « capital fossile » et dans les rapports sociaux qui ont imposé le charbon et la vapeur la cause de la bifurcation, plutôt que dans une nature humaine ou une espèce indifférenciée. Moore (*Anthropocene or Capitalocene?*, 2016 ; *The Capitalocene*, 2017) élargit la critique : le capitalisme est une « écologie-monde » qui organise la nature entière et s'est constitué dès le long XVIe siècle en s'appropriant de la « nature à bon marché » — travail, énergie, terres, colonies. Le Capitalocène ne nie pas l'ampleur planétaire des changements ; il déplace leur origine vers un système historique.
+- **Plantationocène** — Discuté en octobre 2014 lors d'une rencontre à Aarhus et repris par Haraway, ce nom désigne la transformation de fermes, pâturages et forêts en plantations extractives et encloses, reposant sur le travail esclave et sur d'autres formes de travail exploité, aliéné et souvent déplacé spatialement. Il déplace le regard vers les économies de plantation coloniales (Haraway, 2015, p. 162, n. 5).
+- **Chthulucène** — Haraway (*Staying with the Trouble*, 2016) refuse de choisir un seul nom. Elle préfère le Capitalocène à l'Anthropocène, mais soutient qu'il faut plusieurs noms pour dire des processus distincts ; elle propose pour sa part le **Chthulucène**, formé sur *khthôn* (la terre, les puissances chtoniennes) et *kainos*, et non sur le Cthulhu de Lovecraft. Ce n'est pas une époque stratigraphique mais un espace-temps de parentés multispécifiques, de sympoïèse (faire avec) et de « rester avec le trouble » : vivre et mourir ensemble sur une terre abîmée, en cultivant la capacité de répondre (*response-ability*).
+- **Occidentalocène** — Christophe Bonneuil et Jean-Baptiste Fressoz (*L'Événement Anthropocène*, 2013) et Bonneuil rappellent que l'universalité de l'« anthropos » masque des responsabilités très inégales. Bonneuil écrit en 2015 : « À dire vrai, jusqu'à une période récente, l'anthropocène a été un occidentalocène ! » En 1900, l'Amérique du Nord et l'Europe de l'Ouest avaient émis plus des quatre cinquièmes des gaz à effet de serre depuis 1750 ; les populations qui subissent le plus les effets du dérèglement sont souvent celles qui ont le moins émis. Leur livre propose d'autres récits — Thermocène, Thanatocène, Phagocène, etc. — qui ne sont pas de simples synonymes mais des façons de désigner des causes (énergies fossiles, guerre, consommation, colonialisme) et de repolitiser l'histoire. Ils parlent aussi d'« Anglocène » pour le poids historique du Royaume-Uni et des États-Unis.
+- **Bifurcation et politique des terrestres** — Bruno Latour (*Face à Gaïa*, 2015 ; *Où atterrir ?*, 2017) ne lit pas l'anthropocène comme un triomphe de l'Homme mais comme un changement de régime climatique dans lequel la Terre redevient un acteur à part entière. Dès 2014, il écrit que la Terre a repris les caractères d'un « acteur à part entière » et que l'humanité entre dans une « géohistoire » commune aux humains et aux non-humains. La politique doit alors se recomposer autour des « terrestres », des attachements et des collectifs, plutôt que de gérer une « nature » extérieure. Latour insiste sur la possibilité d'une bifurcation : l'issue n'est pas écrite d'avance.
+- **Hyperobjets et écologie sombre** — Timothy Morton (*Ecology without Nature*, 2007 ; *Hyperobjects*, 2013) prolonge la critique du partage nature/culture par une ontologie des **hyperobjets** : le réchauffement climatique, la radioactivité ou les matières plastiques sont des entités si massivement distribuées dans le temps et l'espace que nous ne les saisissons jamais que par fragments. L'écologie doit renoncer à la « Nature » comme décor ou comme consolation ; elle devient une expérience étrange, souvent mélancolique, qui apprend à coexister avec ce qui nous dépasse plutôt qu'à le maîtriser.
+- **Rupture et responsabilité** — Clive Hamilton (*Defiant Earth*, 2017) voit dans l'anthropocène une rupture irréversible de l'histoire de la Terre : il serait trop tard pour revenir au climat stable de l'Holocène. Mais il refuse le fatalisme : puisque les humains sont désormais la force dominante, ils doivent assumer un « nouvel anthropocentrisme » de la responsabilité — une éthique lucide de la puissance — plutôt que se réfugier dans l'éco-modernisme ou dans un écocentrisme qui déchargerait les humains de leur pouvoir.
+- **Histoire planétaire** — L'historien Dipesh Chakrabarty (*The Climate of History: Four Theses*, 2009 ; *The Climate of History in a Planetary Age*, 2021) montre que le changement climatique fait s'effondrer la distinction moderne entre histoire naturelle et histoire humaine : les humains sont devenus des agents géologiques, et la planète impose des temporalités qui débordent l'histoire des sociétés. Il distingue le « globe » — espace de la mondialisation capitaliste — et la « planète » — ensemble des processus biogéochimiques de longue durée — et invite à une histoire « planétaire » qui pense ensemble l'universel de l'espèce et la pluralité des histoires humaines.
+
+## Enjeux philosophiques
+
+- **Nature et culture** — L'anthropocène dissout le Grand Partage moderne entre une nature passive et une société active : la nature devient un acteur historique et politique (Latour, Haraway), tandis que les activités humaines deviennent des forces géologiques. Le risque symétrique est de réifier « l'Homme » en une espèce abstraite ou de naturaliser des rapports sociaux (capitalisme, colonialisme, inégalités) qui ont leur histoire propre. D'où l'importance de la notion de natureculture chez Haraway et de l'« anthropologie symétrique » chez Latour.
+- **Qui est responsable ?** — Le mot « anthropocène » pose un problème d'attribution : si l'agent est l'espèce humaine, la responsabilité se diffuse et devient difficile à imputer ; si l'agent est le capital, l'Occident ou un système technique, la responsabilité devient désignable mais risque d'effacer la part des choix individuels et collectifs. Les notions de Capitalocène, de Plantationocène et d'Occidentalocène déplacent la question vers les structures historiques ; la philosophie morale et politique doit articuler responsabilité causale, responsabilité historique et justice climatique (voir [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]]).
+- **Échelle géologique et temporalité** — L'anthropocène fait entrer le temps long de la géologie dans l'histoire humaine : les effets d'aujourd'hui se déploient sur des millénaires, tandis que la notion d'« événement » ou de « rupture » entre en tension avec celle d'époque stratigraphique. Le rejet de 2024 montre que la définition scientifique et l'usage public ne coïncident pas : le mot peut survivre comme concept critique ou descripteur informel même sans existence officielle dans l'échelle des temps.
+- **Agentivité et politique** — Penser l'anthropocène, c'est aussi se demander qui agit et qui parle : la Terre, les hyperobjets, les non-humains, les générations futures. Cela ouvre une politique des attachements et des « terrestres » (Latour), une écologie multi-espèces (Haraway) ou une éthique de la coexistence (Morton), mais expose aussi au risque de la dépolitisation si le concept devient un grand récit consensuel ou une justification technocratique. Les critiques féministes, postcoloniales et marxistes rappellent que le nom de l'époque est déjà un enjeu de pouvoir.
+
+## Citations marquantes
+
+> « Considering these and many other major and still growing impacts of human activities on earth and atmosphere, and at all, including global, scales, it seems to us more than appropriate to emphasize the central role of mankind in geology and ecology by proposing to use the term “anthropocene” for the current geological epoch. » — Paul J. Crutzen et Eugene F. Stoermer, « The “Anthropocene” », *IGBP Newsletter* 41, mai 2000, p. 17 (attesté, texte original).
+*Traduction libre : « Compte tenu de ces effets majeurs et toujours croissants des activités humaines sur la terre et l'atmosphère, et ce à toutes les échelles, y compris mondiale, il nous semble plus qu'approprié de souligner le rôle central de l'humanité en géologie et en écologie en proposant d'employer le terme “anthropocène” pour l'époque géologique actuelle. »*
+
+> « We all agree that, far from being a Galilean body stripped of any other movements than those of billiard balls, the Earth has now taken back all the characteristics of a full-fledged actor. » — Bruno Latour, « Agency at the Time of the Anthropocene », *New Literary History* 45(1), 2014, p. 3 (attesté, texte original).
+*Traduction libre : « Nous sommes tous d'accord : loin d'être un corps galiléen dépouillé de tout autre mouvement que celui des boules de billard, la Terre a repris tous les caractères d'un acteur à part entière. »*
+
+> « So, I think a big new name, actually more than one name, is warranted. Thus, Anthropocene, Plantationocene, and Capitalocene (Andreas Malm’s and Jason Moore’s term before it was mine). I also insist that we need a name for the dynamic ongoing sym-chthonic forces and powers of which people are a part, within which ongoingness is at stake. » — Donna J. Haraway, « Anthropocene, Capitalocene, Plantationocene, Chthulucene: Making Kin », *Environmental Humanities* 6(1), 2015, p. 160 (attesté, texte original).
+*Traduction libre : « Je pense donc qu'un grand nom nouveau — en fait, plus d'un nom — s'impose. Ainsi : Anthropocène, Plantationocène et Capitalocène (terme d'Andreas Malm et de Jason Moore avant d'être le mien). J'insiste aussi sur notre besoin d'un nom pour les forces et puissances sym-chthoniennes dynamiques dont les gens font partie, et où l'ongoingness est en jeu. »*
+
+> « Global warming is a manifestation of the Anthropocene, the moment at which human history has intersected decisively with geological time. […] I shall argue that what now emerges are what I call hyperobjects, massively distributed entities that can be thought and computed, but not directly touched or seen. » — Timothy Morton, « Poisoned Ground: Art and Philosophy in the Time of Hyperobjects », *symplokē* 21(1-2), 2013, p. 37 (attesté, texte original).
+*Traduction libre : « Le réchauffement climatique est une manifestation de l'Anthropocène, le moment où l'histoire humaine a croisé de manière décisive le temps géologique. […] Je soutiendrai que ce qui émerge désormais, ce sont ce que j'appelle des hyperobjets : des entités massivement distribuées, que l'on peut penser et calculer, mais non toucher ni voir directement. »*
+
+> « À dire vrai, jusqu'à une période récente, l'anthropocène a été un occidentalocène ! » — Christophe Bonneuil, « Tous responsables ? », *Le Monde diplomatique*, novembre 2015 (attesté).
+
+## Sources
+
+- **Source primaire** — Paul J. Crutzen et Eugene F. Stoermer, « The “Anthropocene” », *IGBP Newsletter* 41, mai 2000, p. 17-18 ([texte intégral](https://www.mpic.de/3865097/the-anthropocene) ; [reproduction](https://doi.org/10.1007/978-3-030-82202-6_2)) — proposition du terme et datation retenue.
+- **Source primaire** — Paul J. Crutzen, « Geology of mankind », *Nature* 415, 2002, p. 23 ([DOI](https://doi.org/10.1038/415023a)) — justification de l'« Anthropocène ».
+- **Étude** — Will Steffen, Wendy Broadgate, Lisa Deutsch, Owen Gaffney et Cornelia Ludwig, « The trajectory of the Anthropocene: The Great Acceleration », *The Anthropocene Review* 2(1), 2015, p. 81-98 ([DOI](https://doi.org/10.1177/2053019614564785)) — courbes de la Grande Accélération.
+- **Institution** — IUGS et ICS, « The Anthropocene » (déclaration conjointe, mars 2024) ([déclaration courte](https://www.iugs.org/wp-content/uploads/2024/03/Anthropocene_short_IUGS-ICS_Statement-1.pdf) ; [texte détaillé](https://www.iugs.org/wp-content/uploads/2024/03/Anthropocene_extended_IUGS-ICS_Statement.pdf)) — vote de la SQS et statut officiel.
+- **Encyclopédie** — Stanford Encyclopedia of Philosophy, « Climate Justice » ([lien](https://plato.stanford.edu/entries/justice-climate/)) — justice climatique et responsabilités.
+- **Encyclopédie** — Encyclopædia Britannica, « Anthropocene Epoch » ([lien](https://www.britannica.com/science/Anthropocene-Epoch)) — paternité du mot et repères chronologiques.
+- **Étude** — Donna J. Haraway, « Anthropocene, Capitalocene, Plantationocene, Chthulucene: Making Kin », *Environmental Humanities* 6(1), 2015, p. 159-165 ([PDF en accès ouvert](https://www.environmentandsociety.org/sites/default/files/key_docs/environmental_humanities-2015-haraway-159-65.pdf)) — Capitalocène, Plantationocène, Chthulucène.
+- **Édition imprimée** — Donna J. Haraway, *Staying with the Trouble: Making Kin in the Chthulucene*, Duke University Press, 2016 ([notice Internet Archive](https://archive.org/details/stayingwithtroub0000hara)) — Chthulucène et sympoïèse.
+- **Étude** — Bruno Latour, « Agency at the Time of the Anthropocene », *New Literary History* 45(1), 2014, p. 1-18 ([DOI](https://doi.org/10.1353/nlh.2014.0003) ; [texte intégral](https://www.bruno-latour.fr/sites/default/files/128-FELSKI-HOLBERG-NLH-FINAL.pdf)) — la Terre comme acteur et la géohistoire.
+- **Étude** — Timothy Morton, « Poisoned Ground: Art and Philosophy in the Time of Hyperobjects », *symplokē* 21(1-2), 2013, p. 37-50 ([DOI](https://doi.org/10.5250/symploke.21.1-2.0037) ; [PDF](https://anthropocene.au.dk/uploads/media/Morton__2013__Poisoned_Ground._Arts_in_a_Time.pdf)) — hyperobjets et Anthropocène.
+- **Édition imprimée** — Timothy Morton, *Hyperobjects: Philosophy and Ecology after the End of the World*, University of Minnesota Press, 2013 ([notice Internet Archive](https://archive.org/details/hyperobjectsphil0000mort)) — ouvrage de référence sur les hyperobjets.
+- **Édition imprimée** — Clive Hamilton, *Defiant Earth: The Fate of Humans in the Anthropocene*, Polity Press, 2017 ([notice Internet Archive](https://archive.org/details/defiantearthfate0000hami)) — rupture anthropocénique et « nouvel anthropocentrisme ».
+- **Étude** — Jason W. Moore (dir.), *Anthropocene or Capitalocene? Nature, History, and the Crisis of Capitalism*, PM Press, 2016 ([introduction et sommaire](https://jasonwmoore.com/wp-content/uploads/2017/08/Moore-ed-Anthropocene-or-Capitalocene-Introduction-and-TOC-2016.pdf)) — Capitalocène et écologie-monde.
+- **Édition imprimée** — Andreas Malm, *Fossil Capital: The Rise of Steam Power and the Roots of Global Warming*, Verso, 2016 — capital fossile et thèse du Capitalocène.
+- **Étude** — Christophe Bonneuil, « Tous responsables ? », *Le Monde diplomatique*, novembre 2015 ([lien](https://www.monde-diplomatique.fr/2015/11/BONNEUIL/54139)) — critique de l'anthropocène comme « occidentalocène ».
+- **Édition imprimée** — Christophe Bonneuil et Jean-Baptiste Fressoz, *L'Événement Anthropocène. La Terre, l'histoire et nous*, Seuil, 2013 (rééd. augmentée 2016) — récits alternatifs (Thermocène, Thanatocène, Capitalocène, Anglocène).
+- **Étude** — Dipesh Chakrabarty, « The Climate of History: Four Theses », *Critical Inquiry* 35(2), 2009, p. 197-222 ([DOI](https://doi.org/10.1086/596640)) — histoire humaine et histoire naturelle.
+- **Édition imprimée** — Dipesh Chakrabarty, *The Climate of History in a Planetary Age*, University of Chicago Press, 2021 ([DOI](https://doi.org/10.7208/chicago/9780226733050.001.0001)) — distinction entre le globe et la planète.
+
 ## Voir aussi
 
+- Période : [[07_Contemporain/periode|XXIe siècle]]
 - Courant : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]]
-- Penseurs : [[C_Philosophes/Bruno_Latour|Latour]] · [[C_Philosophes/Timothy_Morton|Morton]]
-- Concepts : [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]] · [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]] · [[E_Concepts/Communs/Communs|Communs]]
+- Penseurs : [[C_Philosophes/Bruno_Latour|Bruno Latour]] · [[C_Philosophes/Timothy_Morton|Timothy Morton]] · [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]]
+- Concepts : [[E_Concepts/Nature/Nature|Nature]] · [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] · [[E_Concepts/Hyperobjet/Hyperobjet|Hyperobjet]]
+- Disciplines : [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]]
 - Œuvres : [[D_Oeuvres/Ecology_without_Nature_Morton/Ecology_without_Nature_Morton|Ecology without Nature]]
 
 ---
-*Enrichie le : 2026-10-20 (P12 — 24 → 34 l. ; le débat de datation est présenté comme paraphrase, conformément à la fiche du concept et à la synthèse d'écologie politique du corpus.)*
+*Fact-check : 2026-12-19 — vérifié : définition, repères historiques, vote de la SQS/ICS/IUGS de mars 2024, courants critiques et sources ; citations contrôlées sur les textes originaux (IGBP Newsletter 41, New Literary History, Environmental Humanities, symplokē, Le Monde diplomatique) ; divergences signalées sur la paternité du mot et sur les chiffres des émissions historiques ; reste à vérifier : les ouvrages cités dans la section Sources n'ont pas été lus intégralement page à page, seuls les articles et notices indiqués l'ont été.*
