@@ -170,7 +170,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] — Naissance : 26 novembre 1894, Columbia (Missouri, États-Unis). Fils de Leo Wiener, immigré polonais d'origine 
 - [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
 - [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
-- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris (16e arrondissement) — confirmation croisée Britannica et SEP (le vault disait
+- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris — dates confirmées par la SEP, Britannica et Wikidata (l'arrondissement de nai
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris.
 - [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Wien (Autriche-Hongrie), dans l'une des plus riches familles industrielles et cultu
 - [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
@@ -460,7 +460,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Robert_Owen|Robert Owen]] — Naissance : 14 mai 1771, Newtown (Powys, pays de Galles), dans une famille modeste d'artisans et de commerçant
 - [[C_Philosophes/Russell|Bertrand Russell]] — Naissance : 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
 - [[C_Philosophes/Saint_Simon|Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris — famille d'ancienne noblesse, d'une branche cadette parente du duc de Sain
-- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris (16e arrondissement) — confirmation croisée Britannica et SEP (le vault disait
+- [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris — dates confirmées par la SEP, Britannica et Wikidata (l'arrondissement de nai
 - [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Naissance : 27 janvier 1775, Leonberg (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (ville libre du Saint-Empire, aujourd'hui Gdańsk, Pologne)
 - [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
