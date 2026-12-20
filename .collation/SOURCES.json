@@ -108,6 +108,13 @@
       ".collation/rousseau_emile_livre2_1852.txt",
       ".collation/rousseau_confessions_livre1_launette_1889.txt",
       ".collation/rousseau_reveries_cinquieme_promenade_1782.txt"
+    ],
+    "C_Philosophes/John_Stuart_Mill.md": [
+      ".collation/mill_de_la_liberte_1860_dedicace.txt",
+      ".collation/mill_de_la_liberte_1860_ch1.txt",
+      ".collation/mill_de_la_liberte_1860_ch2.txt",
+      ".collation/mill_de_la_liberte_1860_ch3.txt",
+      ".collation/mill_utilitarisme_ch2_lemmonier_1889.txt"
     ]
   },
   "editions": {
@@ -158,6 +165,11 @@
     ".collation/rousseau_confessions_livre1_launette_1889.txt": "Jean-Jacques Rousseau, Les Confessions, livre I, édition Launette, Paris, 1889, p. 1-39 (Wikisource fr, repères de page ; p. 1 : « Je ne suis fait comme aucun de ceux que j'ai vus… »)",
     ".collation/rousseau_reveries_cinquieme_promenade_1782.txt": "Jean-Jacques Rousseau, Les Rêveries du promeneur solitaire, Cinquième Promenade, Collection complète des œuvres, 1782, p. 434-447 (Wikisource fr, repères de page ; p. 446 : « Délivré de toutes les passions terrestres… »)",
     ".collation/mill_on_liberty_ch1.txt": "John Stuart Mill, On Liberty, Londres, John W. Parker and Son, 1859, ch. I « Introductory » — texte intégral (Wikisource en, transcription de l'édition de 1859 ; la page transcrite ne porte pas d'ancrages de page individuels)",
+    ".collation/mill_de_la_liberte_1860_dedicace.txt": "John Stuart Mill, De la liberté, trad. Charles Brook Dupont-White, Paris, Guillaumin et Cie, 1860 — épigraphe de Humboldt et dédicace à Harriet Taylor (Wikisource fr, page-racine sans ancrages de page : dédicace non paginée)",
+    ".collation/mill_de_la_liberte_1860_ch1.txt": "John Stuart Mill, De la liberté, trad. Charles Brook Dupont-White, Paris, Guillaumin et Cie, 1860, chapitre I « Introduction », p. 1-26 (Wikisource fr, transcription du fac-similé, repères de page 1-26 ; p. 17 : « le seul objet qui autorise les hommes… est la protection de soi-même »)",
+    ".collation/mill_de_la_liberte_1860_ch2.txt": "John Stuart Mill, De la liberté, trad. Charles Brook Dupont-White, Paris, Guillaumin et Cie, 1860, chapitre II « De la liberté de pensée et de discussion », p. 27-98 (Wikisource fr, transcription du fac-similé, repères de page 27-98 ; p. 29 : « Si toute l'espèce humaine, moins une personne… »)",
+    ".collation/mill_de_la_liberte_1860_ch3.txt": "John Stuart Mill, De la liberté, trad. Charles Brook Dupont-White, Paris, Guillaumin et Cie, 1860, chapitre III « De l'individualité comme un des éléments du bien-être », p. 99-135 (Wikisource fr, transcription du fac-similé, repères de page 99-135 ; p. 106 : la nature humaine « arbre qui veut croître » ; p. 112 : l'idéal grec de développement de soi-même ; p. 127 : le despotisme de la coutume)",
+    ".collation/mill_utilitarisme_ch2_lemmonier_1889.txt": "John Stuart Mill, L'Utilitarisme, chapitre II « Ce que c'est que l'utilitarisme », trad. P.-L. Le Monnier, Paris, Félix Alcan, 1889 (2e éd. revue), p. 11-48 (Wikisource fr, transcription du fac-similé, repères de page 11-48 ; p. 13 : « les actions sont bonnes en proportion du bonheur qu'elles donnent » ; p. 18 : « Il vaut mieux être un homme malheureux qu'un porc satisfait »)",
     ".collation/verite_aristote_metaphysique_G7.txt": "Aristote, Métaphysique, Γ 7, 1011b25-29, éd. W. D. Ross, Oxford, Clarendon Press, 1924 (Perseus, TEI tlg0086.tlg025.perseus-grc2) — repère @@PAGE 25@@ = ligne 25 de la page Bekker 1011b",
     ".collation/verite_nietzsche_nf_1886_7.txt": "Nietzsche, Nachlass été 1886 – automne 1887, fragment 7[60] (Nietzsche Source, eKGWB, NF-1886,7[60]) — la vue eKGWB ne porte pas la pagination KSA : aucun repère de page"
   }
