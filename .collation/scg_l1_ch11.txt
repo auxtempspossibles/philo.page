@@ -1,0 +1,137 @@
+# source : https://fr.wikisource.org/wiki/Somme_contre_les_Gentils/Livre_premier/11
+# page Wikisource : Somme contre les Gentils/Livre premier/11
+# obtenu par scripts/collation.py dump ; les repères @@PAGE n@@ donnent la page imprimée
+# de l'édition transcrite, telle que l'ancre <span class="pagenum" id="n"> la porte.
+
+ 
+ Thomas d’Aquin
+
+ Somme contre les Gentils
+
+ Livre Premier 1259 Traduit et annoté par Pierre-Félix Écalle en 1854.
+
+◄ CHAPITRE X
+
+ CHAPITRE XI
+
+ CHAPITRE XII
+►
+
+@@PAGE 52@@
+
+Réfutation de l’opinion précédente. Réponse aux raisons allégués.
+L’opinion précédente vient, en partie, de l’habitude des hommes,
+accoutumés de bonne heure à entendre prononcer le nom de Dieu et 
+à l’invoquer. Or, l’habitude, et surtout celle qui est contractée dés le 
+@@PAGE 53@@
+commencement de la vie, devient une seconde nature. D’où il résulte 
+que nous tenons aussi fermement aux idées dont notre esprit a été 
+imbu dans l’enfance que si elles étaient naturelles et connues par elles-mêmes. 
+Elle vient encore en partie de ce qu’on ne distingue pas ce qui est 
+connu simplement par soi-même, et ce qui l’est par rapport à nous[1]. 
+En effet, qu’il y ait un Dieu : cela est connu en soi simplement, parce 
+que l’être de Dieu et son essence sont une même chose ; mais en tant 
+que notre esprit ne peut concevoir l’essence de Dieu, il est inconnu par 
+rapport à nous. De même, cette proposition : Le tout est toujours plus 
+grand que sa partie, est connue simplement par elle-même ; mais il faut 
+nécessairement qu’elle reste ignorée de celui qui ne concevrait pas dans 
+son esprit ce que c’est qu’un tout. Et il arrive ainsi que notre esprit est 
+pour les choses les plus connues dans les mêmes conditions que l’œil 
+du hibou relativement au soleil, ainsi qu’il est dit au second livre de la 
+Métaphysique[2]. 
+Il n’est donc pas nécessaire que l’on sache qu’il existe un Dieu ;
+aussitôt qu’on connaît la signification du mot Dieu, ainsi que le prétendent 
+ceux qui allèguent la première raison. Premièrement, parce 
+@@PAGE 54@@
+que tous ceux qui admettent même l’existence de Dieu ne savent pas 
+que c’est l’être le plus grand qui se puisse concevoir, puisque beaucoup 
+d’anciens ont enseigné que ce monde était Dieu. Les différentes 
+interprétations du mot Dieu rapportées par saint Jean Damascène ne 
+nous conduisent pas davantage à la connaissance de cette vérité[3].
+Ensuite, en accordant que tous les hommes attachent au nom de 
+Dieu l’idée de l’être le plus grand qui se puisse concevoir, il ne s’ensuivra 
+pas rigoureusement que l’on trouve en réalité un être plus 
+grand que tout ce qu’on peut concevoir dans la nature ; car il doit y 
+avoir conformité parfaite entre la chose nommée et le nom de la chose 
+(c’est-à-dire la définition). Or, de ce que l’esprit conçoit ce que l’on 
+désigne sous le nom de Dieu, il ne s’ensuit pas que Dieu existe, sinon 
+dans l’intelligence. D’autre part, il n’est pas plus nécessaire que 
+l’être le plus grand qui se puisse concevoir soit dans l’intelligence. 
+On ne peut donc pas conclure de tout cela qu’il y ait dans la nature 
+quelque chose de plus grand que tout ce qui se peut imaginer ; et ainsi,
+ceux qui nient l’existence de Dieu ne posent pas des termes nécessairement 
+contradictoires[4]. En effet, il n’y a pas contradiction à dire 
+que l’on peut concevoir un être plus grand que tout ce qu’on représente 
+comme réel ou intellectuel, sinon pour celui qui accorde qu’il 
+@@PAGE 55@@
+existe un être plus grand que tout ce qu’on peut concevoir dans la 
+nature. 
+Il n’est pas nécessaire non plus, comme le voudrait la seconde raison,
+que l’on puisse concevoir quelque chose de plus grand que Dieu,
+s’il est possible de le concevoir non existant. En effet, qu’on puisse le 
+concevoir n’existant pas, cela ne provient ni de l’imperfection de son 
+être, ni du défaut de certitude, puisque son existence est évidente en 
+elle-même, mais de la faiblesse de notre esprit qui, ne pouvant le voir 
+en lui-même, le découvre seulement dans ses effets ; c’est pourquoi il 
+parvient à le connaître par le raisonnement.
+Le même principe sert à résoudre le troisième argument. De même 
+que pour nous il est évident par soi-même que le tout est plus grand 
+que sa partie, ainsi l’existence de Dieu est évidente par elle-même 
+pour ceux qui voient l’essence divine, puisque son essence ne diffère 
+pas de son être. Mais parce que nous ne pouvons pas voir son essence,
+nous parvenons à connaître son existence, non par elle-même, mais 
+par ses effets.
+La réponse à la quatrième raison se présente d’elle-même, L’homme 
+connaît naturellement Dieu, de la même manière qu’il le désire naturellement. 
+Or, l’homme le désire naturellement en tant qu’il désire 
+naturellement la béatitude, qui est une sorte de ressemblance de la 
+divine bonté. Ainsi, il n’est pas nécessaire que Dieu, considéré en lui-même,
+soit naturellement connu de l’homme, mais seulement sa ressemblance. 
+Il faut donc que l’homme arrive à le connaître par le raisonnement,
+et au moyen des ressemblances qu’il aperçoit dans ses 
+effets[5]. 
+@@PAGE 56@@
+Il est également facile de détruire la cinquième raison. Car Dieu est 
+réellement l’être par lequel on connaît tout ; non dans ce sens que 
+l’on n’acquiert la connaissance de tout le reste qu’après l’avoir connu
+lui-même, comme cela a lieu pour les principes évidents par eux-mêmes,
+mais parce que toute connaissance vient de son influence en 
+nous[6].
+
+ 
+
+↑ Dicuntur autem priora et notiora duobus modis ; ut enim sunt alia quæ sunt naturæ
+ordine priora, alia quae nobis, ita plurimum inter se differunt quæ omnino ac per 
+se notiora, et quæ nobis magis nota sunt. Ac nobis quidem ilia priora et notiora appello,
+quæ nostris sensibus magis objecta sunt ; simpliciter autem ac per se, ea quæ sunt ab 
+iis remotiora. Hujus generis sunt res universe ; illius res singulæ : quæ inter se res 
+contrariæ sunt (Arist. Analytic. Poster. lib. I, c. 2). — Il suit de ce principe que les 
+créatures, qui sont des effets produits par la cause premiere, qui est Dieu, étant a la portée 
+de nos sens (notiores quoad nos), nous pouvons, aidés par elles, arriver a la connaissance 
+de la nature divine, qui est connue en elle-même et par elle-même (nota simpliciter), et 
+que la méthode la plus naturelle pour etablir l’existence de Dieu est la demonstration 
+a posteriori.
+
+↑ Cum difficultas duobus sit modis, fortassis causa ejus non rebus, sed nobis ipsis inest. Quemadmodum enim vespertilionum oculi ad lumen diei se habent, ita et intellectus animiæ nostræ ad ea quæ manifestissima omnium sunt (Arist. Metaphys. lib. II, c. I).
+
+↑ Hæc ex sacris, ut divinus ait Dyonisius Areopagita (De divinis Nominibus), docemur 
+oraculis ; quod nempe Deus omnium causa ac origo sit eorum quæ sunt essentia,
+viventium vita ; rationalium ratio ; intelligentium intellectus ; ac eorum quidem qui ab 
+co labuntur revocatio et erectio ; eorum autem qui id quod naturae consentaneum est 
+corrumpunt et vitiant, renovatio et instauratio ; eorum qui profanis quibusdam fluctibus 
+jactantur, sacra stabilitas ; stantium tutum præsidium ; assurgentium ad ipsum via et 
+manuductio qua in altum subvehuntur. Addam etiam, eorum qui ab ipso facti sunt,
+Pater….. Eorum qui ipsum sequuntur, pastor ; principii omnis principium ; essentia 
+omni principio sublimius….. Ens et essentia ; omnis rationis et sapientiæ, rationalis et 
+sapientis causa ; et ratio dicitur et rationalis ; sapientia etiam et sapiens ; mens et intelligens ; vita et vivens ; potentia et potens ; superessentialis essentia, superdivina Deitas,
+etc., etc. (De fide orthodoxa lib. I, c. 12, passim).
+
+↑ Il est vrai que, pour qui comprend le sens du mot Dieu, il y a contradiction à 
+nier son existence, puisque c'est dire : L'être n'est pas..... Mais tous ceux qui raisonnent 
+sur Dieu (bien qu'a tort) n'en ont pas cette notion.
+
+↑ Saint Thomas, en disant que l'homme desire naturellement la béatitude, qui est 
+comme une image de Dieu, et qu'il connaît ainsi Dieu dans son image, ne l'entend pas
+
+↑ En effet, Dieu étant seul l’être necessaire, il renferme en lui les essences, et par conséquent la notion de tous les êtres. Nous ne pourrons donc les connaitre nous-mêmes qu’autant qu’il voudra nous communiquer sa science, n’importe par quelle voie.
+
