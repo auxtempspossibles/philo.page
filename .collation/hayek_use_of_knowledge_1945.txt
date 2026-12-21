@@ -1,0 +1,75 @@
+# source : Internet Archive — https://archive.org/details/the-use-of-knowledge-in-society-f.-a.-hayek.-1945
+# exemplaire : F. A. Hayek, « The Use of Knowledge in Society », The American Economic Review,
+# vol. 35, n° 4, septembre 1945, p. 519-530 — numérisation du tirage JSTOR (13 feuilles de scan).
+# transcription faite PAGE PAR PAGE SUR L'IMAGE du fac-similé (feuilles 2 et 8 = p. 519 et 526),
+# et non sur l'OCR ni sur les citations de la fiche ; l'OCR (`_djvu.txt`) n'a servi qu'à localiser.
+# repères : `@@PAGE n@@` = page imprimée chiffrée (folio lu sur l'image).
+# césures de fin de ligne recollées ; coquilles du compositeur conservées telles quelles.
+
+@@PAGE 519@@
+THE AMERICAN ECONOMIC REVIEW
+VOLUME XXXV    SEPTEMBER, 1945    NUMBER FOUR
+THE USE OF KNOWLEDGE IN SOCIETY
+By F. A. Hayek
+
+I
+What is the problem we wish to solve when we try to construct a rational economic order?
+On certain familiar assumptions the answer is simple enough. If we possess all the relevant
+information, if we can start out from a given system of preferences and if we command complete
+knowledge of available means, the problem which remains is purely one of logic. That is, the
+answer to the question of what is the best use of the available means is implicit in our
+assumptions. The conditions which the solution of this optimum problem must satisfy have been
+fully worked out and can be stated best in mathematical form: put at their briefest, they are
+that the marginal rates of substitution between any two commodities or factors must be the same
+in all their different uses.
+This, however, is emphatically not the economic problem which society faces. And the economic
+calculus which we have developed to solve this logical problem, though an important step toward
+the solution of the economic problem of society, does not yet provide an answer to it. The
+reason for this is that the “data” from which the economic calculus starts are never for the
+whole society “given” to a single mind which could work out the implications, and can never be
+so given.
+The peculiar character of the problem of a rational economic order is determined precisely by
+the fact that the knowledge of the circumstances of which we must make use never exists in
+concentrated or integrated form, but solely as the dispersed bits of incomplete and frequently
+contradictory knowledge which all the separate individuals possess. The economic problem of
+society is thus not merely a problem
+
+The author is Tooke professor of political economy and statistics at the University of London
+(London School of Economics and Political Science).
+
+@@PAGE 526@@
+526    THE AMERICAN ECONOMIC REVIEW    [SEPTEMBER
+
+Fundamentally, in a system where the knowledge of the relevant facts is dispersed among many
+people, prices can act to co-ordinate the separate actions of different people in the same way
+as subjective values help the individual to co-ordinate the parts of his plan. It is worth
+contemplating for a moment a very simple and commonplace instance of the action of the price
+system to see what precisely it accomplishes. Assume that somewhere in the world a new
+opportunity for the use of some raw material, say tin, has arisen, or that one of the sources of
+supply of tin has been eliminated. It does not matter for our purpose—and it is very significant
+that it does not matter—which of these two causes has made tin more scarce. All that the users
+of tin need to know is that some of the tin they used to consume is now more profitably
+employed elsewhere, and that in consequence they must economize tin. There is no need for the
+great majority of them even to know where the more urgent need has arisen, or in favor of what
+other needs they ought to husband the supply. If only some of them know directly of the new
+demand, and switch resources over to it, and if the people who are aware of the new gap thus
+created in turn fill it from still other sources, the effect will rapidly spread throughout the
+whole economic system and influence not only all the uses of tin, but also those of its
+substitutes and the substitutes of these substitutes, the supply of all the things made of tin,
+and their substitutes, and so on; and all this without the great majority of those instrumental
+in bringing about these substitutions knowing anything at all about the original cause of these
+changes. The whole acts as one market, not because any of its members survey the whole field,
+but because their limited individual fields of vision sufficiently overlap so that through many
+intermediaries the relevant information is communicated to all. The mere fact that there is one
+price for any commodity—or rather that local prices are connected in a manner determined by the
+cost of transport, etc.—brings about the solution which (it is just conceptually possible) might
+have been arrived at by one single mind possessing all the information which is in fact
+dispersed among all the people involved in the process.
+
+VI
+We must look at the price system as such a mechanism for communicating information if we want
+to understand its real function—a function which, of course, it fulfills less perfectly as
+prices grow more rigid. (Even when quoted prices have become quite rigid, however, the forces
+which would operate through changes in price still operate to a considerable extent through
+changes in the other terms of the contract.) The most significant fact about this system is the
+economy of knowledge

@@ -141,6 +141,10 @@
       ".collation/pascal_brun_penseses_section_VI.txt",
       ".collation/pascal_brun_penseses_section_VII.txt",
       ".collation/pascal_brun_penseses_memorial.txt"
+    ],
+    "C_Philosophes/Friedrich_Hayek.md": [
+      ".collation/road_to_serfdom_1944.txt",
+      ".collation/hayek_use_of_knowledge_1945.txt"
     ]
   },
   "editions": {
@@ -163,7 +167,7 @@
     ".collation/montesquieu_esprit_lois_L2_C1.txt": "Montesquieu, De l'esprit des lois, éds Frères Garnier (Paris), 1777, livre II ch. I (« De la nature des trois divers gouvernemens »), p. 15-16 (Wikisource fr, transcription de l'édition 1777)",
     ".collation/montesquieu_esprit_lois_L3_C9.txt": "Montesquieu, De l'esprit des lois, éds Frères Garnier (Paris), 1777, livre III ch. IX (« Du principe du gouvernement despotique »), p. 53-54 (Wikisource fr, édition Garnier 1777)",
     ".collation/tocqueville_da_1848_II4_C6.txt": "Tocqueville, De la démocratie en Amérique, Pagnerre (Paris), 1848, t. 4, quatrième partie ch. VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre » = livre II, partie IV, ch. 6), p. 309-319 (Wikisource fr)",
-    ".collation/road_to_serfdom_1944.txt": "F. A. Hayek, The Road to Serfdom, George Routledge & Sons, Londres, première édition, mars 1944 — fac-similé Internet Archive in.ernet.dli.2015.97402 (190 feuilles de scan) ; transcription faite page par page SUR L'IMAGE (scripts/ia_page.py), feuilles 5, 6, 17, 27, 38, 44, 51, 62, 83, 92, 98, 109, 122, 133, 171-172, 183 ; folios v, vi, 9, 19, 30, 36, 43, 54, 75, 84, 90, 101, 114, 125, 165-166, 177 ; pages liminaires romaines non indexables par collation.py. Le texte du corps est transcrit intégralement pour chaque page citée ; les notes de bas de page citées le sont aussi.",
+    ".collation/road_to_serfdom_1944.txt": "F. A. Hayek, The Road to Serfdom, George Routledge & Sons, Londres, première édition, mars 1944 — fac-similé Internet Archive in.ernet.dli.2015.97402 (190 feuilles de scan) ; transcription faite page par page SUR L'IMAGE (scripts/ia_page.py), feuilles 5, 6, 17, 27, 38, 44, 45, 51, 62, 83, 92, 98, 109, 122, 133, 171-172, 183 ; folios v, vi, 9, 19, 30, 36, 37, 43, 54, 75, 84, 90, 101, 114, 125, 165-166, 177 ; pages liminaires romaines non indexables par collation.py. Le texte du corps est transcrit intégralement pour chaque page citée ; les notes de bas de page citées le sont aussi.",
     ".collation/platon_banquet_robin.txt": "Platon, Le Banquet, texte établi et traduit par Léon Robin, Paris, Les Belles Lettres, 1929 (Œuvres complètes de Platon, tome IV, 2e partie, p. 1-92) — Wikisource fr, repères de page 1-92",
     ".collation/spinoza_ethique_appuhn_III.txt": "Baruch Spinoza, Éthique, troisième partie : De l'origine et de la nature des affections, trad. Charles Appuhn, Paris, Garnier Frères, 1913, p. 249-417 — Wikisource fr, repères de page",
     ".collation/spinoza_ethique_appuhn_V.txt": "Baruch Spinoza, Éthique, cinquième partie : De la liberté de l'homme, trad. Charles Appuhn, Paris, Garnier Frères, 1913, p. 585-660 — Wikisource fr, repères de page",
@@ -206,6 +210,7 @@
     ".collation/pascal_brun_penseses_section_V.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_V)",
     ".collation/pascal_brun_penseses_section_VI.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_VI)",
     ".collation/pascal_brun_penseses_section_VII.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_VII)",
-    ".collation/pascal_brun_penseses_memorial.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, memorial)"
+    ".collation/pascal_brun_penseses_memorial.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, memorial)",
+    ".collation/hayek_use_of_knowledge_1945.txt": "F. A. Hayek, « The Use of Knowledge in Society », The American Economic Review, vol. 35, n° 4, septembre 1945, p. 519-530 — numérisation du tirage JSTOR, fac-similé Internet Archive the-use-of-knowledge-in-society-f.-a.-hayek.-1945 (13 feuilles de scan) ; transcription faite page par page SUR L'IMAGE (feuilles 2 et 8) ; folios 519 et 526."
   }
 }
