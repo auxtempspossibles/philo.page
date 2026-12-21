@@ -130,6 +130,17 @@
       ".collation/st_i2_q91.txt",
       ".collation/scg_l1_ch10.txt",
       ".collation/scg_l1_ch11.txt"
+    ],
+    "C_Philosophes/Pascal.md": [
+      ".collation/pascal_brun_penseses_section_I.txt",
+      ".collation/pascal_brun_penseses_section_II-1.txt",
+      ".collation/pascal_brun_penseses_section_II-2.txt",
+      ".collation/pascal_brun_penseses_section_III.txt",
+      ".collation/pascal_brun_penseses_section_IV.txt",
+      ".collation/pascal_brun_penseses_section_V.txt",
+      ".collation/pascal_brun_penseses_section_VI.txt",
+      ".collation/pascal_brun_penseses_section_VII.txt",
+      ".collation/pascal_brun_penseses_memorial.txt"
     ]
   },
   "editions": {
@@ -186,6 +197,15 @@
     ".collation/mill_de_la_liberte_1860_ch3.txt": "John Stuart Mill, De la liberté, trad. Charles Brook Dupont-White, Paris, Guillaumin et Cie, 1860, chapitre III « De l'individualité comme un des éléments du bien-être », p. 99-135 (Wikisource fr, transcription du fac-similé, repères de page 99-135 ; p. 106 : la nature humaine « arbre qui veut croître » ; p. 112 : l'idéal grec de développement de soi-même ; p. 127 : le despotisme de la coutume)",
     ".collation/mill_utilitarisme_ch2_lemmonier_1889.txt": "John Stuart Mill, L'Utilitarisme, chapitre II « Ce que c'est que l'utilitarisme », trad. P.-L. Le Monnier, Paris, Félix Alcan, 1889 (2e éd. revue), p. 11-48 (Wikisource fr, transcription du fac-similé, repères de page 11-48 ; p. 13 : « les actions sont bonnes en proportion du bonheur qu'elles donnent » ; p. 18 : « Il vaut mieux être un homme malheureux qu'un porc satisfait »)",
     ".collation/verite_aristote_metaphysique_G7.txt": "Aristote, Métaphysique, Γ 7, 1011b25-29, éd. W. D. Ross, Oxford, Clarendon Press, 1924 (Perseus, TEI tlg0086.tlg025.perseus-grc2) — repère @@PAGE 25@@ = ligne 25 de la page Bekker 1011b",
-    ".collation/verite_nietzsche_nf_1886_7.txt": "Nietzsche, Nachlass été 1886 – automne 1887, fragment 7[60] (Nietzsche Source, eKGWB, NF-1886,7[60]) — la vue eKGWB ne porte pas la pagination KSA : aucun repère de page"
+    ".collation/verite_nietzsche_nf_1886_7.txt": "Nietzsche, Nachlass été 1886 – automne 1887, fragment 7[60] (Nietzsche Source, eKGWB, NF-1886,7[60]) — la vue eKGWB ne porte pas la pagination KSA : aucun repère de page",
+    ".collation/pascal_brun_penseses_section_I.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_I)",
+    ".collation/pascal_brun_penseses_section_II-1.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_II-1)",
+    ".collation/pascal_brun_penseses_section_II-2.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_II-2)",
+    ".collation/pascal_brun_penseses_section_III.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_III)",
+    ".collation/pascal_brun_penseses_section_IV.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_IV)",
+    ".collation/pascal_brun_penseses_section_V.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_V)",
+    ".collation/pascal_brun_penseses_section_VI.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_VI)",
+    ".collation/pascal_brun_penseses_section_VII.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_VII)",
+    ".collation/pascal_brun_penseses_memorial.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, memorial)"
   }
 }

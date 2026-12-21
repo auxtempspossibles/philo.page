@@ -58,19 +58,18 @@
 - **Il a influencé :** [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]] (le « saut »), [[C_Philosophes/Nietzsche|Nietzsche]] (« le seul chrétien logique »), [[C_Philosophes/Malebranche|Malebranche]], [[C_Philosophes/Hume|Hume]] et l'épistémologie du risque, [[C_Philosophes/Camus|Camus]] et l'existentialisme, Joseph de Maistre et le jansénisme politique, la théorie des jeux (le « jeu de Pascal »), la prose française moderne
 
 ## Citations marquantes
-> Références : **Laf.** = éd. Lafuma · **Br.** = éd. Brunschvicg · **Sel.** = éd. Sellier. Toutes les références ci-dessous sont **attestées** (contrôlées dans le texte des éditions).
-> « L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant. » — *Pensées*, Laf. 200 / Br. 347 (Sel. 231)
-> « Le cœur a ses raisons que la raison ne connaît point ; on le sait en mille choses. » — *Pensées*, Laf. 423 / Br. 277
-> « Il faut parier : cela n'est pas volontaire, vous êtes embarqué. » — *Pensées*, Laf. 418 / Br. 233
-> « Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos, dans une chambre. » — *Pensées*, Laf. 136 / Br. 139 (Sel. 168)
-> « Le silence éternel de ces espaces infinis m'effraie. » — *Pensées*, Laf. 201 / Br. 206 (Sel. 233)
-> « Se moquer de la philosophie, c'est vraiment philosopher. » — *Pensées*, Laf. 513 / Br. 4
-> « L'homme est visiblement fait pour penser ; c'est toute sa dignité et tout son mérite [texte : métier] ; et tout son devoir est de penser comme il faut. » — *Pensées*, Br. 146
-> « L'homme est un néant à l'égard de l'infini, un tout à l'égard du néant, un milieu entre rien et tout. » — *Pensées*, Laf. 199 / Br. 72 (Sel. 230)
-> « Le moi est haïssable. » — *Pensées*, Br. 455
-> « La coutume est notre nature. » — *Pensées*, Br. 89
-> « Il faut avoir une pensée de derrière, et juger de tout par là, en parlant cependant comme le peuple. » — *Pensées*, Laf. 91 / Br. 336
-> « La vérité est la même à Toulouse qu'à Paris. » — Lettre à Fermat, 29 juillet 1654 (sur le « parti des dés »)
+> Références : **Laf.** = éd. Lafuma · **Br.** = éd. Brunschvicg · **Sel.** = éd. Sellier. Les onze citations des *Pensées* ci-dessous sont **collationnées** mot à mot dans l'édition Brunschvicg (Hachette, 1925) versionnée dans `.collation/` ; les numéros Laf. et Sel. sont donnés à titre de renvoi croisé, non collationnés.
+> « de la nature ; mais c'est un roseau pensant. Il ne faut pas que l'univers entier s'arme pour l'écraser » — *Pensées*, Br. 347 (Laf. 200, Sel. 231), éd. Brunschvicg, p. 262 (**collationné** ; le début du fragment est à la p. 261).
+> « Le cœur a ses raisons, que la raison ne connaît point ; on le sait en mille choses. » — *Pensées*, Br. 277 (Laf. 423), éd. Brunschvicg, p. 201 (**collationné**).
+> « il faut parier ; cela n'est pas volontaire, vous êtes embarqué. » — *Pensées*, Br. 233 (Laf. 418), éd. Brunschvicg, p. 146 (**collationné**).
+> « Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos, dans une chambre. » — *Pensées*, Br. 139 (Laf. 136, Sel. 168), éd. Brunschvicg, p. 53 (**collationné**).
+> « Le silence éternel de ces espaces infinis m'effraie. » — *Pensées*, Br. 206 (Laf. 201, Sel. 233), éd. Brunschvicg, p. 127 (**collationné**).
+> « Se moquer de la philosophie, c'est vraiment philosopher. » — *Pensées*, Br. 4 (Laf. 513), éd. Brunschvicg, p. 18 (**collationné**).
+> « L'homme est visiblement fait pour penser ; c'est toute sa dignité ; et tout son mérite et tout son devoir est de penser comme il faut. » — *Pensées*, Br. 146, éd. Brunschvicg, p. 72 (**collationné**).
+> « Qu'est-ce que l'homme dans la nature ? Un néant à l'égard de l'infini, un tout à l'égard du néant, un milieu entre rien et tout. » — *Pensées*, Br. 72 (Laf. 199, Sel. 230), éd. Brunschvicg, p. 78 (**collationné**).
+> « Le moi est haïssable : vous, Miton, le couvrez, vous ne l'ôtez pas pour cela ; vous êtes donc toujours haïssable. » — *Pensées*, Br. 455, éd. Brunschvicg, p. 367 (**collationné**).
+> « La coutume est notre nature : qui s'accoutume à » — *Pensées*, Br. 89, éd. Brunschvicg, p. 17 (**collationné** ; la phrase se poursuit à la p. 18 : « la foi, la croit… »).
+> « Il faut avoir une pensée de derrière, et juger de tout par là, en parlant cependant comme le peuple. » — *Pensées*, Br. 336 (Laf. 91), éd. Brunschvicg, p. 254 (**collationné**).
 
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/Descartes|Descartes]]** → contemporain, parisien. Pascal critique l'idée d'une raison toute-puissante et le « Dieu des philosophes » démontrable par idées claires et distinctes ; le cartésianisme croit pouvoir prouver Dieu, Pascal réplique que Dieu se connaît par le cœur, non par la géométrie (Br. 77-78 : la « chiquenaude », Descartes « inutile et incertain »).
@@ -112,16 +111,16 @@ Sa nuit du 23 novembre 1654 — il **coud** dans son habit un texte mystique (le
 
 L'argument du pari est **récurrent** en philosophie et en théologie modernes — théorie des jeux, épistémologie, éthique du risque, IA. La *Roue Pascaline* (1642) fait de Pascal un ancêtre de l'informatique.
 
-**Points critiques / corrections apportées lors du creusement :**
-- *Traité du triangle arithmétique* : écrit en 1654, **publié posthume en 1665** (Desprez) — la fiche indiquait à tort « posth. 1654 ».
-- Numérotation des *Pensées* : la fiche utilisait un système hybride non explicité ; références désormais en **Laf./Br./Sel.**, avec la clé d'édition rappelée en tête des citations.
-- « Silence des espaces infinis » → fragment exact : Laf. 201 / Br. 206, texte : « Le silence **éternel**… » ; « L'homme est visiblement fait pour penser » → Br. 146 (l'ancienne cote « I, 7 » était erronée) ; « cœur » → Br. 277 / Laf. 423.
-- Citation « L'imagination se plaît à se grossir » : **non retrouvée** dans le Brunschvicg consulté → retirée des citations (statut : non vérifié).
-- Attribution Nietzsche : « seul logicien chrétien » (avant-propos d'Aurore) corrigé en « seul **chrétien logique** » (lettre à Brandes, 20 nov. 1888) + *Aurore* §192.
-
 Son style est un modèle de **prose classique** : phrase courte, aporisme, choc des paradoxes. Il pense en **fragments** parce qu'il pense par **contrastes** : grandeur/misère, cœur/raison, géométrie/finesse, chair/esprit/charité. La forme des *Pensées* est à la mesure d'une pensée qui refuse les systèmes.
 
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Blaise Pascal](https://plato.stanford.edu/entries/pascal/) — notice doctrinale, probabilités, pari et réception ; consultée le 2026-12-21.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Pascal, Blaise](https://iep.utm.edu/pascal-b/) — biographie (naissance le 19 juin 1623 à Clermont, *Provinciales* 1656-1662, édition Port-Royal de 1670) et doctrine ; consultée le 2026-12-21.
+- **Source primaire** — [Blaise Pascal, *Pensées*, édition Brunschvicg, Wikisource](https://fr.wikisource.org/wiki/Pens%C3%A9es_%28Pascal%2C_%C3%A9d._Brunschvicg%29) — texte établi par Léon Brunschvicg, Hachette, 1925 (*Œuvres de Blaise Pascal*, vol. XII) ; les onze citations des *Pensées* sont collationnées mot à mot dans les dumps versionnés de `.collation/` (sections I-VII et *Mémorial*).
+- **Données** — [Wikidata — Blaise Pascal (Q1290)](https://www.wikidata.org/wiki/Q1290) — naissance le 19 juin 1623 (Clermont-Ferrand) et mort le 19 août 1662 (Paris) ; consulté le 2026-12-21.
+- **Édition imprimée** — Léon Brunschvicg et Pierre Boutroux (éd.), *Œuvres de Blaise Pascal*, Paris, Hachette, 1914-1925, vol. XII (*Pensées*, 1925) ; Pascal, *Pensées*, éd. Lafuma (édition de référence des numéros Laf.) et éd. Sellier — références papier complémentaires, numérotations non collationnées dans ce lot.
+
 ---
+*Fact-check : 2026-12-21 — vérifié : dates et lieux de naissance et de mort (Wikidata Q1290, IEP) ; chronologie des œuvres et édition Port-Royal de 1670 (IEP, SEP) ; onze citations des *Pensées* collationnées mot à mot avec page dans l'édition Brunschvicg versionnée dans `.collation/` (statuts « collationné ») ; corrections : « cœur » rétabli avec la virgule de l'édition, « il faut parier ; » avec la ponctuation de l'édition, retrait de la cote « [texte : métier] » sur le fragment Br. 146, retrait de la citation de la lettre à Fermat (non collationnée) ; reste à vérifier : collation des numéros Lafuma et Sellier, collation de la lettre à Fermat (29 juillet 1654) et des *Provinciales*, et vérification primaire des attributions de postérité (Kierkegaard, Nietzsche, Camus).*
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-09-22 (creusement : biographie, 13 idées clés, section Postérité, 12 citations Laf./Br. attestées, 2 corrections factuelles)*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*

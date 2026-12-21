@@ -1,0 +1,829 @@
+# source : https://fr.wikisource.org/wiki/Pens%C3%A9es_%28Pascal%2C_%C3%A9d._Brunschvicg%29/Pens%C3%A9es/Section_I
+# page Wikisource : Pensées (Pascal, éd. Brunschvicg)/Pensées/Section I
+# obtenu par scripts/collation.py dump ; les repères @@PAGE n@@ donnent la page imprimée
+# de l'édition transcrite, telle que l'ancre <span class="pagenum" id="n"> la porte.
+
+Blaise PascalPenséesTexte établi par Léon Brunschvicg, Hachette, 1925 (Œuvres de Blaise Pascal, vol. XII, p. 8-60).◄  Mémorial de PascalSection II  ►Section IbookPenséesBlaise PascalHachette1925ParisVŒuvres de Blaise Pascal, vol. XIISection IŒuvres de Blaise Pascal, XII.djvuŒuvres de Blaise Pascal, XII.djvu/158-60  
+
+@@PAGE 9@@
+
+ SECTION I
+
+ 
+ **405]﻿1[1]
+Différence entre l’esprit de géométrie et l’esprit de finesse[2]. — En l’un, les principes sont palpables, mais éloignés de l’usage commun ; de sorte qu’on a peine à tourner la tête de ce côté-là, manque d’habitude ; mais pour peu qu’on l’y tourne, on voit les principes à plein ; et il faudrait avoir tout à fait l’esprit faux pour mal raisonner sur des principes si gros qu’il est presque impossible qu’ils échappent[3]. 
+@@PAGE 10@@
+
+Mais dans l’esprit de finesse, les principes sont dans[4] l’usage commun et devant les yeux de tout le monde ; on n’a que faire de tourner la tête, ni de se faire violence, il n’est question que d’avoir bonne vue, mais il faut l’avoir bonne[5], car les principes sont si déliés et en si grand nombre qu’il est presque impossible qu’il n’en échappe ; or l’omission d’un principe mène à l’erreur ; ainsi il faut avoir la vue bien nette pour voir tous les principes, et ensuite l’esprit juste pour ne pas raisonner faussement sur des principes connus[6].
+Tous les géomètres seraient donc fins s’ils avaient la vue bonne[7], car ils ne raisonnent pas faux sur les
+ 
+@@PAGE 11@@
+principes qu’ils connaissent ; et les esprits fins seraient géomètres s’ils pouvaient plier leur vue vers les principes inaccoutumés[8] de géométrie.
+Ce qui fait donc que de certains esprits fins ne sont pas géomètres[9], c’est qu’ils ne peuvent du tout [10] se tourner vers les principes de géométrie ; mais ce qui fait que des géomètres ne sont pas fins, c’est qu’ils ne voient pas ce qui est devant eux et qu’étant accoutumés aux principes nets et grossiers de géométrie, et à ne raisonner qu’après avoir bien vu et manié leurs principes, ils se perdent dans les choses de finesse où les principes ne se laissent pas ainsi manier. On les voit à peine, on les sent plutôt qu’on ne les voit ; on a des peines infinies à les faire sentir à ceux qui ne les sentent pas d’eux-mêmes ; ce sont choses tellement délicates, et si nombreuses, qu’il 
+@@PAGE 12@@
+faut un sens bien délicat et bien net pour les sentir,
+et juger[11] droit et juste selon ce sentiment, sans pouvoir
+le[12] plus souvent les démontrer par ordre
+comme en géométrie, parce qu’on n’en possède pas
+ainsi les principes, et que ce serait une chose infinie
+de l’entreprendre. Il faut tout d’un coup voir la
+chose d’un seul regard, et non pas par progrès de
+raisonnement, au moins jusqu’à un certain degré[13]. Et ainsi il est rare que les géomètres soient fins et
+que les fins soient géomètres, à cause que les géomètres
+veulent traiter géométriquement ces choses
+fines, et se rendent ridicules[14], voulant commencer par
+les définitions et ensuite par les principes ; ce qui
+n’est pas la manière d’agir en cette sorte de raisonnement.
+Ce n’est pas que l’esprit ne le fasse ; mais
+il le fait tacitement, naturellement et sans art[15], car 
+@@PAGE 13@@
+l’expression en passe tous les hommes, et le sentiment n’en appartient[16] qu’à peu d’hommes.
+Et les esprits fins, au contraire[17], ayant ainsi accoutumé à juger d’une seule vue, sont si étonnés — quand on leur présente des propositions où ils ne comprennent rien, et où pour entrer il faut passer par des définitions et des principes si stériles, qu’ils n’ont point accoutumé de voir ainsi en détail — qu’ils s’en rebutent et s’en dégoûtent[18].
+Mais les esprits faux ne sont jamais[19] ni fins ni géomètres.
+Les géomètres qui ne sont que géomètres[20] ont donc l’esprit droit, mais pourvu qu’on leur explique bien toutes choses par définitions et principes ; autrement ils sont faux et insupportables, car ils ne sont droits que sur les principes bien éclaircis.
+Et les fins qui ne sont que fins ne peuvent[21] avoir la patience de descendre jusque dans les premiers principes des choses spéculatives et d’imagination[22] 
+@@PAGE 14@@
+qu’ils n’ont jamais vues dans le monde, et tout à fait hors d’usage[23].
+
+ 
+@@PAGE 15@@
+
+ *213]﻿2[24]
+Diverses sortes de sens droit ; les uns[25] dans un certain ordre de choses, et non dans les autres ordres, où ils extravaguent.
+Les uns tirent bien les conséquences de peu de principes, et c’est une droiture de sens[26].
+Les autres tirent bien les conséquences des choses où il y a beaucoup de principes.
+Par exemple, les uns comprennent bien les effets de l’eau, en quoi il y a peu de principes ; mais les conséquences en sont si fines qu’il n’y a qu’une extrême droiture d’esprit qui y puisse aller.
+Et ceux-là ne seraient peut-être pas pour cela
+ 
+@@PAGE 16@@
+grands géomètres, parce que la géométrie comprend un grand nombre de principes, et qu’une nature d’esprit peut être telle qu’elle puisse bien pénétrer peu de principes jusqu’au fond, et qu’elle ne puisse pénétrer le moins du monde les choses où il y a beaucoup de principes.
+Il y a donc deux sortes d’esprits : l’une, de pénétrer vivement et profondément les[27] conséquences des principes, et c’est là l’esprit de justesse ; l’autre de comprendre un grand nombre de principes sans les confondre, et c’est là l’esprit de géométrie. L’un est force et droiture d’esprit, l’autre est amplitude d’esprit. Or l’un peut bien être sans l’autre, l’esprit pouvant être fort et étroit, et pouvant être aussi ample et faible[28].
+
+ 
+@@PAGE 17@@
+
+ 229]﻿3[29]
+Ceux qui sont accoutumés à juger par le sentiment ne comprennent rien aux choses de raisonnement, car ils veulent d’abord pénétrer d’une vue[30] et ne sont point accoutumés à chercher les principes. Et les autres, au contraire, qui sont accoutumés à raisonner par principes, ne comprennent rien aux choses de sentiment, y cherchant des principes et ne pouvant voir d’une vue.
+
+ 169]﻿4[31]
+Géométrie, finesse. — La vraie éloquence se
+ 
+@@PAGE 18@@
+moque de l’éloquence ; la vraie morale se moque de la morale, c’est-à-dire que la morale du jugement se moque de la morale de l’esprit — qui[32] est sans règles.
+Car le jugement est celui à qui appartient le sentiment, comme les sciences appartiennent à l’esprit[33] ; la finesse est la part du jugement, la géométrie est celle[34] de l’esprit.
+Se moquer de la philosophie, c’est vraiment philosopher[35].
+
+ 
+@@PAGE 19@@
+
+ 137]﻿5[36]
+Ceux qui jugent d’un ouvrage sans règle sont, à l’égard des autres, comme ceux qui [n’]ont [pas de][37] montre à l’égard des autres. L’un dit : Il y a deux
+ 
+@@PAGE 20@@
+heures ; l’autre dit : Il n’y a que trois quarts d’heure. Je regarde ma montre, et je dis à l’un : Vous vous ennuyez ; et à l’autre : Le temps ne vous dure guère ; car il y a une heure et demie — et je me moque de ceux qui disent que le temps me dure à moi, et que j’en juge par fantaisie : ils ne savent pas que je juge par ma montre[38].
+
+ 51]﻿6[39]
+Comme on se gâte l’esprit, on se gâte aussi le sentiment.
+On se forme l’esprit et le sentiment par les conversations, on se gâte l’esprit et le sentiment par les conversations[40]. Ainsi les bonnes ou les mauvaises le 
+@@PAGE 21@@
+forment ou le gâtent[41]. Il importe donc de tout de bien savoir choisir[42], pour se le former et ne le point gâter ; et on ne peut faire ce choix, si on ne l’a déjà formé et point gâté. Ainsi cela fait un cercle, d’où sont bienheureux ceux qui sortent.
+
+ 213]﻿7[43]
+À mesure qu’on a plus d’esprit, on trouve qu’il y a plus d’hommes originaux ; les gens du commun ne[44] trouvent pas de différence entre les hommes[45].
+
+ 
+@@PAGE 22@@
+
+ *273]﻿8[46]
+Il y a beaucoup de personnes qui entendent le sermon de la même manière qu’ils entendent vêpres[47].
+
+ 401]﻿9[48]
+Quand on veut reprendre avec utilité, et montrer à un autre qu’il se trompe, il faut observer par quel côté il envisage la chose, car elle est vraie ordinairement de ce côté-là, et lui avouer cette vérité, mais lui découvrir le côté par où elle est fausse. Il se contente de cela, car il voit qu’il ne se trompait pas, et qu’il manquait seulement à voir tous les côtés ; or on ne se fâche pas de ne pas tout voir, mais on ne veut pas [s’]être trompé[49] ; et peut-être que cela vient de ce que naturellement l’homme ne peut tout voir, et de ce que naturellement il ne se peut tromper dans le côté qu’il[50] envisage ;
+ 
+@@PAGE 23@@
+comme les appréhensions des sens sont toujours vraies[51].
+
+ *201]﻿10[52]
+On se persuade mieux, pour l’ordinaire, par les raisons qu’on a soi-même trouvées, que par celles qui sont venues dans l’esprit des autres.
+
+ Première copie 396]﻿11[53]
+[54] Tous les grands divertissements sont dangereux 
+@@PAGE 24@@
+pour la vie chrétienne ; mais entre tous ceux que le monde a inventés, il n’y en a point qui soit plus à craindre que la comédie[55]. C’est une représentation si naturelle et si délicate des passions, qu’elle les émeut et les fait naître dans notre cœur, et surtout celle de l’amour ; principalement lorsqu’on [le] représente fort chaste et fort honnête. Car plus il paraît innocent aux âmes innocentes, plus elles sont 
+ 
+@@PAGE 25@@
+capables d’en être touchées : sa violence plaît à notre amour-propre, qui forme aussitôt un désir de causer les mêmes effets, que l’on voit si bien représentés ; et l’on se fait en même temps une conscience[56] fondée sur l’honnêteté des sentiments qu’on y voit, qui ôtent la crainte des âmes pures, qui s’imaginent que ce n’est pas blesser la pureté, d’aimer d’un amour qui leur semble si sage.
+Ainsi l’on s’en va de la comédie le cœur si rempli de toutes les beautés et de toutes les douceurs de l’amour, et l’âme et l’esprit si persuadés de son innocence, qu’on est tout préparé à recevoir ses premières impressions, ou plutôt à chercher l’occasion de les faire naître dans le cœur de quelqu’un, pour recevoir les mêmes plaisirs et les mêmes sacrifices que l’on a vus si bien dépeints dans la comédie.
+
+ 123]﻿12[57]
+Scaramouche[58], qui ne pense qu’à une chose. 
+@@PAGE 26@@
+
+Le docteur, qui parle un quart d’heure après avoir tout dit, tant il est plein de désir de dire.
+
+ *441]﻿13[59]
+On aime à voir l’erreur, la passion de Cléobuline, parce qu’elle ne la connaît pas ; elle déplairait, si elle n’était trompée[60].
+
+ 420]﻿14[61]
+Quand un discours naturel[62] peint une passion ou un effet, on trouve dans soi-même la vérité de ce qu’on entend, laquelle on ne savait pas qu’elle y fût, en sorte qu’on est porté à aimer celui qui nous le fait sentir ; car il ne nous a pas fait montre de son 
+@@PAGE 27@@
+bien, mais du nôtre ; et ainsi ce bienfait nous le rend aimable, outre que cette communauté d’intelligence que nous avons avec lui incline nécessairement le cœur à l’aimer.
+
+ 130]﻿15[63]
+Éloquence qui persuade par douceur, non par empire[64], en tyran, non en roi[65].
+
+ 
+@@PAGE 28@@
+ 
+@@PAGE 29@@
+
+ 439]﻿17[66]
+Les rivières sont des chemins qui marchent et qui portent où l’on veut aller[67].
+
+ *443]﻿18[68]
+Lorsqu’on ne sait pas la vérité d’une chose, il est
+ 
+@@PAGE 30@@
+bon qu’il y ait une erreur commune qui fixe l’esprit des hommes, comme, par exemple la lune, à qui on attribue le changement des saisons, le progrès des maladies, etc. ; car la maladie principale de l’homme est la curiosité inquiète des choses qu’il ne peut savoir ; et il ne lui est pas si mauvais d’être dans l’erreur, que dans cette curiosité inutile.
+[69] La manière d’écrire d’Épictète, de Montaigne et de Salomon de Tultie, est la plus d’usage, qui s’insinue le mieux, qui demeure[70] [le] plus dans la mémoire, et qui se fait le plus citer, parce qu’elle est toute composée de pensées nées sur les entretiens ordinaires de la vie ; comme, quand on parlera de la commune erreur qui est parmi le monde que la lune est cause de tout, on ne manquera jamais de dire que Salomon de Tultie dit que, lorsqu’on ne sait pas la vérité d’une chose, il est bon qu’il y ait une erreur commune, etc., qui est la pensée de l’autre côté[71].
+
+ 
+@@PAGE 31@@
+
+ Éd. 1678, Ch. xxxi]﻿19[72]
+La dernière chose qu’on trouve en faisant un ouvrage, est de savoir celle qu’il faut mettre la première[73].
+
+ 433]﻿20[74]
+Ordre[75]. — Pourquoi prendrai-je plutôt à diviser ma morale en quatre qu’en six ? pourquoi établirai je plutôt la vertu en quatre, en deux, en un ? pourquoi[76] en abstine et sustine[77] plutôt qu’en suivre
+ 
+@@PAGE 32@@
+nature[78], ou[79] faire ses affaires particulières sans injustice, comme Platon[80], ou autre chose ? — Mais voilà, direz-vous, tout renfermé, en un mot. — Oui, mais cela est inutile, si on ne l’explique ; et quand on vient à l’expliquer[81], dès qu’on ouvre ce précepte qui contient tous les autres, ils en sortent en la première confusion que vous vouliez éviter[82]. Ainsi,
+ 
+@@PAGE 33@@
+quand[83] ils sont tous renfermés en un, ils y sont cachés et inutiles, comme en un coffre, et ne paraissent jamais qu’en leur confusion naturelle. La nature les a tous établis sans renfermer l’un en l’autre[84].
+
+ 427]﻿21[85]
+La nature a mis toutes ses vérités chacune en soi-même ; notre art les renferme les unes dans les autres, mais cela n’est pas naturel ; chacune tient sa place.
+
+ 431]﻿22[86]
+Qu’on ne dise pas que je n’ai rien dit de nouveau[87] : la disposition des matières est nouvelle ; quand on joue à la paume, c’est une même balle dont joue l’un et l’autre, mais l’un la place mieux[88].
+ 
+@@PAGE 34@@
+
+J’aimerais autant qu’on me dît que je me suis servi des mots anciens. Et comme si les mêmes pensées ne formaient pas un autre corps de discours, par une[89] disposition différente, aussi bien que les mêmes mots forment d’autres pensées par leur différente disposition !
+
+ 225]﻿23[90]
+Les mots diversement rangés font un divers sens, et les sens diversement rangés font différents effets[91].
+
+ 
+@@PAGE 35@@
+
+ 429]﻿24[92]
+Langage. — Il ne faut point détourner l’esprit ailleurs, sinon pour le délasser, mais dans le temps où cela est à propos, le délasser quand il le faut, et non autrement ; car qui délasse hors de propos, il lasse ; et qui lasse hors de propos délasse, car on quitte tout là ; tant la malice de la concupiscence[93] se plaît à faire tout le contraire de ce qu’on[94] veut obtenir de nous sans nous donner du plaisir qui est la monnaie pour laquelle nous donnons tout ce qu’on veut[95].
+
+ 
+@@PAGE 36@@
+
+ 402]﻿25[96]
+Éloquence. — Il faut de l’agréable et du réel ; mais il faut que cet agréable soit[97] lui-même pris du vrai[98].
+
+ 142]﻿26[99]
+L’éloquence est une peinture de la pensée[100] ; et ainsi, ceux qui, après avoir peint, ajoutent encore, font un tableau au lieu d’un portrait[101].
+
+ 
+@@PAGE 37@@
+
+ 127]﻿27[102]
+[103] Miscellan. Langage. — Ceux qui font les antithèses en forçant les mots font comme ceux qui font de fausses fenêtres pour la symétrie : leur règle n’est pas de parler juste, mais de faire des figures justes[104].
+
+ 125]﻿28[105]
+Symétrie, en ce qu’on voit d’une vue, fondée sur
+ 
+@@PAGE 38@@
+ce qu’il n’y a pas de raison de faire autrement[106], et fondée aussi sur la figure de l’homme, d’où il arrive qu’on ne veut la symétrie qu’en largeur, non en hauteur ni profondeur[107].
+
+ 427]﻿29[108]
+[109] Quand on voit le style naturel, on est tout étonné et ravi, car on s’attendait de voir un auteur, et on trouve un homme. Au lieu[110] que ceux qui ont le goût bon et qui en voyant un livre croient trouver un homme, sont tout surpris de trouver un auteur : Plus poetice quam humane locutus es[111]. Ceux-là honorent 
+@@PAGE 39@@
+bien la nature, qui lui apprennent qu’elle peut parler de tout, et même de théologie[112].
+
+ 12]﻿30[113]
+[Qu’on voie les discours de la 2e, 4e et 5e du Janséniste ; cela est haut et sérieux[114].
+Je hais également le bouffon[115] et l’enflé] : on ne ferait son ami de l’un ni de l’autre.
+On ne consulte que l’oreille[116], parce qu’on manque 
+@@PAGE 40@@
+de cœur[117] : la règle est l’honnêteté. Poète et non honnête homme[118].
+[Après ma 8e, je croyais avoir assez répondu[119].]
+Beauté d’omission, de jugement.
+
+ 439]﻿31[120]
+Toutes les fausses beautés que nous blâmons en Cicéron ont des admirateurs, et en grand nombre[121].
+
+ 
+@@PAGE 41@@
+
+ *129]﻿32[122]
+Il y a un certain modèle d’agrément et de beauté qui consiste en un certain rapport entre notre nature, faible ou forte, telle qu’elle est, et la chose qui nous plaît.
+Tout ce qui est formé sur ce modèle nous agrée : soit maison, chanson, discours, vers, prose, femme, oiseaux, rivières, arbres, chambres, habits, etc. Tout ce qui n’est point fait sur ce modèle déplaît à ceux qui ont le goût bon[123].
+Et, comme il y a un rapport parfait entre une chanson et une maison qui sont faites sur ce bon modèle, parce qu’elles ressemblent à ce modèle unique quoique chacune selon son genre, il y a de même un rapport parfait entre les choses faites sur le mauvais modèle. Ce n’est pas que le mauvais modèle soit unique, car il y en a une infinité[124] ; mais chaque mauvais sonnet, par exemple, sur quelque faux modèle
+ 
+@@PAGE 42@@
+qu’il soit fait, ressemble parfaitement à une femme vêtue sur ce modèle.
+Rien ne fait mieux entendre combien un faux sonnet est ridicule que d’en considérer la nature et le modèle, et de s’imaginer ensuite une femme ou une maison faite sur ce modèle-là[125].
+
+ *129]﻿33[126]
+Beauté[127] poétique. — Comme on dit beauté[128] poétique, on devrait aussi dire beauté géométrique et beauté médicinale ; mais on ne le dit pas : et la raison en est qu’on sait bien quel est l’objet de la géométrie[129], et qu’il consiste en preuves, et quel est l’objet de la médecine, et qu’il consiste en la guérison ; mais on ne sait pas[130] en quoi consiste l’agrément, qui est l’objet de la poésie. On ne sait ce que c’est que ce modèle naturel[131] qu’il faut imiter ; et, à faute de cette 
+@@PAGE 43@@
+connaissance, on a inventé de certains termes bizarres : « siècle d’or, merveille de nos jours, fatal », etc. ; et on appelle ce jargon beauté poétique[132].
+Mais qui s’imaginera une femme sur ce modèle-là, qui consiste à dire de petites choses avec de grands mots, verra une jolie damoiselle toute pleine de miroirs et de chaînes[133], dont il rira, parce qu’on sait mieux en quoi consiste l’agrément d’une femme que l’agrément des vers. Mais ceux qui ne s’y connaîtraient pas l’admireraient en cet équipage ; et il y a bien des villages où on la prendrait pour la reine ; et c’est pourquoi nous appelons les sonnets faits sur ce modèle-là les reines de village[134].
+
+ 
+@@PAGE 44@@
+
+ 129]﻿34[135]
+On ne passe point dans le monde pour se connaître en vers si l’on n’a mis l’enseigne de poète, de mathématicien, etc.[136]. Mais les gens universels ne veulent point d’enseigne, et ne mettent guère de différence entre le métier de poète et celui de brodeur.
+Les gens universels ne sont appelés ni poètes, ni géomètres, etc. ; mais ils sont tout cela, et juges de tous ceux-là. On ne les devine point. Ils parleront de ce qu’on parlait quand ils sont entrés. On ne s’aperçoit point en eux d’une qualité plutôt que d’une autre, hors de la nécessité de la mettre en usage ; mais alors on s’en souvient, car il est également de ce caractère qu’on ne dise point d’eux qu’ils parlent bien, quand il n’est pas question du langage, et qu’on dise d’eux qu’ils parlent bien, quand il en est question.
+ 
+@@PAGE 45@@
+
+C’est donc une fausse louange qu’on donne à un homme quand on dit de lui, lorsqu’il entre, qu’il est fort habile en poésie ; et c’est une mauvaise marque quand on n’a pas recours à un homme quand il s’agit de juger de quelques vers[137].
+
+ *440]﻿35[138]
+Il faut qu’on n’en puisse [dire][139], ni : il est mathématicien, ni prédicateur, ni éloquent, mais il est honnête homme[140] ; cette qualité universelle me 
+@@PAGE 46@@
+plaît seule[141]. Quand en voyant un homme on se souvient de son livre, c’est mauvais signe ; je voudrais qu’on ne s’aperçût d’aucune qualité que par la rencontre et l’occasion d’en user — Ne quid nimis — de peur qu’une qualité ne l’emporte, et ne fasse baptiser ; qu’on ne songe point qu’il parle bien, sinon quand il s’agit de bien parler ; mais qu’on y songe alors[142].
+
+ 11]﻿36[143]
+L’homme est plein de besoins : il n’aime que ceux qui peuvent les remplir tous. C’est un bon mathématicien, dira-t-on[144]. — Mais je n’ai que faire de mathématiques : il me prendrait pour une proposition. — C’est un bon guerrier. — Il me prendrait pour une place assiégée. Il faut donc un honnête homme qui puisse s’accommoder à tous mes besoins généralement.
+
+ 
+@@PAGE 47@@
+
+ 49]﻿37[145]
+[Peu de tout[146]. — Puisqu’on ne peut être universel et savoir tout ce qui se peut savoir sur tout, il faut savoir peu de tout. Car il est bien plus beau de savoir quelque chose de tout que de savoir tout d’une chose ; cette universalité est la plus belle. Si on pouvait avoir les deux, encore mieux, mais s’il faut choisir, il faut choisir celle-là, et le monde le sent et le fait, car le monde est un bon juge souvent[147].]
+
+ 412]﻿38[148]
+Poète et non[149] honnête homme.
+
+ 
+@@PAGE 48@@
+
+ *273]﻿39[150]
+Si le foudre[151] tombait sur les lieux bas, etc., les poètes et ceux qui ne savent raisonner que sur les choses de cette nature, manqueraient de preuves.
+
+ 134]﻿40[152]
+Les exemples qu’on prend pour prouver d’autres choses, si on voulait prouver les exemples, on prendrait les autres choses pour en être les exemples ; car, comme on croit toujours que la difficulté est à
+ 
+@@PAGE 49@@
+ce qu’on veut prouver, on trouve les exemples plus clairs et aidant à le montrer.
+Ainsi[153], quand on veut montrer une chose générale, il faut en donner la règle particulière d’un cas ; mais si on veut montrer un cas particulier, il faudra commencer par la règle [générale][154]. Car on trouve toujours obscure la chose qu’on veut prouver, et claire celle qu’on emploie à la preuve ; car, quand on propose une chose à prouver, d’abord on se remplit de cette imagination qu’elle est donc obscure, et, au contraire, que celle qui la doit prouver est claire, et ainsi on l’entend aisément.
+
+ 163]﻿41[155]
+Épigrammes de Martial. — L’homme aime la malignité ; mais ce n’est pas contre les borgnes ou les malheureux, mais contre les heureux superbes. On se trompe autrement.
+Car la concupiscence est la source de tous nos mouvements, et l’humanité, etc.[156]. 
+@@PAGE 50@@
+
+Il faut plaire à ceux qui ont les sentiments humains et tendres.
+Celle des deux borgnes ne vaut rien, car elle ne les console pas, et ne fait que donner une pointe à la gloire de l’auteur[157]. Tout ce qui n’est que pour l’auteur ne vaut rien. Ambitiosa recidet ornamenta[158].
+
+ *441]﻿42[159]
+Prince à un roi plaît, pource qu’il diminue sa qualité[160].
+
+ 
+@@PAGE 51@@
+
+ Éd. Bossut, supplément 2]﻿43[161]
+Certains auteurs, parlant de leurs ouvrages, disent : Mon livre, mon commentaire, mon histoire, etc. — Ils sentent leurs bourgeois qui ont pignon sur rue, et toujours un « chez moi » à la bouche. Ils feraient mieux de dire : Notre livre, notre commentaire, notre histoire, etc. —, vu que d’ordinaire il y a plus en cela du bien d’autrui que du leur[162].
+
+ 423]﻿44[163]
+Voulez-vous qu’on croie du bien de vous ? n’en dites pas[164].
+
+ 
+@@PAGE 52@@
+
+ 110]﻿45[165]
+Les langues sont des chiffres, où non les lettres sont changées en lettres[166], mais les mots en mots ; de sorte qu’une langue inconnue est déchiffrable[167].
+
+ 423]﻿46[168]
+Diseurs de bons mots, mauvais caractère[169].
+
+ 
+@@PAGE 53@@
+
+ 145]﻿47[170]
+Il y en a qui parlent bien et qui[171] n’écrivent pas bien ; c’est que le lieu, l’assistance les échauffe, et tire de leur esprit plus qu’ils n’y trouvent sans cette chaleur[172].
+
+ 109]﻿48[173]
+[174] Quand dans un discours se trouvent des mots répétés, et qu’essayant de les corriger, on les trouve[175] si propres qu’on gâterait le discours, il les
+ 
+@@PAGE 54@@
+faut laisser, c’en est la marque[176] ; et c’est là la part de l’envie, qui est aveugle, et qui ne sait pas que cette répétition n’est pas faute en cet endroit ; car il n’y a point de règle générale.
+
+ 213]﻿49[177]
+Masquer la nature et la déguiser. Plus de roi, de pape, d’évêque, mais auguste monarque ; etc. ; point de Paris, capitale du royaume. Il y a des lieux où il faut appeler Paris, Paris, et d’autres où il la faut appeler capitale du royaume[178].
+
+ 
+@@PAGE 55@@
+
+ 225]﻿50[179]
+Un même sens change[180] selon les paroles qui l’expriment. Les sens[181] reçoivent des paroles leur dignité, au lieu de la leur donner. Il en faut chercher des exemples…
+
+ 215]﻿51[182]
+Pyrrhonien pour opiniâtre.
+
+ 
+@@PAGE 56@@
+
+ 415]﻿52[183]
+Nul ne dit cartésien que ceux qui ne le sont pas[184] ; pédant, qu’un pédant[185] ; provincial, qu’un provincial, et je gagerais[186] que c’est l’imprimeur qui l’a mis au titre des Lettres au Provincial[187].
+
+ 
+@@PAGE 57@@
+
+ 125]﻿53[188]
+Carrosse versé ou renversé, selon l’intention.
+Répandre ou verser, selon l’intention[189]. — Plaidoyer de M. Le Maître[190] sur le cordelier par force.
+
+ *201]﻿10[191]
+Miscell. Façon de parler[192] : Je m’étais voulu appliquer à cela.
+
+ 
+@@PAGE 58@@
+
+ 344]﻿55[193]
+Vertu apéritive d’une clé, attractive d’un croc[194].
+
+ 130]﻿56[195]
+Deviner[196] : La part que je prends à votre déplaisir. — M. le cardinal ne voulait point être deviné[197].
+ 
+@@PAGE 59@@
+
+[198] J’ai l’esprit plein d’inquiétude. — Je suis plein d’inquiétude vaut mieux.
+
+ 134]﻿57[199]
+Je me suis mal trouvé de ces compliments ; Je vous ai bien donné de la peine ; Je crains de vous ennuyer ; Je crains que cela soit trop long. — Ou on entraîne[200], ou on irrite[201].
+
+ 
+@@PAGE 60@@
+
+ 251]﻿58[202]
+Vous avez mauvaise grâce : excusez-moi, s’il vous plaît. — Sans cette excuse, je n’eusse point aperçu qu’il y eût d’injure. Révérence parler, il n’y a rien de mauvais que leur excuse.
+
+ *441]﻿59[203]
+Éteindre le flambeau de la sédition — trop luxuriant[204].
+L’inquiétude de son génie — trop de deux mots hardis[205].
+
+ 
+
+↑ Cf. B., 321 ; C., 401 ; P. R., XXXI, 2 ; Bos., I, x, 2 ; Faug., I, 149 ; Hav., VII, 2 bis ; Mol., II, 144 ; Mich., 639.
+
+↑ Le Discours sur les Passions de l’Amour contient une première esquisse de ce fragment : « Il y a deux sortes d’esprits, l’un géométrique, et l’autre que l’on peut appeler de finesse. Le premier a des vues lentes, dures et inflexibles ; mais le dernier a une souplesse de pensée qu’il applique en même temps aux diverses parties aimables de ce qu’il aime. Des yeux il va jusques au cœur, et par le mouvement du dehors il connaît ce qui se passe au dedans. Quand on a l’un et l’autre esprit tout ensemble, que l’amour donne de plaisir ! Car on possède à la fois la force et la flexibilité de l’esprit, qui est très nécessaire pour l’éloquence de deux personnes. »
+
+↑ Les principes de la géométrie sont énoncés dans des définitions, et le géomètre n’a pas le droit de faire appel à une proposition ou à une propriété qui ne résulte pas d’une définition donnée, à moins qu’il ne s’agisse d’une proposition ou d’une propriété tellement évidente qu’elle est plus claire que toute définition possible. Au début même de la réflexion géométrique, tous les principes sur lesquels s’exerce cette réflexion peuvent être considérés comme distinctement énumérés ; l’omission est à peu près impossible.
+
+↑ [Le bon.]
+
+↑ L’intuition du géomètre est antérieure au raisonnement, et plus claire que lui, parce qu’elle porte sur les objets les plus simples : nombre, espace, lumière. Ici au contraire il s’agit de l’objet complexe et qu’on ne peut pas analyser pour le résoudre en définitions, il s’agit de l’âme humaine : le juge d’instruction et l’historien, le diplomate et le psychologue, plus simplement l’homme qui vit dans le monde, qui veut comprendre les hommes qu’il a devant lui, se faire aimer d’eux ou se faire obéir, découvre à mesure qu’il observe davantage des sentiments plus nombreux avec des nuances plus délicates qui font de chaque individu, à chaque instant de son existence, un tout original, irréductible, perceptible au seul sentiment individuel. On ne peut pas séparer, encore moins énumérer : il faut voir l’unité d’ensemble, et juger en un coup d’œil du rapport de chaque détail à cette unité totale.
+
+↑ Ces deux premiers paragraphes sont d’une main étrangère ; le reste du fragment est écrit par Pascal.
+
+↑ [Mais.]
+
+↑ Inaccoutumés en surcharge.
+
+↑ La suite à la page 406 du manuscrit, avec ce renvoi de Pascal : Tourner. — Au bas, ces mots rayés : [Pour Monsieur Pascal.]
+
+↑ [Comprendre.] — Allusion à Méré qui aimait à discuter les questions mathématiques avec Pascal et à surprendre le géomètre en flagrant délit d’absurdité logique. L’écho de ces discussions nous est parvenu par les lettres de Méré et par quelques passages de Pascal. Il écrit dans les Réflexions sur l’Esprit géométrique : « Je n’ai jamais connu personne qui ait pensé qu’un espace ne puisse être augmenté. Mais j’en ai vu quelques-uns, très habiles d’ailleurs, qui ont assuré qu’un espace pouvait être divisé en deux parties indivisibles, quelque absurdité qu’il s’y rencontre. Je me suis attaché à rechercher en eux quelle pouvait être la cause de cette obscurité, et j’ai trouvé qu’il n’y en avait qu’une principale, qui est qu’ils ne sauraient concevoir un contenu divisible à l’infini : d’où ils concluent qu’il n’y est pas divisible. » Et ailleurs : « Trop de vérité nous étonne : j’en sais qui ne peuvent comprendre que qui de zéro ôte 4 reste zéro. » (Fr. 72.) Voir la dernière note relative à ce fragment, et en particulier le mot de Pascal sur Méré : « il n’est pas géomètre. »
+
+↑ [Selon cela.]
+
+↑ [Démontrer.]
+
+↑ Au moins… degré en surcharge.
+
+↑ Voici comment Méré parle de Pascal, lorsqu’il le rencontre pour la première fois dans le fameux voyage à Poitiers : « Cet homme, qui
+n’avait ni goût ni sentiment, ne laissait pas de se mêler en tout ce que
+nous disions, mais il nous surprenait presque toujours et nous faisait
+souvent rire. » Cf. Collet, Fait inédit de la vie de Pascal (Liberté de Penser, fév. 1848).
+
+↑ [Et en un instant.] — L’art, c’est la technique, le procédé abstrait
+et qui s’apprend. Pascal décrit ici l’activité spontanée de l’esprit qui
+ne se révèle pas directement à la conscience et qui pourtant explique
+la plupart de nos démarches intellectuelles. Sa conception de l’esprit
+s’oppose à celle de Descartes qui faisait consister l’intelligence dans l’application
+réfléchie d’une méthode analogue à la méthode mathématique,
+et elle fait présager la doctrine leibnizienne de l’inconscient. (Cf.
+Ravaisson, Philosophie de PascalPhilosophie de Pascal, Revue des Deux Mondes, 15 mars 1887, pages 405 et 410.)
+
+↑ [Qu’aux grands hommes.]
+
+↑ Il est assez piquant de relever ici deux annotations manuscrites de Sainte-Beuve dans l’édition des Pensées conservée à la Bibliothèque de la Société de l’Histoire du protestantisme ; en face des géomètres, Sainte-Beuve écrit : Arnauld ; en face des esprits fins : Madame de Longueville.
+
+↑ Nicole reprendra ces expressions dans la Préface aux Nouveaux éléments de géométrie, où il fait mention expresse de Pascal : « Plusieurs personnes s’en rebutent [des vérités difficiles] par une certaine paresse, ou plutôt par une délicatesse d’esprit qui leur donne du dégoût de tout ce qui demande quelque effort et quelque sorte de contention » (Œuvres d’Arnauld, Éd. de Lausanne, t. XLII, p. 9).
+
+↑ Jamais en surcharge.
+
+↑ Qui ne sont que géomètres en surcharge.
+
+↑ [Se porter à considérer les choses spéculatives.]
+
+↑ [Et se les rendre familiers.]
+
+↑ Il y a dans ce fragment plus que l’analyse de deux tendances fondamentales dans l’esprit humain, ou de deux familles d’esprits ; il convient d’y voir une autobiographie intellectuelle de Pascal. Dans sa première rencontre avec Méré, il lui apparaît « un grand mathématicien et qui ne savait que cela ». Méré le forma, du moins il lui écrivait sur ce ton : « Il vous reste encore une habitude que vous avez prise en cette science à ne juger de quoi que ce soit que par vos démonstrations qui le plus souvent sont fausses. Ces longs raisonnements tirés de ligne en ligne vous empêchent d’entrer d’abord en des connaissances plus hautes qui ne trompent jamais. Je vous avertis aussi que vous perdez par là un grand avantage dans le monde ; car lorsqu’on a l’esprit vif et les yeux fins, on remarque à la mine et à l’air des personnes qu’on voit quantité de choses qui peuvent beaucoup servir, et si vous demandiez, selon votre coutume, à celui qui sait profiter de ces sortes d’observations, sur quel principe elles sont fondées, peut-être vous dirait-il qu’il n’en sait rien, et que ce ne sont des preuves que pour lui. » Et la distinction des deux sortes d’esprits se retrouve dans les œuvres de Méré : « Pour ce qui est des justesses, j’en trouve de deux sortes, qui font toujours de bons effets. L’une consiste à voir les choses comme elles sont et sans les confondre : pour peu que l’on y manque en parlant, et même en agissant, cela se connaît ; elle dépend de l’esprit et de l’intelligence. L’autre justesse paraît à juger de la bienséance, et à connaître en de certaines mesures jusqu’où l’on doit aller, et quand il se faut arrêter. Celle-ci qui vient principalement du goût, et du sentiment, me semble plus douteuse, et plus difficile. » (Méré, Discours des agréments, t. I, p. 194.)
+Malheureusement, aux yeux de Pascal, Méré ignore la portée véritable de cette distinction, qu’il a peut-être suggérée à Pascal : voyant que l’esprit de finesse est supérieur dans le monde à l’esprit de géométrie, il le transporte hors du monde et jusque dans la géométrie. Il écrit, dans la suite de la lettre que nous venons de citer : « Vous demeurerez toujours dans les erreurs où les fausses démonstrations de la géométrie vous ont jeté, et je ne vous croirai point tout à fait guéri des mathématiques tant que vous soutiendrez que ces petits corps dont nous disputâmes l’autre jour se peuvent diviser jusques à l’infini. Ce que vous m’en écrivez me paraît encore plus éloigné du bon sens que tout ce que vous m’en dites dans notre dispute. Et que prétendez-vous conclure de cette ligue que vous coupez en deux également, de cette ligne chimérique dont vous coupez encore une des moitiés, et toujours de même jusqu’à l’éternité ; mais qui vous a dit que vous pouvez ainsi diviser cette ligne, si ce qui la compose est inégal comme un nombre impair ? Je vous apprends que, dès qu’il entre tant soit peu d’infini dans une question, elle devient inexplicable, parce que l’esprit se trouble et se confond. De sorte qu’on en trouve mieux la vérité par le sentiment naturel que par vos démonstrations. » À quoi Pascal répond par le jugement suivant, extrait d’une lettre à Fermat (29 juillet 1654) : « Je n’ai pas le temps de vous envoyer la démonstration d’une difficulté qui étonnait fort M. de Méré : car il a très bon esprit, mais il n’est pas géomètre ; c’est, comme vous savez, un grand défaut, et même il ne comprend pas qu’une ligne mathématique soit divisible à l’infini, et croit fort bien entendre qu’elle est composée de points en nombre fini, et jamais je n’ai pu l’en tirer ; si vous pouviez le faire, on le rendrait parfait. Il me disait donc qu’il avait trouvé fausseté dans les nombres par cette raison. » Tandis que Pascal joint l’esprit de finesse à l’esprit de géométrie, Méré demeure le type des « fins qui ne sont que fins ».
+
+↑ Cf. B., 317 ; C., 401 ; P. R., XXXI, 2 ; Bos., I, i, 2 ; Faug., I, 152 ; Hav., VII, 2 ; Mol., II, 146 ; Mich., 452.
+
+↑ C’est-à-dire ceux qui ont le sens droit, tournure qui n’est même pas une négligence, le fragment ayant été dicté par Pascal.
+
+↑ [Que tous n’.]
+
+↑ [Principes.]
+
+↑ Cette pensée doit être soigneusement distinguée de la précédente, avec laquelle on a cherché à l’identifier : ici en effet l’esprit géométrique consiste à embrasser un grand nombre de principes tandis que tout à l’heure c’était l’esprit de finesse qui avait le privilège d’être ample et large. Peut-être ces deux pensées ne sont-elles pas de la même époque ; peut-être ne faut-il voir ici qu’une seconde division greffée sur la première distinction : l’esprit de géométrie devient le sens droit, et il y en a diverses sortes, l’une qui déduit rigoureusement les conséquences d’un seul principe, comme on fait en physique, ou encore en algèbre, et l’autre qui est avant tout un esprit de synthèse, qui construit dans l’espace des figures très compliquées, sans en confondre les lignes : à cette dernière Pascal réserverait maintenant la dénomination d’esprit de géométrie. Ajoutons que Pascal, ayant perfectionné la géométrie des indivisibles qui avait pour principe la considération des infiniment petits, avait le droit d’opposer la complexité de la géométrie à la simplicité relative de la physique. Pour lui en effet la physique est une science d’observation : ce sont les expériences qui en sont les seuls et les véritables principes, quitte à en suivre les effets jusqu’à leurs plus lointaines et plus surprenantes conséquences, telles que le paradoxe hydrostatique. Avec Newton et Leibniz, par la découverte du calcul infinitésimal et son application aux problèmes de la mécanique et de la physique, la physique redeviendra aussi subtile et aussi complexe que peut l’être la géométrie. Le commentaire de Ravaisson (Philosophie de PascalPhilosophie de Pascal, Revue des Deux-Mondes, 15 mars 1887, p. 406) correspond plus à ce qu’on eût attendu de Pascal qu’à ce qu’il a dit réellement : « Dans la physique déjà on a affaire à des réalités. Les phénomènes y dépendent d’un grand nombre de principes différents, et de principes difficiles à saisir ; il faut les démêler les uns d’avec les autres, et faire exactement dans les conséquences la part de chacun. Il ne s’agit plus ici de principes qu’on puisse appeler, dit Pascal, gros ou grossiers, et de déductions rigides : il faut, au lieu de l’esprit géométrique, un esprit de finesse. »
+
+↑ Cf. B., 393 ; C., 263 ; Bos., I, x, 33 ; Faug., I, 251 ; Hav., VII, 33 ; Mol., II, 141 ; Mich., 486.
+
+↑ L’expression se retrouve chez Méré dans une phrase dont Pascal eût sans doute souligné la confusion : « Quand elle [l’imagination] s’accoutume à considérer ces objets tout d’une vue. » (De l’Esprit, p. 91.)
+
+↑ Cf. B., 323 ; C., 403 ; Bos., I, x, 34 et 36 ; Faug., I, 151 ; Hav., VII, 34 ; Mol., II, 139 ; Mich., 412.
+
+↑ Il est dans le sens du fragment que la morale sans règles soit celle du jugement et non celle de l’esprit : on est ainsi conduit à rapporter, avec Havet, qui à la morale du jugement. Mais en rapprochant ce fragment du fragment suivant, on entrevoit une autre explication, que M. Cahen a fort heureusement présentée (Société des humanistes français, no 9, séance du 8 janvier 1896) : « règle veut dire non pas prescription » (comme dans le passage de Méré qui est cité dans notre dernière note à ce fragment), « mais norme, principe régulateur, échelle, point de repère », le port qui s’oppose au dérèglement (fr. 382). La difficulté, signalée par M. Cahen lui-même, est que cette interprétation conviendrait bien mieux à règle au singulier qu’au pluriel employé ici par Pascal. À moins d’introduire dans le texte une substitution qui n’est pas autorisée par l’état du manuscrit, il convient donc de s’en tenir à l’interprétation d’Havet qui nous semble d’ailleurs convenir à l’allure générale du fragment.
+
+↑ Cette opposition de l’esprit et du sentiment est conforme au vocabulaire de Méré : « L’esprit fait plus de réflexions que le sentiment, et d’une manière plus pure et plus distincte. » (De l’Esprit, p. 43.)
+
+↑ Est celle en surcharge.
+
+↑ Montaigne : « Un ancien, à qui on reprochoit qu’il faisoit profession de la philosophie, de laquelle pourtant en son iugement il ne tenoit pas grand compte, respondit que « Cela c’estoit vrayement philosopher ». (Apol.Apol.) — L’opposition de l’intuition ou jugement et de la déduction ou esprit, se poursuit ici et se précise : le jugement devient le sentiment qui est la vie et la vérité, tandis que le raisonnement reste dans l’artificiel et dans l’abstrait. Il y a dans l’éloquence autre chose que la rhétorique d’Aristote, dans la morale autre chose que les divisions et les paradoxes des Stoïciens, dans la philosophie autre chose que les syllogismes de la scolastique ou les théorèmes du cartésianisme ; et cette autre chose c’est une intuition profonde et complexe de la réalité, le sentiment, le cœur. (Voir à ce sujet les fragments de la Section IV, en particulier de 274 à 283.) Méré a exprimé dans son Discours de la Conversation une distinction toute voisine : « Il y a deux sortes d’étude, l’une qui ne cherche que l’art et les règles, l’autre qui n’y songe point du tout, et qui n’a pour but que de rencontrer par instinct et sans réflexion, ce qui doit plaire en tous les sujets particuliers. S’il fallait se déclarer pour l’une des deux, ce serait à mon sens pour la dernière, et c’est surtout par ce que l’on fait par expérience ou par sentiment qu’on se connaît à ce qui sied le mieux. Mais l’autre n’est pas à négliger, pourvu qu’on se souvienne toujours que ce qui réussit vaut mieux que les règles » (I, 33). La Rochefoucauld écrit : « Le bon goût vient plus du jugement que de l’esprit (Max. 258Max. 258). — On est quelquefois un sot avec de l’esprit, mais on ne l’est jamais avec du jugement. » (456)(456) — Mais il écrit aussi (97)(97) : « On s’est trompé lorsqu’on a cru que l’esprit et le jugement étaient deux choses différentes : le jugement n’est que la grandeur de la lumière de l’esprit. »
+
+↑ Cf. B., 330 ; C., 281 ; P. R., XXXI, 7 ; Bos., I, x, 5 ; Faug., I, 257 ; Hav., VII, 5 ; Mol., II, 137 ; Mich., 342.
+
+↑ Le manuscrit porte : ont une montre ; mais il est clair que les deux parties de la phrase ne se correspondent plus. Nous suivons la correction proposée par Faugère ; celle de Havet : ceux qui jugent d’un ouvrage par règle ne convient pas tout à fait à la suite du fragment. — Dans une note de la Revue d’histoire littéraire de la France, (année 1898, p. 339) MM. Delatouche et Arnould défendent le texte de Pascal en le rapprochant du fragment précédent : juger sans règles c’est juger par sentiment, et le sentiment équivaudrait à la montre. Mais cette interprétation subtile, qui est bien paradoxale en soi, n’est pas non plus très pascalienne : au fr. 274 Pascal réclame une règle pour le sentiment.
+
+↑ Ceci est un trait particulier à Pascal ; il « portait toujours une montre attachée à son poignet gauche », et il pouvait ainsi la consulter sans que personne sans aperçût. — Cette montre symbolise ici la règle qu’il conviendrait d’appliquer aux ouvrages de l’esprit ; seulement Pascal reconnaît ailleurs que la raison est incapable de fournir une règle de ce genre, et qu’il en faut revenir au sentiment qui lui-même n’a pas de règle. En fait, du reste, la montre elle-même ne mesure qu’un temps idéal, et qui nous est indifférent ; la réalité, c’est la durée, longue avec l’ennui et courte avec le plaisir. Cf. Bergson, Essai sur les données immédiates de la conscienceEssai sur les données immédiates de la conscience, 1889, chap. ii.
+
+↑ Cf. B., 421 ; C., 396 ; P. R., XXXI, 22 ; Bos., I, x, 16 ; Faug., I, 196 ; Hav., VII, 16 ; Mol., II, 150 ; Mich., 136.
+
+↑ Montaigne avait écrit : « Mais comme nostre esprit se fortifie par la communication des esprits vigoreux et réglez, il ne se peult dire combien il perd et s’abastardit par le continuel commerce et fréquen tation que nous avons avecques les esprits bas et maladifs : il n’est contagion qui s’espande comme celle là » (III, 8III, 8). — Voir au fr. 536 l’application que fait Pascal de ce principe à la solitude même du chrétien : « L’homme fait lui seul une conversation intérieure, qu’il importe de bien régler : Corrompunt mores bonos colloquia prava. »
+
+↑ [Et il faut l’avoir déjà f.] sans doute formé.
+
+↑ [Et il faut.]
+
+↑ Cf. B., 317 ; P. R., XXXI, 1 ; Bos., I, x, 1 ; Faug., I, 186 ; Hav., VII, 1 ; Mol., II, 151 ; Mich., 451.
+
+↑ [Mettent.]
+
+↑ Pascal écrit dans le Discours sur les Passions de l’Amour :Discours sur les Passions de l’Amour : « À mesure que l’on a plus d’esprit, l’on trouve plus de beautés originales. » Pascal, on le voit, a étendu la pensée : ce fut sans doute un de ses étonnements et un de ses plaisirs, lorsqu’il s’échappa un moment de ses travaux scientifiques ou de ses méditations religieuses, de distinguer dans le monde la diversité presque infinie des visages ou des caractères, l’originalité radicale de chaque individu. Ce fut pour lui le moment de l’individualisme, de la réaction contre la doctrine scolastique des universaux et contre la généralité des lois scientifiques, où apparaissent dans toute leur lumière la force et l’intérêt de ce moi que le jansénisme rend haïssable. — Comment ne pas rappeler à ce propos que le groupe même dont Pascal faisait partie fournit la plus éclatante des illustrations de cette pensée ? Les solitaires de Port-Royal se confondent pour le vulgaire dans l’uniformité de leur vie et dans la conformité de leur croyance ; la critique psychologique et individualiste d’un Sainte-Beuve rend à chacun une physionomie morale qui lui est propre, et fait de chacun un type inoubliable : « Mon premier soin, en peignant Nicole, sera de bien marquer en quoi sa physionomie est différente de celle de nos autres personnages ; et, en particulier, différente de celle d’Arnauld, dont on la considère ordinairement comme inséparable. Particulariser Nicole est le plus grand service qu’on puisse lui rendre, aujourd’hui qu’on s’est habitué de loin à confondre les écrivains jansénistes qu’on cite encore, dans une triste uniformité de teinte. » (Sainte-Beuve, Port-Royal, liv. V, chap. viiPort-Royal, liv. V, chap. vii, 5e édit. t. IV, p. 411).
+
+↑ Cf. B., 397 ; C., 371 ; Bos., I, x, 37 ; Faug., I, 206 ; Hav., VII, 36 ; Mol., II, 153 ; Mich., 559.
+
+↑ Cf. fr. 866 : « Deux sortes de gens égalent les choses », etc.
+
+↑ Cf. B., 378 ; C., 337 ; P. R., XXIX, 23 ; Bos., I, ix, 29 ; Faug., I, 212 ; Hav., VI, 26 ; Mol., I, 124 ; Mich., 633.
+
+↑ [Voit.]
+
+↑ Le manuscrit porte être trompé, mais une lecture attentive montre que le sens exige s’être trompé ; une lettre a été omise par Pascal et elle doit être rétablie.
+
+↑ Pascal rappelle la doctrine classique suivant laquelle la vérité des données sensibles est évidente : si les données sensibles n’étaient pas exactes, avec quoi pourrait-on les contrôler ? Seulement les sens nous induisent en erreur, parce que nous jugeons par eux non seulement de ce que nous voyons, mais de ce que nous avons pris l’habitude d’associer à ce que nous voyons. Il y a donc dans notre erreur même un fond de vérité, et une part d’illusion ; il est donc possible à la fois et de rassurer notre amour-propre, en constatant que nous avons bien vu certaines choses, et de corriger notre erreur en attirant notre attention sur celles que nous n’avions pas vues.
+
+↑ Cf. B., 390 ; C., 357 ; P. R., XXIX, 26 ; Bos., I, x, 10 ; Faug., I, 173 ; Hav., VII, 10 ; Mol., II, 143 ; Mich., 435.
+
+↑ Cf. C., 369 ; Bos., II, xvii, 75 ; Faug., I, 229 ; Hav., XXIV, 64 ; Mol., II, 53 ; Mich., 956.
+
+↑ Bossut a publié en 1779 ce fragment qu’il a trouvé dans les Copies manuscrites des papiers de Pascal. Il avait déjà été imprimé en 1678 comme étant la quatre-vingt-unième et dernière Maxime de Mme de Sablé ; mais la publication est posthume. Est-ce Mme de Sablé qui avait gardé l’original de la pensée de Pascal ? ou a-t-on pris la copie de la pensée de Mme de Sablé pour un fragment écrit sous la dictée de Pascal ? Victor Cousin, qui a publié ce texte d’après les manuscrits de Conrart (avec d’insignifiantes variantes) s’appuie sur l’autorité de Vallant pour trancher la question en faveur de Mme de Sablé (Madame de Sablé, 1845, p. 83), et il convient aussi de remarquer que les éditeurs de 1670 avaient laissé ce fragment de côté. Pourtant le doute est permis ; ne fût-ce que comme citation, le fragment a sa place parmi les Pensées de Pascal.
+
+↑ La thèse janséniste a été reprise par Nicole, qui écrit en 1665 : « Un faiseur de romans et un poète de théâtre est un empoisonneur public, non des corps, mais des âmes des fidèles, qui se doit regarder comme coupable d’une infinité d’homicides spirituels, qu’il a causés en effet ou qu’il a pu causer par ses écrits pernicieux. Plus il a eu soin de couvrir d’un voile d’honnêteté les passions criminelles qu’il y décrit, plus il les a rendues dangereuses, et capables de surprendre et de corrompre les âmes simples et innocentes. » On sait que cette phrase des Visionnaires, dirigée contre Des Maretz de Saint-Sorlin, valut à Nicole une réponse hautaine de Corneille dans la préface d’Attilapréface d’Attila, et provoqua aussi la Lettre de Racine à l’auteur des Hérésies imaginaires, où l’ancien élève de Port-Royal dut plus d’une fois rappeler à ses maîtres l’auteur des Provinciales. Plus tard lorsque Bossuet condamnera le théâtre dans sa Lettre au Père Caffaro et dans ses Maximes et Réflexions sur la comédie, il enveloppera, lui aussi, dans cette condamnation la peinture de la passion honnête « qui n’en est que plus périlleuse lorsqu’elle paraît plus épurée ». À la veille de sa mort enfin, Arnauld prenant la défense de Boileau contre Perrault cite ce passage d’un livre « imprimé il y a dix ans » et qui est « assez rare » : « Peut-on avoir un peu de zèle pour le salut des âmes qu’on ne déplore le mal que font dans l’esprit d’une infinité de personnes les romans, les comédies et les opéras ? Ce n’est pas qu’on n’ait soin présentement de n’y rien mettre qui soit grossièrement déshonnête ; mais c’est qu’on s’y étudie à faire paraître l’amour comme la chose du monde la plus charmante et la plus douce. Il n’en faut pas davantage pour donner une grande portée à cette malheureuse passion. ». (Lettre du 5 mai 1694).
+
+↑ Conscience au sens de ce passage de Bourdaloue cité par Littré : « On se fait aisément de fausses consciences : on étouffe tous les remords du péché. »
+
+↑ Cf. B., 342 ; C., 296 ; Faug., I, 259 ; Hav., XXV, 74; Mol., I, 47 ; Mich., 317.
+
+↑ Le Scaramouche c’est Tiberio Fiorelli ; il vint à Paris en 1640 et y resta jusqu’au commencement de la Fronde, puis revint en 1653 au Petit-Bourbon (c’est le moment où l’on peut supposer que Pascal le vit) jusqu’en 1659 ; il jouait la comedia dell’arte dont le Docteur est un personnage traditionnel.
+
+↑ Cf. B., 365 ; C., 321 ; Faug., I, 211 ; Hav., XXV, 68 ; Mol., I, 48 ; Mich., 756.
+
+↑ Cléobuline, princesse, puis reine de Corinthe, figure, dit Havet, en divers endroits dans Artamène ou le Grand Cyrus, de Mlle de Scudéri. Mais on trouvera particulièrement l’histoire de sa passion au livre second de la septième partie. Elle est amoureuse d’un de ses sujets, Myrinthe, qui n’est pas même Corinthien d’origine ; mais « elle l’aimait sans penser l’aimer, et elle fut si longtemps dans cette erreur, que cette affection ne fut plus en état d’être surmontée lorsqu’elle s’en aperçut ». Il faut ajouter que Cléobuline passait pour être le portrait de la reine Christine de Suède, et il n’est pas défendu de penser que cette particularité aurait attiré sur son personnage l’attention de Pascal ; lui qui déclare dans les Provinciales n’avoir jamais lu de roman, aurait fait une exception pour celle à qui il écrivit la lettre que l’on sait. (Opuscules et pensées de Pascal, 1897, p. 111.)
+
+↑ Cf. B., 368 ; C., 324 ; P. R., XXXI, 33 ; Bos., I, x, 26 ; Faug., I, 251 ; Hav., VII, 26 ; Mol., II, 133 ; Mich., 680.
+
+↑ « Je gagerais, écrit M. Droz, que ce fragment fait allusion au Discours sur les Passions de l’Amour. » Étude sur le scepticisme de Pascal, p. 348.
+
+↑ Cf. B., 343 ; C., 296 ; Faug., I, 258 ; Hav., XXV, 118 bis ; Mol., II, 132 ; Mich., 334.
+
+↑ Le commentaire de cette pensée est fourni par le passage suivant des Réflexions sur l’Art de persuader : « Personne n’ignore qu’il y a deux entrées par où les opinions sont reçues dans l’âme, qui sont ses deux principales puissances, l’entendement et la volonté. La plus naturelle est celle de l’entendement, car on ne devrait jamais consentir qu’aux vérités démontrées ; mais la plus ordinaire, quoique contre la nature, est celle de la volonté ; car tout ce qu’il y a d’hommes sont presque toujours emportés à croire non pas par la preuve, mais par l’agrément. Cette voie est basse, indigne et étrangère : aussi tout le monde la désavoue. Chacun fait profession de ne croire et même de n’aimer que ce qu’il sait le mériter. » C’est à l’entendement qu’appartient légitimement l’empire de la persuasion, il est le roi ; la volonté l’usurpe par la douceur, et exerce la tyrannie. Cette distinction de roi et de tyran était familière à Pascal. Dans le fragment 310, il en donne une nouvelle application : par delà l’empire de « l’éloquence » et de la « douceur », il y a celui de la force, qui est comme un degré nouveau d’usurpation, et qui est comme une tyrannie vis-à-vis de cette royauté déjà usurpée : « L’empire fondé sur l’opinion et l’imagination règne quelque temps, et cet empire est doux et volontaire ; celui de la force règne toujours. Ainsi l’opinion est comme la reine du monde, mais la force en est le tyran. »
+
+↑ La pensée 16 de notre petite édition in-16, avec laquelle nous conservons la concordance, était un fragment emprunté à l’édition Bossut (Supplément XXVII) et reproduit par les différents éditeurs (Faug., I, 247 ; Hav., XXIV, 87 ; Mol., II, 131 ; Mich., 989). L’abbé Bossut n’en avait pas indiqué l’origine ; nous l’avons retrouvée dans l’Histoire de l’abbaye de Port-Royal par le docteur Besoigne (IIe partie, livre VI ; t. IV, p. 467), Cologne, 1752. L’auteur s’exprime ainsi dans une longue notice consacrée à Pascal : « Il concevait l’éloquence comme un art de dire les choses de telle façon : 1o que ceux à qui l’on parle les puissent entendre sans peine et avec plaisir ; 2o qu’ils s’y sentent intéressés, en sorte que l’amour-propre les porte plus volontiers à y faire réflexion. C’est pourquoi il la faisait consister dans une correspondance qu’on tâche d’établir entre l’esprit et le cœur de ceux à qui l’on parle d’un côté, et de l’autre les pensées et les expressions dont on se sert : ce qui suppose qu’on aura bien étudié le cœur de l’homme pour en savoir tous les ressorts et pour trouver ensuite les justes proportions du discours qu’on veut y assortir. M. Pascal se mettait à la place de ceux qui devaient l’entendre, et il faisait essai sur son propre cœur du tour qu’il donnait à son discours, pour voir si l’un était fait pour l’autre, et s’il pouvait s’assurer que l’auditeur serait comme forcé de se rendre. Il se renfermait donc le plus qu’il pouvait dans le simple naturel ; ce qui était petit, il ne le faisait pas grand, ce qui était grand, il ne le faisait pas petit. Ce n’était pas assez pour lui qu’une chose fût belle : il fallait qu’elle fût propre au sujet, qu’il n’y eût rien de trop, ni rien de manque. Il s’était fait par ce moyen un style naïf, juste et agréable, fort, et naturel ; et ce style lui était si propre, que dès qu’on vit paraître les Provinciales, on l’en jugea auteur, quelque soin qu’il eût pris de le cacher même à ses proches. » — Or il n’y a pas de doute que Bossut n’ait « arrangé » le fragment du supplément d’après la page de Besoigne, en lui donnant une forme impersonnelle : « L’éloquence est un art… il faut se mettre à la place… » Il suffit de considérer dans le même supplément le fragment qui précède : Dans un état établi en République comme Venise et le fragment qui suit : « L’Écriture sainte n’est pas une science de l’esprit. » Tous les trois sont reproduits chez Bossut d’après la rédaction de Besoigne qui paraphrase la Vie écrite par Madame Périer. Pour ce qui concerne le passage sur l’éloquence, le docteur Besoigne avait trouvé la page suivante dans la Vie de Madame Périer. « Il avait une éloquence naturelle qui lui donnait une facilité merveilleuse à dire ce qu’il voulait ; mais il avait ajouté à cela des règles dont on ne s’était pas encore avisé, et dont il se servait si avantageusement, qu’il était maître de son style ; en sorte que non seulement il disait tout ce qu’il voulait, mais il le disait en la manière qu’il voulait, et son discours faisait l’effet qu’il s’était proposé. Et cette manière d’écrire naturelle, naïve et forte en même temps, lui était si propre et si particulière, qu’aussitôt qu’on vit paraître les Lettres au provincial, on vit bien qu’elles étaient de lui, quelque soin qu’il ait toujours pris de le cacher, même à ses proches. » Besoigne a recherché ces règles de style dans les Réflexions sur l’art de Persuader : « Il paraît de là que, quoi que ce soit qu’on veuille persuader, il faut avoir égard à la personne à qui on en veut, dont il faut connaître l’esprit et le cœur, quels principes il accorde, quelles choses il aime ; et ensuite remarquer, dans la chose dont il s’agit, quels rapports elle a avec les principes avoués, ou avec les objets délicieux par les charmes qu’on lui donne. De sorte que l’art de persuader consiste autant en celui d’agréer qu’en celui de convaincre, tant les hommes se gouvernent plus par caprice que par raison ! » Il les résume, et il ajoute un passage qui est une allusion au commentaire de Fénelon dans la Lettre à l’Académie sur le mot d’Isocrate : « Le discours a naturellement vertu de rendre les choses grandes petites et les petites grandes. »
+
+↑ Cf. B., 382 ; C., 341 ; Bos., I, x, 38 ; Faug., I, 206 ; Hav., VII, 37 ; Mol., II, 152.
+
+↑ Havet a retrouvé dans cette réflexion un souvenir de Rabelais. Le chapitre 26chapitre 26 du Ve livre est intitulé : « Comment nous descendîmes en l’isle d’Odes, en laquelle les chemins cheminent… Puys se guindans au chemin opportun, sans aultrement se poiner ou fatiguer, se trouuoyent au lieu destiné ; comme vous voyez aduenir à ceulx qui de Lyon ou Auignon et Arles se mettent en bateau sur le Rhosne… » Pascal a-t-il seulement noté une expression qui l’a frappé ? Cela est possible. Il est également plausible de voir dans cette ligne, avec l’auteur anonyme d’une étude sur Pascal et ses pensées (traduit dans la Revue Britannique, juin 1847), « un aphorisme d’économie politique » que l’on citait en Angleterre sans savoir à qui on l’empruntait. Pour nous il est surtout remarquable que cette image s’adapte exactement à la description qu’il nous donne de l’éloquence. C’est le règne de la « douceur » : nous nous abandonnons et nous glissons à la conclusion voulue par l’orateur, insensiblement, sans qu’il y ait conscience d’un effort pénible ou artificiel, comme si le chemin avait marché pour nous.
+
+↑ Cf. B., 391 ; C., 359 ; P. R., XXXI, 24 ; Bos., I, x, 17 ; Faug., I, 252 ; Hav., VII, 17 et 17 bis ; Mol., II, 147.
+
+↑ Page 444 du manuscrit.
+
+↑ le n’est pas dans le manuscrit, probablement supprimé par le relieur.
+
+↑ Le manuscrit porte la correction : ci-dessus, faite sans doute en vue de l’édition posthume. Pascal avait dicté de l’autre côté, c’est-à-dire sur le recto de la page qui contient au verso le second paragraphe du fragment. La pensée est double. La première réflexion se rattache à ce que Pascal dit de la misère et de l’inquiétude de l’homme. (Sect. II, fr. 127, sqq.) Elle rappelle les fameuses théories d’Épicure pour qui toute explication scientifique est bonne pourvu qu’elle écarte le mythe, avec la crainte religieuse qui en découle ; pour mieux chasser cette inquiétude, un épicurien ne s’interdira pas d’énumérer à propos d’un même fait une série de théories différentes entre elles et incompatibles, mais dont l’accumulation fortifie l’idée essentielle qu’une explication rationnelle est possible.
+La seconde pensée est une remarque de Pascal sur son propre style ; au même rang qu’Épictète et Montaigne, les maîtres de Pascal dans l’art d’écrire ou plutôt (puisqu’Épictète n’a rien écrit) « de conférer », elle place Salomon de Tultie. Qui est ce Salomon de Tultie ? Havet soupçonnait, à la lecture de ce fragment, que ce pouvait être Pascal lui-même. Le pasteur Chavannes a fait voir que Salomon de Tultie était en effet l’anagramme de Louis de Montalte, pseudonyme sous lequel avaient paru les Provinciales ; c’est ce nom qui devait lui servir sans doute pour l’Apologie de la Religion chrétienne. Pascal avait, d’ailleurs, formé de la même manière Amos Dettonville dont il avait fait l’auteur des opuscules scientifiques qu’il publia vers la fin de 1658. (Éd. Lahure, t. III, p. 362 sqq.)
+
+↑ Cf. Bos., I, x, 29 ; Faug., I, 251 ; Hav., VII, 29 ; Mol., II, 133 ; Mich., 985.
+
+↑ Il est peu probable que cette réflexion ait été écrite par Pascal ; c’est un souvenir de conversation, qui aurait été recueilli par Port-Royal.
+
+↑ Cf. B., 373 ; C., 330 ; P. R., alt. XXIX, 32 ; Bos., I, ix, 28 ; Faug., II, 388 ; Hav., VI, 25 ; Mol., II, 63 ; Mich., 722.
+
+↑ Port-Royal imprime ce début : « Les philosophes se croient bien fins d’avoir renfermé leur morale sous certaines divisions. »
+
+↑ En, surcharge.
+
+↑ [Pourquoi.] — Charron loue « le grand philosophe Épictète » d’avoir « très bien signifié » les deux formes de la Sagesse, «  prenant en deux mots toute la philosophie morale, sustine et abstine, soutiens les maux, c’est l’adversité ; abstiens-toi des biens, c’est-à-dire des voluptés et de la prospérité. » (De la Sagesse, II, vii, 4.)
+
+↑ Montaigne avait écrit : « I’ay prins, comme i’ay dict ailleurs, bien simplement et cruement, pour mon regard, ce precepte ancien ; que « Nous ne sçaurions faillir à suyvre nature : » que le souverain precepte, c’est de « Se conformer à elle » (III, xiiIII, xii) et « Nature est un doulx guide… ie gueste partout sa piste : nous l’avons confondue de traces artificielles ; et ce souverain bien academique et peripatetique qui est « vivre selon icelle » devient à cette cause difficile à borner et à expliquer. » (III, 13III, 13.) — Dans le Second Livre de la Sagesse, Charron intitule un paragraphe (le septième du ch. iii) Faut suivre nature dont il fait la vraie et essentielle prudhomie : « Voilà pourquoi la doctrine de tous les sages porte que bien vivre, c’est vivre selon nature, que le souverain bien en ce monde c’est consentir à nature, qu’en suivant nature comme guide et maîtresse, l’on ne faudra jamais. » Et il cite Sénèque dans la Préface de la Sagesse, où il écrit : « Suivre nature, celui-ci a grande étendue, et presque seul suffirait. » 
+
+↑ Ou, surcharge.
+
+↑ Formule empruntée à Montaigne, III, 9III, 9 : « N’y desdire Platon, qui estime la plus heureuse occupation à chascun, faire ses particuliers affaires sans injustice. » Ce qui renvoie à ce passage d’une lettre attribuée à Platon (lettre IXlettre IX à Archytas, 357, sub fine) : « que ce soit le plus agréable dans la vie, de faire ses propres affaires, surtout quand il s’agit d’entreprises comme les tiennes, c’est ce que presque tout le monde reconnaît. »
+
+↑ [La confusion.]
+
+↑ Montaigne avait dans un autre ordre d’application développé une pensée analogue : « Ces iugements universels, que ie veois si ordinaires, ne disent rien ; ce sont gents qui saluent tout un peuple en foule et en troupe : ceux qui en ont vraye cognoissance, le saluent et remarquent nommément et particulierement ; mais c’est une hazardeuse entreprinse : d’où i’ay veu, plus souvent que touts les iours, advenir que les esprits foiblement fondez, voulants faire les ingénieux à remarquer en la lecture de quelque ouvrage le poinct de la beauté, arrestent leur admiration, d’un si mauvais chois, qu’au lieu de nous apprendre l’excellence de l’auteur, ils nous apprennent leur propre ignorance. » (III, viiiIII, viii.)
+
+↑ Quand, en surcharge.
+
+↑ Addition de Port-Royal : « Ainsi toutes ces divisions et ces mots n’ont guères d’autre utilité que d’aider la mémoire et de servir d’adresse pour prouver ce qu’ils renferment. »
+
+↑ Cf. B., 373 ; C., 337 ; Bos., I, ix, 28 ; Faug., II, 388 ; Hav., VI, 25 bis ; Mol., I, 127 ; Mich., 705.
+
+↑ Cf. B., 377 ; C., 336 ; P. R., ult., XXIX, 19 ; Bos., I, x, 9 ; Faug., I, 254 ; Hav., VII, 9 ; Mol., I, 22 ; Mich., 715.
+
+↑ [L’ordre est.]
+
+↑ Pascal a lui-même donné le commentaire de ce fragment dans ses Réflexions sur l’Art de Persuader : « Je voudrais demander à des personnes équitables si ce principe : La matière est dans une incapacité naturelle invincible de penser, et celui-ci : Je pense, donc je suis, sont en effet les mêmes dans l’esprit de Descartes et dans l’esprit de saint Augustin qui a dit la même chose douze cents ans auparavant… Tel dira une chose de soi-même sans en comprendre l’excellence, où un autre comprendra une suite merveilleuse de conséquences qui nous font dire hardiment que ce n’est plus le même mot, et qu’il ne le doit non plus à celui d’où il l’a appris, qu’un arbre admirable n’appartiendra pas à celui qui en aurait jeté la semence, sans y penser et sans la connaître, dans une terre abondante qui en aurait profité de la sorte par sa propre fertilité. Les mêmes pensées poussent quelquefois tout autrement dans un autre que dans leur auteur : infertiles dans leur champ naturel, abondantes étant transplantées. » — Montaigne avait déjà dit : « Qu’on ne s’attende pas aux matières, mais à la façon que i’y donne : qu’on veoye, en ce que i’emprunte, si i’ay sceu choisir de quoy rehaulser ou secourir proprement l’invention, qui vient tousiours de moy ; car ie foys dire aux aultres, non à ma teste, mais à ma suite. » (II, 10II, 10.)
+
+↑ [Autre.]
+
+↑ Cf. B., 406 ; C., 382 ; Faug., I, 254 ; Hav., XXV, 128 ; Mol., I, 197 ; Mich., 472.
+
+↑ « Ceux qui ont l’esprit de discernement savent combien il y a de différence entre deux mots semblables, selon les lieux et les circonstances qui les accompagnent. » (De l’Art de persuader). — La langue française fournit une série d’exemples familiers à l’appui de ces observations : telle la différence entre grand homme et homme grand, galant homme et homme galant, etc. D’autre part des idées comme celles d’originalité, de simplicité, de malice, donnent lieu à des interprétations toutes différentes suivant le tour de la phrase : C’est un artiste original ou ce n’est qu’un original, etc. Cf. fr. 50.
+
+↑ Cf. B., 380 ; C., 340 ; P. R., XXXI, 36 ; Bos., I, x, 30 ; Faug., I, 249 ; Hav., VII, 30 ; Mol., II, 133 ; Mich., 710.
+
+↑ La malice de la concupiscence est expliquée par Pascal lui même : « Dieu avait établi cet ordre surnaturel [d’aimer avant de connaître et de n’entrer dans la vérité que par la charité] et tout contraire à l’ordre qui devait être naturel aux hommes dans les choses naturelles. Ils ont néanmoins corrompu cet ordre en faisant des choses profanes ce qu’ils devaient faire des choses saintes, parce qu’en effet nous ne croyons presque que ce qui nous plaît. » Réflexions sur l’Art de persuader.
+
+↑ [Nous demande.]
+
+↑ Souvenir d’Épictète. « Lors donc qu’il y a une monnaie qui convient à l’un, et une autre qui convient à un autre, quiconque leur présente cette monnaie-là obtient d’eux ce qu’ils vendent. Un proconsul voleur est venu dans la province ; quelle monnaie lui faut-il ? de l’argent ; montre-lui-en et emporte en échange ce que tu veux », etc. Diss., III, iii, 11.
+
+↑ Cf. B., 370 ; C., 327 ; P. R., XXXI, 34 ; Bos., I, x, 27 ; Faug., I, 247 ; Hav., VII, 27 ; Mol., II, 132 ; Mich., 636.
+
+↑ [Aussi réel.]
+
+↑ 2. C’est encore ce qu’explique Pascal dans l’Art de persuader. Il y a deux portes par où pénètrent « les qualités des choses que nous devons persuader », l’entendement qui aperçoit les conséquences nécessaires, la volonté qui se porte vers les objets de notre satisfaction. Or « celles qui ont cette liaison tout ensemble, et avec les vérités avouées, et avec les désirs du cœur, sont si sûres de leur effet, qu’il n’y a rien qui le soit davantage dans la nature ». Cf. Méré : « La vérité quand elle parle est toujours éloquente. » (De l’Esprit, p. 64. — Fontenelle dira l’inverse et il définit ainsi la manière : « Selon moi, il n’y a pas jusqu’aux vérités à qui l’agrément ne soit nécessaire » (Entretiens sur la pluralité des mondes premier soirpremier soir).
+
+↑ Cf. B., 342 ; C., 295 ; Bos., suppl. 27 ; Faug., I, 247 ; Hav., XXIV, 87 bis ; Mol., II, 132 ; Mich., 353.
+
+↑ « Cette peinture est conduicte, non tant par dextérité de la main, comme pour avoir l’obiect plus visvement empreinct en l’ame. Gallus parle simplement, parce qu’il conceoit simplement. » (Mont. III, 5III, 5.)
+
+↑ Havet a rapproché de ce fragment un passage du Discours de la Conversation de Méré : « On compare souvent l’éloquence à la peinture ; et je crois que la plupart des choses qui se disent dans le monde sont comme autant de petits portraits, qu’on regarde à part et sans rapport, et qui n’ont rien à se demander. On n’a pas le temps de faire de ces grands tableaux où la principale beauté se montre en cela que toutes les lignes qu’on y remarque se trouvent dans une juste proportion. » (P. 22.) Cf. Discours de l’Éloquence et de l’Entretien, p. 65. Si Pascal se sert des mêmes mots, c’est pour une pensée toute différente. Le tableau n’est plus un ensemble, par opposition au portrait détaché ; le tableau désigne la scène arrangée en vue de l’effet extérieur, l’œuvre artificielle et d’imagination, par opposition au portrait qui essaie d’exprimer la nature interne du modèle : on dirait qu’on a de part et d’autre le souvenir d’une même conversation, mais qui a germé différemment dans l’esprit des interlocuteurs. — Pascal retrouve ainsi ce que disait Montaigne : « De vray, toute cette belle peinture s’efface par le lustre d’une vérité simple et naïve. » (I, 25.)(I, 25.)
+
+↑ Cf. B., 336 ; C., 288 ; P. R., XXXI, 30 ; Bos., I, x, 22 ; Faug., I, 249 ; Hav., VII, 22 ; Mol., II, 135 ; Mich., 326.
+
+↑ En tête quelques mots rayés : [Ainsi… toujours vains.]
+
+↑ Pascal se souvient ici du Père Noël et de l’antithèse qui formait le titre de son écrit contre lui : Le Plein du Vide. Dans la lettrelettre de M. Pascal le père au P. Noël, cette antithèse est longuement examinée et elle est condamnée de par les règles propres à l’antithèse. Dans la lettre qu’il adresse à M. le Pailleur, Pascal lui-même parle « de ces antithèses opposées avec tant de justesse qu’il est aisé de voir qu’il s’est bien plus étudié à rendre ses termes contraires les uns aux autres, que conformes à la raison et à la vérité ».
+
+↑ Cf. B., 342 ; C., 295 ; Faug., I, 260 ; Hav., XXV, 76 ; Mol., II, 136 ; Mich., 320.
+
+↑ C’est sous cette forme négative que le principe de symétrie s’introduit dans la science et que Pascal l’invoque, comme avait fait Archimède, pour fonder la notion d’équilibre : « Toutes choses doivent être en repos, parce qu’il n’y a pas plus de raison, pourquoi l’une cède que l’autre. » Traité de l’équilibre des liqueurs, ch. ii. Cf. Couturat, la Logique de Leibniz, 1901, p. 227.
+
+↑ Il y a là un essai intéressant d’explication psychologique. C’est pour l’œil, et dans les limites de notre horizon visuel, que nous recherchons la symétrie, et nous la voulons surtout en largeur parce que c’est le sens où les hommes eux-mêmes sont symétriques.
+
+↑ Cf. B., 371 ; C., 328 ; P. R., XXXI, 35 ; Bos., I, x, 28 ; Faug., I, 249 ; Hav., VII, 28 ; Mol., II, 134 ; Mich., 701.
+
+↑ Les Copies ajoutent le titre Style.
+
+↑ [qu’autrement.]
+
+↑ « Tu as parlé en poète plutôt qu’en homme » (Pétrone, 90). Cf. Discours de la Conversation, p. 67 : « Je disais à quelqu’un fort savant qu’il parlait en auteur. — Eh quoi, me répondit cet homme, ne le suis-je pas ? — Vous ne l’êtes que trop, répondis-je en riant, et vous feriez beaucoup mieux de parler en galant homme. » Et Sainte-Beuve, dans ses Portraits littéraires, cite une réflexion de Méré sur Virgile qui « écrivait plus en poète qu’en galant homme ».
+
+↑ Mont., III, vIII, v : « Si i’estois du mestier, ie naturaliserois l’art, autant comme ils artialisent la nature. » Cette thèse avait déjà été appliquée à la théologie par Balzac dans le Socrate chrétien : « Ce n’est pas assez de savoir la théologie pour écrire de la théologie. » Discours XDiscours X, cf. passim. Il restait à mettre la théorie en pratique, et c’est ce qu’avait fait l’auteur des Provinciales.
+
+↑ Cf. B., 354 ; C., 310 ; Faug., I, 261 ; Hav., XXIV, 94 et XXV, 133 ; Mol., II, 115 ; Mich., 23.
+
+↑ Ce fragment est fait de notes, destinées vraisemblablement à la onzième Provinciale. Pascal devait s’y défendre d’avoir tourné les choses saintes en raillerie : il invoque les passages de ses premières Provinciales où tout d’un coup sur le fond de comédie se détache l’éloquence grave du Janséniste.
+
+↑ Voir dans la onzième Provinciale la condamnation de « l’esprit de bouffonnerie » que Pascal reproche à ses adversaires — comme ils le reprochaient à lui-même : La Première réponse aux Jansénistes les traite de « petits bouffons » ; le récit du « Secrétaire de Port-Royal » est une « narrative digne d’un farceur pour rendre les Jésuites ridicules auprès des esprits de son calibre par des façons de répondre, niaises et badines, qui sont le plus beau de ses dialogues puérils » (Recueil de 1658, p. 13).
+
+↑ À la fin du Récit de la grande expérience de l’Équilibre des liqueursRécit de la grande expérience de l’Équilibre des liqueurs, Pascal parle des causes imaginaires que les hommes « ont exprimées par des noms spécieux qui remplissent les oreilles et non pas l’esprit. » (Œuvres de Pascal, éd. Lahure, t. IV, p. 146).
+
+↑ Cf. fragment 196 : « Les gens manquent de cœur ; on n’en ferait pas son ami. »
+
+↑ « Comme s’il n’était défendu d’être blasphémateur et impie qu’en prose. » XIe Provinc. — Cf. fr. 38, la note et celle du fragment précédent.
+
+↑ Note contemporaine de la onzième Provinciale. Pascal reprend en effet dans la douzième, pour réfuter les « chicanes » de ses adversaires, les sujets qu’il avait traités dans la sixième, dans la septième, dans la huitième : simonies, usures, restitutions. On retrouve dans la dix-septième Provinciale l’expression : « Ma quinzième lettre y avait assez répondu. »
+
+↑ Cf. B., 384 ; C., 344 ; Bos., I, x, 35 ; Faug., I, 254 ; Hav., VII, 35 ; Mol., II, 133 ; Mich., 739.
+
+↑ Ce nous désigne ici Montaigne (Cf. Essais II, xII, x ; II, xxxiII, xxxi) et plus encore Méré avec qui Pascal s’accordait pour blâmer en Cicéron tout ce qui dépasse la simple et pure nature, tout ce qui n’est que pour la pompe et l’éclat. Ils avaient conscience que la délicatesse de leur goût était en contradiction avec la culture de la « rhétorique » dont les régents de collège, les prédicateurs en chaire et les avocats au Parlement faisaient alors un si étrange abus. Méré écrit pour sa part : « Je remarque aussi que les gens du commun, bien qu’ils soient de la Cour, sont persuadés que la plus grande beauté de l’éloquence consiste en ces fausses parures que les personnes de bon goût ne peuvent souffrir. » (Œuv. Posth., p. 136.) Plus loin il reprochera à Cicéron de « s’expliquer toujours en homme de lettres » et de n’avoir point su « juger partout du juste rapport qui se doit trouver entre la pensée et l’expression » (p. 171) ; il signalera des phrases « qui sentent la fausse éloquence. » (Discours de la vraie Honnêteté, I, p. 26.) L’expression même de fausses beautés se trouve dans une lettre : « Les beautés d’éclat en fait de paroles sont pour l’ordinaire de fausses beautés qui n’ont que la première vue. » (Œuv. Posth., II, 2).
+
+↑ Cf. B., 343 ; C., 296 ; P. R., XXXI, 31 ; Bos., I, x, 24 ; Faug., I, 255 ; Hav., VII, 24 ; Mol., II, 132 ; Mich., 328.
+
+↑ M. Collet a signalé ce passage de Méré dans ses Conversations avec le maréchal de Clérambault. « Il serait à désirer de faire en sorte qu’il eût le goût bon, car si je me veux expliquer, il faut bien que je me serve de ce mot dont tant de gens abusent. » Ailleurs Méré assimile le bon goût à ce que Pascal appelle le sentiment : « Le bon goût se fonde toujours sur des raisons très solides, mais le plus souvent sans raisonner. » (I, 85.)
+
+↑ Cf. fr. 408 : « Le mal est aisé, il y en a une infinité. »
+
+↑ « Quand les dames veulent paraître comme à l’envi dans une grande assemblée, vous savez qu’elles s’ajustent pour plaire plutôt que pour éblouir… Puisque j’en suis venu là, je trouve que l’éloquence qui pense bien et qui s’exprime mal est à peu près comme une belle femme mal ajustée ou dans un habit négligé, et que celle qui se fait peu considérer du côté de l’esprit, mais qui se sert du langage adroitement, représente une femme médiocrement belle, mais qu’on trouve toujours ajustée, ou toujours parée, et ce grand soin ne fait pas qu’on en soit charmé. » (Méré, Conversations, p. 188.)
+
+↑ Cf. B., 344 ; C., 297 ; P. R., XXXI, 32 ; Bos., I, x, 25 ; Faug., I, 256 ; Hav., VII, 25 ; Mol., II, 136 ; Mich., 329.
+
+↑ [Par [langage.]
+
+↑ {Langage.]
+
+↑ [En quoi.]
+
+↑ [Que l’agrément.]
+
+↑ [Auquel il faut.]
+
+↑ « Cicéron a cru et quelques autres avant Cicéron qu’en chaque langue les Poètes avaient une langue à part, séparée et distincte de la vulgaire… Et quand tout le monde serait capable de ce jargon, je crois avoir déjà dit qu’il n’a lieu que dans la licence de la raillerie. » (Balzac, Dissertation à M. Conrart.) Balzac cite à l’appui de ses réflexions des exemples tels que : des raisons aussi fortes que les Armes qui avaient été forgées par Vulcain ; les cyprès du Parnasse et les Aigles de Sion. Pascal a cherché des exemples plus simples, et qui paraissent empruntés à Malherbe.
+
+↑ La pensée de Balzac et de Pascal a été reprise, comme le remarque Sainte-Beuve, par Montesquieu : « Ce sont ici les poètes, c’est-à dire les auteurs dont le métier est de mettre des entraves au bon sens, et d’accabler la raison sous les agréments, comme on ensevelissait autrefois les femmes sous leurs parures et leurs ornements » (Lettres Persanes, 137137).
+
+↑ Balzac avait déjà dit, en parlant des paraphrases familières aux traducteurs des apôtres : « Ne pensez pas leur faire plaisir, de leur prêter si libéralement, et sans qu’ils en aient besoin, vos épithètes et vos métaphores ; de les charger de votre alchimie et de vos diamants de verre, ou si vous voulez que j’en parle plus nettement, de votre bon or et de vos perles orientales. Ces ornements les déshonorent, ces faveurs les désobligent. Vous pensez les parer pour la cour et pour les jours de cérémonie, et vous les cachez comme des mariées de village sous vos affiquets et sous vos bijoux. Vous voulez leur rendre le visage plus agréable, et vous leur enlevez le cœur. » (Socrate chrétien, disc. VIIdisc. VII.) Pascal devait, comme avait commencé de faire Balzac lui-même, appliquer ces principes à démontrer l’authenticité de l’Ecriture sainte. Cf. fr. 797 et suiv.
+
+↑ Cf. B., 344 ; C., 298 ; P. R., XXIX, 14 ; Bos., I, ix, 18 ; Faug., I, 257 ; Hav., VI, 15 ; Mol., I, 120 ; Mich., 330.
+
+↑ Nicole reproduit et commente ce fragment dans le Traité de la charité et de l’amour-propre, chap. vi : L’honnêteté et la charité nous éloignent de l’affectation. D’autre part, comme le remarque Havet, La Bruyère s’est souvenu de ces expressions dans le caractère de Cydias, qui paraît bien être le portrait de Fontenelle : « Ascagne est statuaire… et Cydias, bel esprit, c’est sa profession. Il a une enseigne », etc. (De la Société et de la Conversation, no 75), et dans le caractère d’Eurypyle : « Je nomme Eurypyle, et vous dites : C’est un bel esprit… quelle est son enseigne ? » (Des jugements, n° 20).
+
+↑ « M. Collet a justement rapproché ces fragments de divers passages du chevalier de Méré : « La guerre est le plus beau métier du monde, il en faut demeurer d’accord ; mais, à le bien prendre, un honnête homme n’a point de métier. Quoiqu’il sache parfaitement une chose, et que même il soit obligé d’y passer sa vie, il me semble que sa manière d’agir ni son entretien ne le font point remarquer » (tome I, p. 190). Et ailleurs (tome II, p. 80) : « C’est un malheur aux honnêtes gens d’être pris à leur mine pour des gens de métier, et quand on a cette disgrâce, il s’en faut défaire à quelque prix que ce soit. » Le fond de ces idées se trouve déjà dans Montaigne, particulièrement au chapitre de l’institution des Enfants (I, 25I, 25) : « Or nous qui cherchons icy, au rebours, de former, non un grammairien ou logicien, mais un gentilhomme », etc. Et ailleurs : « Les païsans simples sont honnestes gents, et honnestes gents les philosophes. » (I, 54I, 54) » Note de Havet. — Cf. livre III, ch. ixlivre III, ch. ix : « On dit bien vray, qu’un honneste homme, c’est un homme meslé. » Meslé, pour Montaigne, veut dire qui sait se mêler à tous les mondes, par opposition aux courtisans qui ne savent parler « qu’aux hommes de leur sorte et des choses de la cour ».
+
+↑ Cf. B., 367 ; C., 323 ; Faug., I, 258 ; Hav., VI, 15 ter ; Mol., I, 119 ; Mich., 744.
+
+↑ Le mot n’est pas dans la rédaction écrite sous la dictée de Pascal.
+
+↑ « Ce n’est donc pas un métier que d’être honnête homme. » (Méré, Discours de la vraie Honnêteté, p. 3.)
+
+↑ Mont., II, xviiII, xvii : « Mais les belles ames, ce sont les ames universelles, ouvertes, et justes à tout ; sinon instruites, au moins instruisables. »
+
+↑ À rapprocher ce jugement de Méré : « C’est être savant que d’avoir beaucoup de lecture… Mais de dire des bonnes choses sur tout ce qui se présente et de les dire agréablement…, l’esprit ne peut aller plus loin, et c’est le chef-d’œuvre de l’intelligence. » Discours de la conversation, Œuvres, page 77.
+
+↑ Cf. B., 354 ; C., 309 ; Bos., I, ix, 18 ; Faug., I, 195 ; Hav., VI, 15 bis ; Mol., I, 114 ; Mich., 21.
+
+↑ Dans le Discours de l’Esprit, Méré blâme les princes « de ce qu’au lieu de s’adresser à quelqu’un qui connût en tout le bien et le mal, ils ont recours aux meilleurs mathématiciens, qui ne les sauraient entretenir que de figures et de nombres (p. 59). »
+
+↑ Cf. B., 89 ; C., 115 ; Faug., I, 235 ; Mol., II, 151 ; Mich., 126.
+
+↑ Cf. Montaigne : « Un peu de chasque chose, et rien du tout, à la françoise » (I, 25I, 25).
+
+↑ Le monde est l’ensemble des hommes, pris en général, exception faite des spécialistes, ce qu’on appellerait aujourd’hui le grand public. C’est le jugement du « monde » qu’exprime Clitandre dans les Femmes savantes :
+
+Je consens qu’une femme ait des clartés de tout.
+
+Seulement là où Clitandre, qui est un amateur (et Molière avec lui), voit assez naïvement un minimum de connaissances, Pascal, qui est un savant, est tout près de voir le maximum de science auquel l’homme peut atteindre.
+
+↑ Cf. B., 385 ; C., 347 ; Mol., II, 115 ; Mich., 660.
+
+↑ Michaut lit : Pour ce nom ; la seconde copie donne : porter le nom d’honnête homme. — Ces mots qui se trouvent déjà parmi les réflexions suggérées par la polémique des Provinciales (voir fragment 30 et la note du fr. 29) sont répétés à la page 412 du manuscrit. Pascal comptait sans doute reprendre cette pensée qui se rapproche des vers connus de Boileau :
+
+Que les vers ne soient pas votre éternel emploi :
+Cultivez vos amis, soyez homme de foi :
+C’est peu d’être agréable et charmant dans un livre,
+Il faut savoir encore et converser et vivre.
+Il fau savoir encore et co(Art poétique, IV, 121 sqq.IV, 121 sqq.)
+
+Molière de son côté écrit dans le Misanthrope (I, 11I, 11) :
+
+Et n’allez point quitter, de quoi que l’on vous somme,
+Le nom que dans la cour vous avez d’honnête homme,
+Pour prendre de la main d’un avide imprimeur
+Celui de ridicule et misérable auteur.
+
+↑ Cf. B., 397 ; C., 371 ; P. R., ult., XXXI, 29 ; Bos., I, x, 18 ; Faug., I, 250 ; Hav., VII, 18 ; Mol., II, 316 ; Mich., 558.
+
+↑ Même dans son sens propre, foudre au xviie siècle s’employait encore au masculin. Corneille dit dans PolyeuctePolyeucte :
+
+Ces foudres impuissants qu’en leurs mains vous peignez.
+
+et Bossuet dans le Discours sur l’Histoire universelle (I, 11I, 11) : « Anastase mourut frappé du foudre. »
+
+↑ Cf. B., 328 ; C., 278 ; P. R., XXXI, 4 ; Bos., I, x, 3 ; Faug., I, 173 ; Hav., VII, 3 ; Mol., II, 141 ; Mich., 338.
+
+↑ [On.]
+
+↑ Pascal avait écrit particulière ; il nous semble que la correction s’impose. M. Molinier (t. II, p. 350) conserve règle particulière, en l’entendant comme règle particulière d’un autre cas ; ce qui n’est plus dans le texte, ni, je crois, dans l’esprit de Pascal.
+
+↑ Cf. B., 413 ; C., 389 ; P. R., XXXI, 37 ; Bos., I, ix, 56 ; Faug., I, 253 ; Hav., VI, 53 ; Mol., I, 123 ; Mich., 393.
+
+↑ Havet, se référant à un autre fragment de Pascal, suppose que la phrase avait été achevée ainsi : et l’humanité flatte la concupiscence. Peut-être, en tenant compte de ce qui suit, convient-il d’opposer au contraire humanité à concupiscence : la concupiscence entraîne la malignité, et l’humanité la restreint à ceux qui sont heureux et orgueilleux.
+
+↑ L’allusion à l’épigramme des deux borgnes a été parfaitement élucidée par Havet : « Il me paraît que cette pensée a dû être suggérée à Pascal par l’espèce d’Anthologie latine que MM. de Port-Royal publièrent en 1650, sous le titre de Epigrammaticus delectus. Ce recueil est précédé d’une dissertation en latin (par Nicole) dont un des paragraphes a pour titre : De Epigrammatis malignis. On y condamne la malignité qui s’attaque aux défauts corporels, et à tout ce qui est un malheur plutôt qu’une faute. On reproche cette malignité à Martial, et on cite comme exemples quelques-unes de ses épigrammes, particulièrement contre des borgnes. Mais je n’ai pu trouver dans Martial une épigramme où il soit question de deux borgnes. M. Sainte-Beuve ne l’a pas trouvée non plus (tome III, p. 351). Il me semble, d’ailleurs, que, si Martial avait fait une épigramme sur deux borgnes, il se serait fort peu soucié de les consoler, et qu’on n’aurait pas été tenté de lui demander cela. Je crois donc que le mot celle ne doit pas s’entendre d’une épigramme de Martial, mais simplement d’une épigramme ; et je pense que cette épigramme des deux borgnes pourrait bien être celle-ci, qui est célèbre, et qu’on a citée souvent :
+
+Lumine Acon dextro, capta est Leonilla sinistro,
+﻿Et potis est forma vincere ulerque deos.
+Blande puer, lumen quod habes concede parenti,
+﻿Sic tu cæcus Amor, sic erit illa Venus. »
+
+↑ Citation d’Horace, Épître aux Pisons, 447-448.
+
+↑ Cf. B., 365 ; C., 321 ; Faug., I, 212 ; Hav., XXV, 69 ; Mol., I, 123 ; Mich., 757.
+
+↑ Cette phrase elliptique doit être entendue ainsi : le nom de prince, donné à un roi, plaît au sujet qui le donne ; car il diminue la qualité du souverain. La malignité de l’homme trouve son compte à un langage qui diminue les distances.
+
+↑ Cf.Faug., I, 254 ; Hav., XXIV, 68 ; Mol., II, 151 ; Mich., 987.
+
+↑ Ce fragment ne paraît pas correspondre à un écrit de Pascal ; c’est le souvenir d’une conversation à laquelle Bossut fait allusion à la fin de son Discours sur la Vie et les Ouvrages de Pascal : « Il se permettait volontiers dans la société ces railleries douces et ingénieuses, qui n’offensent point, et qui réveillent la langueur des conversations : elles avaient ordinairement un but moral ; ainsi par exemple il se moquait avec plaisir de ces auteurs qui disent sans cesse : mon livre, etc. » (Œuvres de Pascal, t. I, p. 118). — Mais le tour original du fragment permet du moins d’y voir un écho direct de la parole de Pascal.
+
+↑ Cf. B., 371 ; C., 328 ; Bos., I, ix, 59 ; Faug., I, 204 ; Hav., VI, 56 ; Mol., I, 124 ; Mich., 691.
+
+↑ Cf. Montaigne : « On ne parle jamais de soy, sans perte : les propres condamnations sont toujours accrues, les louanges mescrues. »
+
+↑ Cf. B., 335 ; C., 287 ; P. R., ult., XXXI, 36 ; Bos., I, x, 23 ; Faug., I, 255 ; Hav., VII, 23 ; Mol., II, 34 ; Mich., 289.
+
+↑ Allusion aux systèmes moitié sténographiques, moitié cryptographiques qui avaient été proposés surtout en Angleterre et dont on trouve un essai à la page 20 du manuscrit. Chaque lettre est représentée par un signe conventionnel, barre ou note de musique disposée dans une direction déterminée. Un tel système serait donc, aux yeux de Pascal, indéchiffrable. Cf. Section X, fr. 677 sqq.
+
+↑ a. Il nous semble qu’il y a dans ce fragment un souvenir de l’éducation reçue par Pascal. Au témoignage de Gilberte Périer, son père ne voulut point commencer à lui apprendre le latin qu’il n’eût douze ans, afin qu’il le fît avec plus de facilité : « Pendant cet intervalle il ne le laissait pas inutile, car il l’entretenait de toutes les choses dont il le voyait capable. Il lui faisait voir en général ce que c’était que les langues ; il lui montrait comme on les avait réduites en grammaires sous de certaines règles ; que ces règles avaient encore des exceptions qu’on avait eu soin de remarquer : et qu’ainsi l’on avait trouvé le moyen par là de rendre toutes les langues communicables d’un pays en un autre. Cette idée générale lui débrouillait l’esprit, et lui faisait voir la raison des règles de la grammaire ; de sorte que, quand il vint à l’apprendre, il savait pourquoi il le faisait, et il s’appliquait précisément aux choses à quoi il fallait le plus d’application. »
+
+↑ Cf. B., 371 ; C., 328 ; P. R., XXIX, 17 ; Bos., I, ix, 22 ; Faug., I, 206 ; Hav., VI, 19 ; Mol., I, 124 ; Mich., 686.
+
+↑ On trouve une maxime analogue dans le recueil latin qui est connu sous le nom de Publius Syrus : « Méchante langue est marque de méchant esprit. » — La Bruyère dit dans ses Caractères : « Diseur de bons mots, mauvais caractère : je le dirais, s’il n’avait été dit. Ceux qui nuisent à la réputation ou à la fortune des autres, plutôt que de perdre un bon mot, méritent une peine infamante. Cela n’a pas été dit, et je l’ose dire. » (Chap. de la Cour.)
+
+↑ Cf. B., 335 ; C., 287 ; P. R., XXXI, 8 ; Bos., I, x, 6 ; Faug., I, 248 ; Hav., VII, 6 ; Mol., II, 135 ; Mich., 361.
+
+↑ [Ne parlent.]
+
+↑ Réflexion sur l’Essai de Montaigne : Du parler prompt, ou tardif : « l’occasion, la compaignie, le bransle mesme de ma voix, tire plus de mon esprit, que ie n’y treuve lorsque ie le sonde et employe à part moy. Ainsi les paroles en valent mieux que les escripts… » (I, 10I, 10). Méré discute ce même problème : « D’où vient, reprit le Maréchal, qu’on dit que des gens parlent bien, mais qu’ils ne savent pas écrire ? — On voit souvent, répondit le Chevalier, que de certaines personnes parlent bien en effet, qui ne parlent pourtant bien qu’en apparence. C’est que leur mine éblouit, ou que leur ton de voix surprend. » (Conversations du chevalier de Méré et du maréchal de Clérambault. Œuvres de Méré, tome I, p. 260.)
+
+↑ Cf. B., 325 ; C., 275 ; P. R., XXXI, 29 ; Bos., I, x, 21 ; Faug., I, 250 ; Hav., II, 21 ; Mol., II, 134 ; Mich., 278.
+
+↑ Titre de la Copie : Miscel.
+
+↑ Vinet a fait remarquer que Pascal répète deux fois le mot trouver ; mais comme le mot n’a pas deux fois le même sens, il semble bien que ce ne soit qu’une négligence. — Cette question des « mots répétés » n’a-t-elle pas dû être discutée dans les conversations de Méré et de Pascal ? « Ce grand homme, écrit Méré en parlant de César, était persuadé que la beauté du langage dépend beaucoup plus d’user des meilleurs mots, et des plus nobles façons de parler que de les diversifier, et s’il était content d’une expression, il ne s’en lassait point et ne craignait pas non plus d’en lasser les autres. Cicéron prenait le contre-pied ; car pour sauver les répétitions, il cherchait tous les détours de son latin. » (Œuv. Posth., p. 45.)
+
+↑ C’en est la marque, c’est-à-dire que l’impossibilité de les remplacer sans sacrifier la propriété de l’expression et l’exactitude du discours, est la marque qu’il faut les laisser ; et cette répétition laisse une part à l’envie qui applique la règle générale, sans regarder à la justification de l’exception.
+
+↑ Cf. B., 317 ; C., 401 ; P. R., XXXI, 28 ; Bos., I, x, 20 ; Faug., I, 250 ; Hav., VII, 20 ; Mol., II, 135 ; Mich., 451.
+
+↑ Le meilleur commentaire de cette réflexion se trouve dans une lettre de Miton adressée à Méré qui l’a recueillie dans sa Correspondance : « Je viens d’examiner un auteur qui loue Charles-Quint de ce qu’en cette grande bataille, où il s’agissait d’assujettir l’Allemagne, malgré les douleurs de la goutte, dont il était ce jour-là si cruellement tourmenté, il se fit lier sur son cheval, sans sortir de la bataille qu’il ne l’eût gagnée. Et l’auteur, pensant relever cette action, appelle toujours Charles-Quint ce grand empereur. Mais il me semble qu’il eût été beaucoup mieux de le nommer Charles ; parce que grand empereur le cache sous ce nom et amuse ainsi l’imagination, au lieu que Charles le montre à découvert, et fait voir plus clairement que c’est lui. Et de plus, quand on dit que Charles méprise la douleur et la mort pour l’ambition, on dit de lui de plus grandes choses que si on disait, ce grand empereur ; car il est bien plus grand à Charles, qui est simplement un homme, de mépriser la mort et la douleur, qu’il ne l’est à un grand empereur, dont le métier est de mépriser tout pour la gloire. Sur quoi il me vient dans l’esprit que, si le même auteur eût voulu parler de lui retiré à Saint-Just, après qu’il eut quitté ses royaumes et l’empire, se promenant comme un particulier avec les religieux de l’abbaye, il eût fallu l’appeler ce grand empereur… Je ne sais ce que vous jugerez de ces réflexions ; mais il est vrai qu’en recherchant par cette voie la nature des choses, on pourrait connaître en tout ce qu’il y a de bien et de mal, et se rendre un bon juge et même un excellent ouvrier de la bienséance. » Voltaire dans ses Remarques de 1778 ajoutait ces réflexions : « Ceux qui écrivent en beau français les gazettes pour les propriétaires de fermes ne manquent jamais de dire : « Cette auguste famille entendit vêpres dimanche et le sermon du révérend père N. — Sa Majesté joua aux dés en haute personne. — On fit l’opération de la fistule à son Éminence. »
+
+↑ Cf. B., 407 ; C., 383 ; Bos., I, x, 32 ; Faug., I, 250 ; Hav., VII, 32 ; Mol., I, 197 ; Mich., 478.
+
+↑ [Pour] — les derniers mots de la phrase en surcharge.
+
+↑ [Diversement.] — Réflexion inverse et complémentaire de celle du fr. 23 ; ce n’est plus le mot qui change de sens, c’est le mot qui réagit sur le sens. Parmi les exemples viendrait celui de roi et de tyran que Pascal cite au fr. 310, ou encore de magistrat et de robin, etc.
+
+↑ Cf. B., 464 ; C., 263 ; Faug., I, 260 ; Hav., XXV, 131 ; Mol., II, 136 ; Mich., 662.
+
+↑ Cf. B., 464 ; C., 263 ; Faug., I, 260 ; Hav., XXV, 131 ; Mol., II, 136 ; Mich., 664.
+
+↑ Cartésien que ceux qui ne le sont pas surcharge. Pascal avait écrit d’abord : nul ne dit pédant qu’un pédant, etc. Les Copies, suivies par les éditeurs, donnent courtisan. Notre leçon semble confirmée par ce fait que le fragment immédiatement précédent de l’autographe, écrit sur le même morceau de papier, est relatif à Descartes (Cf. fr. 78).
+
+↑ [Cartésien qu’un qui.] — Montaigne a consacré un Essai au pédantisme (I, 24I, 24). D’autre part dans son chapitre sur Montaigne lui-même, Malebranche a longuement analysé le mot : « Ce terme pédant est fort équivoque ; mais l’usage, ce me semble, et même la raison, veulent qu’on appelle pédants ceux qui pour faire parade de leur fausse science, citent à tort et à travers toutes sortes d’auteurs, qui parlent simplement pour parler et pour se faire admirer des sots qui amassent sans jugement et sans discernement des apophthegmes et des traits d’histoire, pour prouver ou pour faire semblant de prouver des choses qui ne se peuvent prouver que par des raisons. Pédant est opposé à raisonnable, etc. » (Rech. de la Vérité, l. II, p. IIIl. II, p. III et 5.)
+
+↑ Pascal avait d’abord écrit je [crois] ; la correction semble indiquer qu’il ne voulait point paraître connaître le secret des Provinciales.
+
+↑ « Ces lettres, écrit Nicole, ont été appelées Provinciales, parce que l’auteur ayant adressé les premières lettres sans aucun nom à un de ses amis de la campagne, l’imprimeur les publia sous ce titre : Lettre écrite à un provincial par un de ses amis sur le sujet des disputes présentes de la Sorbonne. » Peut-être, ajoute M. Faugère, l’imprimeur s’était-il souvenu d’un écrit déjà publié sous ce titre : Lettre d’un Jurisconsulte à un Provincial de ses amis sur l’usure. Mons, 1598.
+
+↑ Cf. B., 342 ; C., 296 ; Faug., I, 260 ; Hav., XXV, 132 ; Mol., II, 136 ; Mich., 319.
+
+↑ Selon l’intention, c’est-à-dire selon qu’il y a eu ou non intention. Un carrosse a versé, s’il s’agit d’un accident véritable, ou il a été renversé, si on l’a renversé. On répand un liquide par mégarde, on le verse à dessein. Verser marque l’intention au sens actif, l’absence d’intention au sens neutre.
+
+↑ Antoine Le Maistre, petit-fils par sa mère d’Antoine Arnauld, se fit au barreau la plus brillante réputation d’éloquence ; à vingt huit ans il se retira à Port-Royal où il vécut jusqu’en 1658, partageant son temps entre les travaux manuels et les publications pieuses, édifiant par sa piété et son humilité les solitaires qui l’appelaient leur Père. En 1657 parut un recueil de ses Plaidoyers et Harangues, dont le jeune Racine écrit d’Uzès (16 mai 1662) : « Tout le monde a les Plaidoyers de M. le Maistre. » Le VIe est intitulé : Pour un fils mis en religion par force. Havet y signale, à la première page, le mot répandre : « Dieu qui répand des aveuglements et des ténèbres sur les passions illégitimes… » Si nous avons bien interprété la remarque de Pascal, il eût fallu dire verse pour marquer l’intention divine.
+
+↑ Cf. B., 339 ; C., 292 ; Faug., I, 259 ; Hav., XXV, 130 ; Mol., II, 135 ; Mich., 363.
+
+↑ M. Michaut interprète : Je m’étais voulu appliquer à noter les façons de parler, j’y ai renoncé. Nous croyons qu’il est possible de justifier la lecture traditionnelle, qui cite cette façon de parler comme remarquable. Il semble en effet que l’application dépende de la volonté seule, et qu’il y ait contradiction à dire que notre volonté n’a pas réussi à ce qui est précisément le propre de la volonté. Cette contradiction met en relief la faiblesse de notre volonté, la misère de notre nature corrompue.
+
+↑ Cf. B., 471 ; C., 271 ; Faug., I, 259 ; Hav., XXV, 130 bis ; Mol., II, 135 ; Mich., 594.
+
+↑ Quelle est la portée de ces quelques mots, jetés sur le manuscrit entre deux fragments sur la religion ? Pascal signale-t-il parmi les « façons de parler » celles qui donnent au langage le plus de propriété ? ou bien ne fait-il pas allusion aux habitudes scolastiques des médecins qui invoquaient les vertus attractives, les vertus apéritives, se réservant de montrer combien l’explication devient ridicule quand on l’applique à des exemples de mécanique où la science a déjà porté la lumière ?
+
+↑ Cf. B., 343 ; C., 296 ; Faug., I, 258 ; Hav., XXV, 25, 25 bis ; Mol., II, 135 ; Mich., 334.
+
+↑ [Je prie.]
+
+↑ Voici le commentaire de Havet : « Ce fragment a été expliqué par M. Fr. Collet dans l’écrit intitulé, Fait inédit de la vie de Pascal, par le rapprochement d’un passage du chevalier de Méré (Discours de la Conversation, p. 72). « Les choses qui n’ont rien de remarquable ne laissent pas de plaire quand elles sont du monde… Il ne faut pourtant pas qu’elles soient si communes que celle-ci, que tout le monde sait par cœur, la part que je prends à votre déplaisir. J’ai vu parier, en ouvrant une lettre de consolation, que cela s’y trouverait ; et une dame fort triste qui l’avait reçue ne put s’empêcher d’en rire. » Pascal veut donc dire qu’il ne faut pas écrire de ces banalités qu’on peut deviner. » Le rapprochement est ingénieux ; il ne nous fait pas comprendre la réflexion sur M. le cardinal qui ne voulait point être deviné et non plus deviner. Comme le dit La Rochefoucauld (Max. 300Max. 300, 1re édit.) « On aime à deviner les autres, mais l’on n’aime pas à être deviné. » Le cardinal pourrait être Mazarin qui recherchait les gens heureux, et qui avait pour tactique de faire contre mauvaise fortune bon cœur. On pourrait conjecturer aussi qu’il s’agit de Richelieu, et on arriverait à une précision intéressante en rappelant la lettre que Balzac lui adressa en lui envoyant le Prince (t. VIII, 550) ; c’était en 1631 au moment où Richelieu a obtenu l’exil de Marie de Médicis, et Balzac écrit : « Je ne doute point que vous ne pleuriez l’infortune d’une Maîtresse que vous aviez conduite par vos services au dernier degré de félicité, et qu’ayant si longtemps et si efficacement travaillé à la parfaite union de leurs Majestés, ce ne vous soit un sensible déplaisir de voir aujourd’hui vos travaux ruinés et votre ouvrage par terre. Vous voudriez, je m’en assure, être mort à La Rochelle, puisque jusque-là vous avez vécu dans la bienveillance de la reine. » Sur quoi Richelieu dit un jour à Bois-Robert : « Votre ami est un étourdi. Qui lui a dit que je suis mal avec la Reine-Mère ? Je croyais qu’il eût du sens ; mais ce n’est qu’un fat » (Sainte-Beuve, Port-Royal, 5e édit., t. II, p. 52t. II, p. 52).
+
+↑ [Mon.]
+
+↑ Cf. B., 328 ; C., 279 ; Faug., I, 210 ; Hav., VI, 54 ; Mol., II, 152 ; Mich., 339.
+
+↑ « Quand on est le premier à désapprouver quelque chose de soi-même, on trouve assez de complaisance. » (Méré, Disc. de la Conversation, p. 64.)
+
+↑ On entraîne, c’est-à-dire on fait réfléchir à la peine réellement donnée à autrui et on le convainc, ou on irrite par la disproportion du remerciement au service rendu ; dans les deux cas on indispose autrui. Pascal donne ailleurs le développement de cette formule : ou on entraîne l’imagination à ce jugement, ou on l’irrite au contraire (fragment 105, qui dans l’autographe précède immédiatement le 57).
+
+↑ Cf. B., 401 ; C., 376 ; Bos., I, ix, 54 ; Faug., I, 210 ; Hav., VI, 51 ; Mol., II, 152 ; Mich., 529.
+
+↑ Cf. B., 365 ; C., 321 ; Faug., I, 252 ; Hav., XXV, 25 ter ; Mol., II, 135 ; Mich., 753.
+
+↑ Dans le manuscrit, luxuriante a été écrit sous la dictée de Pascal.
+
+↑ Il est curieux de constater que Racine n’a pas reculé devant l’alliance de ces deux mots hardis :
+
+Mon génie étonné tremble devant le sien.
+
+dit Néron en parlant d’Agrippine. Le vers de Racine est très beau, la remarque de Pascal n’en est peut-être pas moins juste.
+

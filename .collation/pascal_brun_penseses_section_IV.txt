@@ -1,0 +1,1167 @@
+# source : https://fr.wikisource.org/wiki/Pens%C3%A9es_%28Pascal%2C_%C3%A9d._Brunschvicg%29/Pens%C3%A9es/Section_IV
+# page Wikisource : Pensées (Pascal, éd. Brunschvicg)/Pensées/Section IV
+# obtenu par scripts/collation.py dump ; les repères @@PAGE n@@ donnent la page imprimée
+# de l'édition transcrite, telle que l'ancre <span class="pagenum" id="n"> la porte.
+
+Blaise PascalPenséesTexte établi par Léon Brunschvicg, Hachette, 1921 (Œuvres de Blaise Pascal, vol. XIII, p. 175-211).◄  Appendice pour le fr. 233Section V  ►Section IVbookPenséesBlaise PascalHachette1921ParisVŒuvres de Blaise Pascal, vol. XIIISection IVŒuvres de Blaise Pascal, XIII.djvuŒuvres de Blaise Pascal, XIII.djvu/15175-211  
+
+@@PAGE 175@@
+
+ SECTION IV
+
+ 
+ *206]﻿242[1]
+Préface de la seconde partie : Parler de ceux qui ont traité de cette matière[2].
+J’admire avec quelle hardiesse ces personnes entreprennent de parler de Dieu[3]. En adressant leurs discours aux impies, leur premier chapitre est de prouver la Divinité par les ouvrages de la nature[4]. 
+@@PAGE 176@@
+Je ne m’étonnerais pas de leur entreprise s’ils adressaient
+leurs discours aux fidèles, car il est certain
+[que ceux][5] qui ont la foi vive dedans le cœur voient incontinent que tout ce qui est n’est autre chose que
+l’ouvrage du Dieu qu’ils adorent. Mais pour ceux
+en qui cette lumière s’est éteinte, et dans lesquels
+on a dessein de la faire revivre, ces personnes destituées
+de foi et de grâce, qui, recherchant de toute
+leur lumière tout ce qu’ils voient dans la nature qui
+les peut mener à cette connaissance, ne trouvent
+qu’obscurité et ténèbres ; dire à ceux-là qu’ils n’ont
+qu’à voir la moindre des choses qui les environnent,
+et qu’ils verront Dieu à découvert, et leur donner,
+pour toute preuve de ce grand et important sujet, le
+cours de la lune et des planètes, et prétendre avoir
+achevé sa preuve[6] avec un tel discours, c’est leur donner sujet de croire que les preuves de notre religion
+sont bien faibles ; et je vois par raison et par expérience
+que rien n’est plus propre à leur en faire naître
+le mépris.
+Ce n’est pas de cette sorte que l’Écriture, qui connaît
+mieux les choses qui sont de Dieu, en parle.
+Elle dit au contraire que Dieu est un Dieu caché ;
+et que, depuis la corruption de la nature, il les a
+ 
+@@PAGE 177@@
+laissés dans un aveuglement dont ils ne peuvent sortir
+que par Jésus-Christ, hors duquel toute communication
+avec Dieu est ôtée : Nemo novit Patrem, nisi Filius, et cui voluerit Filius revelare[7].
+C’est ce que l’Écriture nous marque, quand elle dit
+en tant d’endroits que ceux qui cherchent Dieu le
+trouvent[8]. Ce n’est point de cette lumière qu’on parle, comme le jour en plein midi. On ne dit
+point que ceux qui cherchent le jour en plein midi,
+ou de l’eau dans la mer, en trouveront ; et ainsi il
+faut bien que l’évidence de Dieu ne soit pas telle
+dans la nature ; aussi elle nous dit ailleurs :
+Vere tu es Deus absconditus[9].
+
+ Première copie 254]﻿243[10]
+C’est une chose admirable que jamais auteur canonique
+ne s’est servi de la nature pour prouver
+Dieu. Tous tendent à le faire croire[11]. David, 
+@@PAGE 178@@
+Salomon, etc., jamais n’ont dit : Il n’y a point de vide,
+donc il y a un Dieu[12]. Il fallait qu’ils fussent plus
+habiles que les plus habiles gens qui sont venus
+depuis, qui s’en sont tous servis. Cela est très considérable.2
+
+ 29]﻿244[13]
+Eh quoi ! ne dites-vous pas vous-même que le
+ciel[14] et les oiseaux prouvent Dieu ? — Non. — Et
+votre religion ne le dit-elle pas ? — Non[15]. Car encore
+que cela est[16] vrai en un sens pour quelques
+âmes[17] à qui Dieu donne cette lumière, néanmoins
+cela est faux à l’égard de la plupart.
+
+ 
+@@PAGE 179@@
+
+ 17]﻿245[18]
+Il y a trois moyens de croire : la raison[19], la coutume[20],
+l’inspiration. La religion chrétienne, qui
+seule a la raison, n’admet pas pour ses vrais enfants
+ceux qui croient sans inspiration ; ce n’est pas
+qu’elle exclue la raison et la coutume, au contraire ;
+mais il faut ouvrir son esprit[21] aux preuves, s’y[22] confirmer[23] par la coutume, mais s’offrir par les humiliations aux inspirations, qui seules peuvent
+faire le vrai et salutaire effet : Ne evacuetur crux Christi[24].
+
+ 
+@@PAGE 180@@
+
+ 25]﻿246[25]
+Ordre. — Après la lettre qu’on doit chercher Dieu
+faire la lettre d’ôter les obstacles, qui est le discours
+de la machine[26], de préparer la machine, de chercher
+par raison[27].
+
+ 25]﻿247[28]
+Ordre. — Une lettre[29] d’exhortation à un ami pour
+ 
+@@PAGE 181@@
+le porter à chercher. — Et il répondra : mais à quoi
+me servira de chercher ? rien ne paraît. — Et lui répondre :
+ne désespérez pas. — Et il répondrait qu’il
+serait heureux de trouver quelque lumière, mais
+que, selon cette religion même, quand il croirait
+ainsi, cela ne lui servirait de rien, et qu’ainsi il
+aime autant ne point chercher[30]. — Et à cela lui répondre :
+la machine[31].
+
+ 25]﻿248[32]
+Lettre qui marque l’utilité des preuves par la machine.
+— La foi est différente de la preuve : l’une
+est humaine, l’autre est un don de Dieu.
+Justus ex fide vivit[33] : c’est de cette foi que Dieu lui-même met dans le cœur[34], dont la preuve est souvent 
+@@PAGE 182@@
+l’instrument, fides ex auditu[35] ; mais cette foi est dans le cœur, et fait dire[36] non scio, mais credo[37].
+
+ 265]﻿249[38]
+C’est être superstitieux[39], de mettre son espérance dans les formalités ; mais c’est être superbe, de ne vouloir s’y soumettre.
+
+ 90]﻿250[40]
+Il faut que l’extérieur soit joint à l’intérieur pour
+obtenir[41] de Dieu ; c’est-à-dire que l’on se mette à
+genoux, prie des lèvres, etc., afin que l’homme orgueilleux,
+qui n’a voulu se soumettre à Dieu, soit
+maintenant soumis à la créature[42]. Attendre de cet 
+@@PAGE 183@@
+extérieur le secours est être[43] superstitieux, ne vouloir
+pas le joindre à l’intérieur est être superbe.
+
+ 451]﻿251[44]
+Les autres religions, comme les païennes[45], sont plus populaires[46], car elles sont en extérieur ; mais elles ne sont pas pour les gens habiles. Une religion
+purement intellectuelle[47] serait plus proportionnée
+aux habiles ; mais elle ne servirait pas au peuple. La
+seule religion chrétienne est proportionnée à tous,
+étant mêlée d’extérieur et d’intérieur[48]. Elle élève
+le peuple à l’intérieur, et abaisse les superbes à
+l’extérieur ; et n’est pas parfaite sans les deux[49], car
+ 
+@@PAGE 184@@
+il faut que le peuple entende l’esprit de la lettre, et
+que les habiles soumettent leur esprit à la lettre.
+
+ 195]﻿252[50]
+Car il ne faut pas se méconnaître : nous sommes
+automate[51] autant qu’esprit ; et de là vient que[52] l’instrument
+par lequel la persuasion se fait n’est pas la
+seule[53] démonstration. Combien y a-t-il peu de choses
+démontrées ! Les preuves ne convainquent que
+l’esprit[54] ; la coutume fait nos preuves les plus fortes
+et les plus crues[55] ; elle incline l’automate, qui entraîne l’esprit sans qu’il y pense. Qui a démontré
+qu’il sera demain jour, et que nous mourrons ? et
+qu’y a-t-il de plus cru ? C’est donc la coutume qui
+nous en persuade[56] ; c’est elle qui fait tant de chrétiens[57], c’est elle qui fait les Turcs, les païens, les
+métiers, les soldats, etc. (Il y a la foi reçue dans le 
+@@PAGE 185@@
+baptême aux Chrétiens de plus qu’aux païens[58].) Enfin
+il faut avoir recours à elle quand une fois[59] l’esprit a
+vu où est la vérité, afin de nous abreuver et nous
+teindre de cette créance, qui nous échappe à toute
+heure ; car d’en avoir toujours les preuves présentes,
+c’est trop d’affaire. Il faut acquérir une créance plus
+facile, qui est celle de l’habitude, qui, sans violence,
+sans art, sans argument, nous fait croire[60] les choses,
+et incline toutes nos puissances à cette croyance, en
+sorte que notre âme y tombe naturellement. Quand
+on ne croit que par la force de la conviction, et que
+l’automate est incliné à croire le contraire, ce n’est
+pas assez. Il faut donc faire croire nos deux pièces :
+l’esprit, par[61] les raisons, qu’il suffit d’avoir vues une
+fois en sa vie[62] ; et l’automate, par la coutume, et en 
+@@PAGE 186@@
+ne lui permettant pas de s’incliner au contraire. Inclina cor meum, Deus[63].
+La raison agit avec lenteur, et avec tant de vues,
+sur tant de principes, lesquels il faut qu’ils soient
+toujours présents, qu’à toute heure elle s’assoupit ou
+s’égare, manque d’avoir tous ses principes présents.
+Le sentiment n’agit pas ainsi : il agit en un instant,
+et toujours est prêt à agir. Il faut donc[64] mettre notre
+foi dans le sentiment ; autrement elle sera toujours vacillante.
+
+ 169]﻿253[65]
+Deux excès[66] : exclure la raison, n’admettre que la raison.
+
+ 163]﻿254[67]
+[68] Ce n’est pas une chose rare qu’il faille reprendre
+ 
+@@PAGE 187@@
+le monde de trop de docilité ; c’est un vice naturel
+comme l’incrédulité et aussi pernicieux. Superstition.
+
+ 398]﻿255[69]
+La piété est différente de la superstition.
+Soutenir la piété jusqu’à la superstition, c’est la détruire.
+Les hérétiques nous reprochent cette soumission superstitieuse ; c’est faire ce qu’ils nous reprochent[70].
+Impiété, de ne pas croire l’Eucharistie, sur ce qu’on
+ne la voit pas[71].
+Superstition[72] de croire des propositions, etc.
+Foi, etc.
+
+ 244]﻿256[73]
+Il y a peu de vrais Chrétiens, je dis même pour
+la foi ; il y en a bien qui croient, mais par 
+@@PAGE 188@@
+superstition ; il y en a bien qui ne croient pas, mais par
+libertinage : peu sont entre deux[74].
+Je ne comprends pas en cela[75] ceux qui sont dans
+la véritable piété de mœurs[76], et tous ceux qui croient par un sentiment du cœur.
+
+ 61]﻿257[77]
+[78] Il y a trois sortes de personnes : les uns qui servent
+Dieu, l’ayant trouvé ; les autres qui s’emploient
+à le chercher, ne l’ayant pas trouvé ; les autres qui
+vivent sans le chercher ni l’avoir trouvé. Les[79] pre
+@@PAGE 189@@
+miers sont raisonnables et heureux, les derniers sont
+fous et malheureux, ceux du milieu sont malheureux
+et raisonnables.
+
+ **163]﻿258[80]
+Unusquisque sibi Deum fingit[81].
+Le dégoût.
+
+ 41]﻿259[82]
+Le monde ordinaire a le pouvoir de ne pas songer
+à ce qu’il ne veut pas songer : ne pensez pas aux
+passages du Messie, disait le Juif à son fils. — Ainsi
+font les nôtres souvent ; ainsi se conservent les fausses
+religions, et la vraie même, à l’égard de beaucoup
+de gens.
+Mais il y en a qui n’ont pas le pouvoir de s’empêcher
+ainsi de songer, et qui songent d’autant plus
+qu’on l’aura défendu. Ceux-là se défont des fausses
+religions, et de la vraie même, s’ils ne trouvent
+des discours solides.
+
+ 
+@@PAGE 190@@
+
+ 273]﻿260[83]
+Ils se cachent dans la presse[84], et appellent le nombre à leur secours[85]. Tumulte[86].
+L’autorité. — Tant s’en faut que d’avoir ouï-dire
+une chose soit la règle de votre créance, que vous ne
+devez rien croire sans vous mettre en l’état comme
+si jamais vous ne l’aviez ouï.
+C’est le consentement de vous à vous[87]-même, et la
+voix constante de votre raison, et non des autres,
+qui vous doit faire croire.
+Le croire est si important ! Cent[88] contradictions
+seraient vraies[89]. 
+@@PAGE 191@@
+
+Si l’antiquité était la règle de la créance, les anciens
+étaient donc sans règle ? Si le consentement général[90],
+si les hommes étaient péris[91] ?
+Fausse humilité[92], orgueil.
+Levez le rideau. Vous aurez beau faire ; si faut-il ou
+croire, ou nier, ou douter. N’aurons-nous donc pas
+de règle[93] ? Nous jugeons des animaux qu’ils font
+bien ce qu’ils font[94]. N’y aura-t-il point une règle pour juger des hommes ?
+Nier, croire, et douter bien, sont à l’homme ce
+que le courir est au cheval.
+Punition de ceux qui[95] pèchent, erreur[96].
+
+ 
+@@PAGE 192@@
+
+ 270]﻿261[97]
+[98] Ceux qui n’aiment pas la vérité prennent le prétexte de la contestation en la multitude de ceux qui
+la nient ; et ainsi leur erreur ne vient que de ce qu’ils
+n’aiment pas la vérité ou la charité, et ainsi ils ne s’en
+sont pas excusés.
+
+ 344]﻿262[99]
+Superstition et concupiscence.
+Scrupules, désirs mauvais.
+Crainte mauvaise : crainte, non celle qui vient
+de ce qu’on croit Dieu, mais celle de ce qu’on doute
+s’il est ou non[100]. La bonne crainte vient de la foi, la 
+@@PAGE 193@@
+fausse crainte vient du doute. La bonne crainte, jointe
+à l’espérance, parce qu’elle naît de la foi, et qu’on
+espère au Dieu que l’on croit ; la mauvaise, jointe au
+désespoir, parce qu’on craint le Dieu auquel on n’a
+point de foi. Les uns craignent de le perdre ; les autres
+craignent de le trouver[101].
+
+ 109]﻿263[102]
+Un miracle, dit-on, affermirait ma créance. On
+le dit quand on ne le voit pas[103]. Les raisons qui, étant vues de loin, paraissent borner notre vue[104],
+mais quand on y est arrivé, on commence à voir encore
+au delà ; rien n’arrête la volubilité de notre
+esprit. Il n’y a point, dit-on[105], de règle qui n’ait quelque exception, ni de vérité si générale qui n’ait
+quelque face par où elle manque. Il suffit[106] qu’elle
+ 
+@@PAGE 194@@
+ne soit pas absolument universelle[107], pour nous donner sujet d’appliquer l’exception au sujet présent, et
+de dire : cela n’est pas toujours vrai ; donc il y a des
+cas où cela n’est pas. Il ne reste plus qu’à montrer
+que celui-ci en est ; et c’est à quoi on est bien maladroit
+ou bien malheureux si on ne trouve quelque jour.
+
+ 104]﻿264[108]
+On ne s’ennuie point de manger et dormir[109] tous
+les jours, car la faim renaît, et le sommeil ; sans cela
+on s’en ennuierait. Ainsi, sans la faim des choses
+spirituelles, on s’en ennuie : faim de la justice, béatitude
+huitième[110].
+
+ 409]﻿265[111]
+La foi dit bien ce que les sens ne disent pas, mais 
+@@PAGE 195@@
+non pas le contraire de ce qu’ils voient ; elle est au-dessus,
+et non pas contre.
+
+ 225]﻿266[112]
+Combien les lunettes nous ont-elles découvert
+d’astres qui n’étaient point pour nos philosophes d’auparavant !
+On entreprenait franchement l’Écriture
+sainte sur le grand nombre des étoiles, en disant :
+Il n’y en a que mille vingt-deux, nous le savons[113].
+Il y a des herbes sur la terre ; nous les voyons.
+— De la lune on ne les verrait pas. — Et sur
+ces herbes des poils ; et dans ces poils de petits animaux ;
+mais après cela, plus rien. — Ô présomptueux !
+— Les mixtes sont composés d’éléments ;
+et les éléments, non. — Ô présomptueux, voici un
+trait délicat[114].  Il ne faut pas dire qu’il y a ce qu’on
+ne voit pas. — Il faut donc dire comme les autres,
+mais ne pas penser comme eux[115].
+
+ 
+@@PAGE 196@@
+
+ 247]﻿267[116]
+La dernière démarche de la raison est de reconnaître
+qu’il y a une infinité de choses qui la surpassent[117] ;
+elle n’est que faible, si elle ne va jusqu’à
+connaître cela.
+Que si les choses naturelles la surpassent, que dira-t-on
+des surnaturelles ?
+
+ 161]﻿268[118]
+[119] Soumission. — Il faut savoir douter où il faut,
+assurer où il faut, et se [soumettre] où il faut[120]. Qui
+ne fait ainsi n’entend pas la force de la raison[121]. Il y
+[en][122] a qui taillent contre ces trois principes, ou en 
+@@PAGE 197@@
+assurant tout comme démonstratif, manque de se connaître
+en démonstration ; ou en doutant de tout,
+manque de savoir où il faut se soumettre ; ou en se
+soumettant en tout, manque de savoir où il faut juger[123].
+
+ 247]﻿269[124]
+Soumission et usage de la raison, en quoi consiste
+le vrai christianisme[125].
+
+ 406]﻿270[126]
+Saint Augustin[127] : la raison ne se soumettrait 
+@@PAGE 198@@
+jamais, si elle ne jugeait qu’il y a des occasions où elle
+se doit soumettre. Il est donc juste qu’elle se soumette,
+quand elle juge qu’elle se doit soumettre[128].
+
+ 165]﻿271[129]
+La Sagesse nous envoie à l’enfance : Nisi efficiamini sicut parvuli[130].
+
+ 214]﻿272[131]
+Il n’y a rien de si conforme à la raison que ce désaveu de la raison[132].
+
+ 
+@@PAGE 199@@
+
+ 213]﻿273[133]
+[134] Si on soumet tout à la raison, notre religion n’aura
+rien de mystérieux et de surnaturel ; si[135] on choque
+les principes de la raison, notre religion sera absurde et ridicule.
+
+ 130]﻿274[136]
+Tout notre raisonnement se réduit à céder au sentiment.
+Mais la fantaisie est semblable et contraire[137] au
+sentiment, de sorte qu’on ne peut distinguer entre
+ces contraires. L’un dit que mon sentiment est fantaisie,
+l’autre que[138] sa fantaisie est sentiment. Il faudrait
+avoir une règle ; la raison s’offre, mais elle est
+ployable à tous sens[139], et ainsi il n’y en a point.
+
+ 
+@@PAGE 200@@
+
+ P. R. (1678) xxviii]﻿275[140]
+Les hommes prennent souvent leur imagination
+pour leur cœur ; et ils croient être convertis dès qu’ils
+pensent à se convertir.
+
+ 2e Man. Guerrier]﻿276[141]
+M. de Roannez disait : Les raisons me viennent
+après, mais d’abord la chose m’agrée ou me choque
+sans en savoir la raison, et cependant cela me choque
+par cette raison que je ne découvre qu’ensuite. —
+Mais je crois, non pas que cela choquait par ces raisons
+qu’on trouve après, mais qu’on ne trouve ces
+raisons que parce que cela choque[142].
+
+ 
+@@PAGE 201@@
+
+ 8]﻿277[143]
+Le cœur a ses raisons[144], que la raison ne connaît
+point[145] ; on le sait en mille choses. Je dis que le cœur aime[146] l’être universel[147] naturellement, et soi-même
+naturellement, selon qu’il s’y adonne ; et il se.
+durcit contre l’un ou l’autre, à son choix. Vous avez
+rejeté l’un et conservé l’autre : est-ce par raison que
+vous vous aimez ?
+
+ 8]﻿278[148]
+C’est le cœur qui sent Dieu, et non la raison : voilà
+ce que c’est que la foi : Dieu sensible au cœur[149], non
+à la raison[150].
+
+ 
+@@PAGE 202@@
+
+ 142]﻿279[151]
+La foi est un don de Dieu ; ne croyez pas que nous
+disions que c’est un don de raisonnement[152]. Les autres religions ne disent pas cela de leur foi[153] ; elles ne donnaient que le raisonnement pour y arriver, qui n’y mène pas néanmoins[154].
+
+ 
+@@PAGE 203@@
+
+ 489]﻿280[155]
+Qu’il y a loin de la connaissance de Dieu à l’aimer !
+
+ 63]﻿281[156]
+Cœur, instinct, principes[157].
+
+ **191]﻿282[158]
+Nous connaissons la vérité, non seulement par la
+raison, mais encore par le cœur ; c’est de cette dernière
+sorte que nous connaissons les premiers principes,
+et c’est en vain que le raisonnement[159], qui n’y a point de part[160], essaye de les combattre. Les 
+ 
+@@PAGE 204@@
+pyrrhoniens, qui n’ont que cela pour objet, y travaillent
+inutilement ; nous savons que nous ne rêvons point,
+quelque[161] impuissance où nous soyons de le prouver par raison : cette impuissance ne conclut autre chose
+que la faiblesse de notre raison, mais non pas l’incertitude
+de toutes nos connaissances, comme ils prétendent[162].
+Car la connaissance des premiers principes,
+comme qu’il y a[163] espace, temps, mouvement,
+nombres, [est][164] aussi ferme qu’aucune de celles que nos raisonnements[165] nous donnent. Et c’est sur ces connaissances du cœur et de l’instinct qu’il faut que
+la raison s’appuie, et qu’elle y fonde tout son discours.
+Le cœur sent qu’il y a trois dimensions dans
+l’espace, et que les nombres sont infinis ; et la raison
+démontre ensuite[166] qu’il n’y a point deux nombres carrés[167] dont l’un soit double de l’autre. Les principes se sentent, les propositions se concluent ; et le
+tout avec certitude, quoique par différentes voies.
+Et il est aussi inutile[168] et aussi ridicule que la raison demande au cœur des preuves de ces premiers principes,
+pour[169] vouloir y consentir, qu’il serait ridicule
+que le cœur demandât à la raison un sentiment de 
+@@PAGE 205@@
+toutes les propositions qu’elle démontre, pour vouloir
+les recevoir.
+Cette impuissance ne doit donc servir qu’à humilier
+la raison[170], qui voudrait juger de tout, mais non pas à combattre notre certitude, comme s’il n’y avait
+que la raison capable de nous instruire. Plût à Dieu
+que nous n’en eussions au contraire jamais besoin,
+et que nous connussions toutes choses par instinct
+et par sentiment ! Mais la nature nous a refusé ce
+bien ; elle ne nous a au contraire donné que très peu
+de connaissances de cette sorte ; toutes les autres ne
+peuvent être acquises que par raisonnement.
+Et c’est pourquoi ceux à qui Dieu a donné la religion
+par sentiment du cœur sont bien heureux et
+bien légitimement persuadés. Mais [à][171] ceux qui ne
+l’ont pas, nous ne pouvons la donner que par raisonnement,
+en attendant que Dieu la leur donne par
+sentiment de cœur, sans quoi la foi[172] n’est qu’humaine, et inutile pour le salut[173].
+
+ 59]﻿283[174]
+L’ordre ; contre l’objection que l’Écriture n’a pas 
+@@PAGE 206@@
+d’ordre[175]. — Le cœur a son ordre ; l’esprit a le sien, qui est par principe et démonstration, le cœur en a un autre[176]. On ne prouve pas qu’on[177] doit être aimé, en exposant d’ordre les causes de l’amour : cela serait ridicule[178].
+Jésus-Christ, saint Paul ont l’ordre de la charité,
+non de l’esprit[179] ; car ils voulaient échauffer, non instruire[180] ; Saint Augustin de même[181] : cet ordre consiste principalement à la digression sur chaque point qu’on rapporte à la fin, pour la montrer toujours[182].
+
+ 485]﻿284[183]
+Ne vous étonnez pas de voir des personnes simples 
+@@PAGE 207@@
+croire sans raisonner ; Dieu leur donne l’amour de
+soi et la haine d’eux-mêmes, il incline leur cœur à
+croire. On ne croira jamais[184] d’une créance utile et de foi, si Dieu n’incline le cœur ; et on croira dès
+qu’il l’inclinera ; et c’est ce que David connaissait
+bien : Inclina cor meum, in…
+
+ 447]﻿285[185]
+La religion est proportionnée à toutes sortes d’esprits ;
+les premiers s’arrêtent au seul établissement ;
+et cette religion est telle que son seul établissement
+est suffisant pour en prouver la vérité. Les autres
+vont jusques aux apôtres. Les plus instruits vont
+jusqu’au commencement du monde. Les anges la
+voient encore mieux, et de plus loin.
+
+ *481]﻿286[186]
+Ceux qui croient sans avoir lu les Testaments,
+c’est parce qu’ils ont une disposition intérieure toute
+sainte, et que ce qu’ils entendent dire de notre religion
+y est conforme. Ils sentent qu’un Dieu les a
+faits[187] ; ils ne veulent aimer que Dieu ; ils ne veulent 
+@@PAGE 208@@
+haïr qu’eux-mêmes. Ils sentent qu’ils n’en ont pas la
+force d’eux-mêmes, qu’ils sont incapables d’aller à
+Dieu, et que si Dieu ne vient à eux ils sont incapables
+d’aucune communication avec lui. Et ils entendent
+dire dans notre religion qu’il ne faut aimer
+que Dieu, et ne haïr que soi-même, mais qu’étant
+tous corrompus, et incapables de Dieu, Dieu s’est fait
+homme pour s’unir à nous. Il n’en faut pas davantage
+pour persuader des hommes qui ont cette disposition
+dans le cœur, et qui ont cette connaissance
+de leur devoir et de leur incapacité.
+
+ **483]﻿287[188]
+Ceux que nous voyons Chrétiens sans la connaissance
+des prophéties et des preuves ne laissent pas d’en
+juger aussi bien que ceux qui ont cette connaissance.
+Ils en jugent par le cœur, comme les autres en jugent
+par l’esprit[189]. C’est Dieu lui-même qui les incline à croire ; et ainsi ils sont très efficacement persuadés[190]. 
+@@PAGE 209@@
+
+J’avoue bien qu’un de ces Chrétiens qui croient
+sans preuves n’aura peut-être pas de quoi convaincre
+un infidèle qui en dira autant de soi[191] ; mais ceux qui
+savent les preuves de la religion prouveront sans
+difficulté que ce[192] fidèle est véritablement inspiré de
+Dieu, quoiqu’il ne pût le prouver lui-même.
+Car Dieu ayant dit dans ses prophéties (qui sont
+indubitablement prophéties) que dans le règne de
+Jésus-Christ il répandrait son esprit sur les nations,
+et que les fils, les filles et les enfants de l’Église prophétiseraient,
+il est sans doute que l’esprit de Dieu
+est sur ceux-là, et qu’il n’est point sur les autres.
+
+ 481]﻿288[193]
+Au lieu de vous plaindre de ce que Dieu s’est
+caché, vous lui rendrez grâces de ce qu’il s’est tant
+découvert ; et vous lui rendrez grâces encore[194] de ce
+qu’il ne s’est pas découvert aux sages superbes, indignes
+de connaître un Dieu si saint.
+ 
+@@PAGE 210@@
+
+Deux sortes de personnes connaissent : ceux qui
+ont le cœur humilié, et qui aiment la bassesse, quelque[195]
+degré d’esprit qu’ils aient, haut ou bas ; ou
+ceux qui ont assez d’esprit pour voir la vérité, quelque
+opposition qu’ils y aient.
+
+ Première Copie 258]﻿289[196]
+Preuve. — 1o La religion chrétienne, par son
+établissement[197], si fortement, si doucement, étant si
+contraire à la nature. — 2o La sainteté, la hauteur et
+l’humilité d’une âme chrétienne. — 3o Les merveilles
+de l’Écriture sainte. — 4o Jésus-Christ en particulier.
+— 5o Les apôtres en particulier. — 6o Moïse
+et les prophètes en particulier. — 7o Le peuple juif.
+— 8o Les prophéties. — 9o La perpétuité : nulle religion
+n’a la perpétuité. — 10o La doctrine, qui rend
+raison de tout. — 11o La sainteté de cette loi. —
+12o Par la conduite du monde.
+Il est indubitable qu’après cela on ne doit pas
+refuser, en considérant ce que c’est que la vie, et
+que cette religion, de suivre l’inclination de la suivre,
+si elle nous vient dans le cœur ; et il est certain
+qu’il n’y a nul lieu de se moquer de ceux qui la suivent.
+
+ 
+@@PAGE 211@@
+
+ 481]﻿290[198]
+Preuves de la religion : Morale — Doctrine — Miracles — Prophéties — Figures.
+
+ 
+
+↑ Cf. B., 405 ; C., 380 ; P. R., XX, 1 ; Bos., II, xv, 1 ; Faug., II, 113 ; Hav., XXII, 2 ; Mol., I, 137 ; Mich., 447.
+
+↑ Développement correspondant au fragment 62 : « Préface de la 1re partie. — Parler de ceux qui ont traité de la connaissance de soi-même… » Les deux fragments figurent sur la même page du manuscrit, ils ont dû être dictés en même temps.
+
+↑ La ponctuation que nous suivons nous semble indiquée par le manuscrit. M. Michaut préfère ponctuer ainsi : parler de Dieu, en adressant leurs discours aux impies. Leur premier chapitre…
+
+↑ Sur les difficultés qu’a soulevées ce début, voir les Pièces justificatives, p. clxxvi, et Nicole : Discours contenant en abrégé les preuves actuelles de l’existence de Dieu et de l’immortalité de l’âme : « Il y en a d’abstraites et de métaphysiques, comme j’ai dit, et je ne vois pas
+qu’il soit raisonnable de prendre plaisir à les décrier. » — La preuve
+de l’existence de Dieu par l’ordre de la nature a été introduite dans
+la philosophie occidentale par Socrate. Cicéron dans le De Natura deorum, Sénèque dans le De Beneficiis l’ont développée amplement, et elle est reprise par Fénelon du point de vue chrétien, par Bernardin de Saint-Pierre du point de vue déiste. Pascal la trouvait plus particulièrement chez les trois apologistes dont il se proposait de parler ici : Raymond Sebon, Charron et Grotius. — Cf. fr. 556.
+
+↑ Ces mots ne sont pas dans le manuscrit.
+
+↑ Correction ; la phrase écrite d’abord sous la dictée de Pascal
+était : [Prétend de l’avoir achevée sans preuve.]
+
+↑ Omnia mihi tradita sunt a Patre meo. Et nemo novit Filium, nisi Pater : neque Patrem quis novit, nisi Filius, et cui voluerit Filius revelare. Matth., XI, 27.
+
+↑ Petite et dabitur vobis : quærite, et invenietis : pulsate, et aperietur vobis. Matth., VII, 7.
+
+↑ Cf. fr. 194, 518 et 585.
+
+↑ Cf. C., 470 ; Bos., II, iii, 3 ; Faug., II, 116 ; Hav., X, 6 ; Mol., I, 313 ; Mich., 926.
+
+↑ À le faire croire, mais non à le prouver. Pascal connaît le Psaume XVIII, Cœli enarrant gloriam Dei ; il reproduit à diverses reprises la conception de saint Paul qui fait de la nature l’image de la grâce. Mais il se refuse à y voir des preuves, au sens philosophique
+du mot ; il oppose avec netteté la croyance d’ordre pratique et la
+démonstration d’ordre spéculatif, le Glauben et le Wissen, suivant les expressions employées par Kant dans un passage célèbre de la seconde préface de la Critique de la raison pure spéculative.
+
+↑ Grotius, V. R. C, I, vii : « Neque vero singula tantum ad peculiarem suum finem ordinantur, sed et ad communera Universi ; ut apparet in aqua, quæ contra naturam sibi propriam sursum movetur, ne inani interposito hiet Universi compages : ita facta ut continua partium cohæsione semet sustineat. »
+
+↑ Cf. B., 1 ; C., 13 ; Faug., II, 389 ; Hav., XXV, 200 ; Mol., I, 314 ; Mich., 71 (avec le fr. 227, voir la note du fr. 227).
+
+↑ Pascal vise ici les démonstrations traditionnelles dont il retrouvait
+le développement au début du traité de Grotius (I, vii).
+
+↑ [Au contraire.]
+
+↑ Au xviie siècle l’usage est de construire encore que avec le subjonctif, et Pascal s’y conforme : « Encore qu’ils soient fort opposés à ceux qui commettent des crimes » (VIIIe Prov.). Au xvie siècle on trouve des exemples de l’indicatif. Littré cite ces vers de la Boétie (478) :
+
+Encor qu’Homère est le premier compté,
+De s’arrêter les autres n’ont eu garde.
+
+↑ [Que.]
+
+↑ Cf. B., 420 ; C., 394 ; P. R., XXVIII, 59 ; Bos., II, xvii, 59 ; Faug., II, 177 ; Hav., XXIV, 42 ; Mol., II, 58 ; Mich., 33.
+
+↑ Au début de l’Apologie,l’Apologie, Montaigne s’exprime ainsi : « Nous ne nous contentons point de servir Dieu d’esprit et d’ame ; nous luy debvons encores, et rendons, une reverence corporelle ; nous appliquons nos membres mesmes, et nos mouvements, et les choses externes, à l’honorer : il en fault faire de mesme, et accompaigner nostre foy de toute la raison qui est en nous. »
+
+↑ [La révélation.] — Le terme de révélation que Pascal avait employé d’abord s’oppose nettement à la raison et la coutume ; pourtant il a préféré le mot d’inspiration, c’est sans doute qu’il lui a paru
+caractériser mieux la source intérieure qui vivifie la foi ; la révélation
+est un fait, elle émane d’une autorité extérieure ; pour avoir son efficacité,
+pour engendrer le salut, elle demande l’inspiration du cœur.
+
+↑ [Aie.]
+
+↑ [Disposer.]
+
+↑ La machine, en ôtant les obstacles, permet quelquefois cette transformation totale de l’âme qui paraît d’abord impossible.
+
+↑ I Cor. I, 17. Non enim misit me Christus baptizare sed evangelizare : non in sapientia verbi, sed ut non evacuetur crux Christi. Pascal, en même temps qu’à saint Paul, pense au commentaire que saint Augustin a donné dans son livre de La Nature et de la Grâce, écrit contre Pélage : « La croix du Christ est devenue vaine, si l’on dit qu’il est possible de parvenir à la justice et à la vie éternelle en croyant au Dieu qui a fait le ciel et la terre, et de remplir sa volonté en vivant bien,
+sans être pénétré de la foi en la passion du Christ et en sa résurrection. » Jansénius, Augustinus, tome I, liv. III, ch. xxiv, cite ce passage et en fait le thème principal du jansénisme.
+
+↑ Cf. B., 2 ; C., 15 ; Faug., II, 391 ; Hav., X, 10 ; Mol., II, 62 ; Mich., 62.
+
+↑ Pascal avait déjà employé cette expression d’une façon remarquable
+dans le passage suivant du Discours sur les Passions de l’AmourDiscours sur les Passions de l’Amour :
+« L’on a ôté mal à propos le nom de raison à l’amour, et on les a
+opposés sans un bon fondement, car l’amour et la raison n’est qu’une
+même chose. C’est une précipitation de pensées qui se porte d’un côté
+sans bien examiner tout, mais c’est toujours une raison, et l’on ne
+doit et on ne peut pas souhaiter que ce soit autrement, car nous serions
+des machines très désagréables. » La machine, c’est la partie de notre
+être qui est soustraite à l’autorité de la raison et qui agit en vertu des
+lois qui lui sont propres, c’est notre corps considéré comme semblable
+aux automates construits par l’industrie. Le mécanisme cartésien avait
+au xviie siècle répandu et popularisé la conception de l’automatisme
+corporel, et la doctrine des animaux-machines avait répandu et popularisé
+l’expression de machine.
+
+↑ Les obstacles, c’est le double libertinage de la vie et de la pensée.
+Préparer la machine à recevoir la foi, c’est prendre l’attitude et
+pratiquer les œuvres du chrétien, c’est quitter les plaisirs et chasser
+les passions. Chercher par raison, c’est se guérir du scepticisme en
+comprenant la relation que la raison soutient avec la foi.
+
+↑ Cf. B., 1 ; C., 14 ; Faug., II, 390 ; Hav., X, 9 ; Mol., II, 62 ; Mich., 61.
+
+↑ [Où un ami dit.]
+
+↑ Cette objection n’est pas seulement celle des libertins, elle est aussi celle des catholiques non jansénistes contre l’interprétation janséniste du christianisme. La doctrine de la grâce, entendue à la
+rigueur, ne laisse pas d’espoir à l’homme, puisque c’est à Dieu de
+prendre l’initiative et d’accomplir en ses élus le miracle de la foi. Les
+incrédules accordent à Pascal que son dogme est vrai ; s’ils ne peuvent
+croire pourtant, c’est que Dieu ne les a pas prédestinés au salut. Et
+c’est en ce sens que les adversaires du jansénisme lui reprochaient de
+favoriser la mollesse et l’indifférence des libertins. (Cf. une curieuse
+lettre de Mme de Choisy à la comtesse de Mauves, déc. 1655, citée en note du fr. 781.)
+
+↑ M. Droz a signalé un développement de ces thèses de Pascal
+dans le traité de Nicole : De la soumission à la volonté de Dieu, en particulier
+le ch. vii de la Première partie : « Si l’on n’a pas encore les
+sentiments que l’on doit, il ne faut pas laisser de faire ce que l’on doit. »
+
+↑ Cf. B., 2 ; C., 14 ; Faug., II, 391 ; Hav., X, 11 ; Mol., II,  ; Mich., 58.
+
+↑ Saint Paul, Rom., I, 18 et Gal., III, 11.
+
+↑ [Qui fait.]
+
+↑ Ergo fides ex auditu, auditus autem per verbum Christi. Rom., X, 17.
+
+↑ [Credo.]
+
+↑ Dans l’Apologiel’Apologie, Montaigne rapproche un texte de saint Augustin (de Ordine, II, 16) : Melius scitur Deus nesciendo, et un texte de Tacite (de Mor. German., XXXIV) : Sanctius est ac reverentius de actis deorum credere, quam scire.
+
+↑ Cf. B., 179 ; C., 212 ; P. R., XXVIII, 57 ; Bos., II, xvii, 50 ; Faug., II, 349 ; Hav., XXIV, 40 ; Mol., II, 102 ; Mich., 538.
+
+↑ [D’espérer quelque [le salut par les,]
+
+↑ Cf. Faug., II, 350 ; Hav., XI, 3 bis ; Mol., II, 50 ; Mich., 253.
+
+↑ Pascal emploie obtenir dans un sens absolu, comme il emploie
+obtention au fr. 514. Cf. Duclos : « Pour obtenir du peuple, il vaut
+mieux exagérer ses prétentions que de les borner » (Œuv., t. II, p. 167).
+
+↑ Créature s’oppose ici à homme, c’est ce qui resterait de l’homme si on en retranchait tout ce qui porte la marque de Dieu. Cf. Bourdaloue : « Qu’est-ce que leur vie [des mondains]… un assujettissement servile à la créature, c’est-à-dire au caprice, à la vérité, à la légèreté, à l’infidélité même ? » (Carême, Sur la paix chrétienne.)
+
+↑ [Idolâtre.]
+
+↑ Cf. B., 110 ; C., 135 ; P. R., II, 3 ; Bos., II, iv, 3 ; Faug., II, 349 ; Hav., XI, 3 ; Mol., I, 290 ; Mich., 792.
+
+↑ Comme les païennes surcharge.
+
+↑ Car… extérieur surcharge.
+
+↑ Intellectuelle doit être entendu, non pas au sens restreint qu’on donne aujourd’hui quand on oppose l’intelligence au sentiment ou à
+la volonté, mais comme synonyme de spirituel. Il s’oppose à corporel,
+comme chez Descartes : « Préparer les esprits des lecteurs à considérer
+les choses intellectuelles et les distinguer des corporelles » (Rép. aux 3es obj., i, trad. du duc de Luynes).
+
+↑ « La chrétienté comme au milieu a bien le tout tempéré, le sensible et l’externe avec l’insensible et l’interne, servant Dieu d’esprit
+et de corps, et s’accommode aux grands et aux petits. » (Charron,
+Sagesse, II, v, 16.)
+
+↑ Application du principe pascalien : « Les deux raisons contraires. Il faut commencer par là : sans cela on n’entend rien, et tout est hérétique ; et même, à la fin de chaque vérité, il faut ajouter qu’on se souvient de la vérité opposée. » (Fr. 567.)
+
+↑ Cf. B., 425 et 325 ; C., 399 ; P. R., VII, 3 XXVIII, 68 ; Bos., II, iii, 6 ; II, xvii, 62 ; Faug., II, 174 ; Hav., X, 8 et XXIV, 52 ; Mol., I, 116 ; II, 140 ; Mich., 424.
+
+↑ Exactement synonyme de machines. La Bruyère a décrit l’homme
+qui est plus automate qu’esprit : « Le sot est automate, il est machine,
+il est ressort : le poids l’emporte, le fait mouvoir, le fait tourner, et
+toujours, et dans le même sens, et avec la même égalité, il est fixé et
+déterminé par sa nature, et j’ose dire par son espèce. » (De l’Homme.)(De l’Homme.)
+
+↑ Depuis nous sommes automates en surcharge.
+
+↑ Seule en surcharge.
+
+↑ Réflexion en surcharge.
+
+↑ La fin de la phrase en surcharge.
+
+↑ Cf. fr. 200.
+
+↑ Cf. fr. 98, 615 — et Charron : Sagesse, II, v, 9 : « L’on est circoncis, baptisé, juif et chrétien, avant que l’on sache que l’on est homme. »
+
+↑ Parenthèse en marge.
+
+↑ [Nous avons.]
+
+↑ [Toutes.]
+
+↑ [Démonstrations.]
+
+↑ Dans une lettrelettre du 5 novembre 1648 écrite en commun par
+Blaise et Jacqueline Pascal, on trouve la même distinction, mais faite
+entre l’esprit et la grâce (et non entre l’esprit et la coutume). Ils
+écrivent à Mme Périer et se plaignent qu’elle ne mette pas assez de
+différence entre les choses dont elle parle « et celles dont le siècle
+parle, puisqu’il est sans doute qu’il suffit d’avoir appris une fois
+celles-ci et de les avoir bien retenues, pour n’avoir plus besoin d’en
+être instruit, au lieu qu’il ne suffit pas d’avoir une fois compris celles
+de l’autre sorte, et de les avoir connues de la bonne manière, c’est-à-dire
+par le mouvement intérieur de Dieu, pour en conserver la connaissance
+de la même sorte, quoique l’on en conserve bien le souvenir ».
+— Cf. Descartes : « Comme je crois qu’il est très nécessaire d’avoir
+bien compris une fois en sa vie les principes de la métaphysique, à
+cause que ce sont ceux qui nous donnent la connaissance de Dieu et
+de notre âme, je crois aussi qu’il serait très nuisible d’occuper souvent
+son entendement à les méditer… mais que le meilleur est de se contenter de retenir en sa mémoire et en sa créance les conclusions qu’on en a une fois tirées… » (Lettre à la princesse Élisabeth, 18 juin 1643.)
+
+↑ Inclina cor meum in testimonia tua, et non in avaritiam (Psaumes CXVIII, 36).
+
+↑ [Faire.]
+
+↑ Cf. B., 84 ; C., 110 ; P. R., V, 6 ; Bos., II, vi, 3 ; Faug., II, 348 ; Hav., XIII, 7 ; Mol., II, 59 ; Mich., 416.
+
+↑ La Copie corrige : « Ce sont deux excès également dangereux,
+d’exclure la raison, de n’admettre que la raison » pour en faire la
+conclusion du fr. 273.
+
+↑ Cf. B., 84 ; C., 111 ; Faug., II, 349 ; Hav., XIII, 5 bis et XXV, 46 rejeté ; Mol., II, 47 ; Mich., 395.
+
+↑ [C’est.]
+
+↑ Cf. B., 83 ; C., 110 ; Bos., II, vi, 3 ; Faug., II, 349 ; II, 347 ; Hav., XIII, 5 ; XXV, 183 ; Mol., II,59 ; II, 17 et II, 125 ; Mich., 628.
+
+↑ Faugère a relevé dans la Première copie ces compléments : « que d’exiger cette soumission dans les choses qui ne sont pas matière de soumission. »
+
+↑ Commentaire : « sur ce qu’on n’y voit Jésus-Christ ; car on ne le doit point voir, quoiqu’il y soit. »
+
+↑ « De croire que des propositions sont dans un livre, quoiqu’on ne les y voie pas (parce qu’on doit les y voir si elles y sont). » Ces additions (comme on le voit par celles des fr. 253 et 272) étaient faites en vue de la publication ; mais le fragment n’a pas été compris dans l’édition de Port-Royal.
+
+↑ Cf. B., 82 ; C., 109 ; Faug., II, 350 ; Hav., XXV, 47 ; Mol., II, 46 ; Mich., 515.
+
+↑ Cette pensée est loin d’être claire. Tout d’abord, en ne se rapporte pas à vrais chrétiens, mais à l’idée indéterminée d’hommes qui
+y est contenue. Parmi les hommes, les uns croient mais par excès de
+docilité (fragment 254), sans rien mettre dans leur foi de leur vie
+intérieure, de leur cœur ; les autres ne croient pas mais par libertinage,
+c’est-à-dire par un défaut de docilité qui est lié au dérèglement
+des mœurs. Quel est ce peu qui est entre les deux ? Ce sont les chrétiens,
+à la fois dégagés de toute superstition et de tout libertinage,
+qui ont réfléchi sur la religion, qui soumettent leur esprit, parce que
+la raison leur a montré qu’il était raisonnable de désavouer la raison.
+
+↑ Cela se rapporte non pas au peu qui est entre les deux, mais aux deux catégories extrêmes, dans lesquelles ne sont compris ni 1o les incrédules qui ne sont pas libertins, qui cherchent Dieu et ne demeurent
+dans le doute que parce que la grâce leur manque, « ceux du
+milieu, malheureux et raisonnables », comme il est dit au fragment
+suivant ; ni 2o les chrétiens qui croient sans raisonnement, mais sans
+superstition, parce qu’ils ont la « connaissance » du cœur (voir les fragments 282 et 284).
+
+↑ Ceux-[là] croient par.
+
+↑ Cf. B., 78 ; C., 104 ; P. R., XXVIII, 67 ; Bos., II, xvii, 61 ; Faug., II, 182 ; Hav., XXIV, 50 ; Mol., I, 155 ; Mich., 167.
+
+↑ Il n’y a [que deux sortes de personnes raisonnables.] — Pascal a
+négligé de barrer la négation dont la suppression est devenue indispensable
+dans la nouvelle rédaction.
+
+↑ [Deux.]
+
+↑ Cf. B., 394 ; C., 365 ; Mich., 397.
+
+↑ Cette ligne latine résumait sans doute pour Pascal le chapitre sur les faux dieux du Livre de la Sagesse. En particulier : Et cum labore vano Deum fingit de eodem luto, ille qui paulo ante de terra factus fuerat…, XV, 8. — Homo enim fecit illos [nationum Deos] : et qui spiritum mutuatus est, is finxit illos. Nemo enim sibi similem homo poterit Deum fingere, XV, 16.
+
+↑ Cf. B., 422 ; C., 397 ; Faug., I, 228 ; Hav., XXV, 20 ; Mol., I, 155 ; Mich., 98.
+
+↑ Cf. B., 313 ; C., 405 ; Faug., I, 291 et II, 351 ; Hav., XXV, 49 ; Mol., II, 104 et II, 142 ; Mich., 560 et 561.
+
+↑ Cf. fr. 931. — Chose curieuse, l’expression est reprise dans la Logique de Port-Royal à l’éloge des personnes sages qui « fuient de se
+présenter en face et de se faire envisager en particulier, et tâchent
+plutôt de se cacher dans la presse pour n’être pas remarquées, afin
+qu’on ne voie dans leurs discours que la vérité qu’elles proposent. »
+(IIIe partie, ch. 1,ch. 1, immédiatement avant le passage sur Pascal qui évitait le je.)
+
+↑ « Il y a du malheur d’en estre là, que la meilleure touche de la vérité ce soit la multitude des croyants, en une presse où les fols surpassent
+de tant les sages en nombre. » (Mont., III, xi)III, xi).
+
+↑ L’expression se retrouve dans la LettreLettre de Pascal à M. le Pailleur, faisant allusion aux divergences des partisans du plein : « Ce n’est pas dans cet embarras, dans ce tumulte qu’on doit la chercher [la vérité]. » (Œuvres, éd. Lahure, t. III, p. 61.)
+
+↑ Vous en surcharge.
+
+↑ [Absurdités.]
+
+↑ S’il n’y avait pas de règle pour la croyance, cent choses contradictoires
+entre elles pourraient être vraies en même temps.
+
+↑ L’expression se trouve dans Charron : « Le plus grand argument de la vérité, c’est le général consentement du monde. » (Sagesse, I, xvi, 3.)
+
+↑ Si le consentement général était la règle, que serait-il arrivé si les hommes étaient péris ? — Pascal vise ici les critères externes de la vérité, autorité et consentement universel, qui étaient acceptés par la scolastique et que Descartes condamne définitivement.
+
+↑ Cf. fr. 931. Cette fausse humilité consiste à ne pas vouloir juger par soi-même, à se retrancher derrière le jugement des autres ; au fond,
+c’est de l’orgueil ; c’est de peur de douter, de se tromper, d’être convaincu
+d’erreur, qu’on renonce à faire usage de sa pensée propre, à
+faire son devoir d’homme. Cf. Montaigne : « Il est certaine façon
+d’humilité subtile, qui naist de la presumption. » (II, 37.)(II, 37.) — Dans un discours sur la Perfection des Arts, André Chénier, qui ne connaissait pas le fragment, applique précisément à Pascal cette antithèse : « Homme arrogant et orgueilleux sous les formules de l’humilité,
+indigné qu’aucun mortel se crût permis de secouer son joug qu’il
+voulait porter lui-même. » (Œuvres inédites, Revue de Paris,
+15 oct. 1899, p. 676.)
+
+↑ [Les animaux.]
+
+↑ [Ne jugerons-nous point des hommes ?]
+
+↑ [Cherchent.]
+
+↑ Réflexion en marge.
+
+↑ Cf. B., 82 ; C., 108 ; Faug., II, 351 ; Hav., XXV, 48 ; Mol., I, 323 ; Mich., 557.
+
+↑ [La vérité.] — Cf. fr. 384 et 902.
+
+↑ Cf. B., 471 ; C., 271 ; P. R., XXVIII, 64 ; Bos., II, xvii, 57 ; Faug., I, 230 ; Hav., XXIV, 47 ; Mol., II, 59 ; Mich., 595.
+
+↑ Si la fin de ce fragment est très claire, il n’en est pas de même des lignes du début. À quoi tend le parallèle établi entre la superstition
+et les scrupules d’une part, la concupiscence et les désirs mauvais, de
+l’autre ? sans doute à cette conclusion qu’il y a place, à l’intérieur de
+la religion, pour un excès qui est symétrique de la concupiscence et
+des désirs mauvais, en ce sens qu’il est aussi une exaltation de la
+passion humaine. La religion ordonne de craindre un Dieu, tandis
+que la superstition nous fait craindre en nous séparant de lui, et pour
+ainsi dire contre lui, comme s’il devait être cause du mal — Charron
+insiste longuement sur les rapports de la superstition et de la crainte :
+« Il n’y a rien qui fasse plus belle mine, et prenne plus de peine à ressembler
+la vraie piété et religion, mais qui lui soit plus contraire et
+ennemi que la superstition… La religion aime et honore Dieu, met l’homme en paix et en repos, et loge en une âme libre, franche et
+généreuse ; la superstition trouble et effarouche l’homme, et injurie
+Dieu, apprenant à le craindre avec horreur et effroi, se cacher et s’enfuir
+de lui, s’il est possible, c’est maladie d’âme faible, vile et peureuse. » (Sagesse, II, v, 9.) Et Charron ajoute cette citation de
+saint Augustin (Cité de Dieu, VI, 9) qui paraît avoir inspiré directement Pascal : Varro ait Deum a religioso vereri, a superstitioso timeri. Cf. id. Les Trois Vérités, I, 12, sub fine.
+
+↑ Voir les chapitres de Jansénius sur la crainte (Augustinus, de Grat. Chr. Salv., tit. V, ch. xxi-xxxiv.)
+
+↑ Cf. B., 340 ; C., 293 ; P. R., XXVIII, 49 ; Bos., II, xvii, 44 ; Faug., II, 232 ; Hav., XXIV, 34 ; Mol., I, 321 ; Mich., 288.
+
+↑ [Mais quand.] — Cf. fr. 470.
+
+↑ [On les.]
+
+↑ Dit-on en surcharge.
+
+↑ [Qu’il y ait.]
+
+↑ On sait quelle importance Kant a donnée dans son système de morale à l’universalité du devoir et avec quel soin il a distingué
+cette universalité rigoureuse, exclusive de toute exception, et la
+simple généralité qui permet à l’homme, tout en reconnaissant la loi,
+de l’atténuer en sa faveur et pour une fois.
+
+↑ Cf. Faug., I, 216 ; Hav., XXV, 70 ; Mol., II, 60 ; Mich., 273.
+
+↑ Et dormir en surcharge.
+
+↑ La béatitude huitième est ainsi énoncée dans l’Évangile de saint
+Mathieu : Beati qui persecutionem patiuntur propter justitiam : quoniam ipsorum est regnum cœlorum (V, 10). — La béatitude quatrième parle
+de la faim de la justice : Beati qui esuriunt et sitiunt justitiam : quoniam ipsi saturabuntur (V, 6).
+
+↑ Cf. B., 390 ; C., 357 ; P. R., XXVIII, 26 ; Bos., II, xvii, 10 ; Faug., I, 173 ; Hav., VI, 10 ; Mol., I, 143 ; Mich., 435.
+
+↑ Cf. B., 406 ; C., 381 ; Bos., II, xvii, 46 ; Faug., I, 190 ; Hav., XXIV, 36 et XXV, 3 ; Mol., I, 197 et I, 126 ; Mich., 470.
+
+↑ 1022, c’est le chiffre donné par le catalogue de Ptolémée, qui résume la science astronomique de l’antiquité.
+
+↑ L’expression se retrouve au début du fragment sur les deux infinis, 72.
+
+↑ Cette pensée fait évidemment partie d’un dialogue : nous avons dû, pour en rendre intelligible la lecture, y pratiquer des divisions
+qui ne figurent pas dans le manuscrit. L’interlocuteur imaginaire de
+Pascal soutient la thèse du fini : Pascal remarque combien cette thèse,
+en apparence toute simple et fondée sur la nécessité naturelle de s’arrêter
+quelque part que la philosophie a tant de fois invoquée depuis
+Aristote, suppose de présomption métaphysique, puisqu’elle prête à
+l’homme la faculté d’atteindre les éléments absolus des choses. Il faut
+parler avec le peuple et dire que ce qu’on ne voit pas n’existe pas ;
+mais le géomètre a une autre pensée de derrière la tête (Cf. fr. 336).
+
+↑ Cf. B., 84 ; C., 111 ; P. R., V, 1 ; Bos., I, ix, 34 ; Faug., I, 205 ; Hav., XIII, 1 ; Mol., II, 57 ; Mich., 521.
+
+↑ [Elle est faible si elle ne va là. Même dans les choses.]
+
+↑ Cf. B., 81 ; C., 107 ; P. R., V, 2 ; Bos., II, vi, 1 ; Faug., II, 347 ; Hav., XIII, 2 ; Mol., II, 57 ; Mich., 388.
+
+↑ [Miscell.]
+
+↑ Pascal avait d’abord écrit : « Il faut [avoir ces trois qualités pyrrhonien, géomètre, chrétien soumis ; et elles s’accordent et ce tempèrent en doutant où] il faut, [en assurant] où il faut [en] se soumettant. » Pascal a corrigé les mots nécessaires pour rétablir la nouvelle rédaction, sauf soumettant qu’il fallait remplacer par soumettre. La Copie ajoute : « pyrrhonien, géomètre, chrétien ; doute, assurance, soumission. »
+
+↑ Cf. la RéponseRéponse de Pascal au P. Noël : « Nous réservons pour le mystères de la foi, que le Saint-Esprit lui-même a révélés, cette soumission d’esprit qui porte notre croyance à des mystères cachés aux sens et à la raison. » (Œuvres, éd. Lahure, t. III, p. 13.)
+
+↑ En n’est pas dans le manuscrit.
+
+↑ Charron en faisant de l’universelle et pleine liberté de l’esprit, la seconde disposition à la sagesse, en posant que « le vrai office de l’homme, son plus propre et plus naturel exercice, sa plus digne occupation est de juger », réserve « les vérités divines qui nous ont
+été révélées, lesquelles il faut recevoir humblement avec toute humilité
+et soumission, sans entrer en division ni discussion ». De la sagesse, II, 2.
+
+↑ Cf. B., 81 ; C., 107 ; Faug., II, 347 ; Hav., XIII, 2 bis, et XXV, 182 ; Mol., II, 57 ; Mich., 520.
+
+↑ « Je me ploie et je me captive sous les paroles magistrales du Sauveur Jésus : dans celles que j’entends, j’y vois des instructions admirables ;
+dans celles que je n’entends pas, j’y adore une autorité infaillible.
+Si je ne mérite pas de les comprendre, elles méritent que je les
+croie ; et j’ai cet avantage dans son école, qu’une humble soumission
+me conduit à l’intelligence plutôt qu’une recherche laborieuse. » Bossuet,
+Sermon sur la Loi de Dieu, 1er point.
+
+↑ Cf. B., 82 ; C., 108 ; P. R., V, 4 ; Bos., II, vi, 2 ; Faug., II, 348 ; Hav., XIII, 4 ; Mol., II, 59 ; Mich., 646.
+
+↑ La référence est donnée par la Logique de Port-Royal, en même temps que le commentaire de ce fragment : « Que si l’on compare
+ensemble les deux voies générales qui nous font croire qu’une chose
+est, la raison et la foi, il est certain que la foi suppose toujours quelque raison ; car, comme dit saint Augustin dans sa Lettre cxxii, et en beaucoup d’autres lieux, nous ne pourrions pas nous porter à
+croire ce qui est au-dessus de notre raison, si la raison même ne nous
+avait persuadés qu’il y a des choses que nous faisons bien de croire,
+quoique nous ne soyons pas encore capables de les comprendre : ce
+qui est principalement vrai à l’égard de la foi divine, parce que la
+vraie raison nous apprend que Dieu étant la vérité même, il ne peut
+nous tromper en ce qu’il nous révèle de sa nature ou de ses mystères. » (Quatrième partie, ch. xii.)ch. xii.)
+
+↑ Addition de la 1re Copie : et qu’elle ne se soumette pas quand elle juge qu’elle ne doit pas le faire.
+
+↑ Cf. B., 31 ; C., 47 ; Faug., II, 135 ; Hav., XXV, 86 ; Mol., I, 321 ; Mich., 405.
+
+↑ Matth., XVIII, 33 : Nisi conversi fueritis, et efficiamini sicut parvuli, non intrabitis in regnum cœlorum. Ce texte est familier à Port-Royal. Saint-Cyran en fait dans ses lettres de fréquents
+commentaires à l’usage des grands à qui pesaient parfois la rigueur de
+la confession et « la soumission totale au directeur ». Il est à noter
+que Bacon l’avait appliqué à la méthode inductive, qui nous apprend
+à nous faire petits enfants devant la nature et à nous soumettre à elle
+pour mieux la vaincre.
+
+↑ Cf. B., 84 ; C., 110 ; P. R., V, 6 ; Bos., II, vi, 3 ; Faug., II, 348 ; Hav., XIII, 6 ; Mol., II, 59 ; Mich., 457.
+
+↑ Addition de la Première copie en vue de l’édition de Port-Royal : « Dans les choses de la foi, et rien de si contraire à la raison que ce
+désaveu de la raison dans ce qui n’est pas de foi », pour relier le
+fragment au 253 qui a été également, modifié.
+
+↑ Cf. B., 82 ; C., 108 ; P. R., V, 3 ; Bos., II, vi, 2 ; Faug., II, 348 ; Hav., XIII, 3 ; Mol., II, 58 ; Mich., 453.
+
+↑ Écrit d’abord au crayon.
+
+↑ [Notre religion.]
+
+↑ Cf. B., 329 ; C., 280 ; P. R., XXXI, 6 ; Bos., I, x, 4 ; Faug., I, 224 ; Hav., VII, 4 ; Mol., II, 143 ; Mich., 333.
+
+↑ Semblable par son caractère irréfléchi, irrationnel, immédiat ; contraire par ce que le sentiment est une vue naturelle, profonde et vraie, tandis que la fantaisie née du hasard de l’association est artificielle,
+superficielle et fausse. — Cf. Nicole, Pensées diverses, LIII :
+Sentiment, fantaisie, raisonnement, raisonnaillerie.
+
+↑ [Ma.]
+
+↑ Mont., Apol.Apol. : « I’appelle tousiours raison cette apparence de discours que chascun forge en soy : cette raison, de la condition de laquelle il y en peult avoir cent contraires, autour d’un mesme subiect,
+c’est un instrument de plomb et de cire, alongeable, ployable, et
+accommodable à touts biais et à toutes mesures ; il ne reste que la
+suffisance de le sçavoir contourner. »
+
+↑ Cf. Bos., II, xvii, 62 ; Faug., I, 229 ; Hav., XXIV, 51 ; Mol., II, 141 ; Mich., 983.
+
+↑ Cf. Faug., I, 177 ; Hav., XXV, 56 ; Mol., II, 143 ; Mich., 964.
+
+↑ On voit par cet exemple comment les pensées naissaient chez Pascal à l’occasion des incidents de sa vie ordinaire. Cette réflexion met en lumière l’influence de nos sentiments cachés sur les raisonnements
+auxquels nous les rapportons après coup ; c’est une application
+à un cas particulier de la maxime de La Rochefoucauld : L’esprit est toujours la dupe du cœur. Ajoutons que la science contemporaine a
+confirmé par de curieuses expériences la vérité de cette remarque ;
+une personne à qui l’on a suggéré pendant le sommeil hypnotique
+d’exécuter un acte déterminé à son réveil, l’exécute en effet et trouve,
+pour justifier cet acte commandé, des raisons parfois subtiles. —
+On trouve dans les pensées de Domat publiées par Faugère cette réflexion
+qui est peut-être l’écho d’une conversation avec Pascal : « Nous n’agissons
+pas par raison, mais par amour, parce que ce n’est pas l’esprit qui agit, mais le cœur qui gouverne ; et toute la déférence qu’a le cœur
+pour l’esprit est que s’il n’agit pas par raison, il fait au moins accroire
+qu’il agit par raison (XX). » M. Droz cite dans son excellente Étude sur le scepticisme de Pascal (p. 52) cette phrase de Bayle : « Le cœur
+ne se voulant point rendre fait que l’esprit, qui est ordinairement sa
+dupe, cherche des armes pour se maintenir. » (Pensées sur la Comète, § 184.)
+
+↑ Cf. B., 207 ; C., 418 ; P. R., XXVIII, 51 ; Bos., II, xvii, 5 ; Faug., II, 172 ; Hav., XXIV, 5 ; Mol., II, 140 ; Mich., 11.
+
+↑ [Le cœur [on.]
+
+↑ Que la raison ne connaît point en surcharge.
+
+↑ [Naturellement.]
+
+↑ [Quand il s’y adonne.]
+
+↑ Cf. B., 207 ; C., 418 ; P. R., XXVIII, 51 ; Faug., II, 172 ; Hav., XXIV, 5 ; Mol., II, 140 ; Mich., 13.
+
+↑ « Dieu sensible au cœur, voilà votre bienheureux état. Je n’ai jamais vu une telle parole, mais elle est aussi de M. Pascal. » Lettre de Mme de Sévigné à Mme de Guitaut, 29 oct. 1692.
+
+↑ La doctrine exposée par Pascal dans la fin de ces fragments se
+retrouve chez M. de Barcos, neveu de Saint-Cyran : « Consentir simplement à une vérité et avouer une chose dont on est persuadé, est une action qui appartient à l’entendement, lequel est seulement capable
+de vérité ou d’erreur, et non de bonté ou de malice. Mais la fin que
+Dieu demande de nous et par laquelle nous sommes chrétiens, vient
+principalement du cœur et est toujours accompagnée d’amour et d’affection
+envers Dieu, et sa vérité qui est lui-même. Ce que saint Paul
+nous apprend quand il dit : Corde creditur ad justitiam. C’est donc par
+le cœur que nous croyons comme il faut, et que nous acquérons la
+vraie justice et la vraie piété, dont la foi est le fondement. Toute autre
+manière de croire qui n’est pas accompagnée au moins de quelque
+commencement d’amour, est inutile pour le salut, et dépend plus de
+la lumière de l’esprit que de la bonté du cœur, et elle n’est point
+capable d’approcher l’homme de Dieu, ni de le rendre fidèle. »
+(Explication du symbole publiée en 1701, p. 15.) — M. Droz cite d’autre part ces lignes de Saint-Cyran : « Il n’y a point d’autre moyen de comprendre
+Dieu en ce monde que par le silence de la langue et le ressentiment
+du cœur. » (Œuvres chrétiennes et spirituelles, t. II, l. 74,
+p. 33) et ce passage de M. de Saci : « Je souhaite que Dieu vous fasse
+comprendre par un sentiment du cœur plus que par la pensée de l’esprit
+que c’est lui qui est le père. » (Lettres chrétiennes et spirituelles,
+vol. II, t. III, lettre 50, p. 600. Cf. Étude sur le scepticisme de Pascal, p. 112.)
+
+↑ Cf. B., 345 ; C., 299 ; Faug., II, 178 ; Hav., XXV, 40 ; Mol., II, 56 ; Mich., 359.
+
+↑ Cf. Domat : « Il est impossible d’avoir des démonstrations de la vérité de notre religion, car il arriverait deux choses : l’une que tout le monde l’embrasserait, l’autre qu’il n’y aurait pas de foi qui est la voie par laquelle Dieu a voulu nous unir à lui » (Pensées, XVIII).
+
+↑ [Et cependant.]
+
+↑ On sait avec quelle vivacité, dès 1646, Pascal avait pris parti contre les doctrines du frère Saint-Ange qui prétendait démontrer par le raisonnement les vérités de la foi. Et cependant aux yeux de
+Port-Royal, il était encore suspect de faire trop grande la part du
+raisonnement. Il effraie M. Rebours, en lui disant : « que l’on pouvait,
+suivant les principes mêmes du sens commun, démontrer beaucoup
+de choses que les adversaires disent lui être contraires, et que
+le raisonnement bien conduit portait à les croire, quoiqu’il les faille
+croire sans l’aide du raisonnement. » (Lettre(Lettre du 26 janv. 1648.)
+
+↑ Cf. B., 185 ; C., 217 ; Faug., I, 230 ; Hav., XXV, 21 ; Mol., II, 60 ; Mich., 868.
+
+↑ Cf. B., 89 ; Faug., II, 173 ; Mich., 170.
+
+↑ Mots écrits les uns au-dessous des autres, en marge du fragment 237 à côté d’une ligne brisée W qui était peut-être destinée à les joindre.
+
+↑ Cf. B., 38 ; C., 58 ; P. R., XXVIII, 13 ; Bos., II, i, 1 et II,xvii, 77 ; Faug., II, 108 et II, 352 ; Hav., VIII, 6 ; Mol., I, 156 et I, 158 ; Mich., 420.
+
+↑ [La raison.] La correction est autographe.
+
+↑ [Veut.]
+
+↑ [Défaut de raison que nous ayons.]
+
+↑ [Nos connaissances sont.]
+
+↑ [Un] espace [un] temps.
+
+↑ Le manuscrit donne sont qui n’a pas été corrigé lorsque Pascal a substitué la connaissance à nos connaissances.
+
+↑ [Tirent des suppositions qu’on a faites.]
+
+↑ [Que le carré de l’hypoténuse.]
+
+↑ [Qui soient.]
+
+↑ [Cette impuissance.]
+
+↑ [Les suivre.]
+
+↑ De qui à tout en surcharge.
+
+↑ à n’est pas dans le texte écrit sous la dictée de Pascal.
+
+↑ La foi a été ajouté par Pascal en relisant.
+
+↑ Arnauld dans son Apologie pour Saint-Cyran (IVe part., art. XVI) cite cette parole remarquable qu’il lui a entendu dire : « Les plus grandes vérités de la religion catholique ne font qu’éblouir l’esprit, lorsqu’on les recherche, ainsi que l’on fait souvent, comme l’objet d’une curieuse et stérile spéculation » (Œuvres, éd. de Lausanne, t. XXIX, p. 361).
+
+↑ Cf. B., 157 ; C., 187 ; P. R., XXXI, 26 ; Bos., I, x, 19 ; Faug., II, 265 ; Hav., VII, 19 ; Mol., I, 195 ; Mich., 156.
+
+↑ Le titre était d’abord simplement : l’ordre.
+
+↑ « Le cœur a son langage comme l’esprit a le sien, et cette expression du cœur fait souvent les plus grands effets. » (Méré, Conversation, I, 261.)
+
+↑ Qu’on [aime.]
+
+↑ Amor ordinem nescit, a dit saint Jérôme (Lettre à Chromatius sub fine), que Montaigne cite. (III, 5.)(III, 5.) — « Quelqu’un disait à une dame : « Que faut-il que je fasse pour vous persuader que je vous aime ? — Il me faut aimer, lui dit-elle, et je n’en douterai pas. » (Méré, Discours de l’Esprit, I, 25).
+
+↑ Pour l’ordre de l’esprit voir le frag. 61.
+
+↑ Vauvenargues a précisé cette antithèse dans cette maxime : « Les conseils de la vieillesse éclairent sans échauffer, comme le soleil de
+l’hiver. » Max., 159Max., 159.
+
+↑ M. Droz a retrouvé l’origine de ce fragment dans l’avertissement qu’Arnauld d’Andilly a placé en tête des Œuvres chrétiennes et spirituelles, de Saint-Cyran. Saint-Cyran « à l’imitation de saint Paul et de saint Augustin, a beaucoup plus suivi l’ordre du cœur, qui est celui de la charité, que non pas l’ordre de l’esprit, parce que son dessein n’a pas été tant d’instruire que d’échauffer l’âme. » (Étude sur le scepticisme de Pascal, p. 378.)
+
+↑ Voir l’introduction, p. lvi.
+
+↑ Cf. B., 185 ; C., 217 ; P. R., VI, 2 ; Bos., II, vi, 6 ; Faug., II, 177 ; Hav., XIII, 10 ; Mol., II, 56 ; Mich., 855.
+
+↑ D’une… de foi en surcharge.
+
+↑ Cf. B., 466 ; C., 265 ; P. R., XXVIII, 12 ; Bos., II, xxvii, 17 ; Faug., II, 179 ; Hav., XXIV, 15 bis ; Mol., II, 82 ; Mich., 779.
+
+↑ Cf. B., 185 ; C., 217 ; P. R., VI, 3 ; Bos., II, vi, 7 ; Faug., II, 176 ; Hav., XIII, 11 ; Mol., II, 55 ; Mich., 843.
+
+↑ [Ils n’aiment que Dieu.]
+
+↑ Cf. B., 186 ; C., 217 ; P. R., VI, 4 ; Bos., II, vi, 8 ; Faug., II, 179 ; Hav., XIII, 12 ; Mol., II, 55 ; Mich., 847.
+
+↑ [On dira que cette manière d’en juger n’est pas certaine et que c’est en la suivant que les hérétiques et les infidèles s’égarent.]
+
+↑ [On répondra que [les hérétiques et [les infidèles disent la même chose ; mais je réponds à cela que nous avons des preuves que Dieu imprime [incline véritablement]… de ceux qui l’aiment [qu’il aime à croire la religion chrétienne et que les infidèles n’ont aucune preuve de ce qu’ils disent, et ainsi nos propositions étant semblables dans les termes elles diffèrent en ce que l’une est sans aucune preuve et l’autre est très solidement prouvée.] Ce paragraphe a été rayé par Pascal et remplacé par la courte phrase qui termine le premier paragraphe. Il est à remarquer que sous la dictée de Pascal, et sans doute par erreur, on avait écrit d’abord ceux qui l’aiment, et que Pascal a corrigé ceux qu’il aime. À cette correction se rattachent les mots écrits en marge par Pascal et
+rayés : [eorum qui amant, Dieu incline le cœur de ceux qu’il aime, Deus inclinat cor eorum, celui qui l’aime, celui qu’il aime.] Dans la distinction
+entre ces deux tournures de prononciation semblable se trouve contenue toute la doctrine janséniste, Dieu prévenant l’homme dans l’amour, au lieu d’être prévenu par lui, et c’est ce qui avait attiré l’attention de Pascal. Cf. fr. 513.
+
+↑ Qui en dira autant de soi, addition autographe de Pascal.
+
+↑ [Chrétien.]
+
+↑ Cf. B., 193 ; C., 4 ; P. R., XVIII, 16 et ult., xxviii, 26 ; Bos., II, xiii, 8 et II, xvii, 21 ; Faug., II, 179 ; Hav., XXIV, 19 ; Mol., I, 320 ; Mich., 842.
+
+↑ De ce en surcharge.
+
+↑ [Esprit qu’ils.]
+
+↑ Cf. C., 474 ; Bos., II, iv, 12 ; Faug., II, 364 ; Hav., XI, 12 ; Mol., I, 310 ; Mich., 939.
+
+↑ La Copie écrit en marge pour la correction de la phrase : par elle-même établie.
+
+↑ Cf. B., 196 ; C., 7 ; Faug., II, 364 ; Mol., I, 310 ; Mich., 845.
+
