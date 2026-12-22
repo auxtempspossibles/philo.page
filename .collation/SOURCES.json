@@ -131,6 +131,13 @@
       ".collation/scg_l1_ch10.txt",
       ".collation/scg_l1_ch11.txt"
     ],
+    "C_Philosophes/Thomas_Hobbes.md": [
+      ".collation/hobbes_leviathan_folliot_ch13.txt",
+      ".collation/hobbes_leviathan1651_en_ch13.txt",
+      ".collation/hobbes_leviathan1651_en_ch17.txt",
+      ".collation/hobbes_leviathan1651_en_ch21.txt",
+      ".collation/hobbes_decive_rudiments_1651.txt"
+    ],
     "C_Philosophes/Pascal.md": [
       ".collation/pascal_brun_penseses_section_I.txt",
       ".collation/pascal_brun_penseses_section_II-1.txt",

@@ -150,7 +150,6 @@ C_Philosophes/Taine.md
 C_Philosophes/Thales.md
 C_Philosophes/Theodore_Jouffroy.md
 C_Philosophes/Thomas_Hill_Green.md
-C_Philosophes/Thomas_Hobbes.md
 C_Philosophes/Thomas_More.md
 C_Philosophes/Timothy_Morton.md
 C_Philosophes/Tocqueville.md
