@@ -4,7 +4,7 @@
 - **Naissance :** 5 mai 1813, Copenhague (Danemark)
 - **Décès :** 11 novembre 1855, Copenhague (Danemark)
 - **Contexte historique :** Romantisme danois, âge d'or de Copenhague, critique de l'Église luthérienne d'État
-- **Formation / Parcours :** Étudie la théologie et la philosophie à Copenhague ; thèse *Du concept d'ironie* (1841), consacrée à Socrate. Rompt ses fiançailles avec Regine Olsen (1841) — événement qui structure toute son œuvre. Vit reclus de sa petite fortune, écrit sous pseudonymes, puis attaque l'Église établie dans *L'Instant* (1855). Il meurt à 42 ans, épuisé.
+- **Formation / Parcours :** Entre à l'université de Copenhague en 1830 ; sa thèse de philosophie, *Du concept d'ironie avec une référence constante à Socrate*, est soutenue en 1841. Ses fiançailles avec Regine Olsen sont rompues en 1841. Il publie de nombreux ouvrages sous pseudonymes, puis lance en 1854–1855 une polémique contre l'Église luthérienne établie, notamment dans *L'Instant*. Les lectures biographiques divergent dans l'interprétation de sa relation à Hegel et de la portée de l'épisode Regine Olsen ; ces éléments ne suffisent pas à en faire une cause unique de son œuvre.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -21,11 +21,11 @@
 | *L'Instant* | 1855 | Attaque frontale contre l'Église d'État |
 
 ## Idées clés
-1. **Les trois stades de l'existence** — Esthétique (plaisir, beauté), éthique (devoir, choix, mariage), religieux (foi) ; ils ne se déduisent pas, on y accède par une **rupture**.
+1. **Les sphères de l'existence** — Les écrits pseudonymes distinguent les sphères esthétique, éthique et religieuse. Ce schéma est un outil de lecture présent dans certaines œuvres, et non une doctrine uniforme que l'on peut attribuer sans nuance à tous les textes de Kierkegaard.
 2. **Le saut de la foi** — La foi n'est pas une conclusion rationnelle mais un paradoxe : Abraham sacrifie Isaac par foi absolue, au-delà de l'éthique (« suspension téléologique de l'éthique »).
-3. **L'angoisse (Angst)** — « L'angoisse est le vertige de la liberté » : elle naît de la conscience des possibilités infinies et de la responsabilité du choix.
+3. **L'angoisse (Angest)** — Dans *Le Concept de l'angoisse*, l'angoisse est rapportée à la possibilité et à la liberté; le « vertige de la liberté » est l'image développée par le pseudonyme Vigilius Haufniensis.
 4. **La vérité comme subjectivité** — La vérité qui compte est celle à laquelle je peux **exister** ; l'objectivité du système est indifférente au sujet.
-5. **L'individu singulier** (*den Enkelte*) — Contre « la foule » et le public anonyme : « la foule est la non-vérité » ; chacun est responsable devant Dieu seul.
+5. **L'individu singulier** (*den Enkelte*) — Kierkegaard oppose fréquemment l'individu à l'anonymat du public et de la foule; la portée de cette critique varie selon les textes et leurs pseudonymes.
 6. **Le désespoir** — *Maladie mortelle* : désespérer, c'est refuser d'être le soi que l'on est ; les figures du désespoir sont celles de la mauvaise relation à soi.
 7. **La communication indirecte** — Les pseudonymes ne sont pas des masques : ils obligent le lecteur à produire lui-même sa vérité (maïeutique chrétienne).
 
@@ -47,12 +47,12 @@
 - **Il a influencé :** Heidegger (*Être et Temps* : être-pour-la-mort, authenticité), Sartre (*L'existentialisme est un humanisme* : liberté radicale), Camus (*Le Mythe de Sisyphe* : l'absurde, la décision), Jaspers (situations-limites), Marcel (existentialisme chrétien), Buber (*Je et Tu*), Tillich (théologie existentielle), la psychologie existentielle (Frankl, Boss), la thérapie existentielle contemporaine. — *Retirés faute d'attestation : Arendt (« natalité, pluralité ») et Wittgenstein (« langage privé, règles »).*
 
 ## Citations marquantes
-> « L'angoisse est le vertige de la liberté, qui naît parce que l'esprit veut poser la synthèse et que la liberté, plongeant dans son propre possible, saisit la finitude pour s'y accrocher. » — *Le concept de l'angoisse* (*Begrebet Angest*), SKS 4, p. 365 (Vigilius Haufniensis, 1844)
+> « L'angoisse est le vertige de la liberté, qui naît parce que l'esprit veut poser la synthèse et que la liberté, plongeant dans son propre possible, saisit la finitude pour s'y accrocher. » — traduction française attribuée au pseudonyme Vigilius Haufniensis, *Le Concept de l'angoisse* (1844), SKS 4, p. 365 (référence d'édition ; traduction non collationnée).
 
-> « Subjektivitet er Sandhed » — « La subjectivité est la vérité » — *Post-scriptum aux miettes philosophiques* (*Afsluttende Efterskrift*), SKS 7, pp. 186-187 (Johannes Climacus, 1846)
+> « Subjektivitet er Sandhed » — « La subjectivité est la vérité » — formule attribuée à Johannes Climacus, *Post-scriptum définitif et non scientifique aux Miettes philosophiques* (1846), SKS 7, pp. 186–187 (traduction française ; référence d'édition, non collationnée).
 
 ## Postérité / Héritage
-Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le premier à poser l'existence individuelle comme catégorie philosophique centrale, antérieure à toute essence ou système. Son influence sur Heidegger (*Être et Temps*, 1927) est déterminante — l'analytique existentielle heideggérienne (être-pour-la-mort, authenticité, chute) est inconcevable sans Kierkegaard. Sartre reconnaîtra Kierkegaard comme précurseur dans *L'existentialisme est un humanisme* (1946), bien qu'il inverse le rapport : là où Kierkegaard oppose foi et raison, Sartre fait de la liberté radicale la condition de toute valeur. Camus, dans *Le Mythe de Sisyphe*, s'inscrit dans la filiation kierkegaardienne de l'absurde, mais refuse le « saut » vers la foi — le « kierkegaardien » serait pour Camus un « excuse » de la raison. La psychologie et la psychothérapie existentielles (Frankl, Boss, Irvin Yalom) se réclament explicitement de Kierkegaard : l'individu singulier, l'angoisse comme condition de la liberté, la confrontation au désespoir comme chemin vers l'authenticité. Jaspers fonde sa philosophie des « situations-limites » en s'appuyant sur Kierkegaard. Marcel développe le « mystère » kierkegaardien dans un existentialisme chrétien. La théologie du XXe siècle (Barth, Brunner, Tillich, Altizer) est transformée par la critique kierkegaardienne du christianisme libéral et du « Christendom ». La catégorie de l'« individu singulier » reste un point de résistance contre la société de masse et l'indifférence politique — Arendt la reprendra pour penser la natalité et l'action.
+Kierkegaard a profondément influencé les traditions existentialistes et phénoménologiques, notamment Heidegger, Sartre, Jaspers et Marcel. Le qualifier de « père de l'existentialisme » est courant, mais l'étiquette rétrospective simplifie une pensée principalement chrétienne et la diversité de son œuvre. Sartre et Camus reprennent certains problèmes de l'existence, de l'angoisse et du choix tout en s'écartant de ses réponses religieuses. Sa critique de la chrétienté danoise a également nourri des débats théologiques ultérieurs.
 
 ## Positions et débats
 
@@ -98,15 +98,9 @@ Kierkegaard est le **fondateur de l'existentialisme** au sens strict : il est le
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — l'instant comme catégorie de l'éternité ; le « temps perdu » de « Rotation des récoltes » (1843).
 - **Obéissance à la conscience** → [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] — la critique du modèle : l'obéissance à l'institution ne dispense pas du choix individuel.
 
-## Notes personnelles
-- Kierkegaard est le penseur de l'**existence singulière** : toute sa critique de Hegel tient dans l'idée qu'un système ne peut pas vivre à ma place.
-- Ses pseudonymes sont le dispositif philosophique le plus original du XIXe siècle : faire du lecteur le lieu de la décision, non du savoir.
-- Le rapport entre Kierkegaard et les thérapies existentielles (Rollo May, Frankl) est un chantier fécond : l'angoisse n'est plus un symptôme à supprimer mais une condition à assumer.
-- Sa rupture avec Regine Olsen n'est pas une anecdote : c'est la source existentielle de la théorie du saut et du sacrifice.
-- À documenter : la réception française (Sartre, Wahl, Deleuze), la lecture de Wittgenstein et celle d'Adorno.
+## Sources
+- **Édition primaire** — [Søren Kierkegaards Skrifter, édition numérique et imprimée](https://teol.ku.dk/skc/english/sks-table-of-contents/soeren_kierkegaards_skrifter/) — référence des volumes SKS 4, p. 365 et SKS 7, pp. 186–187 ; le site éditeur signale que l'édition numérique n'est plus accessible depuis son ancien site.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Søren Kierkegaard](https://plato.stanford.edu/entries/kierkegaard/) — vie, œuvres, pseudonymes, analyse de l'existence et précautions sur l'interprétation des stades.
 
 ---
-*Créée le : 2025-07-25*
-*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
-*Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
-*Audit fusion : 2026-10-29 — sections réinjectées relues ; « fondateur » corrigé en « précurseur » (le label existentialiste est postérieur) ; Arendt et Wittgenstein retirés de la postérité, faute d'attestation.*
+*Fact-check : 2026-12-22 — vérifié : dates, formation, œuvres, pseudonymes et nuances d'interprétation par la SEP ; références des deux citations par l'édition SKS indiquée ; reste à vérifier : collation mot à mot des traductions françaises et vérification primaire des liens d'influence détaillés.*

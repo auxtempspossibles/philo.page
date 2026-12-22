@@ -1,26 +1,25 @@
 # Edmund Husserl
 
 ## Biographie
-- **Naissance :** 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
-- **Décès :** 27 avril 1938, Fribourg-en-Brisgau (Allemagne)
-- **Contexte historique :** Fin du XIXe siècle, crise des fondements des sciences, montée du nazisme, début des guerres mondiales.
-- **Parcours :** Études de mathématiques (Berlin, Vienne), doctorat en mathématiques (1883). Conversion à la philosophie auprès de Brentano (Vienne, 1884-1886). Habilitation à Halle (1887), *Philosophie de l'arithmétique* (1891), puis Göttingen (1901-1916) et Fribourg (1916-1928), où il succède à Rickert. Assistent d'abord Edith Stein, puis Martin Heidegger. Mis à l'écart par les lois nazies (retraité en 1928, interdit de publication en 1933) ; il meurt en 1938, laissant des dizaines de milliers de pages manuscrites sauvées à Louvain par Herman Van Breda — les *Husserliana*.
+- **Naissance :** 8 avril 1859, Proßnitz (aujourd'hui Prostějov, Moravie ; alors dans l'Empire d'Autriche).
+- **Décès :** 27 avril 1938, Fribourg-en-Brisgau.
+- **Parcours :** Il étudie les mathématiques à Leipzig et Berlin, puis obtient son doctorat à Vienne en 1883. Les cours de Franz Brentano (1884-1886) l'orientent vers la philosophie. Après son habilitation à Halle (1887), il y enseigne jusqu'en 1901, puis à Göttingen (1901-1916) et à Fribourg (1916-1928). Edith Stein travaille comme son assistante à Fribourg ; Martin Heidegger lui succède à la chaire après sa retraite. Les mesures antisémites du régime nazi l'écartent de la vie universitaire à partir de 1933. Après sa mort, Herman Leo Van Breda organise le transfert de ses manuscrits à Louvain, où débute leur édition dans les *Husserliana*.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Philosophie de l'arithmétique* | 1891 | Premier livre ; psychologisme naissant, critiqué par Frege |
+| *Philosophie de l'arithmétique* | 1891 | Ouvrage issu de ses recherches sur le concept de nombre ; discuté par Frege |
 | *Recherches logiques* | 1900-1901 | Critique du psychologisme, théorie de l'intentionnalité |
 | « La philosophie comme science rigoureuse » | 1911 | Manifeste de la phénoménologie |
 | [[D_Oeuvres/Idees_directrices_Husserl/Idees_directrices_Husserl|Idées directrices]] | 1913 | Épochè, réduction, noèse/noème |
 | *Idées II* et *Idées III* | 1952 (posth.) | Constitution de la nature, de la chair et de l'esprit |
 | *Leçons sur la phénoménologie de la conscience intime du temps* | 1928 | Le temps immanent et la rétention |
 | *Logique formelle et logique transcendantale* | 1929 | Logique et subjectivité constitutive |
-| *Méditations cartésiennes* | 1931 (texte allemand 1950) | Le cogito, l'intersubjectivité, la monadologie |
-| *La Crise des sciences européennes et la phénoménologie transcendantale* | 1936 (complété 1954) | Le monde vécu, critique de l'objectivisme |
-| *Expérience et jugement* | 1939 (posth.) | Genèse du jugement, logique anté-prédicative |
+| *Méditations cartésiennes* | 1931 (édition allemande en volume en 1950) | Le cogito et l'intersubjectivité |
+| *La Crise des sciences européennes et la phénoménologie transcendantale* | Conférences de 1935 ; publication partielle en 1936, édition augmentée en 1954 | Le monde vécu et la crise des sciences européennes |
+| *Expérience et jugement* | 1939 (posth.) | Genèse du jugement et logique anté-prédicative |
 
-> **Note :** la fiche initiale portait des fautes corrigées ici — en-tête « Œuvres majeenures », « Volont de faire », et deux lignes doublons pour les *Ideen* de 1913 (une seule œuvre : *Idées directrices…*, I).
+
 
 ## Idées clés
 1. **L'intentionnalité** — Toute conscience est « conscience de quelque chose » : elle n'est pas un réceptacle mais un mouvement vers un objet (thèse héritée de Brentano, transformée).
@@ -50,9 +49,9 @@
 - **Il a influencé :** Heidegger, Sartre, Merleau-Ponty, Lévinas, Gadamer, Ricoeur, Edith Stein, Jan Patočka, Roman Jakobson, la PNS et la théorie de l'esprit.
 
 ## Citations marquantes
-> « Revenir aux choses mêmes ! » — devise de la phénoménologie (*« Zu den Sachen selbst! »* — Hua XIX/1, S.10, *Logische Untersuchungen* II, 1, 1901)
-> « La conscience est toujours conscience de quelque chose. » — **formule scolaire** de l'intentionnalité, non une citation littérale : le thème vient de Brentano (*Psychologie vom empirischen Standpunkt*, 1874) et Husserl le systématise dans *Ideas I* (Hua 3/177).
-> « Le principe de tous les principes : toute intuition originairement donatrice est une source de droit pour la connaissance. » — *Ideas I*, Hua 3/1, §24
+> « Revenir aux choses mêmes ! » — formule traditionnellement associée à la phénoménologie ; attribution littérale et locus non vérifiés (attribué, formule scolaire).
+> « La conscience est toujours conscience de quelque chose. » — résumé de la thèse de l'intentionnalité, et non citation littérale de Husserl (paraphrase).
+> « Le principe de tous les principes : toute intuition originairement donatrice est une source de droit pour la connaissance. » — *Idées directrices…*, I, § 24, traduction française à vérifier sur une édition déterminée (source non vérifiée).
 
 ## Postérité / Héritage
 - **Phénoménologie transcendantale** : Husserl reste la référence — Roman Jakobson, Jan Patočka (qui prolonge le *Lebenswelt*), Luigi Pareyson.
@@ -108,15 +107,10 @@
 - **Conscience** → [[E_Concepts/Conscience/Conscience|Conscience]] — l'intentionnalité de la conscience.
 - **Temps** → [[E_Concepts/Temps/Temps|Temps]] — la conscience intime du temps.
 
-## Notes personnelles
-- Husserl cherche à sauver la philosophie de la psychologisation : il ne veut pas étudier « comment l'esprit fonctionne », mais « comment les essences apparaissent ».
-- Sa méthode est radicale : revenir à l'évidence pure de la conscience — au prix d'un vocabulaire et d'un idéalisme qui ont découragé beaucoup de lecteurs.
-- Le sauvetage des manuscrits à Louvain (1938) est l'un des épisodes décisifs de l'histoire de la philosophie : sans Van Breda, pas de *Husserliana*.
-- La postérité de la notion de **monde vécu** dépasse largement la phénoménologie : elle irrigue la sociologie (Schütz), l'architecture, l'écologie et la critique de la technique.
-- À compléter : la phénoménologie de la chair (*Idées II*) et la question de l'intersubjectivité, encore peu présentes dans le corpus.
-
 ---
-*Créée le : 2026-09-06*
-*Enrichie et rectifiée le : 2026-10-08 (profondeur ≥ 85 l. ; coquilles et doublons d'œuvres corrigés)*
-*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
-*Audit fusion : 2026-10-29 — sections réinjectées relues ; formule de l'intentionnalité déclarée non littérale : elle était entre guillemets comme une citation de Husserl.*
+
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Edmund Husserl](https://plato.stanford.edu/entries/husserl/) — biographie, œuvres, intentionnalité, phénoménologie transcendantale et réception.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Edmund Husserl](https://iep.utm.edu/husserl/) — biographie, postes universitaires et présentation de la phénoménologie.
+
+*Fact-check : 2026-12-22 — vérifié : dates de naissance et décès, parcours universitaire général, œuvres et repères de publication à partir des notices SEP et IEP ; reste à vérifier : collation et édition des citations françaises, ainsi que plusieurs affirmations détaillées de la section « Postérité / Héritage ».*
