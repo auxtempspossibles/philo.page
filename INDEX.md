@@ -226,7 +226,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Naissance : vers 1370, Arezzo (Toscane)
 - [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Naissance : 29 novembre 1766, à Bergerac (Dordogne, France)
 - [[C_Philosophes/Marc_Aurele|Marc Aurèle]] — Né à Rome en 121, Marcus Annius Verus est adopté en 138 par Antonin le Pieux, sur la volonté d'Hadrien. Il mon
-- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
+- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède.
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
 - [[C_Philosophes/Noam_Chomsky|Noam Chomsky]] — Naissance : 7 décembre 1928 à Philadelphie (Pennsylvanie, États-Unis) — Avram Noam Chomsky, fils d'immigrants 
 - [[C_Philosophes/Osho|Osho]] — Naissance : 11 décembre 1931, à Kuchwada (village du district de Raisen, Madhya Pradesh, Inde) — orthographié 
@@ -435,7 +435,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Mikhail_Bakunin|Mikhail Bakounine]] — Naissance : 30 mai 1814 (19 mai au calendrier julien), Prutnevo (gouvernement de Tver, Russie)
 - [[C_Philosophes/Montaigne|Michel de Montaigne]] — Naissance : 28 février 1533, Château de Montaigne (Saint-Michel-de-Montaigne, Périgord, royaume de France) — a
 - [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : château de La Brède, près de Bordeaux, en janvier 1689. Les notices divergent : 18 janvier 1689 se
-- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
+- [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède.
 - [[C_Philosophes/Nicolas_Gomez_Davila|Nicolás Gómez Dávila (dit « Don Colacho »)]] — Naissance : 18 mai 1913 à Bogotá (Colombie), dans une famille de l'élite bogotanaise ; sa mère descendait d'An
 - [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Naissance : 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)
 - [[C_Philosophes/Nietzsche|Friedrich Nietzsche]] — Naissance : 15 octobre 1844, Röcken (Prusse, actuelle Allemagne)
