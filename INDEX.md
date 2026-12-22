@@ -83,7 +83,7 @@ Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Ag
 
 Courants : [[03_Renaissance/Humanisme/Humanisme|Humanisme]] · [[03_Renaissance/Philosophie_Politique/Philosophie_Politique|Philosophie Politique]] · [[03_Renaissance/Science/Science|Science]]
 
-- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Naissance : 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays
+- [[C_Philosophes/Erasme|Érasme de Rotterdam (Desiderius Erasmus)]] — Naissance : 28 octobre 1469, à Rotterdam selon la notice SEP ; l’IEP indique une année de naissance incertaine
 - [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Naissance : 15 février 1564 à Pise, dans le duché de Florence — attesté (SEP, révision 2025 ; Britannica, 2026
 - [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Naissance : 1548 à Nola, près de Naples ; le mois reste incertain (janvier ou février selon le SEP).
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
@@ -369,7 +369,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
 - [[C_Philosophes/Epictete|Épictète]] — Naissance : vers 50–55 apr. J.-C., à Hiérapolis de Phrygie (aujourd'hui Pamukkale, en Turquie) ; mort : probab
 - [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
-- [[C_Philosophes/Erasme|Érasme de Rotterdam (Erasmus)]] — Naissance : 28 octobre 1466 (ou 1469), Rotterdam (Bourgogne, Saint-Empire romain germanique — aujourd'hui Pays
+- [[C_Philosophes/Erasme|Érasme de Rotterdam (Desiderius Erasmus)]] — Naissance : 28 octobre 1469, à Rotterdam selon la notice SEP ; l’IEP indique une année de naissance incertaine
 - [[C_Philosophes/Ernest_Renan|Ernest Renan]] — Naissance : 28 février 1823, Tréguier (Bretagne)
 - [[C_Philosophes/Feuerbach|Ludwig Feuerbach]] — Naissance : 28 juillet 1804, Landshut (électorat de Bavière ; la Bavière devient royaume en 1806).
 - [[C_Philosophes/Fichte|Johann Gottlieb Fichte]] — Naissance : 19 mai 1762 à Rammenau, en Haute-Lusace dans l'électorat de Saxe ; premier fils d'une famille pauv
