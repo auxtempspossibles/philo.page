@@ -1,9 +1,9 @@
 # Jürgen Habermas
 
 ## Biographie
-- **Naissance :** Friedrich Ernst Jürgen Habermas, né le **18 juin 1929** à Düsseldorf, mort le **14 mars 2026** à Starnberg (Bavière) à 96 ans (FAZ, 14 mars 2026 ; Wikipédia DE ; SEP « Habermas » : « b. 1929, d. 2026 »).
-- **Enfance et guerre :** élevé à Gummersbach (Rhénanie-du-Nord-Westphalie) dans une famille bourgeoise conservatrice (père : Ernst Habermas, secrétaire de la chambre de commerce de Cologne) ; fente labiale opérée deux fois, handicap d'élocution qui fera le point de départ de sa réflexion sur la vulnérabilité humaine et la communication (IEP, § 1). Incorporé à la Hitlerjugend en **1944** et appelé sur le front de l'ouest ; choc des procès de Nuremberg — la génération dite des « quarante-cinq » (IEP, § 1 ; SEP, § 1.1).
-- **Études :** Göttingen (1949-1950), Zurich (1950-1951), Bonn (1951-1954) ; rencontre Karl-Otto Apel en 1950/51. Doctorat en **février 1954** à Bonn, sous Rothacker et Becker, sur *Das Absolute und die Geschichte. Von der Zwiespältigkeit in Schellings Denken* → [[C_Philosophes/Schelling|Schelling]].
+- **Naissance et décès :** Habermas naît en 1929 et meurt en 2026 (SEP, § 1 ; IEP, notice « Jürgen Habermas (1929–2026) »).
+- **Enfance et contexte :** il grandit en Rhénanie-du-Nord-Westphalie dans une famille de classe moyenne éduquée et conservatrice (SEP, § 1.1). Les notices consultées situent son enfance et sa formation dans le contexte de l'Allemagne d'après-guerre.
+- **Formation :** il étudie à Göttingen, Zurich et Bonn, puis obtient son doctorat à Bonn en 1954 sur Schelling (SEP, § 1.1).
 - **1953, l'affaire Heidegger :** à 24 ans, il attaque dans la *Frankfurter Allgemeine Zeitung* la réédition (1953) des leçons de métaphysique de 1935 de [[C_Philosophes/Heidegger|Heidegger]], sans que celui-ci retire la formule sur la « vérité et la grandeur intérieures du mouvement nazi » (SEP, § 1.1 ; IEP, § 1).
 - **Francfort, 1956-1959 :** assistant de recherche (*Forschungsassistent*) auprès de **Horkheimer** et **Adorno** à l'**Institut für Sozialforschung** — Adorno l'embauche parce qu'il a lu ses articles — ; rencontre **Marcuse** en 1956. En **1959**, Horkheimer, qui le juge « marxiste dangereux », tente de faire révoquer son poste : Habermas part pour **Marbourg** (SEP, § 1.1).
 - **1961-1981 :** habilitation en 1961 à Marbourg sous **Wolfgang Abendroth** avec *Strukturwandel der Öffentlichkeit* ; la même année professeur extraordinaire à Heidelberg, sur l'intervention de **Gadamer** ; en **1964** il reprend la chaire de philosophie et sociologie de Horkheimer à Francfort — **mais il refuse la direction de l'Institut für Sozialforschung** (SEP, § 1.1). En **1971** il co-dirige avec **Carl Friedrich von Weizsäcker** le Max-Planck-Institut de Starnberg, où se prépare *Théorie de l'agir communicationnel* ; démission en 1981.
@@ -74,16 +74,15 @@
 - **Il a influencé :** la théorie de la **délibération** et de la démocratie participative ; le droit constitutionnel contemporain et le droit cosmopolitique de l'Union européenne (*Die postnationale Konstellation*, 1998) ; les théories de l'espace public (et leur révision postcoloniale et féministe) ; les études de l'audience et de la « société de l'information » ; le débat sur le postmodernisme et sur l'eugénisme (*Die Zukunft der menschlichen Natur*, 2001).
 
 ## Citations marquantes
-> « Daß wir die Reflexion verleugnen, ist Positivismus. » — *Erkenntnis und Interesse* (1968), p. 9 (trad. *Knowledge and Human Interests*, Beacon, 1971, p. vii ; réf. donnée par le SEP, § 1.3).
-> « die Versöhnung der mit sich selber zerfallenden Moderne » — *Die Neue Unübersichtlichkeit* (1985), p. 202.
-> « die universalistischen Fragestellungen der Transzendentalphilosophie, bei gleichzeitiger Detranszendentalisierung des Vorgehens und der Beweisziele, aufzunehmen » — *Vorstudien und Ergänzungen zur Theorie des kommunikativen Handelns* (1984), p. 505 sq.
-> « … daß sie unverändert Heideggers heutige Auffassung wiedergeben » — « Mit Heidegger gegen Heidegger denken », *Frankfurter Allgemeine Zeitung*, n° 170, 25 juillet 1953.
-> « … daß wir gelernt haben, daß der bürgerliche Verfassungsstaat in seiner französischen, amerikanischen oder englischen Gestalt ein historisches Gut ist. » — entretien de 1979, cité par le SEP (§ 1.1, qui donne la référence « 1992a, entretien 3, p. 79 »).
-> « Critical Theory, at Frankfurt School—there was no such thing … no coherent doctrine. » — propos d'un entretien, réf. « 1992a, entretien 4, p. 98 » donnée par le SEP (§ 1.1).
-> « a realm of private individuals assembled into a public body who as citizens transmit the needs of bourgeois society to the state, in order, ideally, to transform political into "rational" authority within the medium of this public sphere. » — essai de 1964, p. 53 de la traduction de 1974 (réf. donnée par le SEP, § 1.2 ; le titre de l'essai n'a pas pu être vérifié).
-> « Au lieu d'imposer à tous les autres une maxime dont je veux qu'elle soit une loi universelle, je dois soumettre ma maxime à tous les autres afin d'examiner par la discussion sa prétention à l'universalité. » — *Morale et communication. Conscience morale et activité communicationnelle*, Cerf, 1986, p. 88 (trad. fr. de *Moralbewusstsein und kommunikatives Handeln*, 1983).
-> « Irgendwie ist es ein "symbolischer Akt", der zum Ende der Frankfurter Schule gehört. » — lettre à Herbert Marcuse, 1971, citée dans S. Müller-Doohm, *Jürgen Habermas. Eine Biographie*, Suhrkamp, 2014, p. 226 (réf. donnée par la Wikipédia DE).
-
+> La négation de la réflexion est caractéristique du positivisme. (paraphrase)
+> La modernité qui se divise d'avec elle-même appelle une réconciliation. (paraphrase)
+> Habermas propose de reprendre les questions universalistes de la philosophie transcendantale tout en détranscendantalisant la démarche et ses objectifs de preuve. (paraphrase)
+> Dans son intervention de 1953 contre Heidegger, Habermas relève que la réédition reproduit sans changement la position contemporaine de l'auteur. (paraphrase)
+> Le SEP rapporte que Habermas décrit l'État constitutionnel bourgeois comme un acquis historique. (paraphrase)
+> Dans un entretien, Habermas récuse l'idée que l'École de Francfort ait constitué une doctrine cohérente. (paraphrase)
+> Habermas caractérise l'espace public bourgeois comme un espace où les besoins de la société sont transmis à l'État sous l'exigence d'une autorité rationnelle. (paraphrase)
+> Habermas reformule le principe d'universalisation comme une mise à l'épreuve de la maxime par la discussion avec tous les concernés. (paraphrase)
+> Une lettre à Marcuse présente un geste symbolique comme marquant la fin de l'École de Francfort. (paraphrase)
 ## Portée et limites
 
 - Habermas est **l'un des philosophes allemands les plus influents de la seconde moitié du XXe siècle** : théorie critique, sociologie, philosophie du droit, éthique de la discussion.
@@ -136,16 +135,9 @@
 - **Le métarécit** → [[E_Concepts/Metarecit/Metarecit|Le métarécit]]
 - **La post-vérité** → [[E_Concepts/Post-verite/Post-verite|La post-vérité]]
 
-## Notes personnelles
-- Habermas est le grand « reconstructionniste » du XXe : sauver le projet émancipateur des Lumières sans métaphysique, en le cherchant dans la communication. Sa méthode (reconstruction rationnelle) vise les conditions de possibilité d'une pratique, non la prescription d'un contenu.
-- Tension de fond : son idéal suppose des participants égaux au débat, alors que l'argent, les médias et les rapports de force n'ont pas disparu. C'est là que se jouent les critiques de Foucault et de Luhmann, et que sa propre notion d'« opinion publique réflexive » (SEP, § 1.2) reste le maillon le plus fragile de l'édifice.
-- L'épisode de 1967 (« Linksfaschismus ») rappelle qu'il défendait aussi les institutions libérales face au mouvement étudiant — ce que ses admirateurs d'alors ont souvent mal établi.
-- Divergences de datation relevées entre sources : *Theorie und Praxis* est daté de 1971 (IEP, Suhrkamp) et de 1963 (Wikipédia FR) ; *Der philosophische Diskurs der Moderne* de 1985 (IEP, Wikipédia DE) et de 1988 (Wikipédia FR) ; *Zur Logik der Sozialwissenschaften* de 1967 (IEP) et de 1970 (Wikipédia FR). Retenu ici : IEP.
-- Les pages citées pour *Strukturwandel* et *Faktizität und Geltung* sont celles des traductions anglaises (MIT Press 1989 ; MIT Press 1996) reprises par le SEP ; l'original allemand est l'édition Luchterhand, Darmstadt, 1962.
-- La fiche de [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]] lui oppose un « grand récit dépassé » : l'opposition n'a pas pu être vérifiée dans le SEP ni dans l'IEP, qui citent plutôt Foucault, Derrida et Rorty comme critiques poststructuralistes.
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Jürgen Habermas](https://plato.stanford.edu/entries/habermas/) — biographie (§ 1), évolution des œuvres et analyses des théories de l'agir communicationnel, de l'éthique du discours et de la démocratie.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Jürgen Habermas (1929–2026)](https://iep.utm.edu/habermas/) — chronologie générale, œuvres majeures et thèmes de la théorie critique.
 
 ---
-*Créée le : 2026-09-08 (axe XXe — fiche Habermas, Axe 3 du plan)*
-*Enrichie le : 2026-09-27 (creusement — sources : Wikipédia DE et FR, Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy)*
-*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
-*Audit fusion : 2026-10-29 — sections réinjectées relues ; superlatif « le philosophe allemand le plus influent » ramené à « l'un des plus influents » ; la limite sur la sphère publique est datée (*Ein neuer Strukturwandel der Öffentlichkeit*, 2022).*
+*Fact-check : 2026-12-21 — vérifié : années de naissance et de décès, parcours général et principaux thèmes doctrinaux dans les notices SEP et IEP ; reste à vérifier : dates précises, détails biographiques, références bibliographiques détaillées et citations de première main.*
