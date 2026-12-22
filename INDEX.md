@@ -237,7 +237,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Proust|Marcel Proust]] — Naissance : 10 juillet 1871, Auteuil (Paris)
 - [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Naissance : 23 octobre 1813, à La Rochelle (Charente-Maritime, France)
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
-- [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
+- [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
 - [[C_Philosophes/Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (France)
@@ -463,7 +463,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris — dates confirmées par la SEP, Britannica et Wikidata (l'arrondissement de nai
 - [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Naissance : 27 janvier 1775, Leonberg (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (ville libre du Saint-Empire, aujourd'hui Gdańsk, Pologne)
-- [[C_Philosophes/Seneque|Sénèque]] — Lucius Annaeus Seneca est né vers 4 av. J.-C. à Cordoue (Corduba) en Hispanie, dans une famille de l'ordre équ
+- [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris.
 - [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
