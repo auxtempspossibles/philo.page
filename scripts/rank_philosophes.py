@@ -71,15 +71,8 @@ def lines_of(name):
         return sum(1 for _ in fh)
 
 
-def main(args):
-    top = None if "--all" in args else 25
-    max_lines = None
-    for i, a in enumerate(args):
-        if a == "--top" and i + 1 < len(args):
-            top = int(args[i + 1])
-        if a == "--max-lines" and i + 1 < len(args):
-            max_lines = int(args[i + 1])
-
+def compute_rows():
+    """Renvoie (lignes triées, noms connus) — utilisé par main() et next_task.py."""
     known = set(fiches())
     inbound = {n: set() for n in known}
 
@@ -103,6 +96,19 @@ def main(args):
 
     rows = [(len(inbound[n]), lines_of(n), n) for n in known]
     rows.sort(key=lambda r: (-r[0], r[1], r[2]))
+    return rows, known
+
+
+def main(args):
+    top = None if "--all" in args else 25
+    max_lines = None
+    for i, a in enumerate(args):
+        if a == "--top" and i + 1 < len(args):
+            top = int(args[i + 1])
+        if a == "--max-lines" and i + 1 < len(args):
+            max_lines = int(args[i + 1])
+
+    rows, known = compute_rows()
     if max_lines is not None:
         rows = [r for r in rows if r[1] <= max_lines]
     if top is not None:

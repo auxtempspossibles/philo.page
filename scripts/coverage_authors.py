@@ -70,15 +70,11 @@ def resolve(path, here, content):
     return None
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--json", action="store_true")
-    ap.add_argument("--full", action="store_true")
-    a = ap.parse_args()
-
+def analyze():
+    """Calcule les deux couvertures et les ensembles nécessaires aux autres scripts."""
     content = collect()
-    here_of = {k: os.path.dirname(k) for k in content}
-    pens = {f for f in content if is_thinker(f)}
+    here_of = {key: os.path.dirname(key) for key in content}
+    pens = {fiche for fiche in content if is_thinker(fiche)}
 
     linked, declared = set(), set()
     by_card = defaultdict(set)
@@ -113,6 +109,27 @@ def main():
                     if r and is_thinker(r):
                         declared.add(r)
 
+    return {
+        "content": content,
+        "pens": pens,
+        "linked": linked,
+        "declared": declared,
+        "by_card": by_card,
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--json", action="store_true")
+    ap.add_argument("--full", action="store_true")
+    a = ap.parse_args()
+
+    result = analyze()
+    content = result["content"]
+    pens = result["pens"]
+    linked = result["linked"]
+    declared = result["declared"]
+    by_card = result["by_card"]
     false_pos = sorted(linked - declared)
     total, strict = len(pens), len(declared)
     data = {

@@ -112,6 +112,8 @@ La CI (`.github/workflows/quality.yml`) exécute une **porte à deux étages** �
 | [`scripts/source_check.py`](./scripts/source_check.py) | Vérification du contenu réel (`<title>`) des URLs de sources primaires (détecte les faux HTTP 200) |
 | [`scripts/ia_page.py`](./scripts/ia_page.py) | Extraction d'une page d'imprimé sur Internet Archive sans télécharger tout le volume |
 | [`scripts/empreinte.py`](./scripts/empreinte.py) | Calcul CLI du score d'empreinte philosophique sur 100 |
+| [`scripts/context_pack.py`](./scripts/context_pack.py) | Dossier de contexte ciblé pour une fiche (gabarit, graphe, collation, métriques, porte stricte, issue liée) |
+| [`scripts/next_task.py`](./scripts/next_task.py) | File de tâches agrégée : croise centralité, couverture, baseline, erreurs `pr_check` et issues `agent-ready` |
 
 ### Maillage inline et rétro-maillage (`scripts/suggest_links.py`)
 
