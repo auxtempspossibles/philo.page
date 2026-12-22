@@ -354,7 +354,6 @@ E_Concepts/Utopie/Utopie.md
 E_Concepts/Zoon_politikon/Zoon_politikon.md
 F_Auteurs_Contemporains/Achille_Mbembe.md
 F_Auteurs_Contemporains/Aime_Cesaire.md
-F_Auteurs_Contemporains/Bernard_Stiegler.md
 F_Auteurs_Contemporains/Donna_Haraway.md
 F_Auteurs_Contemporains/Edward_S_Herman.md
 F_Auteurs_Contemporains/Edward_Said.md
