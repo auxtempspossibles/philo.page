@@ -186,7 +186,7 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 - [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
 - [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
-- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (Essonne, France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
 - [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
@@ -495,7 +495,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 - [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
-- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Ville-en-Tardenois (France)
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (Essonne, France)
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
 - [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
