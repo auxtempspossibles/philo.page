@@ -110,7 +110,7 @@ Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumi
 - [[C_Philosophes/Kant|Immanuel Kant]] — Naissance : 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
 - [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Naissance : 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique) — dans une famille d
 - [[C_Philosophes/Malebranche|Nicolas Malebranche]] — Naissance : 6 août 1638, Paris (royaume de France)
-- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : 18 janvier 1689, château de La Brède (près de Bordeaux, royaume de France)
+- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : château de La Brède, près de Bordeaux, en janvier 1689. Les notices divergent : 18 janvier 1689 se
 - [[C_Philosophes/Pascal|Blaise Pascal]] — Naissance : 19 juin 1623, Clermont-Ferrand (Auvergne, royaume de France)
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
 - [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
@@ -434,7 +434,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Rochefort-sur-Mer (Charente-Maritime) — fils d'un capitaine d'artillerie coloniale (
 - [[C_Philosophes/Mikhail_Bakunin|Mikhail Bakounine]] — Naissance : 30 mai 1814 (19 mai au calendrier julien), Prutnevo (gouvernement de Tver, Russie)
 - [[C_Philosophes/Montaigne|Michel de Montaigne]] — Naissance : 28 février 1533, Château de Montaigne (Saint-Michel-de-Montaigne, Périgord, royaume de France) — a
-- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : 18 janvier 1689, château de La Brède (près de Bordeaux, royaume de France)
+- [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : château de La Brède, près de Bordeaux, en janvier 1689. Les notices divergent : 18 janvier 1689 se
 - [[C_Philosophes/Nick_Bostrom|Nick Bostrom]] — Naissance : 10 mars 1973, Helsingborg, Suède
 - [[C_Philosophes/Nicolas_Gomez_Davila|Nicolás Gómez Dávila (dit « Don Colacho »)]] — Naissance : 18 mai 1913 à Bogotá (Colombie), dans une famille de l'élite bogotanaise ; sa mère descendait d'An
 - [[C_Philosophes/Nicolas_de_Cues|Nicolas de Cues (Nikolaus von Kues, Nicolaus Cusanus)]] — Naissance : 1401, Kues (Cues, Trèves, Saint-Empire romain germanique)

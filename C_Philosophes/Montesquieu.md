@@ -1,41 +1,40 @@
 # Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)
 
 ## Biographie
-- **Naissance :** 18 janvier 1689, château de La Brède (près de Bordeaux, royaume de France)
+- **Naissance :** château de La Brède, près de Bordeaux, en janvier 1689. Les notices divergent : **18 janvier 1689 selon Britannica**, **19 janvier 1689 selon la Stanford Encyclopedia of Philosophy (SEP)** ; ces deux dates sont signalées sans trancher.
 - **Décès :** 10 février 1755, Paris
 - **Contexte historique :** fin du règne de Louis XIV, Régence (Philippe d'Orléans), Louis XV. La monarchie absolue s'essouffle ; l'Angleterre de la Glorieuse Révolution (1688), régime parlementaire et monarchie constitutionnelle, devient la référence constante de Montesquieu.
-- **Formation :** docteur en droit ; orphelin de père à sept ans, élevé par son oncle l'abbé de Secondat, qui lui transmettra sa charge.
-- **Parlementaire :** **1714**, conseiller au Parlement de Bordeaux. **30 avril 1715**, mariage avec Marie Jeanne de Lartigue (trois enfants : Jean-Baptiste 1716, Marie 1717, Denise 1727). **1716**, hérite de son oncle le baron de Montesquieu, président à mortier au Parlement — il devient riche et occupe une charge sommitale.
-- **Directeur de l'Académie de Bordeaux :** 1718, 1726, 1735, 1748.
-- **Retrait :** **1726**, il vend sa charge et se retire de la vie parlementaire, s'installant à Paris et à La Brède pour se consacrer aux lettres.
-- **Académie française :** élu le **5 janvier 1728** (réception le 24 janvier, **fauteuil 2**).
-- **Voyages :** d'avril 1728 au printemps 1731, grands voyages : Autriche-Hongrie, Italie, Allemagne, Hollande, puis l'Angleterre (novembre 1729 – 1731), où il observe de près le régime parlementaire. Franc-maçon, initié le 12 mai 1730 à la loge Horn de Londres.
+- **Formation et famille :** études au collège de Juilly, puis diplôme de droit à Bordeaux en **1708** et poursuite de sa formation à Paris. Sa mère, Marie-Françoise de Pesnel, meurt en **1696**, lorsqu'il a sept ans (Britannica). Son père, Jacques de Secondat, meurt en **1713**, et non lorsqu'il a sept ans ; il revient alors administrer les domaines de La Brède (SEP et Britannica).
+- **Parlementaire :** en **1715**, il épouse Jeanne de Lartigue, protestante, avec laquelle il a un fils et deux filles. En **1716**, il hérite de son oncle **Jean-Baptiste, baron de Montesquieu**, de domaines, du titre et de la charge de président à mortier au Parlement de Bordeaux. Il ne s'agit pas d'une charge transmise par un oncle abbé. Le Parlement est une institution judiciaire et administrative, non un parlement législatif au sens actuel (SEP, § 1 ; Britannica).
+- **Activité scientifique :** membre actif de l'Académie de Bordeaux, il s'intéresse notamment à la physique, à la géologie et à la biologie.
+- **Retrait :** la vente de sa charge est datée de **1725 par la SEP**, de **1726 par Britannica** ; cette divergence est conservée sans arbitrage.
+- **Académie française :** élu en **1728**, il y prend séance le **24 janvier** (Britannica).
+- **Voyages :** départ en avril **1728**, passage par l'Autriche, la Hongrie, l'Italie, l'Allemagne et la Hollande ; séjour en Angleterre de la fin d'octobre **1729** au printemps **1731**, selon Britannica. Il assiste aux débats parlementaires, rejoint la Royal Society et devient franc-maçon. Son observation des institutions anglaises nourrit sa réflexion politique.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
 | *Lettres persanes* | 1721 | Publié à Amsterdam, anonyme. Roman épistolaire : Usbek et Rica, Persans à Paris, observent la société française avec un regard étranger (le « regard décalé »). Premier succès littéraire. |
 | *Considérations sur les causes de la grandeur des Romains et de leur décadence* | 1734 | Anonyme. Essai historique : mœurs, lois, guerres, corruption interne — pourquoi Rome a-t-elle grandi, puis décliné ? |
-| *Réflexions sur la monarchie universelle* | 1734 | Rédigées et imprimées en 1734 ; Montesquieu fit détruire tous les exemplaires sauf un. |
+| *Réflexions sur la monarchie universelle* | 1724 selon la SEP | La notice les situe parmi les écrits mineurs de cette période ; la chronologie de l'impression n'est pas établie ici. |
 | [[D_Oeuvres/De_lesprit_des_lois_Montesquieu/De_lesprit_des_lois_Montesquieu|De l'esprit des lois]] | 1748 | Publié anonyme à Genève (J. Barrillot), **31 livres**. Œuvre maîtresse : le grand livre de la science politique moderne. |
-| *Défense de l'Esprit des lois* | 1750 | Début février 1750 : réponse aux critiques jansénistes (*Nouvelles ecclésiastiques*). |
-| *Index* de *L'Esprit des lois* | 1751 | Appareil de renvois de l'œuvre. |
-| *Lettres familières* | 1767 | Posthume, publiées par l'abbé Guasco. |
-| *Mes pensées* | 1899 | Carnets intimes (1726-1727 → 1755) ; première édition presque intégrale en 1899 (Barckhausen, Société des bibliophiles de Guyenne). |
+| *Défense de l'Esprit des lois* | 1750 | Réponse aux critiques de l'ouvrage (SEP, § 1). |
+
+En **1751**, *De l'esprit des lois* est mis à l'**Index des livres interdits** par l'Église catholique : il ne s'agit pas d'une œuvre de Montesquieu intitulée *Index* (SEP, § 1).
 
 ## Idées clés
 1. **L'esprit général et le relativisme méthodique** — Chaque peuple a des lois qui naissent de son **esprit général** : climat, religion, mœurs, commerce, histoire, forme de gouvernement. Il n'y a pas de loi universelle hors-sol ; mais ce n'est pas un relativisme moral absolu : chaque peuple a des lois *plus conformes à sa nature*. C'est un **relativisme méthodique** : comprendre avant de juger.
-2. **La séparation des pouvoirs** (*ESL*, XI, 6) — « Il y a, dans chaque état, trois sortes de pouvoirs » : la puissance **législative**, la puissance **exécutrice** des choses qui dépendent du droit des gens, et la puissance **exécutrice** de celles qui dépendent du droit civil, « qu'on appellera la puissance de juger ». La formule moderne « législatif / exécutif / judiciaire » est une codification postérieure de cette tripartition. Le principe : « Tout serait perdu, si le même homme, ou le même corps […] exerçoient ces trois pouvoirs ».
+2. **La séparation des pouvoirs** (*ESL*, XI, 6) — Montesquieu distingue le pouvoir législatif, l'exécutif relatif au droit des gens et celui relatif au droit civil, qu'il nomme pouvoir de juger. Il analyse les risques de leur réunion dans les mêmes mains. La formulation moderne « législatif / exécutif / judiciaire » résume cette distinction sans reprendre exactement sa terminologie.
 3. **La typologie des gouvernements** (*ESL*, II, 1) — Trois formes : la **république** (au sens large : démocratie ou aristocratie, gouvernement du bien public), la **monarchie** (un seul gouverne par des lois fixes, l'appui d'un intermédiaire), le **despotisme** (un seul sans loi, par la seule volonté). Prolongement modernisé de la *Politique* d'Aristote, avec les formes corrompues.
 4. **Le principe de chaque gouvernement** (*ESL*, V) — Tout gouvernement a un ressort : la **vertu** (amour de l'égalité) en démocratie, l'**honneur** (la distinction) en monarchie, la **crainte** en despotisme. Corruptions correspondantes : excès d'égalité, excès des nobles, excès du prince. La crainte engendre le despotisme, qui se détruit lui-même par excès.
-5. **Le suffrage et la démocratie** (*ESL*, II, 2) — « Le suffrage par le sort est de la nature de la démocratie ; le suffrage par choix est de celle de l'aristocratie. » Le sort n'abaisse personne — chacun peut être choisi — et convient à l'égalité démocratique ; le choix suppose au contraire un mérite à déceler.
-6. **La liberté politique** (*ESL*, XI, 3) — « La liberté est le droit de faire tout ce que les lois permettent. » Elle n'est ni l'indépendance ni « faire ce que l'on veut » : dans un État où il y a des lois, elle suppose la sûreté de chacun face à l'arbitraire — et naît du gouvernement modéré, pas du seul gouvernement populaire.
-7. **« Le pouvoir arrête le pouvoir »** (*ESL*, XI, 4) — « C'est une expérience éternelle, que tout homme qui a du pouvoir est porté à en abuser ; il va jusqu'à ce qu'il trouve des limites. » Le remède : « que, par la disposition des choses, le pouvoir arrête le pouvoir » — la limite doit être dans la constitution, pas dans la bonne volonté des hommes.
-8. **Le gouvernement modéré et les pouvoirs intermédiaires** (*ESL*, II, 4) — La modération est la condition du gouvernement libre. Dans la monarchie, les **pouvoirs intermédiaires** (noblesse, parlements, corps) « constituent la nature du gouvernement monarchique » et tempèrent le pouvoir du prince : sans eux, on glisse au despotisme.
-9. **La représentation** (*ESL*, XI, 6) — « Comme, dans un état libre, tout homme qui est censé avoir une âme libre doit être gouverné par lui-même, il faut que le peuple fasse, par ses représentants, tout ce qu'il ne peut faire par lui-même. » Clef de voûte de la représentation moderne ; la formule abrégée « Tout homme libre doit être gouverné par lui-même » qui circule aujourd'hui est une troncature de ce passage.
-10. **Le commerce adoucit les mœurs** (*ESL*, XX, 1-2) — « Le commerce guérit des préjugés destructeurs ; et c'est presque une règle générale que, partout où il y a des mœurs douces, il y a du commerce, et que, partout où il y a du commerce, il y a des mœurs douces. » L'esprit du commerce « porte à la paix » : deux nations qui négocient se rendent réciproquement dépendantes. Amorce d'un internationalisme des Lumières.
-11. **La critique de l'esclavage** (*ESL*, XV, 5) — L'un des premiers grands livres européens contre l'esclavage : Montesquieu y retourne l'ironie contre les planteurs — « Le sucre serait trop cher, si l'on ne faisait travailler la plante qui le produit par des esclaves. »
-12. **Le climat et les mœurs** — Dans les livres sur le climat, Montesquieu cherche des causes naturelles (climat, géographie) aux comportements collectifs : peuples du Nord plus « robustes », peuples du Sud plus « sensibles ». Thèse aujourd'hui abandonnée, mais caractéristique d'une anthropologie des Lumières qui veut dégager des lois empiriques des sociétés.
+5. **Le suffrage et la démocratie** (*ESL*, II, 2) — Montesquieu associe le tirage au sort au principe démocratique et l'élection au principe aristocratique ; il examine ensuite les conditions et limites de ces procédés.
+6. **La liberté politique** (*ESL*, XI, 3) — Montesquieu distingue liberté politique et indépendance : la liberté civile s'entend dans les limites fixées par les lois. La sûreté des citoyens dépend également de l'organisation du gouvernement (paraphrase du livre XI, chapitres III–VI).
+7. **Le pouvoir limité par le pouvoir** (*ESL*, XI, 4) — Montesquieu soutient qu'il faut organiser les institutions de sorte que les pouvoirs se limitent mutuellement, plutôt que de compter sur la seule vertu des gouvernants (paraphrase).
+8. **Le gouvernement modéré et les pouvoirs intermédiaires** (*ESL*, II, 4) — Montesquieu présente les pouvoirs intermédiaires comme constitutifs de la monarchie et leur attribue un rôle dans la limitation du pouvoir princier (paraphrase).
+9. **La représentation** (*ESL*, XI, 6) — Montesquieu expose les raisons pratiques pour lesquelles le peuple exerce par représentants les fonctions qu'il ne peut accomplir directement ; cette proposition appartient à son analyse de la constitution anglaise (paraphrase).
+10. **Le commerce et les mœurs** (*ESL*, XX, 1-2) — Montesquieu analyse comment les échanges peuvent influer sur les mœurs et les relations entre peuples ; il ne s'agit pas d'une loi sans exception.
+11. **Esclavage et ironie** (*ESL*, XV, 5-8) — Au chapitre V, Montesquieu adopte ironiquement la voix de ceux qui prétendent justifier l'esclavage des Africains, puis poursuit sa réflexion sur son origine et sa légitimité aux chapitres suivants. Le passage doit se lire dans ce contexte polémique.
+12. **Le climat et les mœurs** — Dans les livres consacrés au climat, Montesquieu examine son influence supposée sur les sociétés et les comportements. Ces propositions doivent être replacées dans leur contexte intellectuel et ne constituent pas des résultats scientifiques actuels.
 13. **La comparaison comme méthode** — Rome, l'Angleterre, la France, la Perse, la Chine, les républiques antiques : Montesquieu compare pour dégager des lois générales. C'est l'esprit scientifique appliqué à l'humain — l'**observation** comparative avant l'heure, qui annonce les sciences sociales.
 
 ## Courant / École philosophique
@@ -62,15 +61,12 @@ Les *Lettres persanes* restent le premier grand **essai satirique** des Lumière
 - **Il a influencé :** la **Révolution française** (Déclaration de 1789, Constitution de 1791), la Constitution des États-Unis (Madison et Hamilton — les *Federalist Papers* citent Montesquieu), **Constant** (libéralisme), **Tocqueville**, toute la science politique moderne
 
 ## Citations marquantes
-> « C'est une expérience éternelle, que tout homme qui a du pouvoir est porté à en abuser ; il va jusqu'à ce qu'il trouve des limites. Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » — *De l'esprit des lois*, XI, 4
-> « Il y a, dans chaque état, trois sortes de pouvoirs ; la puissance législative, la puissance exécutrice des choses qui dépendent du droit des gens, et la puissance exécutrice de celles qui dépendent du droit civil. On appellera cette dernière la puissance de juger. » — *De l'esprit des lois*, XI, 6
-> « La liberté est le droit de faire tout ce que les lois permettent. » — *De l'esprit des lois*, XI, 3
-> « Le suffrage par le sort est de la nature de la démocratie ; le suffrage par choix est de celle de l'aristocratie. » — *De l'esprit des lois*, II, 2
-> « Le sucre serait trop cher, si l'on ne faisait travailler la plante qui le produit par des esclaves. » — *De l'esprit des lois*, XV, 5
-> « Le commerce guérit des préjugés destructeurs ; et c'est presque une règle générale que, partout où il y a des mœurs douces, il y a du commerce, et que, partout où il y a du commerce, il y a des mœurs douces. » — *De l'esprit des lois*, XX, 1
-> « Si je savais quelque chose utile à ma famille et qui ne le fût pas à ma patrie, je chercherais à l'oublier. Si je savais quelque chose utile à ma patrie, et qui fût préjudiciable à l'Europe, ou bien qui fût utile à l'Europe et préjudiciable au genre humain, je le regarderais comme un crime. » — *Pensées diverses*, *Œuvres complètes*, éd. Firmin Didot, 1854, p. 622
-> « Il est quelquefois nécessaire de changer certaines lois. Mais le cas est rare ; et lorsqu'il arrive, il n'y faut toucher que d'une main tremblante. » — *Lettres persanes*, lettre 80, éd. Lemerre, 1873, p. 175
-> « L'étude a été pour moi le souverain remède contre les dégoûts, n'ayant jamais eu de chagrin qu'une heure de lecture ne m'ait ôté. » — *Mes pensées*, éd. Pléiade, 1949, p. 975
+> « C'est une expérience éternelle, que tout homme qui a du pouvoir est porté à en abuser ; il va jusqu'à ce qu'il trouve des limites. Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » — *De l'esprit des lois*, XI, 4 (statut : attesté ; Wikisource, éd. Nourse, 1772).
+> « Il y a, dans chaque état, trois sortes de pouvoirs ; la puissance législative, la puissance exécutrice des choses qui dépendent du droit des gens, et la puissance exécutrice de celles qui dépendent du droit civil. On appellera cette dernière la puissance de juger. » — *De l'esprit des lois*, XI, 6 (statut : attesté ; Wikisource, éd. Nourse, 1772).
+> « La liberté est le droit de faire tout ce que les lois permettent. » — *De l'esprit des lois*, XI, 3 (statut : attesté ; Wikisource, éd. Nourse, 1772).
+> « Le suffrage par le sort est de la nature de la démocratie ; le suffrage par choix est de celle de l'aristocratie. » — *De l'esprit des lois*, II, 2 (statut : attesté ; Wikisource, éd. Nourse, 1772).
+> « Le sucre seroit trop cher, si l’on ne faisoit travailler la plante qui le produit par des esclaves. » — *De l'esprit des lois*, XV, 5 (statut : attesté ; Wikisource, éd. Nourse, 1772 ; orthographe de l’édition consultée).
+> « Tout seroit perdu, si le même homme, ou le même corps des principaux, ou des nobles, ou du peuple, exerçoient ces trois pouvoirs » — *De l'esprit des lois*, XI, 6 (statut : attesté ; Wikisource, éd. Nourse, 1772).
 
 ## Liens avec d'autres philosophes
 - **Repère · [[D_Oeuvres/Les_Origines_de_la_France_contemporaine/Les_Origines_de_la_France_contemporaine|Les Origines de la France contemporaine]]** (1875-1894) → l'attention aux milieux et aux institutions, que Taine prolonge par l'analyse du despotisme administratif.
@@ -98,32 +94,28 @@ Les *Lettres persanes* restent le premier grand **essai satirique** des Lumière
 - **Liberté** → [[E_Concepts/Liberte/Liberte|Liberté]]
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]]
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]]
-- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — troisième gouvernement, « sans loi & sans regle » (ESL II, 1) ; principe : la crainte.
+- **Despotisme** → [[E_Concepts/Despotisme/Despotisme|Despotisme]] — troisième type de gouvernement dans la typologie de *De l'esprit des lois* (II, 1) ; Montesquieu lui associe la crainte.
 - **Tolérance** → [[E_Concepts/Tolerance/Tolerance|Tolérance]]
 - **Histoire** → [[E_Concepts/Histoire/Histoire|Histoire]]
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]]
 - **Méthode** → [[E_Concepts/Methode/Methode|Méthode]]
 - **Dignité de l'homme** → [[E_Concepts/Dignite_Homme/Dignite_Homme|Dignité de l'homme]]
 
-## Notes personnelles
-Montesquieu ne veut pas la révolution, mais une **monarchie constitutionnelle** à l'anglaise : son influence est libérale et conservatrice à la fois. Sa *Défense de l'Esprit des lois* répond aux critiques (jansénistes, jésuites) en insistant sur la tolérance et le pluralisme des régimes.
+## Lecture et limites
+L'Angleterre fournit à Montesquieu un cas majeur d'analyse de la liberté politique, sans constituer une recette universelle. Il étudie les lois en relation avec les institutions et les circonstances historiques ; sa critique du despotisme et de l'arbitraire traverse *De l'esprit des lois* (SEP, §§ 1 et 4). La comparaison des régimes et l'examen des conditions de la liberté sont au cœur de sa méthode.
 
-*L'Esprit des lois* n'est pas seulement un traité : c'est une **machine de pensée**. Chaque livre croise variables politiques, climatiques, religieuses, économiques — cette méthode comparative fait de lui le père de la science politique moderne et un précurseur de l'analyse institutionnelle.
+La distinction entre république (démocratie ou aristocratie), monarchie et despotisme organise son analyse des gouvernements (*De l'esprit des lois*, II, 1). La théorie doit être lue avec son contexte historique et ses catégories propres, non assimilée sans nuance aux constitutions contemporaines.
 
-Montesquieu ne confond pas **république** et **démocratie** : la république désigne tout gouvernement où le bien public est la fin suprême (démocratie ou aristocratie). La démocratie directe exige une vertu civique que les grands États modernes ont perdue ; c'est pourquoi la monarchie constitutionnelle paraît plus adaptée aux nations européennes de son temps.
+La [[E_Concepts/Justice/Justice|justice]] et la liberté politique sont liées chez Montesquieu à l'existence de lois et à des garanties contre l'arbitraire. Dans sa discussion des pouvoirs, il examine les conditions institutionnelles permettant que le pouvoir limite le pouvoir (*De l'esprit des lois*, XI, 3-6).
 
-La pensée de Montesquieu sur la [[E_Concepts/Justice/Justice|justice]] mérite d'être soulignée : certaines lois peuvent être injustes tout en étant adaptées à un peuple. La liberté politique suppose à la fois des lois conformes à l'esprit général et des garanties contre l'arbitraire — d'où la séparation des pouvoirs comme rempart principal.
+De retour de ses voyages, Montesquieu travaille à La Brède à ses ouvrages historiques et politiques (SEP, § 1).
 
-**La Brède** reste le lieu de travail de Montesquieu : de retour de Londres, il s'y retire pour recueillir et ordonner ses pensées — Sainte-Beuve le peint « ne voyant que ses livres et ses arbres », et c'est là qu'il rédige les *Considérations* (1734) puis *L'Esprit des lois*.
-
-L'**Angleterre** est le fil rouge de toute l'œuvre : du *Voyage* (« L'Angleterre est à présent le pays le plus libre qui soit au monde, je n'en excepte aucune république ») à XI, 6, le régime parlementaire est le laboratoire où Montesquieu observe une liberté qui existe réellement, à côté des modèles historiques (Rome, les républiques antiques) et des contre-modèles (despotisme, esclavage).
-
-La maxime de la lettre 80 des *Lettres persanes* — ne toucher aux lois que « d'une main tremblante » — dit la **prudence** fondamentale de Montesquieu : réformateur, il n'est pas révolutionnaire ; la Constitution, chez lui, se transforme par équilibre des forces, jamais par rupture.
-
-La satire religieuse des *Lettres persanes* est de même force : « Aussi puis-je t'assurer qu'il n'y a jamais eu de royaume où il y ait eu tant de guerres civiles que dans celui du Christ » (lettre 95) — la [[E_Concepts/Tolerance/Tolerance|tolérance]] traverse toute l'œuvre, du perspectivisme des *Lettres* à la *Défense de l'Esprit des lois* contre les jansénistes.
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Baron de Montesquieu](https://plato.stanford.edu/entries/montesquieu/) — biographie, œuvres, contexte et analyse politique (§§ 1–4).
+- **Encyclopédie** — [Encyclopaedia Britannica — Montesquieu](https://www.britannica.com/biography/Montesquieu) — chronologie biographique et date de naissance.
+- **Source primaire** — [Montesquieu, *De l’esprit des lois* (éd. Nourse, 1772), livre II](https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois_%28%C3%A9d._Nourse%29/Livre_2) — transcription consultée, typologie des gouvernements et suffrage, II, 1–2.
+- **Source primaire** — [Montesquieu, *De l’esprit des lois* (éd. Nourse, 1772), livre XI](https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois_%28%C3%A9d._Nourse%29/Livre_11) — transcription consultée, liberté politique et constitution anglaise, XI, 3–6.
+- **Source primaire** — [Montesquieu, *De l’esprit des lois* (éd. Nourse, 1772), livre XV](https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois_%28%C3%A9d._Nourse%29/Livre_15) — transcription consultée, discussion de l’esclavage, XV, 5–8.
 
 ---
-*Créée le : 2026-09-06*
-*Enrichie le : 2026-09-22 (creusement « un philosophe à la fois » : 91 → 126 lignes, section `## Postérité / Héritage`, 13 idées clés, 9 citations sourcées livre/chapitre, table des œuvres complétée ; corrections : vente de charge 1718 → 1726, citation sur l'esclavage reformulée d'après XV, 5, forme complète de XI, 6 rétablie ; retraitées comme non retrouvées : « La clémence est la vertu d'un roi », « Pour juger de la loi, il faut être dans l'esprit du législateur », la citation V, 7 « sentiment de sa faiblesse »).*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
-*Fact-check (2026-09-22) : dates (18 janv. 1689 / 10 févr. 1755), élection Académie française (5 janv., réception 24 janv. 1728, fauteuil 2), vente de la charge (1726), voyages (avr. 1728 – print. 1731) — Britannica + montesquieu.huma-num.fr ; citations attestées sur le texte primaire : XI, 3 / XI, 4 / XI, 6 / II, 1-2 / XV, 5 / XX, 1 (éd. Nourse 1772, Wikisource), *Lettres persanes* 80 et 95 (éd. Lemerre 1873 / Livre de poche 1972), *Pensées diverses* (éd. Didot 1854, p. 622) et *Mes pensées* (éd. Pléiade 1949, p. 975) via Wikiquote.*
+*Fact-check : 2026-12-21 — vérifié : dates biographiques croisées (naissance 18/19 janvier, mort de la mère en 1696, mort du père en 1713, charge 1725/1726), chronologie et œuvres (SEP, Britannica) ; citations indiquées attestées aux loci ouverts de *De l’esprit des lois* (Wikisource, éd. Nourse, 1772) ; reste à vérifier : citations et attributions de postérité conservées hors de la section des citations, ainsi que les références éditoriales des *Lettres persanes* et des *Pensées*.
