@@ -161,7 +161,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906 à Linden, alors commune indépendante, aujourd’hui quartier de Hanovre (Allemagne).
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
-- [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
+- [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Proßnitz (aujourd'hui Prostějov, Moravie ; alors dans l'Empire d'Autriche).
 - [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La notice de la Stanf
 - [[C_Philosophes/Maslow|Abraham Maslow]] — Naissance : 1er avril 1908, Brooklyn (New York), États-Unis
@@ -400,7 +400,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Heraclite|Héraclite d'Éphèse]] — Naissance : vers 535 av. J.-C., Éphèse (Ionie)
 - [[C_Philosophes/Herbert_Spencer|Herbert Spencer]] — Naissance : 27 avril 1820, Derby (Angleterre)
 - [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse) — quatrième enfant d'une famille de la petite noblesse terrienne é
-- [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
+- [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Proßnitz (aujourd'hui Prostějov, Moravie ; alors dans l'Empire d'Autriche).
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
 - [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 23 août 1924, Vincennes (France)
