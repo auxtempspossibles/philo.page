@@ -44,8 +44,7 @@
 - **Il a influencé :** Darwin (qui adopte « survival of the fittest »), Taine (l'évolutionnisme), Durkheim (dialogue critique), Sumner et le darwinisme social américain, la sociologie et l'anthropologie
 
 ## Citations marquantes
-> « La survivance du plus apte. » — *Principles of Biology* (1864) ; l'expression anglaise *survival of the fittest* est de Spencer, reprise par Darwin en 1869.
-> « La liberté de chacun finit où commence celle d'autrui. » — *Social Statics* (1851), **traduction** de la « loi de l'égale liberté » : « every man has freedom to do all that he wills, provided he infringes not the equal freedom of any other man ».
+> « Every man has freedom to do all that he wills, provided he infringes not the equal freedom of any other man. » — *Social Statics* (1851), p. 103 (**Statut : attesté** ; formulation anglaise de la loi d'égale liberté).
 
 ## Positions et débats
 
@@ -89,15 +88,10 @@
 - **Justice** → [[E_Concepts/Justice/Justice|Justice]] — justice évolutionniste : laisser la sélection opérer serait juste.
 - **Etre** → [[E_Concepts/Etre/Etre|Être]] — l'évolution comme loi de l'être et l'Inconnaissable comme limite de la connaissance.
 
-## Notes personnelles
-- Spencer est le **philosophe le plus influent et le plus oublié** du XIXe siècle : sa popularité fut immense, sa réputation s'effondra avec le siècle suivant.
-- La nuance historique essentielle : le « darwinisme social » n'est pas de Darwin — Darwin a seulement adopté l'expression de Spencer, sans en tirer de politique.
-- Son anti-étatisme a une postérité politique directe : le libertarianisme américain s'en réclame, souvent sans son évolutionnisme.
-- À compléter : Spencer et l'eugénisme, Spencer et la sociologie durkheimienne, la réception dans l'Empire (Inde, colonies).
-- Source de première ébauche à contrôler : la fiche initiale a été écrite comme synthèse sans vérification externe ; les dates et les titres ont été recoupés depuis.
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Herbert Spencer](https://plato.stanford.edu/entries/spencer/) — évolutionnisme, philosophie politique et débats d'interprétation.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Herbert Spencer](https://iep.utm.edu/spencer/) — biographie, chronologie, œuvres et doctrine.
+- **Source primaire** — [Herbert Spencer, *Social Statics* (1851), Internet Archive](https://archive.org/details/cu31924077682825) — fac-similé de l'édition de 1851 ; citation repérée p. 103.
 
 ---
-*Créée le : 2026-09-07*
-*Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
-*Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
-*Audit fusion : 2026-10-29 — sections réinjectées relues ; citation de *Social Statics* marquée comme traduction de la loi de l'égale liberté ; paternité de *survival of the fittest* précisée (Spencer 1864, repris par Darwin en 1869).*
+*Fact-check : 2026-12-22 — vérifié : dates biographiques, parcours, œuvres majeures, aperçu doctrinal et citation de *Social Statics* (p. 103, source secondaire IEP) ; reste à vérifier : collation directe du fac-similé et détails de réception.*
