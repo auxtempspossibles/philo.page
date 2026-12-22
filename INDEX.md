@@ -113,7 +113,7 @@ Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumi
 - [[C_Philosophes/Montesquieu|Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu)]] — Naissance : château de La Brède, près de Bordeaux, en janvier 1689. Les notices divergent : 18 janvier 1689 se
 - [[C_Philosophes/Pascal|Blaise Pascal]] — Naissance : 19 juin 1623, Clermont-Ferrand (Auvergne, royaume de France)
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
-- [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
+- [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 5 avril 1588, Westport (Wiltshire), aujourd'hui rattaché à Malmesbury — année de l'Armada espagnol
 - [[C_Philosophes/Vico|Giambattista Vico]] — Naissance : 23 juin 1668, Naples (royaume de Naples, sous domination espagnole)
 - [[C_Philosophes/Voltaire|Voltaire (François-Marie Arouet, dit Voltaire)]] — Naissance : 21 novembre 1694, Paris (royaume de France).
 
@@ -475,7 +475,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
 - [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
-- [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 1588, Westport (Angleterre)
+- [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 5 avril 1588, Westport (Wiltshire), aujourd'hui rattaché à Malmesbury — année de l'Armada espagnol
 - [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — Naissance : 7 février 1478, Londres (Angleterre), fils de Sir John More (avocat puis juge) et d'Agnes Graunger
 - [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : vers 1225, près d'Aquino, à mi-chemin de Rome et de Naples, au château de Roccasecca ; le plus jeu
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
