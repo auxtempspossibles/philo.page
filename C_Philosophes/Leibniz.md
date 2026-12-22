@@ -68,17 +68,17 @@
 
 ## Citations marquantes
 
-> « Lors donc que je dis que la notion d'une substance individuelle enveloppe tout ce qui lui doit arriver, on peut dire que c'est une conséquence du grand principe des raison suffisantes. » — *Discours de métaphysique*, §8.
+> « Lors donc que je dis que la notion d'une substance individuelle enveloppe tout ce qui lui doit arriver, on peut dire que c'est une conséquence du grand principe des raisons suffisantes. » — *Discours de métaphysique*, §8 (**Statut : attribué**, formulation de traduction française ; texte primaire non collationné).
 >
-> « Il est impossible de trouver les moyens de rendre raison pourquoi, ayant considéré tous les noms possibles, on n'a pas establi plustost un autre univers. » — *Discours de métaphysique*, §5.
+> « Il est impossible de trouver les moyens de rendre raison pourquoi, ayant considéré tous les noms possibles, on n'a pas establi plustost un autre univers. » — *Discours de métaphysique*, §5 (**Statut : attribué**, formulation de traduction française ; texte primaire non collationné).
 >
-> « Il n'y a point de doute que toutes nos perceptions distinguées ne se fasent par degrés. » — *Monadologie*, §65.
+> « Il n'y a point de doute que toutes nos perceptions distinguées ne se fasent par degrés. » — *Monadologie*, §65 (**Statut : attesté**, Boutroux, 1892, transcription consultée ; non collationné sur l’original allemand).
 >
-> « Il y a dans l'âme des traces des impressions que tout le corps y a faites, et même de tout ce qui s'est passé dans l'univers. » — *Monadologie*, §78.
+> « Il y a dans l'âme des traces des impressions que tout le corps y a faites, et même de tout ce qui s'est passé dans l'univers. » — *Monadologie*, §78 (**Statut : attesté**, Boutroux, 1892, transcription consultée ; non collationné sur l’original allemand).
 >
-> « La monade est un être simple qui n'a point de parties. » — *Monadologie*, §1.
+> « La monade est un être simple qui n'a point de parties. » — *Monadologie*, §1 (**Statut : attesté**, Boutroux, 1892, transcription consultée ; non collationné sur l’original allemand).
 >
-> « Dieu est la raison des choses, comme un architecte est la raison des ouvrages qu'il fait. » — *Principes de la nature et de la grâce*, §7.
+> « Dieu est la raison des choses, comme un architecte est la raison des ouvrages qu'il fait. » — *Principes de la nature et de la grâce*, §7 (**Statut : attribué**, traduction française à vérifier sur une édition primaire).
 
 ## Liens avec d'autres philosophes
 
@@ -118,19 +118,10 @@
 - **Idées innées** → [[E_Concepts/Idee_innee/Idee_innee|Idée innée]]
 - **Tabula rasa** → [[E_Concepts/Tabula_Rasa/Tabula_Rasa|Tabula rasa]] (réfuté par Leibniz)
 
-## Notes personnelles
+## Sources
 
-Leibniz est **le dernier homme à tout savoir** : encyclopédiste avant l'encyclopédie, polymathe dans la tradition de la Renaissance. Il a cofondé (avec Newton, indépendamment) le **calcul infinitésimal**, fondé la **logique moderne** (en quelques pages, il pose les bases du calcul propositionnel), inventé la **numération binaire**, la **dynamique** (vis viva), la **géologie** (la Terre comme corps en transformation) et créé la **théodicée** comme genre philosophique autonome.
+- **Source primaire** — [Gottfried Wilhelm Leibniz, *La Monadologie*, texte établi et trad. Émile Boutroux, Delagrave, 1892](https://fr.wikisource.org/wiki/Monadologie_%28Boutroux,_1892%29/La_Monadologie) — §§1, 7, 32, 65, 78 ; transcription consultée, non collationnée sur l’original.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — “Gottfried Wilhelm Leibniz”](https://plato.stanford.edu/entries/leibniz/) — biographie, chronologie et doctrine.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — “Gottfried Wilhelm Leibniz”](https://iep.utm.edu/leib-ove/) — synthèse biographique et métaphysique.
 
-Le mot « monade » vient du grec *monas* (unité), qu'on retrouve chez Pythagore, dans le *Parménide* de Platon, et qu'il unit à la notion d'**atome** (Démocrite, Gassendi). Leibniz fait ainsi la synthèse entre la tradition idéaliste (Platon, Augustin) et la tradition matérialiste (atomisme).
-
-L'expression « le meilleur des mondes possibles » (*das beste aller möglichen Welten*) est devenue proverbiale. Voltaire la satirise dans *Candide* (1759) avec Pangloss, et le tremblement de terre de Lisbonne (1755) fournit l'occasion de la critique. Mais Leibniz lui-même avait prévu l'objection : le mal est triple (métaphysique, physique, moral), et le « meilleur » signifie le moins imparfait, non la perfection absolue. La théodicée reste un **problème philosophique ouvert** — Kierkegaard, Camus, Arendt y reviennent chacun à leur façon.
-
-Leibniz est enterré à Hanovre, dans l'**Anzeiger von Hannover**. Son cercueil a été redécouvert en 1954. Sonobrai de ses traités (dont l'*Historia Mathematica*) est toujours inédit au moment de sa mort. L'ironie de l'histoire : Newton et Leibniz se disputent le calcul infinitésimal — et c'est la notation de Leibniz qui l'emporte (d/dt, ∫, dx, dy) sur celle de Newton.
-
-*Fact-check : dates de naissance/décès vérifiables sur Britannica (1646 Leipzig, 1716 Hanovre). La dispute Newton-Leibniz sur le calcul (1676) est attestée par l'histoire des mathématiques. Les numéros de paragraphes de la *Monadologie* sont canoniques (éd. Erdmann, 1840) — non cross-checkés sur le texte latin/Gerhardt. Les §§1, 7, 32, 53-56, 65, 78 correspondent aux traductions françaises standard. Vérification complémentaire à faire.*
-
----
-*Créée le : 2026-07-25*
-*Enrichie le : 2026-09-20*
-*Source de première ébauche : Wikipedia / Britannica / SEP (plato.stanford.edu/entries/leibniz/) / IEP (iep.utm.edu/leibniz/)*
+*Fact-check : 2026-12-21 — vérifié : notices SEP et IEP ouvertes, dates générales de vie et édition Boutroux (1892) repérées ; reste à vérifier : collation des citations sur les textes primaires, chronologie détaillée des études et fonctions, et affirmations de postérité.*
