@@ -82,6 +82,7 @@
 ## Voir aussi
 - **Période** → [[04_Modernite/periode|Modernité]]
 - **Courant** → [[04_Modernite/Empirisme/Empirisme|Empirisme]]
+- **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]]
 - **Discipline** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]]
 - **Discipline** → [[B_Disciplines/Ethique/Ethique|Últique]]
 - **Courant** → [[01_Antiquite/Ecoles_hellenistiques/Epicurisme/Epicurisme|L'Épicurisme (307 av. J.-C. → Ier s. apr. J.-C.)]]
