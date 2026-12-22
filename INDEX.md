@@ -159,7 +159,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, IEP, Wikidata.
 - [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
-- [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
+- [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906 à Linden, alors commune indépendante, aujourd’hui quartier de Hanovre (Allemagne).
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Prossnitz (Prostějov, Moravie, Autriche-Hongrie)
 - [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
@@ -391,7 +391,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance : Friedrich Ernst Jürgen Habermas, né le 18 juin 1929 à Düsseldorf, mort le 14 mars 2026 à Starnberg
-- [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906, Linden (aujourd'hui Hanovre, Allemagne)
+- [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906 à Linden, alors commune indépendante, aujourd’hui quartier de Hanovre (Allemagne).
 - [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
 - [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Naissance : 27 août 1770, Stuttgart (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
