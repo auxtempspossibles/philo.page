@@ -80,6 +80,9 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPTS = os.path.join(ROOT, "scripts")
+if SCRIPTS not in sys.path:
+    sys.path.insert(0, SCRIPTS)
 SOURCES_MANIFEST = os.path.join(ROOT, ".collation", "SOURCES.json")
 BASELINE_PATH = os.path.join(ROOT, "scripts", "baseline_fiches.txt")
 BASELINE_REL = "scripts/baseline_fiches.txt"
@@ -448,6 +451,26 @@ def check_public_cleanliness(rel, text):
     return erreurs
 
 
+def check_titre_unique(rel):
+    """Refuse un titre H1 déjà porté par une autre fiche classée du même type (doublon).
+
+    Le conflit est cherché dans le corpus sur disque : un doublon créé par un lot
+    multi-fiches (cas Stiegler, 2026-10-15) est bloqué dès la PR. Les homonymies
+    légitimes (deux personnes distinctes) ont des titres H1 différents et passent.
+    """
+    import duplicate_check
+
+    conflits = duplicate_check.same_type_duplicates(rel)
+    if not conflits:
+        return []
+    liste = ", ".join(conflits)
+    return [(
+        rel, 0,
+        f"titre déjà porté par une autre fiche du même type : {liste} "
+        "— fusionner le contenu et supprimer le doublon (pas deux fiches)",
+    )]
+
+
 def check_fiche_full(rel, check_urls=False, collated_fiches=None, url_cache=None):
     kind = classify_fiche(rel)
     if not kind:
@@ -465,6 +488,8 @@ def check_fiche_full(rel, check_urls=False, collated_fiches=None, url_cache=None
     first_non_empty = next((l.strip() for l in text.splitlines() if l.strip()), "")
     if not first_non_empty.startswith("# "):
         erreurs.append((rel, 1, "titre principal '# ...' manquant en tête de fiche"))
+    else:
+        erreurs.extend(check_titre_unique(rel))
 
     # 2. Schéma de sections par type
     headers, sections = parse_sections(text)

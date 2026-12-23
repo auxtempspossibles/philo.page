@@ -87,7 +87,7 @@ Avant de committer et de pousser sur `main`, exécuter dans l'ordre :
 
 ```bash
 python3 scripts/build_index.py                         # si une fiche a été créée ou renommée
-python3 scripts/quality_gate.py                        # porte globale (9 contrôles sur tout le coffre)
+python3 scripts/quality_gate.py                        # porte globale (10 contrôles sur tout le coffre)
 python3 scripts/pr_check.py <fiche modifiée> --check-urls  # porte stricte sur les fiches touchées
 python3 scripts/quality_gate.py --changed --check-urls # variante : porte stricte sur tout le diff
 python3 scripts/pr_check.py --all                      # mode corpus : toutes les fiches classées vs baseline versionnée

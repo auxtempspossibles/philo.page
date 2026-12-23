@@ -45,6 +45,9 @@ import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPTS = os.path.join(ROOT, "scripts")
+if SCRIPTS not in sys.path:
+    sys.path.insert(0, SCRIPTS)
 
 ROOTS = [
     "01_Antiquite",
@@ -1015,6 +1018,28 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
+def _classify_collisions(index: "LinkIndex") -> tuple[dict, dict]:
+    """Sépare les vraies homonymies des doublons probables.
+
+    Deux homonymes sont deux entités distinctes (Aldous Huxley vs Julian Huxley) :
+    leurs titres H1 diffèrent. Un doublon probable est la MÊME entité fichée deux
+    fois (même titre H1 normalisé, ex. C_Philosophes/Stiegler et
+    F_Auteurs_Contemporains/Bernard_Stiegler le 2026-10-15) : à fusionner, jamais
+    à écarter silencieusement.
+    """
+    import duplicate_check
+
+    homonymies: dict = {}
+    doublons: dict = {}
+    for toks, targets in index.collisions.items():
+        titres = {duplicate_check.normalize_title(t.title) for t in targets}
+        if len(titres) == 1:
+            doublons[toks] = targets
+        else:
+            homonymies[toks] = targets
+    return homonymies, doublons
+
+
 def main(argv: list[str]) -> int:
     args = parse_args(argv)
     if sum(bool(x) for x in (args.diff, args.interactive, args.apply)) > 1:
@@ -1034,21 +1059,38 @@ def main(argv: list[str]) -> int:
     index.build(ROOT)
 
     if args.collisions:
+        homonymies, doublons = _classify_collisions(index)
         if args.json:
             payload = {
-                " ".join(toks): [
-                    {"slug": e.slug, "category": e.category, "title": e.title}
-                    for e in targets
-                ]
-                for toks, targets in sorted(index.collisions.items())
+                "homonymies": {
+                    " ".join(toks): [
+                        {"slug": e.slug, "category": e.category, "title": e.title}
+                        for e in targets
+                    ]
+                    for toks, targets in sorted(homonymies.items())
+                },
+                "doublons": {
+                    " ".join(toks): [
+                        {"slug": e.slug, "category": e.category, "title": e.title}
+                        for e in targets
+                    ]
+                    for toks, targets in sorted(doublons.items())
+                },
             }
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             return 0
-        print(f"Homonymies / collisions dans l'index ({len(index.collisions)}) :")
-        for toks, targets in sorted(index.collisions.items()):
+        print(f"Homonymies (personnes/notions distinctes) : {len(homonymies)}")
+        for toks, targets in sorted(homonymies.items()):
             joined = " ".join(toks)
             desc = ", ".join(f"{e.slug} ({e.category})" for e in targets)
             print(f"  - « {joined} » → {desc}")
+        if doublons:
+            print(f"\nDoublons probables (même titre H1 — à fusionner) : {len(doublons)}")
+            for toks, targets in sorted(doublons.items()):
+                joined = " ".join(toks)
+                desc = ", ".join(f"{e.slug} ({e.category})" for e in targets)
+                print(f"  - « {joined} » → {desc}  ⚠ contenu identique : fusionner, ne pas écarter")
+            print("  → vérifier avec : python3 scripts/duplicate_check.py")
         return 0
 
     filter_targets: set[str] | None = None

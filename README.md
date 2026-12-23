@@ -95,6 +95,7 @@ La CI (`.github/workflows/quality.yml`) exécute une **porte à deux étages** �
   7. Casse exacte des liens (compatibilité macOS / Linux)
   8. Collation mot à mot et pagination prouvée ([`scripts/collation.py`](./scripts/collation.py))
   9. Hygiène du dépôt : liens Markdown des docs racine, nommage sans accents/espaces, anti-fuites personnelles/secrets, cohérence des mentions « collationné » ([`scripts/hygiene_check.py`](./scripts/hygiene_check.py))
+  10. Unicité des titres : deux fiches classées du même type ne peuvent porter le même titre H1 — doublon bloqué, homonyme (Huxley) accepté ([`scripts/duplicate_check.py`](./scripts/duplicate_check.py))
 - **Étage 2 — Porte stricte sur les fiches créées ou modifiées en PR** ([`scripts/pr_check.py`](./scripts/pr_check.py)) :
   - Schéma obligatoire par type de fiche (sections requises, `## Sources`, pied `*Fact-check :*`, `Auteur : [[...]]` pour les œuvres)
   - Au moins **2 URLs HTTPS** vérifiables dont **≥ 1 source autoritaire** (SEP, IEP, Perseus, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn, BnF, Wikidata, DOI, PhilPapers) — Wikipedia seule refusée
@@ -112,8 +113,9 @@ La CI (`.github/workflows/quality.yml`) exécute une **porte à deux étages** �
 | [`scripts/source_check.py`](./scripts/source_check.py) | Vérification du contenu réel (`<title>`) des URLs de sources primaires (détecte les faux HTTP 200) |
 | [`scripts/ia_page.py`](./scripts/ia_page.py) | Extraction d'une page d'imprimé sur Internet Archive sans télécharger tout le volume |
 | [`scripts/empreinte.py`](./scripts/empreinte.py) | Calcul CLI du score d'empreinte philosophique sur 100 |
-| [`scripts/context_pack.py`](./scripts/context_pack.py) | Dossier de contexte ciblé pour une fiche (gabarit, graphe, collation, métriques, porte stricte, issue liée) |
+| [`scripts/context_pack.py`](./scripts/context_pack.py) | Dossier de contexte ciblé pour une fiche (gabarit, graphe, collation, métriques, porte stricte, issue liée) — avertit si la fiche a un doublon de titre |
 | [`scripts/next_task.py`](./scripts/next_task.py) | File de tâches agrégée : croise centralité, couverture, baseline, erreurs `pr_check` et issues `agent-ready` |
+| [`scripts/duplicate_check.py`](./scripts/duplicate_check.py) | Contrôle d'unicité des titres H1 : signale les doublons entre fiches du même type (porte globale nº 10) |
 
 ### Maillage inline et rétro-maillage (`scripts/suggest_links.py`)
 

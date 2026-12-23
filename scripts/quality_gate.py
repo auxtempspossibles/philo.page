@@ -15,9 +15,10 @@ C'est le point d'entrée unique, en local comme en intégration continue
   7. casse des liens                 compatibilité macOS / Linux (sans sortir de ROOT)
   8. collation.py check-all          citations collationnées conformes (.collation/)
   9. hygiene_check.py                liens Markdown docs racine, nommage ASCII, 0 fuite
+ 10. duplicate_check.py             0 doublon de titre H1 entre fiches du même type
 
 Étage 2 — Porte stricte PR (activée avec `--changed`) :
- 10. pr_check.py --changed           schéma, >= 2 sources HTTPS dont >= 1 autoritaire,
+ 11. pr_check.py --changed           schéma, >= 2 sources HTTPS dont >= 1 autoritaire,
                                      maillage minimal, statuts de citations, vivacité HTTP
                                      (si `--check-urls`)
 
@@ -128,6 +129,15 @@ def porte_hygiene(out):
     return (n == 0), "0 lien doc cassé / 0 fuite" if n == 0 else f"{n} erreur(s)"
 
 
+def porte_doublons(out):
+    n = number(out, r"Erreurs\s*:\s*(\d+)")
+    if n is None:
+        return False, "sortie illisible"
+    if n:
+        return False, f"{n} doublon(s) de titre"
+    return True, "0 doublon de titre"
+
+
 def porte_pr(out):
     checked = number(out, r"Fiches contrôlées\s*:\s*(\d+)", 0)
     err = number(out, r"Erreurs\s*:\s*(\d+)", 0)
@@ -233,6 +243,7 @@ PORTES_GLOBALES = [
     ("Casse des liens (macOS ≠ Linux)", None, porte_casse),
     ("Collation des citations", ("collation.py", ("check-all",)), porte_collation),
     ("Hygiène (docs, nommage, fuites)", ("hygiene_check.py", ()), porte_hygiene),
+    ("Doublons de titres (fiches)", ("duplicate_check.py", ()), porte_doublons),
 ]
 
 def porte_conformite_baseline(out):
