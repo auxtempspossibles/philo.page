@@ -10,7 +10,7 @@
   d'un « devenir-philosophe » (raconté dans *Passer à l'acte*, 2003) et suit par correspondance des
   études de philosophie à l'université Toulouse-Le Mirail, avec le soutien de Gérard Granel.
   Professeur à l'université de technologie de Compiègne (depuis 1988) ; doctorat de philosophie
-  (EHESS, 1993, « La faute d'Épiméthée ») sous la direction de Jacques Derrida ; chef du département
+  (EHESS, 1993, « La faute d'Épiméthée ») sous la direction de [[C_Philosophes/Derrida|Jacques Derrida]] ; chef du département
   Innovation à l'INA (1996-1999) ; directeur de l'IRCAM (2002-2006) ; directeur du développement
   culturel du centre Pompidou (2006), où il fonde l'Institut de recherche et d'innovation (IRI) ;
   fonde Ars Industrialis (2005) ; école de philosophie *pharmakon* à Épineuil-le-Fleuriel
@@ -49,7 +49,8 @@
 
 ## Influences
 - **A l'influence de :** Derrida (le pharmakon, la trace), Heidegger (le souci, l'être-au-monde),
-  Gilbert Simondon (l'individuation), Foucault (pouvoir/savoir), [[C_Philosophes/Karl_Marx|Marx]] (le capital, la prolétarisation)
+  Gilbert Simondon (l'individuation), Foucault (pouvoir/savoir), [[C_Philosophes/Karl_Marx|Marx]] (le capital, la prolétarisation),
+  André Leroi-Gourhan (la mémoire externe, l'hominisation technique)
 - **Il a influencé :** les études sur la culture numérique, la théorie des médias et l'économie de
   l'attention, l'écologie politique de la technique
 
@@ -82,15 +83,23 @@ Deux citations attestées sur des sources primaires consultées ; deux paraphras
   (Platon lu par Derrida) comme concept central : la technique est remède et poison, jamais neutre.
 - **Influence · [[C_Philosophes/Heidegger|Heidegger]]** → La facticité, le souci et
   l'être-au-monde deviennent, chez Stiegler, un être-avec-la-technique : l'existence humaine est
-  constitutivement prothétique.
+  constitutivement prothétique ; Stiegler refuse le fatalisme du *Gestell* et cherche une issue pratique.
+- **Filiation · [[C_Philosophes/Simondon|Simondon]]** → la technique comme milieu associé et
+  processus d'individuation ; Stiegler prolonge et politise Simondon.
+- **Continuité · [[C_Philosophes/Nick_Bostrom|Bostrom]]** → dialogue critique sur l'IA et les risques
+  existentiels : Stiegler insiste sur les conditions sociales et politiques de la technique, non sur
+  la seule sécurité.
 - **Continuité · [[C_Philosophes/Foucault|Foucault]]** → Du biopouvoir au **psychopouvoir** :
   les techniques de gouvernement s'appliquent désormais au désir et à l'attention.
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → La « prolétarisation » stieglerienne
   prolonge la critique marxienne : perte du savoir-faire, puis du savoir-vivre, au profit des
   machines et des industries de l'esprit.
 
-- **Période** → [[07_Contemporain/periode|XXIe siècle]].
-- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] (héritier de Derrida, critique de la déréalisation).
+## Voir aussi
+- **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|XXIe siècle]]
+- **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]] (héritier de Derrida, critique de la déréalisation) · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]]
+- **Discipline** → [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]] · [[B_Disciplines/Ethique/Ethique|Éthique]]
+- **Concepts** → [[E_Concepts/Travail/Travail|Travail]] · [[E_Concepts/Memoire/Memoire|Mémoire]] · [[E_Concepts/Temps/Temps|Temps]] · [[E_Concepts/Modernite_liquide/Modernite_liquide|Modernité liquide]]
 
 ## Notes personnelles
 - Stiegler est le principal passeur francophone de **Simondon** — dont l'*individuation*
@@ -106,10 +115,16 @@ Deux citations attestées sur des sources primaires consultées ; deux paraphras
   la technique est donc constitutive du temps humain, non un simple outil.
 - **La prolétarisation** : après le savoir-faire de l'ouvrier, c'est le savoir-vivre et le savoir
   théorique qui sont captés par les automates et les industries de l'esprit — d'où la misère symbolique.
+- **L'hypomnèse** : la mémoire technique (hypomnèse) n'est pas la mémoire vivante (anamnèse) ; elle
+  peut l'augmenter ou la remplacer — les prothèses numériques produisent des mémoires externes qui
+  court-circuitent l'appropriation du savoir.
 - **L'économie de la contribution** : contre l'économie de l'attention et la capture de la valeur,
   Stiegler propose des technologies contributives et des « revenus contributifs » fondés sur le soin —
   une exigence d'[[B_Disciplines/Ethique/Ethique|éthique]] du bien commun, et sa réponse à la question
   de l'[[E_Concepts/Alignement/Alignement|alignement]] des techniques numériques.
+- **L'entropie et la néguanthropocène** : les systèmes techniques accélèrent l'entropie (désordre,
+  épuisement) ; la négentropie est la capacité de produire de l'ordre, du sens et de la diversité —
+  d'où le projet d'un « web néguentropique » (*La toile que nous voulons*, 2017).
 
 ## Positions et débats
 
@@ -121,6 +136,22 @@ Deux citations attestées sur des sources primaires consultées ; deux paraphras
   la réponse est politique et institutionnelle, non individuelle.
 - **Avec l'écologie politique** : la « bifurcation » articule sortie du productivisme et
   reconstruction des savoirs ; Stiegler a participé aux débats sur l'anthropocène et l'entropie.
+- **Le [[E_Concepts/Determinisme/Determinisme|déterminisme]] technique** — la technique est-elle autonome, ou dépend-elle des rapports
+  sociaux ? Stiegler refuse les deux extrêmes : la technique est un milieu, pas un destin.
+- **La prolétarisation aujourd'hui** — la notion reste-t-elle pertinente à l'ère des plateformes et
+  du travail cognitif ? Les débats sur le travail gratuit, les données et l'IA la réactualisent.
+- **L'héritage de Derrida** — Stiegler déplace la déconstruction vers la technique et l'économie
+  politique ; il reste fidèle à l'idée que la mémoire et l'écriture sont constitutives.
+
+## Réception
+
+- **Ars Industrialis** — l'association fondée en 2005 (avec Marc Crépon, George Collins, Catherine
+  Perret et Caroline Stiegler) porte « une politique industrielle des technologies de l'esprit » et
+  mène des expérimentations (recherche ouverte, technologies contributives).
+- **L'écologie** — la notion d'entropie relie sa pensée de la technique aux questions
+  environnementales ; *Qu'appelle-t-on panser ? 2. La leçon de Greta Thunberg* (2020) la prolonge.
+- **L'IA** — mort en 2020 avant la généralisation des grands modèles de langage, sa critique de
+  l'automatisation et de la captation de l'attention éclaire les débats actuels.
 
 ## Portée et limites
 
@@ -153,4 +184,5 @@ Deux citations attestées sur des sources primaires consultées ; deux paraphras
 ---
 *Créée le : 2026-09-12*
 *Source de première ébauche : Wikipedia, revue Multitudes*
+*Audit fusion : 2026-12-23 — contenu unique de l'ancienne fiche C_Philosophes/Stiegler.md (doublon supprimé par 0923057) réintégré dans la fiche canonique : hypomnèse, entropie/néguanthropocène, André Leroi-Gourhan, réception (Ars Industrialis, écologie, IA), débats (déterminisme technique, prolétarisation, héritage de Derrida), liens Simondon et Bostrom, section Voir aussi.*
 *Fact-check : 2026-12-22 — vérifié : dates et lieux de naissance et de décès (1er avril 1952, Villebon-sur-Yvette ; 5 août 2020, Épineuil-le-Fleuriel — BnF, Wikidata) ; doctorat (EHESS, 1993, sous la direction de Jacques Derrida — BnF) ; parcours institutionnel (UTC 1988, INA 1996-1999, IRCAM 2002-2006, développement culturel du centre Pompidou et IRI 2006, Ars Industrialis 2005, école pharmakon 2010-2016, Collectif Internation 2018 — BnF, fr.wikipedia) ; détention (arrestation juin 1978, huit ans de réclusion, cinq ans effectués — fr.wikipedia) ; dates et titres des œuvres (fr.wikipedia, bibliographie Galilée) ; citation « Sortir de l'anthropocène » vérifiée sur le texte Cairn.info ; citation de *Technics and Time 1* vérifiée sur la traduction Stanford UP 1998 (p. 121). Corrigé : lieux de naissance et de décès (« Ville-en-Tardenois » → Villebon-sur-Yvette ; « Épierre » → Épineuil-le-Fleuriel) ; direction de thèse (Jean Hyppolite retiré — mort en 1968 — et étude à l'ÉNS) ; « De la misère symbolique » (1996-1997 → 2004-2005) ; titre du livre de 2010 (« mérite » → « vaut la peine ») ; « Institut Artemis », Plaine Commune et collectif « Bifurcations » retirés (non attestés dans les notices consultées) ; mention « SEP » de la ligne d'ébauche retirée (aucune entrée SEP dédiée identifiée). Divergences signalées : tome 2 de *De la misère symbolique* (2004 selon en.wikipedia, 2005 selon fr.wikipedia) ; premier braquage (1976 selon *The Guardian*, arrestation en juin 1978 selon fr.wikipedia). Reste à vérifier : collationner la formule française de l'« auto mobilité » sur l'édition imprimée Galilée 1994 (p. 153, citée de seconde main) ; pagination exacte du § 4 de l'article Cairn.*
