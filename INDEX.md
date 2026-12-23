@@ -1,7 +1,7 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 158 fiches de penseur, 100 œuvres et 111 concepts.
+> 11 disciplines, 158 fiches de penseur, 100 œuvres et 110 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
@@ -10,7 +10,7 @@
 | Fiches de penseur (`C_Philosophes/`) | 149 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 100 |
-| Concepts (`E_Concepts/`) | 111 |
+| Concepts (`E_Concepts/`) | 110 |
 
 ## Navigation rapide
 
@@ -45,7 +45,7 @@
 | `C_Philosophes/` | 149 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 100 œuvres |
-| `E_Concepts/` | 111 concepts |
+| `E_Concepts/` | 110 concepts |
 
 ## Les sept périodes
 
@@ -612,7 +612,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les concepts
 
-111 fiches de concepts, classées alphabétiquement.
+110 fiches de concepts, classées alphabétiquement.
 
 - [[E_Concepts/Alienation/Alienation|L'aliénation (concept)]] — Projeter hors de soi ce qui est nôtre — Dieu, produit du travail, essence — puis s'y
 - [[E_Concepts/Alignement/Alignement|L'alignement (concept)]] — Un système optimise ce qu'on lui a demandé (sa fonction objectif, sa récompense, sa consigne), et non ce qu'on
@@ -647,7 +647,6 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Elan_vital/Elan_vital|L'élan vital (concept)]] — L'élan vital (élan vital) est le nom que [[C_Philosophes/Bergson|Bergson]] donne, dans L'Évolution créatrice (
 - [[E_Concepts/Epoche/Epoche|L'épochè (concept)]] — L'épochè (ἐποχή, suspension …) est l'opération par laquelle le phénoménologue suspend sa
 - [[E_Concepts/Espace/Espace|L'Espace (concept)]] — L'espace n'est pas un contenant vide. Il est structuré, social, vécu. Selon Lefebvre, l'espace est un produit 
-- [[E_Concepts/Ethique/Ethique|L'Éthique (concept)]] — L'éthique est la réflexion sur les normes morales, les valeurs, et les principes qui guident l'action humaine.
 - [[E_Concepts/Etre/Etre|L'Être (concept)]] — L'être est la question première de la métaphysique : qu'est-ce que être …? Aristote note
 - [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia (concept)]] — L'eudaimonia (εὐδαιμονία), souvent traduite par bonheur …ou floraison …, désigne chez
 - [[E_Concepts/Examen_de_vie/Examen_de_vie|Examen_de_vie (concept)]] — L'examen de vie est le principe socratique de l'Apologie : une vie sans examen ne vaut pas la peine d'être véc

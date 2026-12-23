@@ -39,7 +39,7 @@ même nature ? Bentham répond par l 'arithmétique des sensations, qui est une 
 technique et non une solution ; Mill reprend le problème et lui donne sa forme classique :
 les plaisirs Careers qualité, d 'où sa critique du « contentement » de Bentham, et la
 distinction entre l 'utilitarisme de l 'action et celui de la règle (voir
-[[E_Concepts/Ethique/Ethique|éthique]]) (paraphrase).
+[[E_Concepts/Juste_milieu/Juste_milieu|juste milieu]]) (paraphrase).
 
 ## Critiques
 

@@ -74,7 +74,7 @@ La question est éthique autant que métaphysique : comment vivre librement dans
 
 - Auteur : [[C_Philosophes/Spinoza|Spinoza]]
 - Période : [[04_Modernite/periode|Modernité]]
-- Concepts : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Ethique/Ethique|Éthique]] · [[E_Concepts/Causalite/Causalite|Causalité]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Neant/Neant|Néant]]
+- Concepts : [[E_Concepts/Substance_ousia/Substance_ousia|Substance]] · [[E_Concepts/Etre/Etre|Être]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Bien/Bien|Bien]] · [[E_Concepts/Causalite/Causalite|Causalité]] · [[E_Concepts/Verite/Verite|Vérité]] · [[E_Concepts/Neant/Neant|Néant]]
 - Disciplines : [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] · [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|Philosophie de l'esprit]]
 
 ---

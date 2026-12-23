@@ -146,7 +146,7 @@
 - **Observation** → [[E_Concepts/Observation/Observation|Observation]] — anti-*a priorisme*, empirisme.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] — limites au pouvoir social, vote plural.
 - **Aliénation** → [[E_Concepts/Alienation/Alienation|Aliénation]] — critique de l'assujettissement des femmes et du prolétariat.
-- **L'Éthique** → [[E_Concepts/Ethique/Ethique|L'Éthique]]
+- **L'Éthique** → [[B_Disciplines/Ethique/Ethique|L'Éthique]]
 
 ## Notes personnelles
 

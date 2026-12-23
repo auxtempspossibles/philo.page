@@ -33,7 +33,6 @@ A_Grege_Traditions/Moyen_Orientale/Averroes.md
 A_Grege_Traditions/Moyen_Orientale/Avicenne.md
 A_Grege_Traditions/Prescolombienne/Nezahualcoyotl.md
 B_Disciplines/Esthetique/Esthetique.md
-B_Disciplines/Ethique/Ethique.md
 B_Disciplines/Existentialisme/Existentialisme.md
 B_Disciplines/Litterature/Litterature.md
 B_Disciplines/Logique/Logique.md
@@ -276,7 +275,6 @@ E_Concepts/Duree/Duree.md
 E_Concepts/Elan_vital/Elan_vital.md
 E_Concepts/Epoche/Epoche.md
 E_Concepts/Espace/Espace.md
-E_Concepts/Ethique/Ethique.md
 E_Concepts/Etre/Etre.md
 E_Concepts/Eudaimonia/Eudaimonia.md
 E_Concepts/Examen_de_vie/Examen_de_vie.md

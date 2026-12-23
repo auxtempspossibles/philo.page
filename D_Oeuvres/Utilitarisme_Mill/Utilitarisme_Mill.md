@@ -65,7 +65,7 @@ temps contemporains (paraphrase).
 
 - Auteur : [[C_Philosophes/John_Stuart_Mill|John Stuart Mill]]
 - Période : [[05_XIXe_Siecle/periode|XIXe siècle]]
-- Concepts : [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaria]] · [[E_Concepts/Ethique/Ethique|Éthique]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Bien/Bien|Bien]]
+- Concepts : [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|Satisfaction vicaria]] · [[E_Concepts/Justice/Justice|Justice]] · [[E_Concepts/Liberte/Liberte|Liberté]] · [[E_Concepts/Bien/Bien|Bien]]
 - Disciplines : [[B_Disciplines/Ethique/Ethique|Éthique]]
 
 ---

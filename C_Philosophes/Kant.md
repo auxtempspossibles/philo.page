@@ -118,7 +118,7 @@
 - **Beauté/Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté/Esthétique]] — jugement de goût désintéressé, universalité sans concept et finalité sans fin.
 - **Causalité** → [[E_Concepts/Causalite/Causalite|Causalité]] — deuxième analogie de l'expérience contre le scepticisme humien.
 - **Espace** → [[E_Concepts/Espace/Espace|Espace]] — forme *a priori* du sens externe.
-- **Éthique** → [[E_Concepts/Ethique/Ethique|Éthique]] — déontologie, devoir et autonomie.
+- **Éthique** → [[B_Disciplines/Ethique/Ethique|Éthique]] — déontologie, devoir et autonomie.
 - **Forme** → [[E_Concepts/Forme/Forme|Forme]] — forme pure de l'intuition, du jugement et de la loi morale.
 - **Idée** → [[E_Concepts/Idee/Idee|Idée]] — Idée transcendantale à usage régulateur et non constitutif.
 - **Libre arbitre** → [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] — *Willkür* et autonomie du *Wille*.

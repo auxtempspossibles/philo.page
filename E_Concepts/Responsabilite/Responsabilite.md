@@ -53,7 +53,7 @@ Ces trois enseignements — fondement social, extension, humilité — structure
 ## Voir aussi
 
 - Penseurs : [[C_Philosophes/Kant|Kant]] · [[C_Philosophes/Sartre|Sartre]] · [[C_Philosophes/Hannah_Arendt|Hannah Arendt]]
-- Concepts : [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Ethique/Ethique|Éthique]]
+- Concepts : [[E_Concepts/Libre_arbitre/Libre_arbitre|Libre arbitre]] · [[E_Concepts/Bien/Bien|Bien]]
 - Œuvres : [[D_Oeuvres/Etre_et_Neant_Sartre/Etre_et_Neant_Sartre|L'Être et le Néant]] · [[D_Oeuvres/Totalite_et_Infini_Levinas/Totalite_et_Infini_Levinas|Totalité et Infini]]
 
 ---

@@ -156,7 +156,7 @@
 - **L'archè** → [[E_Concepts/Arche/Arche|L'archè]]
 - **Beauté / Esthétique** → [[E_Concepts/Beaute_Esthetique/Beaute_Esthetique|Beauté / Esthétique]]
 - **La Causalité** → [[E_Concepts/Causalite/Causalite|La Causalité]]
-- **L'Éthique** → [[E_Concepts/Ethique/Ethique|L'Éthique]]
+- **L'Éthique** → [[B_Disciplines/Ethique/Ethique|L'Éthique]]
 - **La Forme** → [[E_Concepts/Forme/Forme|La Forme]]
 - **L'Idée** → [[E_Concepts/Idee/Idee|L'Idée]]
 - **Intellectualisme moral** → [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]]

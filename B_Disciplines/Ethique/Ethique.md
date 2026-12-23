@@ -1,14 +1,35 @@
 # L'éthique (discipline)
 
-> **Note de discipline** — carrefour transversal : bien, mal, vertu, devoir, justice…
-> Les fiches des penseurs vivent dans [`../../C_Philosophes/`](../../C_Philosophes/),
-> les synthèses de périodes dans `01`→`07` : pas de duplication, seulement des liens.
-
 ## La question
 
 Qu'est-ce qui est bon — et qu'est-ce qu'une action juste ? Sur quoi fonder la morale — la raison,
 Dieu, le bonheur, ou les sentiments ? Et surtout : comment vivre « bien », au-delà de la simple
 règle suivie par habitude ?
+
+L'**éthique** est la réflexion sur les normes morales, les valeurs et les principes qui guident
+l'action humaine. Elle se distingue de la morale, ensemble des règles et des attentes d'un milieu,
+par son caractère critique et systématique : elle interroge ces règles et demande quelles normes
+valent pour qui, et pour quelles raisons (paraphrase).
+
+Trois questions structurent l'éthique, qu'il ne faut pas confondre (paraphrase) : la question des
+**faits moraux** (qu'est-ce qui est bien ou mal ?), la question des **valeurs** (d'où tirent-elles
+leur autorité ?) et la question de la **justification** (pourquoi une norme plutôt qu'une autre ?).
+Une éthique qui ne répond qu'à la première reste descriptive ; une éthique qui ne s'arrête qu'à la
+deuxième reste dogmatique. S'y ajoute la dimension appliquée : biéthique, éthique de
+l'environnement, éthique publique, où l'application d'un principe exige des arbitrages qu'aucun
+principe ne tranche seul (paraphrase).
+
+## Les trois grandes familles
+
+- **L'éthique de la vertu** (Aristote) : ce qui rend l'homme bon, et le juste milieu qui y conduit
+  (voir [[E_Concepts/Juste_milieu/Juste_milieu|juste milieu]]).
+- **L'éthique déontologique** (Kant) : ce qui est dû, indépendamment de toute conséquence (voir
+  [[E_Concepts/Libre_arbitre/Libre_arbitre|libre arbitre]]).
+- **L'éthique conséquentialiste** (Mill) : la valeur d'un acte tient à ses conséquences (voir
+  [[E_Concepts/Satisfaction_vicaire/Satisfaction_vicaire|satisfaction vicaria]]).
+
+S'y ajoutent les éthiques du soin, de l'environnement et de la responsabilité collective, qui ne
+se rangent pas dans ces trois familles (paraphrase).
 
 ## L'Antiquité : la vertu comme floraison
 
@@ -46,7 +67,7 @@ règle suivie par habitude ?
 
 ## Bioéthique et éthique du XXIe siècle
 
-> Le XXIe siècle fait de la technique le terrain principal de l'éthique : biotechnologies, IA, données, environnement, genre.
+Le XXIe siècle fait de la technique le terrain principal de l'éthique : biotechnologies, IA, données, environnement, genre.
 
 - [[C_Philosophes/Norbert_Wiener|Norbert Wiener]] : la **seconde révolution industrielle** — automatiser la décision, non le muscle — pose la question de la justice (répartition, formation, « usage humain des êtres humains ») ; et la responsabilité publique du savant : « A Scientist Rebels » (1947), le refus de la science servante.
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] : la technique comme *pharmakon* — à la fois remède et poison ; la « prolétarisation » des savoirs par les industries de programme ; l'attention comme bien commun à protéger ; l'**économie de la contribution** (avec la *politique des communs*).
@@ -59,9 +80,19 @@ règle suivie par habitude ?
 
 ## Voir aussi
 
-- Périodes : [[02_Moyen_Age/periode]] · [[04_Modernite/periode]] · [[05_XIXe_Siecle/periode]] · [[07_Contemporain/periode]]
-- Concepts : [[E_Concepts/Eudaimonia/Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience]]
-- Courants voisins (XXIe siècle) : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique]]
+- Périodes : [[02_Moyen_Age/periode|Moyen Âge]] · [[04_Modernite/periode|Modernité]] · [[05_XIXe_Siecle/periode|XIXe siècle]] · [[07_Contemporain/periode|XXIe siècle]]
+- Concepts : [[E_Concepts/Eudaimonia/Eudaimonia|Eudaimonia]] · [[E_Concepts/Juste_milieu/Juste_milieu|Juste milieu]] · [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme moral]] · [[E_Concepts/Obedissance_a_la_conscience/Obedissance_a_la_conscience|Obéissance à la conscience]] · [[E_Concepts/Responsabilite/Responsabilite|Responsabilité]] · [[E_Concepts/Liberte/Liberte|Liberté]]
+- Œuvres : [[D_Oeuvres/Ethique_Spinoza/Ethique_Spinoza|L'Éthique (Spinoza)]] · [[D_Oeuvres/Utilitarisme_Mill/Utilitarisme_Mill|L'Utilitarisme (Mill)]]
+- Courants voisins (XXIe siècle) : [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]] · [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Écologie politique]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et critique]]
+
+## Sources
+
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Moral Theory](https://plato.stanford.edu/entries/moral-theory/) — panorama des éthiques, des trois grandes familles et de la distinction morale/éthique.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Virtue Ethics](https://plato.stanford.edu/entries/ethics-virtue/) — éthique de la vertu et juste milieu chez Aristote.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Kant's Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/) — déontologie, impératif catégorique et autonomie.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Consequentialism](https://plato.stanford.edu/entries/consequentialism/) — conséquentialisme et utilitarisme.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Ethics](https://iep.utm.edu/ethics/) — introduction aux questions morales et aux grandes théories éthiques.
 
 ---
 *Créée le : 2026-09-12*
+*Fact-check : 2026-12-23 — vérifié : panorama par périodes et doctrines principielles (SEP, IEP) ; distinction morale/éthique et trois familles (SEP, Moral Theory) ; concepts associés et maillage ; reste à vérifier : réception détaillée et éditions imprimées des auteurs cités.*
