@@ -62,7 +62,7 @@
 - **Continuité · [[C_Philosophes/Merleau-Ponty|Merleau-Ponty]]** → la durée et le corps : la perception comme inscription dans un temps vécu, la mémoire comme chair du monde.
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** → la critique de l'« intuition » comme confusion entre la psychologie et la philosophie ; la liberté sartrienne est un néant, non une durée.
 - **Continuité · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** → « la mystique appelle la mécanique » (*Les Deux Sources*, chap. IV) devient, chez Stiegler, l'analyse de la technique comme *pharmakon* et de la prolétarisation de l'attention : Bergson est l'ancêtre direct de cette ligne.
-- **Continuité · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]]** → *Le Bergsonisme* (1966) : différence, virtualité, multiplicité — la relecture qui a rendu Bergson « ontologique ».
+- **Continuité · [[C_Philosophes/Deleuze|Deleuze]]** → *Le Bergsonisme* (1966) : différence, virtualité, multiplicité — la relecture qui a rendu Bergson « ontologique ».
 
 ## Les portraits de Bergson : le philosophe de la mode et du scandale
 - **La mode** — de 1907 à 1914, le bergsonisme est un phénomène social ; ses cours au Collège de France, sa conférence de 1912 (« Comme tout le monde, le public… »), la pièce d'Apollinaire, les salons. Aucun penseur français du XXe n'a été à ce point un **événement mondain**.

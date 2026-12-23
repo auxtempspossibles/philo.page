@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 157 fiches de penseur, 100 œuvres et 111 concepts.
+> 11 disciplines, 158 fiches de penseur, 100 œuvres et 111 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 148 |
+| Fiches de penseur (`C_Philosophes/`) | 149 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 100 |
 | Concepts (`E_Concepts/`) | 111 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 148 fiches de penseur |
+| `C_Philosophes/` | 149 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 100 œuvres |
 | `E_Concepts/` | 111 concepts |
@@ -153,9 +153,11 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 
 ### XXᵉ siècle — `06_Xxe_Siecle/`
 
-Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]] · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[06_Xxe_Siecle/Lacan/Lacan|Lacan]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phenomenologie]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie Analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du Langage]] · [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
+Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_Siecle/Existentialisme/Existentialisme|Existentialisme]] · [[06_Xxe_Siecle/Phenomenologie/Phenomenologie|Phenomenologie]] · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie Analytique]] · [[06_Xxe_Siecle/Philosophie_du_Langage/Philosophie_du_Langage|Philosophie du Langage]] · [[06_Xxe_Siecle/Symbolisme/Symbolisme|Symbolisme]]
 
 - [[C_Philosophes/Camus|Albert Camus]] — Naissance : 7 novembre 1913, Mondovi (aujourd'hui Dréan), département d'Oran, Algérie française
+- [[C_Philosophes/Deleuze|Gilles Deleuze]] — Naissance : 18 janvier 1925, Paris (France) — SEP, Wikidata.
+- [[C_Philosophes/Derrida|Jacques Derrida]] — Naissance : 15 juillet 1930, El-Biar (Alger, Algérie) — SEP, BnF.
 - [[C_Philosophes/Foucault|Michel Foucault]] — Naissance : 15 octobre 1926, Poitiers (France) — SEP, IEP, Wikidata.
 - [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance et décès : Habermas naît en 1929 et meurt en 2026 (SEP, § 1 ; IEP, notice « Jürgen Habermas (1929–20
@@ -163,6 +165,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Proßnitz (aujourd'hui Prostějov, Moravie ; alors dans l'Empire d'Autriche).
 - [[C_Philosophes/John_Dewey|John Dewey]] — Naissance : 20 octobre 1859, Burlington (Vermont, États-Unis), fils d'Archibald Dewey, marchand, et de Lucina 
+- [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France) — BnF, Wikidata, SEP.
 - [[C_Philosophes/Levinas|Emmanuel Levinas]] — Naissance : 12 janvier 1906 à Kaunas (alors Kovno, Empire russe ; aujourd’hui Lituanie). La notice de la Stanf
 - [[C_Philosophes/Maslow|Abraham Maslow]] — Naissance : 1er avril 1908, Brooklyn (New York), États-Unis
 - [[C_Philosophes/Merleau-Ponty|Maurice Merleau-Ponty]] — Naissance : 14 mars 1908, Rochefort-sur-Mer (Charente-Maritime) — fils d'un capitaine d'artillerie coloniale (
@@ -220,7 +223,6 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Julian_Huxley|Julian Huxley]] — Naissance : 22 septembre 1887, à Londres (Angleterre)
 - [[C_Philosophes/Jung|Carl Gustav Jung]] — Naissance : 26 juillet 1875, Kesswil (Suisse)
 - [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
-- [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
 - [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 16 mars 1832, à Fontainebleau (Seine-et-Marne, France)
 - [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
 - [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Naissance : vers 1370, Arezzo (Toscane)
@@ -240,7 +242,6 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
-- [[C_Philosophes/Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (France)
 - [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
 - [[C_Philosophes/Valla|Lorenzo Valla]] — Naissance : 1407, Rome (alors dans les États pontificaux)
@@ -340,7 +341,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-148 fiches, classées alphabétiquement.
+149 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -362,6 +363,8 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain (SEP
 - [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
 - [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
+- [[C_Philosophes/Deleuze|Gilles Deleuze]] — Naissance : 18 janvier 1925, Paris (France) — SEP, Wikidata.
+- [[C_Philosophes/Derrida|Jacques Derrida]] — Naissance : 15 juillet 1930, El-Biar (Alger, Algérie) — SEP, BnF.
 - [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
 - [[C_Philosophes/Diderot|Denis Diderot]] — Naissance : 5 octobre 1713, Langres (Champagne, royaume de France)
 - [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
@@ -418,7 +421,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Kant|Immanuel Kant]] — Naissance : 22 avril 1724, Königsberg (Prusse-Orientale, actuelle Kaliningrad)
 - [[C_Philosophes/Karl_Marx|Karl Marx]] — Naissance : 5 mai 1818, Trèves (Royaume de Prusse) — fils d'un avocat converti au protestantisme, famille d'as
 - [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
-- [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
+- [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France) — BnF, Wikidata, SEP.
 - [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 16 mars 1832, à Fontainebleau (Seine-et-Marne, France)
 - [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
 - [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Naissance : 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique) — dans une famille d
@@ -470,7 +473,6 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
-- [[C_Philosophes/Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (France)
 - [[C_Philosophes/Taine|Hippolyte Taine]] — Naissance : 21 avril 1828 à Vouziers (Ardennes), France [(Académie française)](https://www.academie-francaise.
 - [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
@@ -690,7 +692,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Observation/Observation|L'observation (concept)]] — L'observation est la saisie attentive et méthodique des phénomènes, telle que la science
 - [[E_Concepts/Pardon/Pardon|Pardon (concept)]] — Le pardon est l'acte par lequel une victime renonce à la rancune, à la vengeance ou au châtiment envers celui 
 - [[E_Concepts/Performativite/Performativite|La performativité (concept)]] — Le déplacement est double. D'abord, Austin distingue l'acte locutionnaire (dire) de l'acte
-- [[E_Concepts/Pharmakon/Pharmakon|Le pharmakon (concept)]] — [[06_Xxe_Siecle/Derrida/Derrida|Derrida]] (La pharmacie de Platon …, dans La Dissémination, 1972) lit le Phèdr
+- [[E_Concepts/Pharmakon/Pharmakon|Le pharmakon (concept)]] — [[C_Philosophes/Derrida|Derrida]] (La pharmacie de Platon …, dans La Dissémination, 1972) lit le Phèdre de [[C
 - [[E_Concepts/Post-verite/Post-verite|La post-vérité (concept)]] — Ce que les études contemporaines décrivent comme mécanismes récurrents, sans que le concept les fonde : la rép
 - [[E_Concepts/Pouvoir/Pouvoir|Le pouvoir (concept)]] — Que signifie avoir du pouvoir …? Deux réponses structurent la philosophie politique :
 - [[E_Concepts/Progres/Progres|Le progrès (concept)]] — [[C_Philosophes/Comte\|Comte]] : la loi des trois états ; « le progrès pour but » (devise positiviste) ; inspi

@@ -78,7 +78,7 @@ Deux citations attestées sur des sources primaires consultées ; deux paraphras
 > Le Lay ; documentaire *Le temps de cerveau disponible*, 2010 (paraphrase).
 
 ## Liens avec d'autres philosophes
-- **Filiation · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]]** → Stiegler reprend le **pharmakon**
+- **Filiation · [[C_Philosophes/Derrida|Derrida]]** → Stiegler reprend le **pharmakon**
   (Platon lu par Derrida) comme concept central : la technique est remède et poison, jamais neutre.
 - **Influence · [[C_Philosophes/Heidegger|Heidegger]]** → La facticité, le souci et
   l'être-au-monde deviennent, chez Stiegler, un être-avec-la-technique : l'existence humaine est

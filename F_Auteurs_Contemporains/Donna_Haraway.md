@@ -57,7 +57,7 @@
 - **Continuité · [[C_Philosophes/Bruno_Latour|Latour]]** → natureculture, non-modernes et composition du monde commun.
 - **Opposition · [[C_Philosophes/Foucault|Foucault]]** → le biopouvoir décrit des populations humaines ; Haraway étend la critique aux espèces et aux techniques du vivant, et refuse de réduire le pouvoir à un dispositif discursif.
 - **Continuité · [[C_Philosophes/Judith_Butler|Butler]]** → antinaturalisme du genre et critique des identités fixes, avec un matérialisme plus appuyé chez Haraway.
-- **Continuité · [[06_Xxe_Siecle/Derrida/Derrida|Derrida]]** → la question de l'animal et la critique de l'humain souverain.
+- **Continuité · [[C_Philosophes/Derrida|Derrida]]** → la question de l'animal et la critique de l'humain souverain.
 - **Continuité · [[F_Auteurs_Contemporains/Bernard_Stiegler|Stiegler]]** → la technique comme condition de l'humain, mais Haraway insiste sur les espèces quand Stiegler insiste sur l'attention.
 
 ## Voir aussi

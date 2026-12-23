@@ -100,7 +100,6 @@ C_Philosophes/Jules_Lequier.md
 C_Philosophes/Julian_Huxley.md
 C_Philosophes/Jung.md
 C_Philosophes/Kuhn.md
-C_Philosophes/Lacan.md
 C_Philosophes/Lachelier.md
 C_Philosophes/Laplace.md
 C_Philosophes/Leibniz.md
@@ -145,7 +144,6 @@ C_Philosophes/Simondon.md
 C_Philosophes/Soren_Kierkegaard.md
 C_Philosophes/Spinoza.md
 C_Philosophes/Stephane_Mallarme.md
-C_Philosophes/Stiegler.md
 C_Philosophes/Taine.md
 C_Philosophes/Thales.md
 C_Philosophes/Theodore_Jouffroy.md

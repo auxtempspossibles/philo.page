@@ -25,7 +25,7 @@ La généalogie du concept passe par trois étages :
 
 - **Surveillance** — la discipline produit des corps dociles ; le psychopouvoir produit des esprits **captés** ; les deux se rejoignent dans les dispositifs qui **anticipent** nos conduites (notation, prédiction, profilage) — cf. [[E_Concepts/Surveillance/Surveillance|Surveillance]].
 - **Aliénation** — l'aliénation marxiste porte sur le **travail** et le produit ; le psychopouvoir la déplace sur la **symbolisation** : on est dépossédé non de son travail mais de son désir — cf. [[E_Concepts/Alienation/Alienation|Aliénation]].
-- **Sociétés de contrôle** — [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]] (« Post-scriptum sur les sociétés de contrôle », 1990) décrit des dispositifs **modulants** (mot de passe, évaluation continue) qui remplacent les moules disciplinaires : un contemporain exact du psychopouvoir.
+- **Sociétés de contrôle** — [[C_Philosophes/Deleuze|Deleuze]] (« Post-scriptum sur les sociétés de contrôle », 1990) décrit des dispositifs **modulants** (mot de passe, évaluation continue) qui remplacent les moules disciplinaires : un contemporain exact du psychopouvoir.
 - **Le complément biologique** — chez [[C_Philosophes/Simondon|Simondon]], l'individuation psychique et collective est **première** : toute captation de l'attention est une atteinte à l'individuation, donc au vivant — la formule stieglerienne est une politisation de la *métastabilité*.
 - **L'économie de l'attention** — [[C_Philosophes/Zygmunt_Bauman|Bauman]] et la société liquide : dans un monde sans attaches stables, la captation du désir devient le principal instrument de pouvoir.
 
@@ -39,7 +39,7 @@ La généalogie du concept passe par trois étages :
 - Œuvres : [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir]]
 
 - Concepts voisins : [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]].
-- Courants : [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze (sociétés de contrôle)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].
+- Courants : [[C_Philosophes/Deleuze|Deleuze (sociétés de contrôle)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ---

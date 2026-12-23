@@ -20,7 +20,7 @@
 
 - la surveillance n'est plus verticale (l'État qui surveille la population) mais **volontaire et réciproque** : chacun se donne à voir, chacun note et est noté ;
 - elle est **consumériste** : le profilage ne vise plus la docilité mais la **prédiction du désir** (publicité, recommandation, crédit) ;
-- le **post-panoptique** se passe de tours et de murs : les données circulent, les conduites sont modulées en temps réel — ce que [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]] appelait le **contrôle** (modulation continue, mot de passe, évaluation), par opposition au **moule** disciplinaire.
+- le **post-panoptique** se passe de tours et de murs : les données circulent, les conduites sont modulées en temps réel — ce que [[C_Philosophes/Deleuze|Deleuze]] appelait le **contrôle** (modulation continue, mot de passe, évaluation), par opposition au **moule** disciplinaire.
 
 ## Le versant informationnel : la cybernétique
 
@@ -43,7 +43,7 @@
 - Œuvres : [[D_Oeuvres/Surveiller_et_punir_Foucault/Surveiller_et_punir_Foucault|Surveiller et punir]]
 
 - Concepts voisins : [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] · [[E_Concepts/Alienation/Alienation|Aliénation]] · [[E_Concepts/Liberte/Liberte|Liberté]].
-- Courants : [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze (sociétés de contrôle)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].
+- Courants : [[C_Philosophes/Deleuze|Deleuze (sociétés de contrôle)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].
 - Disciplines : [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Ethique/Ethique|Éthique]].
 
 ---

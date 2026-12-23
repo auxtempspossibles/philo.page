@@ -62,7 +62,7 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → l'espace public n'existe plus, il est saturé par la simulation ; refus de la rationalité communicationnelle.
 - **Continuité · [[C_Philosophes/Jean-Francois_Lyotard|Lyotard]]** → même diagnostic de fin des grands récits, mais chez Baudrillard c'est le réel lui-même qui se retire.
 - **Opposition · [[C_Philosophes/Fredric_Jameson|Jameson]]** → décrire le simulacre contre le critiquer : le débat sur les conséquences politiques de la postmodernité.
-- **Continuité · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]]** → le jeu des signes, les surfaces et la simulation comme philosophie de l'événement (avec des désaccords sur le désir et la production).
+- **Continuité · [[C_Philosophes/Deleuze|Deleuze]]** → le jeu des signes, les surfaces et la simulation comme philosophie de l'événement (avec des désaccords sur le désir et la production).
 
 ## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].

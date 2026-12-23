@@ -15,11 +15,11 @@ Que reste-t-il des « grands récits » (progrès, émancipation, raison, histoi
 - [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] : *Empire*, *Multitude* — le peuple-en-réseau, les communs immatériels, le pouvoir sans État ; critique du capitalisme cognitif.
 - (Arrière-plan) [[C_Philosophes/Foucault|Michel Foucault]] et [[C_Philosophes/Habermas|Jürgen Habermas]] : la critique du pouvoir et l'espace public comme héritages directs de la postmodernité.
 - (Anticipation) [[C_Philosophes/Sartre|Jean-Paul Sartre]] et [[C_Philosophes/Heidegger|Martin Heidegger]] : les précurseurs du soupçon envers la raison systémique.
-- [[06_Xxe_Siecle/Derrida/Derrida|Jacques Derrida]] : la déconstruction — l'instabilité du sens, la critique du logocentrisme ; arrière-plan direct du postmodernisme.
-- [[06_Xxe_Siecle/Deleuze/Deleuze|Gilles Deleuze]] : rhizome, désir productif, sociétés de contrôle ; référence constante des penseurs postmodernes (Hardt-Negri, Stiegler).
+- [[C_Philosophes/Derrida|Jacques Derrida]] : la déconstruction — l'instabilité du sens, la critique du logocentrisme ; arrière-plan direct du postmodernisme.
+- [[C_Philosophes/Deleuze|Gilles Deleuze]] : rhizome, désir productif, sociétés de contrôle ; référence constante des penseurs postmodernes (Hardt-Negri, Stiegler).
 - [[C_Philosophes/Judith_Butler|Judith Butler]] : la performativité du genre ; les identités comme constructions — pont entre poststructuralisme et critique contemporaine.
 - [[C_Philosophes/Guy_Debord|Guy Debord]] : *La Société du spectacle* (1967) — le spectacle comme société rapportée à l 'image ; l 'enfermement dans la séparation et le regard.
-- [[C_Philosophes/Stiegler|Bernard Stiegler]] : la *phénoménologie de l 'invention technique* et la critique du temps présent comme temps de la reproductibilité.
+- [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] : la *phénoménologie de l 'invention technique* et la critique du temps présent comme temps de la reproductibilité.
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] : pragmatisme et ironie libérale ; la vérité comme solidarité, non comme reflet du réel.
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] : la « pensée faible » — fin des fondements forts, herméneutique, pluralité des récits.
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] : le simulacre et l'hyperréalité ; la dissolution du réel dans ses images.

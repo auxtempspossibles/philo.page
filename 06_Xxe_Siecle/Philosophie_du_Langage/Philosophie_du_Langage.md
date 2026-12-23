@@ -34,9 +34,9 @@ Le courant se partage en deux traditions qui se sont longtemps ignorées :
 |---|---|---|---|
 | **Bertrand Russell** | 1872–1970 | [[C_Philosophes/Russell\|Russell]] | logisme, théorie des descriptions, atomisme logique |
 | **Ludwig Wittgenstein** | 1889–1951 | [[C_Philosophes/Wittgenstein\|Wittgenstein]] | *Tractatus* (image logique) puis *Recherches* (jeux de langage) |
-| **Jacques Lacan** | 1901–1981 | [[06_Xxe_Siecle/Lacan/Lacan\|Lacan]] | langage et inconscient, signifiant, sujet divisé |
-| **Jacques Derrida** | 1930–2004 | [[06_Xxe_Siecle/Derrida/Derrida\|Derrida]] | différance, déconstruction, critique du logocentrisme |
-| **Gilles Deleuze** | 1925–1995 | [[06_Xxe_Siecle/Deleuze/Deleuze\|Deleuze]] | langage comme agencement d'énonciation, le mot d'ordre |
+| **Jacques Lacan** | 1901–1981 | [[C_Philosophes/Lacan\|Lacan]] | langage et inconscient, signifiant, sujet divisé |
+| **Jacques Derrida** | 1930–2004 | [[C_Philosophes/Derrida\|Derrida]] | différance, déconstruction, critique du logocentrisme |
+| **Gilles Deleuze** | 1925–1995 | [[C_Philosophes/Deleuze\|Deleuze]] | langage comme agencement d'énonciation, le mot d'ordre |
 | **Noam Chomsky** | 1928– | [[C_Philosophes/Noam_Chomsky\|Chomsky]] | grammaire générative, universaux, critique du béhaviorisme |
 
 ## Héritage

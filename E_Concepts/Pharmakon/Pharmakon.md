@@ -11,7 +11,7 @@
 
 ## Derrida : la pharmacie de Platon
 
-[[06_Xxe_Siecle/Derrida/Derrida|Derrida]] (« La pharmacie de Platon », dans *La Dissémination*, 1972) lit le *Phèdre* de [[C_Philosophes/Platon|Platon]] : Socrate y raconte que Theuth offre l'**écriture** au roi Thamous comme un remède à la mémoire (*mnémè*), et que le roi la refuse comme un **poison** — elle donnera l'apparence du savoir sans le savoir, la *remémoration* extérieure au lieu de la mémoire vive.
+[[C_Philosophes/Derrida|Derrida]] (« La pharmacie de Platon », dans *La Dissémination*, 1972) lit le *Phèdre* de [[C_Philosophes/Platon|Platon]] : Socrate y raconte que Theuth offre l'**écriture** au roi Thamous comme un remède à la mémoire (*mnémè*), et que le roi la refuse comme un **poison** — elle donnera l'apparence du savoir sans le savoir, la *remémoration* extérieure au lieu de la mémoire vive.
 
 - Le geste de Derrida : montrer que l'indécidabilité n'est pas un **défaut** de traduction, mais la **structure** même du concept — le pharmakon n'a pas de sens « propre » (ni remède, ni poison), et c'est ce qui le rend philosophiquement productif.
 - Conséquence pour toute la métaphysique : la critique platonicienne de l'écriture **rejoue** l'expulsion du *pharmakos* — elle chasse hors de la cité philosophique ce qui menace son dedans (la trace, la différance, l'écart).
@@ -43,11 +43,11 @@
 - **Il nomme la structure du soin** : prendre soin d'un pharmakon suppose des institutions (école, recherche, santé, droit), donc une **politique** de la technique — la ligne directe entre Platon, Derrida, Stiegler et les questions d'alignement.
 
 ## Voir aussi
-- Penseurs : [[C_Philosophes/Stiegler|Bernard Stiegler]]
+- Penseurs : [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]]
 - Œuvres : [[D_Oeuvres/Question_de_la_technique_Heidegger/Question_de_la_technique_Heidegger|La Question de la technique]]
 
 - Concepts voisins : [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] · [[E_Concepts/Surveillance/Surveillance|Surveillance]] · [[E_Concepts/Milieu_associe/Milieu_associe|Milieu associé]] · [[E_Concepts/Alienation/Alienation|Aliénation]].
-- Courants : [[06_Xxe_Siecle/Derrida/Derrida|Derrida (déconstruction)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].
+- Courants : [[C_Philosophes/Derrida|Derrida (déconstruction)]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA et transhumanisme]].
 - Disciplines : [[B_Disciplines/Ethique/Ethique|Éthique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]].
 
 ---

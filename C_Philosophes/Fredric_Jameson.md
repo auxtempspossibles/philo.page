@@ -59,7 +59,7 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → refus d'une modernité normative inachevée et de la raison communicationnelle comme issue.
 - **Continuité · [[C_Philosophes/Hardt_et_Negri|Hardt & Negri]]** → diagnostic commun du capitalisme mondial ; Jameson doute davantage de la puissance émancipatrice de la multitude.
 - **Continuité · [[C_Philosophes/Zygmunt_Bauman|Bauman]]** → deux diagnostics de la modernité tardive (liquide chez l'un, totalisante chez l'autre).
-- **Continuité · [[06_Xxe_Siecle/Deleuze/Deleuze|Deleuze]]** → la schizophrénie comme figure du sujet contemporain, relue à travers Lacan.
+- **Continuité · [[C_Philosophes/Deleuze|Deleuze]]** → la schizophrénie comme figure du sujet contemporain, relue à travers Lacan.
 
 ## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].

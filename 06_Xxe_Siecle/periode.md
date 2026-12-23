@@ -93,9 +93,9 @@ Le langage n'est pas seulement l'objet de la philosophie analytique : il devient
 
 | Penseur | Période | Fiche | Apport principal |
 |---|---|---|---|
-| **Jacques Lacan** | 1901–1981 | [Lacan/Lacan](Lacan/Lacan) | L'inconscient structuré comme un langage ; signifiant, sujet divisé |
-| **Jacques Derrida** | 1930–2004 | [Derrida/Derrida](Derrida/Derrida) | Déconstruction, différance, critique du logocentrisme |
-| **Gilles Deleuze** | 1925–1995 | [Deleuze/Deleuze](Deleuze/Deleuze) | Rhizome, désir productif, langage comme mot d'ordre |
+| **Jacques Lacan** | 1901–1981 | [C_Philosophes/Lacan.md](../C_Philosophes/Lacan) | L'inconscient structuré comme un langage ; signifiant, sujet divisé |
+| **Jacques Derrida** | 1930–2004 | [C_Philosophes/Derrida.md](../C_Philosophes/Derrida) | Déconstruction, différance, critique du logocentrisme |
+| **Gilles Deleuze** | 1925–1995 | [C_Philosophes/Deleuze.md](../C_Philosophes/Deleuze) | Rhizome, désir productif, langage comme mot d'ordre |
 
 > **Fiche de courant** : [Philosophie du langage (courant)](Philosophie_du_Langage/Philosophie_du_Langage) — synthèse du tournant linguistique, des deux côtés de la Manche (analytique et structuraliste).
 
@@ -149,10 +149,10 @@ Le XXe siècle invente une **troisième catégorie** du réel à côté de la ma
 
 ## À compléter (Prochaines étapes)
 
-- [x] Jacques Derrida — [Derrida/Derrida](Derrida/Derrida) (déconstruction)
-- [x] Gilles Deleuze — [Deleuze/Deleuze](Deleuze/Deleuze) (poststructuralisme)
+- [x] Jacques Derrida — [../C_Philosophes/Derrida](../C_Philosophes/Derrida) (déconstruction)
+- [x] Gilles Deleuze — [../C_Philosophes/Deleuze](../C_Philosophes/Deleuze) (poststructuralisme)
 - [x] Jürgen Habermas — [../C_Philosophes/Habermas](../C_Philosophes/Habermas) (théorie de l'agir communicatif)
-- [x] Jacques Lacan — [Lacan/Lacan](Lacan/Lacan) (psychanalyse, langage)
+- [x] Jacques Lacan — [../C_Philosophes/Lacan](../C_Philosophes/Lacan) (psychanalyse, langage)
 - [x] Lien vers [`B_Disciplines/Phenomenologie/`](../B_Disciplines/Phenomenologie/Phenomenologie) — Husserl, Heidegger, Merleau-Ponty
 - [x] Lien vers [`B_Disciplines/Existentialisme/`](../B_Disciplines/Existentialisme/Existentialisme) — Sartre, Beauvoir, Camus
 - [x] Lien vers [`E_Concepts/Liberte/`](../E_Concepts/Liberte/Liberte) — concept central du XXe

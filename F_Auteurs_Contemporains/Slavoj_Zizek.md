@@ -125,7 +125,7 @@
 
 ## Notes personnelles
 
-- **Žižek était absent du coffre** avant cette fiche : quatre mentions seulement (dans [[C_Philosophes/Lacan|Lacan]], [[06_Xxe_Siecle/Lacan/Lacan|le dossier Lacan]], [[C_Philosophes/Hardt_et_Negri|Hardt et Negri]] et [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire]]), toutes en texte brut et non sourcées.
+- **Žižek était absent du coffre** avant cette fiche : quatre mentions seulement (dans [[C_Philosophes/Lacan|Lacan]], [[C_Philosophes/Hardt_et_Negri|Hardt et Negri]] et [[D_Oeuvres/Empire_Hardt_et_Negri/Empire_Hardt_et_Negri|Empire]]), toutes en texte brut et non sourcées.
 - **Ordre de lecture conseillé** : *The Sublime Object of Ideology* (1989) pour l'idéologie ; *The Parallax View* (2006) pour la méthode ; *Less Than Nothing* (2012) pour la synthèse hégélienne. Les documentaires de Sophie Fiennes sont une bonne porte d'entrée, mais ils ne remplacent pas les livres.
 - **Piège de réception** : la célébrité médiatique et les provocations ne doivent pas faire oublier que Žižek est d'abord un lecteur de Hegel et de Lacan. Ses meilleurs livres sont des livres de philosophie, non des recueils d'aphorismes.
 - **Divergences signalées** : la date de fin du directorat à Birkbeck (2004-2025 selon la notice anglaise, alors que Verso le présente encore comme directeur) ; le titre exact de la thèse de 1981 (la notice slovène et l'EGS ne donnent pas la même formulation) ; le statut exact du second doctorat (troisième cycle, Paris-VIII, 1986).
