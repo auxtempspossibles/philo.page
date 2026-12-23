@@ -218,7 +218,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Jung|Carl Gustav Jung]] — Naissance : 26 juillet 1875, Kesswil (Suisse)
 - [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
 - [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
-- [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 16 mars 1832, à Fontainebleau (Seine-et-Marne, France)
+- [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 27 mai 1832, à Fontainebleau (Seine-et-Marne, France)
 - [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
 - [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]] — Naissance : vers 1370, Arezzo (Toscane)
 - [[C_Philosophes/Maine_de_Biran|Maine de Biran]] — Naissance : 29 novembre 1766, à Bergerac (Dordogne, France)
@@ -410,7 +410,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Karl_Marx|Karl Marx]] — Naissance : 5 mai 1818, Trèves (Royaume de Prusse) — fils d'un avocat converti au protestantisme, famille d'as
 - [[C_Philosophes/Kuhn|Thomas Kuhn]] — Naissance : 18 juillet 1922, Cincinnati (Ohio, États-Unis)
 - [[C_Philosophes/Lacan|Jacques Lacan]] — Naissance : 13 avril 1901, Paris (France)
-- [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 16 mars 1832, à Fontainebleau (Seine-et-Marne, France)
+- [[C_Philosophes/Lachelier|Jules Lachelier]] — Naissance : 27 mai 1832, à Fontainebleau (Seine-et-Marne, France)
 - [[C_Philosophes/Laplace|Pierre-Simon Laplace]] — Naissance : 23 mars 1749, Beaumont-en-Auge (Normandie, France)
 - [[C_Philosophes/Leibniz|Gottfried Wilhelm Leibniz]] — Naissance : 1er juillet 1646, Leipzig (Électorat de Saxe, Saint-Empire romain germanique) — dans une famille d
 - [[C_Philosophes/Leon_Tolstoi|Léon Tolstoï]] — Naissance : 9 septembre 1828 (28 août du calendrier julien), à Iasnaïa Poliana, gouvernement de Toula (Russie)

@@ -1,8 +1,9 @@
 # Jules Lachelier
 
 ## Biographie
-- **Naissance :** 16 mars 1832, à Fontainebleau (Seine-et-Marne, France)
-- **Décès :** 18 janvier 1918, à Paris (France)
+- **Naissance :** 27 mai 1832, à Fontainebleau (Seine-et-Marne, France)
+- **Décès :** 26 janvier 1918, à Fontainebleau (Seine-et-Marne, France) — certaines notices
+  (dont Wikidata, qui liste Fontainebleau et Paris) mentionnent Paris : divergence signalée
 - **Contexte historique :** l'affirmation du positivisme comtien et du darwinisme ; la IIIᵉ
   République cherche une philosophie officielle capable de fonder la morale laïque sans
   effondrer la métaphysique
@@ -15,7 +16,7 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Du fondement de l'induction* | 1871 | Contre Hume : l'induction repose sur une activité de l'esprit, non sur l'habitude |
-| *Psychologie et métaphysique* | 1882 | La méthode psychologique : du moi concret à l'absolu |
+| *Psychologie et métaphysique* | 1885 | Article de la *Revue philosophique* (mai 1885) ; repris avec *Du fondement de l'induction*, Alcan, 1896 — la méthode psychologique : du moi concret à l'absolu |
 | *De la contingence des lois de la nature* (préface) | 1874 | Préface au mémoire de Boutroux, son élève |
 | *Notes sur le sentiment* | 1885 | Le sentiment comme forme de connaissance |
 | *Sur la philosophie religieuse* | (conférences) | L'orientation finale vers la foi |
@@ -54,8 +55,8 @@
   du début du XXᵉ (Blondel, Le Senne)
 
 ## Citations marquantes
-> « L'induction n'est pas un fait, mais une activité. » — *Du fondement de l'induction* (1871)
-> « Il n'y a pas de science sans un ordre, et il n'y a pas d'ordre sans une fin. » — *Psychologie et métaphysique* (1882)
+> « L'induction est l'opération par laquelle nous passons de la connaissance des faits à celle des lois qui les régissent. » — *Du fondement de l'induction*, chap. I (ouverture, page non chiffrée) (**collationné**, éd. Alcan 1907).
+> « Ce n'est donc que dans son progrès vers les fins que la pensée peut trouver le point d'arrêt qu'elle cherche vainement dans sa régression vers les causes proprement dites… » — *Du fondement de l'induction*, p. 84 (**collationné**, éd. Alcan 1907).
 
 ## Liens avec d'autres philosophes
 - **Filiation · Félix Ravaisson** → son maître et modèle : Lachelier institutionalise le
@@ -87,6 +88,14 @@
   spiritualisme : en fondant tout sur l'intériorité, il se laisse attirer par le religieux —
   tentation que Bergson déclinera autrement (la religion et la philosophie, 1932).
 
+## Sources
+- **Source primaire collationnée** — [Jules Lachelier, *Du fondement de l'induction*, suivi de *Psychologie et Métaphysique* et de *Notes sur le pari de Pascal*, Paris, Félix Alcan, 1907](https://archive.org/details/dufondementdelin00lach) — exemplaire University of Toronto (IA `dufondementdelin00lach`) ; ouverture du chap. I (non chiffrée) et folio 84 collationnés sur l'image.
+- **Source primaire (fac-similé)** — [Wikisource — *Du fondement de l'induction*, suivi de *Psychologie et Métaphysique*, 2e éd., Alcan, 1896](https://fr.wikisource.org/wiki/Livre:Jules_Lachelier_-_Du_fondement_de_l%27induction.djvu) — fac-similé Gallica, transcription encore partielle.
+- **Données d'autorité** — [Wikidata — Jules Lachelier (Q2303850)](https://www.wikidata.org/wiki/Q2303850) — dates et lieux (27 mai 1832 – 26 janvier 1918 ; Fontainebleau, mention de Paris).
+- **Prosopographie** — [CTHS — LACHELIER Jules Esprit Nicolas](https://cths.fr/an/savant.php?id=113575) — naissance et décès à Fontainebleau ; Académie des sciences morales et politiques.
+- **Encyclopédie** — [Larousse — Jules Lachelier](https://www.larousse.fr/encyclopedie/personnage/Jules_Lachelier/128331) — Fontainebleau 1832 – Fontainebleau 1918 ; *Du fondement de l'induction* (1871).
+- **Étude** — [« Lachelier », *Corpus*, n° 24-25 (1995), Persée](https://www.persee.fr/doc/roman_0048-8593_1995_num_25_88_3003) — *Psychologie et métaphysique* publié en 1885 dans la *Revue philosophique*.
+
 ---
 *Créée le : 2026-10-12 (dette K1 — penseur nommé dans la fiche de courant `Spiritualisme`, sans fiche)*
-*Source de première ébauche : Wikipedia, SEP, IEP*
+*Fact-check : 2026-12-23 — vérifié : dates (naissance 27 mai 1832, décès 26 janvier 1918 à Fontainebleau ; divergence de lieu signalée) ; citations remplacées et collationnées sur l'éd. Alcan 1907 (ouverture du chap. I et folio 84) — les deux formules précédentes, introuvables dans le texte primaire, ont été écartées ; date de *Psychologie et métaphysique* corrigée (1885, *Revue philosophique*) ; reste à vérifier : dates de *Notes sur le sentiment* et des conférences *Sur la philosophie religieuse*, détail du parcours institutionnel.*

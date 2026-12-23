@@ -77,6 +77,9 @@
       ".collation/republique_chambry_livreV.txt",
       ".collation/republique_chambry_livreVI.txt",
       ".collation/republique_chambry_livreVII.txt"
+    ],
+    "C_Philosophes/Lachelier.md": [
+      ".collation/lachelier_induction_1907.txt"
     ]
   },
   "editions": {
@@ -116,6 +119,7 @@
     ".collation/republique_chambry_livreI.txt": "Platon, La République, livre I, trad. Émile Chambry, Paris, Les Belles Lettres, 1932, tome VI, p. 2-92 (Wikisource fr, Platon - Œuvres complètes, Les Belles Lettres, tome VI.djvu)",
     ".collation/republique_chambry_livreV.txt": "Platon, La République, livre V, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 100-200 (Wikisource fr, tome VII, 1.djvu)",
     ".collation/republique_chambry_livreVI.txt": "Platon, La République, livre VI, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 202-286 (Wikisource fr, tome VII, 1.djvu)",
-    ".collation/republique_chambry_livreVII.txt": "Platon, La République, livre VII, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 288-370 (Wikisource fr, tome VII, 1.djvu)"
+    ".collation/republique_chambry_livreVII.txt": "Platon, La République, livre VII, trad. Émile Chambry, Paris, Les Belles Lettres, 1933, tome VII, 1, p. 288-370 (Wikisource fr, tome VII, 1.djvu)",
+    ".collation/lachelier_induction_1907.txt": "Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 — exemplaire University of Toronto, numérisation Internet Archive dufondementdelin00lach ; 2 pages transcrites sur l'image (scripts/ia_page.py) : ouverture du chap. I (page non chiffrée) et folio 84 de Du fondement de l'induction"
   }
 }
