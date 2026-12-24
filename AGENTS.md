@@ -42,6 +42,8 @@
 2. **Bidirectionnalité obligatoire des hubs** — tout lien depuis un hub (`D_Oeuvres/`, `E_Concepts/`, `B_Disciplines/`, périodes `01_..07_/periode.md`) vers une fiche de `C_Philosophes/` exige le lien retour dans la fiche penseur. L'asymétrie **entre penseurs** est voulue.
 3. **Nommage strict** — aucun accent ni espace dans les noms de fichiers et dossiers (`PascalCase` ou `_`). Pour `D_Oeuvres/`, la convention est `<Titre_Court>_<Auteur>/<Titre_Court>_<Auteur>.md` (exceptions consacrées conservées, ex. `Parmenide/`).
 4. **Sourcer ou se taire** — toute fiche créée ou modifiée comporte une section `## Sources` avec au moins **2 URLs HTTPS** vérifiables dont **≥ 1 source autoritaire** (Perseus, SEP, IEP, Internet Archive, Gallica, Wikisource, Remacle, Britannica, Persée, Cairn, BnF, Wikidata, DOI, PhilPapers). **Wikipedia seule est refusée.**
+
+   **Cible éditoriale de profondeur** (attendue pour toute nouvelle fiche ou refonte, mesurée par `python3 scripts/depth_check.py <fiche>`) : le plancher de 2 URLs est un minimum de porte, **pas un objectif**. Viser **5 à 7 sources distinctes réellement ouvertes** : ≥ 1 source primaire (Perseus, Wikisource, Gallica, Internet Archive, Remacle, ToposText, Loeb…), ≥ 2 sources autoritaires dont ≥ 1 étude ou encyclopédie savante (SEP, IEP, Britannica, Persée, Cairn, DOI, PhilPapers…), ≥ 3 citations avec locus ou statut vérifié, ≥ 5 liens internes distincts (dont ≥ 1 hub et ≥ 1 lien inter-catégories), longueur au moins égale au seuil `depth_metrics.py` du type de fiche. Une fiche livrée avec 2 sources est incomplète : continuer à chercher, ou documenter dans le pied `*Fact-check*` les sources restées inaccessibles.
 5. **Statut explicite de chaque citation** — tout bloc `>` dans `## Citations marquantes` porte :
    - soit un **locus précis** (`Bekker`, `Stephanus`, `livre/chapitre/§/p./fr.`) et un statut (`attesté` ou `collationné`),
    - soit une mention d'attribution de seconde main `(attribué, <source>)`,
@@ -78,7 +80,7 @@
 - **Date de dernière modification affichée** : en bas de chaque page de fiche (hors hubs `periode.md`, gabarits et documentation), le site affiche « Dernière modification : 17 décembre 2026 » (date française longue). La date est calculée automatiquement à partir du dernier commit git du fichier Markdown (le build de déploiement récupère l'historique complet, `fetch-depth: 0`), avec repli sur la date la plus récente du pied de fiche (`Fact-check`, `Mise à jour`, `Dernière mise à jour`, `Créée`/`Enrichie`…) si git est indisponible ; la même date ISO alimente `article:modified_time`, JSON-LD `dateModified` et le sitemap. Aucune ligne de pied supplémentaire n'est requise dans les fiches.
 - **Rédaction destinée au lecteur public (zéro « cuisine interne »)** : ne jamais insérer d'encarts internes de gestion du coffre dans le corps d'une fiche (`> **Note d'œuvre** — …`, `> **Note de concept** — …`, « Les fiches vivent dans `C_Philosophes/`… pas de duplication », checklists `## À compléter`, remarques « À relier à `E_Concepts/…` ») ni de libellés de liens bruts exposant les dossiers (`[../C_Philosophes/Platon.md]`, `[C_Philosophes/]`). Toujours écrire des wikilinks avec libellé humain : `[[C_Philosophes/Platon|Platon]]`.
 - **Découplage coffre ↔ URLs publiques (`site/src/lib/vault.ts`)** : les préfixes de dossiers (`01_`–`07_`, `A_`–`F_`) restent dans le dépôt pour le tri Obsidian, mais le site publie automatiquement des URLs propres sans préfixes ni doublons (`/penseurs/platon/`, `/oeuvres/republique-platon/`, `/concepts/etre/`, `/disciplines/epistemologie/`, `/traditions/japonaise/dogen/`, `/periodes/antiquite/`) avec redirection automatique depuis les anciens chemins et filtrage de compatibilité des notes internes historiques.
-- **Profondeur** : pilotée par `scripts/depth_metrics.py` selon la centralité. Si un lien ajouté fait franchir un seuil à la fiche cible, la compléter dans le même lot.
+- **Profondeur** : pilotée par `scripts/depth_metrics.py` selon la centralité. Si un lien ajouté fait franchir un seuil à la fiche cible, la compléter dans le même lot. Avant d'ouvrir une PR, mesurer la cible éditoriale avec `python3 scripts/depth_check.py <fiche>` (hors CI, non bloquant) : viser `CIBLE ATTEINTE`.
 - **Collation** : si vous revendiquez une citation « collationnée », versionnez le texte source dans `.collation/` (via `scripts/collation.py dump` ou texte primaire vérifié), déclarez la fiche dans `.collation/SOURCES.json` et vérifiez `python3 scripts/collation.py check --fiche <chemin>`.
 
 ## 5. Boucle de validation obligatoire
@@ -89,6 +91,7 @@ Avant de committer et de pousser sur `main`, exécuter dans l'ordre :
 python3 scripts/build_index.py                         # si une fiche a été créée ou renommée
 python3 scripts/quality_gate.py                        # porte globale (9 contrôles sur tout le coffre)
 python3 scripts/pr_check.py <fiche modifiée> --check-urls  # porte stricte sur les fiches touchées
+python3 scripts/depth_check.py <fiche modifiée>           # cible éditoriale de profondeur (recommandé, hors CI)
 python3 scripts/quality_gate.py --changed --check-urls # variante : porte stricte sur tout le diff
 python3 scripts/pr_check.py --all                      # mode corpus : toutes les fiches classées vs baseline versionnée
 ```
@@ -145,6 +148,7 @@ pas une erreur de contenu. Pour un verdict propre, cloner la branche
 - **Citations virales apocryphes** : vérifier le texte primaire avant de citer (« Tout est permis » chez Dostoïevski, le marteau absent de Maslow 1943, etc.).
 - **Wikisource transclus** : `insource:` renvoie 0 sur un chapitre transclus (`<pages …/>`) ; utiliser `srnamespace=104` ou `scripts/collation.py dump` (`action=parse&prop=text`). Un « 0 résultat » n'est jamais une preuve d'absence.
 - **Accès au primaire** : ne jamais supposer qu'un texte primaire est indisponible sans vérifier Internet Archive (`scripts/ia_page.py`), Gallica, Perseus et Wikisource (y compris en langue originale).
+- **S'arrêter au plancher de sources** : 2 URLs suffisent à `pr_check.py` mais pas à une fiche profonde ; viser 5 à 7 sources (règle 4) et mesurer avec `scripts/depth_check.py`.
 - **Couverture œuvre ↔ penseur** : `coverage_report.py` compte le maillage (incluant les simples mentions) ; `scripts/coverage_authors.py` mesure la couverture au sens strict (auteur déclaré).
 
 ---
