@@ -143,7 +143,7 @@ Courants : [[05_XIXe_Siecle/Existentialisme/Existentialisme|Existentialisme]] ·
 - [[C_Philosophes/Robert_Owen|Robert Owen]] — Naissance : 14 mai 1771, Newtown (Powys, pays de Galles), dans une famille modeste d'artisans et de commerçant
 - [[C_Philosophes/Saint_Simon|Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris — famille d'ancienne noblesse, d'une branche cadette parente du duc de Sain
 - [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Naissance : 27 janvier 1775, Leonberg (duché de Wurtemberg, Saint-Empire romain germanique)
-- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (ville libre du Saint-Empire, aujourd'hui Gdańsk, Pologne)
+- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (aujourd'hui Gdańsk, Pologne ; annexée par la Prusse en 1793).
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
 - [[C_Philosophes/Taine|Hippolyte Taine]] — Naissance : 21 avril 1828 à Vouziers (Ardennes), France [(Académie française)](https://www.academie-francaise.
 - [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
@@ -465,7 +465,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Saint_Simon|Henri de Saint-Simon]] — Naissance : 17 octobre 1760, Paris — famille d'ancienne noblesse, d'une branche cadette parente du duc de Sain
 - [[C_Philosophes/Sartre|Jean-Paul Sartre]] — Naissance : 21 juin 1905, Paris — dates confirmées par la SEP, Britannica et Wikidata (l'arrondissement de nai
 - [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Naissance : 27 janvier 1775, Leonberg (duché de Wurtemberg, Saint-Empire romain germanique)
-- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (ville libre du Saint-Empire, aujourd'hui Gdańsk, Pologne)
+- [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (aujourd'hui Gdańsk, Pologne ; annexée par la Prusse en 1793).
 - [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris.
