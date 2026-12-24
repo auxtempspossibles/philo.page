@@ -51,6 +51,14 @@
 - Limite : la solidarité sans fondement laisse ouverte la question de la justice envers ceux qui ne font pas partie du « nous » — objection classique des théories de la justice globale.
 - Postérité : influence sur la théorie littéraire, le pragmatisme juridique, la philosophie de l'éducation et les débats sur la « post-vérité » — souvent malgré lui, puisque Rorty ne confondait pas anti-fondationnalisme et indifférence aux faits.
 
+## Citations marquantes
+Les formulations françaises sont des paraphrases ; les locutions sont localisées dans les ouvrages de Rorty (titre et page), d'après les citations de la SEP.
+
+> « Le savoir est une affaire de conversation et de pratique sociale, et non une tentative de miroiter la nature. » — *Philosophy and the Mirror of Nature* (1979), p. 171 (**paraphrase** ; original anglais attesté : « we see knowledge as a matter of conversation and of social practice, rather than as an attempt to mirror nature »).
+> « Nos vocabulaires n'ont avec une nature intrinsèque des choses plus de relation de représentation que le museau du tamandou ou l'habileté du oiseau-catlin à tresser. » — *Truth and Progress* (1998), p. 48 (**paraphrase** ; original anglais attesté : « have no more of a representational relation to an intrinsic nature of things than does the anteater's snout or the bowerbird's skill at weaving »).
+> « Aucune description du réel depuis un point de vue de Dieu, aucun « crochet-skyy » fourni par une science contemporaine ou à venir, ne nous affranchit de la contingence d'avoir été acculturés comme nous l'avons été. » — *Objectivity, Relativism, and Truth* (1991), p. 13 (**paraphrase** ; original anglais attesté : « no description of how things are from a God's-eye point of view, no skyhook provided by some contemporary or yet-to-be-developed science, is going to free us from the contingency of having been acculturated as we were »).
+> « Ce qui compte, en fin de compte, ce sont les changements de vocabulaire plutôt que les changements de croyance, les changements de candidats à la vérité plutôt que les assignations de vérité. » — *Contingency, Irony, and Solidarity* (1989), pp. 47–48 (**paraphrase** ; original anglais attesté : « what matters in the end are changes in the vocabulary rather than changes in belief, changes in truth-value candidates rather than assignments of truth-value »).
+
 ## Liens avec d'autres philosophes
 - **Continuité · [[C_Philosophes/William_James|William James]]** → pragmatisme classique, vérité comme valeur pratique, pluralisme.
 - **Continuité · [[C_Philosophes/Wittgenstein|Wittgenstein]]** → le langage comme jeu et outil social, non comme image du monde.
@@ -82,7 +90,13 @@
 - Sa formule « la vérité se fait, elle ne se découvre pas » résume l'ensemble : il n'y a pas de réalité à retrouver, seulement des descriptions à construire et à comparer.
 - Il refusait de séparer philosophie et politique : ses interventions publiques (patriotisme de gauche, critique de la gauche théorique) sont le prolongement direct de son pragmatisme.
 
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Richard Rorty](https://plato.stanford.edu/entries/rorty/) — biographie, doctrine, bibliographie et citations localisées
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Richard Rorty](https://iep.utm.edu/rorty/) — vie, influences (Hegel, Darwin, Heidegger, Dewey, Davidson) et critiques
+- **Édition imprimée** — Richard Rorty, *Philosophy and the Mirror of Nature* (Princeton UP, 1979) ; *Objectivity, Relativism, and Truth* (Cambridge UP, 1991) ; *Contingency, Irony, and Solidarity* (Cambridge UP, 1989) ; *Truth and Progress* (Cambridge UP, 1998) — ouvrages primaires dont les citations sont localisées d'après la SEP
+
 ---
 *Créée le : 2026-10-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Stanford Encyclopedia of Philosophy*
+*Fact-check : 2026-12-24 — vérifié : dates de vie (4 oct. 1931, New York ; 8 juin 2007, Palo Alto) et carrière (Chicago, Yale, Wellesley, Princeton 1961-1982, Virginie 1982-1998, Stanford) contre SEP et IEP ; œuvres et années contre la bibliographie de la SEP ; lieu de décès confirmé par sources multiples ; citations localisées (titre + page) d'après les citations de la SEP ; formulations françaises paraphrasées ; reste à vérifier : concordance des traductions françaises avec les originaux anglais (ouvrages sous copyright, non collationnés) ; millésime de *Philosophy and Social Hope* (1999 selon l'IEP, 2000 selon la SEP).*
