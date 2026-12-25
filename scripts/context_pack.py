@@ -35,6 +35,7 @@ if SCRIPTS not in sys.path:
 
 import coverage_authors  # noqa: E402
 import depth_metrics  # noqa: E402
+import duplicate_check  # noqa: E402
 import pr_check  # noqa: E402
 import verify_links  # noqa: E402
 
@@ -253,6 +254,11 @@ def main(argv=None):
     print(f"Lignes / mots  : {lines} / {words}")
     print(f"Dernier commit : {_last_commit(rel) or 'inconnu'}")
     print(f"Gabarit        : {template or 'aucun'}")
+    doublons = duplicate_check.same_type_duplicates(rel)
+    if doublons:
+        print(f"⚠️  Doublon     : titre partagé avec {', '.join(doublons)} — fusionner avant de travailler")
+    else:
+        print("Doublon        : aucun")
 
     if args.no_github:
         print("Issue GitHub   : recherche désactivée (--no-github)")

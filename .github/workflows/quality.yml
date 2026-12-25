@@ -1,9 +1,9 @@
 name: Qualité du coffre
 
 # Porte de qualité à deux étages :
-#   - Étage 1 (push + PR) : 9 garde-fous globaux sur tout le coffre
+#   - Étage 1 (push + PR) : 10 garde-fous globaux sur tout le coffre
 #     (liens wikilinks, bidirectionnalité, profondeur, citations, artefacts,
-#      INDEX.md, casse macOS≠Linux, collation, hygiène/anti-fuites)
+#      INDEX.md, casse macOS≠Linux, collation, hygiène/anti-fuites, unicité des titres)
 #   - Étage 2 (PR uniquement) : porte stricte sur les fiches créées ou
 #     substantiellement modifiées (schéma, >= 2 sources HTTPS dont >= 1 autoritaire,
 #     vivacité HTTP, maillage minimal, statuts de citations)
@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Porte globale (tout le coffre — 9 garde-fous)
+      - name: Porte globale (tout le coffre — 10 garde-fous)
         if: github.event_name != 'pull_request'
         run: python3 scripts/quality_gate.py
 
