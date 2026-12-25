@@ -1,0 +1,17 @@
+# source : https://archive.org/details/dufondementdelin00lach
+# Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique
+# et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 (exemplaire University of Toronto).
+# Pages transcrites SUR L'IMAGE (scripts/ia_page.py) ; le folio se lit sur l'image.
+# Pages : ouverture du chap. I (page non chiffrée) et folio 84 (Du fondement de l'induction).
+
+DU FONDEMENT DE L'INDUCTION
+
+I
+
+L'induction est l'opération par laquelle nous passons de la connaissance des faits à celle des lois qui les régissent. La possibilité de cette opération n'a été mise en doute par personne ; et, d'un autre côté, il semble étrange que quelques faits, observés dans un temps et dans un lieu déterminés, nous suffisent pour établir une loi applicable à tous les lieux et à tous les temps. L'expérience la mieux faite ne sert qu'à nous apprendre au juste comment les phénomènes se lient sous nos yeux : mais, qu'ils doivent se lier toujours et partout de la même manière, c'est ce qu'elle ne nous apprend point, et c'est cependant ce que nous n'hésitons pas à affirmer. Comment donc une telle affirmation est-elle possible et sur quel principe est-elle fondée ? Telle est la question, aussi difficile qu'importante, que nous allons essayer de résoudre.
+
+@@PAGE 84@@
+
+84 DU FONDEMENT DE L'INDUCTION
+
+phénomène dans l'espace devrait être contigu, au moins d'un côté, à l'espace lui-même : mais le temps et l'espace ne peuvent être en deçà ou au delà d'aucune chose, puisqu'ils ne sont point eux-mêmes des choses, mais de simples formes de notre intuition sensible. Il est évident, d'ailleurs, que la régression des effets aux causes doit remplir un passé infini, puisque chaque terme de cette régression n'a pas moins besoin que celui dont on part d'être expliqué par un précédent : l'explication mécanique d'un phénomène donné ne peut donc jamais être achevée, et une existence exclusivement fondée sur la nécessité serait pour la pensée un problème insoluble et contradictoire. Mais l'ordre des causes finales est affranchi de la contradiction qui pèse, en quelque sorte, sur celui des causes efficientes : car, bien que les diverses fins de la nature puissent jouer l'une à l'égard de l'autre le rôle de moyens et que la nature tout entière soit peut-être suspendue à une fin qui la surpasse, chacune de ces fins n'en a pas moins en elle-même une valeur absolue et pourrait, sans absurdité, servir de terme au progrès de la pensée. Ce n'est donc que dans son progrès vers les fins que la pensée peut trouver le point d'arrêt qu'elle cherche vainement dans sa régression vers les causes proprement dites ; et, si toute explication doit partir d'un point fixe et d'une donnée qui s'explique elle-même, il est évident que la véritable explication

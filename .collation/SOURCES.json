@@ -152,6 +152,9 @@
     "C_Philosophes/Friedrich_Hayek.md": [
       ".collation/road_to_serfdom_1944.txt",
       ".collation/hayek_use_of_knowledge_1945.txt"
+    ],
+    "C_Philosophes/Lachelier.md": [
+      ".collation/lachelier_induction_1907.txt"
     ]
   },
   "editions": {
@@ -218,6 +221,7 @@
     ".collation/pascal_brun_penseses_section_VI.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_VI)",
     ".collation/pascal_brun_penseses_section_VII.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_VII)",
     ".collation/pascal_brun_penseses_memorial.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, memorial)",
-    ".collation/hayek_use_of_knowledge_1945.txt": "F. A. Hayek, « The Use of Knowledge in Society », The American Economic Review, vol. 35, n° 4, septembre 1945, p. 519-530 — numérisation du tirage JSTOR, fac-similé Internet Archive the-use-of-knowledge-in-society-f.-a.-hayek.-1945 (13 feuilles de scan) ; transcription faite page par page SUR L'IMAGE (feuilles 2 et 8) ; folios 519 et 526."
+    ".collation/hayek_use_of_knowledge_1945.txt": "F. A. Hayek, « The Use of Knowledge in Society », The American Economic Review, vol. 35, n° 4, septembre 1945, p. 519-530 — numérisation du tirage JSTOR, fac-similé Internet Archive the-use-of-knowledge-in-society-f.-a.-hayek.-1945 (13 feuilles de scan) ; transcription faite page par page SUR L'IMAGE (feuilles 2 et 8) ; folios 519 et 526.",
+    ".collation/lachelier_induction_1907.txt": "Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 — exemplaire University of Toronto, numérisation Internet Archive dufondementdelin00lach ; 2 pages transcrites sur l'image (scripts/ia_page.py) : ouverture du chap. I (page non chiffrée) et folio 84 de Du fondement de l'induction"
   }
 }
