@@ -155,6 +155,12 @@
     ],
     "C_Philosophes/Lachelier.md": [
       ".collation/lachelier_induction_1907.txt"
+    ],
+    "C_Philosophes/Giordano_Bruno.md": [
+      ".collation/bruno_gentile_infinito_d1.txt",
+      ".collation/bruno_gentile_infinito_d3.txt",
+      ".collation/bruno_gentile_infinito_d5.txt",
+      ".collation/bruno_gentile_causa_d5.txt"
     ]
   },
   "editions": {
