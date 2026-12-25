@@ -110,7 +110,6 @@ C_Philosophes/Malebranche.md
 C_Philosophes/Marc_Aurele.md
 C_Philosophes/Marsile_Ficin.md
 C_Philosophes/Maslow.md
-C_Philosophes/Merleau-Ponty.md
 C_Philosophes/Mikhail_Bakunin.md
 C_Philosophes/Montaigne.md
 C_Philosophes/Montesquieu.md
