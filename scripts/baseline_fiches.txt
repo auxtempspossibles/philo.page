@@ -153,7 +153,6 @@ C_Philosophes/Victor_Cousin.md
 C_Philosophes/Vladimir_Soloviev.md
 C_Philosophes/Voltaire.md
 C_Philosophes/William_James.md
-C_Philosophes/Wittgenstein.md
 C_Philosophes/Xenophon.md
 C_Philosophes/Zenon_de_Kition.md
 C_Philosophes/Zygmunt_Bauman.md
