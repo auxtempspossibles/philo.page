@@ -133,7 +133,6 @@ C_Philosophes/Proust.md
 C_Philosophes/Pyrrhon.md
 C_Philosophes/Ravaisson.md
 C_Philosophes/Rawls.md
-C_Philosophes/Richard_Rorty.md
 C_Philosophes/Robert_Owen.md
 C_Philosophes/Russell.md
 C_Philosophes/Saint_Simon.md
