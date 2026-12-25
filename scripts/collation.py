@@ -182,6 +182,10 @@ def dump(page, out, lang="fr"):
     text = re.sub(r'<span class="pagenum ws-pagenum" id="(\d+)"[^>]*>\s*</span></span>',
                   lambda m: f"\n@@PAGE {m.group(1)}@@\n", text)
     text = re.sub(r"<span class=\"pagenum[^>]*>(\d+)</span>", lambda m: f"\n@@PAGE {m.group(1)}@@\n", text)
+    # variante it./de.wikisource (ProofreadPage) : l'ancre porte le FOLIO IMPRIMÉ dans id="pagN"
+    # (le numéro de scan est dans data-pagenum). Ex. : it.wikisource, Bruno, Dialoghi metafisici 1925.
+    text = re.sub(r'<span class="numeropagina ws-noexport noprint" id="pag(\d+)"[^>]*>.*?</span></span></span>',
+                  lambda m: f"\n@@PAGE {m.group(1)}@@\n", text, flags=re.S)
     text = html.unescape(re.sub(r"<[^>]+>", "", text))
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
