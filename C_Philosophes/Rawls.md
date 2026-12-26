@@ -4,7 +4,7 @@
 - **Naissance :** 21 février 1921, Baltimore (États-Unis)
 - **Décès :** 24 novembre 2002, Lexington (Massachusetts)
 - **Contexte historique :** Après-guerre, Guerre froide, mouvement des droits civiques, essor de l'État-providence puis critique néolibérale.
-- **Parcours :** Engagé dans le Pacifique (1943-1945) ; la guerre et la Shoah le détournent du sacerdoce et de la foi de son enfance. Doctorat à Princeton (1950) ; enseigne à Princeton, Cornell, MIT, puis à Harvard (1962-1991). Il a formé une grande partie de la philosophie politique américaine (Dworkin, Nagel, Scanlon, Nozick).
+- **Parcours :** Infanterie pendant la Seconde Guerre mondiale (1943-1945) ; la guerre et la Shoah le détournent du sacerdoce et de la foi de son enfance. Doctorat à Princeton (1950) ; enseigne à Cornell puis au MIT, avant de rejoindre Harvard en 1962, où il reste jusqu'en 1991 (professeur universitaire dès 1979). Il a formé une grande partie de la philosophie politique américaine (Dworkin, Nagel, Scanlon, Nozick).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -15,8 +15,6 @@
 | *Justice as Fairness: A Restatement* | 2001 | Reformulation systématique de la théorie |
 | *Lectures on the History of Political Philosophy* | 2007 (posth.) | Hobbes, Locke, Rousseau, Mill, Marx |
 | *A Brief Inquiry into the Meaning of Sin and Faith* | 2009 (posth.) | Thèse de jeunesse, matrice théologique de sa pensée |
-
-> **Note :** la table initiale de cette fiche mentionnait un ouvrage intitulé *Lawmakers* (1981) qui n'existe pas — corrigé ci-dessus. La date de la mort (Cambridge) a également été rectifiée (Lexington).
 
 ## Idées clés
 1. **La position originelle** — Dispositif de pensée où des individus libres et rationnels choisissent les principes de justice qui régiront leur société.
@@ -40,12 +38,16 @@
 - Libéralisme politique
 
 ## Influences
-- **A l'influence de :** Kant (impératif catégorique), la tradition du contrat social (Locke, Rousseau).
+- **Sous l'influence de :** Kant (impératif catégorique), la tradition du contrat social (Locke, Rousseau).
 - **Il a influencé :** La théorie de la justice moderne, les politiques sociales libérales.
 
 ## Citations marquantes
-> « La justice est la première vertu des institutions sociales. » — *Théorie de la justice*, §1 (1971)
->
+> « Justice is the first virtue of social institutions, as truth is of systems of thought. » — trad. : « La justice est la première vertu des institutions sociales, comme la vérité l'est des systèmes de pensée. » — *A Theory of Justice*, §1 « The Role of Justice », p. 3 (éd. 1971 ; p. 3 dans l'éd. révisée de 1999). **Statut : attesté** — phrase d'ouverture reproduite par Jon Mandle, *Rawls's A Theory of Justice* (Cambridge, 2009), ch. 1, « Part I of A Theory of Justice – Theory » ; l'exemplaire Internet Archive de l'édition de 1971 est sous prêt contrôlé et ses pages n'ont pas été relues.
+
+> « Each person possesses an inviolability founded on justice that even the welfare of society as a whole cannot override. For this reason justice denies that the loss of freedom for some is made right by a greater good shared by others. » — *A Theory of Justice*, §1, pp. 3-4 (éd. 1971). **Statut : attesté** — reproduit par Jon Mandle, *Rawls's A Theory of Justice* (Cambridge, 2009), ch. 1 ; même réserve d'accès que ci-dessus.
+
+> « Social and economic inequalities are to be arranged so that they are to the greatest benefit of the least advantaged… » — *A Theory of Justice*, p. 302 (éd. 1971 ; p. 266 dans l'éd. révisée de 1999), formulation du principe de différence. **Statut : attesté** — reproduite par la SEP, Samuel Freeman, « The Argument for the Difference Principle » (supplément à « Original Position », révision 2023).
+
 > « Nous ne devons pas chercher à faire de la justice une question d'utilité, mais de droit. » (paraphrase)
 
 ## Positions et débats
@@ -78,6 +80,16 @@
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → deux conceptions de la raison publique : procédurale-dialogique contre politique-autonome.
 - **Continuité · [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]]** → la justice comme équité prolongée : des biens premiers aux capabilities, et au-delà des contractants.
 
+## Sources
+- **Source primaire** — [John Rawls, *A Theory of Justice*, Cambridge, MA : Belknap Press, 1971 (exemplaire numérisé)](https://archive.org/details/theoryofjustice00rawl) — métadonnées et table des matières consultées ; exemplaire sous prêt contrôlé (*access-restricted-item*), pages non relues : les citations de §1 sont vérifiées sur les reproductions des sources ci-dessous, non sur cet exemplaire
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Leif Wenar, « John Rawls »](https://plato.stanford.edu/entries/rawls/) — biographie, séquence des théories, équilibre réfléchi, libéralisme politique et droit des gens (1ʳᵉ publication 2008-03-25, révision substantielle 2025-09-03)
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Samuel Freeman, « Original Position »](https://plato.stanford.edu/entries/original-position/) — voile d'ignorance, deux principes de justice, principe de différence (1ʳᵉ publication 2008-12-20, révision substantielle 2023-10-24)
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Henry S. Richardson, « John Rawls (1921–2002) »](https://iep.utm.edu/rawls/) — biographie, *A Theory of Justice* (1971) et problèmes d'extension
+- **Étude** — [Jon Mandle, « Part I of A Theory of Justice – Theory », dans *Rawls's A Theory of Justice: An Introduction*, Cambridge University Press, 2009](https://www.cambridge.org/core/books/rawls-a-theory-of-justice/part-i-of-a-theory-of-justice-theory/C831C20CD2CA2BD6DB05FFAEA51DF2B1) — résumé ouvert reproduisant l'ouverture du §1 (pp. 3-4) ; DOI 10.1017/CBO9780511814099.003
+- **Encyclopédie** — [Encyclopædia Britannica, « John Rawls »](https://www.britannica.com/biography/John-Rawls) — chronologie biographique (accès anti-bot : page à rouvrir dans un navigateur)
+- **Données** — [Wikidata, Q172544 — John Rawls](https://www.wikidata.org/wiki/Q172544) — naissance 21 février 1921 à Baltimore, décès 24 novembre 2002 à Lexington, Harvard 1962-1991 ; notice d'autorité BnF cb120576522
+- **Édition imprimée** — John Rawls, *Théorie de la justice*, trad. Catherine Audard, Seuil, Paris, 1987 (rééd. Points Essais, 1997) — référence papier complémentaire ; *Political Liberalism*, trad. Catherine Audard, PUF, 1995
+
 ## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]] · [[07_Contemporain/periode|Contemporain]].
 - **Courant** → libéralisme politique · [[06_Xxe_Siecle/Philosophie_Analytique/Philosophie_Analytique|Philosophie analytique]] (méthode).
@@ -102,4 +114,4 @@
 ---
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l. ; œuvres et lieu de décès rectifiés)*
-*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Fact-check : 2026-12-26 (lot issue #227 — Sources et vérification) — section `## Sources` ajoutée au format canonique (8 sources ouvertes : Internet Archive, SEP × 2, IEP, Cambridge/Mandle, Britannica, Wikidata Q172544, éditions Audard/Seuil et PUF) ; dates de naissance et de décès, lieu de décès (Lexington), doctorat Princeton 1950, Harvard 1962-1991 et œuvres (1971, 1993, 1999, 2001, 2007, 2009) croisés SEP/IEP/Wikidata ; les 3 premières citations portent un locus (§1, pp. 3-4 ; p. 302/266 rev.) et le statut attesté, vérifiées sur les reproductions Mandle (Cambridge, 2009) et SEP/Freeman ; l'encart interne sur la table initiale a été retiré. **Non atteint** : les pages de l'exemplaire Internet Archive de 1971 sont sous prêt contrôlé et n'ont pas été relues (aucune citation n'est présentée comme vérifiée mot à mot sur cet exemplaire) ; Britannica servi par anti-bot en lecture directe ; le théâtre d'opérations de 1943-1945 et la liste des élèves formés (Dworkin, Nagel, Scanlon, Nozick) restent à confirmer sur une source primaire ou biographique ouverte.*
