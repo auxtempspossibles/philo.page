@@ -134,7 +134,6 @@ C_Philosophes/Robert_Owen.md
 C_Philosophes/Russell.md
 C_Philosophes/Saint_Simon.md
 C_Philosophes/Seneque.md
-C_Philosophes/Simondon.md
 C_Philosophes/Soren_Kierkegaard.md
 C_Philosophes/Spinoza.md
 C_Philosophes/Stephane_Mallarme.md
