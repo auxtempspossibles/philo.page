@@ -659,7 +659,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[E_Concepts/Idealisme_subjectif/Idealisme_subjectif|Idéalisme subjectif (concept)]] — L'idéalisme subjectif est l'école philosophique selon laquelle toute la réalité est comprise comme
 - [[E_Concepts/Idee/Idee|L'Idée (concept)]] — L'Idée (Greek eidos, idea) est la forme universelle, immuable, qui sous-tend les choses contingentes. Selon Pl
 - [[E_Concepts/Idee_innee/Idee_innee|L'idée innée (concept)]] — L'idée innée est une idée que l'esprit posséderait indépendamment de l'expérience : Dieu,
-- [[E_Concepts/Ignorance_socratique/Ignorance_socratique|Ignorance_socratique (concept)]] — L'ignorance socratique pose que la vraie sagesse consiste à reconnaître sa propre ignorance, résumé par la cél
+- [[E_Concepts/Ignorance_socratique/Ignorance_socratique|L'ignorance socratique (concept)]] — L'ignorance socratique pose que la vraie sagesse consiste à reconnaître sa propre ignorance, résumé par la cél
 - [[E_Concepts/Inconscient/Inconscient|L'Inconscient (concept)]] — L'inconscient n'est pas le non-pensé …au sens simple — c'est une instance active, structurée, qui influence no
 - [[E_Concepts/Intellectualisme_moral/Intellectualisme_moral|Intellectualisme_moral (concept)]] — L'intellectualisme moral est la thèse socratique selon laquelle la vertu est connaissance. Personne ne fait le
 - [[E_Concepts/Intentionnalite/Intentionnalite|L'intentionnalité (concept)]] — L'intentionnalité est la propriété de la conscience de toujours viser un objet : percevoir,
