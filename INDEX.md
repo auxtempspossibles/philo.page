@@ -240,7 +240,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Naissance : 23 octobre 1813, à La Rochelle (Charente-Maritime, France)
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
 - [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
-- [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
+- [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 2 octobre 1924, Saint-Étienne (Loire)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
 - [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
@@ -467,7 +467,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Schelling|Friedrich Wilhelm Joseph Schelling]] — Naissance : 27 janvier 1775, Leonberg (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (aujourd'hui Gdańsk, Pologne ; annexée par la Prusse en 1793).
 - [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
-- [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 28 octobre 1924, Nancy (France)
+- [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 2 octobre 1924, Saint-Étienne (Loire)
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris.
 - [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
