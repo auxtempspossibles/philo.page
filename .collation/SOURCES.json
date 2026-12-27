@@ -95,6 +95,16 @@
       ".collation/hegel_phg1807_vorrede.txt",
       ".collation/hegel_phdg1840_einleitung.txt"
     ],
+    "C_Philosophes/Nietzsche.md": [
+      ".collation/nietzsche_genealogie_I.txt",
+      ".collation/nietzsche_genealogie_III.txt",
+      ".collation/nietzsche_zarathustra_prologue.txt",
+      ".collation/nietzsche_fw_125_341.txt",
+      ".collation/nietzsche_gd_sprueche.txt",
+      ".collation/nietzsche_eh_klug.txt",
+      ".collation/nietzsche_jgb_34.txt",
+      ".collation/verite_nietzsche_nf_1886_7.txt"
+    ],
     "E_Concepts/Verite/Verite.md": [
       ".collation/verite_aristote_metaphysique_G7.txt",
       ".collation/verite_nietzsche_nf_1886_7.txt"
@@ -193,6 +203,12 @@
     ".collation/spinoza_ethique_appuhn_IV.txt": "Spinoza, Éthique, quatrième partie « De la servitude de l'homme », trad. Charles Appuhn, Paris, Garnier Frères, 1913 (Wikisource fr)",
     ".collation/nietzsche_genealogie_I.txt": "Friedrich Nietzsche, La Généalogie de la morale, première dissertation, trad. Henri Albert, Paris, Mercure de France, 1900 (3e éd.), Œuvres complètes vol. 11, p. 1-82 (Wikisource fr)",
     ".collation/nietzsche_genealogie_II.txt": "Friedrich Nietzsche, La Généalogie de la morale, deuxième dissertation, trad. Henri Albert, Paris, Mercure de France, 1900 (3e éd.), Œuvres complètes vol. 11, p. 83-160 (Wikisource fr)",
+    ".collation/nietzsche_genealogie_III.txt": "Friedrich Nietzsche, La Généalogie de la morale, troisième dissertation « Quel est le sens de tout idéal ascétique ? », trad. Henri Albert, Paris, Mercure de France, 1900 (3e éd.), Œuvres complètes vol. 11, p. 161-284 (Wikisource fr)",
+    ".collation/nietzsche_zarathustra_prologue.txt": "Friedrich Nietzsche, Ainsi parlait Zarathoustra, « Le prologue de Zarathoustra » (= Vorrede), trad. Henri Albert, Paris, Société du Mercure de France, 1903, Œuvres complètes vol. 9, p. 7-29 (Wikisource fr)",
+    ".collation/nietzsche_fw_125_341.txt": "Friedrich Nietzsche, Die fröhliche Wissenschaft, § 125 « Der tolle Mensch » et § 341 « Das grösste Schwergewicht » (texte allemand, eKGWB/Nietzsche Source, vue d'impression ; sans pagination KSA)",
+    ".collation/nietzsche_gd_sprueche.txt": "Friedrich Nietzsche, Götzen-Dämmerung, « Sprüche und Pfeile » §§ 1-12 (texte allemand, eKGWB/Nietzsche Source, vue d'impression ; sans pagination KSA)",
+    ".collation/nietzsche_eh_klug.txt": "Friedrich Nietzsche, Ecce homo, « Warum ich so klug bin » integral (texte allemand, eKGWB/Nietzsche Source, vue d'impression ; sans pagination KSA ; l'amor fati est au § 10)",
+    ".collation/nietzsche_jgb_34.txt": "Friedrich Nietzsche, Jenseits von Gut und Böse, § 34 (texte allemand, eKGWB/Nietzsche Source, vue d'impression ; sans pagination KSA)",
     ".collation/karamazov_mongault_t1_VI-03.txt": "Fiodor Dostoïevski, Les Frères Karamazov, livre VI ch. III, trad. Henri Mongault, Paris, NRF, 1935 (1re éd. 1923), t. I (Wikisource fr)",
     ".collation/seneque_lettres9_baillard_1914.txt": "Sénèque, Lettres à Lucilius, lettre IX (« Pourquoi le sage se fait des amis »), trad. Joseph Baillard, dans Œuvres complètes, Paris, Hachette, 1914, t. II, p. 15-19 (Wikisource fr)",
     ".collation/montaigne_essais_I28_bordeaux_1595.txt": "Michel de Montaigne, Essais, livre I ch. XXVIII « De l'Amitié », exemplaire de Bordeaux (copie de 1595), t. I, p. 69-74 (Wikisource fr, transcription du fac-similé)",
