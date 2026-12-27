@@ -61,7 +61,6 @@ C_Philosophes/Diderot.md
 C_Philosophes/Diogene_de_Sinope.md
 C_Philosophes/Edgar_Allan_Poe.md
 C_Philosophes/Empedocle.md
-C_Philosophes/Epicure.md
 C_Philosophes/Erasme.md
 C_Philosophes/Ernest_Renan.md
 C_Philosophes/Feuerbach.md

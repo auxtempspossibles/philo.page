@@ -5,18 +5,18 @@
 - **Décès :** 270 av. J.-C., Athènes (Grèce), dans sa maison du Jardin.
 - **Contexte historique :** Période hellénistique — après les conquêtes d'Alexandre, les cités grecques vivent sous la tutelle des monarchies lagide et séleucide. Intellectualisme et cosmopolitisme : la philosophie vise désormais le bonheur individuel, non la participation à la cité.
 - **Formation / Parcours :** Formé à la lecture des philosophes de son temps (platonicien Pamphile selon Diogène Laërce). Voyage en Asie Mineure (Colophon, Lampsaque) où il enseigne avant de revenir à Athènes (~307-306 av. J.-C.).
-- **Fondation du Jardin :** vers 306/305 av. J.-C., Athènes — communauté philosophique ouverte aux femmes et aux esclaves, fait unique parmi les écoles. Slogan : « Vis caché » (*lathe biôsas*).
-- **Vie communautaire :** La maison du Jardin abrite une communauté de 300 membres environ ; Épicure y enseigne avec ses disciples Hermarque et Métrodore, échangeant des lettres détaillées sur la physique, l'éthique et la canonique.
+- **Fondation du Jardin :** en 307/306 av. J.-C., Athènes — communauté philosophique ouverte aux femmes et aux esclaves, fait unique parmi les écoles. Slogan : « Vis caché » (*lathe biôsas*).
+- **Vie communautaire :** La maison du Jardin abrite une communauté nombreuse ; Épicure y enseigne avec ses disciples Hermarque et Métrodore, échangeant des lettres détaillées sur la physique, l'éthique et la canonique.
 
 ## Œuvres majeures
 | Titre | Année (estimée) | Notes |
 |---|---|---|
 | *Περὶ φύσεως* (*Sur la Nature*) | ~300 av. J.-C. | 37 livres de physique atomiste ; fragments papyrologiques (Herculanum) |
-| *Lettre à Hérodote* | ~300 av. J.-C. | Résumé de physique (atomes, vide, infini) — DK 140 |
-| *Lettre à Pythoclès* | ~300 av. J.-C. | Cosmologie et météorologie (pléonasme et préservations multiples) |
-| *Lettre à Ménécée* | ~300 av. J.-C. | Synthèse de l'éthique — DK 135 |
+| *Lettre à Hérodote* | ~300 av. J.-C. | Résumé de physique (atomes, vide, infini) |
+| *Lettre à Pythoclès* | ~300 av. J.-C. | Astronomie et météorologie : explications atomistes des phénomènes célestes et atmosphériques |
+| *Lettre à Ménécée* | ~300 av. J.-C. | Synthèse de l'éthique |
 | *Maximes capitales* (*Kuriai Doxai*) | ~300 av. J.-C. | 40 maximes de morale et de politique, texte de référence |
-| *Sentences Vaticanes* (*Sententiae Vaticanae*) | ~300 av. J.-C. | 80 sentences tirées d'un manuscrit Vatican, sur l'amitié et la sagesse |
+| *Sentences Vaticanes* (*Sententiae Vaticanae*) | ~300 av. J.-C. | Sentences tirées d'un manuscrit du Vatican (XIVe s.), sur l'amitié et la sagesse |
 
 - **Fiche détaillée :** [[D_Oeuvres/Lettre_Menecee_Epicure/Lettre_Menecee_Epicure|Lettre à Ménécée]]
 
@@ -29,7 +29,7 @@
 6. **Les trois classes de désirs** — (a) *Naturels-nécessaires* : faim, soif, abri — se satisfont simplement ; (b) *Naturels-non nécessaires* : nourriture raffinée, musique — admissibles mais non obligatoires ; (c) *Vains* : richesse, pouvoir, gloire, immortalité — infinis par nature, ils créent plus de trouble qu'ils n'apportent de bonheur. La mesure épicurienne est de borner les premiers, cultiver les seconds, fuir les troisièmes.
 7. **Dieux non-intervenants et athéisme pratique** — Les dieux existent (formés d'atomes subtils dans les intermondes), mais ils sont absorbés dans leur félicité et ne se soucient pas des hommes. La superstition — croire les dieux inquiets et punisseurs — est la source de la terreur religieuse ; l'atomisme la dissout.
 8. **La justice comme contrat** → [[E_Concepts/Justice/Justice|Justice]] · [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] — La justice n'est pas naturelle ni divine : elle est une convention (*sunthēkē*) née du calcul de l'intérêt mutuel. Si l'on peut commettre l'injustice en toute sécurité, la punition est préférable à l'impunité ; si la punition coûte plus qu'elle ne rapporte, l'injustice est irrationnelle.
-9. **L'amitié comme valeur centrale** — Dans les *Sentences Vaticanes* et les *Maximes capitales*, l'amitié est présentée comme le plus grand bien contractuel : « de tous les moyens que la sagesse a trouvés pour servir au bonheur de la vie, le plus excellent est l'acquisition de l'amitié » (Sent. Vat. 78). L'amitié épicurienne est un choix réciproque, une communauté de plaisir et de prudence.
+9. **L'amitié comme valeur centrale** — Dans les *Sentences Vaticanes* et les *Maximes capitales*, l'amitié est présentée comme le plus grand bien contractuel : « de tous les moyens que la sagesse a trouvés pour servir au bonheur de la vie, le plus excellent est l'acquisition de l'amitié » (*Maximes capitales*, 27). L'amitié épicurienne est un choix réciproque, une communauté de plaisir et de prudence.
 10. **La canonique (épistémologie)** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[B_Disciplines/Ethique/Ethique|Éthique]] — Trois critères de vérité : les *sensations* (elles ne mentent pas en tant qu'impressions), les *anticipations* (prolepses — concepts innés par l'expérience répétée), et les *sentiments* (plaisir/douleur comme mesure du bien). Aucune connaissance supérieure ne peut récuser ces trois.
 11. **L'autarcie (autarkeia)** — La sufficiency de l'âme : le sage se suffit à lui-même et ne dépend pas des biens extérieurs. Contre [[C_Philosophes/Aristote|Aristote]] qui lie le bonheur aux biens extérieurs, Épicure argue que le sage atteint le bonheur avec « du pain et de l'eau ». Idéal de modestie radicale.
 12. **Critique de la politique et physis** — La vie politique active est suspecte : elle expose aux désirs vains (honneur, pouvoir). Le Jardin est une communauté autogérée, non une cité. Épicure prône la *physis* (l'ordre naturel, atomiste) plutôt que la *nomos* (la loi politique) comme fondement de la vérité.
@@ -50,14 +50,14 @@
 - **Réception contemporaine** : l'épicurisme a inspiré les philosophies du bien-être (*well-being studies*), l'économie du bonheur, et la pleine conscience (*mindfulness*) — par des reconstructions très libre du Jardin.
 
 ## Influences
-- **A l'influence de :** Démocrite (atomisme, le vide), Anaxagore (causalité naturelle, absence de providence), Aristippe de Cyrène (hédonisme, mais qu'Épicure corrige en instaurant la mesure et la prudence) — note : Démocrite n'a pas de fiche dans le vault.
+- **A l'influence de :** Démocrite (atomisme, le vide), Anaxagore (causalité naturelle, absence de providence).
 - **Il a influencé :** Lucrèce (*De rerum natura*), Gassendi, les Lumières matérialistes (Diderot, d'Holbach), Bentham et Mill (utilitarisme), [[C_Philosophes/Karl_Marx|Marx]] (thèse doctorale sur Épicure), et en partie [[C_Philosophes/Nietzsche|Nietzsche]] (par contraste).
 
 ## Citations marquantes
-> « Ce qui ne trouble pas, quand il est présent, ne peut enlever le plaisir, quand il est retiré. » — *Lettre à Ménécée* (DK 135)
-> « Nul ne doit, étant jeune, philosopher ; nul non plus, étant vieux, se lasser de philosopher. Quand on n'a pas encore la vieillesse, on est encore à temps de philosopher ; quand on est vieux, on ne peut pas ne pas philosopher. » — *Lettre à Ménécée* (DK 135) — (attribué, formulation rapprochée de *NHG* 1222-1223)
-> « La nature ne demande que ce qui est facile à obtenir ; l'habitude de la simplicité n'a rien de pénible. » — *Sentences Vaticanes* (Sent. Vat. 25, Usener)
-> « De tous les moyens que la sagesse a trouvés pour servir au bonheur de la vie, le plus excellent est l'acquisition de l'amitié. » — *Sentences Vaticanes* (Sent. Vat. 78, Usener)
+> « Ce qui ne trouble pas, quand il est présent, ne peut enlever le plaisir, quand il est retiré. » — *Lettre à Ménécée* (Diogène Laërce, *Vies des philosophes*, X, 125). **Statut : attesté.**
+> « Nul ne doit différer de chercher la sagesse quand il est jeune, ni s'en lasser quand il est vieux. Aucune saison n'est trop tôt ou trop tard pour la santé de l'âme. » — *Lettre à Ménécée* (Diogène Laërce, *Vies des philosophes*, X, 122). **Statut : attesté.**
+> « La pauvreté, mesurée au but de la nature, est une grande richesse ; la richesse non limitée est une grande pauvreté. » — *Sentences Vaticanes* (VS 25). **Statut : attesté.**
+> « De tous les moyens que la sagesse a trouvés pour servir au bonheur de la vie, le plus excellent est l'acquisition de l'amitié. » — *Maximes capitales* (*Kuriai Doxai* 27, Diogène Laërce, *Vies des philosophes*, X). **Statut : attesté.**
 
 ## Portée et limites
 
@@ -75,9 +75,9 @@
 - **Débat sur l'engagement** : l'apolitisme épicurien (« vis caché ») a été opposé à la citoyenneté stoïcienne ; Marx y lira au contraire une philosophie de la libération.
 
 ## Liens avec d'autres philosophes
-- **Filiation · [[C_Philosophes/Epicure|Démocrite]]** → (note : Démocrite n'a pas de fiche dans ce vault — influence directe sur l'atomisme) ; Démocrite pose le modèle, Épicure y ajoute le *clinamen* (déclinaison) qui brise le déterminisme.
+- **Filiation · Démocrite** → influence directe sur l'atomisme : Démocrite pose le modèle, Épicure y ajoute le *clinamen* (déclinaison) qui brise le déterminisme.
 - **Continuité · [[C_Philosophes/Marsile_Ficin|Marsile Ficin]]** → à la Renaissance, Ficin traduit les lettres d'Épicure et réintroduit l'épicurisme dans le débat philosophique, en parallèle du néoplatonisme.
-- **Continuité · Gassendi** → (note : pas de fiche dédiée) ; Gassendi restaure l'atomisme épicurien contre le mécanisme cartésien au XVIIe siècle.
+- **Continuité · Gassendi** → Gassendi restaure l'atomisme épicurien contre le mécanisme cartésien au XVIIe siècle.
 - **Continuité · [[C_Philosophes/Karl_Marx|Marx]]** → la thèse doctorale (1841) analyse le clinamen épicurien comme contingency, fondement d'une spontanéité qui anticipe la praxis marxienne.
 - **Opposition · [[C_Philosophes/Platon|Platon]]** → opposition fondamentale : le Jardin rejette la théorie des Formes, le monde sensible n'est pas une copie d'un intelligible mais un agencement d'atomes ; la finalité platonicienne est remplacée par le hasard et la nécessité.
 - **Opposition · [[C_Philosophes/Aristote|Aristote]]** → diverge sur la physique (atomisme vs hylémorphisme), l'éthique (plaisir vs eudaimonia complexe), et la téléologie (absence de cause finale chez Épicure). Épicure exige moins de la vie, Aristote plus.
@@ -86,6 +86,14 @@
 
 - **Période · [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]]**.
 - **Période · [[01_Antiquite/Socrate_Platon_Aristote/periode|Athènes classique]]** (contexte d'Épicure : après Platon et Aristote, dans une Athènes désormais sous influence macédonienne).
+
+## Sources
+- **Source primaire** — [Diogène Laërce, *Vies des philosophes*, livre X (trad. R. D. Hicks)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0258%3Abook%3D10%3Achapter%3D1) — notice biographique d'Épicure (naissance 341 av. J.-C., formation auprès de Pamphile, retour à Athènes en 307/306, *Lettre à Ménécée* §§ 122 et 125)
+- **Source primaire** — [Diogène Laërce, *Vies des philosophes*, livre X (trad. R. D. Hicks, Wikisource)](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X) — même texte que l'édition Perseus ci-dessus, consulté sur Wikisource
+- **Source primaire** — [Épicure, *Sentences Vaticanes* (trad. Peter Saint-Andre, 2010)](https://monadnock.net/epicurus/vatican-sayings.html) — texte grec et traduction des *Sententiae Vaticanae*, dont la maxime 25
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — David Konstan, « Epicurus »](https://plato.stanford.edu/entries/epicurus/) — biographie (341-270 av. J.-C.), atomisme, physique, éthique (1ʳᵉ publication 2005-01-10, révision 2022-07-08)
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Tim O'Keefe, « Epicurus »](https://iep.utm.edu/epicur/) — doctrine, types de désirs, justice, mort
+- **Édition imprimée** — Hermann Usener, *Epicurea*, Leipzig, Teubner, 1887 — collection des fragments et des témoignances sur Épicure
 
 ## Voir aussi
 - **Période** → [[01_Antiquite/Ecoles_hellenistiques/periode|Écoles hellénistiques]]
@@ -116,8 +124,7 @@
 - Le *clinamen* est l'une des idées les plus hardies de l'Antiquité : il introduit du jeu dans le déterminisme atomiste, anticipant la contingence moderne.
 - La « théorie des désirs » (naturels-nécessaires / naturels-non nécessaires / vains) est une anticipation d'une éthique du calcul et de la mesure qui résonne avec l'utilitarisme benthamien et les travaux contemporains sur le bonheur.
 - Le rapport aux philosophies orientales (bouddhisme, taoïsme) est fascinant : les trois poisons du bouddhisme (avidité, aversion, ignorance) correspondent aux désirs vains de l'épicurisme, et la quête de l'absence de trouble est parallèle.
-- **Points à vérifier** : (a) la formation auprès du platonicien Pamphile — source : Diogène Laërce X 1-2 ; (b) l'attribution exacte des *Sentences Vaticanes* à Épicure lui-même ou à son disciple Métrodore (Usener, *Epicurea*, 1887) — le ms. Vaticanus 1302 donne une attribution incertaine.
-- **Fact-check** : *Fact-check : 2026-09-20 — dates de naissance/décès (341/270) : vérifiées (Britannica, SEP) ; lettre à Hérodote : orthographe correcte (« Hérodote », DK 140) ; les autres attributions restent à vérifier (cf. *VERIFICATION.md*).
+
 
 ## Repères de lecture
 - Retenir le **tétrapharmakon** comme grille : quatre peurs à dissoudre (dieux, mort, bien inaccessible, mal insupportable).
@@ -132,3 +139,4 @@
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy (IEP « Epicurus »)*
 *Audit fusion : 2026-10-29 — sections réinjectées relues ; « premier matérialisme conséquent » précisé en « premier matérialisme systématique (après les atomistes présocratiques) ».*
+*Fact-check : 2026-12-26 — vérifié : dates de naissance (341 av. J.-C., Diogène Laërce X, 14) et de décès (270 av. J.-C. selon la SEP ; Diogène Laërce X, 15 donne 271-270), formation auprès du platonicien Pamphile (Diogène Laërce X, 1), retour à Athènes en 307/306 (Diogène Laërce X, 2), les quatre citations des blocs (Lettre à Ménécée §§ 122, 125 ; Sentences Vaticanes 25 ; Maximes capitales 27) ; corrections apportées : localisation de la citation sur l'amitié (Maximes capitales 27, non Sentences Vaticanes 78), texte de la maxime 25, suppression du chiffre invérifié de 300 membres du Jardin et des références DK. Reste à vérifier : attribution des Sentences Vaticanes à Épicure lui-même ou à son entourage (collecte postérieure, manuscrit du XIVe s.).*
