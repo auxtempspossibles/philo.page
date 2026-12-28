@@ -67,7 +67,6 @@ C_Philosophes/Feuerbach.md
 C_Philosophes/Fichte.md
 C_Philosophes/Fiodor_Dostoievski.md
 C_Philosophes/Fredric_Jameson.md
-C_Philosophes/Freud.md
 C_Philosophes/Friedrich_Engels.md
 C_Philosophes/Friedrich_Hayek.md
 C_Philosophes/Galilee.md

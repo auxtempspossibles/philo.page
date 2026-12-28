@@ -208,7 +208,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Frantz_Fanon|Frantz Fanon]] — Naissance : 20 juillet 1925, Fort-de-France (Martinique) — Wikidata, IEP, notice biographique CETIM.
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
-- [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
+- [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, aujourd'hui Příbor, République tchèque)
 - [[C_Philosophes/Georges_Canguilhem|Georges Canguilhem]] — Naissance : 4 juin 1904, Castelnaudary (Aude) — Encyclopædia Universalis, Wikidata.
 - [[C_Philosophes/Gianni_Vattimo|Gianni Vattimo]] — Naissance : 4 janvier 1936, Turin, Italie
 - [[C_Philosophes/Gottlob_Frege|Gottlob Frege]] — Naissance : 8 novembre 1848, Wismar (alors grand-duché de Mecklembourg-Schwerin, aujourd'hui Mecklembourg-Pomé
@@ -381,7 +381,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Francis_Bacon|Francis Bacon]] — Naissance : 22 janvier 1561, à York House, dans le Strand (Londres).
 - [[C_Philosophes/Frantz_Fanon|Frantz Fanon]] — Naissance : 20 juillet 1925, Fort-de-France (Martinique) — Wikidata, IEP, notice biographique CETIM.
 - [[C_Philosophes/Fredric_Jameson|Fredric Jameson]] — Naissance : 14 avril 1934, Cleveland, États-Unis
-- [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, actuelle République tchèque)
+- [[C_Philosophes/Freud|Sigmund Freud]] — Naissance : 6 mai 1856, Freiberg (Moravie, Empire austro-hongrois, aujourd'hui Příbor, République tchèque)
 - [[C_Philosophes/Friedrich_Engels|Friedrich Engels]] — Naissance : 28 novembre 1820, Barmen (Prusse, auj. Wuppertal)
 - [[C_Philosophes/Friedrich_Hayek|Friedrich Hayek]] — Naissance : 8 mai 1899 à Vienne (Empire austro-hongrois) — Friedrich August von Hayek. Son père, August von Ha
 - [[C_Philosophes/Galilee|Galilée (Galileo Galilei)]] — Naissance : 15 février 1564 à Pise, dans le duché de Florence — attesté (SEP, révision 2025 ; Britannica, 2026
