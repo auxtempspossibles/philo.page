@@ -135,6 +135,15 @@ const graphDescription = `Cartographie interactive (Sigma.js + ForceAtlas2) des 
 
       <div id="sigma-container"></div>
 
+      <!-- Menu contextuel au clic droit sur un nœud -->
+      <div id="node-menu" class="node-menu hidden" role="menu" aria-label="Actions du nœud">
+        <div class="node-menu-title" id="node-menu-title"></div>
+        <button type="button" role="menuitem" data-menu-action="read">📖 Lire la fiche</button>
+        <button type="button" role="menuitem" data-menu-action="newtab">↗ Ouvrir dans un nouvel onglet</button>
+        <button type="button" role="menuitem" data-menu-action="path">🧭 Chemin depuis ici</button>
+        <button type="button" role="menuitem" data-menu-action="focus">🎯 Centrer le voisinage</button>
+      </div>
+
       <!-- Floating Camera Controls -->
       <div class="graph-toolbar" aria-label="Outils de caméra">
         <button type="button" class="btn-mobile-controls" id="btn-toggle-controls" aria-expanded="false" aria-controls="graph-controls">
@@ -472,6 +481,57 @@ const graphDescription = `Cartographie interactive (Sigma.js + ForceAtlas2) des 
     #sigma-container {
       width: 100%;
       height: 100%;
+    }
+
+    .node-menu {
+      position: fixed;
+      z-index: 60;
+      min-width: 232px;
+      padding: 0.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgb(0 0 0 / 0.35);
+    }
+
+    .node-menu.hidden {
+      display: none;
+    }
+
+    .node-menu-title {
+      max-width: 260px;
+      padding: 0.3rem 0.55rem 0.4rem;
+      margin-bottom: 0.25rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .node-menu button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      text-align: left;
+      font: inherit;
+      font-size: 0.8rem;
+      padding: 0.4rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .node-menu button:hover,
+    .node-menu button:focus-visible {
+      background: var(--bg-subtle);
+      color: var(--accent);
+      outline: none;
     }
 
     .chrono-banner {
@@ -1593,6 +1653,86 @@ const graphDescription = `Cartographie interactive (Sigma.js + ForceAtlas2) des 
       renderer.on('clickStage', () => {
         focusNode(null, false);
       });
+
+      // Menu contextuel : clic droit sur un nœud → actions rapides
+      const nodeMenu = document.getElementById('node-menu') as HTMLDivElement;
+      const nodeMenuTitle = document.getElementById('node-menu-title') as HTMLDivElement;
+      let menuNodeId: string | null = null;
+
+      function hideNodeMenu() {
+        nodeMenu.classList.add('hidden');
+        menuNodeId = null;
+      }
+
+      // Hit-test maison via l'API publique de Sigma (le picking interne de Sigma
+      // lit un framebuffer WebGL : fiable avec un vrai clic, mais notre test
+      // automatisé n'a pas accès aux événements de confiance).
+      function hitTestNode(e: MouseEvent): string | null {
+        const rect = container.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        let best: string | null = null;
+        let bestD = Infinity;
+        graph.forEachNode((id, attrs) => {
+          const vp = renderer.graphToViewport({ x: attrs.x, y: attrs.y });
+          const d = Math.hypot(vp.x - x, vp.y - y);
+          const size = renderer.getNodeDisplayData(id)?.size ?? 0;
+          if (d < Math.max(4, size) + 3 && d < bestD) {
+            bestD = d;
+            best = id;
+          }
+        });
+        return best;
+      }
+
+      container.addEventListener('contextmenu', (e) => {
+        const node = hitTestNode(e as MouseEvent);
+        if (!node) return; // hors d'un nœud : menu natif du navigateur
+        e.preventDefault();
+        menuNodeId = node;
+        const raw = graph.getNodeAttribute(node, 'raw') as RawNode;
+        nodeMenuTitle.textContent = raw.title;
+        nodeMenu.classList.remove('hidden');
+        const native = e as MouseEvent;
+        const mw = nodeMenu.offsetWidth;
+        const mh = nodeMenu.offsetHeight;
+        const mx = Math.min(native.clientX, window.innerWidth - mw - 8);
+        const my = Math.min(native.clientY, window.innerHeight - mh - 8);
+        nodeMenu.style.left = `${Math.max(8, mx)}px`;
+        nodeMenu.style.top = `${Math.max(8, my)}px`;
+      });
+
+      nodeMenu.addEventListener('click', (e) => {
+        const btn = (e.target as HTMLElement).closest('button[data-menu-action]');
+        if (!btn || !menuNodeId) return;
+        const node = menuNodeId;
+        const raw = graph.getNodeAttribute(node, 'raw') as RawNode;
+        hideNodeMenu();
+        switch (btn.getAttribute('data-menu-action')) {
+          case 'read':
+            window.location.href = raw.url;
+            break;
+          case 'newtab':
+            window.open(raw.url, '_blank', 'noopener');
+            break;
+          case 'path':
+            pathFromId = raw.id;
+            pathFromInput.value = raw.title;
+            setTimeout(() => pathToInput.focus(), 80);
+            break;
+          case 'focus':
+            focusNode(node, false);
+            break;
+        }
+      });
+
+      document.addEventListener('pointerdown', (e) => {
+        if (!nodeMenu.contains(e.target as Node)) hideNodeMenu();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') hideNodeMenu();
+      });
+      container.addEventListener('wheel', hideNodeMenu, { passive: true });
 
       // Controls bindings
       document.querySelectorAll('[data-layout]').forEach((btn) => {
