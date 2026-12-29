@@ -23,6 +23,14 @@
       ".collation/marx_capital_roy_1872.txt",
       ".collation/marx_einleitung_mew1.txt"
     ],
+    "C_Philosophes/Simone_Weil.md": [
+      ".collation/weil_attente_de_dieu_1950_etudes.txt",
+      ".collation/weil_pesanteur_grace_1948_metaxu.txt",
+      ".collation/weil_oppression_liberte_1955_analyse.txt",
+      ".collation/weil_condition_ouvriere_1951_journal.txt",
+      ".collation/weil_enracinement_1949_partie2.txt",
+      ".collation/weil_source_grecque_1953_iliade.txt"
+    ],
     "D_Oeuvres/Parmenide/Parmenide.md": [
       ".collation/parmenide_tannery_1887.txt"
     ],

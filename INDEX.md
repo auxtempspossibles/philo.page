@@ -1,13 +1,13 @@
 # Index du coffre
 
 > **Table des matières** — le point d'entrée unique du coffre : 7 périodes, 8 traditions,
-> 11 disciplines, 158 fiches de penseur, 100 œuvres et 110 concepts.
+> 11 disciplines, 159 fiches de penseur, 100 œuvres et 110 concepts.
 > Ce fichier est **généré** par `scripts/build_index.py` : ne pas l 'éditer à la main,
 > mais relancer le script après toute création de fiche.
 
 | Compteur | Valeur |
 |---|---|
-| Fiches de penseur (`C_Philosophes/`) | 149 |
+| Fiches de penseur (`C_Philosophes/`) | 150 |
 | Auteurs contemporains (`F_Auteurs_Contemporains/`) | 9 |
 | Œuvres (`D_Oeuvres/`) | 100 |
 | Concepts (`E_Concepts/`) | 110 |
@@ -42,7 +42,7 @@
 | `B_Disciplines/Phenomenologie/` | Phenomenologie — [[B_Disciplines/Phenomenologie/Phenomenologie|fiche]] |
 | `B_Disciplines/Philosophie_Politique/` | Philosophie Politique — [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|fiche]] |
 | `B_Disciplines/Philosophie_de_lEsprit/` | Philosophie de lEsprit — [[B_Disciplines/Philosophie_de_lEsprit/Philosophie_de_lEsprit|fiche]] |
-| `C_Philosophes/` | 149 fiches de penseur |
+| `C_Philosophes/` | 150 fiches de penseur |
 | `F_Auteurs_Contemporains/` | 9 auteurs contemporains |
 | `D_Oeuvres/` | 100 œuvres |
 | `E_Concepts/` | 110 concepts |
@@ -241,6 +241,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
 - [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 2 octobre 1924, Saint-Étienne (Loire)
+- [[C_Philosophes/Simone_Weil|Simone Weil]] — Naissance : 3 février 1909 à Paris (France).
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
 - [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
 - [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
@@ -341,7 +342,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 ## Les fiches de penseur
 
-149 fiches, classées alphabétiquement.
+150 fiches, classées alphabétiquement.
 
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
@@ -468,6 +469,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Schopenhauer|Arthur Schopenhauer]] — Naissance : 22 février 1788, Dantzig (aujourd'hui Gdańsk, Pologne ; annexée par la Prusse en 1793).
 - [[C_Philosophes/Seneque|Sénèque]] — Sénèque le Jeune (Lucius Annaeus Seneca) est un philosophe stoïcien, homme politique, orateur et dramaturge ro
 - [[C_Philosophes/Simondon|Gilbert Simondon]] — Naissance : 2 octobre 1924, Saint-Étienne (Loire)
+- [[C_Philosophes/Simone_Weil|Simone Weil]] — Naissance : 3 février 1909 à Paris (France).
 - [[C_Philosophes/Simone_de_Beauvoir|Simone de Beauvoir]] — Naissance : 9 janvier 1908, Paris.
 - [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
 - [[C_Philosophes/Soren_Kierkegaard|Søren Kierkegaard]] — Naissance : 5 mai 1813, Copenhague (Danemark)
