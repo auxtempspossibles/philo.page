@@ -31,6 +31,10 @@
       ".collation/weil_enracinement_1949_partie2.txt",
       ".collation/weil_source_grecque_1953_iliade.txt"
     ],
+    "C_Philosophes/Anselme_de_Cantorbery.md": [
+      ".collation/anselme_proslogion_1838_pere15.txt",
+      ".collation/anselme_latin_pl158.txt"
+    ],
     "D_Oeuvres/Parmenide/Parmenide.md": [
       ".collation/parmenide_tannery_1887.txt"
     ],
@@ -252,6 +256,8 @@
     ".collation/pascal_brun_penseses_section_VII.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, section_VII)",
     ".collation/pascal_brun_penseses_memorial.txt": "Pascal, Pensées, éd. Léon Brunschvicg, Hachette, Œuvres de Blaise Pascal, vol. XII, 1925 (Wikisource fr, memorial)",
     ".collation/hayek_use_of_knowledge_1945.txt": "F. A. Hayek, « The Use of Knowledge in Society », The American Economic Review, vol. 35, n° 4, septembre 1945, p. 519-530 — numérisation du tirage JSTOR, fac-similé Internet Archive the-use-of-knowledge-in-society-f.-a.-hayek.-1945 (13 feuilles de scan) ; transcription faite page par page SUR L'IMAGE (feuilles 2 et 8) ; folios 519 et 526.",
-    ".collation/lachelier_induction_1907.txt": "Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 — exemplaire University of Toronto, numérisation Internet Archive dufondementdelin00lach ; 2 pages transcrites sur l'image (scripts/ia_page.py) : ouverture du chap. I (page non chiffrée) et folio 84 de Du fondement de l'induction"
+    ".collation/lachelier_induction_1907.txt": "Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 — exemplaire University of Toronto, numérisation Internet Archive dufondementdelin00lach ; 2 pages transcrites sur l'image (scripts/ia_page.py) : ouverture du chap. I (page non chiffrée) et folio 84 de Du fondement de l'induction",
+    ".collation/anselme_proslogion_1838_pere15.txt": "Anselme de Cantorbéry, Proslogion (« Allocution »), trad. française, dans Chefs-d'œuvres des pères de l'église, t. XV, Paris, au bureau de la bibliothèque ecclésiastique, 1838, p. 427-473 (Wikisource fr ; repères de page 427-473 ; ch. I p. 431-437, ch. II p. 437-439, ch. IV p. 439-441)",
+    ".collation/anselme_latin_pl158.txt": "Anselme de Cantorbéry, Monologion ch. I, De veritate ch. XI [al., XII], De libero arbitrio ch. III, Cur Deus homo I ch. III — texte latin d'après J.-P. Migne, Patrologia Latina 158, Parisiis 1853 (lecture en ligne ancientlibrary.net, d'après Corpus Corporum / mlat.uzh.ch) ; transcription normalisée le 2026-12-28, sans repère de page imprimé"
   }
 }
