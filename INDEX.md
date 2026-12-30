@@ -244,7 +244,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Simone_Weil|Simone Weil]] — Naissance : 3 février 1909 à Paris (France).
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
 - [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
-- [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
+- [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Londres (Royaume-Uni), d'après Wikidata Q4854071 (lieu non recoupé)
 - [[C_Philosophes/Valla|Lorenzo Valla]] — Naissance : 1407, Rome (alors dans les États pontificaux)
 - [[C_Philosophes/Victor_Cousin|Victor Cousin]] — Naissance : 28 novembre 1792, à Paris (France)
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
@@ -482,7 +482,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 5 avril 1588, Westport (Wiltshire), aujourd'hui rattaché à Malmesbury — année de l'Armada espagnol
 - [[C_Philosophes/Thomas_More|Thomas More (Thomas Morus, Saint Thomas More)]] — Naissance : 7 février 1478, Londres (Angleterre), fils de Sir John More (avocat puis juge) et d'Agnes Graunger
 - [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : vers 1225, près d'Aquino, à mi-chemin de Rome et de Naples, au château de Roccasecca ; le plus jeu
-- [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Liverpool, Royaume-Uni
+- [[C_Philosophes/Timothy_Morton|Timothy Morton]] — Naissance : 19 juin 1968, Londres (Royaume-Uni), d'après Wikidata Q4854071 (lieu non recoupé)
 - [[C_Philosophes/Tocqueville|Alexis de Tocqueville]] — Naissance : 29 juillet 1805, Paris (France)
 - [[C_Philosophes/Valla|Lorenzo Valla]] — Naissance : 1407, Rome (alors dans les États pontificaux)
 - [[C_Philosophes/Vico|Giambattista Vico]] — Naissance : 23 juin 1668, Naples (royaume de Naples, sous domination espagnole)
