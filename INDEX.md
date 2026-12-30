@@ -99,7 +99,7 @@ Courants : [[03_Renaissance/Humanisme/Humanisme|Humanisme]] · [[03_Renaissance/
 Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumieres/Lumieres|Lumieres]] · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
 
 - [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
-- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France). Certaines notices du XXe siècle donnent le 17 novembr
 - [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
 - [[C_Philosophes/Diderot|Denis Diderot]] — Naissance : 5 octobre 1713, Langres (Champagne, royaume de France)
 - [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
@@ -363,7 +363,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
 - [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain (SEP
 - [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
-- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France). Certaines notices du XXe siècle donnent le 17 novembr
 - [[C_Philosophes/Deleuze|Gilles Deleuze]] — Naissance : 18 janvier 1925, Paris (France) — SEP, Wikidata.
 - [[C_Philosophes/Derrida|Jacques Derrida]] — Naissance : 15 juillet 1930, El-Biar (Alger, Algérie) — SEP, BnF.
 - [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
