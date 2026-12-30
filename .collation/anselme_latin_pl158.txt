@@ -1,0 +1,28 @@
+# source : ancientlibrary.net — texte latin d'après J.-P. Migne, Patrologia Latina 158
+#          (Parisiis, 1853), réutilisation Corpus Corporum / mlat.uzh.ch (CC BY-NC-SA)
+# transcription faite le 2026-12-28 ; ponctuation normalisée (espaces avant la ponctuation
+# supprimés) ; orthographe conservée telle que dans l'édition de Migne (u pour v :
+# seruandi, uoluntatis, inobedientiam, intrauerat…)
+# pages lues :
+#   https://ancientlibrary.net/anselm-of-canterbury-monologion/2/           — Monologion, caput I
+#   https://ancientlibrary.net/anselm-of-canterbury-de-veritate/            — De veritate, caput XI [al., XII]
+#   https://ancientlibrary.net/anselm-of-canterbury-de-libertate-arbitrii/  — De libero arbitrio, caput III
+#   https://ancientlibrary.net/anselm-of-canterbury-cur-deus-homo/2/        — Cur Deus homo, liber I, caput III
+# aucune pagination imprimée dans cette transcription : les citations latines de la fiche
+# portent un locus de chapitre, pas de « p. N ».
+
+## Monologion, caput I (Quod sit quiddam optimum et maximum et summum omnium quae sunt)
+
+Est igitur unum aliquid summe magnum, et summe bonum, id est summum omnium quae sunt.
+
+## De libero arbitrio, caput III (Quod postquam se fecerunt seruos peccati)
+
+Ergo quoniam omnis libertas est potestas; illa libertas arbitrii est potestas seruandi rectitudinem uoluntatis propter ipsam rectitudinem.
+
+## De veritate, caput XI [al., XII] (De ueritatis diffinitione)
+
+Possumus igitur, nisi fallor, diffinire quia ueritas est rectitudo sola mente perceptibilis.
+
+## Cur Deus homo, liber I, caput III (Obiectiones infidelium, et responsiones fidelium)
+
+Oportebat namque ut sicut per hominis inobedientiam mors in humanum genus intrauerat, ita per hominis obedientiam uita restitueretur.
