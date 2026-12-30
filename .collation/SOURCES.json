@@ -197,6 +197,14 @@
       ".collation/tolstoi_bienstock_gp_XIV-18.txt",
       ".collation/tolstoi_zoria_confession_IV.txt"
     ],
+    "C_Philosophes/Taine.md": [
+      ".collation/taine_origines_t1_preface.txt",
+      ".collation/taine_origines_t1_L1C4.txt",
+      ".collation/taine_hlla_t1_introduction_gutenberg.txt",
+      ".collation/taine_philosophie_art_1865_ia.txt",
+      ".collation/taine_intelligence_preface_ia.txt",
+      ".collation/taine_clemenceau_bloc_1891.txt"
+    ],
     "C_Philosophes/Marc_Aurele.md": [
       ".collation/aurele_barthelemy_pmm_Livre-II.txt"
     ],
@@ -290,6 +298,12 @@
     ".collation/tolstoi_bienstock_ak_I-01.txt": "Léon Tolstoï, Anna Karénine, trad. J.-Wladimir Bienstock, Paris, Stock, 1906 (Œuvres complètes, vol. 15), partie I, ch. I, p. 1-5 (Wikisource fr, transcription du fac-similé ; p. 1 : « Toutes les familles heureuses se ressemblent. Chaque famille malheureuse, au contraire, l'est à sa façon. »)",
     ".collation/tolstoi_bienstock_gp_XIV-18.txt": "Léon Tolstoï, Guerre et Paix, trad. J.-Wladimir Bienstock, Paris, Stock, 1904 (Œuvres complètes, vol. 12), partie XIV, ch. XVIII, p. 96-98 (Wikisource fr, transcription du fac-similé ; p. 98 : « Et il n'y a pas grandeur où il n'y a pas simplicité, bonté et vérité. »)",
     ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)",
+    ".collation/taine_origines_t1_preface.txt": "Taine, Les Origines de la France contemporaine, t. I, préface (éd. Defbrosenne/Hachette transcrite sur fr.wikisource)",
+    ".collation/taine_origines_t1_L1C4.txt": "Taine, Les Origines de la France contemporaine, t. I, L'Ancien Régime, livre I ch. IV (fr.wikisource)",
+    ".collation/taine_hlla_t1_introduction_gutenberg.txt": "Taine, Histoire de la littérature anglaise, t. I, introduction § I-V (transcription Projet Gutenberg #39328 d'après scan BnF/Gallica)",
+    ".collation/taine_philosophie_art_1865_ia.txt": "Taine, Philosophie de l'art, leçons professées à l'École des beaux-arts, éd. 1865 (scan Internet Archive philosophiedelar00tain_0), pp. 17-18 et 70-71",
+    ".collation/taine_intelligence_preface_ia.txt": "Taine, De l'intelligence, t. I, préface (éd. Hachette, scan Internet Archive delintelligence01tain)",
+    ".collation/taine_clemenceau_bloc_1891.txt": "Clemenceau, discours à la Chambre des députés du 29 janvier 1891 (« La Révolution est un bloc », transcription palimpsestes.fr)",
     ".collation/aurele_barthelemy_pmm_Livre-II.txt": "Marc Aurèle, Pensées pour moi-même, trad. Jules Barthélemy-Saint-Hilaire, Paris, Germer-Baillière, 1876, livre II, p. 25-49 (Wikisource fr, transcription du fac-similé ; p. 26 : « […] bien rencontrer aujourd'hui un fâcheux, un ingrat, un insolent, un fripon, un traître […] » ; p. 30, 32, 44 et 47 : les trois autres citations collationnées)",
     ".collation/chomsky_syntactic_structures_1957_p15.txt": "Noam Chomsky, Syntactic Structures, La Haye, Mouton, 1957 — réimpression « A Mouton Classic » (Mouton de Gruyter, ISBN 3-11-017279-8) conservant la pagination originale ; Internet Archive NoamChomskySyntcaticStructures (CC PD-M) ; page 15 transcrite depuis l'OCR du scan, folio relu sur la numérisation ; section 2.3 « The Independence of Grammar »",
     ".collation/chomsky_skinner_review_1959.txt": "Noam Chomsky, « A Review of B. F. Skinner's Verbal Behavior », Language 35/1 (1959) 26-58 — texte intégral publié par l'auteur sur chomsky.info (https://chomsky.info/1967____/) ; pas de pagination dans cette édition numérique",
