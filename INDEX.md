@@ -184,7 +184,7 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 
 - [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
 - [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
-- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 23 août 1924, Vincennes (France)
+- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 10 août 1924, Vincennes (France)
 - [[C_Philosophes/Judith_Butler|Judith Butler]] — Naissance : 24 février 1956, Cleveland (Ohio, États-Unis)
 - [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
 - [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
@@ -407,7 +407,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Proßnitz (aujourd'hui Prostějov, Moravie ; alors dans l'Empire d'Autriche).
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
 - [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
-- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 23 août 1924, Vincennes (France)
+- [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 10 août 1924, Vincennes (France)
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
 - [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste) — BnF, Wikidata, SEP, IEP

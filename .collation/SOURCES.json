@@ -184,6 +184,10 @@
       ".collation/tolstoi_bienstock_ak_I-01.txt",
       ".collation/tolstoi_bienstock_gp_XIV-18.txt",
       ".collation/tolstoi_zoria_confession_IV.txt"
+    ],
+    "C_Philosophes/Jean-Francois_Lyotard.md": [
+      ".collation/lyotard_condition_postmoderne_minuit_intro_p7-8.txt",
+      ".collation/lyotard_sfez_litterarite_n2_2015.txt"
     ]
   },
   "editions": {
