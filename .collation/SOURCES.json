@@ -184,6 +184,9 @@
       ".collation/tolstoi_bienstock_ak_I-01.txt",
       ".collation/tolstoi_bienstock_gp_XIV-18.txt",
       ".collation/tolstoi_zoria_confession_IV.txt"
+    ],
+    "C_Philosophes/Marc_Aurele.md": [
+      ".collation/aurele_barthelemy_pmm_Livre-II.txt"
     ]
   },
   "editions": {
@@ -260,6 +263,7 @@
     ".collation/lachelier_induction_1907.txt": "Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 — exemplaire University of Toronto, numérisation Internet Archive dufondementdelin00lach ; 2 pages transcrites sur l'image (scripts/ia_page.py) : ouverture du chap. I (page non chiffrée) et folio 84 de Du fondement de l'induction",
     ".collation/tolstoi_bienstock_ak_I-01.txt": "Léon Tolstoï, Anna Karénine, trad. J.-Wladimir Bienstock, Paris, Stock, 1906 (Œuvres complètes, vol. 15), partie I, ch. I, p. 1-5 (Wikisource fr, transcription du fac-similé ; p. 1 : « Toutes les familles heureuses se ressemblent. Chaque famille malheureuse, au contraire, l'est à sa façon. »)",
     ".collation/tolstoi_bienstock_gp_XIV-18.txt": "Léon Tolstoï, Guerre et Paix, trad. J.-Wladimir Bienstock, Paris, Stock, 1904 (Œuvres complètes, vol. 12), partie XIV, ch. XVIII, p. 96-98 (Wikisource fr, transcription du fac-similé ; p. 98 : « Et il n'y a pas grandeur où il n'y a pas simplicité, bonté et vérité. »)",
-    ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)"
+    ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)",
+    ".collation/aurele_barthelemy_pmm_Livre-II.txt": "Marc Aurèle, Pensées pour moi-même, trad. Jules Barthélemy-Saint-Hilaire, Paris, Germer-Baillière, 1876, livre II, p. 25-49 (Wikisource fr, transcription du fac-similé ; p. 26 : « […] bien rencontrer aujourd'hui un fâcheux, un ingrat, un insolent, un fripon, un traître […] » ; p. 30, 32, 44 et 47 : les trois autres citations collationnées)"
   }
 }
