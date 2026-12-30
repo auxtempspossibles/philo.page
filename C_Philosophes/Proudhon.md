@@ -19,7 +19,7 @@
 | *La Révolution sociale démontrée par le coup d'État du 2 décembre* | 1852 | Le coup d'État lu comme le prolongement de la révolution sociale |
 | *De la justice dans la Révolution et dans l'Église* | 1858 | Grand ouvrage sur la justice ; saisi, l'auteur condamné ; exil |
 | *Théorie de l'impôt* | 1861 | L'impôt progressif au-delà du minimum vital |
-| *Du principe fédératif* | 1863 | La fédération des communes, des cantons et des peoples |
+| *Du principe fédératif* | 1863 | La fédération des communes, des cantons et des peuples |
 | *De la capacité politique des classes ouvrières* | réd. 1864 ; publ. 1865 | Testament politique : associations ouvrières, mutualité, abstentionnisme |
 | *Théorie de la propriété* | réd. 1862 ; publ. 1866 | Critique de la propriété comme droit d'aubaine et de croissance |
 
@@ -76,7 +76,7 @@
 - **Source primaire** — [Pierre-Joseph Proudhon, *De la justice dans la Révolution et dans l'Église*, Garnier Frères, 1858](https://fr.wikisource.org/wiki/De_la_justice_dans_la_R%C3%A9volution_et_dans_l%E2%80%99%C3%89glise) — texte consulté (critique de Kant ; justice immanente).
 - **Source primaire** — [Pierre-Joseph Proudhon, *Les Confessions d'un révolutionnaire*, éd. originale 1849 (exemplaire BnF, Internet Archive)](https://archive.org/details/ldpd_6417597_000) — fac-similé consulté.
 - **Source primaire** — [Karl Marx et Pierre-Joseph Proudhon, *Correspondance entre Karl Marx et Pierre-Joseph Proudhon* (1846), éd. Groupe Fresnes-Antony de la Fédération anarchiste, 1983](https://fr.wikisource.org/wiki/Correspondance_entre_Karl_Marx_et_Pierre-Joseph_Proudhon) — la rupture de 1846.
-- **Encyclopédie** — [Andrew Fiala, « Anarchism », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/anarchism/) — Proudhon, l'un des premiers à affirmer explicitement l'anarchisme ; « Le gouvernement de l'homme par l'homme […] est oppression ».
+- **Encyclopédie** — [Andrew Fiala, « Anarchism », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/anarchism/) — Proudhon, l'un des premiers à affirmer explicitement l'anarchisme ; la SEP y cite la formule de Proudhon dans la traduction de B. R. Tucker de sa bibliographie : « The government of man by man (under whatever name it be disguised) is oppression. Society finds its highest perfection in the union of order with anarchy. » (Proudhon 1840 [1876: 286]).
 - **Encyclopédie** — [Andreas Føllesdal, « Federalism », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/federalism/) — *Du principe fédératif* (1863) dans l'histoire du fédéralisme.
 - **Encyclopédie** — [Lisa Herzog, « Economic Democracy », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/economic-democracy/) — les chefs de l'industrie « chosen from the laborers by the laborers themselves » (Proudhon 1840, §6).
 - **Étude** — [Richard Vernon, « Proudhon, Pierre-Joseph (1809–65) », *Routledge Encyclopedia of Philosophy*, 1998](https://doi.org/10.4324/9780415249126-DC060-1) — premier à revendiquer le titre d'« anarchiste » ; socialisme libertaire ; fédéralisme des derniers écrits.
