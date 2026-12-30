@@ -202,6 +202,10 @@
       ".collation/tolstoi_bienstock_gp_XIV-18.txt",
       ".collation/tolstoi_zoria_confession_IV.txt"
     ],
+    "C_Philosophes/Jean-Francois_Lyotard.md": [
+      ".collation/lyotard_condition_postmoderne_minuit_intro_p7-8.txt",
+      ".collation/lyotard_sfez_litterarite_n2_2015.txt"
+    ],
     "C_Philosophes/Taine.md": [
       ".collation/taine_origines_t1_preface.txt",
       ".collation/taine_origines_t1_L1C4.txt",
