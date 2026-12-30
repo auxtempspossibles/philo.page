@@ -8,6 +8,14 @@
     "pour chaque fiche déclarée ici (porte 8)."
   ],
   "fiches": {
+    "C_Philosophes/Voltaire.md": [
+      ".collation/voltaire_candide_garnier_c1.txt",
+      ".collation/voltaire_candide_garnier_c30.txt",
+      ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Fan.txt",
+      ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Opi.txt",
+      ".collation/voltaire_epitre104.txt",
+      ".collation/voltaire_corr_1765_l6010.txt"
+    ],
     "C_Philosophes/Fiodor_Dostoievski.md": [
       ".collation/karamazov_mongault_t1_II-06.txt",
       ".collation/karamazov_mongault_t1_V-04.txt",
@@ -187,6 +195,12 @@
     ]
   },
   "editions": {
+    ".collation/voltaire_candide_garnier_c1.txt": "Voltaire, Candide ou l'Optimisme, Œuvres complètes éd. Garnier, 1877, t. XXI, chap. I (p. 137-139)",
+    ".collation/voltaire_candide_garnier_c30.txt": "idem, t. XXI, chap. XXX (p. 214-218)",
+    ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Fan.txt": "Voltaire, Dictionnaire philosophique, Œuvres complètes éd. Garnier, 1878, t. XIX, article « Fanatisme »",
+    ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Opi.txt": "idem, t. XX, article « Opinion »",
+    ".collation/voltaire_epitre104.txt": "Voltaire, Épîtres, Œuvres complètes éd. Garnier, 1877, t. X, « Épître CIV » (104) (p. 402-405)",
+    ".collation/voltaire_corr_1765_l6010.txt": "Voltaire, Correspondance, année 1765, Œuvres complètes éd. Garnier, t. XLIII, lettre 6010 à M. de Damilaville (p. 551)",
     ".collation/karamazov_mongault_t1_II-06.txt": "Dostoïevski, Les Frères Karamazov, trad. Henri Mongault, NRF 1935 (1re éd. 1923), t. I, livre II ch. VI",
     ".collation/karamazov_mongault_t1_V-04.txt": "idem, livre V ch. IV (« La révolte »)",
     ".collation/karamazov_mongault_t1_V-05.txt": "idem, livre V ch. V (« Le Grand Inquisiteur »)",
