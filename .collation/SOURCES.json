@@ -184,6 +184,10 @@
       ".collation/tolstoi_bienstock_ak_I-01.txt",
       ".collation/tolstoi_bienstock_gp_XIV-18.txt",
       ".collation/tolstoi_zoria_confession_IV.txt"
+    ],
+    "C_Philosophes/Machiavel.md": [
+      ".collation/machiavel_peries_louandre1855_prince.txt",
+      ".collation/machiavel_peries_louandre1855_discours_livre1.txt"
     ]
   },
   "editions": {
@@ -260,6 +264,8 @@
     ".collation/lachelier_induction_1907.txt": "Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 — exemplaire University of Toronto, numérisation Internet Archive dufondementdelin00lach ; 2 pages transcrites sur l'image (scripts/ia_page.py) : ouverture du chap. I (page non chiffrée) et folio 84 de Du fondement de l'induction",
     ".collation/tolstoi_bienstock_ak_I-01.txt": "Léon Tolstoï, Anna Karénine, trad. J.-Wladimir Bienstock, Paris, Stock, 1906 (Œuvres complètes, vol. 15), partie I, ch. I, p. 1-5 (Wikisource fr, transcription du fac-similé ; p. 1 : « Toutes les familles heureuses se ressemblent. Chaque famille malheureuse, au contraire, l'est à sa façon. »)",
     ".collation/tolstoi_bienstock_gp_XIV-18.txt": "Léon Tolstoï, Guerre et Paix, trad. J.-Wladimir Bienstock, Paris, Stock, 1904 (Œuvres complètes, vol. 12), partie XIV, ch. XVIII, p. 96-98 (Wikisource fr, transcription du fac-similé ; p. 98 : « Et il n'y a pas grandeur où il n'y a pas simplicité, bonté et vérité. »)",
-    ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)"
+    ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)",
+    ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
+    ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)"
   }
 }
