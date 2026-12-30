@@ -100,7 +100,6 @@ C_Philosophes/Kuhn.md
 C_Philosophes/Lachelier.md
 C_Philosophes/Laplace.md
 C_Philosophes/Leibniz.md
-C_Philosophes/Leon_Tolstoi.md
 C_Philosophes/Leonardo_Bruni.md
 C_Philosophes/Machiavel.md
 C_Philosophes/Maine_de_Biran.md
