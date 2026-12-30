@@ -19,6 +19,12 @@
       ".collation/karamazov_mongault_t1_V-04.txt",
       ".collation/karamazov_mongault_t1_V-05.txt"
     ],
+    "C_Philosophes/Charles_Baudelaire.md": [
+      ".collation/baudelaire_fdm1861_correspondances.txt",
+      ".collation/baudelaire_peintre_moderne_IV.txt",
+      ".collation/baudelaire_expo_1855.txt",
+      ".collation/baudelaire_ebauche_epilogue.txt"
+    ],
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
     ],
