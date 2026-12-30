@@ -2,13 +2,13 @@
 
 ## Biographie
 - **Naissance :** 7 novembre 1913, Mondovi (aujourd'hui Dréan), département d'Oran, Algérie française
-- **Décès :** 4 janvier 1960, à Villeblevin (Yonne), sur la route nationale 5, dans un accident de voiture (Facel Vega conduite par Michel Gallimard) — *correction : l'ancienne mention « Ville-le-Bel / Ville-d'Avray » était erronée (Britannica ; ICI.fr ; NYT du 5 janvier 1960)*
+- **Décès :** 4 janvier 1960, à Villeblevin (Yonne), sur la route nationale 5, dans un accident de voiture (Facel Vega conduite par Michel Gallimard) ; inhumé au cimetière de Lourmarin (IEP)
 - **Contexte historique :** Entre-deux-guerres, Seconde Guerre mondiale, occupation nazie de la France, Résistance, Libération, Guerre froide, décolonisation et guerre d'Algérie.
-- **Enfance et formation :** Né dans une famille très pauvre. Son père, Lucien Camus, ouvrier agricole, est tué en 1914 à la bataille de la Marne ; sa mère, Catherine Sintès, illettrée et d'origine espagnole (Minorque), travaille comme femme de ménage. Enfance à Belcourt (Alger), marquée par le silence maternel, le soleil et la **tuberculose diagnostiquée en décembre 1930**. Boursier, il rencontre au lycée le philosophe **Jean Grenier**, mentor décisif. Licence de philosophie (1936) puis diplôme d'études supérieures (mai 1936) : *Rapports de l'hellénisme et du christianisme à travers les œuvres de Plotin et de saint Augustin*.
+- **Enfance et formation :** Né dans une famille très pauvre. Son père, Lucien Auguste Camus, est tué le 11 octobre 1914 de blessures de fragments à la première bataille de la Marne (IEP) ; les notices divergent sur son métier : « vétéran et commis dans le négoce des vins » (IEP, d'après le biographe Lottman) ; la tradition biographique le dit « ouvrier agricole » — divergence signalée, non tranchée ; sa mère, Catherine Sintès, illettrée et d'origine espagnole (Minorque), travaille comme femme de ménage (l'IEP ajoute : partiellement sourde, ouvrière en usine de munitions). Enfance à Belcourt (Alger), marquée par le silence maternel, le soleil et la **tuberculose diagnostiquée en décembre 1930**. Boursier, il rencontre au lycée le philosophe **Jean Grenier**, mentor décisif. Licence de philosophie (1936) puis diplôme d'études supérieures (mai 1936) : *Rapports de l'hellénisme et du christianisme à travers les œuvres de Plotin et de saint Augustin*.
 - **Jeunesse algéroise :** Gardien de but au Racing Universitaire d'Alger (thème de la solidarité d'équipe ; la tuberculose l'en éloigne et lui révèle la mortalité). **Militant communiste brièvement** : adhésion au PCF en 1935, exclusion en 1937 (notices divergentes : 1936 ou 1937 selon les sources ; Britannica donne 1934-1935) — il y crée le Théâtre du Travail. Journaliste à l'*Alger républicain* et au *Soir républicain* (1938-1940).
-- **Résistance et *Combat* :** Arrivé à Paris fin 1940 (*Paris-Soir*), il rejoint Pascal Pia et la rédaction de *Combat* début 1941 ; **rédacteur en chef du journal clandestin pendant l'Occupation (1941-1944)** (nom de plume Beauchard), puis du quotidien *Combat* à la Libération jusqu'en 1947. Publie clandestinement les *Lettres à un ami allemand* (1945).
+- **Résistance et *Combat* :** Arrivé à Paris fin 1940 (*Paris-Soir*), il rejoint Pascal Pia et la rédaction de *Combat* ; l'IEP situe son entrée dans le journal en **1943** ; il devient **rédacteur en chef à partir de mars 1944**, en successeur de Pia, d'après la SEP, et l'IEP situe sa direction du *Combat* (clandestin puis quotidien) à **1944-1947** ; nom de plume Beauchard. Publie clandestinement les *Lettres à un ami allemand* (la SEP datant les lettres de 1943 et 1944 ; le recueil paraît ensuite).
 - **Rupture de 1952 :** la parution de *L'Homme révolté* (1951) provoque la polémique des *Temps modernes* : compte rendu sévère de Francis Jeanson (n° 79, mai 1952), « Réponse à l'orthodoxie » de Camus adressée à « Monsieur le directeur », puis réponse cinglante de Sartre (n° 82, août 1952) — rupture définitive avec l'existentialisme sartrien.
-- **Prix Nobel et dernières années :** Prix Nobel de littérature en **1957**, « pour son importante production littéraire, qui avec une clairvoyance aiguë, met en lumière les problèmes de la conscience humaine dans notre temps » (formulation officielle de l'Académie suédoise) ; deuxième plus jeune lauréat après Rudyard Kipling. Hostile à la torture mais refuse de prendre parti ouvertement pour l'indépendance algérienne (appel à la « trêve civile », 1956), ce qui l'isole. Meurt à 46 ans ; le manuscrit inachevé du *Premier Homme* est retrouvé dans la voiture.
+- **Prix Nobel et dernières années :** Prix Nobel de littérature en **1957** ; motivation officielle (forme anglaise, NobelPrize.org) : « for his important literary production, which with clear-sighted earnestness illuminates the problems of the human conscience in our times » — la traduction française usuelle (« pour son importante production littéraire, qui avec une clairvoyance aiguë, met en lumière les problèmes de la conscience humaine dans notre temps ») est non collationnée ; deuxième plus jeune lauréat après Rudyard Kipling. Hostile à la torture mais refuse de prendre parti ouvertement pour l'indépendance algérienne (appel à la « trêve civile », 1956), ce qui l'isole. Meurt à 46 ans ; le manuscrit inachevé du *Premier Homme* est retrouvé dans la voiture.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -26,7 +26,7 @@
 | *Les Justes* | 1949 | Tragédie des terroristes de 1905 et de la limite morale |
 | *L'Homme révolté* | 1951 | Essai : métaphysique de la révolte, mesure et démesure, contre le terrorisme d'État |
 | *L'Été* | 1954 | Recueil : Le Minotaure, *Retour à Tipasa*, méditerranéité (« L'Été à Alger » paru d'abord dans *Noces*) |
-| *La Chute* | 1956 | Roman : culpabilité, jugement, ironie generalized — l'« avocat du diable » à Amsterdam |
+| *La Chute* | 1956 | Roman : culpabilité, jugement, ironie généralisée — l'« avocat du diable » à Amsterdam |
 | *Actuelles* (I-III) | 1950–1958 | Chroniques : Résistance, guerre froide, Algérie |
 | *Réflexions sur la guillotine* | 1957 | Essai abolitionniste contre la peine de mort |
 | *Carnets* I / II / III | posth. 1962 / 1964 / 1989 | I : mai 1935-fév. 1942 · II : janv. 1942-mars 1951 · III : mars 1951-déc. 1959 |
@@ -67,10 +67,10 @@
 - **Il a influencé :** l'existentialisme européen malgré lui, le théâtre de l'absurde, les mouvements de résistance éthique, le débat sur la non-violence, les littératures postcoloniales (Kamel Daoud), l'humanisme moraliste contemporain (Michel Onfray), des écrivains comme Samuel Beckett, Milan Kundera, Antonio Tabucchi
 
 ## Citations marquantes
-> Références : toutes les citations ci-dessous sont **attestées** dans le texte de l'œuvre citée (contrôlées en ligne le 2026-09-22 : texte Gallimard intégral, Wikipédia/Wikiquote sourcés, Société des Études camusiennes, Universalis). Trois formules propagées ont été **écartées** (voir pied de fiche).
+> Références : toutes les citations ci-dessous sont **attestées** dans le texte de l'œuvre citée (contrôle en ligne le 2026-09-22 pour les citations d'œuvres ; la citation du Nobel a été recoupée le 2026-12-30 sur NobelPrize.org). Trois formules propagées ont été **écartées** (voir pied de fiche).
 > « Il n'y a qu'un problème philosophique vraiment sérieux : c'est le suicide. » — *Le Mythe de Sisyphe*, ch. I (« L'absurde et le suicide ») — **attesté**
 > « L'absurde naît de cette confrontation entre l'appel humain et le silence déraisonnable du monde. » — *Le Mythe de Sisyphe*, ch. I — **attesté**
-> « […] dans un univers soudain privé d'illusions et de lumières, l'homme se sent un étranger […]. Ce divorce entre l'homme et sa vie, l'acteur et son décor, c'est proprement le sentiment de l'absurdité. » — *Le Mythe de Sisyphe*, ch. I — **attesté** *(et non* L'Étranger*, comme l'indiquait une note antérieure)*
+> « […] dans un univers soudain privé d'illusions et de lumières, l'homme se sent un étranger […]. Ce divorce entre l'homme et sa vie, l'acteur et son décor, c'est proprement le sentiment de l'absurdité. » — *Le Mythe de Sisyphe*, ch. I — **attesté**
 > « Le bonheur et l'absurde sont deux fils de la même terre. » — *Le Mythe de Sisyphe*, conclusion — **attesté**
 > « Il faut imaginer Sisyphe heureux. » — *Le Mythe de Sisyphe*, conclusion — **attesté**
 > « Je me révolte, donc nous sommes. » — *L'Homme révolté* — **attesté**
@@ -80,7 +80,7 @@
 > « Ils se croyaient libres, et personne ne sera jamais libre tant qu'il y aura des fléaux. » — *La Peste*, I — **attesté**
 > « Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un été invincible. » — *L'Été*, « Retour à Tipasa » — **attesté** *(la variante « j'ai découvert en moi un invincible été » est apocryphe)*
 > « La seule règle qui soit originale aujourd'hui : apprendre à vivre et à mourir, et pour être homme, refuser d'être Dieu. » — *L'Homme révolté* — **attesté**
-> Nobel 1957 : « … met en lumière les problèmes de la conscience humaine dans notre temps » — formule officielle de l'Académie suédoise — **attesté**
+> Nobel 1957 : « for his important literary production, which with clear-sighted earnestness illuminates the problems of the human conscience in our times » — motivation officielle, forme anglaise relevée sur NobelPrize.org (2026-12-30) ; la version française usuelle (« … met en lumière les problèmes de la conscience humaine dans notre temps ») est une traduction non collationnée — **attesté** (forme anglaise)
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Soren_Kierkegaard|Kierkegaard]]** → l'angoisse, l'absurde et le « saut » existentiel : Camus lit Kierkegaard dès la jeunesse des *Carnets*, mais juge le saut de la foi un « suicide philosophique » — fuite hors de la tension absurde.
@@ -91,6 +91,13 @@
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** → critique de la raison historique et de la dialectique qui sacrifie les individus à une fin de l'Histoire : Camus y voit la matrice de la justification du meurtre d'État.
 - **Opposition · [[C_Philosophes/Sartre|Sartre]]** → admiration initiale (*L'Étranger*, *Le Mythe de Sisyphe* commentés par Sartre en 1942-1947), puis rupture définitive en 1952 après la polémique des *Temps modernes* sur *L'Homme révolté* : communisme, violence révolutionnaire, liberté sans limites.
 - **Période · [[06_Xxe_Siecle/periode|XXe siècle]]** → fiche de contexte : existentialisme, phénoménologie, philosophie analytique.
+
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — « Albert Camus »](https://plato.stanford.edu/entries/camus/) — notice doctrinale (absurde, révolte, querelle de 1952), révision substantielle du 2021-12-13 ; sources de la chronologie *Combat* (mars 1944) et des *Lettres à un ami allemand*
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — « Camus, Albert »](https://iep.utm.edu/albert-camus/) — biographie détaillée (naissance le 7 novembre 1913 à Mondovi, mort le 4 janvier 1960, thèse de 1936 sur Plotin et Augustin, direction du *Combat* 1944-1947)
+- **Source primaire** — [Internet Archive — Albert Camus, *L'Étranger*, édition 1942 (scan)](https://archive.org/details/albert-camus-letranger-1942) — texte consulté : ouverture « Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas » (OCR relu le 2026-12-30)
+- **Source institutionnelle** — [NobelPrize.org — « Albert Camus – Facts »](https://www.nobelprize.org/prizes/literature/1957/camus/facts/) — dates (7 novembre 1913 – 4 janvier 1960) et motivation officielle du prix 1957
+- **Référence** — [Wikidata — Albert Camus (Q34670)](https://www.wikidata.org/wiki/Q34670) — identifiant et dates 1913-1960
 
 ## Voir aussi
 - **Période** → [[06_Xxe_Siecle/periode|XXe siècle]]
@@ -126,7 +133,7 @@ La **mesure** est le mot le plus camusien : mesure contre démesure, soleil cont
 - **« Nominalisme de l'histoire »** : le terme n'a pas été retrouvé dans *L'Homme révolté* → reformulé en « refus de sacraliser l'Histoire » (sourcé Universalis).
 - **Hommes méditerranéens** : l'opposition méditerranéen/continentaux est traitée à partir de *Noces* / *L'Été* (« L'Été à Alger » paru d'abord dans *Noces*) ; aucune formule « hommes méditerranéens » exacte n'a été vérifiée dans un essai de *L'Été*.
 
-*Fact-check : 2026-09-22 — vérifié : dates de vie, accident de Villeblevin, chronologie Combat, affaire LLT 1952 (n° 79 et n° 82), thèse 1936, Nobel 1957, 11 citations ; reste à vérifier : lecture de Wittgenstein par Camus (rapprochement critique), date Charlot de* Noces *(1938 vs 1939), formule exacte de l'anti-héroïsme dans* La Peste*.*
+*Fact-check : 2026-12-30 — vérifié : dates de vie et de décès (NobelPrize.org, IEP), Nobel 1957 et motivation officielle en anglais (NobelPrize.org), thèse 1936 sur Plotin et Augustin (SEP, IEP), militance PCF au milieu des années 1930 (SEP), ouverture de* L'Étranger *(édition 1942, scan Internet Archive), 5 sources ouvertes (SEP, IEP, Internet Archive, NobelPrize.org, Wikidata) ; Britannica renvoie 403 aux robots (mesuré le 2026-12-30) et reste hors des sources ouvertes, ses faits étant recoupés par l'IEP et la SEP ; divergences signalées sans trancher : métier du père Lucien Camus (« vétéran et commis dans le négoce des vins » d'après l'IEP/Lottman, « ouvrier agricole » selon la tradition biographique) et date de la direction de* Combat *(mars 1944 d'après la SEP, 1944-1947 d'après l'IEP) ; reste à vérifier : « deuxième plus jeune lauréat après Kipling », lecture de Wittgenstein par Camus (rapprochement critique), date Charlot de* Noces *(1938 vs 1939), formule exacte de l'anti-héroïsme dans* La Peste*, traduction française de la motivation du Nobel (non collationnée).*
 
 ---
 *Créée le : 2026-09-06*
