@@ -3,6 +3,7 @@
 ## Biographie
 - **Naissance :** 20 juillet 1304, Arezzo (Toscane, Italie)
 - **Décès :** 19 juillet 1374, Arquà (près de Padoue, Italie), à 69 ans
+- **Divergence signalée (naissance) :** la *Lettre à la postérité* en latin donne la naissance « un lundi à l'aurore, aux calendes d'août » 1304 (*Posteritati*), que la traduction Parolari (1839) rend « à l'aurore du lundi premier août » ; la tradition retient le 20 juillet 1304 (Wikidata Q1401 porte les 19 et 20 juillet). Divergence signalée sans trancher.
 - **Contexte historique :** Trecento italien ; Avignon papale (« Babylone d'Occident », terme dont on lui attribue la paternité — *attribué, lettre des années 1340-1350*) ; première aurore de l'humanisme. Il meurt avant l'éclatement du Grand Schisme d'Occident (1378) ; il a en revanche suivi le retour avorté d'Urbain V à Rome (1367-1370), qu'il déplore dans la *Lettre à la postérité*.
 - **Famille et exil :** Fils de Ser Petracco (Pietro di Parenzo), notaire florentin exilé avec les Blancs par les Noirs (1302). Né en exile à Arezzo ; enfance à Incisa (Ancisa), puis Pisa, puis Avignon, où ses parents servent la cour pontificale — le tout raconté dans l'*Epistola ad posteros*.
 - **Formation / Parcours :** Droit à Montpellier (4 ans) puis à Bologne (3 ans) ; il abandonne la carrière juridique dès qu'il n'est plus tenu d'obéir à ses parents (vers 22 ans) — « la dignité du droit est grande, mais il est douloureux d'apprendre un art que l'on ne pratiquera pas honnêtement » (*Lettre à la postérité*). Se tourne vers les lettres latines ; premier livre acheté : *La Cité de Dieu* d'Augustin (1325).
@@ -16,9 +17,9 @@
 | Titre | Année | Notes |
 |---|---|---|
 | *Canzoniere* (*Rime sparse* / *Rerum vulgarium fragmenta*) | ~1330–1374 | 366 poèmes en italien (sonnets, canzones, sextines, ballades) : Laura en vie (1-263) et en mort (264-366) ; fondement de la poésie lyrique européenne (publié 1470) |
-| *Africa* | 1338–1341 | Épopée latine sur la 2e guerre punique (Scipion l'Africain) ; achevée près de Parme ; inachevée, valut le laurier du Capitole (publiée 1396) |
+| *Africa* | 1338–1341/42 (remaniée par la suite) | Épopée latine sur la 2e guerre punique (Scipion l'Africain) ; ébauche avancée près de Parme ; inachevée, valut le laurier du Capitole (publiée par Vergerio en 1396) |
 | *De viris illustribus* | ~1338–1374 | Biographies de grands Romains ; manifeste de la gloire au service de la vertu |
-| *Secretum* (*De secreto conflictu curarum mearum*) | 1342–1343, révisé jusqu'à ~1353–1358 | Dialogue allégorique en 3 livres : Franciscus, la Vérité, saint Augustin — concupiscence, gloire, bonheur |
+| *Secretum* (*De secreto conflictu curarum mearum*) | 1342–1343 (datation traditionnelle) ; trois rédactions 1347, 1349, 1353 selon la critique récente | Dialogue allégorique en 3 livres : Franciscus, la Vérité, saint Augustin — concupiscence, gloire, bonheur |
 | *Rerum memorandarum libri* | 1343– (inachevé) | « Mémoires des choses à mémoriser » : traité des vertus cardinales par l'exemple (posthume) |
 | *Lettres familières* (*Familiarium rerum epistolarum libri*) | ~1345–1361 | 24 livres ; modèle de prose humaniste ; stimulées par la découverte des lettres de Cicéron à Atticus (Verona, juin 1345) ; suivi des *Seniles* (à partir de 1361) |
 | *De vita solitaria* | 1346 (achevé/revisé jusqu'en 1366) | Apologie de la retraite studieuse, dédiée à Philippe de Cabassoles |
@@ -65,15 +66,23 @@
 - **Il a influencé :** Boccace et Coluccio Salutati, [[C_Philosophes/Leonardo_Bruni|Leonardo Bruni]], [[C_Philosophes/Valla|Lorenzo Valla]], [[C_Philosophes/Marsile_Ficin|Marsile Ficin]], [[C_Philosophes/Erasme|Érasme]], [[C_Philosophes/Guillaume_Bude|Guillaume Budé]], [[C_Philosophes/Montaigne|Montaigne]] (le « moi » des *Essais*), tout le pétrarchisme du XVIe et la tradition humaniste européenne
 
 ## Citations marquantes
-> Toutes les références ci-dessous **attestées** (texte original contrôlé en ligne, 2026-09-22).
-> « Je ne trouve ni paix, ni raison de faire la guerre ; je crains et j'espère ; je brûle et je suis un glaçon. » — *Canzoniere*, sonnet 134 (« Pace non trovo… »)
-> « J'ai toujours aimé, et j'aime encore fortement, et j'aimerai de jour en jour davantage ce doux lieu où souvent, en pleurant, je retourne. » — *Canzoniere*, sonnet 85 (« Io amai sempre, et amo forte anchora… »)
-> « Mon seul dessein était de voir ce qu'une si grande hauteur pouvait offrir à la vue. » — *Lettres familières*, IV, 1 (ascension du Ventoux, 26 avril 1336 ; lat. *sola videndi insignem loci altitudinem*)
-> « Laure… apparut pour la première fois à mes yeux, en ma jeunesse, l'an du Seigneur 1327, le six avril, dans l'église de Sainte-Claire d'Avignon. » — notice ajoutée à son exemplaire de Virgile (elle mourut le même jour et à la même heure en 1348)
-> « Notre époque m'a toujours déplu ; je me serais volontiers né dans tout autre temps. » — *Lettre à la postérité* (après 1370)
-> « Pourvu que j'aie bien vécu, il m'importe peu comment j'ai parlé. » — *Lettre à la postérité* (après 1370)
-> « Béni soient le jour, et le mois, et l'année… » — *Canzoniere*, sonnet 61 (anniversaire du 6 avril)
-> « Vierge belle, vêtue de soleil… recommande-moi à ton Fils… qu'il reçoive mon dernier souffle en paix. » — *Canzoniere*, sonnet final 366 (« Vergin bella, che di sol vestita »)
+Citations vérifiées le 2026-12-30 sur les textes primaires en ligne (voir `## Sources`) : le *Canzoniere* dans l'original italien (it.wikisource, 366 poèmes numérotés), la *Lettre à la postérité* en latin (la.wikisource, *Posteritati*) et en traduction Parolari 1839 (it.wikisource, *Ai posteri*), la lettre du Ventoux en latin (la.wikisource, *Epistole familiares* IV, 1), la notice de Laura d'après la transcription de Nolhac (1907).
+
+> « Je ne trouve ni paix, ni raison de faire la guerre ; je crains et j'espère ; je brûle et je suis un glaçon. » — *Canzoniere*, sonnet 134 (« Pace non trovo, et non ò da far guerra », v. 1-2 : « Pace non trovo, et non ò da far guerra; / e temo, et spero; et ardo, et son un ghiaccio »). **Statut : attesté** — original italien relu le 2026-12-30 sur it.wikisource ; citation en traduction française.
+>
+> « J'ai toujours aimé, et j'aime encore fortement, et j'aimerai de jour en jour davantage ce doux lieu où souvent, en pleurant, je retourne. » — *Canzoniere*, sonnet 85 (« Io amai sempre, et amo forte anchora », v. 1-3 : « Io amai sempre, et amo forte anchora, / et son per amar piú di giorno in giorno / quel dolce loco, ove piangendo torno »). **Statut : attesté** — original relu sur it.wikisource ; traduction française.
+>
+> « Béni soient le jour, et le mois, et l'année… » — *Canzoniere*, sonnet 61 (« Benedetto sia 'l giorno, e 'l mese, e l'anno », v. 1 ; anniversaire du 6 avril). **Statut : attesté** — original relu sur it.wikisource.
+>
+> « Vierge belle, vêtue de soleil… recommande-moi à ton Fils… qu'il reçoive mon dernier souffle en paix. » — *Canzoniere*, sonnet final 366 (« Vergine bella, che di sol vestita », tercet final, v. 135-137 : « Raccomandami al tuo figliuol, verace / homo et verace Dio, / ch'accolga 'l mïo spirto ultimo in pace »). **Statut : attesté** — original relu sur it.wikisource ; traduction française.
+>
+> « Mon seul dessein était de voir ce qu'une si grande hauteur pouvait offrir à la vue. » — *Lettres familières*, IV, 1 (ascension du Ventoux, 26 avril 1336 ; lat. v. 1 : « sola videndi insignem loci altitudinem cupiditate ductus, ascendi »). **Statut : attesté** — latin relu sur la.wikisource (*Epistole familiares* 4.1) ; traduction française.
+>
+> « Laure… apparut pour la première fois à mes yeux, en ma jeunesse, l'an du Seigneur 1327, le six avril, dans l'église de Sainte-Claire d'Avignon. » — notice manuscrite ajoutée par Pétrarque au Virgile de Milan (Biblioteca Ambrosiana) ; lat. : « primum oculis meis apparuit sub primum adolescentie mee tempus, anno Domini M° IIIe XXVII die VI° mensis Aprilis in ecclesia sancte Clare Auinione hora matutina » ; elle mourut le même jour et à la même heure en 1348, pendant qu'il était à Vérone (« eodem die sexto eadem hora prima, anno autem M° IIIe XLVIII°… cum ego forte tunc Verone essem »). **Statut : attesté** — latin d'après la transcription de Nolhac, *Pétrarque et l'humanisme* (1907), Excursus VI, p. 286-287 ; traduction française.
+>
+> « Notre époque m'a toujours déplu ; je me serais volontiers né dans tout autre temps. » — *Lettre à la postérité* (*Posteritati*, après 1370 ; lat. : « ...hi semper etas ista displicuit; ut, nisi me amor carorum in diversum traheret, qualibet etate natus esse semper optaverim »). **Statut : attesté** — latin relu sur la.wikisource ; traduction française.
+>
+> « Pourvu que j'aie bien vécu, il m'importe peu comment j'ai parlé. » — *Lettre à la postérité* (*Posteritati* ; lat. : « Ego, modo bene vixissem, qualiter dixissem parvi facerem: ventosa gloria est de solo verborum splendore famam querere »). **Statut : attesté** — latin relu sur la.wikisource ; traduction française.
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]]** → père spirituel du *Secretum* ; les *Confessions* (livre X) structurent l'expérience du Ventoux et l'examen de soi pétrarquien.
@@ -85,6 +94,17 @@
 - **Continuité · [[C_Philosophes/Valla|Lorenzo Valla]]** → prolonge la philologie cicéronienne et la critique des textes héritées de Pétrarque.
 - **Continuité · [[C_Philosophes/Erasme|Érasme]]** → hérite du programme philologique et de l'humanisme chrétien (*philosophia Christi*).
 - **Continuité · [[C_Philosophes/Montaigne|Montaigne]]** → l'introspection des *Essais* et l'ascension du Ventoux prolongent le *Secretum* et la lettre IV, 1 (Montaigne, de son côté, file « Pétrarque » en modèle d'introspection).
+
+## Sources
+- **Source primaire** — [Wikisource lat. — *Posteritati* (Lettre à la postérité)](https://la.wikisource.org/wiki/Posteritati) — texte latin relu le 2026-12-30 : naissance « Arretii in exilio natus sum… MCCCIV, die lune ad auroram… kalendas Augusti », « qualibet etate natus esse semper optaverim », « modo bene vixissem, qualiter dixissem parvi facerem ».
+- **Source primaire** — [Wikisource lat. — *Epistole familiares*, IV, 1 (Mont Ventoux)](https://la.wikisource.org/wiki/Epistole_familiares/4.1) — latin de la lettre du 26 avril 1336 : « sola videndi insignem loci altitudinem cupiditate ductus, ascendi ».
+- **Source primaire** — [Wikisource ital. — *Canzoniere (Rerum vulgarium fragmenta)*](https://it.wikisource.org/wiki/Canzoniere_%28Rerum_vulgarium_fragmenta%29) — 366 poèmes numérotés dans l'original ; sonnets 61, 85, 134 et 366 relus le 2026-12-30.
+- **Source primaire** — [Wikisource ital. — *Ai posteri*, trad. G.-C. Parolari, 1839](https://it.wikisource.org/wiki/Ai_posteri) — traduction de la Lettre à la postérité : parcours (Arezzo né en exil, Incisa, Pise, Avignon), études de droit (Montpellier quatre ans, Bologne trois ans), lettres du Sénat de Rome et du chancelier de Paris le même jour, retour avorté d'Urbain V, « la presente età sempre m'increbbe ».
+- **Étude** — [Pierre de Nolhac, *Pétrarque et l'humanisme*, 1907, t. 2 (Internet Archive)](https://archive.org/details/nolhac-petrarque-et-lhumanisme-v-2) — Excursus VI, p. 286-287 : transcription de la notice de Laura dans le Virgile de Pétrarque.
+- **Étude** — [Giuseppe Billanovich, « Il Virgilio del giovane Petrarca », *Persée*, 1985](https://www.persee.fr/doc/efr_0000-0000_1985_act_80_1_2781) — étude sur le Virgile de jeunesse de Pétrarque.
+- **Encyclopédie** — [« Francesco Petrarca », *Treccani*](https://www.treccani.it/enciclopedia/francesco-petrarca/) — datation du *Secretum* (1342-43 ou trois phases 1347-1353), composition du *Canzoniere* (366 poèmes : 317 sonnets, 29 cançons, 9 sextines, 7 ballades, 4 madrigaux).
+- **Encyclopédie** — [« Africa », *Treccani*](https://www.treccani.it/enciclopedia/africa_res-81dcffa7-b22b-11e5-b181-00271042e8d9/) — *Africa* : débutée en 1338, conduite avec entrain en 1341-42, publiée par Pier Paolo Vergerio en 1396.
+- **Autorité** — [Wikidata — Pétrarque (Q1401)](https://www.wikidata.org/wiki/Q1401) — dates (juillet 1304, juillet 1374) et lieux (Arezzo, Arquà) ; les deux jours 19 et 20 juillet 1304 y sont portés.
 
 ## Voir aussi
 - **Période** → [[03_Renaissance/periode|Renaissance]]
@@ -105,20 +125,8 @@
 ## Notes personnelles
 Pétrarque est à la fois **le dernier homme médiéval** (chrétien sincère, familier des Pères, bénéficiaire de l'Église) et **le premier moderne** (subjectivité, rapport vivant aux classiques, érudition laïque). Sa tension permanente — latin de la *gloria* (*Africa*, *De viris*) contre italien de l'âme (*Canzoniere*) ; gloire contre humilité — fait de lui le laboratoire de la Renaissance.
 
-**Points critiques / corrections apportés lors du creusement (2026-09-22) :**
-- *Grand Schisme* : la fiche disait qu'il « vit le Grand Schisme (1378) » — **faux**, il meurt en 1374 ; corrigé (il a suivi le retour d'Urbain V, 1367-1370).
-- *De vita solitaria* : date « 1356 » → **1346** (composition au Carême 1346, revisions jusqu'en 1366).
-- *De otio religioso* : date « 1357 » → **1347** (écrit après la visite au frère chartreux de Montrieux, 1347).
-- « Moine augustinien » : **non attesté** — il est bénéficiaire d'ordres mineurs et chanoine ; c'est son frère **Gherardo** qui est moine **chartreux** (1343).
-- *De ignorantia* : « querelle avec l'averroïste Jean de Padoue » → **non vérifié** ; remplacé par l'attestation Britannica : **quatre jeunes adeptes de l'« interprétation arabe » d'Aristote**.
-- *Ventoux* : destinataire confirmé — **Dionisio da Borgo San Sepolcro** (*Lettres familières* IV, 1), pas Sénèque ; date **26 avril 1336**.
-- Citations retirées (non retrouvées dans le texte) : « Les anciens sont des géants sur les épaules desquels nous sommes des nains » (formule de la tradition Bernard de Chartres/Newton, **faussement attribuée** à Pétrarque) ; « Je ne cherche pas la grandeur, je cherche l'âme » (*Secretum* — non retrouvée) ; « Que suis-je donc ? Un homme » (*De remediis* — non retrouvée).
-- Citations du brief **écartées** (non vérifiables) : « Je l'ai aimée, je l'aime, et je l'aimerai toujours » (écho approximatif du sonnet 85, jamais retrouvée telle quelle) ; « Je me trompe peut-être, mais c'est elle » (paraphrase sans source) ; « Il n'est plus temps de fuir » (lettre sur la vieillesse — non localisée).
-
 Lire Pétrarque, c'est assister à la naissance d'une double révolution : le texte antique ressuscité, et le moi moderne qui se confesse — la vérité n'est pas d'abord dans le livre, mais dans la vie que le livre aide à rendre authentique.
 
 ---
 *Créée le : 2026-09-06*
-*Enrichie le : 2026-09-22 (creusement : biographie, 13 idées clés, section Postérité, 8 citations attestées, 5 corrections factuelles)*
-*Fact-check : 2026-09-22 — vérifié en ligne : dates Ventoux (26/04/1336, Fam. IV, 1), Laura (6/04/1327 et 1348, note du Virgile), Cicéron (Verona, 1345), De vita solitaria (1346), De otio (1347), Rerum memorandarum (1343), De ignorantia (1367-1371, 4 averroïstes), citations RS 61/85/134/366, Fam. IV 1, Epistola ad posteros ; reste à vérifier : identification de Laura (débat savant ouvert), date exacte de la sécrétariat apostolique (1351-1353), éditions/numérotation des lettres familières (24 livres).*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+*Fact-check : 2026-12-30 — vérifié : sonnets 61, 85, 134 et 366 du Canzoniere dans l'original italien (it.wikisource, 366 poèmes numérotés) ; Lettre à la postérité en latin (la.wikisource, Posteritati : naissance « die lune ad auroram… kalendas Augusti » 1304, « qualibet etate natus esse semper optaverim », « modo bene vixissem, qualiter dixissem parvi facerem ») et en trad. Parolari 1839 (it.wikisource, Ai posteri : Arezzo né en exil, Incisa, Pise, Avignon, Montpellier 4 ans, Bologne 3 ans, lettres du Sénat de Rome et du chancelier de Paris le même jour, Urbain V) ; lettre du Ventoux en latin (la.wikisource, Epistole familiares IV, 1) ; notice de Laura du Virgile ambrosien (d'après Nolhac 1907, Excursus VI, p. 286-287 : 6 avril 1327, église Sainte-Claire d'Avignon ; morte le 6 avril 1348 à la même heure, Pétrarque à Vérone) ; datations du Secretum et de l'Africa (Treccani) ; dates et lieux (Wikidata Q1401). Divergence signalée sans trancher : la Lettre à la postérité donne la naissance « un lundi à l'aurore, aux calendes d'août » 1304 (Parolari : « lundi premier août »), là où la tradition retient le 20 juillet 1304 (Wikidata porte les 19 et 20 juillet). Citations écartées comme non vérifiables (creusement 2026-09-22) : « Les anciens sont des géants… » (formule de Bernard de Chartres/Newton, faussement attribuée), « Je ne cherche pas la grandeur, je cherche l'âme » (Secretum), « Que suis-je donc ? Un homme » (De remediis), « Je l'ai aimée, je l'aime, et je l'aimerai toujours » ; « moine augustinien » non attesté (bénéficiaire d'ordres mineurs, chanoine ; son frère Gherardo est chartreux depuis 1343). Reste à vérifier : identification de Laura (débat savant ouvert ; thèse Laure de Noves dès Vellutello 1525) ; dates exactes du sécrétariat apostolique (1351-1353) et du canonicat de Padoue ; éditions/numérotation des lettres familières (24 livres).*

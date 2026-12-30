@@ -14,11 +14,11 @@
 | *Guerre et Paix* | 1865-1869 | Roman-épopée ; philosophie de l'histoire contre le culte du grand homme |
 | *Anna Karénine* | 1875-1877 | Le mariage, la passion et le mensonge social |
 | *Confession* | réd. 1879-1882 ; publ. 1884 (Genève) | La crise du sens ; la foi des simples comme réponse |
-| *Qu'est-ce que ma foi ?* | 1884 | Le Sermon sur la montagne contre l'Église et l'État |
+| *Qu'est-ce que ma foi ?* | réd. 1883-1884 ; éd. 1884 | Le Sermon sur la montagne contre l'Église et l'État |
 | *La Mort d'Ivan Ilitch* | 1886 | La mort comme vérité qui juge une vie fausse |
 | *La Sonate à Kreutzer* | 1889 | Morale ascétique et critique du mariage sensuel ; scandale |
-| *Le Royaume de Dieu est en vous* | 1894 | Le grand texte de la non-résistance et de l'anarchisme chrétien |
-| *Qu'est-ce que l'art ?* | 1897 | L'art comme communication du sentiment de fraternité |
+| *Le Royaume de Dieu est en vous* | 1893-1894 | Le grand texte de la non-résistance et de l'anarchisme chrétien |
+| *Qu'est-ce que l'art ?* | 1897-1898 | L'art comme communication du sentiment de fraternité |
 | *Résurrection* | 1899 | Roman de la justice sociale ; droits d'auteur donnés aux doukhobors |
 | *Hadji-Mourat* | écrit 1896-1904, publ. 1912 | Résistance caucasienne, publié après sa mort |
 
@@ -58,7 +58,7 @@
 - Limite : l'utopie morale ne fournit **aucune stratégie politique** ; les communautés tolstoïennes ont presque toutes échoué, et sa condamnation de la modernité (chemins de fer, machines, vie urbaine) confine à la réaction.
 - Limite : son christianisme rationaliste supprime la Résurrection et la divinité du Christ, ce qui rend le qualificatif de « chrétien » discutable pour les Églises ; sa morale sexuelle et sa vision de la famille sont rigoristes et datées.
 - Limite : la cohérence entre le prédicateur et l'homme est fragile — il prêche la pauvreté tout en vivant sur un domaine géré par sa femme, contradiction qu'il reconnaît et qui le tourmente jusqu'à sa fuite finale.
-- Limite de sources : les citations de cette fiche sont données dans des traductions françaises ; les dates russes sont recoupées, mais les textes tardifs (lettres, journal) demandent une vérification sur les éditions critiques.
+- Limite de sources : les citations retenues sont collationnées sur des traductions françaises anciennes (Bienstock 1904-1906, Zoria 1887) ; le texte russe n'a pas été consulté directement, et les variantes de datation entre éditions sont signalées dans le pied de fiche.
 
 ## Courant / École philosophique
 - Christianisme radical et anarchisme chrétien (étiquette rétrospective)
@@ -71,11 +71,11 @@
 - **Il a influencé :** Gandhi et, à travers lui, la non-violence du XXe siècle ; Wittgenstein, qui lit *Le Récit abrégé de l'Évangile* dans les tranchées et lui doit « d'être resté en vie » ; Romain Rolland, qui lui écrit en 1887 et lui consacre une *Vie de Tolstoï* (1911) ; les communautés tolstoïennes de Russie, de Bulgarie et d'ailleurs ; la philosophie religieuse russe ; le pacifisme chrétien et l'anarchisme chrétien contemporains.
 
 ## Citations marquantes
-> « Toutes les familles heureuses se ressemblent ; chaque famille malheureuse est malheureuse à sa façon. » — *Anna Karénine* (1877), trad. fr.
+> « Toutes les familles heureuses se ressemblent. Chaque famille malheureuse, au contraire, l'est à sa façon. » — *Anna Karénine*, I, I, **p. 1** (trad. J.-Wladimir Bienstock, Stock, 1906). **Statut : collationné.**
 >
-> « Il n'y a pas de grandeur là où il n'y a pas de simplicité, de bonté et de vérité. » — *Guerre et Paix* (1869), trad. fr.
+> « Et il n'y a pas grandeur où il n'y a pas simplicité, bonté et vérité. » — *Guerre et Paix*, partie XIV, ch. XVIII, **p. 98** (trad. J.-Wladimir Bienstock, Stock, 1904). **Statut : collationné.**
 >
-> « Ma vie s'arrêta. » — *Confession* (réd. 1879-1882), trad. fr.
+> « Ma vie s'arrêta. » — *Ma confession*, ch. IV, **p. 48** (trad. Zoria, Albert Savine, 1887). **Statut : collationné.**
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Jean_Jacques_Rousseau|Rousseau]]** → le maître revendiqué : la *Confession* comme forme, la défiance envers la civilisation, l'enfance comme bonté naturelle ; Tolstoï se dit son disciple avant tout autre.
@@ -104,10 +104,18 @@
 ## Notes personnelles
 - Tolstoï est le cas limite d'une **philosophie par la littérature** : les thèses sont plus convaincantes dans les scènes (la mort d'Ivan Ilitch, le bal d'Anna) que dans les traités, où la prédication s'alourdit.
 - La contradiction centrale n'est pas un défaut de pensée mais son moteur : il veut une vie sans violence dans un monde qui repose sur elle, et il ne s'en excepte pas — d'où la fuite de 1910, qui est presque un argument.
-- Le couple avec Sophie Behrs mérite une fiche à part : copiste de *Guerre et Paix*, gestionnaire du domaine, gardienne des œuvres, et adversaire de la doctrine publique de son mari.
-- Son influence sur Gandhi est le point où la littérature russe devient une force politique mondiale — à documenter par la correspondance de 1909-1910 et l'histoire de la ferme Tolstoï.
-- À compléter : la réception russe (Lénine, Plékhanov, Berdiaev), les doukhobors et l'émigration de 1899, la pédagogie de Iasnaïa Poliana, et la question de l'antisémitisme dans ses derniers écrits.
+- Sophie Behrs, copiste de *Guerre et Paix* et gestionnaire du domaine, fut aussi l'adversaire de la doctrine publique de son mari ; leur couple éclaire la tension entre la prédication et la vie.
+- Son influence sur Gandhi est le point où la littérature russe devient une force politique mondiale, de la correspondance de 1909-1910 à la ferme Tolstoï.
+
+## Sources
+- **Encyclopédie** — [Gary Saul Morson, « Tolstoi, Count Lev Nikolaevich (1828–1910) », *Routledge Encyclopedia of Philosophy*, 1998](https://doi.org/10.4324/9780415249126-E039-1) — notice doctrinale : œuvres, philosophie de l'histoire, esthétique, pacifisme ; date *What Is Art?* à 1898 et *The Kingdom of God Is Within You* à 1893.
+- **Encyclopédie** — [Andrew Fiala, « Pacifism », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/pacifism/) — section sur Tolstoï : non-résistance chrétienne, endurance pacifique, postérité gandhienne.
+- **Encyclopédie** — [« Tolstoy, Lev (Leo) Nikolaevich (1828–1910) », *Encyclopedia of Philosophy* (Encyclopedia.com)](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tolstoy-lev-leo-nikolaevich-1828-1910) — biographie intellectuelle, cinq commandements du Sermon sur la montagne, esthétique de la contagion du sentiment, excommunication de 1901.
+- **Autorité** — [Wikidata — Léon Tolstoï (Q7243)](https://www.wikidata.org/wiki/Q7243) — dates de naissance et de mort dans les deux calendriers (28 août / 9 septembre 1828 ; 7 / 20 novembre 1910), lieux (Iasnaïa Poliana, Astapovo) ; recoupe data.bnf.fr.
+- **Source primaire collationnée** — [Wikisource fr — *Anna Karénine*, trad. J.-Wladimir Bienstock, Stock, 1906, partie I, ch. I](https://fr.wikisource.org/wiki/Anna_Kar%C3%A9nine_%28trad._Bienstock%29/I/01) — p. 1 collationnée.
+- **Source primaire collationnée** — [Wikisource fr — *Guerre et Paix*, trad. J.-Wladimir Bienstock, Stock, 1904, partie XIV, ch. XVIII](https://fr.wikisource.org/wiki/Guerre_et_Paix_%28trad._Bienstock%29/XIV/18) — p. 98 collationnée.
+- **Source primaire collationnée** — [Wikisource fr — *Ma confession*, trad. Zoria, Albert Savine, 1887, ch. IV](https://fr.wikisource.org/wiki/Ma_confession/Chapitre_4) — p. 48 collationnée.
 
 ---
 *Créée le : 2026-10-25*
-*Source de première ébauche : Wikipédia, Britannica, IEP, textes de Tolstoï (trad. fr.) — citations et dates à recouper sur éditions critiques.*
+*Fact-check : 2026-12-29 — vérifié : dates et lieux de vie (Wikidata, Encyclopedia of Philosophy), dates des œuvres et divergences d'édition (Routledge, Encyclopedia of Philosophy, Wikisource), doctrine (Routledge, SEP, Encyclopedia of Philosophy) ; les trois citations sont collationnées mot à mot sur les transcriptions Wikisource (Bienstock 1904-1906 ; Zoria 1887), avec chapitre et page. Reste à vérifier : la datation de certaines œuvres varie selon les notices (*Qu'est-ce que ma foi ?* 1883-1884 ; *Le Royaume de Dieu est en vous* 1893-1894 ; *Qu'est-ce que l'art ?* 1897-1898) — dates d'écriture, de première publication et de traduction française distinguées ; les écrits tardifs (lettres, journal) et le texte russe original n'ont pas été collationnés ; la correspondance avec Gandhi et la réception russe restent citées de seconde main.*
