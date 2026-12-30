@@ -62,18 +62,29 @@ Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présente
 - **Il a influencé :** Bacon, Bodin, Hobbes, Rousseau, Montesquieu et leurs successeurs, mais par des reprises transformatrices et des réactions hostiles ; il faut mesurer chaque relation plutôt que d'écrire une filiation continue.
 
 ## Citations marquantes
-> « l’ignorance du véritable esprit de l’histoire » — *Discours sur la première décade de Tite-Live*, livre I, préface.
-> « pour connaître également les princes, il faut être peuple » — *Le Prince*, dédicace.
-> « il m’a paru qu’il valait mieux m’arrêter à la réalité des choses que de me livrer à de vaines spéculations » — *Le Prince*, ch. XV.
-> « si l’une doit manquer, il est plus sûr d’être craint que d’être aimé » — *Le Prince*, ch. XVII.
-> « Tout le monde voit ce que vous paraissez ; peu connaissent à fond ce que vous êtes » — *Le Prince*, ch. XVIII.
-> « la fortune dispose de la moitié de nos actions, mais qu’elle en laisse à peu près l’autre moitié en notre pouvoir » — *Le Prince*, ch. XXV.
-> « Que votre illustre maison prenne donc sur elle ce noble fardeau » — *Le Prince*, ch. XXVI, exhortation finale à la maison de Médicis.
-> « le prince, les grands et le peuple [...] pouvaient plus facilement se surveiller entre eux » — *Discours*, livre I, ch. II.
-> « toutes les lois que l’on fait au profit de la liberté naissent de leur désunion » — *Discours*, livre I, ch. IV.
-> « il est nécessaire que ce soit un seul homme qui leur imprime la forme » — *Discours*, livre I, ch. IX.
-> « la religion mise en honneur à Rome par Numa fut une des principales causes du bonheur de cette illustre cité » — *Discours*, livre I, ch. XI.
-> « un peuple est plus prudent, moins volage et d’un sens plus droit qu’un prince » — *Discours*, livre I, ch. LVIII.
+> « l’ignorance du véritable esprit de l’histoire » — *Discours sur la première décade de Tite-Live*, livre I, proémion (avant le chapitre Ier), **p. 125** (trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855). **Statut : collationné.**
+>
+> « pour connaître également les princes, il faut être peuple » — *Le Prince*, dédicace, **p. 6** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « il m’a paru qu’il valait mieux m’arrêter à la réalité des choses que de me livrer à de vaines spéculations » — *Le Prince*, ch. XV, **p. 66** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « si l’une doit manquer, il est plus sûr d’être craint que d’être aimé » — *Le Prince*, ch. XVII, **p. 71** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « Tout le monde voit ce que vous paraissez ; peu connaissent à fond ce que vous êtes » — *Le Prince*, ch. XVIII, **p. 76** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « la fortune dispose de la moitié de nos actions, mais qu’elle en laisse à peu près l’autre moitié en notre pouvoir » — *Le Prince*, ch. XXV, **p. 105** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « Que votre illustre maison prenne donc sur elle ce noble fardeau » — *Le Prince*, ch. XXVI, exhortation finale à la maison de Médicis, **p. 112** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « le prince, les grands et le peuple, gouvernant ensemble l’état, pouvaient plus facilement se surveiller entre eux » — *Discours*, livre I, ch. II, **p. 135** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « toutes les lois que l’on fait au profit de la liberté naissent de leur désunion » — *Discours*, livre I, ch. IV, **p. 139** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « il est nécessaire que ce soit un seul homme qui leur imprime la forme » — *Discours*, livre I, ch. IX, **p. 159** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « la religion mise en honneur à Rome par Numa fut une des principales causes du bonheur de cette illustre cité » — *Discours*, livre I, ch. XI, **p. 169** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
+>
+> « un peuple est plus prudent, moins volage et d’un sens plus droit qu’un prince » — *Discours*, livre I, ch. LVIII, **p. 285** (trad. Périès, éd. Louandre, Charpentier, 1855). **Statut : collationné.**
 
 ## Liens avec d’autres philosophes
 - **Continuité · [[C_Philosophes/Aristote|Aristote]]** → Machiavel reprend la réflexion sur les régimes et la vertu, mais déplace la finalité morale vers l'efficacité politique et la liberté concrète ; il n'est ni élève ni simple commentaire d'Aristote.
@@ -96,6 +107,15 @@ Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présente
 ## Concepts associés
 - **Raison d'État** → [[E_Concepts/Raison_dEtat/Raison_dEtat|Raison d'État]] : catégorie postérieure, utile pour lire les réceptions, mais expression absente de Machiavel.
 - **Souveraineté** → [[E_Concepts/Souverainete/Souverainete|Souveraineté]] : notion limitrophe ; Machiavel pense d'abord le *stato* comme patrimoine et pouvoir personnel.
+
+## Sources
+- **Source primaire collationnée** — [Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 — transcription Wikisource fr](https://fr.wikisource.org/wiki/%C5%92uvres_politiques_de_Machiavel_%28Louandre%29/Le_Prince/Texte) — six citations collationnées mot à mot (dédicace p. 6 ; ch. XV p. 66, XVII p. 71, XVIII p. 76, XXV p. 105, XXVI p. 112) ; dump versionné dans `.collation/`.
+- **Source primaire collationnée** — [Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, éd. Ch. Louandre, Charpentier, 1855, p. 123-292 — transcription Wikisource fr](https://fr.wikisource.org/wiki/%C5%92uvres_politiques_de_Machiavel_%28Louandre%29/Discours_sur_la_premi%C3%A8re_d%C3%A9cade_de_Tite-Live/Livre_1) — six citations collationnées mot à mot (proémion p. 125 ; ch. II p. 135, IV p. 139, IX p. 159, XI p. 169, LVIII p. 285).
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — « Niccolò Machiavelli »](https://plato.stanford.edu/entries/machiavelli/) — biographie (né le 3 mai 1469, mort le 21 juin 1527 ; seconde chancellerie 1498 ; prison et *strappado* au début de 1513), composition et publication posthume (*Le Prince* fin 1513-début 1514, 1532 ; *Discours* vers 1514-1519, 1531 ; *Art de la guerre* 1521 ; *Histoires florentines* commandées 1520, achevées 1525), doctrine (*verità effettuale*, *virtù*, *fortuna*, liberté républicaine, constitution mixte) et postérité (Skinner, Viroli, Pettit) ; révision substantielle du 6 décembre 2023.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — « Machiavelli, Niccolò »](https://iep.utm.edu/machiave/) — chronologie croisée (secrétaire des Dix, milice 1505-1506, Prato à l’été 1512, révocation le 7 novembre 1512, *Mandragola* vers 1518, mort le 21 juin 1527) et état des interprétations (cinq camps herméneutiques).
+- **Encyclopédie** — [Treccani, *Enciclopedia Italiana* — « Machiavelli, Niccolò » (F. Chabod)](https://www.treccani.it/enciclopedia/niccolo-machiavelli_(Enciclopedia-Italiana)/) — biographie détaillée : entrée à la seconde chancellerie en juin 1498, milice et Prato (29 août 1512), destitution des 7 et 10 novembre 1512, emprisonnement et torture de février 1513, titre *De Principatibus* donné dans la lettre à Vettori du 10 décembre 1513, *Discours* achevés avant 1519.
+- **Autorité** — [Wikidata — Niccolò Machiavelli (Q1399)](https://www.wikidata.org/wiki/Q1399) — naissance le 3 mai 1469 ; décès au 21 juin 1527 comme au 22 juin 1527 (les deux dates y sont portées).
+- **Édition imprimée numérisée** — [Nicolas Machiavel, *Œuvres politiques de Machiavel*, trad. Périès, *Le Prince* et *Les décades de Tite-Live*, Paris, Charpentier, 1851 — Internet Archive](https://archive.org/details/oeuvrespolitiqu01louagoog) — numérisation d’une édition Charpentier de la traduction Périès, témoin imprimé de la même maison que l’édition 1855 transcrite sur Wikisource.
 
 ## Notes critiques
 - « La fin justifie les moyens » n'est pas une citation du *Prince*. La formulation exacte de Machiavel est conditionnelle et liée à la conservation du pouvoir (*Prince*, XV).
@@ -122,6 +142,4 @@ Les *Discours*, dédiés à Zanobi Buondelmonti et Cosimo Rucellai, se présente
 ---
 *Créée le : 2026-09-06*
 *Enrichie le : 2026-09-23 (creusement : biographie, carrière, cinq œuvres, treize idées clés, rhétorique, postérité et corrections factuelles)*
-*Fact-check : 2026-09-23 — dates de vie, carrière, composition/publication et contextualisation recoupées avec SEP, IEP et Britannica ; citations vérifiées dans les textes français de Jean-Vincent Périès (édition Ch. Louandre, 1855) et recoupées avec les traductions anglaises de Project Gutenberg. Restent signalées les datations encore discutées de la mise en forme du *Prince* et de *La Mandragola*.*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
-*Fact-check : 2026-10-31 (spot-check après l'audit de fusion) — les 12 citations sont collationnées mot à mot dans la traduction Périès (éd. Ch. Louandre, 1855), texte des *Œuvres politiques de Machiavel* sur Wikisource : *Le Prince* (dédicace, ch. XV, XVII, XVIII, XXV, XXVI) et *Discours*, livre I (préface, ch. II, IV, IX, XI, LVIII). Aucune correction.*
+*Fact-check : 2026-12-29 — vérifié : dates de vie (3 mai 1469 – 21/22 juin 1527 ; Wikidata, SEP, IEP, Treccani) ; carrière (seconde chancellerie juin 1498, secrétariat des Dix, légations 1500-1508, milice 1505-1506, Prato le 29 août 1512, destitution des 7 et 10 novembre 1512, emprisonnement et *strappado* de février 1513 ; SEP, IEP, Treccani) ; composition et publication posthume des cinq œuvres (*Le Prince* fin 1513-début 1514, 1532, titre *De Principatibus* dans la lettre à Vettori du 10 décembre 1513 ; *Discours* vers 1514-1519, 1531 ; *Art de la guerre* 1521 — l’IEP porte 1520, divergence signalée ; *Histoires florentines* commandées 1520, achevées 1525, publiées 1532 ; *Mandragola* vers 1518 ; SEP, IEP, Treccani) ; réception du XVIe siècle (Pole, *Apologia ad Carolum Quintum* écrite en 1539, *Le Prince* « écrit au doigt du diable » ; Index de 1559 ; Gentillet 1576 ; Botero 1589) recoupée en sources secondaires ; les douze citations sont collationnées mot à mot sur la traduction Périès (éd. Ch. Louandre, Charpentier, 1855) transcrite sur Wikisource fr, avec chapitre et page imprimée ; dumps versionnés dans `.collation/` et déclarés dans `.collation/SOURCES.json`. Reste à vérifier : la divergence IEP/SEP sur l’année de publication de l’*Art de la guerre* (1520 ou 1521) ; les deux jours possibles du décès (21 ou 22 juin 1527) ; les datations encore discutées de la mise en forme du *Prince* et de *La Mandragola* ; l’Index de 1559, Gentillet 1576 et Botero 1589 ne sont pas recollationnés sur leur texte propre ; Britannica et Gallica, bloqués (403) depuis cette machine, n’ont pas pu être consultés.*

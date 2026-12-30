@@ -8,10 +8,22 @@
     "pour chaque fiche déclarée ici (porte 8)."
   ],
   "fiches": {
+    "C_Philosophes/Fichte.md": [
+      ".collation/fichte_kroeger_sor_book1.txt",
+      ".collation/fichte_kroeger_sor_intro.txt",
+      ".collation/fichte_smith_vocation_part3.txt",
+      ".collation/fichte_jones_turnbull_seventh.txt"
+    ],
     "C_Philosophes/Fiodor_Dostoievski.md": [
       ".collation/karamazov_mongault_t1_II-06.txt",
       ".collation/karamazov_mongault_t1_V-04.txt",
       ".collation/karamazov_mongault_t1_V-05.txt"
+    ],
+    "C_Philosophes/Charles_Baudelaire.md": [
+      ".collation/baudelaire_fdm1861_correspondances.txt",
+      ".collation/baudelaire_peintre_moderne_IV.txt",
+      ".collation/baudelaire_expo_1855.txt",
+      ".collation/baudelaire_ebauche_epilogue.txt"
     ],
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
@@ -189,6 +201,31 @@
       ".collation/tolstoi_bienstock_ak_I-01.txt",
       ".collation/tolstoi_bienstock_gp_XIV-18.txt",
       ".collation/tolstoi_zoria_confession_IV.txt"
+    ],
+    "C_Philosophes/Taine.md": [
+      ".collation/taine_origines_t1_preface.txt",
+      ".collation/taine_origines_t1_L1C4.txt",
+      ".collation/taine_hlla_t1_introduction_gutenberg.txt",
+      ".collation/taine_philosophie_art_1865_ia.txt",
+      ".collation/taine_intelligence_preface_ia.txt",
+      ".collation/taine_clemenceau_bloc_1891.txt"
+    ],
+    "C_Philosophes/Marc_Aurele.md": [
+      ".collation/aurele_barthelemy_pmm_Livre-II.txt"
+    ],
+    "C_Philosophes/Noam_Chomsky.md": [
+      ".collation/chomsky_syntactic_structures_1957_p15.txt",
+      ".collation/chomsky_skinner_review_1959.txt",
+      ".collation/chomsky_responsibility_intellectuals_1967.txt",
+      ".collation/chomsky_notes_on_anarchism_1970.txt",
+      ".collation/chomsky_foucault_debate_1971.txt",
+      ".collation/chomsky_faurisson_preface_1980.txt",
+      ".collation/chomsky_mainstream_media_1997.txt",
+      ".collation/iep_chomsky.txt"
+    ],
+    "C_Philosophes/Machiavel.md": [
+      ".collation/machiavel_peries_louandre1855_prince.txt",
+      ".collation/machiavel_peries_louandre1855_discours_livre1.txt"
     ]
   },
   "editions": {
@@ -268,6 +305,23 @@
     ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)",
     ".collation/proudhon_qcp_1849_ch1.txt": "Pierre-Joseph Proudhon, Qu'est-ce que la propriété ?, Garnier Frères, Paris, 1849 (éd. originale 1840), ch. I, p. 1-28 (Wikisource fr, transcription du fac-similé ; p. 1-2 : « Pourquoi donc à cette autre demande, Qu'est-ce que la propriété ? ne puis-je répondre de même, C'est le vol » ; p. 2 : « La propriété, c'est le vol ! Voici le tocsin de 93 ! »)",
     ".collation/proudhon_qcp_1849_ch5.txt": "Pierre-Joseph Proudhon, Qu'est-ce que la propriété ?, Garnier Frères, Paris, 1849 (éd. originale 1840), ch. V, p. 194-260 (Wikisource fr, transcription du fac-similé ; p. 251 : « le gouvernement de l'homme par l'homme, sous quelque nom qu'il se déguise, est oppression »)",
-    ".collation/proudhon_solution_1848.txt": "Pierre-Joseph Proudhon, Solution du problème social, Pilhes, Paris, 1848 (publié par livraisons hebdomadaires), ch. II « La Démocratie », p. T-119 (Wikisource fr, transcription du fac-similé ; p. 119 : « la liberté non pas fille de l'ordre, mais mère de l'ordre »)"
+    ".collation/proudhon_solution_1848.txt": "Pierre-Joseph Proudhon, Solution du problème social, Pilhes, Paris, 1848 (publié par livraisons hebdomadaires), ch. II « La Démocratie », p. T-119 (Wikisource fr, transcription du fac-similé ; p. 119 : « la liberté non pas fille de l'ordre, mais mère de l'ordre »)",
+    ".collation/taine_origines_t1_preface.txt": "Taine, Les Origines de la France contemporaine, t. I, préface (éd. Defbrosenne/Hachette transcrite sur fr.wikisource)",
+    ".collation/taine_origines_t1_L1C4.txt": "Taine, Les Origines de la France contemporaine, t. I, L'Ancien Régime, livre I ch. IV (fr.wikisource)",
+    ".collation/taine_hlla_t1_introduction_gutenberg.txt": "Taine, Histoire de la littérature anglaise, t. I, introduction § I-V (transcription Projet Gutenberg #39328 d'après scan BnF/Gallica)",
+    ".collation/taine_philosophie_art_1865_ia.txt": "Taine, Philosophie de l'art, leçons professées à l'École des beaux-arts, éd. 1865 (scan Internet Archive philosophiedelar00tain_0), pp. 17-18 et 70-71",
+    ".collation/taine_intelligence_preface_ia.txt": "Taine, De l'intelligence, t. I, préface (éd. Hachette, scan Internet Archive delintelligence01tain)",
+    ".collation/taine_clemenceau_bloc_1891.txt": "Clemenceau, discours à la Chambre des députés du 29 janvier 1891 (« La Révolution est un bloc », transcription palimpsestes.fr)",
+    ".collation/aurele_barthelemy_pmm_Livre-II.txt": "Marc Aurèle, Pensées pour moi-même, trad. Jules Barthélemy-Saint-Hilaire, Paris, Germer-Baillière, 1876, livre II, p. 25-49 (Wikisource fr, transcription du fac-similé ; p. 26 : « […] bien rencontrer aujourd'hui un fâcheux, un ingrat, un insolent, un fripon, un traître […] » ; p. 30, 32, 44 et 47 : les trois autres citations collationnées)",
+    ".collation/chomsky_syntactic_structures_1957_p15.txt": "Noam Chomsky, Syntactic Structures, La Haye, Mouton, 1957 — réimpression « A Mouton Classic » (Mouton de Gruyter, ISBN 3-11-017279-8) conservant la pagination originale ; Internet Archive NoamChomskySyntcaticStructures (CC PD-M) ; page 15 transcrite depuis l'OCR du scan, folio relu sur la numérisation ; section 2.3 « The Independence of Grammar »",
+    ".collation/chomsky_skinner_review_1959.txt": "Noam Chomsky, « A Review of B. F. Skinner's Verbal Behavior », Language 35/1 (1959) 26-58 — texte intégral publié par l'auteur sur chomsky.info (https://chomsky.info/1967____/) ; pas de pagination dans cette édition numérique",
+    ".collation/chomsky_responsibility_intellectuals_1967.txt": "Noam Chomsky, « The Responsibility of Intellectuals », The New York Review of Books, 23 février 1967 — texte publié par l'auteur sur chomsky.info (https://chomsky.info/19670223/) ; pas de pagination",
+    ".collation/chomsky_notes_on_anarchism_1970.txt": "Noam Chomsky, « Notes on Anarchism », 1970 — préface à Daniel Guérin, Anarchism: From Theory to Practice (version légèrement différente du NYRB du 21 mai 1970) — texte publié par l'auteur sur chomsky.info (https://chomsky.info/notes-on-anarchism/) ; pas de pagination",
+    ".collation/chomsky_foucault_debate_1971.txt": "Débat « Human Nature: Justice versus Power », Noam Chomsky / Michel Foucault, université de technologie d'Eindhoven, 22 octobre 1971 — transcription publiée par l'auteur sur chomsky.info (https://chomsky.info/1971xxxx/) ; pas de pagination",
+    ".collation/chomsky_faurisson_preface_1980.txt": "Noam Chomsky, « Some Elementary Comments on The Rights of Freedom of Expression », préface à Robert Faurisson, Mémoire en défense, 11 octobre 1980 — texte publié par l'auteur sur chomsky.info (https://chomsky.info/19801011/) ; pas de pagination",
+    ".collation/chomsky_mainstream_media_1997.txt": "Noam Chomsky, « What Makes Mainstream Media Mainstream », The Progressive, 1997 — texte publié par l'auteur sur chomsky.info (https://chomsky.info/199710__/) ; pas de pagination",
+    ".collation/iep_chomsky.txt": "« Noam Chomsky », Internet Encyclopedia of Philosophy (https://iep.utm.edu/chomsky/) — notice encyclopédique de seconde main, consultée le 2026-12-30 ; pas de pagination",
+    ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
+    ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)"
   }
 }
