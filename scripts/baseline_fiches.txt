@@ -87,6 +87,7 @@ C_Philosophes/Hume.md
 C_Philosophes/Husserl.md
 C_Philosophes/Isaac_Newton.md
 C_Philosophes/Jack_Kerouac.md
+C_Philosophes/Jean-Francois_Lyotard.md
 C_Philosophes/Jean_Baudrillard.md
 C_Philosophes/Jean_Bodin.md
 C_Philosophes/Jean_Moreas.md
