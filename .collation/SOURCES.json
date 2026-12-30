@@ -8,6 +8,12 @@
     "pour chaque fiche déclarée ici (porte 8)."
   ],
   "fiches": {
+    "C_Philosophes/Fichte.md": [
+      ".collation/fichte_kroeger_sor_book1.txt",
+      ".collation/fichte_kroeger_sor_intro.txt",
+      ".collation/fichte_smith_vocation_part3.txt",
+      ".collation/fichte_jones_turnbull_seventh.txt"
+    ],
     "C_Philosophes/Fiodor_Dostoievski.md": [
       ".collation/karamazov_mongault_t1_II-06.txt",
       ".collation/karamazov_mongault_t1_V-04.txt",
