@@ -1,0 +1,49 @@
+# source : https://archive.org/details/NoamChomskySyntcaticStructures (fichier « Noam Chomsky - Syntcatic structures_djvu.txt »)
+# édition ouverte : Noam Chomsky, Syntactic Structures, réimpression « A Mouton Classic » (Mouton de Gruyter,
+# ISBN 3-11-017279-8) du texte de 1957 (La Haye, Mouton) ; pagination originale conservée ; licence CC PD-M.
+# extraction OCR page par page ; le folio imprimé 15 a été relu sur la numérisation (marqueurs de page 14/15/16/17).
+# Corps de la page 15 tel qu'entre les folios 15 et 16 ; section 2.3 (« The Independence of Grammar »).
+@@PAGE 15@@
+
+give a complete answer to this question here (cf. §§ 6.7), but I would 
+like to point out that several answers that immediately suggest 
+themselves could not he correct. First, it is obvious that the set of 
+grammatical sentences cannot be identified with any particular 
+corpus of utterances obtained by the linguist in his field work. Any 
+grammar of a language will project the finite and somewhat acci- 
+dental corpus of observed utterances to a set (presumably infinite) 
+of grammatical utterances. In this respect, a grammar mirrors the 
+behavior of the speaker w ho. on the basis of a finite and accidental 
+experience with language, can produce or understand an indefinite 
+number of new sentences. Indeed, any explication of the notion 
+"grammatical in L" (i.e , any characterization of "grammatical in 
+L" in terms of "observed utterance of L") can be thought of as offer- 
+ing an explanation for this fundamental aspect of linguistic behavior. 
+
+2.3 Second, the notion "grammatical" cannot be identified with 
+"meaningful" or "significant" in any semantic sense. Sentences ( 1) 
+and (2) arc equally nonsensical, but any speaker of English will 
+recognize that only the former is grammatical. 
+
+(1) Colorless green ideas sleep furiously. 
+
+(2) Furiously sleep ideas green colorless. 
+
+Similarly, there is no semantic reason to prefer (3) to (5) or (4) 
+to (6V but only (3) and (4) are grammatical sentences of English. 
+
+(3) ha\e you a book on modern music? 
+
+(4) the book seems interesting. 
+
+i>) read you a book on modern music? 
+(6) the child seems sleeping. 
+
+Such examples suggest that any search for a seinantieally based 
+definition of "gramma ticalness" will be futile. We shall see, in fact, 
+in § 7, that there arc deep structural reasons for distinguishing (3) 
+and (4) from (5) and (6). but before we are able to find an explana- 
+tion for such facts as these we shall have to carry the theory of 
+syntactic structure a good deal beyond its familiar limits. 
+
+2.4 Third, the notion "grammatical in English" cannot be identi-
