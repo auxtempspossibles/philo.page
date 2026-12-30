@@ -1,7 +1,8 @@
 # Guillaume d'Ockham
 
 ## Biographie
-- **Naissance :** vers la fin de 1287 ou le début de 1288 (SEP), à Ockham (Surrey, Angleterre) ; l'IEP en déduit 1280-1285 d'un registre d'ordination en 1306 — divergence de notices signalée
+- **Naissance :** ~1287, Ockham (Surrey, Angleterre)
+- **Naissance (précision) :** fin 1287 ou début 1288 selon la SEP ; l'IEP en déduit 1280-1285 d'un registre d'ordination en 1306 — divergence de notices signalée
 - **Décès :** dans la nuit du 9 au 10 avril 1347, Munich (Saint-Empire romain germanique) ; l'IEP situe sa mort entre 1347 et 1349 — divergence signalée
 - **Contexte historique :** Moyen Âge tardif, crise de la scolastique, conflits entre papauté et ordres mendiants, peste noire (1347), déclin de l'influence de l'Université de Paris
 - **Formation / Parcours :** Entré jeune dans l'ordre des Franciscains (entre sept et treize ans, selon la SEP). Le lieu de sa formation théologique est incertain (London Greyfriars ou Oxford) ; il est à Oxford au moins dès 1318-1319 et entame en 1317 le cycle biennal de leçons sur les *Sentences* de Pierre Lombard ; il ne termine pas la maîtrise en théologie, d'où son surnom de *Venerabilis Inceptor* (« vénérable débutant »). En mai 1324, il est convoqué à Avignon pour répondre de chefs d'hérésie ; ses thèses ne seront jamais officiellement condamnées. Dans la crise de la pauvreté franciscaine opposant Michel de Césène au pape Jean XXII, il en vient à juger ce dernier hérétique et avoir perdu le papauté ; dans la nuit du 26 mai 1328, il fuit Avignon avec Michel de Césène et se met sous la protection de l'empereur Louis de Bavière (il est excommunié le 6 juin 1328). Il s'installe vers 1329 à Munich, où il reste jusqu'à sa mort, livré exclusivement aux écrits politiques.
