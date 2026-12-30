@@ -2,96 +2,87 @@
 
 ## Biographie
 - **Naissance :** 15 janvier 1809, Besançon (Doubs, France)
-- **Décès :** 19 janvier 1865, Paris
-- **Contexte historique :** France de la Monarchie de Juillet (1830–1848), de la Seconde République (1848–1852), du Second Empire (1852–1870). La France des révolutions industrielles et des révolutions politiques. Proudhon est l'un des **pères** du socialisme français.
-- **Formation / Parcours :** Issu d'une famille modeste (paysans, tonneliers, hôteliers). Apprenti typographe à Besançon. Reçu au concours d'**admission** à l'École polytechnique de Paris (1829) — il échoue (classé en queue de promotion). S'installe à Paris. Fréquente Marx (1844), Bakounine. Publie *Qu'est-ce que la propriété ?* (1840) — best-seller, scandale. Emprisonné pour ses écrits (1848–1849). Élu député (1848). Tentative de révolution (1849), nouvelle prison (1852, à Sainte-Pélagie, sous le Second Empire). Mort à Paris en 1865.
+- **Décès :** 19 janvier 1865, Passy, aujourd'hui Paris
+- **Contexte historique :** France de la Monarchie de Juillet (1830-1848), de la Seconde République (1848-1852) et du Second Empire (1852-1870) ; révolution industrielle et question sociale ; révolution de 1848 et journées de juin ; coup d'État du 2 décembre 1851.
+- **Formation / Parcours :** fils d'un tonnelier et d'une cuisinière, d'un milieu paysan ; boursier du collège royal de Besançon, études interrompues en 1826 ; ouvrier typographe puis correcteur à l'imprimerie Gauthier de Besançon (1828), où il corrige les épreuves du *Nouveau monde industriel et sociétaire* de Fourier ; tour de France des compagnons (1831-1833) ; imprimerie propre à Besançon (1836, échec) ; *Essai de grammaire générale* (1837) ; baccalauréat et pension Suard de l'Académie de Besançon (1838), études à Paris en autodidacte ; mémoire couronné d'une mention honorable sur la célébration du dimanche (1839) ; *Qu'est-ce que la propriété ?* (1840), scandale ; les deux autres mémoires sur la propriété (1841-1842), le troisième saisi, l'auteur acquitté à Besançon ; batelier sur le Rhône puis études d'économie politique (1843-1846) ; *Système des contradictions économiques* (1846), à quoi Marx répond par la *Misère de la philosophie* (1847) ; fondation de *Le Représentant du peuple* (14 octobre 1847) ; battu aux élections de l'Assemblée constituante (avril 1848), élu député de la Seine le 4 juin 1848, avec Victor Hugo et Louis-Napoléon Bonaparte ; l'un des trente députés à voter contre la Constitution du 4 novembre 1848 ; pendant les journées de juin 1848, il prend fait et cause pour les insurgés ; condamné le 28 mars 1849 à trois ans de prison et 3 000 francs d'amende ; incarcéré (Conciergerie, Sainte-Pélagie, puis la forteresse de Doullens) jusqu'au 4 juin 1852, où il écrit les *Confessions d'un révolutionnaire* (1849) ; *La Révolution sociale démontrée par le coup d'État du 2 décembre* (1852) ; *De la justice dans la Révolution et dans l'Église* (1858) saisi dès sa parution, l'auteur condamné de nouveau (2 juin 1858 : trois ans et 4 000 francs), sa condamnation confirmée en appel le 25 janvier 1859, d'où un exil à Bruxelles ; grâce personnelle le 12 décembre 1860 ; retour en France en septembre 1862 ; *Du principe fédératif* (1863) ; testament politique inachevé, *De la capacité politique des classes ouvrières* (1864), publié à titre posthume ; mort en janvier 1865.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Qu'est-ce que la propriété ?* | 1840 | La « propriété, c'est le vol » |
-| *Avertissement aux propriétaires* | 1842 | Suite — la propriété critiquée |
-| *Système des contradictions économiques, ou Philosophie de la misère* | 1846 | Marx lui répond par *Misère de la philosophie* |
-| *Solution du problème social* | 1848 | Programme mutuelliste |
-| *Les Confessions d'un révolutionnaire* | 1849 | Mémoires et réflexions |
-| *De la justice dans la Révolution et dans l'Église* | 1858 | L'œuvre de la maturité ; la justice comme principe |
-| *Du principe fédératif* | 1863 | Politique mutuelliste et fédéraliste |
-| *De la capacité politique des classes ouvrières* | posth. 1865 | Le peuple peut se gouverner |
-| *Théorie de la propriété* | posth. | Le programme de la propriété
+| *Qu'est-ce que la propriété ?* | 1840 | Premier des trois mémoires sur la propriété (1840-1842) ; « la propriété, c'est le vol » ; distinction de la propriété et de la possession |
+| *Avertissement aux propriétaires* | 1842 | Réponse au fouriériste Victor Considérant ; saisi, l'auteur acquitté |
+| *De la création de l'ordre dans l'humanité* | 1843 | La méthode des séries : les révolutions religieuse, philosophique, politique, puis économique |
+| *Système des contradictions économiques, ou Philosophie de la misère* | 1846 | Les catégories économiques en contradiction ; Marx répond par la *Misère de la philosophie* (1847) |
+| *Solution du problème social* | 1848 | Mutuellisme, banque d'échange, crédit gratuit ; « la liberté non pas fille de l'ordre, mais mère de l'ordre » |
+| *Les Confessions d'un révolutionnaire* | 1849 | Écrits en prison ; histoire de la révolution de Février |
+| *Idée générale de la révolution au XIXe siècle* | 1851 | « Il sera plus aisé de concevoir la société sans le gouvernement que la société avec le gouvernement » |
+| *La Révolution sociale démontrée par le coup d'État du 2 décembre* | 1852 | Le coup d'État lu comme le prolongement de la révolution sociale |
+| *De la justice dans la Révolution et dans l'Église* | 1858 | Grand ouvrage sur la justice ; saisi, l'auteur condamné ; exil |
+| *Théorie de l'impôt* | 1861 | L'impôt progressif au-delà du minimum vital |
+| *Du principe fédératif* | 1863 | La fédération des communes, des cantons et des peuples |
+| *De la capacité politique des classes ouvrières* | réd. 1864 ; publ. 1865 | Testament politique : associations ouvrières, mutualité, abstentionnisme |
+| *Théorie de la propriété* | réd. 1862 ; publ. 1866 | Critique de la propriété comme droit d'aubaine et de croissance |
 
 ## Idées clés
-1. **« La propriété, c'est le vol »** — Le slogan de Proudhon. La propriété (privée, absolue) est un **vol** : le propriétaire tire un revenu d'un capital sans rien lui donner, en spoliant les travailleurs. C'est l'un des **slogans** les plus célèbres de l'histoire de la pensée politique.
-2. **La distinction propriété-possession** — Proudhon **distingue** la **possession** (le fait d'user d'un bien, l'**usage** légitime) de la **propriété** (le droit absolu d'en user et d'en abuser, l'**abus**). La possession est légitime ; la propriété ne l'est pas.
-3. **Le mutuellisme** — Le mutuellisme est la doctrine économique de Proudhon : les échanges doivent se faire entre **producteurs associés**, sans capitalistes, sans État. Les **banques d'échange** (équivalent des SEL modernes) permettent l'échange direct.
-4. **L'anticollectivisme** — Proudhon refuse le **communisme** (qui abolit la propriété privée au profit de l'État). Il refuse aussi le **capitalisme** (qui concentre la propriété). Le mutuellisme est l'**entre-deux** : propriété abolie, mais possession maintenue.
-5. **Le fédéralisme** — Proudhon propose un **fédéralisme** politique : les communes s'associent en cantons, les cantons en nations, les nations en **fédération européenne**. C'est l'un des **ancêtres** du **fédéralisme** européen (Proudhon, plus tard, inspire la **gauche européenne** : Maurras non, plutôt **Spinelli**, **Rosselli**, **Kropotkine**).
-6. **La dialectique sérielle** — Proudhon propose une **dialectique nouvelle**, ni hégélienne (idéaliste) ni marxiste (matérialiste) : la dialectique **sérielle** ou **des contradictions** (les séries économiques s'opposent, se résolvent, se dépassent). Marx critiquera Proudhon dans *Misère de la philosophie* (1847) — c'est l'un des **textes** fondateurs de la rupture entre socialisme mutuelliste et socialisme scientifique.
-7. **La justice comme principe** — Dans *De la justice dans la Révolution et dans l'Église* (1858), Proudhon propose la **justice** comme principe supérieur : la justice n'est ni la **liberté** (libéralisme) ni l'**égalité** (communisme), mais un **équilibre** entre les deux. C'est l'**anti-État**, l'**anti-Église** : l'institution est jugée à sa capacité d'instaurer la justice.
-8. **L'autogestion ouvrière** — Proudhon propose que les **ouvriers** gèrent eux-mêmes leurs ateliers. C'est l'un des **ancêtres** de l'**autogestion** (Yougoslavie 1950–1970, mai 68, mouvements alternatifs).
+1. **« La propriété, c'est le vol »** — Dans *Qu'est-ce que la propriété ?* (1840), Proudhon ne lance pas un slogan mais mène une démonstration : la propriété entendue comme droit d'aubaine et de croissance — tirer un revenu du capital sans y travailler — est un vol. La formule fameuse apparaît au chapitre I, où Proudhon l'annonce comme la réponse possible à la question « Qu'est-ce que la propriété ? », avant de la revendiquer : « j'écris le préambule de notre future constitution ».
+2. **Propriété contre possession** — Il distingue la propriété absolue (*jus utendi et abutendi* du droit romain, article 544 du Code Napoléon : user et abuser) de la **possession**, l'usage effectif par le travailleur et le producteur ; la possession est légitime, la propriété ne l'est pas (*Qu'est-ce que la propriété ?*, ch. II ; développé dans la *Théorie de la propriété*, 1866).
+3. **Mutuellisme et crédit gratuit** — Les échanges doivent se faire entre producteurs associés, à l'équivalence, sans profit ni intérêt ; la banque d'échange et le crédit gratuit doivent supprimer progressivement le revenu du capital. Le projet est mis à l'épreuve avec la Banque du peuple (1849) ; voir *Solution du problème social* (1848).
+4. **Anarchie et fédéralisme** — L'État, comme Dieu, est « matière de foi » et non de savoir ; la société doit absorber l'État par la fédération des communes et des cantons (*Du principe fédératif*, 1863). La *Solution du problème social* (1848) annonce déjà « la République est une anarchie positive ». La Stanford Encyclopedia of Philosophy le présente comme l'un des premiers auteurs à affirmer explicitement l'anarchisme.
+5. **La dialectique des contradictions** — Les catégories économiques (valeur, division, mécanisme, salaire) sont antagonistes et se dépassent mutuellement ; cette dialectique « sérielle », ni hégélienne ni marxienne (voir [[E_Concepts/Dialectique/Dialectique|Dialectique]]), est au cœur de la polémique de 1847 avec Marx (*Misère de la philosophie*), laquelle répond au *Système des contradictions économiques* (1846) ; la rupture se joue dans la correspondance de 1846.
+6. **La justice comme principe immanent** — Dans *De la justice dans la Révolution et dans l'Église* (1858), la justice n'est ni divine ni contractuelle : elle est le rapport d'équilibre entre les droits, « la muse de la métaphysique ». Proudhon y critique l'impératif catégorique de Kant (« un fait d'expérience ») et fait de la justice le principe unique qui gouverne l'économie comme l'Église.
+7. **La capacité politique des classes ouvrières** — Dans son testament politique (publié en 1865), le prolétariat doit rompre avec le parlementarisme, « illusion », et se constituer en classe par les associations ouvrières, la mutualité et la réciprocité. La SEP (Economic Democracy) rappelle son exigence, dès 1840, de voir les chefs de l'industrie « chosen from the laborers by the laborers themselves » (choisis par les ouvriers, parmi les ouvriers).
+8. **Critique de la représentation** — Le suffrage universel pris individuellement est « une sorte d'atomisme » : le peuple ne veut pas collectivement par l'intermédiaire de ses députés. D'où la dénonciation de la « mystification » du suffrage (1848) et l'abstentionnisme recommandé en 1863.
 
 ## Courant / École philosophique
 - **Mutuellisme** (le fondateur)
-- **Anarchisme** (libertaire, socialiste ; l'un des **pères** avec Bakounine)
-- **Socialisme** (anti-étatique)
-- **Fédéralisme** (politique)
-- Courants associés : proudhonisme, mutuellisme, autogestion
+- **Anarchisme collectiviste / socialisme libertaire** (l'un des premiers à revendiquer le titre d'anarchiste)
+- **Socialisme français** (courant anti-étatique, avec Fourier et Saint-Simon)
+- **Fédéralisme** (doctrine politique)
 
 ## Influences
-- **À l'influence de :** Hegel (la dialectique, mais critiquée), Kant (la justice), Fourier (l'utopie), Saint-Simon (le socialisme industriel), la **Bible** (justice, fraternité), le **droit romain** (propriété, possession), la **philosophie grecque** (Aristote, la justice commutative)
-- **Il a influencé :** **Bakounine** (l'allié, le complice — l'anarchisme), **Tolstoï** (qui traduit Proudhon en russe et le lit avec passion), **Sorel** (le mythe, l'action directe), **Lénine** (qui l'a lu et le critique dans *L'État et la Révolution* et *Que faire ?*), **Rosa Luxemburg** (la critique de l'État, l'auto-émancipation), **Ernesto Guevara** (la lecture de Proudhon), **l'Internationale** (la rupture Marx-Proudhon, 1864–1872, est l'un des moments fondateurs du mouvement ouvrier), **l'anarchisme espagnol** (Proudhon est l'une des références), **l'**autogestion** française (les SCOP, les SEL, les AMAP, les mouvements alternatifs), **l'**économie sociale et solidaire** contemporaine, **l'Union européenne** (Spinelli, Rosselli, le fédéralisme européen), **Pierre-Joseph Proudhon** inspire la **gauche chrétienne** (l'option préférentielle pour les pauvres, l'encyclique *Rerum Novarum*, 1891, qui critique Proudhon)
+- **À l'influence de :** Fourier (il corrige ses épreuves ; du milieu fouriériste, il retient la critique du parasitisme), Saint-Simon (le socialisme industriel qu'il traverse et retourne contre la tutelle des gestionnaires), Hegel (la méthode des contradictions, reprise en clé « sérielle »), Adam Smith et l'économie politique classique (critiquée), la Bible et le droit romain (vocabulaire de la justice, de la propriété, de la possession), Kant (la morale pratique, reprise en critique dans *De la justice*).
+- **Il a influencé :** Bakounine (rencontré à Paris dans les années 1840 ; l'anarchisme collectiviste tire de lui la critique de l'État et de la propriété, dont Bakounine critique le mutuellisme comme réformisme), Marx (son adversaire de la *Misère de la philosophie* ; la correspondance de 1846), les proudhoniens de la Première Internationale (jusqu'à la rupture de La Haye, 1872), le mutuellisme et le mouvement coopératif (SEP, Economic Democracy), l'anarchisme (SEP, Anarchism), le fédéralisme (SEP, Federalism, qui cite *Du principe fédératif*).
+
+## Positions et débats
+- **Contre l'État et la révolution par décret** : aucune révolution ne peut réussir si elle n'est « juste », c'est-à-dire si elle ne se développe selon son principe sans violence ; d'où sa transformation pacifiste par le crédit et l'association, et sa critique des « secousses » louis-blanchistes et marxistes.
+- **Anti-féminisme** : dans *Le Peuple* du 12 avril 1849, il proteste contre la candidature de Jeanne Deroin à l'Assemblée nationale — « l'égalité politique des deux sexes […] est un des sophismes que repousse non point seulement la logique mais encore la conscience humaine » — et fait du ménage et de la famille « le sanctuaire de la femme ». L'article n'est pas signé et son autorité fait débat ; la recherche récente (citée par le Maitron, par exemple les travaux de Michèle Riot-Sarcey sur « sa conception de la femme ») documente cette position.
+- **L'illusion louis-napoléoniste (1851-1852)** : après le coup d'État, il publie *La Révolution sociale démontrée par le coup d'État*, où Louis-Napoléon apparaît comme l'héritier possible de la révolution sociale ; l'illusion se dissipe vite, et l'ouvrage restera l'un des épisodes les plus controversés de sa vie.
 
 ## Citations marquantes
-> « La propriété, c'est le vol. » — *Qu'est-ce que la propriété ?*
-> « L'homme qui sait se gouverner, c'est la cité ; l'homme qui ne sait pas se gouverner, c'est la cité. » — *De la justice dans la Révolution et dans l'Église*
-> « La liberté n'est pas la fille, mais la mère de l'ordre. » — *Solution du problème social*
-> « Le gouvernement de l'homme par l'homme, c'est la servitude. » — *De la justice*
-> « Cherchez en vous-même, voyez dans l'autre, reconnaissez la réciprocité, et vous aurez le droit. » — *De la justice*
-> « J'ai voulu, en écrivant ce livre, brûler et semer. » — *Confessions d'un révolutionnaire*
+> « Si j'avais à répondre à la question suivante : Qu'est-ce que l'esclavage ? et que d'un seul mot je répondisse, C'est l'assassinat, ma pensée serait d'abord comprise. … Pourquoi donc à cette autre demande, Qu'est-ce que la propriété ? ne puis-je répondre de même, C'est le vol, sans avoir la certitude de n'être pas entendu, bien que cette seconde proposition ne soit que la première transformée ? » — *Qu'est-ce que la propriété ?*, ch. I, **p. 1** (Garnier Frères, 1849, éd. de 1840). **Statut : collationné.**
+>
+> « La politique est la science de la liberté : le gouvernement de l'homme par l'homme, sous quelque nom qu'il se déguise, est oppression ; la plus haute perfection de la société se trouve dans l'union de l'ordre et de l'anarchie. » — *Qu'est-ce que la propriété ?*, ch. V (conclusion, proposition X), **p. 251** (Garnier Frères, 1849). **Statut : collationné.**
+>
+> « La République est une anarchie positive. … C'est la liberté délivrée de toutes ses entraves, la superstition, le préjugé, le sophisme, l'agiotage, l'autorité ; c'est la liberté réciproque, et non pas la liberté qui se limite ; la liberté non pas fille de l'ordre, mais mère de l'ordre. » — *Solution du problème social*, ch. II (« La Démocratie »), **p. 119** (Pilhes, 1848). **Statut : collationné.**
 
 ## Liens avec d'autres philosophes
-- **Opposition · [[C_Philosophes/Hegel|Hegel]]** → la dialectique, mais Proudhon refuse l'idéalisme
-- **Continuité · [[C_Philosophes/Charles_Fourier|Fourier]]** → l'utopie socialiste
-- **Continuité · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel
-- **Continuité · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → la critique du parasitisme et du pouvoir des oisifs, que Proudhon radicalise contre toute organisation industrielle de la société.
-- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → l'adversaire (la *Misère de la philosophie*, 1847)
-- **Continuité · [[C_Philosophes/Mikhail_Bakunin|Bakounine]]** → l'allié (l'anarchisme)
-- **Influence · [[C_Philosophes/Kant|Kant]]** → la justice
-- **Opposition · Lénine** → *L'État et la Révolution* (1917) critique Proudhon
-- **Influence · Sorel** → l'action directe
-- **Continuité · Tolstoï** → traducteur et lecteur
-- **Continuité · Ernesto Guevara** → lecteur
-- **Influence · Pierre-Joseph Proudhon** → inspire la **gauche chrétienne**
-- **Opposition · Léon XIII** → *Rerum Novarum* (1891) répond indirectement à Proudhon
-- **Influence · Spinelli, Rosselli** → le fédéralisme européen
-- **Continuité · Hannah Arendt** → la critique de la domination
-- **Continuité · Pierre Rosanvallon** → la critique du capitalisme et de l'État
-- **Influence · André Gorz** (Michael Löwy) → l'**autogestion**, l'**autonomie**
-
-- **Dialectique** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
-- **Philosophie_Politique** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie_Politique]].
+- **Opposition · [[C_Philosophes/Karl_Marx|Marx]]** → la polémique de 1846-1847 : la *Misère de la philosophie* répond au *Système des contradictions économiques* ; la correspondance de 1846 marque la rupture entre socialisme mutuelliste et socialisme « scientifique ».
+- **Filiation · [[C_Philosophes/Mikhail_Bakunin|Bakounine]]** → rencontré à Paris dans les années 1840 ; Bakounine reprend de lui la critique de l'État et de la propriété, et transforme le mutuellisme en anarchisme collectiviste, dont il critique le réformisme.
+- **Continuité · [[C_Philosophes/Charles_Fourier|Fourier]]** → Proudhon a corrigé ses épreuves et retient du fouriérisme la critique du parasitisme, en rejetant le phalanstère et la hiérarchie des industries.
+- **Continuité · [[C_Philosophes/Saint_Simon|Saint-Simon]]** → le socialisme industriel traversé et retourné contre la tutelle d'État (Proudhon invoque Saint-Simon).
+- **Influence · [[C_Philosophes/Hegel|Hegel]]** → la méthode des contradictions est reprise en clé « sérielle », ni idéaliste ni matérialiste (voir [[E_Concepts/Dialectique/Dialectique|Dialectique]]).
+- **Influence · [[C_Philosophes/Kant|Kant]]** → la morale pratique et l'idée du droit ; Proudhon critique l'impératif catégorique (« un fait d'expérience ») et fait de la justice le principe unique (*De la justice*, 1858).
+- **Continuité · [[D_Oeuvres/Nouveau_Christianisme/Nouveau_Christianisme|Nouveau Christianisme]]** (1825) → la critique du parasitisme des oisifs, reprise et radicalisée par Proudhon contre toute hiérarchie industrielle.
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
-- **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Matérialisme et socialisme]].
-## Notes personnelles
-Proudhon est **l'un des pères** de l'**anarchisme** et du **socialisme libertaire**. Sa formule « **la propriété, c'est le vol** » est l'un des **slogans** les plus célèbres de l'histoire de la pensée. Elle a été reprise, commentée, détournée par tout le XXe siècle (de Bakounine à Karl Marx, de Lénine à Keynes, de Macron à Trump).
+- **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]].
+- **Courant** → [[05_XIXe_Siecle/Marxisme/Marxisme|Le matérialisme et le socialisme]].
+- **Concepts** → [[E_Concepts/Dialectique/Dialectique|Dialectique]].
 
-La **rupture Proudhon–Marx** (1844–1872) est l'un des **épisodes** majeurs de l'histoire de la gauche. Marx reproche à Proudhon :
-- d'être **idéaliste** (au lieu de matérialiste) ;
-- de nier la **lutte des classes** ;
-- de vouloir conserver la **petite propriété** (au lieu d'instaurer la propriété collective).
-
-Proudhon reproche à Marx :
-- d'être **autoritaire** (l'État communiste) ;
-- de **centraliser** (l'État centralisé) ;
-- de **concentrer** les moyens de production (l'État capitaliste au lieu du capitaliste).
-
-Cette opposition structure toute l'**histoire** de la gauche : **mutuellisme vs. communisme**, **fédéralisme vs. centralisme**, **libertaire vs. autoritaire**. Les **gauchistes** (anarchistes, libertaires) se réclament de Proudhon ; les **marxistes-léninistes** se réclament de Marx. C'est l'**une des grandes querelles** de l'histoire des idées.
-
-*De la justice dans la Révolution et dans l'Église* (1858) est l'un des **grands textes** de l'**anarchisme chrétien**. Proudhon y propose la **justice** comme principe. Le livre a déclenché la colère de l'Église catholique (il est condamné par Pie IX), mais aussi des **libéraux** (qui défendent la propriété). C'est l'un des **textes** les plus radicaux du XIXe siècle.
-
-Proudhon est **anti-féministe** (ce qui est l'un de ses angles morts les plus critiqués) : il défend l'idée que la femme est « la servante » ou « la supérieure » de l'homme, mais dans tous les cas elle n'a pas vocation à la vie publique. Cette thèse a fait l'objet de **critiques** de la part de **Flora Tristan**, de **J.S. Mill**, de **Mikhail Bakounine** (qui le corrige), et de la **seconde vague** du féminisme (Simone de Beauvoir, les féministes marxistes).
-
-Proudhon est l'un des **pères** de l'**autogestion** et de l'**économie sociale et solidaire** (ESS). Les SCOP (Sociétés coopératives et participatives), les SCIC (Sociétés coopératives d'intérêt collectif), les AMAP, les SEL sont des **héritiers directs** de Proudhon. C'est l'un des **filons** les plus féconds de l'**anarchisme** en France aujourd'hui.
+## Sources
+- **Source primaire collationnée** — [Pierre-Joseph Proudhon, *Qu'est-ce que la propriété ?*, Garnier Frères, 1849 (éd. originale 1840), ch. I](https://fr.wikisource.org/wiki/Qu%E2%80%99est_ce_que_la_propri%C3%A9t%C3%A9_%3F/Chapitre_1) — p. 1 collationnée (dump `.collation/proudhon_qcp_1849_ch1.txt`).
+- **Source primaire collationnée** — [Pierre-Joseph Proudhon, *Qu'est-ce que la propriété ?*, Garnier Frères, 1849, ch. V](https://fr.wikisource.org/wiki/Qu%E2%80%99est_ce_que_la_propri%C3%A9t%C3%A9_%3F/Chapitre_5) — p. 251 collationnée (dump `.collation/proudhon_qcp_1849_ch5.txt`).
+- **Source primaire collationnée** — [Pierre-Joseph Proudhon, *Solution du problème social*, Pilhes, 1848, ch. II « La Démocratie »](https://fr.wikisource.org/wiki/Solution_du_probl%C3%A8me_social/Texte_entier) — p. 119 collationnée (dump `.collation/proudhon_solution_1848.txt`).
+- **Source primaire** — [Pierre-Joseph Proudhon, *Système des contradictions économiques ou Philosophie de la misère*, Garnier, 1850 (éd. originale 1846)](https://fr.wikisource.org/wiki/Syst%C3%A8me_des_contradictions_%C3%A9conomiques_ou_Philosophie_de_la_mis%C3%A8re) — texte consulté ; la réponse de Marx : *Misère de la philosophie* (1847).
+- **Source primaire** — [Pierre-Joseph Proudhon, *De la justice dans la Révolution et dans l'Église*, Garnier Frères, 1858](https://fr.wikisource.org/wiki/De_la_justice_dans_la_R%C3%A9volution_et_dans_l%E2%80%99%C3%89glise) — texte consulté (critique de Kant ; justice immanente).
+- **Source primaire** — [Pierre-Joseph Proudhon, *Les Confessions d'un révolutionnaire*, éd. originale 1849 (exemplaire BnF, Internet Archive)](https://archive.org/details/ldpd_6417597_000) — fac-similé consulté.
+- **Source primaire** — [Karl Marx et Pierre-Joseph Proudhon, *Correspondance entre Karl Marx et Pierre-Joseph Proudhon* (1846), éd. Groupe Fresnes-Antony de la Fédération anarchiste, 1983](https://fr.wikisource.org/wiki/Correspondance_entre_Karl_Marx_et_Pierre-Joseph_Proudhon) — la rupture de 1846.
+- **Encyclopédie** — [Andrew Fiala, « Anarchism », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/anarchism/) — Proudhon, l'un des premiers à affirmer explicitement l'anarchisme ; la SEP y cite la formule de Proudhon dans la traduction de B. R. Tucker de sa bibliographie : « The government of man by man (under whatever name it be disguised) is oppression. Society finds its highest perfection in the union of order with anarchy. » (Proudhon 1840 [1876: 286]).
+- **Encyclopédie** — [Andreas Føllesdal, « Federalism », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/federalism/) — *Du principe fédératif* (1863) dans l'histoire du fédéralisme.
+- **Encyclopédie** — [Lisa Herzog, « Economic Democracy », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/economic-democracy/) — les chefs de l'industrie « chosen from the laborers by the laborers themselves » (Proudhon 1840, §6).
+- **Étude** — [Richard Vernon, « Proudhon, Pierre-Joseph (1809–65) », *Routledge Encyclopedia of Philosophy*, 1998](https://doi.org/10.4324/9780415249126-DC060-1) — premier à revendiquer le titre d'« anarchiste » ; socialisme libertaire ; fédéralisme des derniers écrits.
+- **Dictionnaire** — [Maitron, *Dictionnaire des anarchistes*, « PROUDHON Pierre-Joseph »](https://maitron.fr/proudhon-pierre-joseph-dictionnaire-des-anarchistes/) — biographie détaillée (élections, procès, emprisonnement, exil) et bibliographie.
+- **Autorité** — [Wikidata — Pierre-Joseph Proudhon (Q5749)](https://www.wikidata.org/wiki/Q5749) — dates et lieux de naissance et de mort.
 
 ---
 *Créée le : 2026-09-06*
-*Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
+*Fact-check : 2026-12-30 — vérifié : dates et lieux de vie (Wikidata, Maitron ; le Maitron porte tantôt le 15, tantôt le 16 janvier 1809 pour la naissance, et la Grande Encyclopédie (Bourgin) donne le 16 janvier 1865 pour le décès — divergences signalées, la fiche retient Wikidata) ; parcours et vie politique (imprimerie Gauthier, pension Suard, élection du 4 juin 1848, procès du 28 mars 1849 et emprisonnement 1849-1852, saisie et condamnation de 1858, exil à Bruxelles, grâce de 1860) d'après le Maitron, l'article de Chambost (Histoire de la justice, 2013) et la notice Wikipedia sourcée ; dates des œuvres d'après les en-têtes Wikisource (Garnier 1849 et 1850 ; Pilhes 1848 ; Lacroix 1866 pour la Théorie de la propriété, rédigée en 1862) et Internet Archive (Confessions, éd. 1849) ; les trois citations sont collationnées mot à mot sur les transcriptions Wikisource (pp. 1, 251 et 119), avec dumps versionnés dans .collation/ ; doctrine d'après la SEP (Anarchism, Federalism, Economic Democracy) et la REP (Vernon, via DOI). Reste à vérifier : l'épisode « reçu au concours de l'École polytechnique (1829) » porté par les versions précédentes de la fiche n'est attesté par aucune biographie consultée — retiré ; la traduction de Proudhon en russe attribuée tour à tour à Bakounine et à Léon Tolstoï n'est pas attestée — retirée ; l'influence sur la « gauche européenne » (Spinelli, Rosselli), sur l'encyclique Rerum Novarum et sur des figures du XXe siècle (Sorel, Lénine, Luxemburg, Guevara, Arendt, Rosanvallon, Gorz) n'est pas attestée par les sources consultées — retirée ; la date exacte de La Révolution sociale démontrée par le coup d'État diverge selon les sources (1852 d'après Wikipedia et l'éd. originale, 1854 d'après le Maitron) ; l'article du Peuple du 12 avril 1849 sur Jeanne Deroin n'est pas signé.*
