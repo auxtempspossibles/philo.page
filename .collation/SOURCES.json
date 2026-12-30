@@ -8,6 +8,14 @@
     "pour chaque fiche déclarée ici (porte 8)."
   ],
   "fiches": {
+    "C_Philosophes/Voltaire.md": [
+      ".collation/voltaire_candide_garnier_c1.txt",
+      ".collation/voltaire_candide_garnier_c30.txt",
+      ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Fan.txt",
+      ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Opi.txt",
+      ".collation/voltaire_epitre104.txt",
+      ".collation/voltaire_corr_1765_l6010.txt"
+    ],
     "C_Philosophes/Fichte.md": [
       ".collation/fichte_kroeger_sor_book1.txt",
       ".collation/fichte_kroeger_sor_intro.txt",
@@ -27,6 +35,11 @@
     ],
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
+    ],
+    "C_Philosophes/Proudhon.md": [
+      ".collation/proudhon_qcp_1849_ch1.txt",
+      ".collation/proudhon_qcp_1849_ch5.txt",
+      ".collation/proudhon_solution_1848.txt"
     ],
     "C_Philosophes/Karl_Marx.md": [
       ".collation/marx_manifeste_lafargue_1897.txt",
@@ -201,6 +214,10 @@
       ".collation/tolstoi_bienstock_gp_XIV-18.txt",
       ".collation/tolstoi_zoria_confession_IV.txt"
     ],
+    "C_Philosophes/Jean-Francois_Lyotard.md": [
+      ".collation/lyotard_condition_postmoderne_minuit_intro_p7-8.txt",
+      ".collation/lyotard_sfez_litterarite_n2_2015.txt"
+    ],
     "C_Philosophes/Taine.md": [
       ".collation/taine_origines_t1_preface.txt",
       ".collation/taine_origines_t1_L1C4.txt",
@@ -228,6 +245,12 @@
     ]
   },
   "editions": {
+    ".collation/voltaire_candide_garnier_c1.txt": "Voltaire, Candide ou l'Optimisme, Œuvres complètes éd. Garnier, 1877, t. XXI, chap. I (p. 137-139)",
+    ".collation/voltaire_candide_garnier_c30.txt": "idem, t. XXI, chap. XXX (p. 214-218)",
+    ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Fan.txt": "Voltaire, Dictionnaire philosophique, Œuvres complètes éd. Garnier, 1878, t. XIX, article « Fanatisme »",
+    ".collation/voltaire_Dictionnaire_philosophique_Garnier__1878__Opi.txt": "idem, t. XX, article « Opinion »",
+    ".collation/voltaire_epitre104.txt": "Voltaire, Épîtres, Œuvres complètes éd. Garnier, 1877, t. X, « Épître CIV » (104) (p. 402-405)",
+    ".collation/voltaire_corr_1765_l6010.txt": "Voltaire, Correspondance, année 1765, Œuvres complètes éd. Garnier, t. XLIII, lettre 6010 à M. de Damilaville (p. 551)",
     ".collation/karamazov_mongault_t1_II-06.txt": "Dostoïevski, Les Frères Karamazov, trad. Henri Mongault, NRF 1935 (1re éd. 1923), t. I, livre II ch. VI",
     ".collation/karamazov_mongault_t1_V-04.txt": "idem, livre V ch. IV (« La révolte »)",
     ".collation/karamazov_mongault_t1_V-05.txt": "idem, livre V ch. V (« Le Grand Inquisiteur »)",
@@ -304,6 +327,9 @@
     ".collation/tolstoi_bienstock_ak_I-01.txt": "Léon Tolstoï, Anna Karénine, trad. J.-Wladimir Bienstock, Paris, Stock, 1906 (Œuvres complètes, vol. 15), partie I, ch. I, p. 1-5 (Wikisource fr, transcription du fac-similé ; p. 1 : « Toutes les familles heureuses se ressemblent. Chaque famille malheureuse, au contraire, l'est à sa façon. »)",
     ".collation/tolstoi_bienstock_gp_XIV-18.txt": "Léon Tolstoï, Guerre et Paix, trad. J.-Wladimir Bienstock, Paris, Stock, 1904 (Œuvres complètes, vol. 12), partie XIV, ch. XVIII, p. 96-98 (Wikisource fr, transcription du fac-similé ; p. 98 : « Et il n'y a pas grandeur où il n'y a pas simplicité, bonté et vérité. »)",
     ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)",
+    ".collation/proudhon_qcp_1849_ch1.txt": "Pierre-Joseph Proudhon, Qu'est-ce que la propriété ?, Garnier Frères, Paris, 1849 (éd. originale 1840), ch. I, p. 1-28 (Wikisource fr, transcription du fac-similé ; p. 1-2 : « Pourquoi donc à cette autre demande, Qu'est-ce que la propriété ? ne puis-je répondre de même, C'est le vol » ; p. 2 : « La propriété, c'est le vol ! Voici le tocsin de 93 ! »)",
+    ".collation/proudhon_qcp_1849_ch5.txt": "Pierre-Joseph Proudhon, Qu'est-ce que la propriété ?, Garnier Frères, Paris, 1849 (éd. originale 1840), ch. V, p. 194-260 (Wikisource fr, transcription du fac-similé ; p. 251 : « le gouvernement de l'homme par l'homme, sous quelque nom qu'il se déguise, est oppression »)",
+    ".collation/proudhon_solution_1848.txt": "Pierre-Joseph Proudhon, Solution du problème social, Pilhes, Paris, 1848 (publié par livraisons hebdomadaires), ch. II « La Démocratie », p. T-119 (Wikisource fr, transcription du fac-similé ; p. 119 : « la liberté non pas fille de l'ordre, mais mère de l'ordre »)",
     ".collation/taine_origines_t1_preface.txt": "Taine, Les Origines de la France contemporaine, t. I, préface (éd. Defbrosenne/Hachette transcrite sur fr.wikisource)",
     ".collation/taine_origines_t1_L1C4.txt": "Taine, Les Origines de la France contemporaine, t. I, L'Ancien Régime, livre I ch. IV (fr.wikisource)",
     ".collation/taine_hlla_t1_introduction_gutenberg.txt": "Taine, Histoire de la littérature anglaise, t. I, introduction § I-V (transcription Projet Gutenberg #39328 d'après scan BnF/Gallica)",
