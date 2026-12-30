@@ -1,26 +1,26 @@
 # Guillaume d'Ockham
 
 ## Biographie
-- **Naissance :** ~1287, Ockham (Surrey, Angleterre)
-- **Décès :** 9 avril 1347, Munich (Saint-Empire romain germanique)
+- **Naissance :** vers la fin de 1287 ou le début de 1288 (SEP), à Ockham (Surrey, Angleterre) ; l'IEP en déduit 1280-1285 d'un registre d'ordination en 1306 — divergence de notices signalée
+- **Décès :** dans la nuit du 9 au 10 avril 1347, Munich (Saint-Empire romain germanique) ; l'IEP situe sa mort entre 1347 et 1349 — divergence signalée
 - **Contexte historique :** Moyen Âge tardif, crise de la scolastique, conflits entre papauté et ordres mendiants, peste noire (1347), déclin de l'influence de l'Université de Paris
-- **Formation / Parcours :** Entré jeune dans l'ordre des Franciscains. Étudie la théologie à Oxford, où il commente les *Sentences* de Pierre Lombard. En 1324, il est convoqué à Avignon pour répondre de ses thèses sur l'eucharistie, la pauvreté et les universaux ; une commission pontificale examine ses écrits. En 1328, après que Jean XXII a condamné la doctrine franciscaine de la pauvreté absolue, Ockham s'enfuit à Munich sous la protection de Louis de Bavière, empereur du Saint-Empire. Il y reste jusqu'à sa mort en 1347, théoricien de la souveraineté impériale contre le pape.
+- **Formation / Parcours :** Entré jeune dans l'ordre des Franciscains (entre sept et treize ans, selon la SEP). Le lieu de sa formation théologique est incertain (London Greyfriars ou Oxford) ; il est à Oxford au moins dès 1318-1319 et entame en 1317 le cycle biennal de leçons sur les *Sentences* de Pierre Lombard ; il ne termine pas la maîtrise en théologie, d'où son surnom de *Venerabilis Inceptor* (« vénérable débutant »). En mai 1324, il est convoqué à Avignon pour répondre de chefs d'hérésie ; ses thèses ne seront jamais officiellement condamnées. Dans la crise de la pauvreté franciscaine opposant Michel de Césène au pape Jean XXII, il en vient à juger ce dernier hérétique et avoir perdu le papauté ; dans la nuit du 26 mai 1328, il fuit Avignon avec Michel de Césène et se met sous la protection de l'empereur Louis de Bavière (il est excommunié le 6 juin 1328). Il s'installe vers 1329 à Munich, où il reste jusqu'à sa mort, livré exclusivement aux écrits politiques.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Commentaire des Sentences* (*Liber Sententiarum*, *Ordinatio*) | ~1317–1324 | Version révisée du commentaire du Livre des Sentences de Pierre Lombard ; critique des thèses thomistes et scotistes sur les universaux et la distinction essence/existence |
-| [[D_Oeuvres/Somme_de_logique_Ockham/Somme_de_logique_Ockham|Somme de logique]] (*Summa totius logicae*) | 1323 | Traité de logique le plus complet du Moyen Âge ; linguistique, supposition, conséquence, sémantique des termes singuliers |
-| *Quodlibeta septem* | avant 1328 | Sept questions quodlibétiques sur la puissance divine, la connaissance, la volonté et les sacrements |
-| *Opus nonaginta dierum* | 1332 | Traité politico-théologique en quatre livres, rédigé en quatre-vingt-dix jours, défendant la pauvreté radicale des Franciscains contre Jean XXII |
-| *Dialogus* | 1332–1347 | Grand dialogue politique inachevé sur les rapports entre pouvoir spirituel et pouvoir temporel ; théorie de la souveraineté et limites du pape |
-| *Traité des articles de foi* | ~1323–1324 | Théologie et philosophie politique |
-| *Octo quaestiones de potestate papae* | ~1340 | Huit questions sur la puissance papale ; séparation pouvoir spirituel/temporel |
+| *Commentaire des Sentences* (*Liber Sententiarum*, *Ordinatio*) | 1317–1318 | Livre I dans sa version révisée par l'auteur (*ordinatio*) ; livres II-IV seulement dans des leçons rapportées (*reportatio*) ; critique des thèses thomistes et scotistes sur les universaux et la distinction essence/existence |
+| [[D_Oeuvres/Somme_de_logique_Ockham/Somme_de_logique_Ockham|Somme de logique]] (*Summa totius logicae*) | vers 1323–1325 | Traité de logique le plus complet du Moyen Âge ; linguistique, supposition, conséquence, sémantique des termes singuliers |
+| *Quodlibeta septem* | disputations de Londres 1322–1324, révisées à Avignon 1324–1325 | Sept questions quodlibétiques sur la puissance divine, la connaissance, la volonté et les sacrements |
+| *Traité de la prédestination et de la prescience divine* | 1321–1324 | Théologie et logique des contingents futurs |
+| *Opus nonaginta dierum* | 1332–1334 | Traité politico-théologique en quatre livres, rédigé en quatre-vingt-dix jours, défendant la pauvreté radicale des Franciscains contre Jean XXII |
+| *Dialogus* | vers 1334–1346 | Grand dialogue politique inachevé sur les rapports entre pouvoir spirituel et pouvoir temporel ; théorie de la souveraineté et limites du pape |
+| *Octo quaestiones de potestate papae* | 1340–1341 | Huit questions sur la puissance papale ; séparation pouvoir spirituel/temporel |
 | *Breviloquium de principatu tyrannico* | 1341–1342 | Théorie de la souveraineté et du pouvoir légitime |
 
 ## Idées clés
 1. **Nominalisme radical** — Seuls les particuliers (*res singulares*) existent réellement. Les universaux (« humanité », « animal ») sont de purs signes mentaux (*signa*), des mots ou concepts, pas des réalités. Ils sont nécessaires pour raisonner mais ne correspondent à rien dans le réel. C'est l'inverse du [[E_Concepts/Realisme_des_universaux/Realisme_des_universaux|réalisme des universaux]] d'[[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] et de [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]].
-2. **Le rasoir d'Ockham** — *Pluralitas non est ponenda sine necessitate* (« Il ne faut pas multiplier les êtres sans nécessité »). Appliqué à la métaphysique : éliminer toutes les entités non nécessaires. Précurseur de l'empirisme et de la méthode scientifique moderne.
+2. **Le rasoir d'Ockham** — principe de parcimonie ontologique. La formule populaire *Entia non sunt multiplicanda praeter necessitatem* ne figure dans aucun texte connu d'Ockham (Thorburn, 1918 ; SEP, § 4.1) ; les formules latines qu'il emploie sont *Pluralitas non est ponenda sine necessitate* (« La pluralité ne doit pas être posée sans nécessité », *Quaestiones* I, q. 3 ; V, q. 6) et *Frustra fit per plura quod potest fieri per pauciora* (*Somme de logique* I, ch. 12). Appliqué à la métaphysique : éliminer toutes les entités non nécessaires. Le mot « rasoir » n'apparaît qu'au XIXe siècle (première occurrence connue : William Hamilton, 1852, d'après l'IEP). Précurseur de l'empirisme et de la méthode scientifique moderne.
 3. **Puissance absolue et puissance ordonnée de Dieu** — La *potentia Dei absoluta* désigne tout ce que Dieu peut faire sans contradiction logique ; la *potentia Dei ordinata* désigne ce qu'il a librement décidé d'ordonner dans le monde actuel. Cette distinction renforce la contingence des lois naturelles et fragilise les preuves nécessaires de Dieu par la raison.
 4. **Séparation foi / raison** — Contrairement à Thomas d'Aquin, Ockham estime que l'existence de Dieu et la plupart des vérités de foi ne peuvent être démontrées par la raison naturelle. La foi repose sur l'Écriture et l'autorité ecclésiastique, non sur la métaphysique. C'est une rupture majeure dans la scolastique tardive.
 5. **Connaissance intuitive et abstractive** — Distinction entre connaissance intuitive (porte sur l'existence actuelle des choses) et connaissance abstractive (porte sur les essences, sans présupposer l'existence). Fondamental pour la théorie de la connaissance et l'individuation.
@@ -36,14 +36,18 @@
 - Courants associés : nominalisme, empirisme, scolastique moderne
 
 ## Influences
-- **À l'influence de :** Aristote (logique), Augustin (foi), Jean Duns Scot (volontarisme, distinction formelle), [[C_Philosophes/Abelard|Abélard]] ([[E_Concepts/Dialectique/Dialectique|dialectique]] et logique), Aristote de Byzance
+- **À l'influence de :** Aristote (logique), Augustin (foi), Jean Duns Scot (volontarisme, distinction formelle), [[C_Philosophes/Abelard|Abélard]] ([[E_Concepts/Dialectique/Dialectique|dialectique]] et logique), Pierre Jean Olivi (selon l'IEP, la plus importante influence française sur lui)
 - **Il a influencé :** Jean Buridan, Nicolas d'Autrecourt (causalité), Grégoire de Rimini, Luther (critique de la scolastique), [[C_Philosophes/John_Locke|Locke]], [[C_Philosophes/Hume|Hume]] et l'empirisme britannique, la philosophie analytique (Frege, Russell, Wittgenstein), Quine (rasoir d'Ockham en épistémologie contemporaine)
 
 ## Citations marquantes
-> « Pluralitas non est ponenda sine necessitate. » — *Somme de logique* (ne pas multiplier les êtres sans nécessité)
-> « Les universaux ne sont que des signes des choses singulières. » — *Commentaire des Sentences*
-> « Il ne faut pas faire avec plusieurs ce que l'on peut faire avec un petit nombre. » — Adage scolastique qu'Ockham popularise
-> « Ce que Dieu fait par sa puissance absolue, il ne peut pas être démontré par la raison naturelle. » — *Quodlibeta*
+
+> « Pluralitas non est ponenda sine necessitate » — « La pluralité ne doit pas être posée sans nécessité » (attesté, *Quaestiones* I, q. 3 et V, q. 6 ; loci relevés par W. M. Thorburn, « Ockham's Razor », *Mind* XXIV, 1915, p. 287). La formule populaire « Entia non sunt multiplicanda praeter necessitatem », en est postérieure et n'apparaît dans aucun texte d'Ockham (Thorburn, « The Myth of Occam's Razor », *Mind* XXVII, 1918 ; SEP, § 4.1).
+
+> « Frustra fit per plura quod potest fieri per pauciora » — « Il se fait en vain par plusieurs ce que l'on peut faire par peu » (attesté, *Somme de logique* [*Summa logicae*], I, ch. 12 ; vérifié mot à mot sur l'édition latine numérisée, Internet Archive).
+
+> « Il n'y a pas d'universel hors de l'esprit existant réellement dans les substances individuelles ou dans les essences des choses » — (paraphrase, d'après la citation de l'IEP, *Opera philosophica* II, p. 11-12).
+
+> « Pour démontrer ce que la foi affirme de Dieu, il faudrait une cognition simple de la nature divine en soi… une telle cognition, nous ne pouvons pas l'avoir à l'état présent » — (paraphrase, d'après l'IEP citant les *Quaestiones quodlibetales*, p. 103-104).
 
 ## Liens avec d'autres philosophes
 - **Opposition · [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]]** → opposition radicale (réalisme vs nominalisme, existence de Dieu démontrable vs non, forme substantielle vs rejet des entités superflues)
@@ -85,6 +89,15 @@
 - **Argument ontologique** → [[E_Concepts/Argument_ontologique/Argument_ontologique|Argument ontologique]]
 - **Scolastique** → [[E_Concepts/Scolastique/Scolastique|Scolastique]] — l'appareil de la *quaestio* et de la *disputatio* qu'il met en œuvre dans ses questions quodlibétiques.
 
+## Sources
+
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — « William of Ockham »](https://plato.stanford.edu/entries/ockham/) — notice révisée en 2024 : biographie, chronologie des œuvres, logique, métaphysique, philosophie politique
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — « Ockham (Occam), William of »](https://iep.utm.edu/ockham/) — notice doctrinale : nominalisme, rasoir, fidéisme, théorie politique ; dates divergentes (1280-1285 ; 1347-1349)
+- **Source primaire (édition latine)** — [Guillaume d'Ockham, *Summa Logicae* (édition latine numérisée sur Internet Archive, domaine public)](https://archive.org/details/summa-logicae-william-of-ockham) — *Summa logicae* I, ch. 12 consulté (« frustra fit per plura quod potest fieri per pauciora »)
+- **Source primaire (incunable)** — [Guillaume d'Ockham, *Quodlibeta* (Lyon, J. Carcain, vers 1488 ; numérisé sur Internet Archive)](https://archive.org/details/A336149) — la formule « pluralitas non est ponenda sine necessitate » s'y retrouve (OCR dégradé)
+- **Étude** — [W. M. Thorburn, « Ockham's Razor », *Mind* XXIV (1915), p. 287](https://doi.org/10.1093/mind/xxiv.2.287) — loci des formules latines du rasoir ; complété par « The Myth of Occam's Razor », *Mind* XXVII (1918) ([DOI](https://doi.org/10.1093/mind/xxvii.3.345)) — texte intégral sous paywall ; notice bibliographique vérifiée sur Crossref
+- **Wikidata** — [Q43936 — Guillaume d'Ockham](https://www.wikidata.org/wiki/Q43936) — dates (c. 1287-1347), ordre franciscain
+
 ## Notes personnelles
 Ockham est le « destructeur » de la synthèse scolastique mais aussi le « père » de la philosophie moderne. Son nominalisme prépare la science expérimentale en éliminant les entités métaphysiques inutiles. Le rasoir d'Ockham est l'un des principes méthodologiques les plus cités de l'histoire de la pensée — il dépasse largement le Moyen Âge.
 
@@ -98,6 +111,4 @@ Son influence traverse les siècles sans rupture : du nominalisme parisien au XI
 
 Lire Ockham aujourd'hui, c'est mesurer à quel point la crise du Moyen Âge tardif a posé les questions que la philosophie moderne et contemporaine n'ont jamais vraiment résolues : réalisme vs nominalisme, foi vs raison, causalité vs contingence, langage vs monde.
 
----
-*Créée le : 2026-09-06*
-*Source de première ébauche : Wikipedia / Universalis / philosophes.org / encyclopédiephilosophique.fr*
+*Fact-check : 2026-12-30 — vérifié : dates et lieux (naissance fin 1287/début 1288, Ockham dans le Surrey ; mort dans la nuit du 9 au 10 avril 1347, Munich ; divergences IEP 1280-1285 et 1347-1349 signalées), convocation d'Avignon (mai 1324), fuite du 26 mai 1328 et installation à Munich vers 1329, excommunication du 6 juin 1328, chronologie des œuvres selon la SEP (révisée 2024) ; « frustra fit per plura quod potest fieri per pauciora » vérifié mot à mot dans la *Summa logicae* I, ch. 12 (édition latine numérisée, Internet Archive) ; « pluralitas non est ponenda sine necessitate » relevé dans les *Quodlibeta* de l'édition de Lyon vers 1488 (OCR dégradé) et localisé d'après Thorburn (1915, 1918 ; notices vérifiées sur Crossref) ; formule populaire « entia non sunt multiplicanda praeter necessitatem » absente des textes d'Ockham (SEP § 4.1, Thorburn 1918) ; reste à vérifier : texte intégral de Thorburn (paywall), Britannica (403), la question exacte de l'incunable de 1488, les originaux latins des citations de l'IEP (*Opera philosophica* II et *Quaestiones quodlibetales*).

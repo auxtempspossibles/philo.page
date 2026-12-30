@@ -76,7 +76,7 @@ Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Ag
 - [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
 - [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
-- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
+- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : vers la fin de 1287 ou le début de 1288 (SEP), à Ockham (Surrey, Angleterre) ; l'IEP en déduit 128
 - [[C_Philosophes/Thomas_d_Aquin|Thomas d'Aquin]] — Naissance : vers 1225, près d'Aquino, à mi-chemin de Rome et de Naples, au château de Roccasecca ; le plus jeu
 
 ### Renaissance — `03_Renaissance/`
@@ -392,7 +392,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Giordano_Bruno|Giordano Bruno (Filippo Bruno, dit Jordanus Brunus Nolanus)]] — Naissance : 1548 à Nola, près de Naples ; le mois reste incertain (janvier ou février selon le SEP).
 - [[C_Philosophes/Gottlob_Frege|Gottlob Frege]] — Naissance : 8 novembre 1848, Wismar (alors grand-duché de Mecklembourg-Schwerin, aujourd'hui Mecklembourg-Pomé
 - [[C_Philosophes/Guillaume_Bude|Guillaume Budé]] — Naissance : 26 janvier 1467, Paris
-- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
+- [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : vers la fin de 1287 ou le début de 1288 (SEP), à Ockham (Surrey, Angleterre) ; l'IEP en déduit 128
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance et décès : Habermas naît en 1929 et meurt en 2026 (SEP, § 1 ; IEP, notice « Jürgen Habermas (1929–20
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906 à Linden, alors commune indépendante, aujourd’hui quartier de Hanovre (Allemagne).
