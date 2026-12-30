@@ -8,10 +8,22 @@
     "pour chaque fiche déclarée ici (porte 8)."
   ],
   "fiches": {
+    "C_Philosophes/Fichte.md": [
+      ".collation/fichte_kroeger_sor_book1.txt",
+      ".collation/fichte_kroeger_sor_intro.txt",
+      ".collation/fichte_smith_vocation_part3.txt",
+      ".collation/fichte_jones_turnbull_seventh.txt"
+    ],
     "C_Philosophes/Fiodor_Dostoievski.md": [
       ".collation/karamazov_mongault_t1_II-06.txt",
       ".collation/karamazov_mongault_t1_V-04.txt",
       ".collation/karamazov_mongault_t1_V-05.txt"
+    ],
+    "C_Philosophes/Charles_Baudelaire.md": [
+      ".collation/baudelaire_fdm1861_correspondances.txt",
+      ".collation/baudelaire_peintre_moderne_IV.txt",
+      ".collation/baudelaire_expo_1855.txt",
+      ".collation/baudelaire_ebauche_epilogue.txt"
     ],
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
@@ -194,6 +206,10 @@
       ".collation/chomsky_faurisson_preface_1980.txt",
       ".collation/chomsky_mainstream_media_1997.txt",
       ".collation/iep_chomsky.txt"
+    ],
+    "C_Philosophes/Machiavel.md": [
+      ".collation/machiavel_peries_louandre1855_prince.txt",
+      ".collation/machiavel_peries_louandre1855_discours_livre1.txt"
     ]
   },
   "editions": {
@@ -278,6 +294,8 @@
     ".collation/chomsky_foucault_debate_1971.txt": "Débat « Human Nature: Justice versus Power », Noam Chomsky / Michel Foucault, université de technologie d'Eindhoven, 22 octobre 1971 — transcription publiée par l'auteur sur chomsky.info (https://chomsky.info/1971xxxx/) ; pas de pagination",
     ".collation/chomsky_faurisson_preface_1980.txt": "Noam Chomsky, « Some Elementary Comments on The Rights of Freedom of Expression », préface à Robert Faurisson, Mémoire en défense, 11 octobre 1980 — texte publié par l'auteur sur chomsky.info (https://chomsky.info/19801011/) ; pas de pagination",
     ".collation/chomsky_mainstream_media_1997.txt": "Noam Chomsky, « What Makes Mainstream Media Mainstream », The Progressive, 1997 — texte publié par l'auteur sur chomsky.info (https://chomsky.info/199710__/) ; pas de pagination",
-    ".collation/iep_chomsky.txt": "« Noam Chomsky », Internet Encyclopedia of Philosophy (https://iep.utm.edu/chomsky/) — notice encyclopédique de seconde main, consultée le 2026-12-30 ; pas de pagination"
+    ".collation/iep_chomsky.txt": "« Noam Chomsky », Internet Encyclopedia of Philosophy (https://iep.utm.edu/chomsky/) — notice encyclopédique de seconde main, consultée le 2026-12-30 ; pas de pagination",
+    ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
+    ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)"
   }
 }
