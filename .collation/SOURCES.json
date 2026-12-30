@@ -16,6 +16,11 @@
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
     ],
+    "C_Philosophes/Proudhon.md": [
+      ".collation/proudhon_qcp_1849_ch1.txt",
+      ".collation/proudhon_qcp_1849_ch5.txt",
+      ".collation/proudhon_solution_1848.txt"
+    ],
     "C_Philosophes/Karl_Marx.md": [
       ".collation/marx_manifeste_lafargue_1897.txt",
       ".collation/marx_thesen_feuerbach_1888.txt",
@@ -260,6 +265,9 @@
     ".collation/lachelier_induction_1907.txt": "Jules Lachelier, Du fondement de l'induction, suivi de Psychologie et Métaphysique et de Notes sur le pari de Pascal, Paris, Félix Alcan, 1907 — exemplaire University of Toronto, numérisation Internet Archive dufondementdelin00lach ; 2 pages transcrites sur l'image (scripts/ia_page.py) : ouverture du chap. I (page non chiffrée) et folio 84 de Du fondement de l'induction",
     ".collation/tolstoi_bienstock_ak_I-01.txt": "Léon Tolstoï, Anna Karénine, trad. J.-Wladimir Bienstock, Paris, Stock, 1906 (Œuvres complètes, vol. 15), partie I, ch. I, p. 1-5 (Wikisource fr, transcription du fac-similé ; p. 1 : « Toutes les familles heureuses se ressemblent. Chaque famille malheureuse, au contraire, l'est à sa façon. »)",
     ".collation/tolstoi_bienstock_gp_XIV-18.txt": "Léon Tolstoï, Guerre et Paix, trad. J.-Wladimir Bienstock, Paris, Stock, 1904 (Œuvres complètes, vol. 12), partie XIV, ch. XVIII, p. 96-98 (Wikisource fr, transcription du fac-similé ; p. 98 : « Et il n'y a pas grandeur où il n'y a pas simplicité, bonté et vérité. »)",
-    ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)"
+    ".collation/tolstoi_zoria_confession_IV.txt": "Léon Tolstoï, Ma confession, trad. Zoria, Paris, Albert Savine, 1887, ch. IV, p. 48-65 (Wikisource fr, transcription du fac-similé ; p. 48 : « Ma vie s'arrêta. »)",
+    ".collation/proudhon_qcp_1849_ch1.txt": "Pierre-Joseph Proudhon, Qu'est-ce que la propriété ?, Garnier Frères, Paris, 1849 (éd. originale 1840), ch. I, p. 1-28 (Wikisource fr, transcription du fac-similé ; p. 1-2 : « Pourquoi donc à cette autre demande, Qu'est-ce que la propriété ? ne puis-je répondre de même, C'est le vol » ; p. 2 : « La propriété, c'est le vol ! Voici le tocsin de 93 ! »)",
+    ".collation/proudhon_qcp_1849_ch5.txt": "Pierre-Joseph Proudhon, Qu'est-ce que la propriété ?, Garnier Frères, Paris, 1849 (éd. originale 1840), ch. V, p. 194-260 (Wikisource fr, transcription du fac-similé ; p. 251 : « le gouvernement de l'homme par l'homme, sous quelque nom qu'il se déguise, est oppression »)",
+    ".collation/proudhon_solution_1848.txt": "Pierre-Joseph Proudhon, Solution du problème social, Pilhes, Paris, 1848 (publié par livraisons hebdomadaires), ch. II « La Démocratie », p. T-119 (Wikisource fr, transcription du fac-similé ; p. 119 : « la liberté non pas fille de l'ordre, mais mère de l'ordre »)"
   }
 }
