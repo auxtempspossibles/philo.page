@@ -242,6 +242,9 @@
     "C_Philosophes/Machiavel.md": [
       ".collation/machiavel_peries_louandre1855_prince.txt",
       ".collation/machiavel_peries_louandre1855_discours_livre1.txt"
+    ],
+    "C_Philosophes/Zygmunt_Bauman.md": [
+      ".collation/bauman_amour_liquide_rosson_2004.txt"
     ]
   },
   "editions": {
