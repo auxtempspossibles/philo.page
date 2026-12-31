@@ -183,7 +183,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Politique]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et Critique]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA Transhumanisme]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
 
 - [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
-- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
+- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, États-Unis
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 10 août 1924, Vincennes (France) d'après la SEP et l'IEP ; divergence signalée sans trancher : Wik
 - [[C_Philosophes/Judith_Butler|Judith Butler]] — Naissance : 24 février 1956, Cleveland (Ohio, États-Unis)
 - [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
@@ -396,7 +396,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance et décès : Habermas naît en 1929 et meurt en 2026 (SEP, § 1 ; IEP, notice « Jürgen Habermas (1929–20
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906 à Linden, alors commune indépendante, aujourd’hui quartier de Hanovre (Allemagne).
-- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
+- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, États-Unis
 - [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Naissance : 27 août 1770, Stuttgart (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
 - [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Naissance : 26 janvier 1715, Paris (royaume de France)
