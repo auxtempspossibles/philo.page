@@ -37,8 +37,8 @@
 ## Idées clés
 1. **L'Encyclopédie comme raison en mouvement** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] · [[E_Concepts/Methode/Methode|Méthode]] — Le but : « changer la façon commune de penser » (article « Encyclopédie », t. V, 1755). Rassembler les connaissances éparses « pour que nos neveux, devenant plus instruits, deviennent en même temps plus vertueux » (article « Encyclopédie »). Le *Prospectus* (nov. 1750) transforme une traduction de Chambers en œuvre originale ; le renvoi et l'article-gage font du dictionnaire un organisme, pas un catalogue.
 2. **L'éclectisme contre le syncrétisme** → [[E_Concepts/Methode/Methode|Méthode]] — Article « Éclectisme » (Enc., t. V, 1755, p. 270 sq.) : « L'éclectique est un philosophe qui, foulant aux pieds le préjugé, la tradition, l'ancienneté… **ose penser de lui-même**. » Contre le syncrétique qui greffe des morceaux sur un système préexistant ; modèle : Descartes. Méthode de l'histoire philosophique autant que programme.
-3. **Matérialisme moniste et sensibilité universelle** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] — *Entretien* et *Rêve de d'Alembert* (1769) : « Il n'y a plus qu'une seule substance dans l'univers » (DPV XVII, 107) ; la sensibilité n'est pas le privilège de l'âme mais une propriété de la matière organisée (corde/harpiche, statue de Condillac retournée). Contre le dualisme cartésien et le spiritualisme de l'abbé.
-4. **Transformisme et épigénèse** → [[E_Concepts/Histoire/Histoire|Histoire]] — *Rêve* : les espèces se transforment ; « Les organes produisent les besoins, et, réciproquement, les besoins produisent les organes » (éd. Wikipedia/Wikisource, *Rêve*, 1769). Rejet des germes préformés au profit de l'épigénèse. Précurseur reconnu de Lamarck et, en un sens, de Darwin (encyclopédies spécialisées).
+3. **Matérialisme moniste et sensibilité universelle** → [[B_Disciplines/Metaphysique/Metaphysique|Métaphysique]] — *Entretien* et *Rêve de d'Alembert* (1769) : « Il n'y a plus qu'une substance dans l'univers, dans l'homme, dans l'animal » (*Entretien*, Wikisource, éd. Assézat ; la SEP cite la phrase traduite « There is only one substance in the universe », DPV XVII, 107) ; la sensibilité n'est pas le privilège de l'âme mais une propriété de la matière organisée (corde/harpiche, statue de Condillac retournée). Contre le dualisme cartésien et le spiritualisme de l'abbé.
+4. **Transformisme et épigénèse** → [[E_Concepts/Histoire/Histoire|Histoire]] — *Rêve* : les espèces se transforment ; « les organes produisent les besoins, et réciproquement les besoins produisent les organes » (*Rêve*, 1769, texte Wikisource, éd. Assézat, parole de Bordeu). Rejet des germes préformés au profit de l'épigénèse. Précurseur reconnu de Lamarck et, en un sens, de Darwin (encyclopédies spécialisées).
 5. **Épistémologie expérimentale et gaieté conjecturale** → [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] · [[E_Concepts/Observation/Observation|Observation]] — *Pensées sur l'interprétation de la nature* (1753-54) : « Le physicien, dont la profession est d'instruire et non d'édifier, abandonnera donc le pourquoi, et ne s'occupera que du comment » (p. 54 éd. courante). L'homme-ouvrier (*manouvrier*) connaît par l'atelier, pas par la chaire ; l'art est une métaphysique pratique (art. « Métaphysique », *Pensées* §XXX).
 6. **L'aveugle contre les voyants** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] — *Lettre sur les aveugles* (1749) : Saunderson, aveugle-né mathématicien, réfute l'argument physico-théologique « les merveilles de la création » ; la morale et les idées tiennent au corps qui sent, pas au spectacle divin. Thèse qui fait saisir Diderot et inspire l'*Encyclopédie* (Saunderson, art. « Aveugle »).
 7. **Le bonheur comme seul devoir** → [[B_Disciplines/Ethique/Ethique|Éthique]] — *Entretiens sur Le Fils naturel* (1757), Dorval reprenant Constance Clairon : « **L'homme le plus heureux est celui qui fait le bonheur d'un plus grand nombre d'autres.** » (Assézat-Tourneux, t. VII, p. 126) — morale laïque du bonheur commun, sans providence.
@@ -76,7 +76,7 @@
 >
 > « L'incrédulité est quelquefois le vice d'un sot, et la crédulité le défaut d'un homme d'esprit. » — *Pensées philosophiques*, pensée XXXII · **attesté** (texte Assézat-Tourneux sur Wikisource)
 >
-> « Aucun homme n'a reçu de la nature le droit de commander aux autres. La liberté est un présent du ciel… » — art. « Autorité politique », *Encyclopédie*, t. I, 1751 · **attesté** (texte Wikisource)
+> « Aucun homme n'a reçu de la nature le droit de commander aux autres. La liberté est un présent du ciel… » — art. « Autorité politique », *Encyclopédie*, t. I, 1751, p. 898 · **attesté** (BnF Essentiels citant l'article ; anonyme, généralement attribué à Diderot)
 >
 > « L'éclectique est un philosophe qui… ose penser de lui-même. » — art. « Éclectisme », *Encyclopédie*, t. V, 1755, p. 270 sq. · **attesté** (SEP, citant l'article)
 >
@@ -84,15 +84,15 @@
 >
 > « Le physicien… abandonnera donc le pourquoi, et ne s'occupera que du comment. » — *Pensées sur l'interprétation de la nature*, §XLIV (p. 54 éd. courante) · **attesté** (Wikisource + référence éditoriale)
 >
-> « Les organes produisent les besoins, et, réciproquement, les besoins produisent les organes. » — *Le Rêve de d'Alembert* (1769) · **attesté** (citée dans les éditions critiques)
+> « …les organes produisent les besoins, et réciproquement les besoins produisent les organes. » — *Le Rêve de d'Alembert* (1769), Bordeu · **attesté** (texte Wikisource, éd. Assézat-Tourneux, Garnier, 1875)
 >
 > « Méfiez-vous de celui qui veut mettre de l'ordre. Ordonner, c'est toujours se rendre le maître des autres en les gênant… » — *Supplément au Voyage de Bougainville* (1772), Pléiade p. 999 · **attesté** (Wikiquote)
 >
-> « Il n'y a plus qu'une seule substance dans l'univers. » — *Rêve de d'Alembert*, DPV XVII, 107 · **attesté** (SEP citant DPV)
+> « Il n'y a plus qu'une substance dans l'univers, dans l'homme, dans l'animal. » — *Entretien entre d'Alembert et Diderot* (1769), Diderot · **attesté** (texte Wikisource, éd. Assézat, t. II, Garnier, 1875 ; la SEP en donne la traduction « There is only one substance in the universe », DPV XVII, 107)
 >
 > « Seuls les méchants et les sots sont certains ; les honnêtes gens doutent. » — *(attribué ; source primaire non localisée)*
 >
-> « Le premier pas vers la philosophie, c'est l'incrédulité. » — *(attribué ; Britannica la signale comme **apocryphe** : dernière parole légendaire, non retrouvée dans les *Pensées*)*
+> « Le premier pas vers la philosophie, c'est l'incrédulité. » — *(formule **apocryphe** : non retrouvée dans les *Pensées philosophiques* vérifiées sur Wikisource ; la plus proche attestée est la pensée XXXI : « Le scepticisme est donc le premier pas vers la vérité »)*
 >
 > « L'Encyclopédie est le plus grand effort de la raison. » — *(non vérifié : source primaire non localisée ; retirer ou sourcer avant usage)*
 >
@@ -116,6 +116,14 @@
 - **Filiation · [[C_Philosophes/Comte|Comte]], [[C_Philosophes/Saint_Simon|Saint-Simon]]** → encyclopédisme comme modèle des sciences morales et du socialisme utopique.
 - **Continuité · [[C_Philosophes/Taine|Taine]]** → naturalisme et déterminisme esthétique hérités des *Salons*.
 - **Continuité · [[C_Philosophes/Sartre|Sartre]]** → le *Neveu* comme ancêtre du moi divisé / de l'existence situationnelle (affinité, non filiation prouvée).
+
+## Sources
+- **Source primaire** — [Diderot, *Pensées philosophiques*, Œuvres complètes éd. Assézat-Tourneux, Garnier, 1875 (transcrit sur Wikisource)](https://fr.wikisource.org/wiki/Pens%C3%A9es_philosophiques) — texte consulté (pensées XXIX, XXXI, XXXII)
+- **Source primaire** — [Diderot, *Entretien entre d'Alembert et Diderot*, avec *Le Rêve de d'Alembert*, Œuvres complètes éd. Assézat-Tourneux, t. II, Garnier, 1875 (Wikisource)](https://fr.wikisource.org/wiki/Entretien_entre_d%E2%80%99Alembert_et_Diderot) — texte consulté (« une substance dans l'univers », « les organes produisent les besoins »)
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Denis Diderot (C. T. Wolfe & J. B. Shank)](https://plato.stanford.edu/entries/diderot/) — notice doctrinale (1ʳᵉ publication 2019, révision 2026) : biographie, éclectisme, matérialisme, *Neveu* et Hegel
+- **Source (BnF)** — [BnF Essentiels — Diderot, « Autorité politique », *Encyclopédie*, t. I, 1751, p. 898-900](https://essentiels.bnf.fr/fr/extrait/47147439-cdb4-49e3-9dac-9cafa524f203-aucun-homme-na-recu-la-nature-droit-commander-autres) — texte intégral de l'article cité (anonyme, généralement attribué à Diderot)
+- **Dates** — [Wikidata — Denis Diderot (Q448)](https://www.wikidata.org/wiki/Q448) — dates 1713-1784, Langres et Paris
+- **Édition imprimée** — Diderot, *Œuvres complètes*, éd. J. Assézat & M. Tourneux, Garnier frères, Paris, 1875 — numérisée sur [Internet Archive](https://archive.org/details/oeuvrescomplte06dide) (référence des citations ci-dessus)
 
 - **Période** → [[04_Modernite/periode|Modernité]].
 - **Courant** → [[04_Modernite/Lumieres/Lumieres|Lumières]].
@@ -165,3 +173,4 @@ L'**anti-colonialisme du *Supplément*** et les *Deux Indes* font de Diderot un 
 *Enrichie le : 2026-09-22 (creusement : biographie vérifiée Vincennes/Encyclopédie/voyage russe, 13 idées clés, section Postérité, 13 citations avec statut)*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
 *Fact-check : 2026-09-22 — vérifié : dates Vincennes (24 juillet-3 nov. 1749), Encyclopédie (Chambers 1745, Prospectus nov. 1750, 28 vol.), voyage (SPb 9 oct. 1773-5 mars 1774), bibliothèque Catherine (~1765/66), citations « Attente de vérité » (pensée 29), « L'homme le plus heureux » (Entretiens), « incrédulité/sot » (XXXII), « Autorité politique », « Éclectisme », « but d'une encyclopédie », « comment » (Pensées interprétation), organes/besoins (Rêve), « Méfiez-vous » (Supplément), « une seule substance » (DPV XVII 107). Retiré/non localisé : « plus grand effort de la raison », « effet composé », « d'estimer un homme ». Apocryphe signalé : « premier pas… incrédulité » (Britannica). Brecht/Neveu-Hegel/Deux Indes-Marx : confirmés (SEP + monographies). — Worker batch Diderot*
+*Fact-check : 2026-12-31 — vérifié : section `## Sources` ajoutée (SEP « Denis Diderot », Wikisource ×2, BnF Essentiels, Wikidata Q448, Internet Archive, tous ouverts et testés 200) ; « Il n'y a plus qu'une substance dans l'univers, dans l'homme, dans l'animal » corrigé d'après le texte Wikisource (*Entretien*, et non *Rêve* ; la SEP en donne la traduction DPV XVII, 107) ; ponctuation de « les organes produisent les besoins… » alignée sur le texte Wikisource ; « Autorité politique » sourcé BnF Essentiels (t. I, 1751, p. 898-900, anonyme attribué à Diderot) ; formule apocryphe « premier pas vers la philosophie » recoupée : plus proche attestée = pensée XXXI « Le scepticisme est donc le premier pas vers la vérité » (Wikisource). Reste à vérifier : Britannica (403 en direct, 429 via Wayback le 2026-12-31 — l'attribution « apocryphe » de la formula n'est pas recoupée ici) ; Gallica (bloquée) ; « Méfiez-vous… » (Pléiade p. 999 non revérifiée) ; citation de Sainte-Beuve (1831) et passage d'Engels non revérifiés.
