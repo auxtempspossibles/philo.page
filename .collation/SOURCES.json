@@ -8,6 +8,10 @@
     "pour chaque fiche déclarée ici (porte 8)."
   ],
   "fiches": {
+    "C_Philosophes/Charles_Renouvier.md": [
+      ".collation/renouvier_uchronie_avant-propos.txt",
+      ".collation/renouvier_les_dilemmes_metaphysique_pure_int.txt"
+    ],
     "C_Philosophes/Voltaire.md": [
       ".collation/voltaire_candide_garnier_c1.txt",
       ".collation/voltaire_candide_garnier_c30.txt",
@@ -243,6 +247,9 @@
       ".collation/machiavel_peries_louandre1855_prince.txt",
       ".collation/machiavel_peries_louandre1855_discours_livre1.txt"
     ],
+    "C_Philosophes/Saint_Simon.md": [
+      ".collation/saint_simon_nouveau_christianisme_1869.txt"
+    ],
     "C_Philosophes/Tocqueville.md": [
       ".collation/tocqueville_da1848_t1_intro.txt",
       ".collation/tocqueville_da1848_t2_p2_c7.txt",
@@ -353,6 +360,7 @@
     ".collation/iep_chomsky.txt": "« Noam Chomsky », Internet Encyclopedia of Philosophy (https://iep.utm.edu/chomsky/) — notice encyclopédique de seconde main, consultée le 2026-12-30 ; pas de pagination",
     ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
     ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)",
+    ".collation/saint_simon_nouveau_christianisme_1869.txt": "Henri de Saint-Simon, Nouveau Christianisme (1825), Œuvres, Dentu, 1869, vol. 6-7, p. 99-192 (Wikisource fr, transcription ; p. 108 : « Dieu a dit : Les hommes doivent se conduire en frères à l'égard les uns des autres… » ; p. 117 : « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre »)",
     ".collation/tocqueville_da1848_t1_intro.txt": "Alexis de Tocqueville, De la démocratie en Amérique, Pagnerre, 1848 (12e éd.), tome I, Introduction (p. 1-26 ; texte transclus publié sur fr.wikisource.org)",
     ".collation/tocqueville_da1848_t2_p2_c7.txt": "idem, tome II, Deuxième partie, chapitre VII (« Du pouvoir qu'exerce la majorité en Amérique sur la pensée », p. 128-146)",
     ".collation/tocqueville_da1848_t3_p2_c2.txt": "idem, tome III, Deuxième partie, chapitre II (« De l'individualisme dans les pays démocratiques », p. 195-199)",

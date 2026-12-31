@@ -6,7 +6,7 @@
 - **Décès :** 19 mai 1825, Paris (enterré au Père-Lachaise).
 - **Contexte historique :** Fin de l'Ancien Régime, Révolution française (il n'y joue pas de rôle politique notable mais s'enrichit par la spéculation sur les biens nationaux), Empire, Restauration.
 - **Formation / parcours :** Éducation privée dirigée par d'Alembert (selon la *Encyclopædia Britannica* 1911). Officier ; en Amérique de 1779 à 1783 : siège de **Yorktown** (1781), fait prisonnier par les Britanniques (1782), libéré fin 1782-début 1783.
-- **Vie mondaine et misère :** marié en août 1801 (Sophie de Champgrand), divorcé en 1802 ; ruiné vers 1805, copiste au Mont-de-Piété (à partir de 1807) ; crise de maladie mentale 1812–1813 soignée par Philippe Pinel, rétablissement en 1814.
+- **Vie mondaine et misère :** marié en août 1801 (Sophie de Champgrand), divorcé en 1802 ; ruiné, il devient copiste au Mont-de-Piété (1805 d'après la *Catholic Encyclopedia* 1913 ; la fiche portait 1807, date non vérifiée — sources divergentes) ; crise de maladie mentale 1812–1813 soignée par Philippe Pinel, rétablissement en 1814.
 - **Secrétaires successifs :** Augustin Thierry (à partir de 1814), puis Auguste Comte (**1817–1824**) ; rupture publique après la publication du 3ᵉ cahier du *Catéchisme des industriels*, le « Système de politique positive » rédigé par Comte (1824).
 - **Dernières années :** tentative de suicide le **9 mars 1823** (tirs de pistolet, perte d'un œil) ; soutenu dès mai 1823 par **Olinde Rodrigues** ; lucidité finale 1824–1825 : il dicte le *Nouveau christianisme* (paru avril 1825, inachevé) et meurt le 19 mai 1825.
 
@@ -15,8 +15,9 @@
 |---|---|---|
 | *Lettres d'un habitant de Genève à ses contemporains* | 1802 | Premier écrit ; culte de Newton, projet de conseil savant européen (éd. souvent datée 1803) |
 | *De la réorganisation de la société européenne* | 1814 | Écrit avec Augustin Thierry ; paix par l'industrie, fédération européenne |
-| *L'Industrie* | 1816–1818 | Les producteurs contre les oisifs ; le tome III (1817) est rédigé par Comte |
-| *Opinions littéraires, industrielles et philosophiques* | 1819–1820 | Revue ; continuation posthume en 1825 (Rodrigues, Halévy) — dates à préciser |
+| *L'Industrie* | 1816–1818 | Les producteurs contre les oisifs ; rédigé en collaboration avec Augustin Thierry et Auguste Comte (Britannica 1911 ; Gurvitch attribue le volume I à Thierry et des cahiers du volume IV à Comte — détail divergent) |
+| *L'Organisateur* | 1819–1820 | Revue saint-simonienne (deux livraisons ; BnF) ; Comte y collabore |
+| *Opinions littéraires, philosophiques et industrielles* | ca. 1824–1825 | Volume dirigé par Saint-Simon avec Léon Halévy, Olinde Rodrigues et le docteur Bailly ; l'avant-propos du *Nouveau Christianisme* (1825) le cite comme devant recevoir un deuxième volume (p. 101 du texte collationné) ; date de parution à confirmer |
 | *Du système industriel* | 1821–1822 | Exposition systématique de l'industrialisme |
 | *Catéchisme des industriels* | 1823–1824 | 4 cahiers (déc. 1823 – juin 1824) ; le terme « industrialisme » y naît ; le 3ᵉ cahier est de Comte |
 | *Nouveau christianisme* | 1825 (posth.) | Inachevée ; morale de la fraternité, religion du progrès au service des plus pauvres |
@@ -55,19 +56,20 @@
 - **Il a influencé :** [[C_Philosophes/Comte|Comte]] (le secrétaire devenu rival), l'école saint-simonienne (Rodrigues, Enfantin, Bazard), [[C_Philosophes/Karl_Marx|Marx]] et [[C_Philosophes/Friedrich_Engels|Engels]], [[C_Philosophes/John_Stuart_Mill|Mill]], [[C_Philosophes/Proudhon|Proudhon]], [[C_Philosophes/Mikhail_Bakunin|Bakounine]], la sociologie naissante (Aron), la technocratie et l'économie politique françaises.
 
 ## Citations marquantes
-> « Les hommes doivent se conduire en frères à l'égard les uns des autres. » — *Nouveau christianisme* (1825) · [(attesté)](https://fr.wikisource.org/wiki/Nouveau_Christianisme)
+
+> « Dieu a dit : Les hommes doivent se conduire en frères à l'égard les uns des autres ; ce principe sublime renferme tout ce qu'il y a de divin dans la religion chrétienne. » — *Nouveau Christianisme* (1825), premier dialogue, le Novateur, p. 108 (Œuvres, Dentu, 1869, vol. 6-7) · **collationné** le 2026-12-30 (dump versionné dans `.collation/` ; voir ## Sources)
 >
-> « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre. » — *Nouveau christianisme* (1825) · [(attesté)](https://fr.wikisource.org/wiki/Nouveau_Christianisme)
+> « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre. » — *Nouveau Christianisme* (1825), premier dialogue, le Novateur, p. 117 (même édition) · **collationné** le 2026-12-30 (voir ## Sources)
 >
-> « L'âge d'or du genre humain n'est point derrière nous, il est au-devant. » — attribution courante à Saint-Simon — (attribué ; **absent du texte du *Nouveau Christianisme* collationné le 2026-11-05** : recherche « âge d'or » et « au-devant » sur l'édition de 1825 → 0 occurrence ; sans locus dans cette œuvre ; la formulation **attestée** la plus proche est celle de l'épigraphe du *Producteur* : « L'âge d'or qu'une aveugle tradition a placé jusqu'ici dans le passé est devant nous » (rapporté — l'épigraphe du journal n'a pas été ouvert ici ; d'après Dalisson, Rémi, « La séduction du saint-simonisme (1826-1830) », in *Hippolyte Carnot — 1801-1888*, CNRS Éditions, 2011, https://doi.org/10.4000/books.editionscnrs.17724))
->
-> « Remplacer le gouvernement des hommes par l'administration des choses. » — formule d'école souvent attribuée à Saint-Simon (attribué ; locus exact débattu) ; popularisée par Engels, *Anti-Dühring* (1878)
->
-> « À chacun selon sa capacité, à chaque capacité selon ses œuvres. » — devise de l'école saint-simonienne (Enfantin, Bazard), non de Saint-Simon personnellement
->
-> « Souviens-toi que pour faire de grandes choses, il faut être passionné. » — dernier mot à Olinde Rodrigues (attribué, *Catholic Encyclopedia* 1913)
->
-> « Rappelez-vous, monsieur le comte, que vous avez de grandes choses à faire. » — le valet chaque matin (attribué, *Encyclopædia Britannica* 1911)
+> « Ceux qui doivent fonder le Nouveau Christianisme et se constituer chefs de la nouvelle église, ce sont les hommes les plus capables de contribuer par leurs travaux à l'accroissement du bien-être de la classe la plus pauvre. » — *Nouveau Christianisme* (1825), premier dialogue, le Novateur, p. 117 (même édition) · **collationné** le 2026-12-30 (voir ## Sources)
+
+Les autres formules qui circulent sur Saint-Simon sont des **attributions**, et non des citations d'œuvre collationnées :
+
+- **L'âge d'or « devant nous »** — « L'âge d'or du genre humain n'est point derrière nous, il est au-devant » : attribution courante, mais **absente du *Nouveau Christianisme*** (0 occurrence de « âge d'or » et de « au-devant » dans le texte collationné, contrôle du 2026-11-05 recontrôlé le 2026-12-30) ; la formulation attestée la plus proche est l'épigraphe du journal *Le Producteur* : « L'âge d'or qu'une aveugle tradition a placé jusqu'ici dans le passé est devant nous » (rapporté par Dalisson, « La séduction du saint-simonisme (1826-1830) », in *Hippolyte Carnot — 1801-1888*, CNRS Éditions, 2011 — DOI en ## Sources ; l'épigraphe du journal n'a pas été ouvert ici).
+- **« Remplacer le gouvernement des hommes par l'administration des choses »** — formule d'école souvent attribuée à Saint-Simon (attribué ; locus exact débattu) ; popularisée par Engels, *Anti-Dühring* (1878).
+- **« À chacun selon sa capacité, à chaque capacité selon ses œuvres »** — devise de l'école saint-simonienne (arborée par le journal *L'Organisateur* de 1829), non de Saint-Simon personnellement.
+- **« Souviens-toi que pour faire de grandes choses, il faut être passionné »** — dernières paroles dites à Olinde Rodrigues le jour de sa mort (attribué, *Catholic Encyclopedia* 1913, article « Saint-Simon and Saint-Simonism » ; version anglaise « Remember that to do anything great you must be impassioned » — URL en ## Sources).
+- **« Rappelez-vous, monsieur le comte, que vous avez de grandes choses à faire »** — ordre donné à son valet de le réveiller chaque matin (attribué, *Encyclopædia Britannica* 1911 ; « Remember, monsieur le comte, that you have great things to do » — URL en ## Sources).
 
 ## Portée et limites
 
@@ -108,6 +110,15 @@
 - **Utopie** → [[E_Concepts/Utopie/Utopie|Utopie]] (socialisme utopique, projets d'organisation de la société)
 - **Connaissance** → [[E_Concepts/Connaissance/Connaissance|Connaissance]] (science de l'homme, pouvoir spirituel des savants)
 
+## Sources
+- **Source primaire collationnée** — [Henri de Saint-Simon, *Nouveau Christianisme* (1825), premier dialogue](https://fr.wikisource.org/wiki/Nouveau_Christianisme) — transcription Wikisource des *Œuvres* (Dentu, 1869, vol. 6-7, p. 99-192) ; trois citations collationnées mot à mot le 2026-12-30 (p. 108 et p. 117), dump versionné dans `.collation/saint_simon_nouveau_christianisme_1869.txt`
+- **Source primaire (encyclopédie de 1911)** — [*Encyclopædia Britannica* 1911, « Saint-Simon, Claude Henri de Rouvroy, Comte de » (Wikisource en)](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saint-Simon,_Claude_Henri_de_Rouvroy,_Comte_de) — éducation dirigée par d'Alembert, valet et « great things to do », prison du Luxembourg pendant la Terreur, *Lettres d'un habitant de Genève* (1802), *L'Organisateur* (1819)
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy, « Auguste Comte »](https://plato.stanford.edu/entries/comte/) — notice qui documente la dette de Comte envers Saint-Simon : secrétaire à partir d'août 1817, rupture en avril 1824, thème du pouvoir spirituel du premier au dernier ouvrage
+- **Encyclopédie** — [Encyclopædia Britannica, Henri de Saint-Simon](https://www.britannica.com/biography/Henri-de-Saint-Simon) — dates (17 oct. 1760 – 19 mai 1825), Yorktown 1781, prison du Luxembourg, tentative de suicide de 1823 (accès automatisé bloqué en 403 depuis cette machine : contenu recoupé via miroir et édition de 1911)
+- **Étude** — [Rémi Dalisson, « La séduction du saint-simonisme (1826-1830) », in *Hippolyte Carnot — 1801-1888*, CNRS Éditions, 2011](https://doi.org/10.4000/books.editionscnrs.17724) — rapporte l'épigraphe du *Producteur* sur l'âge d'or
+- **Étude** — [*Catholic Encyclopedia* (1913), « Saint-Simon and Saint-Simonism »](https://www.newadvent.org/cathen/13377a.htm) — ruine et copie au Mont-de-Piété (1805), dernières paroles à Olinde Rodrigues
+- **Données** — [Wikidata Q82934](https://www.wikidata.org/wiki/Q82934) — dates de naissance et de mort
+
 ## Notes personnelles
 - Saint-Simon conçoit la société comme une machine à organiser, dominée par les « industriels » (savants, artistes, producteurs) plutôt que par les oisifs (aristocrates, rentiers) : une hiérarchie des capacités, pas l'égalité.
 - Sa formule « l'administration des choses » au lieu du « gouvernement des hommes » anticipe la technocratie et les grandes administrations modernes — mais la formule exacte est d'école plus que d'auteur (locus débattu).
@@ -129,3 +140,4 @@
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
 *Fact-check : 2026-09-22 — vérifié : 17/10/1760 et 19/05/1825 (Britannica/Wikisource 1911), Yorktown 1781, prison de la Terreur puis libération post-9-Thermidor, secrétariat Comte 1817–1824 et 3ᵉ cahier du Catéchisme, suicide 9/3/1823, citations du Nouveau christianisme (Wikisource FR). Reste à vérifier : dates exactes des *Opinions littéraires, industrielles et philosophiques* (1819-1820 vs continuation 1825), rôle de Ferdinand de Lesseps, dénonciation pendant la Terreur, lieu de détention (Luxembourg vs Sainte-Pélagie, sources divergentes).*
 *Fact-check : 2026-11-06 — formule « âge d'or » : statut « attribué » durci (absente du *Nouveau Christianisme* : 0 occurrence de « âge d'or » et de « au-devant » sur le texte collationné) et **formulation attestée ajoutée** — l'épigraphe du *Producteur* : « L'âge d'or qu'une aveugle tradition a placé jusqu'ici dans le passé est devant nous » (rapporté — le journal n'a pas été ouvert ici ; d'après Dalisson, Rémi, « La séduction du saint-simonisme (1826-1830) », in *Hippolyte Carnot — 1801-1888*, CNRS Éditions, 2011, https://doi.org/10.4000/books.editionscnrs.17724). Le reste de la fiche n'est pas modifié.*
+*Fact-check : 2026-12-30 — vérifié : dates de naissance et de mort (Wikidata Q82934, Britannica, Wikisource 1911) ; Yorktown 1781 et prison du Luxembourg pendant la Terreur (Britannica) ; éducation dirigée par d'Alembert, citation du valet et *Lettres d'un habitant de Genève* datées 1802 (Britannica 1911 via Wikisource) ; secrétariat de Comte à partir d'août 1817 et rupture en avril 1824 (SEP, « Auguste Comte ») ; **trois citations du *Nouveau Christianisme* collationnées mot à mot** (p. 108 et p. 117 ; dump versionné dans `.collation/`) et contrôle négatif « âge d'or » recontrôlé (0 occurrence) ; titre exact *Opinions littéraires, philosophiques et industrielles* (avant-propos collationné, p. 101) ; dernières paroles à Olinde Rodrigues et copie au Mont-de-Piété en 1805 (*Catholic Encyclopedia* 1913) ; divergence signalée sur la date de la copie au Mont-de-Piété (1805 vs 1807) et sur la collaboration à *L'Industrie* (Britannica 1911 vs Gurvitch) ; titre de l'*Opinions* corrigé (ordre des mots) et *L'Organisateur* (1819-1820) distingué. Reste à vérifier : date de parution des *Opinions littéraires, philosophiques et industrielles* (la chronologie du projet ANR SAINT-SIMONISME18-21, consultée en ligne, indique décembre 1824 mais son site était fermé — 503 — le 2026-12-30) ; traitement par Pinel (1812-1813) ; lieu de détention pendant la Terreur (Luxembourg d'après Britannica et 1911 ; Sainte-Pélagie selon d'autres notices non reverifiées) ; rôle de Ferdinand de Lesseps dans le canal de Suez ; Britannica moderne inaccessible en 403 depuis cette machine.*
