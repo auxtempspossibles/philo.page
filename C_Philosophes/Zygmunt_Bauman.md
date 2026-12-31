@@ -1,19 +1,20 @@
 # Zygmunt Bauman
 
 ## Biographie
-- **Naissance :** 18 décembre 1925, Łódź (Pologne)
+- **Naissance :** 19 novembre 1925, Poznań (Pologne)
 - **Décès :** 9 janvier 2017, Leeds (Royaume-Uni)
-- **Contexte historique :** Seconde Guerre mondiale, exil polonais, décolonisation, mondialisation néolibérale.
-- **Formation / Parcours :** Études de sociologie à l'Université de Varsovie ; docteur en 1953. Exilé en Israël (1957), puis au Royaume-Uni (1968) où il enseigne à Leeds. Figure majeure de la sociologie critique du XXe-XXIe siècle.
+- **Contexte historique :** Seconde Guerre mondiale, crise politique polonaise de 1968, décolonisation, mondialisation néolibérale.
+- **Formation / Parcours :** Études à l'Université de Varsovie ; doctorat soutenu en 1956 (thèse sur la doctrine politique du parti travailliste britannique, sous la direction de Julian Hochfeld). Chargé de cours puis enseignant à Varsovie (1954-1968). Évincé en 1968 lors de la campagne antisémite des « événements de mars » ; exilé en Israël (1968-1971, où il enseigne à l'Université de Tel-Aviv), puis installé au Royaume-Uni (1971). Professeur de sociologie à l'Université de Leeds (1972-1990), puis professeur émérite. Figure majeure de la sociologie critique du XXe-XXIe siècle.
+- **Distinctions :** Prix européen Amalfi de sociologie et sciences sociales (1992), prix Theodor W. Adorno de Francfort (1998), prix Princesse des Asturies (2010). L'Université de Leeds crée le Bauman Institute en son honneur en 2010.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| Modernité et Holocène (Modernity and the Holocaust) | 1989 | Analyse des liens entre modernité, rationalisation bureaucratique et génocide nazi |
-| La Vie liquide (Liquid Life) | 2000 | Introduction à la « modernité liquide » : fragilité des identités et institutions |
-| Modernité Liquide (Liquid Modernity) | 2000 | Essai majeur sur le passage d'une modernité solide à une modernité liquide |
-| La Société du Consommateur (The Individualized Society) | 2003 | Critique de l'individualisme forcé et de la société de consommation |
-| L'Amour Liquide (Liquid Love) | 2003 | Les relations affectives dans un monde sans ancrage durable |
+| Modernité et Holocauste (Modernity and the Holocaust) | 1989 | Analyse des liens entre modernité, rationalisation bureaucratique et génocide nazi ; trad. fr. *Modernité et holocauste* (La Fabrique, 2002) |
+| La Vie liquide (Liquid Life) | 2003 | Introduction à la « modernité liquide » : fragilité des identités et institutions ; trad. fr. *La Vie liquide* (Le Rouergue / Chambon, 2006) |
+| Modernité liquide (Liquid Modernity) | 2000 | Essai majeur sur le passage d'une modernité solide à une modernité liquide |
+| La Société individualisée (The Individualized Society) | 2001 | Critique de l'individualisme forcé et de la société de consommation |
+| L'Amour liquide (Liquid Love) | 2003 | Les relations affectives dans un monde sans ancrage durable ; trad. fr. *L'Amour liquide* (Le Rouergue / Chambon, 2004) |
 
 ## Idées clés
 1. **La modernité liquide** — La modernité « solide » (industrielle, bureaucratique, avec institutions stables) se dissout en une modernité « liquide » : les formes sociales se déforment plus vite qu'elles ne se solidifient. Identités, emplois, relations deviennent fluides et réversibles.
@@ -31,9 +32,11 @@
 - **Il a influencé :** Les études sur la précarité et le travail atypique, les théories du « néolibéralisme », la sociologie des réseaux sociaux, les mouvements pour les droits des travailleurs précaires.
 
 ## Citations marquantes
-> « Nous vivons dans un monde où tout est possible mais rien n'est certain. » — *Modernité Liquide*
-> « La modernité liquide ne détruit pas seulement les formes anciennes ; elle empêche la formation de nouvelles formes stables. » — *Liquid Life*
-> « L'individu est devenu le seul responsable de sa propre vie, dans un monde où il n'a plus le contrôle sur les conditions qui la rendent possible ou impossible. » — *The Individualized Society*
+> « Non reliés, les gens doivent se connecter… Rien ne certifie néanmoins qu'aucun des liens qui viennent combler le vide laissé par les liens absents ou moisis ne durera. » — *L'Amour liquide* (*Liquid Love*, 2003), trad. Christophe Rosson, Le Rouergue / Chambon, 2004, Avant-propos. **Statut : collationné** (texte versionné dans `.collation/` ; les points de suspension sont ceux du texte).
+
+> « Or c'est bel et bien le cas — dans une culture de la consommation comme la nôtre qui favorise les produits prêts à l'emploi, les solutions rapides, la satisfaction instantanée, les résultats qui ne demandent aucun effort prolongé, les recettes infaillibles, les assurances tous risques et les remboursements garantis. » — *L'Amour liquide*, trad. Christophe Rosson, Le Rouergue / Chambon, 2004, chapitre 1 « Tomber amoureux ou en dehors ». **Statut : collationné** (texte versionné dans `.collation/`).
+
+> « La troublante fragilité des liens entre les hommes, le sentiment d'insécurité qu'elle inspire, ainsi que les désirs contradictoires que ce sentiment provoque pour resserrer — mais pas trop — les liens, c'est ce que le présent ouvrage va tenter d'éclaircir, de raconter et de comprendre. » — *L'Amour liquide*, trad. Christophe Rosson, Le Rouergue / Chambon, 2004, Avant-propos. **Statut : collationné** (texte versionné dans `.collation/`).
 
 ## Liens avec d'autres philosophes
 - **Influence · [[C_Philosophes/Foucault|Foucault]]** → Héritier de l'analyse du pouvoir : Bauman montre comment le néolibéralisme produit des sujets « auto-gérés » (gouvernementalité) sans les protéger.
@@ -52,17 +55,17 @@
 - **Avec et contre Foucault** — Bauman reprend le diagnostic du pouvoir productif et la gouvernementalité, mais historicise là où Foucault structuralise : le panoptisme correspondait à une phase *solide* du capitalisme et ne décrit plus la phase liquide.
 - **Avec et contre Marx** — La critique du capital reste fondatrice ; Bauman déplace l'analyse de la **production** (qui exploite) vers la **consommation** (qui exclut), et insiste : l'excédent humain n'est plus exploité mais *expulsé* du système.
 - **Contre la sociologie du consensus** — Les « communautés » proposées comme remède à la liquidité sont, pour Bauman, des *clubs* sans obligation : on les quitte dès qu'ils coûtent. Il refuse également l'atomisme libéral et le communautarisme nostalgique — position propre, et l'une des raisons de son isolement relatif dans le champ sociologique.
-- **Sur l'Holocauste** — *Modernité et Holocène* n'attribue pas le génocide à une barbarie antérieure à la modernité, mais à la **rationalité** moderne, à la bureaucratie et à la division morale du travail. La distance administrative est ce qui permet à des gens ordinaires de tuer. Thèse la plus discutée — et la plus féconde — de son œuvre.
+- **Sur l'Holocauste** — *Modernité et Holocauste* n'attribue pas le génocide à une barbarie antérieure à la modernité, mais à la **rationalité** moderne, à la bureaucratie et à la division morale du travail. La distance administrative est ce qui permet à des gens ordinaires de tuer. Thèse la plus discutée — et la plus féconde — de son œuvre.
 
 ## Portée et limites
 - **Portée** — « Liquide » est devenu du sens commun sociologique : précarité, relations réversibles, attentions mobiles, engagements sans durée. *Modernité liquide* et *individualisation forcée* sont des outils descriptifs directement réutilisables pour penser le travail de plateforme.
-- **Limites discutées** — Trois objections persistent : (a) la « liquidité » est une métaphore puissante mais peu opératoire — elle décrit plus qu'elle n'explique, et se prête mal à la falsification ; (b) elle tend à surestimer la rupture avec la modernité solide et à sous-estimer la permanence des classes, de l'État et de la propriété ; (c) elle confine au diagnostic : Bauman écrit sur la *condition*, pas sur les conditions de transformation, reproche adressé à son dernier œuvre.
-- **Héritage** — Les sociologies du travail précaire, les théories du capitalisme de surveillance et la philosophie du commun (Hardt & Negri, en dialogue explicite avec lui) prolongent le même constat sous d'autres concepts.
+- **Limites discutées** — Trois objections persistent : (a) la « liquidité » est une métaphore puissante mais peu opératoire — elle décrit plus qu'elle n'explique, et se prête mal à la falsification ; (b) elle tend à surestimer la rupture avec la modernité solide et à sous-estimer la permanence des classes, de l'État et de la propriété ; (c) elle confine au diagnostic : Bauman écrit sur la *condition*, pas sur les conditions de transformation.
+- **Héritage** — Les sociologies du travail précaire, les théories du capitalisme de surveillance et la philosophie du commun (Hardt & Negri) prolongent le même constat sous d'autres concepts.
 
 ## Repères pour lire Bauman
-- Commencer par *Modernité Liquide* (la synthèse) plutôt que par *La Vie liquide* ; puis *Le Malaise postmoderne* (1997, plus accessible) ; puis *Modernité et Holocène*, l'ouvrage théorique le plus fort.
-- *L'Amour liquide* et *Vie en miettes* sont les deux livres les plus utiles pour penser les relations et les carrières sous régime de courte durée.
-- Réserve méthodologique, que Bauman encourage lui-même : la métaphore liquide n'est pas une théorie — elle nomme un ensemble de tendances. Il faut demander à chaque fois **quelles institutions** produisent cette liquidité.
+- Commencer par *Modernité Liquide* (la synthèse) plutôt que par *La Vie liquide* ; puis *Postmodernity and its Discontents* (1997) ; puis *Modernité et Holocauste*, l'ouvrage théorique le plus fort.
+- *L'Amour liquide* et *La Vie en miettes* (trad. fr. de *Life in Fragments*, 1995 ; Le Rouergue / Chambon, 2003) sont les deux livres les plus utiles pour penser les relations et les carrières sous régime de courte durée.
+- Réserve méthodologique : la métaphore liquide n'est pas une théorie — elle nomme un ensemble de tendances. Il faut demander à chaque fois **quelles institutions** produisent cette liquidité.
 
 ## Voir aussi
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]].
@@ -79,12 +82,21 @@
 - **Psychopouvoir** → [[E_Concepts/Psychopouvoir/Psychopouvoir|Psychopouvoir]] — dans une société liquide, sans attaches ni promesses, la **captation du désir** devient l'instrument de pouvoir principal.
 - **Surveillance** → [[E_Concepts/Surveillance/Surveillance|Surveillance]] — *Liquid Surveillance* (2013, avec D. Lyon) : la surveillance volontaire et réciproque du consommateur, où chacun se donne à voir et note les autres.
 
-## Notes personnelles
+## Notes
 - Bauman est un penseur de la *condition* : il ne propose pas de solutions mais décrit avec une précision chirurgicale comment le capitalisme tardif transforme les liens humains en transactions réversibles.
 - Sa notion d'« individualisation forcée » est particulièrement utile pour penser le télétravail, les plateformes (Uber, Deliveroo) et la précarité des jeunes diplômés.
-- *Modernité et Holocène* est le livre le plus dérangeant : il refuse de voir le génocide comme un retour de la barbarie pré-moderne et l'analyse comme un produit de la division administrative du travail — la distance morale comme condition technique de l'exécution.
-- À relier, lorsque les fiches existeront : `B_Disciplines/Philosophie_Politique/` (Bauman y a sa place aux côtés de Hardt & Negri) — ne pas lier avant que la cible soit listée par `ls` (règle du dépôt : ficher d'abord, lier ensuite).
+- *Modernité et Holocauste* est le livre le plus dérangeant : il refuse de voir le génocide comme un retour de la barbarie pré-moderne et l'analyse comme un produit de la division administrative du travail — la distance morale comme condition technique de l'exécution.
+
+## Sources
+- **Source primaire collationnée** — [Internet Archive — Zygmunt Bauman, *L'Amour liquide (De la fragilité des liens entre les hommes)*, trad. Christophe Rosson, Le Rouergue / Chambon, 2004](https://archive.org/details/lamour-liquide-bauman-zygmunt) — Avant-propos et chapitre 1 collationnés mot à mot (OCR complet du volume versionné dans `.collation/`).
+- **Autorité** — [Wikidata — Zygmunt Bauman (Q158092)](https://www.wikidata.org/wiki/Q158092) — dates de naissance et de mort (19 novembre 1925 – 9 janvier 2017).
+- **Étude** — [Ali Rattansi, « Bauman, Zygmunt (1925–2017) », *The Blackwell Encyclopedia of Sociology*](https://doi.org/10.1002/9781405165518.wbeos1122) — synthèse doctrinale (affinités avec l'école de Francfort, *Modernity and the Holocaust*, « liquid modernity ») ; métadonnées du DOI vérifiées via Crossref, texte intégral sous paywall Wiley (inaccessible depuis cette machine).
+- **Étude** — [Carlo Bordoni, « Introduction to Zygmunt Bauman », *Revue internationale de philosophie*, 2016](https://doi.org/10.3917/rip.277.0281) — note biobibliographique (naissance à Poznań le 19 novembre 1925, Leeds, distinctions) ; Cairn inaccessible depuis cette machine (HTTP 403), métadonnées du DOI vérifiées via Crossref.
+- **Institution** — [The Bauman Institute (Université de Leeds) — About Zygmunt and Janina Bauman](https://baumaninstitute.leeds.ac.uk/about-zygmunt-and-janina-bauman/) — parcours (Varsovie 1954-1968, exil en Israël en 1968, Royaume-Uni en 1971, Leeds), *Modernity and the Holocaust* (1989).
+- **Institution** — [Université de Leeds, Special Collections — Zygmunt Bauman (1925-2017)](https://library.leeds.ac.uk/special-collections/research-spotlight/1530) — professeur de sociologie 1972-1990, émérite en 2004 ; distinctions (Amalfi 1992, Adorno 1998, Asturies 2010).
+- **Presse** — [BBC News — Renowned sociologist Zygmunt Bauman dies in Leeds (10 janvier 2017)](https://www.bbc.com/news/world-europe-38568257) — nécrologie : mort à 91 ans à Leeds, thèse de *Modernity and the Holocaust* (le génocide lié à l'industrialisation et à l'État moderne, non à une barbarie antérieure).
+- **Référence** — [Wikipédia en français — Zygmunt Bauman](https://fr.wikipedia.org/wiki/Zygmunt_Bauman) — liste des traductions françaises (utilisée pour situer les éditions françaises, pas pour la doctrine).
 
 ---
 *Créée le : 2026-09-08 (Priorité 1 — dossier chronologique XXIe)*
-*Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
+*Fact-check : 2026-12-31 — vérifié : dates et lieux (Wikidata Q158092, Bauman Institute, BBC : naissance le 19 novembre 1925 à Poznań — la version précédente « 18 décembre 1925, Łódź » était fausse, corrigée ; décès le 9 janvier 2017 à Leeds) ; parcours (Varsovie 1954-1968, éviction de mars 1968, Israël 1968-1971, Royaume-Uni dès 1971, chaire de Leeds 1972-1990 d'après la Special Collections de Leeds — la Guardian donne 1971-91, divergence signalée ; doctorat de 1956 à Varsovie sous Julian Hochfeld — la version précédente « docteur en 1953 » était fausse, corrigée ; le Bauman Institute mentionne en outre un doctorat accompli à la London School of Economics après 1971) ; distinctions (Amalfi 1992, Adorno 1998, Asturies 2010) ; années d'œuvres corrigées (*Liquid Life* 2003 et non 2000 ; *The Individualized Society* 2001 et non 2003, le titre français « La Société du Consommateur » n'est pas attesté et a été retiré) ; trois citations de *L'Amour liquide* (trad. Rosson, Le Rouergue / Chambon, 2004) collationnées mot à mot — deux de l'Avant-propos et une du chapitre 1, dump versionné dans `.collation/` (une quatrième candidate, sur la « résiliation-à-la-demande », écartée : la coupure de ligne de l'OCR empêche la collation mot à mot) ; les trois citations de la version précédente (sans locus ni édition) ont été supprimées car non vérifiables ; *La Vie en miettes* identifiée comme traduction française de *Life in Fragments* (1995 ; Le Rouergue / Chambon, 2003) ; « Le Malaise postmoderne (1997) » retiré — non attesté, remplacé par *Postmodernity and its Discontents* (1997). Reste à vérifier : aucune entrée SEP consacrée à Bauman (recherchée le 2026-12-31 : 404, simples mentions dans d'autres entrées) ; Britannica et Cairn injoignables depuis cette machine (HTTP 403), non recoupés dans ce lot ; traductions françaises de *Liquid Modernity* et de *The Individualized Society* non localisées ; éditions originales anglaises non collationnées (seule la traduction française a été ouverte).*

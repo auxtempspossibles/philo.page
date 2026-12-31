@@ -1,12 +1,4 @@
 {
-  "_commentaire": [
-    "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
-    "reproductible hors ligne. Une entrée = une fiche dont les citations en bloc (« > … »)",
-    "doivent se retrouver MOT À MOT dans les fichiers listés, à la page annoncée.",
-    "Fichiers produits par `python3 scripts/collation.py dump --page <titre> --out <fichier>` ;",
-    "ne jamais éditer un dump à la main : le régénérer. quality_gate.py exécute ce contrôle",
-    "pour chaque fiche déclarée ici (porte 8)."
-  ],
   "fiches": {
     "C_Philosophes/Charles_Renouvier.md": [
       ".collation/renouvier_uchronie_avant-propos.txt",
@@ -361,5 +353,13 @@
     ".collation/saint_simon_nouveau_christianisme_1869.txt": "Henri de Saint-Simon, Nouveau Christianisme (1825), Œuvres, Dentu, 1869, vol. 6-7, p. 99-192 (Wikisource fr, transcription ; p. 108 : « Dieu a dit : Les hommes doivent se conduire en frères à l'égard les uns des autres… » ; p. 117 : « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre »)",
     ".collation/russell_pop1912_ch15.txt": "Bertrand Russell, *The Problems of Philosophy*, New York, H. Holt and Company, 1912 (Home University Library of Modern Knowledge n° 36), ch. XV « The Value of Philosophy » (transcription Wikisource en, page « The Problems of Philosophy/Chapter 15 » ; pas de repères de page imprimé dans la transcription — pages imprimées relevées séparément sur le scan Internet Archive `problemsofphilos1912russ` : p. 249)",
     ".collation/russell_pop1912_ch05.txt": "Bertrand Russell, *The Problems of Philosophy*, New York, H. Holt and Company, 1912 (Home University Library of Modern Knowledge n° 36), ch. V « Knowledge by Acquaintance and Knowledge by Description » (transcription Wikisource en, page « The Problems of Philosophy/Chapter 5 » ; pas de repères de page imprimé — pages imprimées relevées sur le scan Internet Archive `problemsofphilos1912russ` : pp. 73 et 75)"
-  }
+  },
+  "_commentaire": [
+    "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
+    "reproductible hors ligne. Une entrée = une fiche dont les citations en bloc (« > … »)",
+    "doivent se retrouver MOT À MOT dans les fichiers listés, à la page annoncée.",
+    "Fichiers produits par `python3 scripts/collation.py dump --page <titre> --out <fichier>` ;",
+    "ne jamais éditer un dump à la main : le régénérer. quality_gate.py exécute ce contrôle",
+    "pour chaque fiche déclarée ici (porte 8)."
+  ]
 }
