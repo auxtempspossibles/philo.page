@@ -45,6 +45,8 @@
 
 > « Les attractions sont proportionnelles aux destinées. » — (paraphrase) de la « thèse des attractions proportionnelles aux destinées » (*Le Nouveau monde industriel et sociétaire*, 1829, p. 60) ; cf. le « théorème des attractions proportionnelles aux destinées » (préface des éditeurs des Œuvres complètes, 1841).
 
+> « Le mécanisme civilisé est une guerre de chaque individu contre la masse, un régime où chacun trouve son intérêt à duper le public. » — *Le Nouveau monde industriel et sociétaire* (1829), p. 60 — attesté (lecture verbatim dans le scan 1829 listé en Sources) ; la phrase poursuit en nommant la « discorde externe des passions ».
+
 ## Positions et débats
 
 - **Avec Saint-Simon et Owen** : Engels les range ensemble parmi les « socialistes utopiques » (*Socialisme utopique et socialisme scientifique*, 1880) — ils veulent réformer la société par l'exemple, non par la lutte.
