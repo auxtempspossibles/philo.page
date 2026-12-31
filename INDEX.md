@@ -186,7 +186,7 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 - [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, États-Unis
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 10 août 1924, Vincennes (France) d'après la SEP et l'IEP ; divergence signalée sans trancher : Wik
 - [[C_Philosophes/Judith_Butler|Judith Butler]] — Naissance : 24 février 1956, Cleveland (Ohio, États-Unis)
-- [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
+- [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 19 novembre 1925, Poznań (Pologne)
 - [[F_Auteurs_Contemporains/Achille_Mbembe|Achille Mbembe]] — Naissance : 1957, Otélé (Cameroun)
 - [[F_Auteurs_Contemporains/Aime_Cesaire|Aimé Césaire]] — Naissance : 26 juin 1913, Basse-Pointe (Martinique)
 - [[F_Auteurs_Contemporains/Bernard_Stiegler|Bernard Stiegler]] — Naissance : 1er avril 1952, Villebon-sur-Yvette (Essonne, France)
@@ -493,7 +493,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Wittgenstein|Ludwig Wittgenstein]] — Naissance : 26 avril 1889, Wien (Autriche-Hongrie), dans l'une des plus riches familles industrielles et cultu
 - [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
 - [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — Naissance : ~334 av. J.-C., Kition (Chypre) — cité phénicienne et grecque, port prospère du commerce méditerra
-- [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 18 décembre 1925, Łódź (Pologne)
+- [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 19 novembre 1925, Poznań (Pologne)
 
 ## Les auteurs contemporains
 

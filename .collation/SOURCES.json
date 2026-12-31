@@ -1,12 +1,4 @@
 {
-  "_commentaire": [
-    "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
-    "reproductible hors ligne. Une entrée = une fiche dont les citations en bloc (« > … »)",
-    "doivent se retrouver MOT À MOT dans les fichiers listés, à la page annoncée.",
-    "Fichiers produits par `python3 scripts/collation.py dump --page <titre> --out <fichier>` ;",
-    "ne jamais éditer un dump à la main : le régénérer. quality_gate.py exécute ce contrôle",
-    "pour chaque fiche déclarée ici (porte 8)."
-  ],
   "fiches": {
     "C_Philosophes/Charles_Renouvier.md": [
       ".collation/renouvier_uchronie_avant-propos.txt",
@@ -365,5 +357,13 @@
     ".collation/tocqueville_da1848_t2_p2_c7.txt": "idem, tome II, Deuxième partie, chapitre VII (« Du pouvoir qu'exerce la majorité en Amérique sur la pensée », p. 128-146)",
     ".collation/tocqueville_da1848_t3_p2_c2.txt": "idem, tome III, Deuxième partie, chapitre II (« De l'individualisme dans les pays démocratiques », p. 195-199)",
     ".collation/tocqueville_da1848_t4_p4_c6.txt": "idem, tome IV, Quatrième partie, chapitre VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre », p. 309-319)"
-  }
+  },
+  "_commentaire": [
+    "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
+    "reproductible hors ligne. Une entrée = une fiche dont les citations en bloc (« > … »)",
+    "doivent se retrouver MOT À MOT dans les fichiers listés, à la page annoncée.",
+    "Fichiers produits par `python3 scripts/collation.py dump --page <titre> --out <fichier>` ;",
+    "ne jamais éditer un dump à la main : le régénérer. quality_gate.py exécute ce contrôle",
+    "pour chaque fiche déclarée ici (porte 8)."
+  ]
 }
