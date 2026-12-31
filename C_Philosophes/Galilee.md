@@ -94,7 +94,7 @@
 ## Citations marquantes
 > “It is written in the language of mathematics, and its characters are triangles, circles, and other geometrical figures, without which it is humanly impossible to understand a single word of it; without these, one is wandering around in a dark labyrinth.” — *Il Saggiatore* (1623), trad. Stillman Drake, 1960, p. 184. **Statut : attesté dans l’œuvre.**
 
-> “A motion is said to be uniformly accelerated, when starting from rest, it acquires, during equal time-intervals, equal increments of speed.” — *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (1638), 3e jour, trad. Crew–De Salvio, 1914, p. 198. **Statut : collationnée mot à mot** (2026-10-30) sur le texte de cette traduction, la pagination [198] apparaissant dans la page.
+> “A motion is said to be uniformly accelerated, when starting from rest, it acquires, during equal time-intervals, equal increments of speed.” — *Discorsi e dimostrazioni matematiche intorno a due nuove scienze* (1638), 3e jour, trad. Crew–De Salvio, 1914, p. 162. **Statut : attestée** — confrontée mot à mot à l’édition numérisée ouverte (Internet Archive, exemplaire `twonewsciences0000gali`, scan 0192 ; folio imprimé 162 lu sur l’image) ; la mention « p. 198 » de l’état antérieur reposait sur le marqueur entre crochets [199], autre pagination de l’édition, et est corrigée le 2026-12-31.
 
 > “All experiments practicable upon the earth are insufficient measures for proving its mobility, since they are indifferently adaptable to an earth in motion or at rest.” — *Dialogo sopra i due massimi sistemi del mondo* (1632), « Au lecteur discret », trad. Stillman Drake, 1967, p. 6. **Statut : attesté dans la traduction savante ; ne pas confondre avec l’aphorisme « Mesure ce qui est mesurable ».**
 
@@ -114,14 +114,14 @@
 - **Eppur si muove :** la phrase ne figure dans aucun acte de 1633 ni dans la *Relation* de Viviani ; sa propagation est **attribuée à des récits ultérieurs**, sans statut de citation attestée. Elle reste une légende, non une parole prouvée.
 - **Procès :** le mot « épuration » est une hypothèse historiographique ; les pièces de 1615, 1616 et 1633 doivent être lues ensemble, avec leurs versions et leurs dates contestées.
 
-## Sources de fact-check
-- Stanford Encyclopedia of Philosophy, « Galileo Galilei », révision du 17 décembre 2025, §§1–5.
-- Internet Encyclopedia of Philosophy, « Marsilio Ficino » et « Nicholas of Cusa », notices consultées le 23 septembre 2026, pour distinguer contexte et filiation directe.
-- Encyclopaedia Britannica, Albert Van Helden, « Galileo », mise à jour du 28 juillet 2026 ; « Vincenzo Galilei ».
-- Galileo Galilei, *Le Opere*, éd. Antonio Favaro, 20 vol., Florence, 1890–1909 ; *Discorsi*, trad. Crew–De Salvio, 1914 ; *Dialogo*, trad. Stillman Drake, 1967.
-- *Sidereus Nuncius*, trad. Albert Van Helden, University of Chicago Press, 1989 ; *The Assayer*, trad. Stillman Drake, 1960.
-- Maurice Finocchiaro, *The Galileo Affair: A Documentary History*, University of California Press, 1989 ; *Retrying Galileo, 1633–1992*, 2005.
-- Henry Ansgar Kelly, « Galileo’s Non-Trial (1616), Pre-Trial (1632–1633), and Trial », *Church History* 85.4, 2016 ; Marco Beretta, « The Organization of Experimentalism at the Accademia del Cimento », *Notes and Records of the Royal Society* 54.2, 2000.
+## Sources
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy, « Galileo Galilei »](https://plato.stanford.edu/entries/galileo/) — doctrine, méthode et procès (§§ 1–5, révision du 17 décembre 2025).
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy, « Ficino, Marsilio »](https://iep.utm.edu/ficino/) — contexte platonicien florentin, servi à retirer la filiation ficinienne directe (voir *Notes critiques*).
+- **Encyclopédie** — [Encyclopaedia Britannica, « Galileo Galilei »](https://www.britannica.com/biography/Galileo) — chronologie biographique (dates, charges) ; hôte protégé anti-bot depuis cette machine (403), notice relue au navigateur.
+- **Source primaire** — [Galileo Galilei, *Two New Sciences*, trad. Henry Crew et Alfonso De Salvio (1914)](https://archive.org/details/twonewsciences0000gali) — édition numérisée Internet Archive ; 3e jour, folio imprimé 162, définition du mouvement uniformément accéléré confrontée mot à mot (voir *Citations marquantes*).
+- **Wikidata** — [Galileo Galilei (Q307)](https://www.wikidata.org/wiki/Q307) — dates de naissance et de décès, identifiants.
+- **Édition imprimée** — Galileo Galilei, *Le Opere*, éd. Antonio Favaro, 20 vol., Florence, 1890–1909 ; *Dialogo*, trad. Stillman Drake, 1967 ; *The Assayer*, trad. Stillman Drake, 1960 ; *Sidereus Nuncius*, trad. Albert Van Helden, University of Chicago Press, 1989.
+- **Étude** — Maurice Finocchiaro, *The Galileo Affair: A Documentary History*, University of California Press, 1989, et *Retrying Galileo, 1633–1992*, 2005 ; Henry Ansgar Kelly, « Galileo’s Non-Trial (1616), Pre-Trial (1632–1633), and Trial », *Church History* 85.4 (2016) ; Marco Beretta, « The Organization of Experimentalism at the Accademia del Cimento », *Notes and Records of the Royal Society* 54.2 (2000).
 
 ## Notes personnelles
 - **« Inventeur de la science moderne » :** formule de réception, pas description. Ce que la fiche documente est plus étroit et plus solide — mathématisation de la philosophie naturelle, contrôle instrumental, primat de l'observation sur l'*ipse dixit* ; la formule est écartée comme mythe de rupture dans *Notes critiques*.
@@ -131,7 +131,6 @@
 
 ---
 *Créée le : 2026-09-06*
-*Enrichie le : 2026-09-23*
-*Fact-check : 2026-09-23 — chronologie, formation, lunette, œuvres, méthode, marées, rapport religion/procès et citations vérifiés ; « tour de Pise », « Mesure ce qui est mesurable », influence directe de Ficin et *Eppur si muove* sont signalés comme non attestés ou rapportés.*
+*Enrichie le : 2026-12-31*
 *Source de première ébauche : Wikipedia / SEP / IEP / encyclopédiephilosophique.fr*
-*Fact-check : 2026-10-30 (spot-check après l'audit de fusion) — sur les 4 citations, **1 collationnée mot à mot** (*Discorsi*, 3e jour, trad. Crew–De Salvio, 1914, p. 198, texte et pagination) ; les 3 autres reposent sur Drake (1960, 1967) et Favaro (vol. V), non consultables ici : elles restent « attestées dans la traduction savante », leur pagination non ouverte. Rien n'est retiré.*
+*Fact-check : 2026-12-31 — vérifié : chronologie, formation, lunette, œuvres et procès (SEP, Britannica, Wikidata Q307) ; la définition du mouvement uniformément accéléré a été confrontée mot à mot à l’édition numérisée ouverte de la traduction Crew–De Salvio (1914), folio imprimé 162 lu sur l’image — la pagination « p. 198 » antérieure, tirée du marqueur entre crochets [199] d’une autre pagination, est corrigée ; « tour de Pise », « Mesure ce qui est mesurable », la filiation ficinienne directe et *Eppur si muove* restent signalés comme non attestés ou rapportés. reste à vérifier : pagination des traductions Drake (1960, 1967) et de Favaro (vol. V), non ouvertes — les trois citations qui y reposent restent « attestées » ; forme exacte du précepte de 1616 (controverse SEP / Kelly).*
