@@ -37,6 +37,12 @@
       ".collation/baudelaire_expo_1855.txt",
       ".collation/baudelaire_ebauche_epilogue.txt"
     ],
+    "C_Philosophes/Arthur_Rimbaud.md": [
+      ".collation/rimbaud_izambard_1871-05-13.txt",
+      ".collation/rimbaud_demeny_1871-05-15.txt",
+      ".collation/rimbaud_voyelles.txt",
+      ".collation/rimbaud_bateau_ivre.txt"
+    ],
     "C_Philosophes/Maslow.md": [
       ".collation/maslow_1943.txt"
     ],
@@ -357,6 +363,10 @@
     ".collation/iep_chomsky.txt": "« Noam Chomsky », Internet Encyclopedia of Philosophy (https://iep.utm.edu/chomsky/) — notice encyclopédique de seconde main, consultée le 2026-12-30 ; pas de pagination",
     ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
     ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)",
-    ".collation/saint_simon_nouveau_christianisme_1869.txt": "Henri de Saint-Simon, Nouveau Christianisme (1825), Œuvres, Dentu, 1869, vol. 6-7, p. 99-192 (Wikisource fr, transcription ; p. 108 : « Dieu a dit : Les hommes doivent se conduire en frères à l'égard les uns des autres… » ; p. 117 : « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre »)"
+    ".collation/saint_simon_nouveau_christianisme_1869.txt": "Henri de Saint-Simon, Nouveau Christianisme (1825), Œuvres, Dentu, 1869, vol. 6-7, p. 99-192 (Wikisource fr, transcription ; p. 108 : « Dieu a dit : Les hommes doivent se conduire en frères à l'égard les uns des autres… » ; p. 117 : « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre »)",
+    ".collation/rimbaud_izambard_1871-05-13.txt": "Arthur Rimbaud, « À Georges Izambard, 13 mai 1871 », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 305-306 (Wikisource fr, page « Œuvres (Rimbaud)/Trois lettres/À Georges Izambard, 13 mai 1871 » ; « JE est un autre » et « Il s'agit d'arriver à l'inconnu par le dérèglement de tous les sens », p. 306)",
+    ".collation/rimbaud_demeny_1871-05-15.txt": "Arthur Rimbaud, « Lettre du Voyant, à Paul Demeny, 15 mai 1871 », texte établi par Roger Gilbert-Lecomte, *Correspondance inédite (1870-1875)*, Éditions des Cahiers libres, 1929, p. 51-63 (Wikisource fr, page « Lettre de Rimbaud à Paul Demeny - 15 mai 1871 » ; « Le poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens », p. 55)",
+    ".collation/rimbaud_voyelles.txt": "Arthur Rimbaud, « Voyelles », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 89 (Wikisource fr, page « Œuvres (Rimbaud)/Poésies/Voyelles »)",
+    ".collation/rimbaud_bateau_ivre.txt": "Arthur Rimbaud, « Le Bateau ivre », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 110-114 (Wikisource fr, page « Œuvres (Rimbaud)/Poésies/Le bateau ivre » ; « Ô que ma quille éclate ! Ô que j'aille à la mer ! », p. 114)"
   }
 }
