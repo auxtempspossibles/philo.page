@@ -29,7 +29,7 @@
 - **L'analogie newtonienne** : Fourier transpose l'attraction universelle aux passions humaines ; les « attractions » sont la loi du monde social comme la gravitation est celle du monde physique.
 - **Les phases de l'histoire** : après l'édenisme, la sauvagerie, le patriarcat, la barbarie et la civilisation viennent le garantisme, le sociantisme et l'harmonie. La « civilisation » n'est donc qu'une étape, la plus hypocrite selon lui.
 - **La critique du commerce** : le commerçant est un parasite qui vit de l'écart entre prix d'achat et prix de vente ; l'agiotage, l'accaparement et la spéculation sont dénoncés avant Marx, dans un vocabulaire moral.
-- **L'émancipation des femmes** : « l'extension des privilèges de la femme est le principe général de tous les progrès sociaux » (*Théorie des quatre mouvements*, 1822) — formule reprise par les féministes du XXe siècle.
+- **L'émancipation des femmes** : « l'extension des privilèges de la femme est le principe général de tous les progrès sociaux » (*Théorie des quatre mouvements*, 1808 ; seconde partie, p. 196 des Œuvres complètes, éd. 1841) — formule reprise par les féministes du XXe siècle.
 - **L'utopie amoureuse** : dans *Le Nouveau Monde amoureux*, il propose une liberté sexuelle organisée, qui fit scandale et ne fut publiée qu'en 1967.
 
 ## Courant / École philosophique
@@ -41,7 +41,9 @@
 - **Il a influencé :** Proudhon (le milieu fouriériste), Marx et Engels (dette critique), Godin (le familistère), Breton et les surréalistes (*Ode à Fourier*, 1947)
 
 ## Citations marquantes
-> « Les attractions sont proportionnelles aux destinées. » — *Théorie des quatre mouvements* (1808)
+> « L'extension des privilèges des femmes est le principe général de tous les progrès sociaux. » — *Théorie des quatre mouvements* (1808), seconde partie, p. 196 (Œuvres complètes, éd. 1841) — attesté ; la formule circule aussi au singulier (« de la femme ») et sans « général ».
+
+> « Les attractions sont proportionnelles aux destinées. » — (paraphrase) de la « thèse des attractions proportionnelles aux destinées » (*Le Nouveau monde industriel et sociétaire*, 1829, p. 60) ; cf. le « théorème des attractions proportionnelles aux destinées » (préface des éditeurs des Œuvres complètes, 1841).
 
 ## Positions et débats
 
@@ -92,8 +94,17 @@
 - Distinguer l'utopie industrielle (phalanstère) de l'utopie amoureuse (*Le Nouveau Monde amoureux*, inédit jusqu'en 1967).
 - Comparer avec Owen (coopération ouvrière, réforme par l'éducation) et Saint-Simon (organisation savante et industrielle).
 
+## Sources
+- **Source primaire** — [Charles Fourier, *Théorie des quatre mouvements et des destinées générales* (1808), Œuvres complètes (1841), t. I](https://fr.wikisource.org/wiki/Th%C3%A9orie_des_quatre_mouvements/Pr%C3%A9face_des_%C3%A9diteurs) — transcription Wikisource de l'édition Œuvres complètes (1841) ; la préface des éditeurs atteste le « théorème des attractions proportionnelles aux destinées » et le millésime 1808
+- **Source primaire** — [Charles Fourier, *Théorie des quatre mouvements* (1841, scan Internet Archive)](https://archive.org/details/thoriedesquatre00fourgoog) — exemplaire consulté ; la citation sur les privilèges des femmes a été relue en seconde partie, p. 196
+- **Source primaire** — [Charles Fourier, *Traité de l'association domestique-agricole* (1822, scan Internet Archive)](https://archive.org/details/traitdelassocia00fourgoog) — le phalanstère en détail
+- **Source primaire** — [Charles Fourier, *Le Nouveau monde industriel et sociétaire* (1829, scan Internet Archive)](https://archive.org/details/lenouveaumondein00four) — « thèse des attractions proportionnelles aux destinées », p. 60
+- **Encyclopédie** — [Encyclopædia Britannica, « Charles Fourier »](https://www.britannica.com/biography/Charles-Fourier) — dates (7 avril 1772, Besançon – 10 octobre 1837, Paris), Fourierisme, phalanstère (accès automatisé bloqué en 403 depuis cette machine : contenu recoupé via l'instantané Wayback du 2026-11-22)
+- **Encyclopédie (XIXe)** — [Pierre Larousse, *Grand dictionnaire universel du XIXe siècle*, « Fourier (François-Marie-Charles), créateur de la théorie sociale qui porte son nom »](https://fr.wikisource.org/wiki/Grand_dictionnaire_universel_du_XIXe_si%C3%A8cle/FOURIER_%28Fran%C3%A7ois-Marie-Charles%29,_cr%C3%A9ateur_de_la_th%C3%A9orie_sociale_qui_porte_son_nom) — notice biographique contemporaine
+- **Données** — [Wikidata Q181707](https://www.wikidata.org/wiki/Q181707) — dates de naissance et de mort (1772-1837), lieux (Besançon, Paris)
+
 ---
 *Créée le : 2026-09-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
-*Audit fusion : 2026-10-29 — sections réinjectées relues ; date (1808) ajoutée à la citation ; reste à unifier la date de la *Théorie des quatre mouvements*, donnée 1822 ailleurs dans la fiche.*
+*Fact-check : 2026-12-31 — vérifié : dates de vie (7 avril 1772 à Besançon, 10 octobre 1837 à Paris) d'après Wikidata (Q181707) et Britannica ; la Théorie des quatre mouvements est datée de 1808 — l'année 1822 correspond au Traité de l'association domestique-agricole, la fiche unifie donc la date ; la citation sur les privilèges des femmes est attestée dans la Théorie (édition Œuvres complètes 1841, seconde partie, p. 196), la formule circulant aussi au singulier et sans « général » ; les « attractions proportionnelles aux destinées » sont attestées comme « thèse » (Le Nouveau monde industriel et sociétaire, 1829, p. 60) et « théorème » (préface des éditeurs, 1841), l'aphorisme de la fiche en étant une paraphrase ; Le Nouveau monde amoureux (rédigé vers 1816-1822) a été publié pour la première fois en 1967. Reste à vérifier : la pagination de l'édition originale de 1808 (la relecture a été faite sur l'édition Œuvres complètes 1841) ; l'année exacte du familistère de Guise (1859 correspondant au début des travaux de Jean-Baptiste Godin).*
