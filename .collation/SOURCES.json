@@ -8,6 +8,10 @@
     "pour chaque fiche déclarée ici (porte 8)."
   ],
   "fiches": {
+    "C_Philosophes/Charles_Renouvier.md": [
+      ".collation/renouvier_uchronie_avant-propos.txt",
+      ".collation/renouvier_les_dilemmes_metaphysique_pure_int.txt"
+    ],
     "C_Philosophes/Voltaire.md": [
       ".collation/voltaire_candide_garnier_c1.txt",
       ".collation/voltaire_candide_garnier_c30.txt",

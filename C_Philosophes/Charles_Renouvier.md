@@ -29,7 +29,7 @@
 ## Idées clés — développement
 
 - **Le finitisme contre l'absolu** : Renouvier refuse à la fois la substance spinoziste, l'Infini hégélien et le noumène kantien ; le monde est un système de relations entre termes finis, et la « loi de nombre » structure toute réalité.
-- **La foi comme acte** : la certitude pratique ne se démontre pas, elle se décide — « croire, c'est vouloir » ; la liberté est un postulat que l'on assume, non une conclusion théorique.
+- **La foi comme acte** : la certitude pratique ne se démontre pas, elle se décide — la croyance est un acte de la volonté libre ; la liberté est un postulat que l'on assume, non une conclusion théorique.
 - **L'uchronie comme méthode** : dans *Uchronie* (1876), il refait l'histoire de l'Empire romain pour montrer que le christianisme n'était pas nécessaire ; le contrefactuel sert à établir que l'histoire est ouverte.
 - **La morale sans métaphysique** : la *Science de la morale* fonde le devoir sur la dignité des personnes et la réciprocité, sans recours à un législateur divin.
 - **Le personnalisme** : la personne est le seul absolu acceptable ; les relations entre personnes (justice, amour, association) constituent la réalité sociale et politique.
@@ -44,7 +44,12 @@
 - **Il a influencé :** James (la sortie de la dépression, 1870), Boutroux, Hamelin, Brunschvicg, la philosophie républicaine (Ferry, Buisson), le personnalisme (Mounier en hérite à distance)
 
 ## Citations marquantes
-> « Uchronie : l'utopie dans l'histoire. » — sous-titre d'*Uchronie* (1876, histoire contrefactuelle)
+
+> « L'écrivain compose une uchronie, utopie des temps passés. Il écrit l'histoire, non telle qu'elle fut, mais telle qu'elle aurait pu être, à ce qu'il croit, et il ne nous avertit ni de ses erreurs volontaires, ni de son but. » — *Uchronie*, « Avant-propos de l'éditeur », 2ᵉ éd., Félix Alcan, 1901 (le même avant-propos ouvre la 1ʳᵉ édition de 1876, relue en numérisation). **Statut : collationné** (2026-12-31, texte Wikisource de l'édition Alcan 1901).
+
+> « D'après ce principe, la nature de l'esprit est telle, que nulle connaissance ne peut être atteinte et formulée, et par conséquent nulle existence réelle conçue, autrement qu'à l'aide de ses relations, et, en elle-même, comme un système de relations. » — *Les Dilemmes de la métaphysique pure*, Introduction, § V (« La réalité et le réalisme »), **p. 11**. **Statut : collationné** (2026-12-31, éd. Félix Alcan, 1901, via Wikisource).
+
+> « Les moyens d'information et de jugement sont demandés à la logique, à la psychologie, à l'histoire de la philosophie, qui est une sorte d'expérience variée et répétée des solutions possibles. » — *Les Dilemmes de la métaphysique pure*, Introduction, § VI (« Définition du dilemme métaphysique »), **p. 12**. **Statut : collationné** (2026-12-31, éd. Félix Alcan, 1901, via Wikisource).
 
 ## Positions et débats
 
@@ -74,6 +79,16 @@
 - **Continuité · [[05_XIXe_Siecle/Spiritualisme/Spiritualisme|Spiritualisme français]]** → l'aile critique et finitiste du courant espiritualiste (voir la fiche de courant).
 - **Opposition · [[C_Philosophes/Spinoza|Spinoza]]** → refus du monisme : les personnes ne sont pas des modes d'une substance.
 
+## Sources
+- **Source primaire collationnée** — [Charles Renouvier, *Les Dilemmes de la métaphysique pure*, Introduction (éd. Félix Alcan, 1901)](https://fr.wikisource.org/wiki/Les_Dilemmes_de_la_m%C3%A9taphysique_pure/Introduction) — p. 11 collationnée : le réel conçu « comme un système de relations »
+- **Source primaire collationnée** — [Charles Renouvier, *Uchronie*, « Avant-propos de l'éditeur » (2ᵉ éd., Félix Alcan, 1901)](https://fr.wikisource.org/wiki/Uchronie/Avant-propos) — avant-propos collationné : définition de l'uchronie, « utopie des temps passés »
+- **Source primaire** — [Charles Renouvier, *Uchronie (l'Utopie dans l'histoire)*, 1ʳᵉ éd. 1876 (Bureau de la *Critique philosophique*)](https://archive.org/details/bub_gb_XXtJAAAAMAAJ) — titre complet et même avant-propos relus sur la numérisation Internet Archive
+- **Source primaire** — [Ch. Renouvier et L. Prat, *La nouvelle monadologie* (Paris, Armand Colin, 1899)](https://archive.org/details/lanouvellemonad01pratgoog) — page de titre vérifiée : co-auteur L. Prat, millésime 1899
+- **Source primaire** — [Charles Renouvier, *Essais de critique générale* (éd. 1912)](https://archive.org/details/essaisdecritique03renouoft) — introduction sur la certitude et la volonté libre consultée : la croyance comme acte, la certitude « assiette morale »
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy, « Personalism »](https://plato.stanford.edu/entries/personalism/) — *Le personnalisme* (Paris, F. Alcan, 1903) ; le mot « personalisme » introduit en français par Renouvier en 1903
+- **Étude** — [Laurent Fedi, « Renouvier, Charles Bernard (1815–1903) », *Routledge Encyclopedia of Philosophy*](https://www.rep.routledge.com/articles/biographical/renouvier-charles-bernard-1815-1903/v-1) — DOI 10.4324/9780415249126-DC063-1 : néo-criticisme, criticisme de la substance et de l'infini actuel, certitude reposant sur la liberté
+- **Référentiel** — [Wikidata, Q220856](https://www.wikidata.org/wiki/Q220856) — dates (1815-01-01, 1903-09-01), Montpellier et Prades, formation à l'École polytechnique
+
 ## Voir aussi
 - **Période** → [[05_XIXe_Siecle/periode|XIXe siècle]].
 - **Courant** → néo-criticisme · personnalisme · [[05_XIXe_Siecle/Idealisme/Idealisme|Idéalisme]] (critiqué, kantien corrigé).
@@ -88,13 +103,13 @@
 ## Notes personnelles
 - Renouvier est l'un des rares philosophes français à avoir construit un **système critique complet** (logique, psychologie, morale, histoire) — et le plus méconnu.
 - Sa dette envers Lequier est un cas émouvant : il publie les écrits de son ami mort pour lui donner la postérité qu'il n'a pas eue.
-- Le rapport Renouvier-Pillon et l'école néo-criticiste reste à documenter — la revue *La Critique philosophique* est la source principale.
+- Le rapport Renouvier-Pillon et l'école néo-criticiste mérite d'être documenté plus avant : la revue *La Critique philosophique* (1872-1889) en est la source principale.
 - Le « droit de croire » de James vient de Renouvier : c'est la meilleure entrée pour mesurer l'influence française sur le pragmatisme américain.
 - Sa critique de l'Absolu annonce le pluralisme de James et le personnalisme de Mounier : la personne avant la substance.
 
 ## Repères de lecture
 - Trois mots-clés : **finitisme**, **liberté**, **personne**.
-- La foi est un acte de la volonté, non une conclusion théorique : « croire, c'est vouloir ».
+- La foi est un acte de la volonté libre, non une conclusion théorique.
 - L'uchronie est un **outil méthodologique** (penser la contingence), pas un roman historique.
 - Distinguer le néo-criticisme (Kant corrigé) du positivisme (Comte combattu).
 - La morale indépendante est le socle philosophique de l'école laïque et de la IIIe République.
@@ -102,4 +117,4 @@
 ---
 *Créée le : 2026-09-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
-*Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
+*Fact-check : 2026-12-31 — vérifié : dates de vie (1er janvier 1815, Montpellier — 1er septembre 1903, Prades ; Wikidata et chronologies concordantes) ; entrée à l'École polytechnique en 1834 ; *Essais de critique générale* (1er essai en 1854, 2e en 1859, 3e et 4e en 1864) ; *Science de la morale* (1869) ; *Uchronie* achevée en 1876, néologisme « uchronie » inventé par Renouvier ; *La Critique philosophique* fondée avec F. Pillon en 1872, direction de dix-huit ans confirmée par *The Philosophical Review*, I (page ouverte), fin de parution placée au 31 décembre 1889 par la notice de l'époque (extrait de recherche, non collationné) ; *La nouvelle monadologie* (1899, Armand Colin, « Ch. Renouvier et L. Prat » — page de titre lue sur la numérisation) ; *Les Dilemmes de la métaphysique pure* (1901, Alcan) ; *Le Personnalisme* (1903, Alcan — SEP) ; trois citations collationnées sur les éditions Alcan 1901 via Wikisource. Reste à vérifier : la formule « croire, c'est vouloir », souvent attribuée à Renouvier, n'a pas été retrouvée dans les éditions consultées (*Essais*, *Science de la morale*, *Uchronie* 1876 et 1901, *Dilemmes*, *Nouvelle monadologie*) et a été retirée de la fiche ; Britannica (notice biographique) répond 403 depuis cette machine ; Gallica non sondée (403 connu) ; l'influence sur James (1870) et sur la morale laïque (Ferry) reste établie par la littérature secondaire, non collationnée ici.*
