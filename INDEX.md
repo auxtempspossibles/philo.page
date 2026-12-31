@@ -99,7 +99,7 @@ Courants : [[03_Renaissance/Humanisme/Humanisme|Humanisme]] · [[03_Renaissance/
 Courants : [[04_Modernite/Empirisme/Empirisme|Empirisme]] · [[04_Modernite/Lumieres/Lumieres|Lumieres]] · [[04_Modernite/Rationalisme/Rationalisme|Rationalisme]]
 
 - [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
-- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France). Certaines notices du XXe siècle donnent le 17 novembr
 - [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
 - [[C_Philosophes/Diderot|Denis Diderot]] — Naissance : 5 octobre 1713, Langres (Champagne, royaume de France)
 - [[C_Philosophes/George_Berkeley|George Berkeley]] — Naissance : 12 mars 1685, au château de Dysart près de Thomastown, comté de Kilkenny (Irlande) — Britannica, W
@@ -183,7 +183,7 @@ Courants : [[06_Xxe_Siecle/Cybernetique/Cybernetique|Cybernetique]] · [[06_Xxe_
 Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Politique]] · [[07_Contemporain/Genre_et_Critique/Genre_et_Critique|Genre et Critique]] · [[07_Contemporain/IA_Transhumanisme/IA_Transhumanisme|IA Transhumanisme]] · [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme]]
 
 - [[C_Philosophes/Bruno_Latour|Bruno Latour]] — Naissance : 22 juin 1947, Beaune (Côte-d'Or, France)
-- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
+- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, États-Unis
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 10 août 1924, Vincennes (France) d'après la SEP et l'IEP ; divergence signalée sans trancher : Wik
 - [[C_Philosophes/Judith_Butler|Judith Butler]] — Naissance : 24 février 1956, Cleveland (Ohio, États-Unis)
 - [[C_Philosophes/Zygmunt_Bauman|Zygmunt Bauman]] — Naissance : 19 novembre 1925, Poznań (Pologne)
@@ -363,7 +363,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Charles_Sanders_Peirce|Charles Sanders Peirce]] — Naissance : 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
 - [[C_Philosophes/Comte|Auguste Comte]] — Naissance : 19 janvier 1798, Montpellier (Hérault, France) — 1er pluviôse an VI du calendrier républicain (SEP
 - [[C_Philosophes/Condillac|Étienne Bonnot de Condillac]] — Naissance : 30 septembre 1714, Grenoble (Dauphiné, royaume de France)
-- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France)
+- [[C_Philosophes/D_Alembert|Jean Le Rond d'Alembert]] — Naissance : 16 novembre 1717, Paris (royaume de France). Certaines notices du XXe siècle donnent le 17 novembr
 - [[C_Philosophes/Deleuze|Gilles Deleuze]] — Naissance : 18 janvier 1925, Paris (France) — SEP, Wikidata.
 - [[C_Philosophes/Derrida|Jacques Derrida]] — Naissance : 15 juillet 1930, El-Biar (Alger, Algérie) — SEP, BnF.
 - [[C_Philosophes/Descartes|René Descartes]] — Naissance : 31 mars 1596, La Haye en Touraine (actuelle Descartes, Indre-et-Loire)
@@ -396,7 +396,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Habermas|Jürgen Habermas]] — Naissance et décès : Habermas naît en 1929 et meurt en 2026 (SEP, § 1 ; IEP, notice « Jürgen Habermas (1929–20
 - [[C_Philosophes/Hannah_Arendt|Hannah Arendt]] — Naissance : 14 octobre 1906 à Linden, alors commune indépendante, aujourd’hui quartier de Hanovre (Allemagne).
-- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, Washington D.C. (États-Unis)
+- [[C_Philosophes/Hardt_et_Negri|Michael Hardt & Antonio Negri]] — Naissance : 1960, États-Unis
 - [[C_Philosophes/Hegel|Georg Wilhelm Friedrich Hegel]] — Naissance : 27 août 1770, Stuttgart (duché de Wurtemberg, Saint-Empire romain germanique)
 - [[C_Philosophes/Heidegger|Martin Heidegger]] — Naissance : 1889, Messkirch (Allemagne)
 - [[C_Philosophes/Helvetius|Claude Adrien Helvétius]] — Naissance : 26 janvier 1715, Paris (royaume de France)

@@ -4,20 +4,20 @@
 - **Naissance :** 10 septembre 1839, Cambridge, Massachusetts (États-Unis)
 - **Décès :** 19 avril 1914, Milford, Pennsylvanie (États-Unis)
 - **Contexte historique :** Guerre de Sécession, professionnalisation des sciences américaines, essor du pragmatisme.
-- **Formation / Parcours :** Fils du mathématicien Benjamin Peirce (Harvard). Chimiste et physicien de formation, géodésien au Coast Survey pendant trente ans. Cinq ans à Johns Hopkins (1879-1884), évincé après un scandale privé. Fonde le Metaphysical Club (années 1870) avec James, Holmes et Wright. Fin de vie pauvre à Arisbe (Milford), aidé par James. Œuvre publiée surtout à titre posthume (*Collected Papers*, 1931-1958 ; *Writings*, édition chronologique en cours).
+- **Formation / Parcours :** Fils du mathématicien Benjamin Peirce (Harvard). Chimiste et physicien de formation, géodésien au U.S. Coast Survey pendant trente ans (1861-1891). Cinq ans à Johns Hopkins (1879-1884), évincé après un scandale privé. Fonde le Metaphysical Club (années 1870) avec James, Holmes et Wright. Fin de vie pauvre à Arisbe (Milford), aidé par James. Œuvre publiée surtout à titre posthume (*Collected Papers*, 1931-1958 ; *Writings*, édition chronologique en cours).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Questions concernant certaines facultés attribuées à l'homme* | 1868 | Anti-cartésianisme : pas d'intuition, pas d'introspection pure |
-| *La fixation de la croyance* | 1877 | Doute-croyance ; les quatre méthodes |
-| [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|*Comment rendre nos idées claires*]] | 1878 | La maxime pragmatiste (version française de 1879 citée par Peirce comme autorisée) |
-| *Devinette de l'énigme* | 1887-1888 | Tychisme, synéchisme, agapisme |
-| *Ce qu'est le pragmatisme* | 1905 | Le « pragmaticisme » contre le pragmatisme de James |
-| *L'argument négligé pour la réalité de Dieu* | 1908 | La religion comme instinct rationnel |
+| *Questions concernant certaines facultés attribuées à l'homme* (« Questions Concerning Certain Faculties Claimed for Man ») | 1868 | Anti-cartésianisme : pas d'intuition, pas d'introspection pure (Journal of Speculative Philosophy, vol. 2) |
+| *La fixation de la croyance* (« The Fixation of Belief ») | 1877 | Doute-croyance ; les quatre méthodes (Popular Science Monthly, vol. 12) |
+| [[D_Oeuvres/Comment_rendre_nos_idees_claires_Peirce/Comment_rendre_nos_idees_claires_Peirce|*Comment rendre nos idées claires*]] (« How to Make Our Ideas Clear ») | 1878 | La maxime pragmatiste (Popular Science Monthly, vol. 12, p. 293) |
+| *A Guess at the Riddle* (MS 909) | 1887-1888 | Manuscrit inachevé ; cosmologie du hasard (tychisme), de la loi et de la prise d'habitude |
+| *Ce qu'est le pragmatisme* (« What Pragmatism Is ») | 1905 | Le « pragmaticisme » contre le pragmatisme de James (The Monist) |
+| *L'argument négligé pour la réalité de Dieu* (« A Neglected Argument for the Reality of God ») | 1908 | La religion comme instinct rationnel (The Hibbert Journal) |
 
 ## Idées clés
-1. **La maxime pragmatiste** — « Considérer quels effets pratiques nous pensons que l'objet de notre conception peut produire : la conception de tous ces effets est la conception complète de l'objet » (*How to Make Our Ideas Clear*, 1878) (1878).
+1. **La maxime pragmatiste** — « Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object » (*How to Make Our Ideas Clear*, 1878, *Popular Science Monthly*, vol. 12, p. 293).
 2. **Pragmaticisme contre pragmatisme** — En 1905, Peirce se démarque de James : pas de vérité-utile, mais clarification logique des concepts et **faillibilisme** assumé.
 3. **La sémiotique** — Tout signe unit *representamen*, objet et *interprétant* ; trois sortes : icône (ressemblance), indice (connexion causale), symbole (convention).
 4. **Les trois catégories** — Priméité (qualité, possibilité), secondéité (résistance, fait, existence), tiercéité (loi, médiation, signification) : grammaire de toute expérience.
@@ -43,7 +43,12 @@
 - **Il a influencé :** James, [[C_Philosophes/John_Dewey|Dewey]], Royce, Morris, Jakobson et Eco (la sémiotique), Apel et Habermas, Putnam, Rorty
 
 ## Citations marquantes
-> « Considérer quels effets pratiques… : la conception de tous ces effets est la conception complète de l'objet. » — *Comment rendre nos idées claires* (1878), **traduction** de la maxime pragmatiste (« Consider what effects… »).
+
+> « Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object. » — *How to Make Our Ideas Clear* (1878), *Popular Science Monthly*, vol. 12, p. 293 (attesté ; texte relu sur le scan Internet Archive ; la version d'EP1: 132 lit « those effects »).
+
+> « Few persons care to study logic, because everybody conceives himself to be proficient enough in the art of reasoning already. » — *The Fixation of Belief* (1877), § I, p. 1 (attesté ; texte relu sur en.wikisource.org).
+
+> « We have no power of Intuition, but every cognition is determined logically by previous cognitions. » — *Some Consequences of Four Incapacities* (1868), Journal of Speculative Philosophy, vol. 2, nᵒ 3 (attesté ; texte relu sur en.wikisource.org ; l'une des « quatre négations » anti-cartésiennes).
 
 ## Positions et débats
 
@@ -93,8 +98,19 @@
 - À documenter : la logique des relatifs et les diagrammes existentiels, encore peu présents dans le corpus.
 - Le « pragmaticisme » est un avertissement : le pragmatisme populaire (« ce qui marche ») n'est pas la doctrine de Peirce.
 
+## Sources
+- **Source primaire** — [Charles S. Peirce, *The Fixation of Belief* (1877)](https://en.wikisource.org/wiki/The_Fixation_of_Belief) — texte intégral consulté (Popular Science Monthly, vol. 12, novembre 1877)
+- **Source primaire** — [Charles S. Peirce, *Some Consequences of Four Incapacities* (1868)](https://en.wikisource.org/wiki/The_Journal_of_Speculative_Philosophy/Volume_2/Number_3/Some_Consequences_of_Four_Incapacities) — Journal of Speculative Philosophy, vol. 2, nᵒ 3
+- **Source primaire** — [Charles S. Peirce, *A Neglected Argument for the Reality of God* (1908)](https://en.wikisource.org/wiki/A_Neglected_Argument_for_the_Reality_of_God) — The Hibbert Journal (1908), texte consulté
+- **Source primaire (scan)** — [The Popular Science Monthly, vol. 12, janvier 1878 (Internet Archive)](https://archive.org/details/sim_popular-science_1878-01_12) — contient *How to Make Our Ideas Clear* (p. 286 sq.) ; maxime pragmatiste lue en p. 293
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — Charles Sanders Peirce](https://iep.utm.edu/peirce-charles-sanders/) — notice biographique et doctrinale (1839-1914 ; Coast Survey ; Johns Hopkins dès 1879 ; Metaphysical Club en 1872)
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Pragmatism](https://plato.stanford.edu/entries/pragmatism/) — § 2.1 sur la maxime pragmatiste (citée d'EP1: 132) ; Metaphysical Club ; *Collected Papers* 1931-1958
+- **Étude** — [MacTutor — Charles S. Peirce (1839-1914)](https://mathshistory.st-andrews.ac.uk/Biographies/Peirce_Charles/) — chronologie du Coast Survey (1861-1891) et des années Hopkins
+- **Données** — [Wikidata — Charles Sanders Peirce (Q187520)](https://www.wikidata.org/wiki/Q187520) — dates de naissance (10 septembre 1839) et de décès (19 avril 1914)
+
 ---
 *Créée le : 2026-09-07*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
-*Source de première ébauche : synthèse sans vérification externe — à contrôler (SEP/IEP/Wikipedia)*
-*Audit fusion : 2026-10-29 — sections réinjectées relues ; citation marquée comme traduction française de la maxime pragmatiste.*
+*Source de première ébauche : synthèse sans vérification externe — vérifiée le 2026-12-30 (cf. pied de fiche).*
+*Audit fusion : 2026-10-29 — sections réinjectées relues ; citation remplacée le 2026-12-30 par l'original anglais vérifié.*
+*Fact-check : 2026-12-30 — vérifié : dates de naissance et de décès (Wikidata Q187520 ; MacTutor/DSB) ; maxime pragmatiste lue en p. 293 du Popular Science Monthly vol. 12, janvier 1878 (scan Internet Archive) et confirmée par la SEP (§ 2.1, citant EP1: 132, qui normalise en « those effects ») ; The Fixation of Belief (1877), Some Consequences of Four Incapacities (1868) et A Neglected Argument for the Reality of God (1908) relu sur en.wikisource.org ; trente ans au U.S. Coast Survey (1861-1891 ; biographie Weiss et MacTutor) ; table des œuvres corrigée : A Guess at the Riddle (MS 909, 1887-1888, CP 1.354-416) plutôt que « Devinette de l'énigme », sans agapisme (doctrine ultérieure, exposée dans *Evolutionary Love*) ; reste à vérifier : la « version française de 1879 » de Comment rendre nos idées claires citée par Peirce comme autorisée ; la liste exacte des membres du Metaphysical Club (la SEP dit « around 1870 », l'IEP dit 1872).*
