@@ -337,10 +337,16 @@ collationnée », et non « collationnée ».
 | `it.wikisource.org` | ✅ | `Il Principe/` → **27 sous-pages** · `Discorsi sopra la prima Deca…/` → **148 sous-pages** |
 | `en.wikisource.org` | ✅ | `Fichte's Science of Knowledge` (éd. Knight) et `The Prince` présents |
 | **`zeno.org`** | ❌ injoignable | `curl` **exit 28** (timeout 18-20 s), **0 octet reçu** → le claim est vrai |
-| `britannica.com` | 🟡 | **403** en curl direct ; le scraper `ollama`, lui, y passe |
+| `britannica.com` | 🟡 | **403** en curl direct ; le scraper `ollama`, lui, y passe ; repli **Wayback** mesuré le 2026-12-31 (instantané via l'API `availability`, URL brute en `id_` → 200, voir ci-dessous) |
 | `gallica.bnf.fr` | 🟡 | 200 ou **400 selon l'ark** (un ark inexistant renvoie 400 — ce n'est pas un défaut réseau) |
 | `perseus.tufts.edu` · `gutenberg.org` · `archive.org` | ✅ | 200 (23 961 / 30 438 / 1 872 o en page d'accueil) |
 | `osho.com` · `shop.osho.com` | 🟡 | **403 en `curl`** (Cloudflare) — **atteignable par le navigateur intégré**, qui passe le challenge ; la bibliothèque de l'éditeur y publie des **extraits intégraux** de plusieurs livres (voir le piège du 2026-11-06) |
+
+### Repli Wayback pour Britannica (mesuré le 2026-12-31)
+
+- `https://www.britannica.com/biography/Zeno-of-Citium` répond **403 Cloudflare** « Just a moment... » avec `curl` en UA Chrome 140, avec l'UA `pi-web-fetch`, avec l'UA de `scripts/source_check.py`, et via `r.jina.ai` ; l'outil `web_fetch` de Pi réessaie avec un UA honnête après le challenge Cloudflare et échoue aussi (403).
+- **Contournement** : l'API Wayback `https://archive.org/wayback/available?url=www.britannica.com/biography/Zeno-of-Citium` renvoie un instantané `20261207062958` (status 200). L'URL brute `https://web.archive.org/web/20261207062958id_/https://www.britannica.com/biography/Zeno-of-Citium` répond **200** (~21 Ko gzip, 78 Ko de HTML) avec le titre « Zeno of Citium | Stoic, Cynic, Founder | Britannica ». Le suffixe **`id_`** sert la page d'origine brute (penser à `curl --compressed` ; `web_fetch` gère l'encodage).
+- ⚠️ Le replay Wayback non brut peut renvoyer **429** (limite de débit) : réessayer, ou utiliser l'URL exacte de l'instantané / l'API `availability`. Un instantané est **figé à sa date** : le signaler comme tel, ce n'est pas l'état courant de la page.
 
 ### Les pièges qui produisent de faux « inaccessibles »
 
