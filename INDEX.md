@@ -73,7 +73,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 
 Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]]
 
-- [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
+- [[C_Philosophes/Abelard|Abélard]] — Naissance : vers 1079, Le Pallet (Bretagne, près de Nantes)
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
 - [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
 - [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
@@ -344,7 +344,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 150 fiches, classées alphabétiquement.
 
-- [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
+- [[C_Philosophes/Abelard|Abélard]] — Naissance : vers 1079, Le Pallet (Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
 - [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
