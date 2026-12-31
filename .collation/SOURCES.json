@@ -242,6 +242,10 @@
     "C_Philosophes/Machiavel.md": [
       ".collation/machiavel_peries_louandre1855_prince.txt",
       ".collation/machiavel_peries_louandre1855_discours_livre1.txt"
+    ],
+    "C_Philosophes/Russell.md": [
+      ".collation/russell_pop1912_ch15.txt",
+      ".collation/russell_pop1912_ch05.txt"
     ]
   },
   "editions": {
@@ -346,6 +350,8 @@
     ".collation/chomsky_mainstream_media_1997.txt": "Noam Chomsky, « What Makes Mainstream Media Mainstream », The Progressive, 1997 — texte publié par l'auteur sur chomsky.info (https://chomsky.info/199710__/) ; pas de pagination",
     ".collation/iep_chomsky.txt": "« Noam Chomsky », Internet Encyclopedia of Philosophy (https://iep.utm.edu/chomsky/) — notice encyclopédique de seconde main, consultée le 2026-12-30 ; pas de pagination",
     ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
-    ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)"
+    ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)",
+    ".collation/russell_pop1912_ch15.txt": "Bertrand Russell, *The Problems of Philosophy*, New York, H. Holt and Company, 1912 (Home University Library of Modern Knowledge n° 36), ch. XV « The Value of Philosophy » (transcription Wikisource en, page « The Problems of Philosophy/Chapter 15 » ; pas de repères de page imprimé dans la transcription — pages imprimées relevées séparément sur le scan Internet Archive `problemsofphilos1912russ` : p. 249)",
+    ".collation/russell_pop1912_ch05.txt": "Bertrand Russell, *The Problems of Philosophy*, New York, H. Holt and Company, 1912 (Home University Library of Modern Knowledge n° 36), ch. V « Knowledge by Acquaintance and Knowledge by Description » (transcription Wikisource en, page « The Problems of Philosophy/Chapter 5 » ; pas de repères de page imprimé — pages imprimées relevées sur le scan Internet Archive `problemsofphilos1912russ` : pp. 73 et 75)"
   }
 }

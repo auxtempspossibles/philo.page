@@ -4,9 +4,7 @@
 - **Naissance :** 18 mai 1872, Ravenscroft (Trellech, Monmouthshire, pays de Galles)
 - **Décès :** 2 février 1970, Plas Penrhyn, Penrhyndeudraeth (pays de Galles)
 - **Contexte historique :** Empire britannique, deux guerres mondiales, guerre froide, décolonisation, mouvement antinucléaire.
-- **Parcours :** Orphelin très jeune, élevé par ses grands-parents (le foyer de Lord John Russell). Trinity College (Cambridge), mathématiques puis philosophie. 3e comte Russell (1931). Pacifiste pendant la Première Guerre mondiale : révoqué de Trinity (1916), emprisonné six mois (1918). Professeur aux États-Unis (Chicago, UCLA) ; sa nomination au City College de New York est annulée par un tribunal en 1940 pour ses opinions morales et religieuses. **Prix Nobel de littérature en 1950** (*Mariage et morale*, *La Conquête du bonheur*). Cofondateur du manifeste Russell-Einstein (1955) et des conférences Pugwash, puis du Tribunal Russell sur le Vietnam (1967).
-
-> **Note :** la fiche initiale portait des erreurs corrigées ici — naissance (6 mai 1872, Cambridge → **18 mai 1872**, pays de Galles), décès (Penryn, Cornouailles → **Penrhyndeudraeth**, pays de Galles), et un ouvrage inventé (*La Problématique de l'Angleterre*).
+- **Parcours :** Orphelin très jeune, élevé par ses grands-parents (Lord John Russell, ancien Premier ministre, et Lady Russell, à Pembroke Lodge). Trinity College, Cambridge (entrée en 1890), mathématiques puis sciences morales. 3e comte Russell (1931). Pacifiste pendant la Première Guerre mondiale : révoqué de Trinity (1916), emprisonné cinq mois à la prison de Brixton (1918). Professeur aux États-Unis (Chicago 1938, UCLA 1939) ; sa nomination au City College de New York est annulée par un tribunal en 1940 pour ses opinions morales et religieuses. **Prix Nobel de littérature en 1950** (« in recognition of his varied and significant writings in which he champions humanitarian ideals and freedom of thought »). À l'initiative du manifeste Russell-Einstein (1955) et organisateur principal de la première conférence Pugwash (1957), puis du Tribunal Russell sur la guerre du Vietnam (1966-1967).
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -26,22 +24,22 @@
 | *Autobiography* | 1967-1969 | Témoignage politique et personnel |
 
 ## Idées clés
-1. **Le logicisme** — Les mathématiques sont une extension de la logique pure ; *Principia Mathematica* en fournit la démonstration partielle. Le programme sera ruiné par les théorèmes d'incomplétude de Gödel (1931).
-2. **Le paradoxe de Russell** (1901) — L'ensemble des ensembles qui ne se contiennent pas eux-mêmes se contient et ne se contient pas : contradiction qui ébranle les *Grundgesetze* de Frege et impose la théorie des types.
+1. **Le logicisme** — Les mathématiques sont une extension de la logique pure ; *Principia Mathematica* en fournit la démonstration partielle. Le programme sera mis à mal par les théorèmes d'incomplétude de Gödel (1931).
+2. **Le paradoxe de Russell** (1901) — L'ensemble des ensembles qui ne se contiennent pas eux-mêmes se contient et ne se contient pas : contradiction qui ébranle les *Grundgesetze* de [[C_Philosophes/Gottlob_Frege|Frege]] et impose la théorie des types.
 3. **La théorie des descriptions** — Les descriptions définies (« l'actuel roi de France ») ne sont pas des noms : ce sont des **symboles incomplets**, analysables en quantifications existentielles. Le langage grammatical cache la forme logique.
 4. **Connaissance par acquaintance / par description** — Nous connaissons directement les données sensibles et nos états ; tout le reste est connu par description, à partir de ces éléments.
 5. **L'atomisme logique** — Le monde est fait de faits atomiques indépendants, que le langage analyse en propositions élémentaires ; programme partagé un temps avec le premier Wittgenstein.
 6. **La théorie des types** — Hiérarchie des entités pour éviter l'auto-référence : un ensemble ne peut se contenir lui-même à son propre niveau.
-7. **Le monisme neutre** — Esprit et matière ne sont pas deux substances mais deux organisations d'une même étoffe neutre (proche de William James) : position qui prépare la philosophie de l'esprit contemporaine.
+7. **Le monisme neutre** — Esprit et matière ne sont pas deux substances mais deux organisations d'une même étoffe neutre (proche de [[C_Philosophes/William_James|William James]]) : position qui prépare la philosophie de l'esprit contemporaine.
 
 ## Idées clés — développement
 
-- **La dispute avec Frege** : Russell lui écrit en 1902 pour lui signaler la contradiction ; Frege en reconnaît la portée dans un appendice célèbre — l'épisode marque la naissance de la logique moderne comme problème.
+- **La dispute avec Frege** : Russell lui écrit le 16 juin 1902 pour lui signaler la contradiction ; Frege en reconnaît la portée dans l'appendice au second volume des *Grundgesetze* (1903) — l'épisode marque la naissance de la logique moderne comme problème.
 - **La critique du langage ordinaire** : la forme grammaticale trompe sur la forme logique ; philosopher, c'est traduire — geste fondateur de la philosophie analytique.
 - **La critique de la causalité** : dans « On the Notion of Cause » (1913), la notion de cause est jugée archaïque et remplaçable par des lois fonctionnelles — anticipation des critiques de la causalité.
 - **La construction logique** : dans *Our Knowledge of the External World*, les objets physiques sont reconstruits à partir de données sensibles et de relations — programme du phénoménalisme logique.
 - **L'éthique** : Russell défend une position proche de l'émotivisme et de l'utilitarisme des désirs ; ses textes moraux (*Mariage et morale*, 1929 ; *La Conquête du bonheur*, 1930) ont eu une influence sociale considérable.
-- **L'engagement politique** : de l'opposition à la Première Guerre mondiale au Tribunal Russell sur le Vietnam (1967), sa vie est celle d'un intellectuel public — ce qui lui valut prison, censure et prix Nobel.
+- **L'engagement politique** : de l'opposition à la Première Guerre mondiale au Tribunal Russell sur la guerre du Vietnam (1966-1967), sa vie est celle d'un intellectuel public — ce qui lui valut prison, censure et prix Nobel.
 
 ## Courant / École philosophique
 - Philosophie analytique (fondateur)
@@ -52,7 +50,13 @@
 - **Il a influencé :** Toute la tradition analytique, le positivisme logique.
 
 ## Citations marquantes
-> « Le but de la philosophie est d'élargir notre conception de nous-mêmes et du monde. » — paraphrase de *The Value of Philosophy* (1912) : la philosophie « enlarge[s] our conception of what is possible ».
+Le texte anglais est donné d'après la transcription Wikisource de *The Problems of Philosophy* (édition H. Holt, New York, 1912), collationnée mot à mot ; les traductions françaises sont des traductions de travail.
+
+> « Thus contemplation enlarges not only the objects of our thoughts, but also the objects of our actions and our affections: it makes us citizens of the universe, not only of one walled city at war with all the rest. » — *The Problems of Philosophy*, ch. XV « The Value of Philosophy » (H. Holt, 1912, p. 249) (**Statut : collationné**, transcription Wikisource, `.collation/russell_pop1912_ch15.txt`). Traduction : « La contemplation élargit donc non seulement les objets de nos pensées, mais aussi les objets de nos actions et de nos affections : elle fait de nous des citoyens de l'univers, non d'une seule cité cernée de murs et en guerre avec toutes les autres. »
+
+> « We shall say that we have acquaintance with anything of which we are directly aware, without the intermediary of any process of inference or any knowledge of truths. » — *The Problems of Philosophy*, ch. V « Knowledge by Acquaintance and Knowledge by Description » (H. Holt, 1912, p. 73) (**Statut : collationné**, transcription Wikisource, `.collation/russell_pop1912_ch05.txt`). Traduction : « Nous dirons que nous avons connaissance de quoi que ce soit dont nous sommes directement conscients, sans l'intermédiaire d'aucun processus d'inférence ni d'aucune connaissance de vérités. »
+
+> « All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation. » — *The Problems of Philosophy*, ch. V (H. Holt, 1912, p. 75) (**Statut : collationné**, transcription Wikisource, `.collation/russell_pop1912_ch05.txt`). Traduction : « Toute notre connaissance, connaissance des choses comme connaissance des vérités, repose sur l'acquaintance comme fondement. »
 
 ## Positions et débats
 
@@ -68,13 +72,14 @@
 
 - Russell est l'un des **fondateurs de la philosophie analytique** et de la logique mathématique moderne (avec Frege et Whitehead) ; sa théorie des descriptions reste enseignée comme modèle d'analyse.
 - Sa verve d'essayiste (Nobel 1950) et son engagement public ont fait de lui le philosophe le plus célèbre du XXe siècle auprès du grand public.
+- Deux de ses formules sont devenues emblématiques : la philosophie comme discipline de questions qui « enlarge our conception of what is possible » (*The Problems of Philosophy*, ch. XV, pp. 249-250), et l'aveu « Three passions, simple but overwhelmingly strong, have governed my life: the longing for love, the search for knowledge, and unbearable pity for the suffering of mankind » (*Autobiography*, vol. 1, 1967, pp. 3-4, cité par la SEP).
 - Limite : le programme logiciste a échoué (Gödel, 1931) ; l'atomisme logique a été abandonné par Wittgenstein puis par lui-même.
 - Limite : son œuvre philosophique tardive est moins influente que ses travaux logiques ; *A History of Western Philosophy* est souvent jugée partiale et bâclée.
-- Limite : sa « théière céleste » (1952) et son athéisme militant appartiennent à l'histoire du débat public plus qu'à la philosophie de la religion.
+- Limite : sa « théière céleste » — l'analogie circule depuis le débat BBC de 1948 avec F. Copleston et sa version écrite est donnée dans « Is There a God? » (1952, pp. 547-548, *Collected Papers* vol. 11) — et son athéisme militant appartiennent à l'histoire du débat public plus qu'à la philosophie de la religion.
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Wittgenstein|Wittgenstein]]** : il a découvert son génie et l'a soutenu, bien que leurs approches divergent profondément.
-- **Influence · Frege** : la base logique sur laquelle Russell a construit ses travaux — et le destinataire du paradoxe de 1902.
+- **Influence · [[C_Philosophes/Gottlob_Frege|Frege]]** : la base logique sur laquelle Russell a construit ses travaux — et le destinataire du paradoxe de 1902.
 - **Opposition · [[C_Philosophes/Hegel|Hegel]]** : la révolte contre l'idéalisme britannique d'inspiration hégélienne (Bradley) fonde la tradition analytique.
 - **Continuité · [[C_Philosophes/Norbert_Wiener|Wiener]]** : son étudiant à Cambridge, dont la cybernétique prolonge la logique et le calcul.
 - **Continuité · [[C_Philosophes/Richard_Rorty|Rorty]]** : l'héritage analytique réorienté vers le pragmatisme et la conversation.
@@ -98,8 +103,18 @@
 - Sa postérité est double : technique (logique, philosophie du langage) et publique (essais, Nobel, militantisme) — deux héritages qu'il faut distinguer pour le lire.
 - Détail utile : le paradoxe est aussi un cas d'école sur les limites de la formalisation, à comparer avec les théorèmes de Gödel et la crise des fondements.
 
+## Sources
+- **Source primaire collationnée** — [Bertrand Russell, *The Problems of Philosophy*, ch. XV « The Value of Philosophy » (transcription Wikisource, en)](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_15) — texte collationné mot à mot (`.collation/russell_pop1912_ch15.txt`) ; pages imprimées relevées sur le scan de 1912.
+- **Source primaire collationnée** — [Bertrand Russell, *The Problems of Philosophy*, ch. V « Knowledge by Acquaintance and Knowledge by Description » (transcription Wikisource, en)](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_5) — texte collationné mot à mot (`.collation/russell_pop1912_ch05.txt`).
+- **Édition imprimée** — Bertrand Russell, *The Problems of Philosophy*, New York, H. Holt and Company, 1912 (Home University Library of Modern Knowledge, n° 36) — [fac-similé numérisé (Internet Archive)](https://archive.org/details/problemsofphilos1912russ) — pp. 73, 75 et 249-250 lues sur le scan.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — *Bertrand Russell*](https://plato.stanford.edu/entries/russell/) — chronologie (naissance, Trinity, Brixton 1918, City College 1940, Nobel 1950, manifeste 1955, Pugwash 1957, tribunal 1966), logicisme, paradoxe de 1901, descriptions, monisme neutre, athéisme (« Is There a God? », 1952, pp. 547-548), œuvres et dates.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — *Knowledge by Acquaintance and Knowledge by Description*](https://iep.utm.edu/knowacq/) — distinction acquaintance/description ; cite Russell 1912, p. 46 (pagination d'une autre édition que le scan H. Holt 1912, p. 73).
+- **Étude** — [Nobel Prize — *Bertrand Russell – Facts*](https://www.nobelprize.org/prizes/literature/1950/russell/facts/) — dates de naissance et de décès (18 mai 1872, Trelleck ; 2 février 1970, Penrhyndeudraeth) et motivation du prix 1950.
+- **Autorité** — [Wikidata — Bertrand Russell (Q33760)](https://www.wikidata.org/wiki/Q33760) — naissance (P569 : 1872-05-18), décès (P570 : 1970-02-02), lieu de naissance (P19 : Trellech), lieux de décès (P20 : Plas Penrhyn, Penrhyndeudraeth).
+
 ---
 *Créée le : 2026-09-06*
-*Enrichie et rectifiée le : 2026-10-08 (profondeur ≥ 85 l. ; dates, lieux, ouvrage inventé et coquilles corrigés)*
+*Enrichie et rectifiée le : 2026-10-08 (profondeur ≥ 85 l. ; dates, lieux, ouvrage inventé et coquilles corrigées)*
 *Source de première ébauche : Wikipedia, Stanford Encyclopedia of Philosophy (plato.stanford.edu)*
 *Audit fusion : 2026-10-29 — sections réinjectées relues ; paraphrase « combat contre l'emprise de la magie » retirée : c'est une formule de Wittgenstein (Investigations philosophiques, §109), non de Russell.*
+*Fact-check : 2026-12-31 — vérifié : dates et lieux de naissance et de décès (18 mai 1872, Ravenscroft/Trellech, Monmouthshire ; 2 février 1970, Plas Penrhyn, Penrhyndeudraeth) recoupés entre la chronologie de la SEP, la page « Facts » du Nobel Prize et Wikidata (Q33760) ; prix Nobel 1950 et sa motivation (Nobel Prize) ; révocation de Trinity 1916, City College 1940, 3e comte Russell 1931, Chicago/UCLA 1938-1939 (chronologie SEP) ; détention : la SEP donne cinq mois à Brixton (détenu n° 2917) — la fiche annonçait « six mois », corrigé ; paradoxe découvert en 1901, lettre à Frege du 16 juin 1902 et appendice au t. II des *Grundgesetze* en 1903 (SEP ; fiche Frege) ; manifeste Russell-Einstein 1955, première conférence Pugwash 1957, lancement du tribunal international en 1966 (SEP) ; « théière céleste » : version écrite « Is There a God? » 1952, pp. 547-548 (*Collected Papers* vol. 11) et débat BBC de 1948 avec Copleston (SEP) ; révolte de 1898 avec G. E. Moore (SEP, citant *My Philosophical Development*, 1959, p. 54) ; œuvres et dates (bibliographie SEP : *Marriage and Morals* 1929, *The Conquest of Happiness* 1930, *Autobiography* en 3 vol. 1967-1969) ; les 3 citations du bloc sont collationnées mot à mot sur les transcriptions Wikisource des ch. V et XV de *The Problems of Philosophy* (versionnées dans `.collation/`), les pages imprimées (pp. 73, 75, 249) étant lues sur le scan de l'édition H. Holt 1912 (Internet Archive `problemsofphilos1912russ`) ; la note interne sur les erreurs de la fiche initiale a été retirée du corps et consignée ici ; section « Sources » ajoutée au format canonique. Reste à vérifier : le passage de Wiener à Cambridge (1913-1914), cohérent avec la fiche Wiener du coffre mais non recoupé indépendamment ; la citation « Three passions » n'est que reproduite par la SEP (*Autobiography*, vol. 1, 1967, pp. 3-4) — original non ouvert ; l'IEP cite la citation sur l'acquaintance en p. 46, pagination d'une édition non identifiée (le scan H. Holt 1912 donne p. 73) ; les traductions françaises des citations sont des traductions de travail ; la transcription Wikisource n'est pas une édition proofreadée (aucun repère de page imprimé dans les dumps).*
