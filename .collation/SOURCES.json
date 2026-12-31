@@ -242,6 +242,12 @@
     "C_Philosophes/Machiavel.md": [
       ".collation/machiavel_peries_louandre1855_prince.txt",
       ".collation/machiavel_peries_louandre1855_discours_livre1.txt"
+    ],
+    "C_Philosophes/Tocqueville.md": [
+      ".collation/tocqueville_da1848_t1_intro.txt",
+      ".collation/tocqueville_da1848_t2_p2_c7.txt",
+      ".collation/tocqueville_da1848_t3_p2_c2.txt",
+      ".collation/tocqueville_da1848_t4_p4_c6.txt"
     ]
   },
   "editions": {
@@ -346,6 +352,10 @@
     ".collation/chomsky_mainstream_media_1997.txt": "Noam Chomsky, « What Makes Mainstream Media Mainstream », The Progressive, 1997 — texte publié par l'auteur sur chomsky.info (https://chomsky.info/199710__/) ; pas de pagination",
     ".collation/iep_chomsky.txt": "« Noam Chomsky », Internet Encyclopedia of Philosophy (https://iep.utm.edu/chomsky/) — notice encyclopédique de seconde main, consultée le 2026-12-30 ; pas de pagination",
     ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
-    ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)"
+    ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)",
+    ".collation/tocqueville_da1848_t1_intro.txt": "Alexis de Tocqueville, De la démocratie en Amérique, Pagnerre, 1848 (12e éd.), tome I, Introduction (p. 1-26 ; texte transclus publié sur fr.wikisource.org)",
+    ".collation/tocqueville_da1848_t2_p2_c7.txt": "idem, tome II, Deuxième partie, chapitre VII (« Du pouvoir qu'exerce la majorité en Amérique sur la pensée », p. 128-146)",
+    ".collation/tocqueville_da1848_t3_p2_c2.txt": "idem, tome III, Deuxième partie, chapitre II (« De l'individualisme dans les pays démocratiques », p. 195-199)",
+    ".collation/tocqueville_da1848_t4_p4_c6.txt": "idem, tome IV, Quatrième partie, chapitre VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre », p. 309-319)"
   }
 }
