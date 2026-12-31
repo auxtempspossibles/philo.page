@@ -54,7 +54,7 @@ Aucun ouvrage ne nous étant parvenu, la liste ci-dessous croise les titres tran
 
 > « J'arrivai à bon port lorsque je fis naufrage. » — Diogène Laërce, *Vies*, VII, 4 (attesté ; grec : νῦν εὐπλόηκα, ὅτε νεναυάγηκα ; Hicks : « I made a prosperous voyage when I suffered shipwreck »).
 
-> « La fortune fait fort bien, puisqu'elle me conduit par la à l'étude de la Philosophie. » — variante du naufrage, Diogène Laërce, *Vies*, VII, 5 (attesté ; grec : εὖ γε ποιεῖ ἡ τύχη προσελαύνουσα ἡμᾶς φιλοσοφίᾳ ; Hicks : « It is well done of thee, Fortune, thus to drive me to philosophy ». La formule populaire « Bénie soit la fortune… » appartient à d'autres traductions modernes non relues ici).
+> « La fortune fait fort bien, puisqu'elle me conduit par là à l'étude de la Philosophie. » — variante du naufrage, Diogène Laërce, *Vies*, VII, 5 (attesté ; grec : εὖ γε ποιεῖ ἡ τύχη προσελαύνουσα ἡμᾶς φιλοσοφίᾳ ; Hicks : « It is well done of thee, Fortune, thus to drive me to philosophy ». La formule populaire « Bénie soit la fortune… » appartient à d'autres traductions modernes non relues ici).
 
 > « Je viens, pourquoi m'appelles-tu ? » — vers de la tragédie de Niobé cité par Zénon au moment de sa mort, Diogène Laërce, *Vies*, VII, 28 (attesté ; grec : ἔρχομαι· τί μ' αὔεις;).
 
