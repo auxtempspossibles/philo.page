@@ -242,11 +242,21 @@
     "C_Philosophes/Saint_Simon.md": [
       ".collation/saint_simon_nouveau_christianisme_1869.txt"
     ],
+    "C_Philosophes/Russell.md": [
+      ".collation/russell_pop1912_ch15.txt",
+      ".collation/russell_pop1912_ch05.txt"
+    ],
     "C_Philosophes/Tocqueville.md": [
       ".collation/tocqueville_da1848_t1_intro.txt",
       ".collation/tocqueville_da1848_t2_p2_c7.txt",
       ".collation/tocqueville_da1848_t3_p2_c2.txt",
       ".collation/tocqueville_da1848_t4_p4_c6.txt"
+    ],
+    "C_Philosophes/Arthur_Rimbaud.md": [
+      ".collation/rimbaud_izambard_1871-05-13.txt",
+      ".collation/rimbaud_demeny_1871-05-15.txt",
+      ".collation/rimbaud_voyelles.txt",
+      ".collation/rimbaud_bateau_ivre.txt"
     ]
   },
   "editions": {
@@ -353,10 +363,16 @@
     ".collation/machiavel_peries_louandre1855_prince.txt": "Nicolas Machiavel, *Le Prince*, trad. Jean-Vincent Périès, texte établi par Ch. Louandre, dans *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 5-113 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Le Prince/Texte »)",
     ".collation/machiavel_peries_louandre1855_discours_livre1.txt": "Nicolas Machiavel, *Discours sur la première décade de Tite-Live*, livre I (proémion et chapitres I-LVIII), trad. Jean-Vincent Périès, texte établi par Ch. Louandre, *Œuvres politiques de Machiavel*, Paris, Charpentier, 1855, p. 123-292 (transcription Wikisource fr, page « Œuvres politiques de Machiavel (Louandre)/Discours sur la première décade de Tite-Live/Livre 1 »)",
     ".collation/saint_simon_nouveau_christianisme_1869.txt": "Henri de Saint-Simon, Nouveau Christianisme (1825), Œuvres, Dentu, 1869, vol. 6-7, p. 99-192 (Wikisource fr, transcription ; p. 108 : « Dieu a dit : Les hommes doivent se conduire en frères à l'égard les uns des autres… » ; p. 117 : « La religion doit diriger la société vers le grand but de l'amélioration la plus rapide possible de la classe la plus pauvre »)",
+    ".collation/russell_pop1912_ch15.txt": "Bertrand Russell, *The Problems of Philosophy*, New York, H. Holt and Company, 1912 (Home University Library of Modern Knowledge n° 36), ch. XV « The Value of Philosophy » (transcription Wikisource en, page « The Problems of Philosophy/Chapter 15 » ; pas de repères de page imprimé dans la transcription — pages imprimées relevées séparément sur le scan Internet Archive `problemsofphilos1912russ` : p. 249)",
+    ".collation/russell_pop1912_ch05.txt": "Bertrand Russell, *The Problems of Philosophy*, New York, H. Holt and Company, 1912 (Home University Library of Modern Knowledge n° 36), ch. V « Knowledge by Acquaintance and Knowledge by Description » (transcription Wikisource en, page « The Problems of Philosophy/Chapter 5 » ; pas de repères de page imprimé — pages imprimées relevées sur le scan Internet Archive `problemsofphilos1912russ` : pp. 73 et 75)",
     ".collation/tocqueville_da1848_t1_intro.txt": "Alexis de Tocqueville, De la démocratie en Amérique, Pagnerre, 1848 (12e éd.), tome I, Introduction (p. 1-26 ; texte transclus publié sur fr.wikisource.org)",
     ".collation/tocqueville_da1848_t2_p2_c7.txt": "idem, tome II, Deuxième partie, chapitre VII (« Du pouvoir qu'exerce la majorité en Amérique sur la pensée », p. 128-146)",
     ".collation/tocqueville_da1848_t3_p2_c2.txt": "idem, tome III, Deuxième partie, chapitre II (« De l'individualisme dans les pays démocratiques », p. 195-199)",
-    ".collation/tocqueville_da1848_t4_p4_c6.txt": "idem, tome IV, Quatrième partie, chapitre VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre », p. 309-319)"
+    ".collation/tocqueville_da1848_t4_p4_c6.txt": "idem, tome IV, Quatrième partie, chapitre VI (« Quelle espèce de despotisme les nations démocratiques ont à craindre », p. 309-319)",
+    ".collation/rimbaud_izambard_1871-05-13.txt": "Arthur Rimbaud, « À Georges Izambard, 13 mai 1871 », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 305-306 (Wikisource fr, page « Œuvres (Rimbaud)/Trois lettres/À Georges Izambard, 13 mai 1871 » ; « JE est un autre » et « Il s'agit d'arriver à l'inconnu par le dérèglement de tous les sens », p. 306)",
+    ".collation/rimbaud_demeny_1871-05-15.txt": "Arthur Rimbaud, « Lettre du Voyant, à Paul Demeny, 15 mai 1871 », texte établi par Roger Gilbert-Lecomte, *Correspondance inédite (1870-1875)*, Éditions des Cahiers libres, 1929, p. 51-63 (Wikisource fr, page « Lettre de Rimbaud à Paul Demeny - 15 mai 1871 » ; « Le poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens », p. 55)",
+    ".collation/rimbaud_voyelles.txt": "Arthur Rimbaud, « Voyelles », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 89 (Wikisource fr, page « Œuvres (Rimbaud)/Poésies/Voyelles »)",
+    ".collation/rimbaud_bateau_ivre.txt": "Arthur Rimbaud, « Le Bateau ivre », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 110-114 (Wikisource fr, page « Œuvres (Rimbaud)/Poésies/Le bateau ivre » ; « Ô que ma quille éclate ! Ô que j'aille à la mer ! », p. 114)"
   },
   "_commentaire": [
     "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
