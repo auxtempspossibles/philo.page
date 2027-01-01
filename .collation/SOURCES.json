@@ -257,6 +257,11 @@
       ".collation/rimbaud_demeny_1871-05-15.txt",
       ".collation/rimbaud_voyelles.txt",
       ".collation/rimbaud_bateau_ivre.txt"
+    ],
+    "C_Philosophes/Stephane_Mallarme.md": [
+      ".collation/mallarme_divagations1897_crise_de_vers.txt",
+      ".collation/mallarme_divagations1897_livre_spirituel.txt",
+      ".collation/mallarme_oc1949_huret_891.txt"
     ]
   },
   "editions": {
@@ -372,7 +377,10 @@
     ".collation/rimbaud_izambard_1871-05-13.txt": "Arthur Rimbaud, « À Georges Izambard, 13 mai 1871 », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 305-306 (Wikisource fr, page « Œuvres (Rimbaud)/Trois lettres/À Georges Izambard, 13 mai 1871 » ; « JE est un autre » et « Il s'agit d'arriver à l'inconnu par le dérèglement de tous les sens », p. 306)",
     ".collation/rimbaud_demeny_1871-05-15.txt": "Arthur Rimbaud, « Lettre du Voyant, à Paul Demeny, 15 mai 1871 », texte établi par Roger Gilbert-Lecomte, *Correspondance inédite (1870-1875)*, Éditions des Cahiers libres, 1929, p. 51-63 (Wikisource fr, page « Lettre de Rimbaud à Paul Demeny - 15 mai 1871 » ; « Le poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens », p. 55)",
     ".collation/rimbaud_voyelles.txt": "Arthur Rimbaud, « Voyelles », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 89 (Wikisource fr, page « Œuvres (Rimbaud)/Poésies/Voyelles »)",
-    ".collation/rimbaud_bateau_ivre.txt": "Arthur Rimbaud, « Le Bateau ivre », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 110-114 (Wikisource fr, page « Œuvres (Rimbaud)/Poésies/Le bateau ivre » ; « Ô que ma quille éclate ! Ô que j'aille à la mer ! », p. 114)"
+    ".collation/rimbaud_bateau_ivre.txt": "Arthur Rimbaud, « Le Bateau ivre », dans *Œuvres*, texte établi par Paul Hartmann, Mercure de France, 1958, p. 110-114 (Wikisource fr, page « Œuvres (Rimbaud)/Poésies/Le bateau ivre » ; « Ô que ma quille éclate ! Ô que j'aille à la mer ! », p. 114)",
+    ".collation/mallarme_divagations1897_crise_de_vers.txt": "Stéphane Mallarmé, Divagations, Eugène Fasquelle, Paris, 1897, « Crise de vers » (p. 235-251) — transcription Wikisource, p. 246 et 251 collationnées",
+    ".collation/mallarme_divagations1897_livre_spirituel.txt": "Stéphane Mallarmé, Divagations, Eugène Fasquelle, Paris, 1897, « Le Livre, instrument spirituel » (p. 273-280) — transcription Wikisource, p. 273 collationnée",
+    ".collation/mallarme_oc1949_huret_891.txt": "Stéphane Mallarmé, Œuvres complètes, Bibliothèque de la Pléiade (transcription Wikisource non relue, p. 891) — réponse à l'enquête de Jules Huret, Le Figaro, 1891"
   },
   "_commentaire": [
     "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
