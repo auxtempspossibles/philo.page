@@ -257,6 +257,11 @@
       ".collation/rimbaud_demeny_1871-05-15.txt",
       ".collation/rimbaud_voyelles.txt",
       ".collation/rimbaud_bateau_ivre.txt"
+    ],
+    "C_Philosophes/Paul_Verlaine.md": [
+      ".collation/verlaine_jadis1884_artpoetique.txt",
+      ".collation/verlaine_rsp1902_ilpleure.txt",
+      ".collation/verlaine_sagesse1902_ciel.txt"
     ]
   },
   "editions": {
