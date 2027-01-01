@@ -1,0 +1,37 @@
+# source : scan Monoskop de l'édition Galilée, 1981 —
+#          https://monoskop.org/images/9/90/BAUDRILLARD_Jean_-_1981_-_Simulacres_et_simulation.pdf
+# imprimé : Jean Baudrillard, *Simulacres et simulation*, Paris, Galilée, 1981 (225 pages scannées).
+# texte : transcription faite PAGE PAR PAGE SUR L'IMAGE du scan (rendu 300 ppp ; pages PDF 3, 4, 5 et 11
+#         = folios imprimés 9, 10, 11 et 17) ; la couche OCR Adobe Paper Capture du PDF, bruitée
+#         (`simNlacre`, `c'e1t`, `qNi`…), n'a servi qu'à localiser les passages et n'est pas recopiée.
+# repères : `@@PAGE n@@` = folio imprimé lu sur l'image ; décalage constant page PDF = folio − 6,
+#           vérifié sur les quatre pages (3→9, 4→10, 5→11, 11→17).
+# graphie : césures de fin de ligne recollées ; ponctuation et coquilles du compositeur conservées
+#           (tirets cadratins, italiques non transcrites).
+# exemplaire Internet Archive `simulacresetsimu0000baud` (Galilée, 1981) : accès restreint
+#           (`access-restricted-item: true`) — OCR et JP2 en HTTP 401, recherche plein texte en 403,
+#           seules les métadonnées et les 11 premières feuilles de prévisualisation sont publiques ;
+#           il n'a donc pas servi à la collation.
+# usage : collation des citations de C_Philosophes/Jean_Baudrillard.md (folios 9, 10, 11 et 17).
+
+@@PAGE 9@@
+La précession des simulacres
+
+Le simulacre n'est jamais ce qui cache la vérité — c'est la vérité qui cache qu'il n'y en a pas.
+Le simulacre est vrai.
+
+L'Ecclésiaste
+
+@@PAGE 10@@
+Aujourd'hui l'abstraction n'est plus celle de la carte, du double, du miroir ou du concept. La simulation n'est plus celle d'un territoire, d'un être référentiel, d'une substance. Elle est la génération par les modèles d'un réel sans origine ni réalité : hyperréel. Le territoire ne précède plus la carte, ni ne lui survit. C'est désormais la carte qui précède le territoire — précession des simulacres —, c'est elle qui engendre le territoire et, s'il fallait reprendre la fable, c'est aujourd'hui le territoire dont les lambeaux pourrissent lentement sur l'étendue de la carte. C'est le réel, et non la carte, dont des vestiges subsistent çà et là, dans les déserts qui ne sont plus ceux de l'Empire, mais le nôtre. Le désert du réel lui-même.
+
+@@PAGE 11@@
+C'est toute la métaphysique qui s'en va. Plus de miroir de l'être et des apparences, du réel et de son concept.
+
+@@PAGE 17@@
+Telles seraient les phases successives de l'image :
+— elle est le reflet d'une réalité profonde
+— elle masque et dénature une réalité profonde
+— elle masque l'absence de réalité profonde
+— elle est sans rapport à quelque réalité que ce soit :
+elle est son propre simulacre pur.
