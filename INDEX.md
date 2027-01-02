@@ -65,7 +65,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 - [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
 - [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~365-360 av. J.-C., Élis (Grèce) (SEP : « around 365–360 BCE » ; IEP : « c. 360 »)
 - [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
-- [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
+- [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C. (l'IEP retient c. 620 av. J.-C.), Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
 - [[C_Philosophes/Zenon_de_Kition|Zénon de Kition]] — Naissance : ~334 av. J.-C., Kition (Chypre) — cité phénicienne et grecque, port prospère du commerce méditerra
 
@@ -476,7 +476,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Spinoza|Baruch Spinoza]] — Naissance : 24 novembre 1632, Amsterdam (Pays-Bas)
 - [[C_Philosophes/Stephane_Mallarme|Stéphane Mallarmé]] — Naissance : 18 mars 1842, Paris
 - [[C_Philosophes/Taine|Hippolyte Taine]] — Naissance : 21 avril 1828 à Vouziers (Ardennes), France [(Académie française)](https://www.academie-francaise.
-- [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
+- [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C. (l'IEP retient c. 620 av. J.-C.), Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Theodore_Jouffroy|Théodore Jouffroy]] — Naissance : 4 août 1796, à Pontarlier (Doubs, France)
 - [[C_Philosophes/Thomas_Hill_Green|Thomas Hill Green]] — Naissance : 7 avril 1836, Birkin (Yorkshire de l'Ouest, Angleterre)
 - [[C_Philosophes/Thomas_Hobbes|Thomas Hobbes]] — Naissance : 5 avril 1588, Westport (Wiltshire), aujourd'hui rattaché à Malmesbury — année de l'Armada espagnol
