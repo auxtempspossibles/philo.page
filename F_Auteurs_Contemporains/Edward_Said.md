@@ -4,7 +4,7 @@
 - **Naissance :** 1er novembre 1935, Jérusalem (Palestine mandataire)
 - **Décès :** 25 septembre 2003, New York (États-Unis)
 - **Contexte historique :** Nakba et exil palestinien, décolonisations, guerre du Liban, Intifada, accords d'Oslo, montée des études postcoloniales.
-- **Formation / Parcours :** Famille chrétienne palestinienne ; enfance entre Jérusalem et Le Caire ; études secondaires à Victoria College (Le Caire) puis aux États-Unis, Princeton (BA), Harvard (doctorat, 1964). Professeur de littérature anglaise et comparée à Columbia (1963-2003), critique musical et pianiste. Membre du Conseil national palestinien (1977-1991), il démissionne pour protester contre les accords d'Oslo. Atteint de leucémie, il écrit son autobiographie *Out of Place* (1999) et meurt en 2003.
+- **Formation / Parcours :** Famille chrétienne palestinienne ; enfance entre Jérusalem et Le Caire ; études secondaires à Victoria College (Le Caire) puis aux États-Unis, Princeton (BA), Harvard (doctorat, 1964). Professeur de littérature anglaise et comparée à Columbia (1963-2003), critique musical et pianiste. Membre du Conseil national palestinien (1977-1991), il démissionne en 1991, en désaccord avec la ligne de la direction, puis critique les accords d'Oslo (1993). Atteint de leucémie, il écrit son autobiographie *Out of Place* (1999) et meurt en 2003.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -21,12 +21,12 @@
 | *On Late Style* | 2006 (posth.) | Musique, Adorno et le « style tardif » |
 
 ## Idées clés
-1. **L'orientalisme** — L'Orient n'est pas un fait naturel mais un **discours** produit par l'Occident : un savoir académique, une imagination et une institution de pouvoir. « L'Orient est une invention de l'Europe. »
+1. **L'orientalisme** — L'Orient n'est pas un fait naturel mais un **discours** produit par l'Occident : un savoir académique, une imagination et une institution de pouvoir. Sa formule d'ouverture — « The Orient was almost a European invention » (citation exacte ci-dessous) — résume la thèse.
 2. **Savoir et pouvoir** — L'orientalisme est un dispositif de connaissance **au service de la domination** : décrire, classer, administrer — au sens de Foucault, complété par l'hégémonie de Gramsci.
 3. **La lecture contrapuntique** — Lire les classiques européens (Austen, Conrad, Camus) en faisant entendre en contrepoint les territoires, les esclaves et les colonisés qu'ils présupposent sans les dire.
 4. **La critique séculière** — La critique est « mondaine » : elle s'ancre dans l'histoire et refuse de servir une religion, une nation ou un État — y compris le nationalisme palestinien.
-5. **L'exil comme position** — L'intellectuel exilé ne peut pas être « chez lui » : cette extériorité est la condition d'un regard critique ; « l'exil est la déchirure impossible à cicatriser ».
-6. **L'intellectuel comme amateur** — Contre l'expert au service du pouvoir, il défend un intellectuel qui « dit la vérité au pouvoir » et représente les sans-voix.
+5. **L'exil comme position** — L'intellectuel exilé ne peut pas être « chez lui » : cette extériorité est la condition d'un regard critique ; l'exil y est pensée non comme élégance mais comme déchirure sans cicatrisation possible (*Out of Place*, 1999).
+6. **L'intellectuel comme amateur** — Contre l'expert au service du pouvoir, il défend un intellectuel qui dit la vérité au pouvoir et représente les sans-voix.
 7. **Le style tardif** — Dans la musique (Beethoven, Strauss) et la littérature, la fin de vie produit des œuvres intempestives, non apaisées : un art de la rupture.
 
 ## Idées clés — développement
@@ -36,6 +36,11 @@
 - **Palestine et critique** : Said articule l'analyse savante et l'engagement politique, sans subordonner l'une à l'autre — d'où les reproches symétriques qu'il a reçus.
 - **Le musicien** : sa critique musicale (*Musical Elaborations*, *On Late Style*) est une part de l'œuvre philosophique : l'exécution est une interprétation, donc une responsabilité.
 - **La question de la représentation** : qui peut parler pour qui ? Sa réponse n'est ni l'identité ni la neutralité, mais la responsabilité critique et la vérification historique.
+
+## Citations marquantes
+> « The Orient was almost a European invention, and had been since antiquity a place of romance, exotic beings, haunting memories and landscapes, remarkable experiences. » — *Orientalism*, introduction, p. 1 (Pantheon Books, New York, 1978 ; **attesté** : vérifié mot à mot sur la numérisation Internet Archive de l'édition Pantheon 1978, folio 1 lu sur l'image). Traduction : « L'Orient était presque une invention de l'Europe, et avait été depuis l'antiquité un lieu de romanesque, d'êtres exotiques, de souvenirs et paysages hantants, d'expériences remarquables. »
+> « Orientalism is a style of thought based upon an ontological and epistemological distinction made between "the Orient" and (most of the time) "the Occident." » — *Orientalism*, introduction, p. 2 (Pantheon, 1978 ; **attesté** : même numérisation Internet Archive, folio 2 lu sur l'image). Traduction : « L'orientalisme est un style de pensée fondé sur une distinction ontologique et épistémologique établie entre "l'Orient" et (le plus souvent) "l'Occident". »
+> « ... Orientalism as a Western style for dominating, restructuring, and having authority over the Orient. » — *Orientalism*, introduction, p. 3 (Pantheon, 1978 ; **attesté** : même numérisation Internet Archive, folio 3 lu sur l'image ; la phrase complète commence par « Taking the late eighteenth century as a very roughly defined starting point... »). Traduction : « ... l'orientalisme en tant que style occidental de domination, de restructuration et d'autorité sur l'Orient » (traduction concordant avec l'édition française Seuil 1980, p. 15, d'après la recension Harpigny).
 
 ## Positions et débats
 
@@ -64,7 +69,7 @@
 
 ## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
-- **Traditions** → [[A_Grege_Traditions/Moyen_Orientale/periode|Moyen-Orientale (helléno-arabe)]] — fiche de tradition créée le 2026-10-12 (dette signalée ici soldée).
+- **Traditions** → [[A_Grege_Traditions/Moyen_Orientale/periode|Moyen-Orientale (helléno-arabe)]].
 - **Courant** → [[07_Contemporain/Postmodernisme/Postmodernisme|Postmodernisme (courant)]] · études postcoloniales.
 - **Discipline** → [[B_Disciplines/Philosophie_Politique/Philosophie_Politique|Philosophie politique]] · [[B_Disciplines/Epistemologie/Epistemologie|Épistémologie]] (savoirs coloniaux) · [[B_Disciplines/Esthetique/Esthetique|Esthétique]] (musique, littérature).
 
@@ -76,11 +81,21 @@
 
 ## Notes personnelles
 - Said a transformé une question politique (la Palestine) en programme de recherche universitaire : c'est le sens de « critique séculière » — ni propagande, ni neutralité.
-- Sa formule « l'Orient est une invention de l'Europe » est souvent citée seule ; le livre décrit un système de production de savoir, pas une conspiration.
+- Sa formule d'ouverture sur « une invention de l'Europe » est souvent citée seule ; le livre décrit un système de production de savoir, pas une conspiration (la citation exacte, p. 1, figure dans « Citations marquantes »).
 - Le contraste avec Arendt est instructif : deux critiques de l'impérialisme, l'une restée aveugle aux colonisés, l'autre partie de leur expérience.
 - Sa critique musicale est la part la plus négligée de l'œuvre et la plus éclairante sur sa méthode : interpréter, c'est déjà prendre position.
-- À compléter : la réception arabe de son œuvre, son dialogue avec Mahmoud Darwish, et la critique postcoloniale de ses successeurs.
+
+## Sources
+- **Source primaire** — [Edward W. Said, *Orientalism* (Pantheon Books, 1978), numérisation Internet Archive](https://archive.org/details/orientalism-edward-said) — introduction pp. 1-3 relues sur l'image des pages (folios 1, 2 et 3 lus sur l'image) ; les trois citations ci-dessus sont vérifiées mot à mot sur cette numérisation.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Margaret Kohn & Kavita Reddy, « Colonialism »](https://plato.stanford.edu/entries/colonialism/) — § 5 « Theories of Decolonization and Post-colonial Theory » : Said et l'analyse discursive de Foucault, le savoir/pouvoir, les trois acceptions de l'orientalisme.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — « Literary Theory » (Vince Brewton)](https://iep.utm.edu/literary/) — § 7 : *Orientalism* tenue pour l'acte de fondation de la critique postcoloniale en Occident.
+- **Encyclopédie** — [Encyclopædia Britannica — « Edward Said »](https://www.britannica.com/biography/Edward-Said) — biographie : dates, Princeton (B.A. 1957), Harvard (M.A. 1960, Ph.D. 1964), Columbia dès 1963, Conseil national palestinien ; le site direct répond 403 à cette machine, contenu vérifié via l'instantané Wayback du 2026-11-26.
+- **Étude** — [Guy Harpigny, recension de *L'Orientalisme, l'Orient créé par l'Occident* (Seuil, 1980), *Revue théologique de Louvain* 12/3, 1981, pp. 357-361](https://www.persee.fr/doc/thlou_0080-2654_1981_num_12_3_1857_t1_0357_0000_1) — traduction française par Catherine Malamoud, préface de Tzvetan Todorov, les trois sens de l'orientalisme dans l'édition française (pp. 14-15).
+- **Étude** — [Thomas Brisson, « La critique arabe de l'orientalisme en France et aux États-Unis », *Revue d'anthropologie des connaissances*, 2008](https://doi.org/10.3917/rac.005.0505) — réception arabe de *L'Orientalisme* (Anouar Abdel-Malek, 1963) ; OpenEdition filtre les robots (Anubis) depuis cette machine.
+- **Notice** — [Wikidata — Edward Said (Q201538)](https://www.wikidata.org/wiki/Q201538) — dates de naissance et de décès (deux valeurs relevées pour le décès).
+- **Édition imprimée** — Edward Said, *Orientalisme*, trad. Catherine Malamoud, préf. Tzvetan Todorov, Seuil, Paris, 1980 (rééd. augmentée 1997) — traduction française de *Orientalism*.
 
 ---
 *Créée le : 2026-10-08 (lot K3 — F_Auteurs_Contemporains)*
 *Source de première ébauche : Wikipedia, œuvres de Said, recensions universitaires*
+*Fact-check : 2027-01-01 — vérifié : dates de naissance et de décès (Britannica via instantané Wayback du 2026-11-26 ; Wikidata Q201538), études et carrière (Britannica : Princeton B.A. 1957, Harvard M.A. 1960 et Ph.D. 1964, Columbia dès 1963), membre du Conseil national palestinien 1977-1991 (Britannica), Said fondateur des études postcoloniales (SEP « Colonialism » § 5 ; IEP « Literary Theory » § 7), trois citations d'*Orientalism* lues mot à mot sur la numérisation Internet Archive de l'édition Pantheon 1978 (folios 1 à 3 lus sur l'image), traduction française et préface de Todorov (recension Harpigny, Persée) ; reste à vérifier : divergence sur la date de décès, non tranchée (25 septembre 2003 selon Britannica et première valeur Wikidata, 24 septembre 2003 selon Wikipédia et seconde valeur Wikidata), pagination de l'édition Pantheon 1978 contrôlée sur un seul exemplaire numérisé, traduction française citée d'après la recension Harpigny et non collationnée sur l'édition Seuil, *Beginnings* et *Out of Place* en prêt restreint sur Internet Archive et non ouverts, page OpenEdition de Brisson (2008) filtrée par Anubis depuis cette machine.*
