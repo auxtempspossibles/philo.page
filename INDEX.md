@@ -216,7 +216,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
-- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
+- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier de Centralville, orbitan
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France (Wikidata Q182847 ; autorité LC n50005412 ; Philosophie magazine). 
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
 - [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Naissance : 30 janvier 1814, à Quessoy (Côtes-du-Nord, aujourd'hui Côtes-d'Armor,
@@ -406,7 +406,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse) — quatrième enfant d'une famille de la petite noblesse terrienne é
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Proßnitz (aujourd'hui Prostějov, Moravie ; alors dans l'Empire d'Autriche).
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
-- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
+- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier de Centralville, orbitan
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 10 août 1924, Vincennes (France) d'après la SEP et l'IEP ; divergence signalée sans trancher : Wik
 - [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France (Wikidata Q182847 ; autorité LC n50005412 ; Philosophie magazine). 
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
