@@ -57,7 +57,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 - [[C_Philosophes/Aristote|Aristote]] — Naissance : 384 av. J.-C., Stagire (Chalcidique, Macédoine), cité grecque d'origine ionienne.
 - [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
 - [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
-- [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
+- [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494-490 av. J.-C., Agrigente (Sicile, Grande-Grèce) — les notices divergent : Britannica c. 4
 - [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
 - [[C_Philosophes/Heraclite|Héraclite d'Éphèse]] — Naissance : vers 535 av. J.-C., Éphèse (Ionie)
 - [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
@@ -370,7 +370,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Diderot|Denis Diderot]] — Naissance : 5 octobre 1713, Langres (Champagne, royaume de France)
 - [[C_Philosophes/Diogene_de_Sinope|Diogène de Sinope]] — Naissance : ~412 av. J.-C., Sinope (rive sud du Pont-Euxin, actuelle Turquie)
 - [[C_Philosophes/Edgar_Allan_Poe|Edgar Allan Poe]] — Naissance : 19 janvier 1809, Boston (États-Unis)
-- [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494 av. J.-C., Agrigente (Sicile, Grande-Grèce) — la cité la plus riche du monde grec d'Occid
+- [[C_Philosophes/Empedocle|Empédocle d'Agrigente]] — Naissance : vers 494-490 av. J.-C., Agrigente (Sicile, Grande-Grèce) — les notices divergent : Britannica c. 4
 - [[C_Philosophes/Epictete|Épictète]] — Naissance : vers 50–55 apr. J.-C., à Hiérapolis de Phrygie (aujourd'hui Pamukkale, en Turquie) ; mort : probab
 - [[C_Philosophes/Epicure|Épicure]] — Naissance : 341 av. J.-C., Samos (colonie athénienne, Ionienne).
 - [[C_Philosophes/Erasme|Érasme de Rotterdam (Desiderius Erasmus)]] — Naissance : 28 octobre 1469, à Rotterdam selon la notice SEP ; l’IEP indique une année de naissance incertaine
