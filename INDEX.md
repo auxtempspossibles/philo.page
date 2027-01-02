@@ -63,7 +63,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 - [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
 - [[C_Philosophes/Platon|Platon]] — Naissance : vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère)
 - [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
-- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
+- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~365-360 av. J.-C., Élis (Grèce) (SEP : « around 365–360 BCE » ; IEP : « c. 360 »)
 - [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
 - [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
@@ -73,7 +73,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 
 Courants : [[02_Moyen_Age/Patristique/Patristique|Patristique]] · [[02_Moyen_Age/Scolastique/Scolastique|Scolastique]]
 
-- [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
+- [[C_Philosophes/Abelard|Abélard]] — Naissance : vers 1079, Le Pallet (Bretagne, près de Nantes)
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
 - [[C_Philosophes/Augustin_d_Hippone|Augustin d'Hippone]] — Naissance : 13 novembre 354, à Thagaste (Numidie ; aujourd'hui Souk Ahras, Algérie), dans une famille de notab
 - [[C_Philosophes/Guillaume_d_Ockham|Guillaume d'Ockham]] — Naissance : ~1287, Ockham (Surrey, Angleterre)
@@ -216,8 +216,8 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Guy_Debord|Guy Debord]] — Naissance : 28 décembre 1931, Paris (20e arrondissement)
 - [[C_Philosophes/Henri_Lefebvre|Henri Lefebvre]] — Naissance : 16 juin 1901, Hagetmau (Landes, France)
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
-- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
-- [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
+- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier de Centralville, orbitan
+- [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France (Wikidata Q182847 ; autorité LC n50005412 ; Philosophie magazine). 
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
 - [[C_Philosophes/Jules_Lequier|Jules Lequier]] — Naissance : 30 janvier 1814, à Quessoy (Côtes-du-Nord, aujourd'hui Côtes-d'Armor,
 - [[C_Philosophes/Julian_Huxley|Julian Huxley]] — Naissance : 22 septembre 1887, à Londres (Angleterre)
@@ -344,7 +344,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 
 150 fiches, classées alphabétiquement.
 
-- [[C_Philosophes/Abelard|Abélard]] — Naissance : 1079, Fontenay-le-Pardon (actuelle Bretagne, près de Nantes)
+- [[C_Philosophes/Abelard|Abélard]] — Naissance : vers 1079, Le Pallet (Bretagne, près de Nantes)
 - [[C_Philosophes/Aldous_Huxley|Aldous Huxley]] — Naissance : 26 juillet 1894, à Godalming (Surrey, Angleterre)
 - [[C_Philosophes/Anselme_de_Cantorbery|Anselme de Cantorbéry]] — Naissance : 1033, Aoste (val d'Aoste, royaume de Bourgogne-Arles, actuelle Italie)
 - [[C_Philosophes/Antisthene|Antisthène]] — Naissance : vers 446 av. J.-C., Athènes (fils d'un Athénien et d'une esclave thrace)
@@ -406,9 +406,9 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Hume|David Hume]] — Naissance : 26 mai 1711, Édimbourg (Écosse) — quatrième enfant d'une famille de la petite noblesse terrienne é
 - [[C_Philosophes/Husserl|Edmund Husserl]] — Naissance : 8 avril 1859, Proßnitz (aujourd'hui Prostějov, Moravie ; alors dans l'Empire d'Autriche).
 - [[C_Philosophes/Isaac_Newton|Isaac Newton]] — Naissance : 4 janvier 1643 (calendrier grégorien ; 25 décembre 1642 julien), Woolsthorpe (Angleterre)
-- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier franco-américain de « Li
+- [[C_Philosophes/Jack_Kerouac|Jack Kerouac]] — Naissance : 12 mars 1922 à Lowell (Massachusetts), au 9 Lupine Road, dans le quartier de Centralville, orbitan
 - [[C_Philosophes/Jean-Francois_Lyotard|Jean-François Lyotard]] — Naissance : 10 août 1924, Vincennes (France) d'après la SEP et l'IEP ; divergence signalée sans trancher : Wik
-- [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France
+- [[C_Philosophes/Jean_Baudrillard|Jean Baudrillard]] — Naissance : 27 juillet 1929, Reims, France (Wikidata Q182847 ; autorité LC n50005412 ; Philosophie magazine). 
 - [[C_Philosophes/Jean_Bodin|Jean Bodin]] — Naissance : 1529/1530, Angers
 - [[C_Philosophes/Jean_Jacques_Rousseau|Jean-Jacques Rousseau]] — Naissance : 28 juin 1712, Genève (république de Genève, cité protestante calviniste) — BnF, Wikidata, SEP, IEP
 - [[C_Philosophes/Jean_Moreas|Jean Moréas]] — Naissance : 3 avril 1856, Athènes (royaume de Grèce)
@@ -457,7 +457,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
 - [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Naissance : 15 janvier 1809, Besançon (Doubs, France)
 - [[C_Philosophes/Proust|Marcel Proust]] — Naissance : 10 juillet 1871, Auteuil (Paris)
-- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
+- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~365-360 av. J.-C., Élis (Grèce) (SEP : « around 365–360 BCE » ; IEP : « c. 360 »)
 - [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Naissance : 23 octobre 1813, à La Rochelle (Charente-Maritime, France)
 - [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis
