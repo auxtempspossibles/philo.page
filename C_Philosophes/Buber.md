@@ -39,6 +39,8 @@
 >
 > « Ich werde am Du; Ich werdend spreche ich Du. » — *Je et Tu* (*Ich und Du*), Ire partie, p. 18 (Insel-Verlag, Leipzig, 1923) — **collationné** (même exemplaire numérisé)
 >
+> « Zusammengestürzt war das Gerüst der Richtungen, ich Aufgerichteter war allein mit meiner Richtung. » — *Daniel. Gespräche von der Verwirklichung* (Leipzig, Insel-Verlag, 1919), p. 10 — **collationné** (exemplaire numérisé, [Internet Archive](https://archive.org/details/daniel_202508) ; folio lu sur l'image du scan)
+>
 > *(paraphrase, Je et Tu, doctrine du Tu éternel)* — Dieu ne peut être nommé ni devenir un objet de science ; chaque Tu ouvre vers le Tu éternel.
 
 ## Liens avec d'autres philosophes
@@ -88,4 +90,4 @@
 - **Étude** — [H. Trüb, compte rendu de *Dialogisches Leben* (Zürich, Pegasus-Verlag, 1947), PEP](https://pep-web.org/content/PSYCHE.003C.0202A) — publication hébraïque de *Das Problem des Menschen* (1941-1942) et édition allemande
 - **Données** — [Wikidata Q84423 — Martin Buber](https://www.wikidata.org/wiki/Q84423) — dates et identité
 
-*Fact-check : 2027-01-01 — vérifié : dates et parcours (SEP, IEP, Wikidata) ; *Ich und Du* 1923 et *Daniel* 1913 (SEP, IEP) ; édition allemande de *Das Problem des Menschen* 1948, original hébreu 1942 (PEP, liste MBW) ; deux citations collationnées sur l'exemplaire numérisé d'*Ich und Du* (Insel-Verlag 1923, folio 18 lu sur l'image) ; citation de *Daniel* de la fiche antérieure retirée (introuvable dans l'édition numérisée 1919) ; reste à vérifier : traductions françaises non collationnées ; divergence IEP (1907) / SEP (1908) pour *Die Legende des Baal Schem*, signalée ; achèvement de la traduction biblique : SEP (après décembre 1929) contre IEP (1961), signalé sans trancher ; langue originale de *Paths in Utopia* non vérifiée.*
+*Fact-check : 2027-01-01 — vérifié : dates et parcours (SEP, IEP, Wikidata) ; *Ich und Du* 1923 et *Daniel* 1913 (SEP, IEP) ; édition allemande de *Das Problem des Menschen* 1948, original hébreu 1942 (PEP, liste MBW) ; deux citations collationnées sur l'exemplaire numérisé d'*Ich und Du* (Insel-Verlag 1923, folio 18 lu sur l'image) ; citation de *Daniel* de la fiche antérieure retirée (introuvable dans l'édition numérisée 1919), puis troisième citation collationnée sur *Daniel* 1919, p. 10 (folio lu sur l'image) ; reste à vérifier : traductions françaises non collationnées ; divergence IEP (1907) / SEP (1908) pour *Die Legende des Baal Schem*, signalée ; achèvement de la traduction biblique : SEP (après décembre 1929) contre IEP (1961), signalé sans trancher ; langue originale de *Paths in Utopia* non vérifiée.*
