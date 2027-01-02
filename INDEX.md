@@ -63,7 +63,7 @@ Courants : [[01_Antiquite/Ecoles_hellenistiques/periode|Ecoles hellenistiques]] 
 - [[C_Philosophes/Parmenide|Parménide d'Élée]] — Naissance : vers 515 av. J.-C., Élée (Grande-Grèce, sud de l'Italie)
 - [[C_Philosophes/Platon|Platon]] — Naissance : vers 428/427 av. J.-C., Athènes, dans une famille aristocratique (descendait de Solon par sa mère)
 - [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
-- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
+- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~365-360 av. J.-C., Élis (Grèce) (SEP : « around 365–360 BCE » ; IEP : « c. 360 »)
 - [[C_Philosophes/Socrate|Socrate]] — Naissance : 469 av. J.-C. (SEP, IEP ; Britannica donne « vers 470 »), Athènes — tribu Antiochis, dème d'Alopék
 - [[C_Philosophes/Thales|Thalès de Milet]] — Naissance : vers 624 av. J.-C., Milet (Ionie, Asie Mineure)
 - [[C_Philosophes/Xenophon|Xénophon]] — Naissance : vers 430 av. J.-C., Athènes
@@ -457,7 +457,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[C_Philosophes/Plotin|Plotin]] — Naissance — c. 204/205 (attestation forte) : Plotin est né en Égypte ; son âge de 66 ans en 270 conduit à 204/
 - [[C_Philosophes/Proudhon|Pierre-Joseph Proudhon]] — Naissance : 15 janvier 1809, Besançon (Doubs, France)
 - [[C_Philosophes/Proust|Marcel Proust]] — Naissance : 10 juillet 1871, Auteuil (Paris)
-- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~360 av. J.-C., Élis (Grèce)
+- [[C_Philosophes/Pyrrhon|Pyrrhon d'Élis]] — Naissance : ~365-360 av. J.-C., Élis (Grèce) (SEP : « around 365–360 BCE » ; IEP : « c. 360 »)
 - [[C_Philosophes/Ravaisson|Félix Ravaisson]] — Naissance : 23 octobre 1813, à La Rochelle (Charente-Maritime, France)
 - [[C_Philosophes/Rawls|John Rawls]] — Naissance : 21 février 1921, Baltimore (États-Unis)
 - [[C_Philosophes/Richard_Rorty|Richard Rorty]] — Naissance : 4 octobre 1931, New York, États-Unis

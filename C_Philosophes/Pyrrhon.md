@@ -1,10 +1,10 @@
 # Pyrrhon d'Élis
 
 ## Biographie
-- **Naissance :** ~360 av. J.-C., Élis (Grèce)
-- **Décès :** ~270 av. J.-C., Athènes (Grèce)
-- **Contexte historique :** Période hellénistique, pluralisme intellectuel après la mort d'Aristote ; rencontre des mondes grec et indien
-- **Formation / Parcours :** Peu de choses sur sa vie. Il suivit l'expédition d'Alexandre le Grand en Asie, où il aurait rencontré les « gymnosophistes » indiens. D'après Diogène Laërce, il n'a **rien écrit** ; sa pensée est connue par les témoignages de son disciple Timon de Phlionte, puis par Sextus Empiricus (IIe-IIIe s. apr. J.-C.), notre principale source. Il fut honoré comme prêtre à Élis et mourut à Athènes vers 90 ans.
+- **Naissance :** ~365-360 av. J.-C., Élis (Grèce) (SEP : « around 365–360 BCE » ; IEP : « c. 360 »)
+- **Décès :** ~275-270 av. J.-C. (SEP : « around 275–270 BCE ») ; il vécut jusqu'à l'âge de quatre-vingt-dix ans (Diogène Laërce, IX, 62)
+- **Contexte historique :** Fin de l'époque classique et début de l'époque hellénistique, pluralisme intellectuel ; rencontre des mondes grec et indien
+- **Formation / Parcours :** Peu de choses sur sa vie. Il suivit l'expédition d'Alexandre le Grand en Asie, où il aurait rencontré les « gymnosophistes » indiens (Diogène Laërce, IX, 61). D'après Diogène Laërce, il n'a **rien écrit** (IX, 102) ; sa pensée est connue par les témoignages de son disciple Timon de Phlionte, puis par Sextus Empiricus (IIe-IIIe s. apr. J.-C.), notre principale source. Il fut honoré comme grand-prêtre à Élis (Diogène Laërce, IX, 64), où Pausanias (6.24.5) vit encore sa statue dans le marché.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
@@ -13,7 +13,7 @@
 | *Sur les opinions* (attribué à Timon) | ~300 av. J.-C. | Silloi (satires en vers) de son disciple Timon de Phlionte |
 | *Esquisses pyrrhoniennes* (Sextus Empiricus) | IIe-IIIe s. apr. J.-C. | Exposé systématique du scepticisme |
 | *Contre les dogmatiques* (Sextus Empiricus) | IIe-IIIe s. apr. J.-C. | Réfutation des écoles dogmatiques, livre par livre |
-| Témoignage d'Aristoclès (via Eusèbe) | — | Formulation des trois caractères des choses (indifférentes, instables, indécidables) |
+| Témoignage d'Aristoclès de Messène (ap. Eusèbe, *Préparation évangélique*, XIV, 18) | — | Formulation des trois caractères des choses (indifférentes, instables, indécidables) |
 
 ## Idées clés
 1. **L'épochè (suspension du jugement)** — Face à l'égalité de force des arguments opposés (isosthénie), le sceptique suspend son jugement. Ce n'est pas un refus de penser, mais une pratique : ne pas affirmer ni nier, attendre.
@@ -40,8 +40,16 @@
 - **Il a influencé :** Timon de Phlionte (son disciple, qui transmit son enseignement), Sextus Empiricus, Montaigne (« Que sais-je ? »), Pascal (le pyrrhonisme des *Pensées*), les philosophes des Lumières, Descartes (doute hyperbolique, mais **en réponse** au scepticisme : voir *Positions et débats*)
 
 ## Citations marquantes
-> « Je ne détermine rien. » — *fragments*
-> « Les choses sont également pour moi de telle et telle nature. » — *fragments*
+
+Pyrrhon n'ayant rien écrit (Diogène Laërce, IX, 102), les citations ci-dessous sont des témoignages anciens le concernant ou des formules de l'école pyrrhonienne : aucune n'est un fragment de sa main.
+
+> « Pyrrhon n'a rien écrit ; mais ses disciples, Timon, Enésidème, Numénius, Nausiphane et les autres, ont laissé des ouvrages. » — Diogène Laërce, *Vies*, IX, 102 (trad. Genaille, Remacle) (attesté)
+
+> « La fin de l'homme pour les sceptiques est la suspension du jugement, laquelle est suivie de la sérénité de l'âme, comme de son ombre. » — Diogène Laërce, IX, 107 (trad. Genaille, Remacle) (attesté ; dit des sceptiques pyrrhoniens, non de Pyrrhon lui-même)
+
+> « Je n'affirme pas que tel objet est doux, mais je déclare qu'il me semble tel. » — Timon de Phlionte, *Sur les sens*, cité par Diogène Laërce, IX, 105 (attribué, Diogène Laërce, IX, 105)
+
+> « Quand donc un sceptique dit, je ne détermine rien ; il veut dire, je suis tellement disposé maintenant, que je n'affirme ni ne nie dogmatiquement aucune des choses qui entrent dans cette question. » — Sextus Empiricus, *Hipotyposes* (Esquisses pyrrhoniennes), livre I, chapitre XXIII (trad. Huart, Remacle) (attesté ; formule de l'école pyrrhonienne rapportée par Sextus, non parole de Pyrrhon)
 
 ## Positions et débats
 
@@ -49,7 +57,7 @@
 - **Contre Épicure et les stoïciens** : ceux-ci proposent des critères de vérité (sensation, prolepse, évidence) ; le pyrrhonien en montre l'insuffisance.
 - **Avec Montaigne** : « Que sais-je ? » reprend la suspension du jugement, mais dans un cadre chrétien de fidéisme — on doute pour mieux croire.
 - **Contre Descartes, en apparence** : Descartes reprend le doute (« hyperbolique ») pour fonder une certitude ; Pyrrhon doute pour ne rien fonder. Le doute cartésien est un instrument, le doute pyrrhonien une fin.
-- **Avec Hume** : le scepticisme mitigé de Hume (*Enquête sur l'entendement humain*, section XII) reconnaît que « la nature est toujours trop forte pour le principe » — le pyrrhonien ne peut vivre son doute, mais il peut l'éprouver.
+- **Avec Hume** : le scepticisme mitigé de Hume (*Enquête sur l'entendement humain*, section XII, § 23 : « Nature is always too strong for principle ») reconnaît que la nature est toujours trop forte pour le principe — le pyrrhonien ne peut vivre son doute, mais il peut l'éprouver.
 
 ## Portée et limites
 
@@ -95,8 +103,19 @@
 - Le scepticisme académique (Arcésilas, Carnéade) est une autre position : il conclut au probable, donc il affirme.
 - L'objection de l'**apraxia** (impossibilité d'agir) est la clé des débats anciens et modernes sur le scepticisme.
 
+## Sources
+
+- **Source primaire (grec et français)** — [Diogène Laërce, *Vies des philosophes*, livre IX, chapitre XI (Pyrrhon, § 61-108), trad. Genaille avec texte grec, Remacle](https://remacle.org/bloodwolf/philosophes/laerce/9pyrrhon1.htm) — § 62 (quatre-vingt-dix ans), § 64 (grand-prêtre), § 102 (« Pyrrhon n'a rien écrit »), § 105 (Timon, *Sur les sens*) et § 107 (l'ataraxie suivant l'épochè « comme de son ombre ») lus dans le texte grec et la traduction.
+- **Source primaire (traduction française)** — [Sextus Empiricus, *Les Hypotyposes* (Esquisses pyrrhoniennes), trad. Huart, Remacle](https://remacle.org/bloodwolf/philosophes/empiricus/pyrrhon.htm) — livre I, ch. VII (les formules « pas plus ceci que cela », « je ne définis rien »), ch. XXIII (« je ne détermine rien », *nihil definio*) et ch. XXIV (« toutes choses sont indéterminables ») lus.
+- **Source primaire (traduction anglaise)** — [Sextus Empiricus, *Pyrrhoniae Hypotyposes* I.23, trad. R. G. Bury (Loeb, 1933), Perseus Digital Library](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0544.tlg001.1st1K-eng1:1.23/) — « Of the Expression 'I Determine Nothing' » ; passage contrôlé en ligne.
+- **Encyclopédie** — [Stanford Encyclopedia of Philosophy — Richard Bett, « Pyrrho »](https://plato.stanford.edu/entries/pyrrho/) — dates « around 365–360 BCE until around 275–270 BCE », association avec Anaxarque, rencontre des gymnosophistes (Diogène Laërce, IX, 61), grand-prêtre (IX, 64), passage d'Aristoclès ap. Eusèbe (*Praeparatio evangelica* XIV, 18.1-5) et lecture métaphysique ou épistémologique des trois epitheta.
+- **Encyclopédie** — [Internet Encyclopedia of Philosophy — « Ancient Greek Skepticism »](https://iep.utm.edu/ancient-greek-skepticism/) — biographie de Pyrrhon (« c. 360 to c. 270 BCE », « wrote nothing »), Diogène Laërce IX, 61-108 comme source, quatre-vingt-dix ans (IX, 62), grand-prêtrise et exemption fiscale (IX, 64), résumé d'Aristoclès (trad. Long et Sedley, 1F) et ataraxie suivant l'épochè « comme une ombre » (IX, 107-8).
+- **Étude** — [Victor Brochard, *Pyrrhon et le scepticisme primitif*, Wikisource](https://fr.wikisource.org/wiki/Pyrrhon_et_le_scepticisme_primitif) — formules sceptiques (οὐδὲν ὁρίζω, οὐδὲν μᾶλλον, Diogène Laërce IX, 61 et 74 sqq. ; cf. Sextus P. I, 187 sqq.), résumé d'Aristoclès ap. Eusèbe (*Praev. evang.* XIV, 18, 2 sqq.) et rôle d'Anaxarque.
+- **Source primaire (édition française, 1840)** — [Diogène Laërce, *Les Vies des plus illustres philosophes de l'antiquité*, trad. J.-G. Chauffepié, édit. Lefèvre, Paris, 1840 (p. 420-441), Wikisource](https://fr.wikisource.org/wiki/Les_Vies_des_plus_illustres_philosophes_de_l%E2%80%99antiquit%C3%A9/Pyrrhon) — Diogène Laërce, IX, 61-108 : « Pyrrhon n'a rien écrit, mais a des ouvrages de ses disciples » ; témoin français complémentaire du texte de Remacle.
+
 ---
 *Créée le : 2025-07-25*
 *Enrichie le : 2026-10-08 (profondeur ≥ 85 l.)*
 *Source de première ébauche : Wikipedia / Stanford Encyclopedia of Philosophy*
 *Audit fusion : 2026-10-29 — sections réinjectées relues ; « Arcésilau, Carneade » corrigés en Arcésilas et Carnéade ; « Pascal, doute méthodique » corrigé en pyrrhonisme des *Pensées* ; Descartes précisé comme réponse au scepticisme.*
+*Fact-check : 2027-01-01 — vérifié : dates de vie ~365-360 / ~275-270 av. J.-C. (SEP ; IEP donne « c. 360 to c. 270 »), âge de quatre-vingt-dix ans (Diogène Laërce, IX, 62, lu sur Remacle), grand-prêtre à Élis et statue au marché (IX, 64 ; Pausanias 6.24.5, cité par la SEP), « Pyrrhon n'a rien écrit » (IX, 102, grec lu), rencontre des gymnosophistes (IX, 61, SEP), Aristoclès ap. Eusèbe (*Praev. ev.* XIV, 18.1-5, SEP et IEP), citation de Timon *Sur les sens* (IX, 105, grec lu), ataraxie suivant l'épochè comme une ombre (IX, 107, grec lu), formules « je ne détermine rien » et « pas plus ceci que cela » (Sextus, Esquisses I, ch. VII, XXIII-XXIV, trad. Huart/Remacle et Bury/Perseus I.23), Hume *Enquête* section XII § 23 (« Nature is always too strong for principle », texte anglais contrôlé) ; les deux citations « fragments » de la version précédente ont été supprimées : « Je ne détermine rien » est une formule pyrrhonienne de Sextus (non un fragment de Pyrrhon) et « Les choses sont également pour moi de telle et telle nature » n'a été retrouvée dans aucun témoin ouvert, remplacée par des citations localisées ; reste à vérifier : l'attribution de la formule « les choses sont indifférentes, instables, indécidables » aux trois epitheta d'Aristoclès (adiaphora / astathmēta / anepikrita) n'est pas collationnée mot à mot sur le grec (SEP et IEP cités), la date exacte de la codification des dix tropes par Énésidème (Ier s. av. J.-C., tradition secondaire) et les traductions imprimées de référence des *Esquisses* (Pellegrin, Seuil) non ouvertes.
