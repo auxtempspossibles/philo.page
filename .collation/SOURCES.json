@@ -265,6 +265,9 @@
       ".collation/kerouac_paris_review_41.txt",
       ".collation/kerouac_firingline_1968_bookforum.txt",
       ".collation/kerouac_wikiquote_kerouac.txt"
+    ],
+    "C_Philosophes/Jean_Baudrillard.md": [
+      ".collation/baudrillard_simulacres_1981_p9-11_p17.txt"
     ]
   },
   "editions": {
@@ -386,7 +389,8 @@
     ".collation/kerouac_belief_technique_analepsis.txt": "Jack Kerouac, « Belief & Technique for Modern Prose » (liste des 30 points), Evergreen Review, vol. 2, n° 8, 1959 — PDF d'analepsis.org d'après The Portable Beat Reader (Ann Charters, éd., Viking), témoin de reprint",
     ".collation/kerouac_paris_review_41.txt": "Jack Kerouac, « The Art of Fiction No. 41 », interviewé par Ted Berrigan, The Paris Review, n° 43, été 1968 — texte publié par la revue (source primaire, theparisreview.org)",
     ".collation/kerouac_firingline_1968_bookforum.txt": "Firing Line with William F. Buckley Jr., épisode « The Hippies », enregistrement du 3 septembre 1968 ( Hoover Institution, ép. 113) — transcription publiée par Bookforum, témoin de reprint",
-    ".collation/kerouac_wikiquote_kerouac.txt": "Wikiquote anglaise, page « Jack Kerouac » — transcriptions collaboratives de Some of the Dharma (1997) et de « The Origins of the Beat Generation » (Playboy, juin 1959), témoins de reprint secondaires"
+    ".collation/kerouac_wikiquote_kerouac.txt": "Wikiquote anglaise, page « Jack Kerouac » — transcriptions collaboratives de Some of the Dharma (1997) et de « The Origins of the Beat Generation » (Playboy, juin 1959), témoins de reprint secondaires",
+    ".collation/baudrillard_simulacres_1981_p9-11_p17.txt": "Jean Baudrillard, *Simulacres et simulation*, Paris, Galilée, 1981 — scan Monoskop (225 p., couche OCR Adobe Paper Capture bruitée) ; folios 9, 10, 11 et 17 (pages PDF 3, 4, 5 et 11) transcrits sur l'image à 300 ppp, césures recollées, ponctuation de l'imprimé conservée ; exemplaire Internet Archive `simulacresetsimu0000baud` à accès restreint (OCR/JP2 en 401, recherche plein texte en 403), non utilisé"
   },
   "_commentaire": [
     "Sources de collation versionnées, pour que `python3 scripts/collation.py check` soit",
