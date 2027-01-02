@@ -268,6 +268,11 @@
     ],
     "C_Philosophes/Jean_Baudrillard.md": [
       ".collation/baudrillard_simulacres_1981_p9-11_p17.txt"
+    ],
+    "C_Philosophes/Paul_Verlaine.md": [
+      ".collation/verlaine_jadis1884_artpoetique.txt",
+      ".collation/verlaine_rsp1902_ilpleure.txt",
+      ".collation/verlaine_sagesse1902_ciel.txt"
     ]
   },
   "editions": {
