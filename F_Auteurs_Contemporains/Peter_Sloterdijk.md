@@ -1,24 +1,24 @@
 # Peter Sloterdijk
 
 ## Biographie
-- **Naissance :** 26 juin 1947, Karlsruhe (Allemagne)
-- **Contexte historique :** Allemagne d'après-guerre, mouvement de 1968, réunification, débats sur le génie génétique, essor de la télévision intellectuelle.
-- **Formation / Parcours :** Études de philosophie, de germanistique et d'histoire à Munich et Hambourg ; doctorat en 1976, habilitation en 1985. Professeur de philosophie et d'esthétique à la Hochschule für Gestaltung de Karlsruhe, qu'il dirige (2001-2015). Célébrité publique par *La Critique de la raison cynique* (1983) puis par l'émission *Das Philosophische Quartett* (2002-2012). Sa conférence de 1999 sur le « parc humain » et le génie génétique déclenche une controverse majeure avec Habermas.
+- **Naissance :** 26 juin 1947, Karlsruhe (Allemagne), fils d'une mère allemande et d'un père néerlandais.
+- **Contexte historique :** Allemagne d'après-guerre, mouvement de 1968, réunification, débats sur le génie génétique, médiatisation naissante de la philosophie.
+- **Formation / Parcours :** Études de philosophie, de germanistique et d'histoire à Munich et Hambourg (1968-1974) ; doctorat en 1976 à Hambourg sous la direction de Klaus Briegleb (théorie des genres de l'autobiographie de la République de Weimar) ; aucune habilitation ne figure dans les notices officielles — il devient écrivain libre dès les années 1980. Professeur de philosophie et d'esthétique à la Hochschule für Gestaltung de Karlsruhe dès 1992, puis son recteur (2001-2015, successeur de Heinrich Klotz). Célébrité publique par *La Critique de la raison cynique* (1983) puis par l'émission *Das Philosophische Quartett* (ZDF, 2002-2012, avec Rüdiger Safranski). Sa polémique de 1999 autour du « parc humain » (*Regeln für den Menschenpark*) déclenche une controverse majeure avec Habermas. De 1978 à 1980, il séjourne à l'ashram de Bhagwan Shree Rajneesh (Osho) à Pune.
 
 ## Œuvres majeures
 | Titre | Année | Notes |
 |---|---|---|
-| *Kritik der zynischen Vernunft* (*Critique de la raison cynique*) | 1983 | Le cynisme moderne contre le kynisme de Diogène |
-| *Der Zauberbaum* | 1985 | Essai sur la psychologie et la magie |
-| *Eurotaoismus* | 1989 | Critique de la politique mobilisatrice |
-| *Sphären* I-III (*Sphères* : *Bulles*, *Globes*, *Écumes*) | 1998-2004 | Une ontologie spatiale : immunité, mondialisation, pluralité |
+| *Kritik der zynischen Vernunft* (*Critique de la raison cynique*) | 1983 | Le cynisme moderne contre le kynisme de Diogène ; l'un des livres de philosophie les plus vendus du XXe siècle en Allemagne |
+| *Der Zauberbaum* | 1985 | Roman (« essai épique ») sur la naissance de la psychanalyse en 1785 : mésmerisme, Puységur et l'arbre « magique » |
+| *Eurotaoismus* | 1989 | Critique de la politique mobilisatrice (*Zur Kritik der politischen Kinetik*) |
+| *Sphären* I-III (*Blasen* 1998, *Globen* 1999, *Schäume* 2004 ; trad. fr. *Bulles*, *Globes*, *Écumes*) | 1998-2004 | Une ontologie spatiale : immunité, mondialisation, pluralité |
 | *Im Weltinnenraum des Kapitals* | 2005 | Le capitalisme comme grand espace intérieur |
 | *Zorn und Zeit* | 2006 | La colère (*thymos*) comme énergie de l'histoire européenne |
 | *Du mußt dein Leben ändern* (*Tu dois changer ta vie*) | 2009 | Anthropotechnique : exercice, ascèse, transformation de soi |
 | *Die schrecklichen Kinder der Neuzeit* | 2014 | Modernité, filiation et révolte |
 | *Was geschah im 20. Jahrhundert?* | 2016 | Bilan du siècle, Heidegger et la « révision de l'être » |
 | *Nach Gott* | 2017 | Après Dieu : religion, monothéisme, exercices spirituels |
-| *Der Kontinent ohne Eigenschaften* | 2024 | L'Europe comme continent sans propriétés |
+| *Der Kontinent ohne Eigenschaften* (*Lesezeichen im Buch Europa*) | 2024 | Les cours du Collège de France (2024) : l'Europe comme continent sans propriétés |
 
 ## Idées clés
 1. **Le cynisme moderne** — Une « fausse conscience éclairée » : le cynique sait que le système est mensonger et continue quand même — distance ironique et consentement simultanés.
@@ -40,7 +40,7 @@
 
 ## Positions et débats
 
-- **Avec Habermas** : la controverse de 1999 sur le « parc humain » et les règles de l'amélioration génétique — Habermas y répond par *L'Avenir de la nature humaine* (2001), au nom de la dignité de l'espèce.
+- **Avec Habermas** : la controverse de 1999 sur le « parc humain » et les règles de l'amélioration génétique — Habermas y répond par *Die Zukunft der menschlichen Natur* (*L'Avenir de la nature humaine*, Suhrkamp 2001 ; trad. fr. Gallimard 2002), au nom de la dignité de l'espèce.
 - **Avec l'École de Francfort** : critique interne de la théorie critique, accusée d'impuissance et d'arrogance morale.
 - **Avec Foucault** : prolongement des techniques de soi, mais refus du cadre disciplinaire et du vocabulaire du pouvoir.
 - **Avec Heidegger** : il reprend l'analytique du Dasein et la question de l'espace, tout en se distanciant du personnage et de sa « révision de l'être ».
@@ -53,7 +53,17 @@
 - Ses concepts (sphères, immunité, anthropotechnique) offrent un vocabulaire pour penser le confinement, les espaces virtuels et les exercices de soi contemporains.
 - Limite : la puissance métaphorique se paie d'un déficit de démonstration et de testabilité.
 - Limite : les positions politiques restent évasives ; l'insistance sur l'immunité peut glisser vers une apologie de la clôture.
-- Limite : l'ampleur de l'œuvre (plus de quarante livres) décourage l'appréciation d'ensemble, et la qualité est inégale.
+- Limite : l'ampleur de l'œuvre décourage l'appréciation d'ensemble, et la qualité est inégale.
+
+## Citations marquantes
+
+> « Der Mensch, sofern er das Wesen ist, das »existiert«, ist das Genie der Nachbarschaft. » — *Sphären III. Schäume* (Suhrkamp, 2004), Notiz, p. 14. « L'homme, en tant qu'être qui « existe », est le génie du voisinage. » **Statut : attesté** (texte relu mot à mot dans l'extrait de lecture mis en ligne par Suhrkamp, consulté le 2027-01-01).
+
+> « Sage mir, worin du eingetaucht bist, und ich sage dir, was du bist. » — *Sphären III. Schäume*, Notiz, p. 17. « Dis-moi dans quoi tu es immergé, et je te dirai ce que tu es. » **Statut : attesté** (même extrait de lecture, Notiz, p. 17).
+
+> « Sind Existierende zusammen da, halten sie sich »in derselben Sphäre von Offenbarkeit« » — Heidegger, *Einführung in die Metaphysik* (cours de 1935, p. 138), cité par Sloterdijk dans *Sphären III*, Notiz, p. 14. « Quand des existants sont ensemble, ils se tiennent « dans la même sphère d'ouverture ». » **Statut : attesté** (citation de Heidegger reprise dans le texte de Sloterdijk relu ; édition de référence de Heidegger non ouverte).
+
+> « Er war der Wittgenstein der Weltreligionen, denn er hat die Sprachspiele der Weltreligionen radikal auseinander genommen… » — à propos de Bhagwan Shree Rajneesh (Osho), *Selbstversuch* (Suhrkamp, 1996), p. 105. « Il fut le Wittgenstein des religions du monde, car il a radicalement démêlé les jeux de langage des religions du monde… » **Statut : reproduit par une source secondaire** (F. Roth, « Sloterdijk, Bhagwan und die 68er », Volkshochschule Munich, 2010, qui cite *Selbstversuch*, p. 105 ; l'original n'a pas été ouvert).
 
 ## Liens avec d'autres philosophes
 - **Filiation · [[C_Philosophes/Nietzsche|Nietzsche]]** → l'auto-dépassement, la critique de la morale, la « tension verticale » de l'existence.
@@ -61,7 +71,7 @@
 - **Continuité · [[C_Philosophes/Diogene_de_Sinope|Diogène]]** → le *kynisme* comme protestation incarnée, opposé au cynisme moderne.
 - **Continuité · [[C_Philosophes/Foucault|Foucault]]** → les techniques de soi et l'ascèse, étendues en anthropotechnique générale.
 - **Opposition · [[C_Philosophes/Habermas|Habermas]]** → la controverse sur le « parc humain » : amélioration génétique et dignité de l'espèce.
-- **Filiation · [[C_Philosophes/Osho|Osho]]** → disciple à l'ashram de Pune de 1978 à 1980, il le qualifie de « Wittgenstein des religions » : l'ambiguïté assumée de l'enseignement osho nourrit sa lecture de la religion.
+- **Filiation · [[C_Philosophes/Osho|Osho]]** → disciple à l'ashram de Pune de 1978 à 1980, il écrit de lui qu'il fut « le Wittgenstein des religions du monde » (*Selbstversuch*, 1996, p. 105) : l'ambiguïté assumée de l'enseignement osho nourrit sa lecture de la religion.
 
 ## Voir aussi
 - **Période** → [[07_Contemporain/periode|XXIe siècle]] · [[06_Xxe_Siecle/periode|XXe siècle]].
@@ -79,8 +89,18 @@
 - La distinction cynisme/kynisme est son outil critique le plus utile : elle oppose la lucidité résignée à la protestation par le corps.
 - Sa polémique avec Habermas est un cas d'école de bioéthique publique : elle a fixé les termes du débat allemand sur l'amélioration humaine.
 - L'anthropotechnique donne une généalogie longue aux débats actuels sur l'attention, la performance et le développement personnel.
-- À compléter : sa réception en France, ses écrits sur la religion et la mystique, et la critique systématique de son style.
+
+## Sources
+- **Source primaire** — [Peter Sloterdijk, *Sphären III. Schäume* — extrait de lecture (Suhrkamp)](https://res.cloudinary.com/suhrkamp/images/q_auto/v1742118262/52282/schaeume_9783518414668_leseprobe.pdf) — Notiz pp. 13-17 relues ; trois citations vérifiées mot à mot
+- **Source primaire** — [Peter Sloterdijk, *Sphären III. Schäume* (Suhrkamp, 2004)](https://www.suhrkamp.de/buch/peter-sloterdijk-schaume-t-9783518414668) — notice d'éditeur, ISBN 3-518-41465-8
+- **Source primaire** — [Peter Sloterdijk, *Der Kontinent ohne Eigenschaften. Lesezeichen im Buch Europa* (Suhrkamp, 2024)](https://www.suhrkamp.de/buch/peter-sloterdijk-der-kontinent-ohne-eigenschaften-t-9783518432143) — notice d'éditeur ; cycles du Collège de France 2024
+- **Biographie officielle** — [Vita — petersloterdijk.net](https://petersloterdijk.net/vita/) — naissance, études, doctorat 1976, ashram de Pune 1978-1980, rectorat 2001-2015, chaire 2024 au Collège de France
+- **Institution** — [ZKM — Peter Sloterdijk](https://zkm.de/en/persons/peter-sloterdijk) — professorat dès 1992, rectorat 2001-2015, *Das Philosophische Quartett* 2002-2012, prix
+- **Institution** — [Collège de France — Peter Sloterdijk](https://www.college-de-france.fr/en/person/peter-sloterdijk) — biographie et chaire de 2024
+- **Étude** — [Jörg Schaub, « Peter Sloterdijk (1947– ) », *The Cambridge Habermas Lexicon*, Cambridge University Press, 2019, pp. 685-687](https://doi.org/10.1017/9781316771303.197) — notice savante sur les rapports Sloterdijk-Habermas
+- **Répertoire** — [Wikidata — Peter Sloterdijk (Q44845)](https://www.wikidata.org/wiki/Q44845) — dates (26 juin 1947, Karlsruhe), identifiants BnF et GND
+- **Édition imprimée** — Peter Sloterdijk, *Kritik der zynischen Vernunft*, Suhrkamp, 1983 ; *Selbstversuch*, Suhrkamp, 1996 (citation p. 105) ; Jürgen Habermas, *Die Zukunft der menschlichen Natur. Auf dem Weg zu einer liberalen Eugenik?*, Suhrkamp, 2001 (trad. fr. *L'Avenir de la nature humaine*, Gallimard, 2002)
 
 ---
 *Créée le : 2026-10-08 (lot K3 — F_Auteurs_Contemporains)*
-*Source de première ébauche : Wikipedia, œuvre de Sloterdijk, recensions universitaires*
+*Fact-check : 2027-01-01 — vérifié : naissance (26 juin 1947, Karlsruhe) et formation (Munich/Hambourg, doctorat 1976 sous Klaus Briegleb) d'après la biographie officielle, le ZKM et le Collège de France ; absence d'habilitation dans les notices officielles ; professorat à Karlsruhe dès 1992 et rectorat 2001-2015 (successeur de Heinrich Klotz) ; *Das Philosophische Quartett* 2002-2012 (ZKM, Akademie der Künste) ; séjour à l'ashram de Pune 1978-1980 ; titres et dates des œuvres (notices Suhrkamp, dont *Der Zauberbaum* 1985 et *Der Kontinent ohne Eigenschaften* 2024) ; réponses de Habermas : *Die Zukunft der menschlichen Natur* (Suhrkamp 2001, trad. fr. Gallimard 2002) ; citations 1 à 3 attestées sur l'extrait de lecture en ligne de Suhrkamp pour *Sphären III* (Notiz, pp. 13-17) ; citation sur Osho reproduite par source secondaire (*Selbstversuch*, p. 105, via F. Roth 2010). Corrections : « habilitation en 1985 » supprimée (aucune notice officielle ne la mentionne) ; note sur *Der Zauberbaum* corrigée (roman sur la naissance de la psychanalyse en 1785, non « essai sur la psychologie et la magie ») ; titres allemands des *Sphären* rétablis (*Blasen*, *Globen*, *Schäume*) ; réponse de Habermas titrée dans l'édition originale allemande ; « plus de quarante livres » retiré (non compté). Reste à vérifier : date exacte du départ à Pune (1978 selon les notices officielles, décembre 1979 selon un interview du *Süddeutsche Zeitung* de 2014 — divergence signalée, non tranchée) ; pagination de *Selbstversuch* et d'*Einführung in die Metaphysik* non vérifiées sur les originaux ; réception en France et écrits sur la mystique à approfondir.*

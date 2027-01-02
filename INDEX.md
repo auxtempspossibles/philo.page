@@ -193,7 +193,7 @@ Courants : [[07_Contemporain/Ecologie_Politique/Ecologie_Politique|Ecologie Poli
 - [[F_Auteurs_Contemporains/Donna_Haraway|Donna Haraway]] — Naissance : 6 septembre 1944, Denver (Colorado, États-Unis)
 - [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
-- [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
+- [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne), fils d'une mère allemande et d'un père néerlandais.
 - [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
 
 Fiches de penseur sans rattachement explicite à une page de période :
@@ -504,7 +504,7 @@ Fiches de penseur sans rattachement explicite à une page de période :
 - [[F_Auteurs_Contemporains/Edward_S_Herman|Edward S. Herman (1925–2017)]] — Edward Samuel Herman, né le 7 avril 1925 à Philadelphie (famille libérale-democrate, fils d'Abraham Lincoln He
 - [[F_Auteurs_Contemporains/Edward_Said|Edward Said]] — Naissance : 1er novembre 1935, Jérusalem (Palestine mandataire)
 - [[F_Auteurs_Contemporains/Martha_Nussbaum|Martha Nussbaum]] — Naissance : 6 mai 1947, New York (États-Unis)
-- [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne)
+- [[F_Auteurs_Contemporains/Peter_Sloterdijk|Peter Sloterdijk]] — Naissance : 26 juin 1947, Karlsruhe (Allemagne), fils d'une mère allemande et d'un père néerlandais.
 - [[F_Auteurs_Contemporains/Slavoj_Zizek|Slavoj Žižek]] — Naissance : 21 mars 1949 à Ljubljana (alors en Yougoslavie, aujourd'hui en Slovénie), dans une famille de la c
 
 ## Les œuvres
